@@ -3451,6 +3451,276 @@
           "url": "https://heritagecrafts.org.uk/craft/passementerie/",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Miodrag Bešlin",
+          "country": {
+            "fr": "Serbie",
+            "en": "Serbia"
+          },
+          "specialty": {
+            "fr": "Whipmaking et artisanat du cuir",
+            "en": "Whipmaking and leather craft"
+          },
+          "evidence": {
+            "fr": "Portrait de Dnevnik, 31 janvier 2025 : diplômé en archéologie, exerce le métier depuis 2009 selon l'entretien.",
+            "en": "Dnevnik profile, 31 January 2025: archaeology graduate, practising the craft since 2009 according to the interview."
+          },
+          "url": "https://www.dnevnik.rs/lat/vojvodina/banat/zrenjaninac-miodrag-beslin-bavi-nesvakidasnjim-zanatom-banatski-bicevi-idu-za-ameriku-2025-01-31",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Bruno Berchtold — BB’s Hand-Crafted Whips",
+          "country": {
+            "fr": "Autriche",
+            "en": "Austria"
+          },
+          "specialty": {
+            "fr": "Peitschenmacher, artisanat du cuir",
+            "en": "Whipmaker, leather craft"
+          },
+          "evidence": {
+            "fr": "Portrait institutionnel de la chambre économique de Vienne, 19 décembre 2018 ; activité attestée à cette date, statut actuel non vérifié.",
+            "en": "Vienna Chamber of Commerce profile, 19 December 2018; activity attested at that date, current status unverified."
+          },
+          "url": "https://www.youtube.com/watch?v=wpo9hkaibIU",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Andrea Fischer — Andrea’s Snake Pit",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Whipmaking",
+            "en": "Whipmaking"
+          },
+          "evidence": {
+            "fr": "Entretien biographique WhipCast no 11, 30 août 2018 ; activité récente non confirmée.",
+            "en": "WhipCast biographical interview no. 11, 30 August 2018; recent activity unconfirmed."
+          },
+          "url": "https://podfollow.com/whipcast/episode/050c9f62d5ff90abfd76555ca03b0f4bcf085a63/view",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "François Mathieu — Lux Ferox",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Whipmaking, arts du cuir et histoire du fouet",
+            "en": "Whipmaking, leather arts and whip history"
+          },
+          "evidence": {
+            "fr": "Auteur de Du sang au spectacle (2026) et artisan dont des réalisations sont documentées dans la galerie de ce portail ; notice d'auteur.",
+            "en": "Author of From Blood to Spectacle (2026), with craft work documented in this portal's gallery; author-supplied record."
+          },
+          "url": "https://crowleycoofficial-ops.github.io/fr/books/blood-to-spectacle/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Peter Thorndike",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Whipmaking et plaiting",
+            "en": "Whipmaking and plaiting"
+          },
+          "evidence": {
+            "fr": "Entretien professionnel et biographie personnelle ; titres de champion de plaiting australien en 2015 et 2017 rapportés par l'intéressé. Activité récente non confirmée.",
+            "en": "Occupational interview and personal biography; Australian champion plaiter titles in 2015 and 2017 reported by the artisan. Recent activity unconfirmed."
+          },
+          "url": "https://www.peterthorndike.com/about",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Anthony Rennick",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Whipmaking et patrimoine rural",
+            "en": "Whipmaking and rural heritage"
+          },
+          "evidence": {
+            "fr": "Portraits ABC Rural de 2014 et Region Riverina du 17 juin 2022, notamment sur son rôle de médiation au Stockman's Hall of Fame.",
+            "en": "ABC Rural profiles in 2014 and Region Riverina, 17 June 2022, notably his heritage interpretation work at the Stockman's Hall of Fame."
+          },
+          "url": "https://regionriverina.com.au/wagga-whipmaker-part-of-the-story-at-stockmans-hall-of-fame/2029/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Si Davey (Sy Davey)",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Whipmaking traditionnel",
+            "en": "Traditional whipmaking"
+          },
+          "evidence": {
+            "fr": "Notice du Bullwhip Hall of Fame, distinction publiée en 2023 ; parcours de transmission familiale. Activité récente non vérifiée.",
+            "en": "Bullwhip Hall of Fame record, recognition published in 2023; family craft transmission. Recent activity unverified."
+          },
+          "url": "https://www.bullwhipshalloffame.com/sy-davey",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Russell Schultz",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Whipmaking et artisanat du cuir",
+            "en": "Whipmaking and leather craft"
+          },
+          "evidence": {
+            "fr": "Reconnaissance biographique dans le Bullwhip Hall of Fame en 2023. Activité récente non confirmée.",
+            "en": "Biographical recognition in the Bullwhip Hall of Fame in 2023. Recent activity unconfirmed."
+          },
+          "url": "https://www.bullwhipshalloffame.com/copy-of-whipmakers",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Johan Etsebeth — JME Whips",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Whipmaking et artisanat des fibres synthétiques",
+            "en": "Whipmaking and synthetic fibre craft"
+          },
+          "evidence": {
+            "fr": "Portrait de James Manley dans le Cobram Courier le 12 novembre 2026 ; artisan originaire d'Afrique du Sud, établi en Australie.",
+            "en": "James Manley profile in the Cobram Courier, 12 November 2026; South African-born artisan based in Australia."
+          },
+          "url": "https://www.cobramcourier.com.au/news/giving-whip-making-a-good-crack/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Nathan Griggs",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Whipmaking et spectacle",
+            "en": "Whipmaking and performance"
+          },
+          "evidence": {
+            "fr": "Portrait ABC du 15 août 2015, où son activité de fabricant est attestée ; reportage ABC de 2023 sur son parcours scénique.",
+            "en": "ABC profile, 15 August 2015, documenting his maker activity; ABC's 2023 reporting covers his performance career."
+          },
+          "url": "https://www.abc.net.au/news/2015-08-15/ekka-world-record-holding-whip-cracker-nathan-griggs/6696426",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Joe Strain",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Whipmaking et cinéma",
+            "en": "Whipmaking and film"
+          },
+          "evidence": {
+            "fr": "Portrait dans The Spokesman-Review du 18 août 1994 ; reconnaissance par le Bullwhip Hall of Fame en 2023. Activité récente non confirmée.",
+            "en": "Profile in The Spokesman-Review, 18 August 1994; recognition by the Bullwhip Hall of Fame in 2023. Recent activity unconfirmed."
+          },
+          "url": "https://www.spokesman.com/stories/1994/aug/18/whippersnapper-called-the-cream-of-unusual-craft/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Paul Nolan — Midwest Whips",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Whipmaking et documentation communautaire",
+            "en": "Whipmaking and community documentation"
+          },
+          "evidence": {
+            "fr": "Cofondateur du Whip Blog avec Lauren Wickline en 2009 ; activité actuelle non vérifiée.",
+            "en": "Co-founder of The Whip Blog with Lauren Wickline in 2009; current activity unverified."
+          },
+          "url": "https://whips.wordpress.com/about/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Lauren Wickline — Midwest Whips",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Whipmaking et documentation communautaire",
+            "en": "Whipmaking and community documentation"
+          },
+          "evidence": {
+            "fr": "Cofondatrice du Whip Blog avec Paul Nolan en 2009 ; activité actuelle non vérifiée.",
+            "en": "Co-founder of The Whip Blog with Paul Nolan in 2009; current activity unverified."
+          },
+          "url": "https://whips.wordpress.com/about/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Nick Schrader — Nick’s Whip Shop",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Whipmaking et édition sonore",
+            "en": "Whipmaking and audio publishing"
+          },
+          "evidence": {
+            "fr": "Créateur et animateur de WhipCast, série d'entretiens documentée à partir de 2017 ; activité récente non vérifiée.",
+            "en": "Creator and host of WhipCast, an interview series documented from 2017; recent activity unverified."
+          },
+          "url": "https://podcasts.apple.com/us/podcast/whipcast/id1277540927",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Chris Wright",
+          "country": {
+            "fr": "Canada",
+            "en": "Canada"
+          },
+          "specialty": {
+            "fr": "Whipmaking professionnel",
+            "en": "Professional whipmaking"
+          },
+          "evidence": {
+            "fr": "Le bulletin Streetsville Blooms de janvier 2026, p. 5, l'identifie comme whipmaker professionnel à temps plein. L'affirmation d'exclusivité nationale n'est pas reprise.",
+            "en": "Streetsville Blooms, January 2026, p. 5, identifies him as a full-time professional whipmaker. The claim of national exclusivity is not repeated."
+          },
+          "url": "https://www.streetsvillehort.ca/wp-content/uploads/bsk-pdf-manager/2026/01/Streetsville-Blooms-2026-01.pdf#page=5",
+          "status": "contemporary",
+          "checked": "2026-12-03"
         }
       ],
       "portfolio": [
