@@ -4,12 +4,122 @@
     "label": "Lux Ferox Research Collective",
     "profiles": [
       "https://francoismathieu.substack.com/",
-      "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox"
+      "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox",
+      "https://zenodo.org/communities/lux-ferox-francois-mathieu/about",
+      "https://substack.com/@francoismathieu",
+      "https://www.instagram.com/whipsfromchaos/",
+      "https://www.facebook.com/profile.php?id=100094344382984",
+      "https://fetlife.com/WhipsFromChaos",
+      "https://herodotelesage.wixsite.com/craftsman-of-ancient",
+      "https://github.com/crowleycoofficial-ops"
     ],
     "bio": {
       "fr": "François Mathieu publie des ouvrages sur l’histoire du renseignement, les phénomènes aérospatiaux non identifiés et le patrimoine artisanal. Ses travaux sont présentés sous la signature Lux Ferox Research Collective.",
       "en": "François Mathieu writes on intelligence history, unidentified aerospace phenomena and craft heritage. His research is presented under the name Lux Ferox Research Collective."
-    }
+    },
+    "links": [
+      {
+        "id": "zenodo",
+        "group": "research",
+        "label": "Zenodo",
+        "url": "https://zenodo.org/communities/lux-ferox-francois-mathieu/about",
+        "description": {
+          "fr": "Communauté de recherche Lux Ferox",
+          "en": "Lux Ferox research community"
+        }
+      },
+      {
+        "id": "substack-publication",
+        "group": "research",
+        "label": "Substack",
+        "url": "https://francoismathieu.substack.com/",
+        "description": {
+          "fr": "Publications et analyses",
+          "en": "Publications and analysis"
+        }
+      },
+      {
+        "id": "substack-profile",
+        "group": "research",
+        "label": "Substack — profil",
+        "url": "https://substack.com/@francoismathieu",
+        "description": {
+          "fr": "Profil de l’auteur",
+          "en": "Author profile"
+        },
+        "sameAs": true
+      },
+      {
+        "id": "instagram",
+        "group": "craft",
+        "label": "Instagram — WhipsFromChaos",
+        "url": "https://www.instagram.com/whipsfromchaos/",
+        "description": {
+          "fr": "Profil de l’atelier",
+          "en": "Workshop profile"
+        }
+      },
+      {
+        "id": "facebook",
+        "group": "craft",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/profile.php?id=100094344382984",
+        "description": {
+          "fr": "Profil communiqué par l’auteur",
+          "en": "Profile supplied by the author"
+        }
+      },
+      {
+        "id": "fetlife",
+        "group": "craft",
+        "label": "FetLife — WhipsFromChaos",
+        "url": "https://fetlife.com/WhipsFromChaos",
+        "description": {
+          "fr": "Profil communautaire · plateforme réservée aux adultes",
+          "en": "Community profile · adults-only platform"
+        }
+      },
+      {
+        "id": "legacy-site",
+        "group": "archive",
+        "label": "Craftsman of Ancient",
+        "url": "https://herodotelesage.wixsite.com/craftsman-of-ancient",
+        "description": {
+          "fr": "Ancien site de l’atelier",
+          "en": "Former workshop website"
+        }
+      },
+      {
+        "id": "sentinel-center",
+        "group": "media",
+        "label": "Sentinel Center",
+        "url": "https://www.sentinel-center.com/",
+        "description": {
+          "fr": "Site externe associé à Sentinel",
+          "en": "External Sentinel website"
+        }
+      },
+      {
+        "id": "sentinel-news",
+        "group": "media",
+        "label": "Sentinel News",
+        "url": "https://www.sentinel-news.org/",
+        "description": {
+          "fr": "Site de la rédaction",
+          "en": "Newsroom website"
+        }
+      },
+      {
+        "id": "github",
+        "group": "technology",
+        "label": "GitHub — Lux Ferox",
+        "url": "https://github.com/crowleycoofficial-ops",
+        "description": {
+          "fr": "Dépôts et projets logiciels",
+          "en": "Software repositories and projects"
+        }
+      }
+    ]
   },
   "books": [
     {
