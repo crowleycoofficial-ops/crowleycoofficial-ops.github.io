@@ -56,6 +56,36 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co47533/pallet-containing-six-boxes-of-blacksmith-tools",
           "rights": "Catalogue record / no image reproduced",
           "image": ""
+        },
+        {
+          "title": "Un groupe d’ouvriers de la fonderie de l’usine du Familistère de Guise",
+          "creator": "De Jongh frères",
+          "date": "1899",
+          "institution": "Familistère de Guise",
+          "inventory": "1976-1-434",
+          "url": "https://www.familistere.com/fr/decouvrir/collections-ressources/les-collections/un-groupe-douvriers-de-la-fonderie-de-lusine-du-familistere-de-guise",
+          "rights": "Catalogue record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Cast iron implement moulds (plaster copies)",
+          "creator": "Original maker unknown",
+          "date": "Originals dated c. 300 BCE",
+          "institution": "Science Museum Group",
+          "inventory": "1959-290",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co19570/cast-iron-implement-moulds-about-300-bc",
+          "rights": "Catalogue record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Ferme, atelier de taillanderie et de tournerie Vuillemin",
+          "creator": "Sonia Dourlot",
+          "date": "2017",
+          "institution": "Inventaire du patrimoine, Région Bourgogne-Franche-Comté",
+          "inventory": "IVR43_20172501235NUC4A",
+          "url": "https://pop.culture.gouv.fr/notice/memoire/IVR43_20172501235NUC4A",
+          "rights": "Reproduction subject to permission; catalogue link only",
+          "image": ""
         }
       ],
       "artisans": [
@@ -182,6 +212,60 @@
             "en": "Former farrier, workshop established in 2001 according to Homo Faber."
           },
           "url": "https://www.homofaber.com/en/artisans/steaven-richard-blacksmithing-france",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Simon et Soumia Luquet",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Taillanderie et transmission",
+            "en": "Edge-tool making and transmission"
+          },
+          "evidence": {
+            "fr": "Maison fondée en 2018 ; réorganisation en 2020 selon l’atelier.",
+            "en": "Founded in 2018; reorganised in 2020 according to the workshop."
+          },
+          "url": "https://www.lamaisonluquet.eu/qui-sommes-nous/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Cécile Bouisset — Les Frappantes",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Taillanderie et restauration",
+            "en": "Toolmaking and conservation"
+          },
+          "evidence": {
+            "fr": "Inscrite à l’annuaire des métiers d’art d’Occitanie.",
+            "en": "Listed by the Occitanie craft directory."
+          },
+          "url": "https://www.metiersdart-occitanie.com/artisans_dart/atelier-les-frappantes/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Benoît Vuillemin — Les Ateliers du Feu",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Ferronnerie d’art",
+            "en": "Artistic ironwork"
+          },
+          "evidence": {
+            "fr": "Atelier historique de Grand’Combe-Châteleu ; activité artistique depuis 1999 selon le site professionnel.",
+            "en": "Historic Grand’Combe-Châteleu workshop; artistic practice since 1999 according to its professional site."
+          },
+          "url": "https://lesateliersdufeu.org/ateliers-du-feu/",
           "status": "contemporary",
           "checked": "2026-12-03"
         }
@@ -329,6 +413,77 @@
               "url": "https://www.inrs.fr/risques/chaleur/exposition-risques.html"
             }
           ]
+        },
+        {
+          "id": "archives",
+          "title": {
+            "fr": "Bibliographie et archives du métier",
+            "en": "Bibliography and trade archives"
+          },
+          "body": {
+            "fr": "Le manuel de Mapod, publié chez Roret en 1853 selon la BnF, constitue une source historique pour le vocabulaire des métiers et l’histoire de leurs équipements. Les planches de l’Encyclopédie apportent un complément iconographique. Les notices bibliographiques servent à identifier précisément les éditions ; leur présence ne signifie pas que le portail héberge les ouvrages.",
+            "en": "Mapod’s manual, published by Roret in 1853 according to the BnF, is a historical source for trade vocabulary and equipment history. The Encyclopédie plates provide complementary imagery. Bibliographic records identify editions precisely; listing them does not imply that the portal hosts the books."
+          },
+          "sources": [
+            {
+              "title": "BnF — Mapod, Nouveau manuel complet du forgeron (1853)",
+              "url": "https://catalogue.bnf.fr/ark%3A/12148/cb30874798n"
+            },
+            {
+              "title": "Bibliothèque Mazarine — Encyclopédie, planches, 1771",
+              "url": "https://bibnum.institutdefrance.fr/ark:/61562/mz2141"
+            },
+            {
+              "title": "CCFr / BnF — Recueil de planches, tome 8",
+              "url": "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0019208249"
+            }
+          ]
+        },
+        {
+          "id": "transmission",
+          "title": {
+            "fr": "Transmission et restauration patrimoniale",
+            "en": "Transmission and heritage restoration"
+          },
+          "body": {
+            "fr": "Les ateliers contemporains répondent aussi aux besoins des autres métiers du patrimoine. La Maison Luquet, créée en 2018 puis réorganisée en 2020, décrit une activité tournée vers les outils de différents métiers de la matière. L’atelier Les Frappantes documente sa participation à la restauration de Notre-Dame de Paris. Ces parcours illustrent le lien entre patrimoine architectural, transmission et maintien des compétences artisanales.",
+            "en": "Contemporary workshops also serve other heritage trades. La Maison Luquet, established in 2018 and reorganised in 2020, describes its work supplying tools for different material crafts. Les Frappantes documents its involvement in the restoration of Notre-Dame de Paris. These careers illustrate the links among architectural heritage, transmission and the maintenance of craft skills."
+          },
+          "sources": [
+            {
+              "title": "La Maison Luquet — Qui sommes-nous ?",
+              "url": "https://www.lamaisonluquet.eu/qui-sommes-nous/"
+            },
+            {
+              "title": "Métiers d’art Occitanie — Les Frappantes",
+              "url": "https://www.metiersdart-occitanie.com/artisans_dart/atelier-les-frappantes/"
+            },
+            {
+              "title": "Les Frappantes — Revue de presse",
+              "url": "https://www.lesfrappantes.com/presse"
+            }
+          ]
+        },
+        {
+          "id": "visual-documentation",
+          "title": {
+            "fr": "Documenter un atelier par la photographie",
+            "en": "Documenting a workshop through photography"
+          },
+          "body": {
+            "fr": "Un reportage personnel peut associer vues générales, portraits consentis, objets achevés, outils identifiés et détails des bâtiments. Pour chaque photographie, consigner le lieu, la date, le crédit, le contexte et les droits de diffusion. Les portraits historiques du Familistère et les photographies patrimoniales de la taillanderie Vuillemin offrent deux approches complémentaires. Les images du fonds régional ne sont pas automatiquement libres de reproduction.",
+            "en": "A personal photographic survey can combine general views, consenting portraits, finished objects, identified tools and building details. Record the location, date, credit, context and publication rights of each image. The Familistère portraits and Vuillemin heritage photographs offer complementary approaches. Regional archive images are not automatically free to reproduce."
+          },
+          "sources": [
+            {
+              "title": "Familistère de Guise — Groupe d’ouvriers, 1976-1-434",
+              "url": "https://www.familistere.com/fr/decouvrir/collections-ressources/les-collections/un-groupe-douvriers-de-la-fonderie-de-lusine-du-familistere-de-guise"
+            },
+            {
+              "title": "POP — Sonia Dourlot, Taillanderie Vuillemin, 2017",
+              "url": "https://pop.culture.gouv.fr/notice/memoire/IVR43_20172501235NUC4A"
+            }
+          ]
         }
       ],
       "resources": [
@@ -409,6 +564,123 @@
             "en": "Documentation on industrial forging and process families."
           },
           "url": "https://www.forging.org/fia/content/about/What_is_Forging.aspx"
+        },
+        {
+          "id": "encyclopedie",
+          "kind": {
+            "fr": "Archives · France",
+            "en": "Archives · France"
+          },
+          "title": "Encyclopédie — Recueil de planches",
+          "description": {
+            "fr": "Volume numérisé de 1771 ; consulter les conditions de réutilisation de la reproduction.",
+            "en": "Digitised 1771 volume; consult the reproduction’s reuse terms."
+          },
+          "url": "https://bibnum.institutdefrance.fr/ark:/61562/mz2141"
+        },
+        {
+          "id": "mapod",
+          "kind": {
+            "fr": "Bibliographie · France",
+            "en": "Bibliography · France"
+          },
+          "title": "Mapod — Manuel du forgeron (1853)",
+          "description": {
+            "fr": "Notice bibliographique BnF, édition Roret.",
+            "en": "BnF bibliographic record, Roret edition."
+          },
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb30874798n"
+        },
+        {
+          "id": "familistere",
+          "kind": {
+            "fr": "Musée · France",
+            "en": "Museum · France"
+          },
+          "title": "Familistère de Guise",
+          "description": {
+            "fr": "Photographies des travailleurs de la fonderie, 1899.",
+            "en": "Photographs of foundry workers, 1899."
+          },
+          "url": "https://www.familistere.com/fr/decouvrir/collections-ressources/les-collections/un-groupe-douvriers-de-la-fonderie-de-lusine-du-familistere-de-guise"
+        },
+        {
+          "id": "china-agriculture",
+          "kind": {
+            "fr": "Musée · Chine",
+            "en": "Museum · China"
+          },
+          "title": "China Agricultural Museum",
+          "description": {
+            "fr": "Exposition d’outils agricoles traditionnels et de leurs contextes d’usage.",
+            "en": "Exhibition of traditional agricultural implements and their contexts of use."
+          },
+          "url": "https://www.ciae.com.cn/detail/en/10031.html"
+        },
+        {
+          "id": "echizen",
+          "kind": {
+            "fr": "Tradition · Japon",
+            "en": "Tradition · Japan"
+          },
+          "title": "Echizen Uchihamono",
+          "description": {
+            "fr": "Notice institutionnelle sur une tradition régionale d’outillage.",
+            "en": "Institutional record on a regional toolmaking tradition."
+          },
+          "url": "https://www.dento-tokyo.metro.tokyo.lg.jp/english/items/44.html"
+        },
+        {
+          "id": "vuillemin",
+          "kind": {
+            "fr": "Patrimoine industriel · France",
+            "en": "Industrial heritage · France"
+          },
+          "title": "Taillanderie-tournerie Vuillemin",
+          "description": {
+            "fr": "Inventaire régional des établissements hydrauliques.",
+            "en": "Regional inventory of water-powered establishments."
+          },
+          "url": "https://inventaire-patrimoine.bourgognefranchecomte.fr/dossier/IA25001679"
+        },
+        {
+          "id": "pigeat",
+          "kind": {
+            "fr": "Filière · France",
+            "en": "Trade · France"
+          },
+          "title": "Taillanderie Pigeat",
+          "description": {
+            "fr": "Maison historique de la filière professionnelle de Thiers, reprise en 1995 selon Thiers-Issard.",
+            "en": "Historic Thiers professional trade business, taken over in 1995 according to Thiers-Issard."
+          },
+          "url": "https://www.thiers-issard.fr/fr/17-taillanderie-pigeat"
+        },
+        {
+          "id": "fete-fer",
+          "kind": {
+            "fr": "Événement · archives 2026",
+            "en": "Event · 2026 archive"
+          },
+          "title": "Fête du Fer — Paimpont",
+          "description": {
+            "fr": "Rencontre de métallurgie artisanale. Édition prévue les 11 et 12 juillet 2026, annulée ; aucune date future annoncée ici.",
+            "en": "Craft metallurgy gathering. Edition scheduled for 11–12 July 2026 cancelled; no future date asserted here."
+          },
+          "url": "https://broceliande.guide/Fete-du-Fer-a-Paimpont?id_evenement=5097"
+        },
+        {
+          "id": "coutellia",
+          "kind": {
+            "fr": "Événement · archives 2026",
+            "en": "Event · 2026 archive"
+          },
+          "title": "Coutellia — Thiers",
+          "description": {
+            "fr": "Programme officiel de l’édition des 16 et 17 mai 2026 ; archive, non annonce d’une prochaine édition.",
+            "en": "Official programme for 16–17 May 2026; archive, not an announcement of a future edition."
+          },
+          "url": "https://www.coutellia.fr/programme/"
         }
       ]
     },
