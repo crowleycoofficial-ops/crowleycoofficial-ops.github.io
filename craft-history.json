@@ -887,6 +887,46 @@
         {
           "title": "Reddit — r/whips",
           "url": "https://www.reddit.com/r/whips/"
+        },
+        {
+          "title": "Deutsches Peitschenmuseum — Geschichte",
+          "url": "https://www.peitschenmuseum.de/de/geschichte.html"
+        },
+        {
+          "title": "Deutsches Peitschenmuseum — Museum",
+          "url": "https://www.peitschenmuseum.de/de/index.html"
+        },
+        {
+          "title": "Collection of Hungarikums — Karikás ostor",
+          "url": "https://www.hungarikum.hu/en/node/7752"
+        },
+        {
+          "title": "István Dobó Castle Museum — Ethnography collection",
+          "url": "https://archiv.egrivar.hu/en/istvan-dobo-castle-museum/collections/c/ethnography-collection"
+        },
+        {
+          "title": "Museum of Ethnography — Ostor",
+          "url": "https://gyujtemeny.neprajz.hu/en/collection/item/101227976/"
+        },
+        {
+          "title": "Arkadiusz Tabaka (2013) — Znalezisko ozdobnego zakończenia rękojeści wczesnośredniowiecznej nahajki z Ostrowa Lednickiego",
+          "url": "https://rcin.org.pl/dlibra/publication/67814/edition/55377"
+        },
+        {
+          "title": "Office fédéral de la culture — Whip cracking in Lenzburg",
+          "url": "https://www.lebendige-traditionen.ch/en/whip-cracking-in-lenzburg"
+        },
+        {
+          "title": "Office fédéral de la culture — Greiflet",
+          "url": "https://www.lebendige-traditionen.ch/en/greiflet-5"
+        },
+        {
+          "title": "Südtirolerland — Goasslschnöllen",
+          "url": "https://www.suedtirolerland.it/en/highlights/tradition-and-culture/goasslschnoellen-whip-cracking/"
+        },
+        {
+          "title": "Commission autrichienne pour l'UNESCO — Aperschnalzen in the historic Rupertiwinkel area",
+          "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/aperschnalzen-in-the-historic-rupertiwinkel-area"
         }
       ],
       "sections": [
@@ -1213,6 +1253,64 @@
             39,
             40,
             34
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. Killer : une industrie villageoise et sa mémoire",
+            "en": "XXIV. Killer: a village industry and its memory"
+          },
+          "body": {
+            "fr": "Le musée allemand du fouet, inauguré en 1993 dans l'ancienne gare de Killer, près de Burladingen, conserve la mémoire d'une spécialisation locale. Son dossier historique reproduit notamment un document d'identité de 1935 où figure la profession de Peitschenmacher. Jürgen Simmendinger publia en 1989 une histoire des artisans du village, avant la création du musée. Son fils Oliver en a repris la direction en 2007. L'histoire du site illustre la transformation d'un métier autrefois lié aux transports hippomobiles en objet d'enquête patrimoniale et de transmission publique.",
+            "en": "The German whip museum, opened in 1993 in the former Killer railway station near Burladingen, preserves the memory of a local specialisation. Its historical dossier reproduces a 1935 identity document recording the occupation Peitschenmacher. Jürgen Simmendinger published a history of the village's craft workers in 1989 before founding the museum. His son Oliver took over in 2007. The site illustrates how a trade once linked to horse-drawn transport became a subject of heritage research and public transmission."
+          },
+          "refs": [
+            41,
+            42
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. Hongrie : culture pastorale et identité régionale",
+            "en": "XXV. Hungary: pastoral culture and regional identity"
+          },
+          "body": {
+            "fr": "Le registre des Hungarikums présente le karikás ostor dans le cadre des arts pastoraux et de la transmission familiale. Les collections ethnographiques hongroises permettent de replacer les objets dans des ensembles comprenant vêtements, accessoires et équipements du quotidien. Le musée du château d'István Dobó documente notamment des objets de bergers de Transdanubie. L'inscription dans le registre national des valeurs hongroises ne doit pas être présentée comme une inscription au patrimoine mondial de l'UNESCO. Les catalogues d'objets documentent des pratiques situées, non l'ensemble des traditions pastorales européennes.",
+            "en": "The Hungarikums register presents the karikás ostor within pastoral arts and family transmission. Hungarian ethnographic collections place objects alongside clothing, accessories and everyday equipment. The István Dobó Castle Museum documents shepherd objects from Transdanubia. Inclusion in Hungary's national register of values should not be confused with UNESCO World Heritage inscription. Object catalogues document situated practices rather than all European pastoral traditions."
+          },
+          "refs": [
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. Ostrów Lednicki : une attribution archéologique",
+            "en": "XXVI. Ostrów Lednicki: an archaeological attribution"
+          },
+          "body": {
+            "fr": "Arkadiusz Tabaka a publié en 2013 dans Archeologia Polski l'étude d'une garniture métallique ornementale découverte à Ostrów Lednicki en 2009. L'auteur la rapproche d'une nahajka et propose une datation autour de la charnière des XIe et XIIe siècles. Cette identification demeure une interprétation archéologique contextualisée : la date précise de l'arrivée de l'objet sur le site et l'identité de son propriétaire ne sont pas établies. La conservation d'un fragment ne démontre ni l'existence d'un atelier local ni la continuité d'une tradition de fabrication jusqu'à aujourd'hui.",
+            "en": "In 2013 Arkadiusz Tabaka published a study in Archeologia Polski of an ornamental metal fitting discovered at Ostrów Lednicki in 2009. He associated it with a nahajka and proposed a date around the turn of the twelfth century. This identification remains a contextual archaeological interpretation: the precise arrival date and owner's identity are unknown. Survival of a fragment establishes neither local manufacture nor continuity of a craft tradition to the present."
+          },
+          "refs": [
+            46
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. Suisse et Tyrol : calendriers festifs et patrimoine sonore",
+            "en": "XXVII. Switzerland and Tyrol: festive calendars and sound heritage"
+          },
+          "body": {
+            "fr": "L'inventaire suisse des traditions vivantes documente les pratiques collectives de Lenzburg et le Greiflet de Suisse centrale. Il mentionne également la persistance du métier de fabricant à Egliswil. Dans le Tyrol du Sud, le Goasslschnöllen relève d'un autre contexte festif régional. Ces usages peuvent être rapprochés de l'Aperschnalzen du Rupertiwinkel, sans supposer une origine unique ni des calendriers identiques. Les inventaires nationaux et les descriptions touristiques ne répondent pas aux mêmes exigences documentaires ; leur statut est donc indiqué séparément.",
+            "en": "Switzerland's inventory of living traditions documents collective practices in Lenzburg and the Greiflet of central Switzerland. It also notes the survival of the craft in Egliswil. In South Tyrol, Goasslschnöllen belongs to a different regional festive context. These practices can be compared with Rupertiwinkel's Aperschnalzen without assuming a single origin or identical calendars. National inventories and tourism descriptions serve different documentary purposes and are identified separately."
+          },
+          "refs": [
+            47,
+            48,
+            49,
+            50
           ]
         }
       ]
