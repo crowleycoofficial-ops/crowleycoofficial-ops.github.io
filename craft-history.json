@@ -1,5 +1,5 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "updated": "2026-12-03",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -59,6 +59,18 @@
         {
           "title": "Ken Hawley Collection Trust — Individual objects",
           "url": "https://www.hawleytoolcollection.com/index.php?sheffield-tool=individual-objects"
+        },
+        {
+          "title": "Inventaire général — Laurent Poupard, Taillanderies de Franche-Comté, IA00141446",
+          "url": "https://pop.culture.gouv.fr/notice/merimee/IA00141446"
+        },
+        {
+          "title": "Monuments historiques — Ancienne taillanderie de Nans-sous-Sainte-Anne, PA00101695",
+          "url": "https://pop.culture.gouv.fr/notice/merimee/PA00101695"
+        },
+        {
+          "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
         }
       ],
       "sections": [
@@ -172,6 +184,33 @@
             12,
             13
           ]
+        },
+        {
+          "title": {
+            "fr": "IX. Franche-Comté : géographie d'une industrie rurale",
+            "en": "IX. Franche-Comté: geography of a rural industry"
+          },
+          "body": {
+            "fr": "Le dossier thématique IA00141446 de l’Inventaire général du patrimoine culturel, rédigé par Laurent Poupard, offre une base pour étudier la taillanderie française à l’échelle régionale. En 1851, 47 établissements sont signalés dans le Doubs, avec une concentration partielle dans les vallées de la Loue et du Lison. Il ne s’agit pas d’une simple succession d’artisans isolés : cette répartition témoigne de relations entre activité agricole, ressources locales et débouchés commerciaux. À Nans-sous-Sainte-Anne, la notice de protection PA00101695 distingue la fondation de l’établissement par les Lagrange en 1828 de son développement sous les Philibert à partir de 1865. Cette différence entre naissance d’un site et spécialisation de son activité doit être conservée dans la chronologie. La fermeture en 1969 s’inscrit dans une contraction plus large du secteur, sous l’effet de la mécanisation agricole et de la concentration industrielle. Le dossier régional mentionne encore Corravillers, où la fabrication cesse en 2004. L’écart chronologique montre que la disparition d’une industrie locale n’est pas un événement national unique. Pour comparer ce bassin avec Sheffield, il faudrait rapprocher des séries homogènes de production, d’effectifs, de salaires et de commandes plutôt que comparer des nombres de bâtiments conservés.",
+            "en": "The regional heritage inventory IA00141446, prepared by Laurent Poupard, provides a basis for studying French edge-tool production at a regional scale. In 1851, 47 establishments were recorded in the Doubs, with some concentration along the Loue and Lison valleys. Their distribution reflects connections among farming, local resources and commercial markets rather than a succession of isolated craftsmen. At Nans-sous-Sainte-Anne, protected-site record PA00101695 distinguishes the establishment founded by the Lagrange family in 1828 from its expansion under the Philibert family after 1865. The foundation date should not be confused with the date of specialisation. Closure in 1969 was part of a broader contraction associated with farm mechanisation and industrial concentration. The regional inventory also identifies Corravillers, where production ended in 2004. This chronological gap demonstrates that local industrial decline was not a single national event. Comparison with Sheffield would require comparable production, employment, wage and order records, not counts of surviving buildings."
+          },
+          "refs": [
+            14,
+            15
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Corrosion et traces d'usage : lire le métal ancien",
+            "en": "X. Corrosion and wear: reading historic metal"
+          },
+          "body": {
+            "fr": "Un objet métallique ancien n’est pas une surface intacte portant seulement les traces de sa création. Son état résulte aussi de son utilisation, de son environnement et des traitements reçus après son abandon. Les travaux de l’Institut canadien de conservation distinguent la vulnérabilité des différents métaux et alliages ainsi que l’influence de l’humidité et des polluants. Les produits de corrosion peuvent masquer des marques d’atelier, tandis qu’une restauration ancienne peut avoir supprimé des indices. L’aspect noir, rougeâtre ou brillant d’une surface ne suffit donc pas à établir sa composition ou son histoire. Il convient de séparer identification visuelle, analyse matérielle et interprétation historique. Pour l’historien de la forge, le constat d’état et la photographie datée constituent des documents de recherche à part entière. La conservation vise ici à préserver l’information de l’objet et non à lui restituer arbitrairement l’apparence d’une pièce neuve.",
+            "en": "A historic metal object is not an intact surface bearing only traces of its creation. Its condition also reflects use, environment and treatments after abandonment. Canadian Conservation Institute guidance distinguishes the vulnerabilities of metals and alloys and the influence of moisture and pollutants. Corrosion can obscure workshop marks, while earlier restoration may have removed evidence. Surface colour or shine cannot independently establish composition or history. Visual identification, material analysis and historical interpretation are separate activities. Condition reports and dated photographs are research records in their own right. Conservation preserves an object's information rather than arbitrarily returning it to a new-looking state."
+          },
+          "refs": [
+            16
+          ]
         }
       ]
     },
@@ -284,6 +323,10 @@
         {
           "title": "Powerhouse Collection — Welcome documentation, Sydney Olympic Games Opening Ceremony, 501847",
           "url": "https://collection.powerhouse.com.au/object/501847"
+        },
+        {
+          "title": "Institut canadien de conservation — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
         }
       ],
       "sections": [
@@ -536,6 +579,19 @@
           "refs": [
             27
           ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Conservation et provenance : distinguer le patrimoine de l'objet en service",
+            "en": "XIX. Conservation and provenance: distinguishing heritage from equipment in use"
+          },
+          "body": {
+            "fr": "Les objets historiques en cuir et fibres organiques constituent un patrimoine dont l’état matériel doit être documenté indépendamment de leur aptitude à l’usage. Les recommandations de l’Institut canadien de conservation permettent de comprendre la diversité des altérations possibles selon la préparation et l’environnement des peaux. Pour le chercheur, les photographies datées, les notices d’acquisition et les constats d’état sont essentiels à la comparaison des pièces. Une réparation ancienne fait partie de la biographie de l’objet, tandis qu’une intervention récente doit être identifiée comme telle. Le vieillissement ne permet pas, à lui seul, de dater une pièce. L’approche historique développée dans Du sang au spectacle invite à traiter ces objets comme des documents matériels, à confronter aux archives et aux témoignages attribués. La conservation muséale ne présume pas la remise en service d’une pièce ancienne.",
+            "en": "Historic leather and organic-fibre objects form a heritage whose material condition should be documented independently of fitness for use. Canadian Conservation Institute guidance explains the diversity of possible deterioration according to skin processing and environmental history. Dated photographs, acquisition records and condition reports are essential to researchers comparing objects. An old repair belongs to an object's biography, while recent intervention should be identified as such. Ageing alone cannot date an artefact. The historical approach in From Blood to Spectacle treats these objects as material documents to compare with archives and attributed testimony. Museum conservation does not presume returning a historic piece to service."
+          },
+          "refs": [
+            28
+          ]
         }
       ]
     },
@@ -584,6 +640,18 @@
         {
           "title": "Victoria and Albert Museum — Traditional Indian jewellery making",
           "url": "https://www.vam.ac.uk/articles/traditional-indian-jewellery-making"
+        },
+        {
+          "title": "Musées de France, Joconde — Notice 00660002852, orfèvrerie parisienne",
+          "url": "https://pop.culture.gouv.fr/notice/joconde/00660002852"
+        },
+        {
+          "title": "BnF, Gallica — Ressources généalogiques : métiers et corporations",
+          "url": "https://gallica.bnf.fr/selections/fr/html/ressources-genealogiques-metiers"
+        },
+        {
+          "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
         }
       ],
       "sections": [
@@ -695,6 +763,33 @@
           "refs": [
             11
           ]
+        },
+        {
+          "title": {
+            "fr": "IX. Paris au XVIIIe siècle : le poinçon comme document administratif",
+            "en": "IX. Eighteenth-century Paris: the hallmark as an administrative record"
+          },
+          "body": {
+            "fr": "La notice Joconde 00660002852, concernant une pièce du musée des Arts décoratifs et du Design de Bordeaux, constitue un exemple de documentation de l’orfèvrerie française sous l’Ancien Régime. Le catalogue distingue le poinçon du maître, celui de la jurande et les marques de charge et de décharge. Ces inscriptions appartiennent à des systèmes différents : identification professionnelle, contrôle du titre et fiscalité. Elles ne doivent pas être confondues avec une signature artistique moderne. La notice mentionne une réception à la maîtrise le 25 septembre 1733 et l’intervention de Jean-Baptiste de Lens comme caution. La carrière d’un orfèvre peut ainsi être étudiée par les procédures d’accès au métier autant que par les pièces conservées. Il serait toutefois abusif de transformer une marque de maître en preuve que celui-ci a personnellement exécuté chaque opération. L’étude des objets doit être associée à celle des archives professionnelles, des successions d’ateliers et des commandes. Le cas bordelais montre comment une pièce produite à Paris puis intégrée à une collection municipale peut éclairer plusieurs niveaux de l’histoire : le droit du métier, la fabrication et la constitution d’un patrimoine public.",
+            "en": "Joconde record 00660002852, concerning an object held by Bordeaux's Museum of Decorative Arts and Design, documents French goldsmithing under the Ancien Régime. The catalogue distinguishes the master's mark, the jurande mark and fiscal charge and discharge marks. These belong to distinct systems of professional identity, fineness control and taxation, rather than a modern artistic signature. The record mentions admission to mastery on 25 September 1733, with Jean-Baptiste de Lens acting as guarantor. A goldsmith's career can thus be studied through occupational admission procedures as well as surviving objects. A master's mark cannot prove that the master personally performed every operation. Objects should be studied alongside occupational records, workshop succession and commissions. The Bordeaux example shows how an object made in Paris and later incorporated into a municipal collection can illuminate professional regulation, production and public heritage formation."
+          },
+          "refs": [
+            12,
+            13
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Métaux précieux : distinguer matière, surface et histoire",
+            "en": "X. Precious metals: distinguishing material, surface and history"
+          },
+          "body": {
+            "fr": "L’or, l’argent et leurs alliages ne présentent pas la même stabilité chimique. La conservation de la joaillerie oblige également à tenir compte des matériaux associés : pierres, émaux, éléments organiques et assemblages. Les données de l’Institut canadien de conservation montrent notamment la sensibilité de l’argent à certains polluants soufrés. Une surface ternie ne constitue donc pas, à elle seule, une preuve de mauvaise qualité ou d’ancienneté. L’examen d’un bijou doit dissocier les propriétés de la matière, les finitions historiques, les transformations volontaires et les dégradations. Des interventions répétées peuvent diminuer la lisibilité d’une marque ou modifier l’état de surface. La photographie de catalogue documente une apparence à un moment donné ; elle ne remplace ni l’étude matérielle ni le dossier de conservation. Cette distinction permet de dépasser une histoire du bijou fondée uniquement sur la beauté visuelle et le prestige du métal.",
+            "en": "Gold, silver and their alloys have different chemical stability. Jewellery conservation must also consider associated gemstones, enamels, organic components and assemblies. Canadian Conservation Institute guidance highlights silver's sensitivity to certain sulfur-containing pollutants. Tarnish alone is therefore proof of neither poor quality nor age. Examination should distinguish material properties, historical finishes, deliberate alterations and deterioration. Repeated interventions can reduce hallmark legibility or change surfaces. A catalogue photograph documents appearance at a specific time; it does not replace material analysis or conservation records. This distinction moves jewellery history beyond visual beauty and the prestige of its metals."
+          },
+          "refs": [
+            14
+          ]
         }
       ]
     },
@@ -751,6 +846,22 @@
         {
           "title": "Cowboy Arts & Gear Museum — History of G. S. Garcia and the saddle shop",
           "url": "https://cowboyartsandgearmuseum.org/about/"
+        },
+        {
+          "title": "Ministère de la Culture — Le cheval et ses patrimoines : Les métiers de la voiture",
+          "url": "https://cheval-patrimoine.culture.gouv.fr/fr/les-metiers-de-la-voiture"
+        },
+        {
+          "title": "Ministère de la Culture — Le Haras national du Pin",
+          "url": "https://cheval-patrimoine.culture.gouv.fr/fr/le-haras-national-du-pin"
+        },
+        {
+          "title": "Institut canadien de conservation — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        },
+        {
+          "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
         }
       ],
       "sections": [
@@ -864,6 +975,46 @@
           "refs": [
             13
           ]
+        },
+        {
+          "title": {
+            "fr": "IX. Selliers, bourreliers et carrossiers : les métiers de la voiture",
+            "en": "IX. Saddlers, harness makers and coachbuilders: carriage trades"
+          },
+          "body": {
+            "fr": "Dans L’Art du bourrelier et du sellier (1774), François-Alexandre de Garsault décrit un univers professionnel dont le ministère de la Culture rappelle la pluralité : quinze corps de métier interviennent dans la production des voitures. Le sellier-garnisseur travaille aux garnitures et aux équipements en cuir, tandis que le sellier-harnacheur et le bourrelier répondent à des marchés dont les usages diffèrent. Les carrosseries mobilisent également le bois, les textiles, le métal et les arts décoratifs. Cette organisation montre qu’une voiture de prestige est un produit collectif : le nom du carrossier ne résume pas le travail des autres ateliers. Au XIXe siècle, la spécialisation industrielle transforme la fourniture des pièces et les relations entre les professions. Il faut donc étudier les catégories professionnelles dans les documents de leur époque, plutôt que leur appliquer automatiquement les définitions contemporaines. La source ministérielle constitue un guide vers les métiers ; une analyse des tarifs, des contrats et des éditions de Garsault serait nécessaire pour reconstituer précisément la répartition des responsabilités.",
+            "en": "In L’Art du bourrelier et du sellier (1774), François-Alexandre de Garsault describes a professional world whose diversity is highlighted by France's Ministry of Culture: fifteen trades contributed to carriage production. Upholstery saddlers worked on furnishings and leather equipment, while harness specialists and bourreliers served markets with different uses. Coachbuilding also involved wood, textiles, metal and decorative arts. A prestigious carriage is therefore a collective product: the coachbuilder's name does not encompass the work of every workshop. Nineteenth-century industrial specialisation transformed component supply and relationships between trades. Occupational categories should be studied in contemporary records rather than assigned modern definitions automatically. The ministry's account guides readers towards these occupations; tariffs, contracts and editions of Garsault would be needed to reconstruct the precise allocation of responsibilities."
+          },
+          "refs": [
+            14
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Le Haras du Pin : architecture, institutions et transmission",
+            "en": "X. Haras du Pin: architecture, institutions and transmission"
+          },
+          "body": {
+            "fr": "Construit de 1715 à 1730 dans l’Orne d’après des plans associés à Robert de Cotte, le Haras du Pin montre comment une politique d’élevage s’inscrit dans un ensemble architectural durable. Le dossier du ministère de la Culture documente l’arrivée de chevaux en 1717, la continuité du site après la Révolution et son changement de statut en 1806. Au XIXe siècle, le développement des courses accompagne de nouvelles installations et l’organisation de la formation professionnelle. Les métiers de la sellerie et de la maréchalerie s’inscrivent ainsi dans une histoire institutionnelle, qui ne se confond pas avec celle des fabricants travaillant pour des particuliers. Le passage d’écuries de production et de service à des espaces de formation et d’interprétation du patrimoine modifie les modalités de transmission. Une comparaison avec les ateliers californiens documentés précédemment révèle deux modèles économiques distincts : d’un côté une institution publique durable, de l’autre une entreprise développant ses débouchés commerciaux. Ni l’un ni l’autre ne représente toute la profession.",
+            "en": "Built from 1715 to 1730 in the Orne according to plans associated with Robert de Cotte, Haras du Pin illustrates how breeding policy became embedded in durable architecture. France's Ministry of Culture documents the arrival of horses in 1717, the site's survival after the Revolution and its change of status in 1806. Nineteenth-century racing development accompanied new facilities and vocational education. Saddlery and farriery thus belong to an institutional history distinct from that of manufacturers serving private customers. Conversion from service stables towards training and heritage interpretation changed the means of transmission. Comparison with the Californian workshops discussed earlier reveals different economic models: a durable public institution and an enterprise expanding its commercial reach. Neither represents the profession as a whole."
+          },
+          "refs": [
+            15
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Conserver une selle : un patrimoine composite",
+            "en": "XI. Conserving a saddle: composite heritage"
+          },
+          "body": {
+            "fr": "La sellerie réunit fréquemment des matières dont les réactions au vieillissement diffèrent : cuir, bois, textiles et métaux. Le guide de l’Institut canadien de conservation sur les peaux souligne que les procédés de préparation influencent la vulnérabilité des objets. Sur une selle ancienne, une dégradation visible peut provenir de la matière elle-même, de contraintes mécaniques passées ou d’interactions entre composants. L’histoire d’une pièce exige donc un constat d’état qui documente séparément les éléments, leurs remplacements et leurs réparations. Les interventions nécessaires à la conservation muséale ne répondent pas aux mêmes objectifs que l’entretien d’un équipement encore utilisé. Une pièce patrimoniale ne doit pas être considérée comme apte au service simplement parce que son apparence semble satisfaisante. Cette distinction permet d’articuler histoire du métier, bien-être animal et préservation de l’information matérielle.",
+            "en": "Saddlery often combines materials that age differently: leather, wood, textiles and metals. Canadian Conservation Institute guidance on skins notes that preparation methods influence vulnerability. On a historic saddle, visible deterioration may arise from the material itself, past mechanical stress or interactions among components. Its history requires condition records distinguishing parts, replacements and repairs. Museum conservation has different objectives from maintenance of equipment still in use. A heritage object should not be deemed serviceable merely because it looks satisfactory. The distinction connects craft history, animal welfare and preservation of material evidence."
+          },
+          "refs": [
+            16,
+            17
+          ]
         }
       ]
     },
@@ -916,6 +1067,22 @@
         {
           "title": "London Museum — Saxo-Norman shoe, ONE94[6011]<2810>",
           "url": "https://www.londonmuseum.org.uk/collections/v/object-298064/leather-shoe/"
+        },
+        {
+          "title": "Ville de Graulhet — Graulhet et le cuir",
+          "url": "https://ville-graulhet.fr/decouvrir-graulhet/graulhet-capitale-du-cuir/graulhet-et-le-cuir/"
+        },
+        {
+          "title": "Ville de Graulhet — Maison des Métiers du Cuir",
+          "url": "https://ville-graulhet.fr/decouvrir-graulhet/histoire-et-patrimoine/maison-des-metiers-du-cuir/"
+        },
+        {
+          "title": "Gaillac Graulhet Agglomération — Maison des métiers du cuir",
+          "url": "https://www.gaillac-graulhet.fr/se-divertir/a-voir-a-faire/maison-des-metiers-du-cuir/"
+        },
+        {
+          "title": "Institut canadien de conservation — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
         }
       ],
       "sections": [
@@ -1026,6 +1193,34 @@
             11,
             12
           ]
+        },
+        {
+          "title": {
+            "fr": "IX. Graulhet et Mazamet : une filière plutôt qu'un atelier isolé",
+            "en": "IX. Graulhet and Mazamet: an industrial chain rather than an isolated workshop"
+          },
+          "body": {
+            "fr": "Dans le Tarn, l’histoire de Graulhet est liée à celle de la mégisserie, spécialité de préparation des peaux de petits animaux. La documentation municipale relie le développement de ces établissements à l’activité de délainage de Mazamet. Ces relations montrent qu’une histoire de la maroquinerie ne peut commencer au moment où le fabricant reçoit son cuir : elle doit inclure les métiers d’amont, les entreprises et les flux de matières. La Maison des Métiers du Cuir occupe une ancienne usine au bord du Dadou et conserve la mémoire du travail industriel. Le site, associé à l’entreprise de Darius Fabre, offre une entrée dans l’histoire du salariat et de la transformation des paysages urbains. L’exposition et les archives locales permettent aussi de replacer les ouvrières et les ouvriers dans un récit trop souvent limité aux marques de luxe. Il reste à comparer les séries historiques d’emploi et de production pour mesurer précisément les mutations du bassin. L’étude des débouchés doit distinguer les matériaux préparés dans ces établissements des articles fabriqués ailleurs : l’origine du cuir et celle de l’objet fini ne sont pas forcément identiques.",
+            "en": "In the Tarn region, Graulhet's history is closely associated with the processing of small-animal skins. Municipal documentation connects the expansion of these establishments with wool-removal industries in Mazamet. These relationships show why leather-goods history cannot begin when a maker receives finished leather: upstream occupations, enterprises and material flows also matter. The Maison des Métiers du Cuir occupies a former factory beside the Dadou and preserves industrial labour history. Associated with Darius Fabre's enterprise, it provides an entry point into wage labour and changing urban landscapes. Exhibitions and local archives restore workers to a narrative too often restricted to luxury brands. Historical employment and production series still need comparison to quantify changes in the district. Markets should distinguish materials processed locally from articles made elsewhere: the leather's origin and the finished object's origin are not necessarily identical."
+          },
+          "refs": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Collagène, vieillissement et conservation documentaire",
+            "en": "X. Collagen, ageing and documentary conservation"
+          },
+          "body": {
+            "fr": "Le cuir est un matériau organique dont les propriétés dépendent de la peau initiale, de sa préparation et de son histoire environnementale. L’Institut canadien de conservation distingue notamment les peaux tannées, les peaux non tannées et celles préparées selon d’autres traditions. Ces catégories n’ont pas des comportements identiques lors du vieillissement. L’humidité, certains polluants et les interactions avec des éléments métalliques peuvent contribuer à la dégradation ; le phénomène appelé pourriture rouge constitue un exemple particulier de fragilisation de certains cuirs. Il est donc imprudent de déduire une technique de préparation ou une qualité de fabrication de la seule souplesse actuelle d’un objet. L’étude historique doit intégrer les interventions successives et le contexte de stockage. Le matériau ancien peut conserver des traces d’usure, de coloration ou de réparation qui renseignent sa biographie. Les préserver présente parfois davantage d’intérêt scientifique que restituer un aspect supposé d’origine. La conservation d’une collection n’est pas un simple prolongement de l’entretien des articles neufs.",
+            "en": "Leather is an organic material whose properties depend on the original skin, its processing and environmental history. Canadian Conservation Institute guidance distinguishes tanned, untanned and otherwise prepared skins, which do not behave identically as they age. Moisture, some pollutants and interactions with metal components can contribute to deterioration; red rot is one example of particular leather vulnerability. Present flexibility alone cannot establish processing method or manufacturing quality. Historical analysis should consider successive interventions and storage conditions. Historic material can retain evidence of wear, colouring and repair that illuminates its biography. Preserving such evidence may have greater scientific value than restoring a presumed original appearance. Collection conservation is not simply an extension of new-product maintenance."
+          },
+          "refs": [
+            16
+          ]
         }
       ]
     },
@@ -1078,6 +1273,14 @@
         {
           "title": "Colta Feller Ives, Metropolitan Museum of Art — Japonisme",
           "url": "https://www.metmuseum.org/ja/essays/japonisme"
+        },
+        {
+          "title": "Bibliothèque nationale de France, Gallica — Estampes du XVe au XXe siècle",
+          "url": "https://gallica.bnf.fr/selections/fr/html/estampes-du-xve-au-xxe-siecle"
+        },
+        {
+          "title": "Sherry Guild, Institut canadien de conservation — Caring for paper objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/paper-objects.html"
         }
       ],
       "sections": [
@@ -1203,6 +1406,32 @@
           "refs": [
             3
           ]
+        },
+        {
+          "title": {
+            "fr": "X. L'estampe française : de la diffusion des modèles à l'auteur moderne",
+            "en": "X. French printmaking: from circulating models to the modern artist"
+          },
+          "body": {
+            "fr": "La sélection historique de Gallica consacrée aux estampes du XVe au XXe siècle permet d’observer le changement de statut de l’image imprimée. Au XVIIIe siècle, la reproduction de compositions picturales et graphiques contribue à la circulation de modèles, à la formation de collections et à l’apprentissage artistique. Le XIXe siècle voit coexister une expansion quantitative de l’image et des recherches sur l’estampe originale. Les nouvelles possibilités de diffusion modifient les relations entre artistes, éditeurs, graveurs et publics. Dans les années 1860, le regain d’intérêt pour l’eau-forte originale s’inscrit dans cette transformation. Il ne s’agit pas d’une disparition de l’estampe de reproduction, mais d’une redéfinition des valeurs attribuées à l’œuvre et à son auteur. La collection numérique facilite la comparaison, à condition de conserver les notices, les identifiants et les dates. Une reproduction numérique ne restitue pas à elle seule les caractéristiques matérielles de l’impression, ni son histoire de collection. La distinction entre image, exemplaire et matrice demeure centrale.",
+            "en": "Gallica's survey of prints from the fifteenth to twentieth centuries reveals changing status of printed imagery. In the eighteenth century, reproduction of paintings and drawings supported circulation of designs, collecting and artistic education. The nineteenth century combined quantitative expansion of images with renewed interest in original prints. New dissemination opportunities transformed relationships among artists, publishers, engravers and audiences. Renewed attention to original etching in the 1860s belongs to this transformation. Reproductive printmaking did not disappear; instead, the values associated with artworks and authorship changed. Digital collections facilitate comparison if records, identifiers and dates are retained. A digital reproduction alone cannot convey the physical features of an impression or its collection history. Distinguishing image, impression and matrix remains essential."
+          },
+          "refs": [
+            13
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Le papier comme source : vieillissement et limites de l'image numérique",
+            "en": "XI. Paper as evidence: ageing and limits of digital images"
+          },
+          "body": {
+            "fr": "Les estampes sont des objets composites dans lesquels le support et les substances déposées peuvent vieillir différemment. Sherry Guild, dans les recommandations de l’Institut canadien de conservation, distingue notamment l’hydrolyse acide et l’oxydation parmi les mécanismes d’altération du papier. Une feuille fragilisée peut perdre sa résistance avant que l’image ne devienne illisible. Le vieillissement des supports dépend de leur composition et de leurs conditions de conservation ; il ne constitue donc pas un indicateur simple d’ancienneté. Une image numérisée peut faciliter l’étude iconographique, mais ne permet pas de reconnaître toutes les interventions anciennes, les différences de support ou les indices d’état d’une impression. La recherche doit relier le fichier numérique à une notice d’exemplaire et, lorsque cela est possible, à un constat d’état. Les comparaisons entre collections doivent également tenir compte des traitements numériques et des variations de prise de vue.",
+            "en": "Prints are composite objects whose support and deposited media may age differently. Sherry Guild's Canadian Conservation Institute guidance identifies acid hydrolysis and oxidation among paper deterioration mechanisms. A weakened sheet may lose strength before its image becomes illegible. Ageing depends on composition and conservation conditions, so it is not a simple age indicator. Digitisation facilitates iconographic study but cannot reveal all earlier interventions, support differences or evidence about the condition of an impression. Research should link digital files to individual object records and, when available, condition reports. Comparisons among collections must also account for digital processing and photographic variation."
+          },
+          "refs": [
+            14
+          ]
         }
       ]
     },
@@ -1258,11 +1487,27 @@
         },
         {
           "title": "UNESCO — Woodcrafting knowledge of the Zafimaniry",
-          "url": "https://ich.unesco.org/en/RL/keris-indonesia-00080"
+          "url": "https://ich.unesco.org/fr/RL/le-savoir-faire-du-travail-du-bois-des-zafimaniry-00080"
         },
         {
           "title": "UNESCO — Action Plan for the Safeguarding of the Woodcrafting Knowledge of the Zafimaniry",
           "url": "https://ich.unesco.org/en/projects/action-plan-for-the-safeguarding-of-the-woodcrafting-knowledge-of-the-zafimaniry-00015"
+        },
+        {
+          "title": "Musée Rodin — Camille Claudel",
+          "url": "https://www.musee-rodin.fr/ressources/rodin-et-artistes/camille-claudel"
+        },
+        {
+          "title": "Musée Rodin — Catalogue raisonné des marbres et pierres taillés d’Auguste Rodin",
+          "url": "https://www.musee-rodin.fr/recherche/centre-de-recherche/projets-de-recherche/projets-internes/catalogue-raisonne-marbres-et-pierres-tailles-dauguste-rodin"
+        },
+        {
+          "title": "Institut canadien de conservation — Care of Objects Made of Plaster of Paris, note 12/2",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-plaster-paris.html"
+        },
+        {
+          "title": "Institut canadien de conservation — Caring for outdoor objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html"
         }
       ],
       "sections": [
@@ -1374,6 +1619,34 @@
           "refs": [
             13,
             14
+          ]
+        },
+        {
+          "title": {
+            "fr": "IX. Camille Claudel et les praticiens : reconnaître le travail d'atelier",
+            "en": "IX. Camille Claudel and practitioners: recognising workshop labour"
+          },
+          "body": {
+            "fr": "Le dossier biographique du musée Rodin situe l’entrée de Camille Claudel dans l’atelier vers 1884, tout en rappelant que le détail de ses tâches demeure partiellement incertain. Elle poursuit parallèlement sa production personnelle et expose au Salon des artistes français. Cette coexistence entre travail collectif, apprentissage et création autonome impose de distinguer les œuvres attribuées à Claudel des interventions possibles sur celles de Rodin. Le catalogue raisonné des marbres lancé par le musée vise précisément à améliorer les connaissances sur les praticiens et les différentes versions d’un même sujet. L’institution identifie environ 220 sujets traduits dans quelque 450 marbres, dont une partie n’est plus localisée. Ces chiffres décrivent le périmètre du projet documentaire et non un inventaire définitif de toutes les œuvres produites. L’histoire de la sculpture doit étudier les modèles, les commandes, les collaborateurs et la circulation des pièces, plutôt que réduire l’atelier à la volonté d’un auteur célèbre. Le cas Claudel montre aussi l’intérêt de distinguer l’autonomie artistique des fonctions exercées au sein d’une entreprise collective.",
+            "en": "The Musée Rodin biography places Camille Claudel's entry into Rodin's workshop around 1884 while acknowledging uncertainty about her precise duties. She simultaneously pursued independent work and exhibited at the Salon des artistes français. The coexistence of collective labour, training and autonomous creation requires distinguishing works attributed to Claudel from possible contributions to Rodin's works. The museum's catalogue raisonné of marbles aims to clarify practitioner roles and different versions of individual subjects. It identifies approximately 220 subjects translated into some 450 marbles, some no longer located. These figures describe the research project's scope rather than a definitive inventory of everything produced. Sculpture history should examine models, commissions, collaborators and circulation rather than reduce the workshop to the will of a famous author. Claudel's case also shows why artistic independence must be distinguished from functions within a collective enterprise."
+          },
+          "refs": [
+            15,
+            16
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Le plâtre et la pierre : l'état matériel comme archive",
+            "en": "X. Plaster and stone: material condition as an archive"
+          },
+          "body": {
+            "fr": "Le plâtre peut constituer une œuvre autonome, un modèle d’atelier ou un moulage. Ces statuts ne sont pas déterminés par le matériau seul. L’Institut canadien de conservation rappelle que les grandes sculptures en plâtre peuvent contenir des éléments structurels d’autres matières. Leur conservation doit donc tenir compte de l’ensemble de la pièce et non seulement de sa surface. Les collections de Rodin illustrent l’intérêt historique des modèles et des versions successives : un objet considéré autrefois comme secondaire peut devenir un témoin essentiel du processus créateur. De même, une sculpture exposée à l’extérieur peut présenter des transformations liées à l’environnement, à distinguer des effets de surface recherchés par son auteur. Les traces de réparation ou de changement de support doivent être documentées avant toute interprétation stylistique. Cette approche relie l’histoire de la sculpture aux sciences de la conservation et à l’étude des ateliers.",
+            "en": "Plaster may constitute an independent artwork, a workshop model or a cast. Material alone does not determine its status. Canadian Conservation Institute guidance notes that large plaster sculptures may contain structural elements made of other materials. Conservation must therefore consider the entire object rather than its surface alone. Rodin collections illustrate the historical value of models and successive versions: an object once regarded as secondary may become crucial evidence of creative work. Likewise, outdoor sculpture can undergo environmental changes that must be distinguished from intentional surface effects. Repairs or changes of support should be documented before stylistic interpretation. This approach connects sculpture history with conservation science and workshop research."
+          },
+          "refs": [
+            17,
+            18
           ]
         }
       ]
