@@ -839,6 +839,54 @@
         {
           "title": "Institut canadien de conservation — Caring for leather, skin and fur",
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        },
+        {
+          "title": "Australian Whipcrackers & Plaiters Association — présentation institutionnelle",
+          "url": "https://australianwhipcracking.org/"
+        },
+        {
+          "title": "PANDORA — Australian Whipcrackers & Plaiters Association, archive de juillet 2021",
+          "url": "https://www.archive.org.au/newtitles/new_aug21.html"
+        },
+        {
+          "title": "The Whip Blog — Australian Plaiters & Whipmakers Association, 21 juillet 2009",
+          "url": "https://whips.wordpress.com/2009/07/21/australian-plaiters-whipmakers-association/"
+        },
+        {
+          "title": "Folk Federation of NSW — New Ron Edwards Biography, 27 mars 2023",
+          "url": "https://folkfednsw.org.au/new-ron-edwards-biography-to-launch-at-national-folk-festival/"
+        },
+        {
+          "title": "Smithsonian — Whip used by Rodeo Star Jack Cavanaugh, 1984.0088.09",
+          "url": "https://www.americanhistory.si.edu/es/collections/object/nmah_679540"
+        },
+        {
+          "title": "Giovanni Celeste — entretien Circo.it du 14 mars 2012, version italienne",
+          "url": "https://giovanniceleste.it/it/biografia/segreti-e-passioni-di-un-costruttore-di-fruste/"
+        },
+        {
+          "title": "IndyGear — Rest In Peace, David Morgan, 13 juillet 2015",
+          "url": "https://indygear.net/2015/07/13/1693/"
+        },
+        {
+          "title": "Florida Memory — George Mills, FA2400",
+          "url": "https://floridamemory.com/items/show/108340"
+        },
+        {
+          "title": "Florida Memory — Ernest Shelby Braddock, FS01321",
+          "url": "https://floridamemory.com/items/show/118551"
+        },
+        {
+          "title": "Florida Memory — Claude Sheppard, P86-65",
+          "url": "https://www.floridamemory.com/items/show/240652"
+        },
+        {
+          "title": "Whip Basics — index du forum",
+          "url": "https://www.whip-basics.com/"
+        },
+        {
+          "title": "Reddit — r/whips",
+          "url": "https://www.reddit.com/r/whips/"
         }
       ],
       "sections": [
@@ -1103,6 +1151,68 @@
           },
           "refs": [
             28
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Australie : associations et transmission du métier",
+            "en": "XX. Australia: associations and craft transmission"
+          },
+          "body": {
+            "fr": "L'AWPA situe sa fondation en mars 1992, sur les rives de l'Ovens River dans l'État de Victoria. Le registre PANDORA documente l'archivage de son site en 2021. Une autre organisation, l'APWA, est attestée par des publications antérieures ; les deux sigles ne désignent pas la même association. L'œuvre de Ron Edwards, dont une biographie paraît en 2023, s'inscrit dans une entreprise plus large de collecte du patrimoine populaire australien. Ces réseaux montrent comment la mémoire des métiers se transmet aussi par les associations, les publications et les archives.",
+            "en": "AWPA dates its founding to March 1992 on the Ovens River in Victoria. The PANDORA register documents its website's archiving in 2021. A separate organisation, APWA, is attested by earlier publications; the acronyms do not refer to the same association. Ron Edwards, the subject of a 2023 biography, contributed to the wider collection of Australian folk heritage. These networks illustrate how craft memory circulates through associations, publications and archives."
+          },
+          "refs": [
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. De la culture rurale aux accessoires de cinéma",
+            "en": "XXI. From rural culture to film props"
+          },
+          "body": {
+            "fr": "Le Smithsonian conserve un objet australien associé au cavalier de rodéo Jack Cavanaugh ainsi qu'un accessoire de la série Indiana Jones attribué à David Morgan. Ces deux notices montrent des voies distinctes de circulation culturelle. L'entretien de Giovanni Celeste accordé à Circo.it en 2012 témoigne de l'influence du cirque et du cinéma sur sa vocation. L'objet patrimonial, l'accessoire de spectacle et la reproduction contemporaine doivent être documentés séparément ; une attribution de musée ne vaut pas authentification de toutes les pièces ressemblantes.",
+            "en": "The Smithsonian holds an Australian object associated with rodeo performer Jack Cavanaugh and an Indiana Jones film-series prop attributed to David Morgan. These records show distinct routes of cultural circulation. Giovanni Celeste's 2012 Circo.it interview describes the influence of circus and film on his vocation. Heritage objects, performance props and contemporary reproductions need separate documentation; a museum attribution does not authenticate every similar object."
+          },
+          "refs": [
+            33,
+            18,
+            34,
+            35
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Floride : portraits et mémoire des ateliers",
+            "en": "XXII. Florida: portraits and workshop memory"
+          },
+          "body": {
+            "fr": "Les archives de Floride documentent George Mills, Ernest Shelby Braddock et Claude Sheppard dans des enquêtes sur le folklore professionnel. Les notices comportent des dates, des lieux et des crédits, parfois sans photographie numérisée. Elles permettent de reconstruire des biographies et des réseaux de transmission sans réduire l'histoire du métier à des objets anonymes. Le fonds Mills inclut des documents de 1993 et des témoignages ultérieurs.",
+            "en": "Florida's archives document George Mills, Ernest Shelby Braddock and Claude Sheppard through occupational folklore surveys. Records include dates, places and credits, sometimes without a digitised photograph. They help reconstruct biographies and transmission networks rather than reducing craft history to anonymous objects. The Mills collection includes documents from 1993 and later testimony."
+          },
+          "refs": [
+            36,
+            37,
+            38
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. Le métier à l'époque des communautés numériques",
+            "en": "XXIII. The craft in the era of online communities"
+          },
+          "body": {
+            "fr": "Les forums ont permis à des artisans isolés géographiquement d'échanger des récits de parcours, des photographies et des références. Whip Basics conserve des archives de discussions et de rencontres ; d'autres réseaux apparaissent sur Reddit et les plateformes sociales. L'accessibilité d'une ancienne fiche ne prouve pas l'activité actuelle d'un atelier. Une documentation pérenne distingue la date du témoignage, celle de la vérification et le statut du lien ; elle ne confond pas notoriété communautaire et qualification professionnelle.",
+            "en": "Forums enabled geographically isolated craftspeople to exchange career stories, photographs and references. Whip Basics preserves discussion and meeting archives; other networks appear on Reddit and social platforms. An accessible old profile does not establish a workshop's present activity. Durable documentation distinguishes testimony date, verification date and link status; it does not equate community reputation with professional qualification."
+          },
+          "refs": [
+            39,
+            40,
+            34
           ]
         }
       ]
