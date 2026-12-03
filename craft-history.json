@@ -1091,6 +1091,54 @@
         {
           "title": "ARTCENA — Encyclopédie des Arts du cirque, BnF et CNAC",
           "url": "https://www.artcena.fr/fil-vie-pro/la-bnf-et-le-cnac-lancent-lencyclopedie-des-arts-du-cirque-en-ligne"
+        },
+        {
+          "title": "Smithsonian — Warshaw Collection of Business Americana: Whips",
+          "url": "https://americanhistory.si.edu/collections/archival-collection/sova-nmah-ac-0060-s01-01-whips"
+        },
+        {
+          "title": "Corderie Royale — Histoire de la manufacture",
+          "url": "https://www.corderie-royale.com/la-corderie-royale/histoire-de-la-corderie-royale/"
+        },
+        {
+          "title": "Ministère de la Culture — Corderie royale, IA17000294",
+          "url": "https://pop.culture.gouv.fr/notice/merimee/IA17000294"
+        },
+        {
+          "title": "Historic Dockyard Chatham — The Ropery",
+          "url": "https://thedockyard.co.uk/attractions/the-ropery/"
+        },
+        {
+          "title": "Historic Dockyard Chatham — Cutting the Rope, opening of the Ropery Gallery",
+          "url": "https://thedockyard.co.uk/news/cutting-the-rope/"
+        },
+        {
+          "title": "Kyoto Museums Association — Adachi Kumihimo Gallery",
+          "url": "https://kyoto-museums.city.kyoto.lg.jp/en/museum/554/"
+        },
+        {
+          "title": "Heritage Crafts — Passementerie",
+          "url": "https://heritagecrafts.org.uk/craft/passementerie/"
+        },
+        {
+          "title": "Metropolitan Museum — Passementerie, 08.103.531",
+          "url": "https://www.metmuseum.org/art/collection/search/214028"
+        },
+        {
+          "title": "Metropolitan Museum — Passementerie, 08.103.680",
+          "url": "https://www.metmuseum.org/art/collection/search/214177"
+        },
+        {
+          "title": "Textile Exchange — Materials Market Report 2026",
+          "url": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"
+        },
+        {
+          "title": "Textile Exchange — Materials Benchmark Insights and Trends 2026",
+          "url": "https://textileexchange.org/knowledge-center/reports/materials-benchmark-insights-and-trends-2026/"
+        },
+        {
+          "title": "European Environment Agency — Microplastics from textiles",
+          "url": "https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe"
         }
       ],
       "sections": [
@@ -1673,6 +1721,66 @@
             89,
             90,
             91
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLI. Les archives commerciales des manufactures américaines",
+            "en": "XLI. Business archives of American factories"
+          },
+          "body": {
+            "fr": "Le fonds Warshaw du Smithsonian conserve une série consacrée aux manufactures du fouet, notamment dans le Massachusetts. Il complète les fonds municipaux par des traces de l'identité des entreprises et de leur activité commerciale. Une publicité, un catalogue et une comptabilité ne constituent pas le même type de preuve : la première documente un discours de vente, tandis que les autres peuvent renseigner l'offre ou l'activité enregistrée. Les documents originaux de ce fonds ne sont pas dépouillés ici.",
+            "en": "The Smithsonian's Warshaw collection preserves a series on whip manufacturing businesses, particularly in Massachusetts. It complements municipal archives with evidence of business identity and trade. Advertisements, catalogues and accounts are different types of evidence: the first documents promotional claims, whereas the others may record offerings or business activity. The original records have not been examined here."
+          },
+          "refs": [
+            92
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLII. Rochefort et Chatham : l'architecture des corderies",
+            "en": "XLII. Rochefort and Chatham: ropeworks architecture"
+          },
+          "body": {
+            "fr": "Les deux ensembles patrimoniaux illustrent la relation entre espace de travail, transport maritime et organisation industrielle des métiers des fibres. À Rochefort, la manufacture royale est devenue un centre culturel et muséal. À Chatham, le site conserve également une activité de corderie et présente la collection Des et Liz Pawson. Les bâtiments témoignent de l'échelle de production et de la division du travail, sans constituer des preuves d'une filiation directe avec le whipmaking.",
+            "en": "These two heritage sites illustrate relationships among workspace, maritime transport and industrial organisation of fibre crafts. Rochefort's royal manufactory has become a cultural and museum centre. Chatham also preserves a working ropery and displays the Des and Liz Pawson collection. Buildings document production scale and the division of labour without establishing a direct lineage to whipmaking."
+          },
+          "refs": [
+            93,
+            94,
+            95,
+            96
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLIII. Kyoto et la passementerie européenne : les arts du tressage",
+            "en": "XLIII. Kyoto and European passementerie: decorative braiding arts"
+          },
+          "body": {
+            "fr": "La galerie Adachi présente le kumihimo dans l'histoire textile de Kyoto, notamment ses usages vestimentaires et décoratifs. Les collections françaises du Met documentent d'autres arts textiles combinant soie, fils métalliques ou parchemin. La passementerie britannique figure parmi les métiers menacés dans l'inventaire Heritage Crafts. Ces traditions constituent des domaines comparatifs pour l'étude des objets souples et décoratifs, non des variantes interchangeables d'un même métier.",
+            "en": "The Adachi Gallery presents kumihimo within Kyoto's textile history, including clothing and decorative uses. The Met's French collections document other textile arts combining silk, metal thread or parchment. British passementerie is listed as endangered by Heritage Crafts. These traditions offer comparative contexts for flexible and decorative objects, not interchangeable variants of a single craft."
+          },
+          "refs": [
+            97,
+            98,
+            99,
+            100
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLIV. Les fibres au XXIe siècle : économie et circularité",
+            "en": "XLIV. Fibres in the twenty-first century: economics and circularity"
+          },
+          "body": {
+            "fr": "Le Materials Market Report 2026 estime la production mondiale de fibres à 139 millions de tonnes pour 2025, dont 59 % de polyester. Le rapport indique que le recyclage de textile à textile demeure proche de 1 % du marché total. Ces chiffres couvrent l'ensemble des usages textiles, pas le whipmaking en particulier. Les travaux de l'Agence européenne pour l'environnement soulignent aussi les enjeux liés aux émissions de microfibres. La traçabilité, la réparabilité et les conditions de fin de vie doivent être examinées séparément des propriétés d'usage.",
+            "en": "The 2026 Materials Market Report estimates global fibre output at 139 million tonnes in 2025, with polyester accounting for 59%. Textile-to-textile recycling remains around 1% of the overall market. These figures cover all textile uses, not whipmaking specifically. European Environment Agency research also highlights microfibre emissions. Traceability, repairability and end-of-life conditions should be examined separately from use properties."
+          },
+          "refs": [
+            101,
+            102,
+            103
           ]
         }
       ]

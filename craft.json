@@ -3005,6 +3005,36 @@
           "url": "https://www.metmuseum.org/art/collection/search/22586",
           "rights": "Catalogue record only; no image available",
           "image": ""
+        },
+        {
+          "title": "Cup & Saucer — Leather Braided",
+          "creator": "Doug Kite",
+          "date": "c. 1990",
+          "institution": "Museums Victoria",
+          "inventory": "HT 48248",
+          "url": "https://collections.museumsvictoria.com.au/items/2183236",
+          "rights": "© Museums Victoria, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — image unmodified",
+          "image": "https://collections.museumsvictoria.com.au/items/2183236/media/901767/small"
+        },
+        {
+          "title": "Passementerie — silk and parchment",
+          "creator": "French, maker unknown",
+          "date": "18th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "08.103.531",
+          "url": "https://www.metmuseum.org/art/collection/search/214028",
+          "rights": "Public Domain — catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Passementerie — silk and metal thread",
+          "creator": "French, maker unknown",
+          "date": "18th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "08.103.680",
+          "url": "https://www.metmuseum.org/art/collection/search/214177",
+          "rights": "Public Domain — catalogue record only",
+          "image": ""
         }
       ],
       "artisans": [
@@ -3385,6 +3415,42 @@
           "url": "https://fowler.ucla.edu/exhibitions/art-of-being-tuareg-sahara-nomads-in-a-modern-world/",
           "status": "historical",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Elizabeth Ashdown",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Passementerie et arts textiles — métier connexe",
+            "en": "Passementerie and textile arts — related craft"
+          },
+          "evidence": {
+            "fr": "Praticienne et contributrice à la révision 2025 de l'inventaire Heritage Crafts. Non identifiée comme whipmaker.",
+            "en": "Practitioner and contributor to the 2025 Heritage Crafts review. Not identified as a whipmaker."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/passementerie/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Anna Crutchley",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Passementerie et ornements textiles — métier connexe",
+            "en": "Passementerie and textile trimmings — related craft"
+          },
+          "evidence": {
+            "fr": "Praticienne, autrice et contributrice à l'inventaire Heritage Crafts 2025. Non identifiée comme whipmaker.",
+            "en": "Practitioner, author and contributor to the 2025 Heritage Crafts inventory. Not identified as a whipmaker."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/passementerie/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
         }
       ],
       "portfolio": [
@@ -3747,6 +3813,56 @@
             {
               "title": "Metropolitan Museum — Saddle and Bridle, Mongol or Korean, 36.25.577a–c",
               "url": "https://www.metmuseum.org/art/collection/search/31907"
+            }
+          ]
+        },
+        {
+          "id": "craft-diversification",
+          "title": {
+            "fr": "Diversification des métiers du tressage",
+            "en": "Diversification of braiding crafts"
+          },
+          "body": {
+            "fr": "Les collections Doug Kite, la galerie Adachi et les inventaires de passementerie montrent la diversité des débouchés des arts du tressage : ornement, accessoires vestimentaires, collections et objets d'art. Les marchés et qualifications de ces activités restent distincts. La diversification d'un atelier peut être étudiée par ses commandes, son portefeuille de créations et les institutions qui documentent son travail.",
+            "en": "The Doug Kite collection, Adachi Gallery and passementerie inventories illustrate varied markets for braiding arts: decoration, fashion accessories, collections and art objects. Markets and qualifications differ. Workshop diversification can be studied through commissions, creative portfolios and documenting institutions."
+          },
+          "sources": [
+            {
+              "title": "Museums Victoria — Cup & Saucer, Doug Kite, HT 48248",
+              "url": "https://collections.museumsvictoria.com.au/items/2183236"
+            },
+            {
+              "title": "Kyoto Museums Association — Adachi Kumihimo Gallery",
+              "url": "https://kyoto-museums.city.kyoto.lg.jp/en/museum/554/"
+            },
+            {
+              "title": "Heritage Crafts — Passementerie",
+              "url": "https://heritagecrafts.org.uk/craft/passementerie/"
+            }
+          ]
+        },
+        {
+          "id": "material-traceability",
+          "title": {
+            "fr": "Traçabilité des fibres et lecture des statistiques",
+            "en": "Fibre traceability and interpreting statistics"
+          },
+          "body": {
+            "fr": "Les déclarations d'origine, la composition des matériaux et la part de matière recyclée répondent à des questions différentes. Les rapports de marché combinent des estimations pour plusieurs secteurs ; ils n'établissent pas les caractéristiques d'un produit individuel. Dans une documentation d'atelier, les dates, les fournisseurs déclarés, les lots et les documents associés permettent de conserver une histoire des approvisionnements. Un contenu recyclé ne constitue pas à lui seul un bilan environnemental complet.",
+            "en": "Origin declarations, material composition and recycled content answer different questions. Market reports combine estimates across sectors and do not establish characteristics of individual products. Workshop documentation can preserve dates, declared suppliers, batch references and associated documents. Recycled content alone does not establish a complete environmental assessment."
+          },
+          "sources": [
+            {
+              "title": "Textile Exchange — Materials Market Report 2026",
+              "url": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"
+            },
+            {
+              "title": "Textile Exchange — Materials Benchmark Insights and Trends 2026",
+              "url": "https://textileexchange.org/knowledge-center/reports/materials-benchmark-insights-and-trends-2026/"
+            },
+            {
+              "title": "European Environment Agency — Microplastics from textiles",
+              "url": "https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe"
             }
           ]
         }
@@ -4518,6 +4634,162 @@
             "en": "Basket record held by Museums Victoria; example of decorative braiding arts."
           },
           "url": "https://collections.museumsvictoria.com.au/items/2183238"
+        },
+        {
+          "id": "warshaw",
+          "kind": {
+            "fr": "Archives · États-Unis",
+            "en": "Archive · United States"
+          },
+          "title": "Smithsonian — Warshaw Collection: Whips",
+          "description": {
+            "fr": "Inventaire des archives commerciales historiques de manufactures américaines.",
+            "en": "Finding aid for historic American manufacturing business records."
+          },
+          "url": "https://americanhistory.si.edu/collections/archival-collection/sova-nmah-ac-0060-s01-01-whips"
+        },
+        {
+          "id": "rochefort",
+          "kind": {
+            "fr": "Musée · France",
+            "en": "Museum · France"
+          },
+          "title": "Corderie Royale de Rochefort",
+          "description": {
+            "fr": "Histoire de la manufacture et de sa reconversion patrimoniale.",
+            "en": "History of the manufactory and its heritage conversion."
+          },
+          "url": "https://www.corderie-royale.com/la-corderie-royale/histoire-de-la-corderie-royale/"
+        },
+        {
+          "id": "rochefort-inventory",
+          "kind": {
+            "fr": "Inventaire · France",
+            "en": "Inventory · France"
+          },
+          "title": "Corderie royale — IA17000294",
+          "description": {
+            "fr": "Notice architecturale du ministère de la Culture.",
+            "en": "Architectural record of the Ministry of Culture."
+          },
+          "url": "https://pop.culture.gouv.fr/notice/merimee/IA17000294"
+        },
+        {
+          "id": "chatham-ropery",
+          "kind": {
+            "fr": "Musée · Royaume-Uni",
+            "en": "Museum · United Kingdom"
+          },
+          "title": "Chatham — The Ropery",
+          "description": {
+            "fr": "Patrimoine industriel de la corderie et collections historiques.",
+            "en": "Industrial rope heritage and historical collections."
+          },
+          "url": "https://thedockyard.co.uk/attractions/the-ropery/"
+        },
+        {
+          "id": "pawson-collection",
+          "kind": {
+            "fr": "Collection · Royaume-Uni",
+            "en": "Collection · United Kingdom"
+          },
+          "title": "Des et Liz Pawson Rope Collection",
+          "description": {
+            "fr": "Présentation de la collection muséale de cordages et objets associés.",
+            "en": "Overview of the museum collection of ropes and associated objects."
+          },
+          "url": "https://thedockyard.co.uk/news/cutting-the-rope/"
+        },
+        {
+          "id": "adachi-gallery",
+          "kind": {
+            "fr": "Musée · Japon",
+            "en": "Museum · Japan"
+          },
+          "title": "Adachi Kumihimo Gallery",
+          "description": {
+            "fr": "Documentation de l'histoire du tressage décoratif de Kyoto.",
+            "en": "Documentation of Kyoto decorative braiding history."
+          },
+          "url": "https://kyoto-museums.city.kyoto.lg.jp/en/museum/554/"
+        },
+        {
+          "id": "rope-inventory",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Rope making",
+          "description": {
+            "fr": "Inventaire britannique des métiers menacés, contexte de transmission.",
+            "en": "British endangered craft inventory and transmission context."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/rope-making/"
+        },
+        {
+          "id": "passementerie-inventory",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Passementerie",
+          "description": {
+            "fr": "Histoire des ornements textiles et bibliographie spécialisée.",
+            "en": "History of textile trimmings and specialist bibliography."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/passementerie/"
+        },
+        {
+          "id": "fiber-market",
+          "kind": {
+            "fr": "Étude · 2026",
+            "en": "Study · 2026"
+          },
+          "title": "Textile Exchange — Materials Market Report 2026",
+          "description": {
+            "fr": "Statistiques mondiales des fibres pour 2025 ; données intersectorielles, non spécifiques au whipmaking.",
+            "en": "Global fibre statistics for 2025; cross-sector data, not specific to whipmaking."
+          },
+          "url": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"
+        },
+        {
+          "id": "fiber-benchmark",
+          "kind": {
+            "fr": "Étude · 2026",
+            "en": "Study · 2026"
+          },
+          "title": "Textile Exchange — Materials Benchmark 2026",
+          "description": {
+            "fr": "Enquête auprès d'entreprises déclarantes ; résultats non assimilables à un recensement mondial.",
+            "en": "Survey of reporting companies; not a global census."
+          },
+          "url": "https://textileexchange.org/knowledge-center/reports/materials-benchmark-insights-and-trends-2026/"
+        },
+        {
+          "id": "microfibres",
+          "kind": {
+            "fr": "Recherche · Europe",
+            "en": "Research · Europe"
+          },
+          "title": "Agence européenne pour l'environnement — Microplastics from textiles",
+          "description": {
+            "fr": "Étude des émissions de microfibres et de la circularité textile.",
+            "en": "Study of microfibre emissions and textile circularity."
+          },
+          "url": "https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe"
+        },
+        {
+          "id": "kite-teacup",
+          "kind": {
+            "fr": "Collection · Australie",
+            "en": "Collection · Australia"
+          },
+          "title": "Doug Kite — Cup & Saucer",
+          "description": {
+            "fr": "Objet décoratif de cuir tressé, sans usage alimentaire attesté.",
+            "en": "Decorative braided leather object; food use not established."
+          },
+          "url": "https://collections.museumsvictoria.com.au/items/2183236"
         }
       ]
     },
