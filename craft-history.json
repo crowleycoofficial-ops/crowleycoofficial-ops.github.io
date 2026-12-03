@@ -1842,6 +1842,30 @@
         {
           "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
+        },
+        {
+          "title": "The Met — Figure Pendant, Colombia, 1974.271.3",
+          "url": "https://www.metmuseum.org/art/collection/search/309939"
+        },
+        {
+          "title": "The Met — Ornament, Colombia, 89.25.10",
+          "url": "https://www.metmuseum.org/art/collection/search/307494"
+        },
+        {
+          "title": "The Met — Gold Necklace Ornament, Colombia, 1979.206.692",
+          "url": "https://www.metmuseum.org/art/collection/search/312879"
+        },
+        {
+          "title": "Alexander Ives Bortolot (2003) — Gold in Asante Courtly Arts, The Met",
+          "url": "https://www.metmuseum.org/ko/essays/gold-in-asante-courtly-arts"
+        },
+        {
+          "title": "V&A — Objects of beauty: Art Nouveau glass and jewellery",
+          "url": "https://www.vam.ac.uk/articles/objects-of-beauty-art-nouveau-glass-and-jewellery"
+        },
+        {
+          "title": "V&A — Jewellery designs",
+          "url": "https://www.vam.ac.uk/articles/jewellery-designs"
         }
       ],
       "sections": [
@@ -1979,6 +2003,62 @@
           },
           "refs": [
             14
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Colombie préhispanique : diversité des parures d'or",
+            "en": "XI. Pre-Hispanic Colombia: diversity of gold ornaments"
+          },
+          "body": {
+            "fr": "Les collections du Metropolitan Museum conservent notamment un pendentif figuratif en or coulé des Ve–Xe siècles (1974.271.3), un petit ornement des XIIIe–XVIe siècles (89.25.10) et un élément de collier dont la datation proposée est très large (1979.206.692). La diversité de ces notices invite à distinguer le lieu, la période, la fonction et les limites de l'attribution. La seule présence d'or ne suffit pas à identifier une culture ou un usage cérémoniel.",
+            "en": "The Metropolitan Museum holds a cast gold figure pendant from the fifth to tenth centuries (1974.271.3), a small ornament from the thirteenth to sixteenth centuries (89.25.10), and a necklace ornament with a broad proposed date range (1979.206.692). These records invite distinctions between location, period, function and attribution uncertainty. Gold alone does not identify a culture or ceremonial use."
+          },
+          "refs": [
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. Ghana : l'or dans les arts de cour asante",
+            "en": "XII. Ghana: gold in Asante court arts"
+          },
+          "body": {
+            "fr": "L'étude d'Alexander Ives Bortolot publiée en 2003 relie les insignes asante à la représentation du pouvoir et au contrôle des échanges. Les poids akan en laiton et les récipients kuduo documentent le commerce et la conservation des biens précieux, sans être eux-mêmes nécessairement en or. Les formes décoratives reflètent des échanges régionaux et des transformations historiques. Il convient de distinguer la composition matérielle de la signification sociale de l'objet.",
+            "en": "Alexander Ives Bortolot's 2003 essay connects Asante regalia to political representation and the regulation of trade. Akan brass weights and kuduo containers document exchange and storage of valuables without necessarily being made of gold. Decorative forms reflect regional exchanges and historical changes. Material composition must be distinguished from an object's social meaning."
+          },
+          "refs": [
+            18
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. Art nouveau et Art déco : matériaux, formes et industrie",
+            "en": "XIII. Art Nouveau and Art Deco: materials, forms and industry"
+          },
+          "body": {
+            "fr": "Autour de 1900, René Lalique et Philippe Wolfers développent des parures inspirées du vivant où la valeur artistique ne dépend pas exclusivement des pierres précieuses. Le verre, la corne et les émaux prennent une place importante. Dans les décennies suivantes, les compositions géométriques Art déco témoignent d'un autre rapport à l'industrie, aux échanges internationaux et aux modes. Les collections du V&A permettent de comparer ces orientations sans les réduire à une succession uniforme de styles.",
+            "en": "Around 1900, René Lalique and Philippe Wolfers developed ornaments inspired by nature in which artistic value was not confined to precious stones. Glass, horn and enamel assumed important roles. In subsequent decades, geometric Art Deco designs reflected a different relationship to industry, international exchange and fashion. V&A collections support comparison without reducing these movements to a uniform sequence of styles."
+          },
+          "refs": [
+            19,
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. Du dessin de commande au bijou d'auteur",
+            "en": "XIV. From commission drawings to studio jewellery"
+          },
+          "body": {
+            "fr": "Le V&A conserve plus de 3 000 dessins de bijoux couvrant plusieurs siècles. Le fonds Arnold Lulls associe des esquisses à des documents relatifs aux commandes de la cour anglaise. Ces documents éclairent les relations entre dessinateurs, fabricants et commanditaires. Depuis les années 1960, des créateurs indépendants ont également exploré des matériaux et des dimensions éloignés de la parure conventionnelle. Le dessin, le modèle et la pièce réalisée constituent des états documentaires distincts.",
+            "en": "The V&A holds more than 3,000 jewellery drawings spanning several centuries. The Arnold Lulls album combines sketches with records of English court commissions. Such documents illuminate relationships among designers, manufacturers and patrons. Since the 1960s, independent makers have also explored materials and scales beyond conventional adornment. Drawings, models and finished objects are distinct documentary states."
+          },
+          "refs": [
+            20,
+            1
           ]
         }
       ]
