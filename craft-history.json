@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "updated": "2026-12-03",
   "status": {
-    "fr": "Dossiers introductifs sourcés, non exhaustifs ; synthèse éditoriale originale à relire.",
-    "en": "Sourced introductory dossiers, not exhaustive; original editorial synthesis awaiting review."
+    "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
+    "en": "Dossiers under development. These syntheses are not peer-reviewed articles; references identify sources used, and hypotheses are distinguished from attestations."
   },
   "trades": {
     "metalwork": {
@@ -95,32 +95,96 @@
         {
           "title": "Florida Memory — George Junior Mills",
           "url": "https://www.floridamemory.com/items/show/119324"
+        },
+        {
+          "title": "Lewis & Short, A Latin Dictionary — flagellum (University of Chicago, Logeion)",
+          "url": "https://logeion.org/flagellum"
+        },
+        {
+          "title": "Tacite, Annales, I, 23 — texte et traduction",
+          "url": "https://adfonteslibrary.org/work-tacitus-annals"
+        },
+        {
+          "title": "Ovide, Fastes, II, 425–452",
+          "url": "https://www.greekmythology.com/sources/ovid/fasti/2-lucina-the-fishes-dione-and-cupid"
+        },
+        {
+          "title": "Plutarque, Vie de Romulus, XXI, 3–4 — Mt. Lykaion Excavation & Survey Project",
+          "url": "https://www.lykaionexcavation.org/literary-references/romulus-lupercalia/"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Figure of Osiris, 2021.41.5",
+          "url": "https://www.metmuseum.org/art/collection/search/329771"
+        },
+        {
+          "title": "The Flagellant Movement and Flagellant Confraternities in Central Italy, 1260–1400, Studies in Church History 15 (1978)",
+          "url": "https://www.cambridge.org/core/journals/studies-in-church-history/article/abs/flagellant-movement-and-flagellant-confraternities-in-central-italy-12601400/9110B374C7CA86D6902AAEAEB37FE10D"
+        },
+        {
+          "title": "Treccani, Dizionario Biografico degli Italiani — Raniero Fasani",
+          "url": "https://www.treccani.it/enciclopedia/raniero-fasani_(Dizionario-Biografico)/"
+        },
+        {
+          "title": "The flagellants of 1260 and the crusades, Journal of Medieval History (1989)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/0304418189900213"
+        },
+        {
+          "title": "The persecution of Jews during the time of the plague (1349–50) in southern Netherlands (1999), PMID 10379201",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10379201/"
+        },
+        {
+          "title": "Samuel K. Cohn Jr., Plague violence and abandonment from the Black Death to the early modern period (2017)",
+          "url": "https://doi.org/10.3917/adh.134.0039"
+        },
+        {
+          "title": "Containing the Spectacle of Punishment: The Russian Autocracy and the Abolition of the Knout, 1817–1845, Slavic Review 56 (1997)",
+          "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/containing-the-spectacle-of-punishment-the-russian-autocracy-and-the-abolition-of-the-knout-18171845/01C58C6A379E0ED97385CFF4FB80ACE1"
+        },
+        {
+          "title": "Russian Museum of Ethnography — Нагайка, РЭМ 11238-1",
+          "url": "https://collection.ethnomuseum.ru/entity/OBJECT/456874"
+        },
+        {
+          "title": "National Museum of Kazakhstan — Kyz kuu, national inventory of intangible heritage",
+          "url": "https://nmrk.kz/en/structure/scientific-activity/national-list/674/"
+        },
+        {
+          "title": "New Kinds of Discipline: The Royal Navy in the Second Half of the Nineteenth Century, Naval Leadership and Management, 1650–1950",
+          "url": "https://www.cambridge.org/core/books/abs/naval-leadership-and-management-16501950/new-kinds-of-discipline-the-royal-navy-in-the-second-half-of-the-nineteenth-century/BBB394A5FB3845084D63DD8B01FA72FB"
+        },
+        {
+          "title": "Smithsonian National Museum of American History — Whip used in the production of the Indiana Jones film series, nmah_1191397",
+          "url": "https://www.si.edu/object/whip-used-production-indiana-jones-film-series%3Anmah_1191397"
+        },
+        {
+          "title": "A. Goriely and T. McMillen, Shape of a Cracking Whip, Physical Review Letters 88 (2002), 244301 — bibliographic record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12059302/"
         }
       ],
       "sections": [
         {
           "title": {
-            "fr": "Un métier à la frontière des usages",
-            "en": "A craft at the intersection of uses"
+            "fr": "I. Définir un corpus : objet, pratique, métier",
+            "en": "I. Defining the corpus: object, practice, craft"
           },
           "body": {
-            "fr": "L'histoire du fouet ne se confond pas avec celle du whipmaker. Les objets réunis sous ce nom ont servi à des activités pastorales, à des rites, à des pratiques disciplinaires et à des spectacles. Les fabricants pouvaient appartenir à des traditions rurales, aux métiers du cuir ou à des ateliers spécialisés. La fragilité des matières organiques limite la documentation ancienne : les images, les textes et les objets préservés ne constituent pas une chronologie universelle de l'invention.",
-            "en": "The history of the whip is not identical to that of the whipmaker. Objects under this broad name belonged to pastoral life, ritual, discipline and performance. Makers emerged from rural traditions, leather trades or specialist workshops. Organic materials survive unevenly, so surviving texts, images and artefacts cannot establish a universal invention chronology."
+            "fr": "Le fouet est à la fois un objet de culture matérielle et une catégorie de vocabulaire. Son histoire ne se confond ni avec celle de la flagellation ni avec celle du fabricant. L'historien doit séparer la fonction attribuée à une pièce, le contexte de sa découverte, la signification qu'une société lui prête et l'identité de son auteur. Un objet conservé dans une collection navale ne documente pas nécessairement les traditions pastorales de la même époque. Un attribut royal représenté sur une statuette ne prouve pas l'usage quotidien d'un instrument identique. Les collections de Floride, les collections navales et les représentations égyptiennes constituent ainsi trois corpus de nature différente. La conférence européenne de François Mathieu inspire ici le parcours thématique ; cette adaptation n'en est ni une transcription ni une validation intégrale.",
+            "en": "The whip is both an object of material culture and a linguistic category. Its history is not identical to the history of flogging or of the maker. Historians must distinguish attributed function, discovery context, social meaning and authorship. An object in a naval collection does not necessarily document contemporary pastoral traditions. A royal attribute depicted on a statuette does not establish everyday use of an identical implement. Florida collections, naval holdings and Egyptian representations therefore constitute three different corpora. François Mathieu's lecture on European whip history inspires this thematic itinerary; this adaptation is neither a transcript nor an endorsement of every original claim."
           },
           "refs": [
             1,
             2,
-            3
+            8
           ]
         },
         {
           "title": {
-            "fr": "Travail pastoral et transmission",
-            "en": "Pastoral work and transmission"
+            "fr": "II. Les origines : l'archéologie du manque",
+            "en": "II. Origins: the archaeology of absence"
           },
           "body": {
-            "fr": "En Floride, les collections ethnographiques témoignent d'une tradition de fouets associée à l'élevage bovin. Curly Dekle (1912–2004), dont le Museum of Florida History conserve une réalisation, a appris le métier auprès de son père. Le portrait de George Junior Mills conservé par Florida Memory documente une autre trajectoire de transmission. L'intérêt de ces archives réside autant dans l'identité des artisans et leur milieu de travail que dans l'objet. Une tradition locale ne doit pas être présentée comme la source de toutes les autres.",
-            "en": "Florida ethnographic collections document a whip tradition associated with cattle raising. Curly Dekle (1912–2004), represented in the Museum of Florida History, learned the craft from his father. Florida Memory's record of George Junior Mills offers another example of transmission. These archives matter for the maker's identity and social setting as much as for the object itself. No local tradition should be treated as the origin of all others."
+            "fr": "Les matières organiques se conservent de façon inégale. Dans une étude des origines, il faut distinguer les connaissances générales sur l'élevage néolithique et le travail des fibres de la preuve archéologique d'un fouet précisément identifié. La conférence avance l'hypothèse de pratiques agricoles et pastorales anciennes : leur plausibilité ne fournit pas une datation. Une découverte isolée ne suffirait d'ailleurs pas à établir l'origine mondiale d'une famille d'objets. Les conditions de dépôt, la stratigraphie, la méthode de datation, la comparaison iconographique et les incertitudes de l'attribution doivent apparaître dans toute future notice. Les exemples pastoraux conservés en Floride sont des attestations ethnographiques modernes, non des preuves directes concernant le Néolithique.",
+            "en": "Organic materials survive unevenly. A study of origins must separate general knowledge of Neolithic animal husbandry and fibre working from archaeological proof of an identified whip. The lecture proposes ancient agricultural and pastoral uses, but plausibility does not establish a date. Nor would a single discovery establish the worldwide origin of a family of objects. Deposition, stratigraphy, dating methods, iconographic comparison and attribution uncertainty belong in any future record. Florida's surviving pastoral examples are modern ethnographic evidence, not direct proof of Neolithic practices."
           },
           "refs": [
             1,
@@ -129,29 +193,155 @@
         },
         {
           "title": {
-            "fr": "Discipline institutionnelle et patrimoine sensible",
-            "en": "Institutional discipline and difficult heritage"
+            "fr": "III. Physique et limites de l'interprétation acoustique",
+            "en": "III. Physics and the limits of acoustic interpretation"
           },
           "body": {
-            "fr": "Les collections navales documentent aussi l'usage historique du fouet dans les systèmes de punition corporelle. Le musée de l'USS Constitution conserve un objet associé à la discipline de la marine américaine de la première moitié du XIXe siècle. Une lecture muséographique doit distinguer l'histoire matérielle, les règles institutionnelles et l'expérience des personnes soumises à ces pratiques. La conservation de ces objets sert à documenter une institution et ses rapports de pouvoir, non à reproduire ses pratiques.",
-            "en": "Naval collections also document corporal punishment. The USS Constitution Museum holds an object associated with discipline in the US Navy in the first half of the nineteenth century. Museum interpretation must distinguish material history, institutional rules and the experiences of those subjected to them. Preservation documents institutions and power relations rather than reproducing their practices."
+            "fr": "Le claquement caractéristique relève de l'acoustique et de la dynamique des corps flexibles. La recherche de Goriely et McMillen, publiée en 2002 dans Physical Review Letters, établit l'interprétation du bruit comme onde de choc associée au déplacement supersonique d'une partie terminale du fouet. Il ne faut pas confondre la propagation d'une perturbation mécanique dans un matériau avec celle d'une onde acoustique dans l'air. L'explication par l'effondrement d'un vide partiel, avancée dans la conférence, n'est pas retenue ici. Le phénomène sonore n'autorise pas davantage à classer tous les objets historiquement nommés fouets dans une seule catégorie physique. La physique constitue un outil d'interprétation des objets, pas une preuve de leur ancienneté.",
+            "en": "The characteristic crack belongs to acoustics and the dynamics of flexible bodies. Goriely and McMillen's 2002 Physical Review Letters study identifies the sound as a shock wave associated with supersonic movement of an end region of the whip. Propagation of a mechanical disturbance within material must not be confused with acoustic propagation in air. The lecture's partial-vacuum-collapse explanation is not retained here. The sound phenomenon does not justify placing every historically named whip into a single physical category. Physics helps interpret objects; it does not establish their antiquity."
           },
           "refs": [
-            2
+            19
           ]
         },
         {
           "title": {
-            "fr": "Spectacle, collection et identité du fabricant",
-            "en": "Performance, collecting and maker identity"
+            "fr": "IV. Égypte : attribut de souveraineté et représentation divine",
+            "en": "IV. Egypt: sovereignty and divine representation"
           },
           "body": {
-            "fr": "Le déplacement du fouet vers des contextes de spectacle, de collection et de patrimoine donne une visibilité nouvelle au fabricant. L'objet peut être étudié comme témoin d'une culture matérielle, avec sa provenance, sa datation, ses matériaux identifiés et son attribution. La documentation moderne doit distinguer les photographies d'atelier, les pièces historiques et les reproductions. L'étude comparative des traditions australiennes, européennes, asiatiques et américaines reste un chantier documentaire à développer ici.",
-            "en": "As whips enter performance, collecting and heritage contexts, the maker gains new visibility. An object can be studied as material culture through its provenance, date, identified materials and attribution. Modern documentation should distinguish workshop photographs, historic objects and reproductions. A comparative study of Australian, European, Asian and American traditions remains a research task for this dossier."
+            "fr": "La figure d'Osiris conservée au Metropolitan Museum sous le numéro 2021.41.5, datée de 664 à 30 avant notre ère, offre un exemple précisément catalogué de l'association de la crosse et du fléau à la royauté. L'objet représenté appartient à un système iconographique de souveraineté et de culte. La question de son rapport à des instruments agraires doit être étudiée séparément, sans assimiler d'emblée le signe religieux à une pièce utilitaire. L'iconographie permet de documenter une signification publique ; elle ne permet pas de déduire une filiation matérielle entre deux traditions simplement parce qu'elles emploient des attributs visuellement proches. La relation proposée dans la conférence entre ces attributs et Mars reste une hypothèse non démontrée dans le corpus consulté.",
+            "en": "The Metropolitan Museum's figure of Osiris, accession 2021.41.5 and dated 664–30 BCE, provides a catalogued example of the association between crook, flail and kingship. The depicted object belongs to a religious and royal iconographic system. Its relationship to agricultural implements requires separate investigation; a religious sign cannot simply be equated with a utilitarian object. Iconography documents public meaning, but resemblance alone cannot establish material descent between traditions. The lecture's suggested link between these attributes and Mars remains unproven in the sources consulted."
+          },
+          "refs": [
+            8
+          ]
+        },
+        {
+          "title": {
+            "fr": "V. Rome : philologie, discipline et statuts sociaux",
+            "en": "V. Rome: philology, discipline and social status"
+          },
+          "body": {
+            "fr": "Le vocabulaire latin exige une lecture par occurrence. Flagellum est étymologiquement un diminutif de flagrum, mais son usage n'est pas limité à un type produisant un claquement : le dictionnaire Lewis & Short atteste également ses emplois équestres, pastoraux et punitifs. Une taxonomie moderne ne doit donc pas être rétroprojetée comme classification officielle des légions. Tacite, dans les Annales I, 23, rapporte l'hostilité des soldats envers le centurion Lucilius lors de la mutinerie de 14 de notre ère. Le récit met en cause la vitis, le bâton de vigne associé à l'autorité du centurion. Il s'agit d'une source littéraire sur la violence disciplinaire et la contestation de l'autorité, non d'une preuve que tous les centurions portaient un fouet. Dans l'histoire romaine, les différences de statut juridique et la distinction entre armée, esclavage, spectacle et justice doivent guider l'analyse.",
+            "en": "Latin vocabulary requires contextual reading. Flagellum is etymologically a diminutive of flagrum, but its usage is not limited to a cracking implement: Lewis & Short also attests equestrian, pastoral and punitive senses. A modern taxonomy must not be projected backwards as an official legionary classification. In Annals I.23, Tacitus recounts soldiers' hostility towards centurion Lucilius during the mutiny of AD 14. The account concerns the vitis, the vine staff associated with centurial authority. It is literary evidence of disciplinary violence and contested authority, not proof that every centurion carried a whip. Roman legal status and the differences among military life, slavery, spectacle and justice must guide interpretation."
+          },
+          "refs": [
+            4,
+            5
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Les Lupercales : récit étiologique et rite",
+            "en": "VI. The Lupercalia: aetiological narrative and ritual"
+          },
+          "body": {
+            "fr": "Les Lupercales constituent un cas où l'histoire des objets croise celle des croyances. Dans les Fastes II, 425–452, Ovide associe le rite à la fécondité et construit un récit explicatif autour de Romulus et de Junon. Plutarque, dans la Vie de Romulus XXI, souligne pour sa part le thème de la purification et envisage plusieurs rapprochements concernant le nom de la fête. Ces auteurs ne constituent pas deux témoins indépendants de la fondation de Rome : leurs textes sont des élaborations littéraires postérieures, portées par des intentions différentes. Leur comparaison est plus instructive qu'une fusion en un récit unique. La fonction religieuse attribuée à l'objet par les participants doit être distinguée de l'interprétation historique de cette fonction.",
+            "en": "The Lupercalia brings the history of objects into contact with the history of belief. In Fasti II.425–452, Ovid associates the ritual with fertility and develops an explanatory narrative around Romulus and Juno. Plutarch, in Life of Romulus XXI, emphasises purification and considers several associations of the festival's name. These authors are not two independent eyewitnesses to Rome's foundation: their writings are later literary constructions with different purposes. Comparing them is more informative than merging them into a single story. Religious meaning attributed to the object must be distinguished from historical interpretation of that meaning."
+          },
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Pérouse, 1260 : de la pénitence à la mobilisation collective",
+            "en": "VII. Perugia, 1260: from penance to collective mobilisation"
+          },
+          "body": {
+            "fr": "Le mouvement de 1260 marque une étape dans la visibilité publique de la pénitence laïque en Italie centrale. Raniero Fasani est traditionnellement associé à son apparition à Pérouse. La notice biographique de Treccani insiste toutefois sur l'incertitude des témoignages relatifs à sa vie antérieure et sur l'influence de l'hagiographie. L'étude publiée dans Studies in Church History en 1978 permet de distinguer l'essor ponctuel des processions et l'histoire durable des confréries. Les travaux sur les rapports entre le mouvement et les croisades ouvrent également une piste pour situer sa religiosité dans les mobilisations de son siècle. La crise des communes italiennes ne doit pas être transformée en explication monocausale : les sources distinguent plusieurs dimensions de dévotion, de conflit et de pacification. L'enjeu historique est le passage d'une pratique de pénitence à un phénomène public doté d'une mémoire collective.",
+            "en": "The movement of 1260 marks a stage in the public visibility of lay penitence in central Italy. Raniero Fasani is traditionally associated with its emergence in Perugia. Treccani's biographical record nevertheless stresses uncertain evidence about his earlier life and the influence of hagiography. A 1978 study in Studies in Church History distinguishes the temporary rise of processions from the enduring history of confraternities. Research on the relationship with crusading further situates the movement within its century's religious mobilisation. The crisis of Italian communes should not become a single-cause explanation: sources distinguish devotion, conflict and peacemaking. The historical issue is the transition from penitential practice to a public phenomenon with collective memory."
+          },
+          "refs": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. 1348–1349 : peste, persécutions et conflits d'autorité",
+            "en": "VIII. 1348–1349: plague, persecution and contested authority"
+          },
+          "body": {
+            "fr": "La peste noire favorise un nouvel essor des flagellants, dans un environnement marqué par la recherche d'explications religieuses et par la fragilisation des institutions. La condamnation du mouvement par Clément VI en 1349 s'inscrit dans un conflit concernant notamment la maîtrise ecclésiastique de la pénitence. L'histoire des persécutions antijuives exige une attention particulière aux responsabilités locales. Une étude de 1999 sur les anciens Pays-Bas méridionaux nuance le rôle causal attribué aux flagellants ; Samuel K. Cohn Jr. souligne de son côté les responsabilités documentées des autorités et des élites dans plusieurs régions. Il faut donc distinguer diffusion des accusations mensongères, décisions politiques et violences collectives. Les communautés juives ne doivent pas apparaître uniquement comme victimes anonymes d'une histoire des flagellants : leurs propres documents et mémoires constituent un corpus à part entière. La documentation ne valide en aucun cas les accusations médiévales d'empoisonnement des puits.",
+            "en": "The Black Death encouraged a renewed flagellant movement amid religious explanations of disaster and institutional instability. Clement VI's condemnation in 1349 belongs to a conflict over ecclesiastical control of penitence, among other issues. Anti-Jewish persecution requires particular attention to local responsibilities. A 1999 study of the southern Low Countries qualifies the causal role assigned to flagellants; Samuel K. Cohn Jr. emphasises documented responsibilities of authorities and elites across several regions. The spread of false accusations, political decisions and collective violence must therefore be distinguished. Jewish communities should not appear solely as anonymous victims in a history of flagellants: their own records and memories form a distinct corpus. The documentation does not substantiate medieval accusations of well poisoning."
+          },
+          "refs": [
+            9,
+            12,
+            13
+          ]
+        },
+        {
+          "title": {
+            "fr": "IX. Les Bianchi de 1399 et la durée des confréries",
+            "en": "IX. The Bianchi of 1399 and the longevity of confraternities"
+          },
+          "body": {
+            "fr": "La période postérieure à 1349 ne se résume pas à la disparition des mouvements pénitentiels. Les chroniques de Luca Dominici et de Giovanni Sercambi, signalées par l'étude de 1978, constituent des points d'entrée pour les mobilisations des Bianchi en 1399. Les confréries laïques, leurs relations avec les autorités religieuses, leurs œuvres collectives et leurs productions artistiques méritent une histoire distincte des bandes itinérantes. La continuité d'un nom ou d'un symbole n'implique pas l'identité des statuts, pratiques ou intentions. C'est également la raison pour laquelle le rapprochement avec les confréries modernes du sud de la France ou les processions corses doit être documenté localement avant de conclure à une transmission directe. Il reste ici à consulter les statuts confraternels et les éditions intégrales des chroniques.",
+            "en": "The period after 1349 was not simply the disappearance of penitential movements. Chronicles by Luca Dominici and Giovanni Sercambi, identified in the 1978 study, provide entry points for the Bianchi mobilisation of 1399. Lay confraternities, their relations with religious authorities, collective works and artistic production deserve a history distinct from itinerant groups. Continuity of name or symbol does not imply identical statutes, practices or intentions. Comparisons with later confraternities in southern France or Corsican processions therefore require local evidence before claiming direct transmission. Confraternity statutes and complete chronicle editions remain to be examined."
+          },
+          "refs": [
+            9
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Europe orientale, Caucase et Asie centrale : distinguer les corpus",
+            "en": "X. Eastern Europe, Caucasus and Central Asia: distinguishing corpora"
+          },
+          "body": {
+            "fr": "Le terme nagaïka ne recouvre pas automatiquement celui de knout. Le Musée ethnographique russe conserve sous la référence РЭМ 11238-1 une nagaïka du Caucase septentrional, datée de la première moitié du XXe siècle et associée au patrimoine équestre masculin. La notice décrit également une évolution vers des objets d'art populaire au cours de la seconde moitié du siècle. Par contraste, l'étude de Slavic Review consacrée à l'abolition du knout entre 1817 et 1845 étudie un objet à travers l'administration pénale et les réformes de l'autocratie russe. Enfin, le Musée national du Kazakhstan inscrit le Kyz kuu dans son inventaire des pratiques équestres. Ces documents autorisent une comparaison ethnographique ; ils ne démontrent pas une chaîne de descendance unique depuis les cultures anciennes des steppes. Il faut traiter séparément les traditions cosaques, caucasiennes et centrasiatiques, en recherchant pour chacune des collections datées et des témoignages contextualisés.",
+            "en": "Nagaika and knout are not interchangeable terms. The Russian Museum of Ethnography holds a North Caucasian nagaika, accession РЭМ 11238-1, dated to the first half of the twentieth century and associated with male equestrian heritage. Its record also describes a shift towards folk-art objects during the century's second half. By contrast, the Slavic Review study on abolition of the knout between 1817 and 1845 examines penal administration and Russian autocratic reform. Kazakhstan's National Museum lists Kyz kuu in its inventory of equestrian practices. These records support ethnographic comparison, not a single line of descent from ancient steppe cultures. Cossack, Caucasian and Central Asian traditions require separate dated collections and contextual testimony."
+          },
+          "refs": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Les marines et la réforme disciplinaire au XIXe siècle",
+            "en": "XI. Navies and nineteenth-century disciplinary reform"
+          },
+          "body": {
+            "fr": "Le musée de l'USS Constitution conserve une pièce datée d'environ 1800–1850, inventaire 2109.1. La notice rappelle la suppression de la flagellation par le Congrès américain en 1850. Le cas britannique suit un calendrier différent : une étude sur la discipline dans la Royal Navy situe une suspension effective en temps de paix en 1871, puis une restriction plus générale en 1879. Il est donc préférable de construire des chronologies par pays et par institution plutôt que d'annoncer une disparition simultanée sous l'effet des Lumières. Les débats sur la discipline, les relations d'autorité à bord et la transformation de la gestion des équipages éclairent les objets conservés. Une date d'abolition légale ne renseigne pas, à elle seule, toutes les pratiques informelles ni l'application effective d'une réforme.",
+            "en": "The USS Constitution Museum holds an object dated approximately 1800–1850, accession 2109.1. Its record notes the United States Congress's abolition of naval flogging in 1850. Britain followed a different timetable: a study of Royal Navy discipline identifies effective suspension in peacetime in 1871, followed by more general restriction in 1879. Chronologies by country and institution are preferable to an account of simultaneous Enlightenment-driven disappearance. Debates over discipline, shipboard authority and crew management contextualise surviving objects. A statutory abolition date alone does not establish all informal practices or implementation of reform."
+          },
+          "refs": [
+            2,
+            17
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. Les ateliers ruraux : transmission, identité et documentation",
+            "en": "XII. Rural workshops: transmission, identity and documentation"
+          },
+          "body": {
+            "fr": "En Floride, les collections ethnographiques témoignent d'une tradition de fouets associée à l'élevage bovin. Curly Dekle (1912–2004), dont le Museum of Florida History conserve une réalisation, a appris le métier auprès de son père. Le portrait de George Junior Mills conservé par Florida Memory documente une autre trajectoire de transmission. L'intérêt de ces archives réside autant dans l'identité des artisans et leur milieu de travail que dans l'objet. Une tradition locale ne doit pas être présentée comme la source de toutes les autres. L'étude d'un métier devrait associer à ces portraits des témoignages de parcours, des dates d'activité et des documents d'atelier attribués. La survivance d'un objet dans une collection ne renseigne pas à elle seule la continuité d'une profession.",
+            "en": "Florida ethnographic collections document a whip tradition associated with cattle raising. Curly Dekle (1912–2004), represented in the Museum of Florida History, learned the craft from his father. Florida Memory's record of George Junior Mills offers another example of transmission. These archives matter for the maker's identity and social setting as much as for the object itself. No local tradition should be treated as the origin of all others. A history of the trade should connect these portraits with career testimony, dates of activity and attributed workshop records. Survival of an object in a collection does not by itself establish the continuity of a profession."
           },
           "refs": [
             1,
             3
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. Cinéma, attribution et patrimonialisation",
+            "en": "XIII. Cinema, attribution and heritage"
+          },
+          "body": {
+            "fr": "Le cinéma participe à la diffusion d'un imaginaire moderne du fouet, mais il fournit aussi des sources matérielles sur les artisans. Le Smithsonian conserve un exemplaire associé à la trilogie originale Indiana Jones, référence nmah_1191397, attribué à David Morgan et daté d'environ 1981. L'identification du fabricant est ici essentielle : elle distingue l'objet réalisé pour une production cinématographique du personnage qui le popularise. La notice indique également les restrictions de reproduction photographique. La diffusion d'une œuvre de fiction n'est pas la preuve de l'ancienneté d'une forme matérielle. Pour Lux Ferox, l'intérêt de ces collections est d'établir des biographies d'artisans, des filiations documentaires et des parcours d'objets plutôt que de reprendre des images de cinéma décontextualisées.",
+            "en": "Cinema disseminates a modern imaginary of the whip but also provides material evidence about makers. The Smithsonian holds an example associated with the original Indiana Jones trilogy, record nmah_1191397, attributed to David Morgan and dated around 1981. Identifying the maker distinguishes an object made for film production from the character who popularised it. The record also specifies restrictions on image reuse. The circulation of fiction is not evidence of the antiquity of a material form. For Lux Ferox, such collections support maker biographies, documentary connections and object biographies rather than decontextualised film images."
+          },
+          "refs": [
+            18
           ]
         }
       ]
