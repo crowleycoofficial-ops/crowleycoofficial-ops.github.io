@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "policy": {
+    "commercial_llm_api": false,
+    "read_only_originals": true,
+    "source_citations_required": true
+  },
+  "models": [
+    {
+      "id": "lux-ferox-agi",
+      "source_repository": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox",
+      "inspected_revision": "c4db85ceb2485e2582b7a6cddd70ea6854ce591b",
+      "status": "repository_reference_only",
+      "capabilities_verified": [],
+      "reason": "Research code repository; no verified documentary embedding or inference endpoint."
+    }
+  ],
+  "adapter_contract": {
+    "embedding": {
+      "input": "text",
+      "output": "finite numeric vector, model id and revision"
+    },
+    "interpretation": {
+      "input": "query and identified evidence",
+      "output": "analysis with document SHA-256 and physical PDF page citations"
+    },
+    "runtime": "not configured"
+  }
+}

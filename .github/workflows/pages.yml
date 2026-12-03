@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  pull_request:
+    branches: [main]
 permissions:
   contents: read
   actions: read
@@ -12,7 +14,25 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  validate-library:
+    if: github.event_name == 'pull_request'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install PDF tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra
+      - name: Test archive and existing site
+        run: |
+          python3 -m unittest -v technical_library_test.py
+          python3 build.py
+          node --test assistant.test.js
   deploy:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment:
@@ -26,6 +46,16 @@ jobs:
           persist-credentials: false
       - uses: actions/configure-pages@v6
         id: pages
+      - name: Install PDF tools and test archive
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra
+          python3 -m unittest -v technical_library_test.py
+      - name: Cache derived page data
+        uses: actions/cache@v4
+        with:
+          path: .library-cache
+          key: lf-library-v1-${{ runner.os }}-${{ hashFiles('library-input/**', 'technical_library.py') }}
+          restore-keys: lf-library-v1-${{ runner.os }}-
       - name: Build and validate site
         run: python3 build.py --base '${{ steps.pages.outputs.base_url }}'
       - name: Test documentary retrieval

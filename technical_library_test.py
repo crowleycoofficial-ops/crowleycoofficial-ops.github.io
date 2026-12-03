@@ -1,0 +1,75 @@
+"""Synthetic, non-sensitive PDF fixture tests."""
+import json, tempfile, unittest, shutil
+from pathlib import Path
+import technical_library as lib
+
+def pdf_fixture(path):
+    text = b'BT /F1 14 Tf 50 700 Td (Test documentation of ceramic materials and thermal expansion.) Tj ET'
+    objects = [
+      b'<< /Type /Catalog /Pages 2 0 R >>',
+      b'<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+      b'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>',
+      b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>',
+      b'<< /Length '+str(len(text)).encode()+b' >>\nstream\n'+text+b'\nendstream'
+    ]
+    content = b'%PDF-1.4\n'
+    offsets = []
+    for i, obj in enumerate(objects,1):
+        offsets.append(len(content))
+        content += str(i).encode()+b' 0 obj\n'+obj+b'\nendobj\n'
+    xref = len(content)
+    content += b'xref\n0 6\n0000000000 65535 f \n'
+    content += b''.join(f'{o:010d} 00000 n \n'.encode() for o in offsets)
+    content += b'trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n'+str(xref).encode()+b'\n%%EOF\n'
+    path.write_bytes(content)
+
+class ArchiveTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root=Path(self.temp.name)
+        self.source=self.root/'library-input'
+        self.source.mkdir()
+        self.out=self.root/'site'
+        self.out.mkdir()
+        shutil.copyfile(Path(lib.__file__).parent/'technical-library.js', self.root/'technical-library.js')
+    def index(self):
+        return json.loads((self.out/lib.ASSET/'index.json').read_text())
+    def test_empty(self):
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+    @unittest.skipUnless(shutil.which('pdfinfo') and shutil.which('pdftotext'),'Poppler required')
+    def test_duplicate_and_pages(self):
+        a=self.source/'example.pdf';pdf_fixture(a)
+        b=self.source/'alias.pdf';shutil.copyfile(a,b)
+        (a.with_suffix('.pdf.json')).write_text('{"title":"Materials","version":"2","work_id":"materials"}')
+        before=a.read_bytes();digest=lib.sha(a)
+        lib.build(self.root,self.out)
+        index=self.index()
+        self.assertEqual(index['originals'],1)
+        self.assertEqual(index['source_files'],2)
+        rec=index['entries'][0]
+        self.assertEqual(rec['sha256'],digest)
+        self.assertEqual(rec['page_count'],1)
+        self.assertIn('2',[m['version'] for m in rec['records']])
+        dest=self.out/lib.ASSET/digest
+        self.assertEqual((dest/'original.pdf').read_bytes(),before)
+        self.assertEqual(a.read_bytes(),before)
+        self.assertEqual(b.read_bytes(),before)
+        self.assertEqual(rec['pages_sha256'],lib.sha(dest/'pages.json'))
+        pages=json.loads((dest/'pages.json').read_text())['pages']
+        self.assertEqual(pages[0]['page'],1)
+        self.assertIn('ceramic materials',pages[0]['text'])
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index(),index)
+    def test_bad_input(self):
+        (self.source/'bad.pdf').write_text('not a PDF')
+        with self.assertRaises(ValueError):
+            lib.build(self.root,self.out)
+    def test_unreadable_original_retained(self):
+        p=self.source/'broken.pdf';p.write_bytes(b'%PDF-1.4\nbroken')
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['entries'][0]['status'],'extraction_failed')
+        self.assertEqual((self.out/lib.ASSET/lib.sha(p)/'original.pdf').read_bytes(),p.read_bytes())
+
+if __name__=='__main__': unittest.main()
