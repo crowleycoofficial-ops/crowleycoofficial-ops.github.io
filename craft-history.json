@@ -79,6 +79,46 @@
         {
           "title": "Historic England — Metals in conservation",
           "url": "https://historicengland.org.uk/advice/technical-advice/buildings/maintain-and-conserve-metals/"
+        },
+        {
+          "title": "Bibliothèque Mazarine — Encyclopédie, planches, 1771",
+          "url": "https://bibnum.institutdefrance.fr/ark:/61562/mz2141"
+        },
+        {
+          "title": "CCFr / BnF — Recueil de planches, tome 8",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0019208249"
+        },
+        {
+          "title": "Familistère de Guise — Groupe d’ouvriers, 1976-1-434",
+          "url": "https://www.familistere.com/fr/decouvrir/collections-ressources/les-collections/un-groupe-douvriers-de-la-fonderie-de-lusine-du-familistere-de-guise"
+        },
+        {
+          "title": "Familistère de Guise — Groupe d’ouvriers, 1976-1-436",
+          "url": "https://www.familistere.com/fr/decouvrir/collections-ressources/les-collections/un-groupe-douvriers-de-la-fonderie-de-lusine-du-familistere-de-guise-v1"
+        },
+        {
+          "title": "China Agricultural Museum — Traditional Farm Tools",
+          "url": "https://www.ciae.com.cn/detail/en/10031.html"
+        },
+        {
+          "title": "Science Museum Group — Cast iron implement moulds, 1959-290",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co19570/cast-iron-implement-moulds-about-300-bc"
+        },
+        {
+          "title": "Tokyo Metropolitan Government — Echizen Uchihamono",
+          "url": "https://www.dento-tokyo.metro.tokyo.lg.jp/english/items/44.html"
+        },
+        {
+          "title": "Inventaire régional — Établissements hydrauliques de Grand’Combe-Châteleu",
+          "url": "https://inventaire-patrimoine.bourgognefranchecomte.fr/dossier/IA25001679"
+        },
+        {
+          "title": "Les Ateliers du Feu — Historique",
+          "url": "https://lesateliersdufeu.org/ateliers-du-feu/"
+        },
+        {
+          "title": "POP — Sonia Dourlot, Taillanderie Vuillemin, 2017",
+          "url": "https://pop.culture.gouv.fr/notice/memoire/IVR43_20172501235NUC4A"
         }
       ],
       "sections": [
@@ -246,6 +286,64 @@
           "refs": [
             18,
             16
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. L’Encyclopédie et la représentation des ateliers",
+            "en": "XIII. The Encyclopédie and workshop imagery"
+          },
+          "body": {
+            "fr": "Le recueil de planches de 1771 rassemble douze planches consacrées à la taillanderie et aux étaux. L’ensemble renseigne sur la répartition des tâches, l’espace de travail et les catégories d’outils au XVIIIe siècle. La numérotation des volumes varie selon les éditions et les catalogues : la notice bibliographique et le titre de la série doivent accompagner toute reproduction. Ces images composées constituent un témoignage éditorial sur le métier, non une photographie de son exercice quotidien.",
+            "en": "The 1771 plate collection includes twelve plates on edge-tool making and vices. They document the division of labour, workspace and tool categories in the eighteenth century. Volume numbering differs among editions and catalogues, so the bibliographic record and series title should accompany any reproduction. These composed images provide editorial evidence of the craft rather than photographic records of daily work."
+          },
+          "refs": [
+            19,
+            20
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. Guise : le visage humain de l’industrie",
+            "en": "XIV. Guise: the human face of industry"
+          },
+          "body": {
+            "fr": "La série photographique commandée aux frères de Jongh en 1899 par le Familistère de Guise documente les équipes de l’usine. Les portraits de fondeurs 1976-1-434 et 1976-1-436 donnent à voir la dimension collective du travail, les vêtements et les instruments professionnels. La seconde image montre une ouvrière ; elle rappelle que les archives de l’industrie ne se limitent pas aux machines ni aux chefs d’atelier.",
+            "en": "The 1899 photographic series commissioned from the de Jongh brothers by the Familistère de Guise documents factory teams. Foundry worker portraits 1976-1-434 and 1976-1-436 record collective labour, work clothing and professional equipment. The second includes a woman worker, reminding us that industrial archives concern more than machines and workshop managers."
+          },
+          "refs": [
+            21,
+            22
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Chine et Japon : outillage et économie agricole",
+            "en": "XV. China and Japan: tools and agricultural economies"
+          },
+          "body": {
+            "fr": "Le Musée agricole chinois organise son exposition d’outillage traditionnel selon les activités agricoles, du travail du sol à la transformation des récoltes. Au Science Museum Group, des copies de moules chinois datés d’environ 300 avant notre ère documentent une autre tradition métallurgique, celle de la fonte. Au Japon, la tradition d’Echizen associe les outils agricoles et les usages domestiques à une spécialisation régionale reconnue. Ces exemples invitent à étudier les techniques dans leur économie locale, sans assimiler toutes les productions métalliques à un seul métier.",
+            "en": "The China Agricultural Museum organises its traditional-tool exhibition by agricultural activity, from cultivation to crop processing. At the Science Museum Group, copies of Chinese moulds dated around 300 BCE document a different metallurgical tradition, casting. Japan’s Echizen tradition connects agricultural and domestic tools with a recognised regional specialisation. These examples encourage study of techniques within their local economies, rather than treating all metal production as a single craft."
+          },
+          "refs": [
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Grand’Combe-Châteleu : un atelier et ses transformations",
+            "en": "XVI. Grand’Combe-Châteleu: a changing workshop"
+          },
+          "body": {
+            "fr": "L’inventaire régional retrace les établissements hydrauliques du village, notamment la taillanderie-tournerie Vuillemin fondée en 1862. Le site des Ateliers du Feu indique que Benoît Vuillemin y développe une activité de ferronnerie d’art depuis 1999. Les archives de 2017 et les témoignages professionnels permettent d’étudier la continuité d’un lieu malgré l’évolution de ses productions et de ses marchés.",
+            "en": "The regional inventory traces the village’s water-powered establishments, including the Vuillemin toolmaking and turning workshop founded in 1862. Les Ateliers du Feu reports that Benoît Vuillemin has developed artistic ironwork there since 1999. The 2017 archives and professional accounts help study the continuity of a place despite changes in its products and markets."
+          },
+          "refs": [
+            26,
+            27,
+            28
           ]
         }
       ]
