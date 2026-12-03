@@ -3507,7 +3507,7 @@
           "checked": "2026-12-03"
         },
         {
-          "name": "François Mathieu — Lux Ferox",
+          "name": "François Mathieu — Lux Ferox / Whips from Chaos / Balrog Whip's",
           "country": {
             "fr": "France",
             "en": "France"
@@ -3517,10 +3517,10 @@
             "en": "Whipmaking, leather arts and whip history"
           },
           "evidence": {
-            "fr": "Auteur de Du sang au spectacle (2026) et artisan dont des réalisations sont documentées dans la galerie de ce portail ; notice d'auteur.",
-            "en": "Author of From Blood to Spectacle (2026), with craft work documented in this portal's gallery; author-supplied record."
+            "fr": "Auteur de Du sang au spectacle (2026) et whipmaker. Lux Ferox, Whips from Chaos (@whipsfromchaos) et Balrog Whip's désignent le même artisan, selon sa déclaration. La galerie du portail documente ses réalisations. Le compte Instagram est fourni par l'auteur.",
+            "en": "Author of From Blood to Spectacle (2026) and whipmaker. Lux Ferox, Whips from Chaos (@whipsfromchaos) and Balrog Whip's identify the same artisan, as confirmed by the author. The portal gallery documents his work. Instagram account supplied by the author."
           },
-          "url": "https://crowleycoofficial-ops.github.io/fr/books/blood-to-spectacle/",
+          "url": "https://www.instagram.com/whipsfromchaos/#",
           "status": "contemporary",
           "checked": "2026-12-03"
         },
@@ -3720,6 +3720,276 @@
           },
           "url": "https://www.streetsvillehort.ca/wp-content/uploads/bsk-pdf-manager/2026/01/Streetsville-Blooms-2026-01.pdf#page=5",
           "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Chris Fradley — Alpha Whips",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Whipmaking",
+            "en": "Whipmaking"
+          },
+          "evidence": {
+            "fr": "Identifié à Cologne dans l'index Bullwhip.info ; une présentation biographique personnelle existe également. Activité récente non confirmée indépendamment.",
+            "en": "Identified in Cologne in the Bullwhip.info index; a personal biography also exists. Recent activity not independently confirmed."
+          },
+          "url": "https://www.bullwhip.info/locations",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Doc Whip",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Whipmaking et patrimoine du fouet artistique",
+            "en": "Whipmaking and performance heritage"
+          },
+          "evidence": {
+            "fr": "Témoignage de Sylvia Rosat sur son parcours d'artisan et ses échanges professionnels dans le milieu du fouet artistique ; activité récente non vérifiée.",
+            "en": "Sylvia Rosat's account documents his craft and professional exchanges in the performance community; recent activity unverified."
+          },
+          "url": "https://silverwhips.jimdofree.com/links/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Edward Bagguley — Mondo Whips",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Whipmaking et spectacle",
+            "en": "Whipmaking and performance"
+          },
+          "evidence": {
+            "fr": "Répertorié à Brighton dans l'index Bullwhip.info ; statut professionnel actuel non confirmé.",
+            "en": "Listed in Brighton in the Bullwhip.info index; current occupational status unconfirmed."
+          },
+          "url": "https://www.bullwhip.info/locations",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Alex Jacob — Cobra Whips",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Whipmaking",
+            "en": "Whipmaking"
+          },
+          "evidence": {
+            "fr": "Répertorié à Londres dans l'index Bullwhip.info ; activité récente non confirmée.",
+            "en": "Listed in London in the Bullwhip.info index; recent activity unconfirmed."
+          },
+          "url": "https://www.bullwhip.info/locations",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Rufus Ruffcut — Ruffcut Whips",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Whipmaking et spectacle",
+            "en": "Whipmaking and performance"
+          },
+          "evidence": {
+            "fr": "Mentionné parmi les artisans contributeurs du Western Skills Festival de 2018 ; activité récente non vérifiée.",
+            "en": "Named among contributing makers at the 2018 Western Skills Festival; recent activity unverified."
+          },
+          "url": "https://www.ahandfulofhats.co.uk/news/2018/2/22/western-skills-festival-uk-2018",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Seventh Sin Whips",
+          "country": {
+            "fr": "Pays-Bas",
+            "en": "Netherlands"
+          },
+          "specialty": {
+            "fr": "Atelier de whipmaking",
+            "en": "Whipmaking workshop"
+          },
+          "evidence": {
+            "fr": "Enseigne attestée dans l'index Bullwhip.info. Identité individuelle et activité actuelle non confirmées.",
+            "en": "Workshop name attested in the Bullwhip.info index. Individual identity and current activity unconfirmed."
+          },
+          "url": "https://www.bullwhip.info/locations",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Perun Whips",
+          "country": {
+            "fr": "Pologne",
+            "en": "Poland"
+          },
+          "specialty": {
+            "fr": "Atelier de whipmaking",
+            "en": "Whipmaking workshop"
+          },
+          "evidence": {
+            "fr": "Enseigne polonaise attestée dans l'index Bullwhip.info. Identité individuelle et activité actuelle non confirmées.",
+            "en": "Polish workshop name attested in the Bullwhip.info index. Individual identity and current activity unconfirmed."
+          },
+          "url": "https://www.bullwhip.info/locations",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Ian Savin",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Whipmaking et spectacle",
+            "en": "Whipmaking and performance"
+          },
+          "evidence": {
+            "fr": "Mentionné parmi les artisans contributeurs du Western Skills Festival en 2018. Activité récente non confirmée.",
+            "en": "Named among contributing makers at the Western Skills Festival in 2018. Recent activity unconfirmed."
+          },
+          "url": "https://www.ahandfulofhats.co.uk/news/2018/2/22/western-skills-festival-uk-2018",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "James Hewitt",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Whipmaking",
+            "en": "Whipmaking"
+          },
+          "evidence": {
+            "fr": "Mentionné dans le compte rendu du Western Skills Festival de 2018 parmi les artisans contributeurs. Activité récente non confirmée.",
+            "en": "Named among contributing makers in the 2018 Western Skills Festival report. Recent activity unconfirmed."
+          },
+          "url": "https://www.ahandfulofhats.co.uk/news/2018/2/22/western-skills-festival-uk-2018",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Reina Hayashi · 林麗奈",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Whipmaking et arts du spectacle",
+            "en": "Whipmaking and performing arts"
+          },
+          "evidence": {
+            "fr": "Témoignage de Sylvia Rosat identifiant son activité de whipmaker au Japon. Situation professionnelle actuelle non confirmée.",
+            "en": "Sylvia Rosat's account identifies her as a whipmaker in Japan. Current occupational status unconfirmed."
+          },
+          "url": "https://silverwhips.jimdofree.com/links/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Peter Jack",
+          "country": {
+            "fr": "Nouvelle-Zélande",
+            "en": "New Zealand"
+          },
+          "specialty": {
+            "fr": "Whipmaking et patrimoine artisanal",
+            "en": "Whipmaking and craft heritage"
+          },
+          "evidence": {
+            "fr": "Portrait biographique du Bullwhip Hall of Fame ; activité actuelle non confirmée.",
+            "en": "Biographical profile in the Bullwhip Hall of Fame; current activity unconfirmed."
+          },
+          "url": "https://www.bullwhipshalloffame.com/peter-jackaa2d05f4",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Szőke Péter",
+          "country": {
+            "fr": "Hongrie",
+            "en": "Hungary"
+          },
+          "specialty": {
+            "fr": "Ostorkészítő, art populaire pastoral",
+            "en": "Ostorkészítő, pastoral folk art"
+          },
+          "evidence": {
+            "fr": "La Chambre hongroise de commerce et d'industrie atteste sa pratique depuis 1999, son titre de Népi Iparművész en 2016 et sa contribution à la reconnaissance patrimoniale de 2021. Activité récente non vérifiée.",
+            "en": "Hungarian Chamber of Commerce and Industry records his practice since 1999, 2016 folk artisan title and contribution to 2021 heritage recognition. Recent activity unverified."
+          },
+          "url": "https://mkik.hu/mkr/kiemelt-dijazottak/hortobagyi-pasztorbot",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Szabó Gábor",
+          "country": {
+            "fr": "Hongrie",
+            "en": "Hungary"
+          },
+          "specialty": {
+            "fr": "Patrimoine artisanal du Hortobágy",
+            "en": "Hortobágy craft heritage"
+          },
+          "evidence": {
+            "fr": "Identifié comme maître de Szőke Péter par la Chambre hongroise de commerce et d'industrie ; notice historique.",
+            "en": "Identified as Szőke Péter's teacher by the Hungarian Chamber of Commerce and Industry; historical record."
+          },
+          "url": "https://mkik.hu/mkr/kiemelt-dijazottak/hortobagyi-pasztorbot",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Kardinál László",
+          "country": {
+            "fr": "Hongrie",
+            "en": "Hungary"
+          },
+          "specialty": {
+            "fr": "Artisanat pastoral historique",
+            "en": "Historical pastoral craft"
+          },
+          "evidence": {
+            "fr": "Auteur identifié par une inscription datée de juillet 1926 sur un objet du musée Jósa András, inventaire 55.224.1 ; notice publiée en septembre 2026.",
+            "en": "Maker identified by a July 1926 inscription on an object in the Jósa András Museum, accession 55.224.1; record published in September 2026."
+          },
+          "url": "https://www.museum.hu/hir/9329/Honfoglalas_kori_oroksegunk_a_karikas_ostor",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Tóth István",
+          "country": {
+            "fr": "Hongrie",
+            "en": "Hungary"
+          },
+          "specialty": {
+            "fr": "Artisanat pastoral historique",
+            "en": "Historical pastoral craft"
+          },
+          "evidence": {
+            "fr": "Auteur identifié dans le catalogue national numérique hongrois, objet daté de 1959, musée Herman Ottó, inventaire 59.69.1.",
+            "en": "Maker identified in Hungary's national digital catalogue, object dated 1959, Herman Ottó Museum, accession 59.69.1."
+          },
+          "url": "https://mandadb.hu/tetel/234797/Karikas_ostor",
+          "status": "historical",
           "checked": "2026-12-03"
         }
       ],
