@@ -1132,6 +1132,114 @@
           "url": "https://en.takefu-knifevillage.jp/members",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Ramón Recuero",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Forge traditionnelle et transmission",
+            "en": "Traditional ironwork and teaching"
+          },
+          "evidence": {
+            "fr": "Maestro Artesano en 2002 selon son école ; fondateur d'une école de forge dans la province de Tolède.",
+            "en": "Master artisan in 2002 according to his school; founder of a blacksmithing school in Toledo province."
+          },
+          "url": "https://ramonrecuero.jimdofree.com/profesores/ram%C3%B3n-recuero/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Andreas Billert — Kuźnia Billert",
+          "country": {
+            "fr": "Pologne",
+            "en": "Poland"
+          },
+          "specialty": {
+            "fr": "Ferronnerie artistique et design",
+            "en": "Artistic ironwork and design"
+          },
+          "evidence": {
+            "fr": "Portrait publié par la ville de Poznań le 17 juin 2026 ; formation artistique et apprentissage professionnel à Berlin.",
+            "en": "Profile published by Poznań on 17 June 2026; art studies and professional apprenticeship in Berlin."
+          },
+          "url": "https://video.poznan.pl/wideo/odkryj-poznan/kuznia-billert-zaulek-rzemiosla/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Georg et Peter Amort — Kunstschmiede Amort",
+          "country": {
+            "fr": "Autriche",
+            "en": "Austria"
+          },
+          "specialty": {
+            "fr": "Ferronnerie d'art et serrurerie",
+            "en": "Artistic ironwork and metal fabrication"
+          },
+          "evidence": {
+            "fr": "Société enregistrée à Matrei am Brenner en 1998 ; registre autrichien. La famille comprend cinq frères liés au travail du métal, selon Wipptal.",
+            "en": "Company registered in Matrei am Brenner in 1998; Austrian register. Five brothers are involved in metalworking according to Wipptal."
+          },
+          "url": "https://www.evi.gv.at/f/167984k",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Monica Calista — Forge et Vous",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Ferronnerie et transmission du métier",
+            "en": "Ironwork and craft teaching"
+          },
+          "evidence": {
+            "fr": "Reconnaissance artisanale belge en 2016, membre des Métiers d'art du Hainaut depuis 2017 selon la province.",
+            "en": "Belgian craft recognition in 2016; Hainaut craft network member since 2017 according to the province."
+          },
+          "url": "https://culture.hainaut.be/artisans/monica-calista-forge-et-vous/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Esteban Pupo",
+          "country": {
+            "fr": "Colombie",
+            "en": "Colombia"
+          },
+          "specialty": {
+            "fr": "Ferronnerie architecturale de Mompox",
+            "en": "Architectural ironwork of Mompox"
+          },
+          "evidence": {
+            "fr": "Portrait audiovisuel conservé par Artesanías de Colombia (1999), sur la transmission du métier et son rôle dans le patrimoine colonial. Notice historique.",
+            "en": "Audiovisual portrait held by Artesanías de Colombia (1999), on craft transmission and colonial architectural heritage. Historical record."
+          },
+          "url": "https://repositorio.artesaniasdecolombia.com.co/handle/001/5845?locale-attribute=es",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Abdou Gaye",
+          "country": {
+            "fr": "Sénégal",
+            "en": "Senegal"
+          },
+          "specialty": {
+            "fr": "Outillage agricole et forge communautaire",
+            "en": "Agricultural tools and community smithing"
+          },
+          "evidence": {
+            "fr": "Témoignage recueilli au marché de Kaffrine par l'APS le 20 août 2025 ; activité attestée à cette date.",
+            "en": "Testimony recorded at Kaffrine market by APS on 20 August 2025; activity attested on that date."
+          },
+          "url": "https://aps.sn/les-metiers-de-la-forge-se-cherchent-un-souffle-de-modernite-a-kaffrine/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
         }
       ],
       "workshop": [
@@ -1346,6 +1454,56 @@
             {
               "title": "POP — Sonia Dourlot, Taillanderie Vuillemin, 2017",
               "url": "https://pop.culture.gouv.fr/notice/memoire/IVR43_20172501235NUC4A"
+            }
+          ]
+        },
+        {
+          "id": "smart-manufacturing",
+          "title": {
+            "fr": "De la forge traditionnelle à la manufacture intelligente",
+            "en": "From traditional forging to smart manufacturing"
+          },
+          "body": {
+            "fr": "Yangjiang illustre une mutation de la fabrication d'ustensiles culinaires et de ciseaux vers une filière intégrée. Le 20 janvier 2025, le Quotidien du peuple rapporte pour 2024 une valeur de production sectorielle supérieure à 55 milliards de yuans et environ 200 000 emplois directs et indirects. Ces chiffres décrivent l'ensemble du secteur local, pas la seule forge artisanale. Le 25e salon international, ouvert le 20 octobre 2026, réunit 266 entreprises selon South ; le compte rendu municipal recense 39 exposants d'équipements. Robotique, contrôle numérique, suivi de production et automatisation de manutention apparaissent comme des moyens de standardiser les opérations répétitives. Les applications d'IA doivent être distinguées des automatismes classiques. Un projet d'atelier sans opérateur annoncé pour 2029 par Yongguang reste un objectif industriel, pas une réalisation confirmée. Pour comparer une manufacture et un atelier indépendant, il convient de mesurer la répétabilité, le taux de rebut, les coûts énergétiques, les compétences mobilisées et la qualité finale, en distinguant données mesurées et déclarations commerciales.",
+            "en": "Yangjiang illustrates a shift towards an integrated manufacturing sector for culinary utensils and scissors. On 20 January 2025, People's Daily reported 2024 sector output above CNY 55 billion and around 200,000 direct and indirect jobs. These figures describe the entire local sector, not artisanal forging alone. The 25th international fair opened on 20 October 2026 with 266 companies according to South; the municipal report lists 39 equipment exhibitors. Robotics, numerical control, production monitoring and automated handling can standardise repetitive operations. AI applications must be distinguished from conventional automation. Yongguang's announced operator-free workshop target for 2029 remains a goal, not a confirmed achievement. Comparing factories and independent workshops calls for measurements of repeatability, rejection rates, energy costs, skills and finished quality, while distinguishing measurements from promotional claims."
+          },
+          "sources": [
+            {
+              "title": "People’s Daily — Filière des couteaux et ciseaux de Yangjiang, 20 janvier 2025",
+              "url": "https://finance.people.com.cn/n1/2025/0120/c1004-40404945.html"
+            },
+            {
+              "title": "South — Yangjiang International Hardware and Scissors Fair, 21 octobre 2026",
+              "url": "https://info.newsgd.com/node_a42013034a/508df74ebc.shtml"
+            },
+            {
+              "title": "Gouvernement municipal de Yangjiang — 25e salon, 21 octobre 2026",
+              "url": "https://www.yangjiang.gov.cn/yj/ywdt/bmzx/content/post_987866.html"
+            },
+            {
+              "title": "Gouvernement municipal de Yangjiang — Projet d'atelier sans opérateur de Yongguang, 16 octobre 2026",
+              "url": "https://www.yangjiang.gov.cn/yj/ywdt/bmzx/content/post_987130.html"
+            }
+          ]
+        },
+        {
+          "id": "materials-industry",
+          "title": {
+            "fr": "Filières de matières et qualité industrielle",
+            "en": "Material supply chains and industrial quality"
+          },
+          "body": {
+            "fr": "La coopération entre producteurs d'acier et fabricants d'ustensiles illustre la spécialisation des chaînes de valeur. En juin 2026, Alleima décrit son partenariat de longue durée avec Shibazi à Yangjiang et les évolutions technologiques de cette entreprise. La publication émane d'un fournisseur : elle documente la relation commerciale et les objectifs revendiqués, sans établir à elle seule une supériorité indépendante des produits. La traçabilité des matières, les certificats de lot et la reproductibilité des contrôles constituent des sujets de comparaison entre artisanat et industrie. L'hypothèse d'une répartition entre design, recherche et production dans plusieurs villes chinoises demande des données d'entreprises avant d'être généralisée.",
+            "en": "Cooperation between steelmakers and utensil manufacturers illustrates specialised value chains. In June 2026 Alleima described its longstanding partnership with Shibazi in Yangjiang and that firm's technological evolution. As supplier-authored material, this documents the relationship and claimed goals, not independent product superiority. Material traceability, batch documentation and reproducible inspection are useful comparisons between craft and industry. The proposed division of design, research and production among Chinese cities requires firm-level evidence before generalisation."
+          },
+          "sources": [
+            {
+              "title": "Alleima — Collaboration sur les matériaux de coutellerie culinaire, 18 juin 2026",
+              "url": "https://www.alleima.com/en/news-media/technical_articles_blogs/2026/06/alleima-and-yangjiang-shibazi-strengthen-collaboration-on-kitchen-knife-quality/"
+            },
+            {
+              "title": "People’s Daily — Filière des couteaux et ciseaux de Yangjiang, 20 janvier 2025",
+              "url": "https://finance.people.com.cn/n1/2025/0120/c1004-40404945.html"
             }
           ]
         }
@@ -1701,6 +1859,110 @@
             "en": "Craft practitioner profiles and training histories."
           },
           "url": "https://www.qest.org.uk/alumni/bex-simon/"
+        },
+        {
+          "id": "socafon",
+          "kind": {
+            "fr": "Coopérative · Mali · archives",
+            "en": "Cooperative · Mali · archive"
+          },
+          "title": "SOCAFON — Office du Niger",
+          "description": {
+            "fr": "Article de 2009 : organisation collective de la fourniture et de la maintenance des outils agricoles ; 22 ateliers déclarés à cette date. Situation actuelle non vérifiée.",
+            "en": "2009 article: collective supply and maintenance of farm tools; 22 workshops reported at that date. Current status unverified."
+          },
+          "url": "https://www.inter-reseaux.org/publication/48-mecanisation-et-motorisation-agricole-en-afrique-entre-mythe-et-realites/la-fabrication-locale-dequipements-agricoles-lexperience-de-la-socafon-au-mali/"
+        },
+        {
+          "id": "kaffrine",
+          "kind": {
+            "fr": "Communauté · Sénégal",
+            "en": "Community · Senegal"
+          },
+          "title": "Forgerons de Kaffrine",
+          "description": {
+            "fr": "Reportage APS de 2025 consacré à l'atelier collectif, à l'outillage agricole et aux défis de transmission.",
+            "en": "2025 APS report on the shared workshop, agricultural tools and transmission challenges."
+          },
+          "url": "https://aps.sn/les-metiers-de-la-forge-se-cherchent-un-souffle-de-modernite-a-kaffrine/"
+        },
+        {
+          "id": "ironcollo",
+          "kind": {
+            "fr": "Communauté · Bolivie · archives",
+            "en": "Community · Bolivia · archive"
+          },
+          "title": "Ironcollo — Quillacollo",
+          "description": {
+            "fr": "Foire de la forge et des produits agricoles documentée en 2017 ; environ vingt familles annoncées à cette édition.",
+            "en": "Smithing and agricultural products fair documented in 2017; around twenty families reported for that edition."
+          },
+          "url": "https://www.opinion.com.bo/noticias/herreros-mostrar-aacute-n-oficio-gastronom-iacute/20170922192200693848.html"
+        },
+        {
+          "id": "mompox",
+          "kind": {
+            "fr": "Archive · Colombie",
+            "en": "Archive · Colombia"
+          },
+          "title": "Artesanías de Colombia — Esteban Pupo",
+          "description": {
+            "fr": "Document audiovisuel sur la ferronnerie de Mompox et les métiers de l'architecture.",
+            "en": "Audiovisual record of Mompox ironwork and architectural crafts."
+          },
+          "url": "https://repositorio.artesaniasdecolombia.com.co/handle/001/5845?locale-attribute=es"
+        },
+        {
+          "id": "hainaut",
+          "kind": {
+            "fr": "Annuaire · Belgique",
+            "en": "Directory · Belgium"
+          },
+          "title": "Métiers d'art du Hainaut",
+          "description": {
+            "fr": "Annuaire provincial des métiers artisanaux.",
+            "en": "Provincial craft directory."
+          },
+          "url": "https://culture.hainaut.be/artisans/"
+        },
+        {
+          "id": "recuero-school",
+          "kind": {
+            "fr": "Formation · Espagne",
+            "en": "Education · Spain"
+          },
+          "title": "Escuela de Herreros Ramón Recuero",
+          "description": {
+            "fr": "Transmission de la ferronnerie traditionnelle.",
+            "en": "Traditional architectural smithing education."
+          },
+          "url": "https://espanaartesana.com/ramon-recuero"
+        },
+        {
+          "id": "laodaohe",
+          "kind": {
+            "fr": "Patrimoine · Chine",
+            "en": "Heritage · China"
+          },
+          "title": "捞刀河 — Laodaohe",
+          "description": {
+            "fr": "Notice officielle de marque historique, tradition des ustensiles et ciseaux ; distinction provinciale de patrimoine immatériel en 2016.",
+            "en": "Official historic-brand record, utensil and scissors tradition; provincial intangible heritage recognition in 2016."
+          },
+          "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/42b9b76d442547d0a13dadf10bc3b59b"
+        },
+        {
+          "id": "yangjiang-fair",
+          "kind": {
+            "fr": "Industrie · Chine · archives 2026",
+            "en": "Industry · China · 2026 archive"
+          },
+          "title": "Yangjiang — 25e salon international",
+          "description": {
+            "fr": "Compte rendu municipal du 21 octobre 2026 sur la modernisation de la filière.",
+            "en": "Municipal report of 21 October 2026 on industry modernisation."
+          },
+          "url": "https://www.yangjiang.gov.cn/yj/ywdt/bmzx/content/post_987866.html"
         }
       ]
     },

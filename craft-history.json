@@ -119,6 +119,34 @@
         {
           "title": "POP — Sonia Dourlot, Taillanderie Vuillemin, 2017",
           "url": "https://pop.culture.gouv.fr/notice/memoire/IVR43_20172501235NUC4A"
+        },
+        {
+          "title": "Ousmane Djiré — L'expérience de la Socafon au Mali, Inter-réseaux, 2009",
+          "url": "https://www.inter-reseaux.org/publication/48-mecanisation-et-motorisation-agricole-en-afrique-entre-mythe-et-realites/la-fabrication-locale-dequipements-agricoles-lexperience-de-la-socafon-au-mali/"
+        },
+        {
+          "title": "Agence de presse sénégalaise — Les métiers de la forge à Kaffrine, 20 août 2025",
+          "url": "https://aps.sn/les-metiers-de-la-forge-se-cherchent-un-souffle-de-modernite-a-kaffrine/"
+        },
+        {
+          "title": "Artesanías de Colombia — Esteban Pupo, una herencia en la herrería",
+          "url": "https://repositorio.artesaniasdecolombia.com.co/handle/001/5845?locale-attribute=es"
+        },
+        {
+          "title": "Opinión — Herreros mostrarán su oficio y su gastronomía, 2017",
+          "url": "https://www.opinion.com.bo/noticias/herreros-mostrar-aacute-n-oficio-gastronom-iacute/20170922192200693848.html"
+        },
+        {
+          "title": "Ministère du Commerce chinois — Laodaohe, musée numérique des marques historiques",
+          "url": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/42b9b76d442547d0a13dadf10bc3b59b"
+        },
+        {
+          "title": "Gouvernement du Hunan — Laodaohe, manifestation patrimoniale, 2018",
+          "url": "https://www.hunan.gov.cn/hnyw/jdt2/201806/t20180611_5030675.html"
+        },
+        {
+          "title": "UNESCO — Chine, listes du patrimoine immatériel",
+          "url": "https://ich.unesco.org/en/state/china-CN?info=elements-on-the-lists"
         }
       ],
       "sections": [
@@ -344,6 +372,49 @@
             26,
             27,
             28
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Mali et Sénégal : l'atelier collectif",
+            "en": "XVII. Mali and Senegal: the collective workshop"
+          },
+          "body": {
+            "fr": "Le témoignage publié en 2009 par Ousmane Djiré retrace la structuration des forgerons de l'Office du Niger : association en 1991, coopérative en 1996, société coopérative en 2003. Les ateliers mutualisaient notamment l'approvisionnement et l'accès au crédit. En 2025, un reportage de l'APS documente l'atelier collectif de Kaffrine, au Sénégal, et ses difficultés de transmission. Ces deux configurations montrent des modes différents de coordination économique. L'une relève d'une organisation coopérative formelle, l'autre d'un regroupement de professionnels autour d'un espace partagé. Les chiffres de 2009 ne décrivent pas nécessairement la situation actuelle.",
+            "en": "Ousmane Djiré's 2009 account traces the organisation of Office du Niger smiths: an association in 1991, a cooperative in 1996 and a cooperative society in 2003. Workshops pooled purchasing and access to credit. In 2025 an APS report documents the shared smithing space in Kaffrine, Senegal, and its transmission challenges. These cases illustrate different economic coordination arrangements: a formal cooperative and professionals sharing a workplace. The 2009 figures do not necessarily describe present conditions."
+          },
+          "refs": [
+            29,
+            30
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Colombie et Bolivie : architecture et agriculture",
+            "en": "XVIII. Colombia and Bolivia: architecture and farming"
+          },
+          "body": {
+            "fr": "Le fonds audiovisuel d'Artesanías de Colombia conserve un portrait d'Esteban Pupo qui rattache la ferronnerie de Mompox à l'histoire architecturale de la ville. Dans un autre contexte, une foire organisée à Ironcollo en 2017 documente la transmission familiale de l'outillage agricole bolivien. Comparer ces deux cas permet d'observer les débouchés distincts d'un métier commun : entretien du bâti, équipement des exploitations et transmission intergénérationnelle. Ces documents datés ne constituent pas un recensement actuel des ateliers.",
+            "en": "Artesanías de Colombia holds an audiovisual portrait of Esteban Pupo connecting Mompox ironwork with the city's architectural history. In another context, a 2017 fair in Ironcollo documents family transmission of Bolivian agricultural toolmaking. Comparing these cases reveals different markets for a related craft: building maintenance, farm equipment and intergenerational transmission. These dated records are not a current census."
+          },
+          "refs": [
+            31,
+            32
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Laodaohe : de l'atelier à la manufacture",
+            "en": "XIX. Laodaohe: from workshop to factory"
+          },
+          "body": {
+            "fr": "Le registre du ministère chinois du Commerce retrace la transformation de la filière de Laodaohe, près de Changsha, depuis les ateliers locaux jusqu'à la constitution d'une coopérative en 1954, puis aux restructurations industrielles. La reconnaissance provinciale de la pratique en 2016 et une manifestation publique organisée en 2018 témoignent d'une démarche de transmission. Cette inscription provinciale ne doit pas être confondue avec une inscription sur la Liste représentative de l'UNESCO. Les trajectoires commerciales d'une marque et l'ancienneté d'une tradition sont deux questions distinctes.",
+            "en": "China's Ministry of Commerce register traces the Laodaohe trade near Changsha from local workshops to the formation of a cooperative in 1954 and subsequent industrial restructuring. Provincial heritage recognition in 2016 and a public event in 2018 document transmission efforts. Provincial recognition must not be confused with inscription on UNESCO's Representative List. A brand's commercial history and the age of a tradition are separate questions."
+          },
+          "refs": [
+            33,
+            34,
+            35
           ]
         }
       ]
