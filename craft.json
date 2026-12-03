@@ -5363,6 +5363,36 @@
           "url": "https://www.metmuseum.org/art/collection/search/464064",
           "rights": "Public Domain / The Met Open Access",
           "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/464064/960332/main-image"
+        },
+        {
+          "title": "Figure Pendant",
+          "creator": "Colombian, maker unknown",
+          "date": "5th–10th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "1974.271.3",
+          "url": "https://www.metmuseum.org/art/collection/search/309939",
+          "rights": "Public Domain / The Met Open Access — catalogue record",
+          "image": ""
+        },
+        {
+          "title": "Ornament",
+          "creator": "Colombian, maker unknown",
+          "date": "13th–16th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "89.25.10",
+          "url": "https://www.metmuseum.org/art/collection/search/307494",
+          "rights": "Public Domain / The Met Open Access — catalogue record",
+          "image": ""
+        },
+        {
+          "title": "Gold Necklace Ornament",
+          "creator": "Colombian, maker unknown",
+          "date": "3rd–16th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "1979.206.692",
+          "url": "https://www.metmuseum.org/art/collection/search/312879",
+          "rights": "Public Domain / The Met Open Access — catalogue record",
+          "image": ""
         }
       ],
       "artisans": [
@@ -5383,6 +5413,680 @@
           "url": "https://www.homofaber.com/en/artisans/heather_woof-jewellery_making-edinburgh",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Sara Bran",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie, dentelle de métal",
+            "en": "Goldsmithing, lace-like metalwork"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : carrière depuis 2005, enseignement depuis 2008.",
+            "en": "Homo Faber profile: career since 2005, teaching since 2008."
+          },
+          "url": "https://www.homofaber.com/en/artisans/sara-bran-jewellery-making-france",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Els Vansteelandt",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Bijou, orfèvrerie et objets d'art",
+            "en": "Jewellery, goldsmithing and art objects"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : carrière depuis 1996, atelier à Bruxelles depuis 2010.",
+            "en": "Homo Faber profile: career since 1996, Brussels studio since 2010."
+          },
+          "url": "https://www.homofaber.com/en/artisans/els-vansteelandt-goldsmithing-belgium",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Giovanni Corvaja",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie contemporaine",
+            "en": "Contemporary goldsmithing"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : atelier à Todi et œuvres dans des collections internationales.",
+            "en": "Homo Faber profile: Todi studio and works in international collections."
+          },
+          "url": "https://www.homofaber.com/it/artisans/giovanni-corvaja-goldsmithing-italy",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Lucia Massei",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Bijou d'auteur, matériaux mixtes",
+            "en": "Studio jewellery, mixed media"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : carrière depuis 1984, cofondatrice de l'école Alchimia à Florence.",
+            "en": "Homo Faber profile: career since 1984, co-founder of Alchimia school in Florence."
+          },
+          "url": "https://www.homofaber.com/en/artisans/lucia-massei-jewellery-making-italy",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Sarah Küffer",
+          "country": {
+            "fr": "Suisse",
+            "en": "Switzerland"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie et création de bijoux",
+            "en": "Goldsmithing and jewellery design"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : carrière depuis 1999, atelier indépendant à Berne depuis 2020.",
+            "en": "Homo Faber profile: career since 1999, independent Bern studio since 2020."
+          },
+          "url": "https://www.homofaber.com/en/artisans/sarah-kffer-zcvfeh",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Claudio Pino",
+          "country": {
+            "fr": "Canada",
+            "en": "Canada"
+          },
+          "specialty": {
+            "fr": "Joaillerie sculpturale",
+            "en": "Sculptural jewellery"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : atelier à Montréal, carrière depuis 1995.",
+            "en": "Homo Faber profile: Montreal studio, career since 1995."
+          },
+          "url": "https://www.homofaber.com/en/artisans/claudio_pino-jewellery_making-montreal",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Chris Knight",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie d'argent",
+            "en": "Silversmithing"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : carrière depuis 1987, atelier à Sheffield depuis 1996.",
+            "en": "Homo Faber profile: career since 1987, Sheffield studio since 1996."
+          },
+          "url": "https://www.homofaber.com/en/artisans/chris_knight-silversmithing-sheffield",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Pietro Pasqualetto",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Dolo ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Dolo; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Ivo Nellissen",
+          "country": {
+            "fr": "Pays-Bas",
+            "en": "Netherlands"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Venlo ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Venlo; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Ann Chapman",
+          "country": {
+            "fr": "Irlande",
+            "en": "Ireland"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Dublin ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Dublin; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Christopher Heltzel",
+          "country": {
+            "fr": "Irlande",
+            "en": "Ireland"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Kilkenny ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Kilkenny; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Nicolai Appel",
+          "country": {
+            "fr": "Danemark",
+            "en": "Denmark"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Copenhagen ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Copenhagen; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Rike Riegels-Winsauer",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Karlsruhe ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Karlsruhe; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Piró Orfebres",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Valencia ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Valencia; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Werner Pejrimovsky",
+          "country": {
+            "fr": "Autriche",
+            "en": "Austria"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Metnitz ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Metnitz; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Nicole Hana Kim",
+          "country": {
+            "fr": "Suisse",
+            "en": "Switzerland"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Zurich ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Zurich; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Goossens",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Paris ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Paris; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Wouters & Hendrix",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, Antwerp ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, Antwerp; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Lucía Nieves Cortés",
+          "country": {
+            "fr": "États-Unis (Porto Rico)",
+            "en": "United States (Puerto Rico)"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie",
+            "en": "Goldsmithing"
+          },
+          "evidence": {
+            "fr": "Répertorié dans la catégorie Goldsmithing du répertoire Homo Faber, San Juan ; notice de répertoire, sans biographie individuelle contrôlée.",
+            "en": "Listed in the Homo Faber Goldsmithing category, San Juan; directory record, individual biography not independently checked."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "occupations",
+          "title": {
+            "fr": "Métiers de l'atelier : bijoutier, joaillier, orfèvre",
+            "en": "Workshop occupations: jeweller and goldsmith"
+          },
+          "body": {
+            "fr": "La bijouterie, la joaillerie et l'orfèvrerie recouvrent des spécialités qui se chevauchent sans être synonymes. La joaillerie fait notamment intervenir le travail des gemmes et du sertissage ; l'orfèvrerie s'étend aux objets d'usage et d'art en métaux précieux. Le lapidaire taille les pierres, tandis que le gemmologue les caractérise. Selon les ateliers, la conception, la fabrication, le sertissage, les finitions et le contrôle sont assurés par une même personne ou par plusieurs spécialistes.",
+            "en": "Jewellery making and goldsmithing encompass overlapping but distinct specialisms. Gem-set jewellery involves gemstones and setting, while goldsmithing and silversmithing extend to precious-metal functional and decorative objects. Lapidaries shape stones; gemologists characterize them. Depending on the workshop, design, manufacture, setting, finishing and inspection are undertaken by one practitioner or several specialists."
+          },
+          "sources": [
+            {
+              "title": "GRETA-CFA Lyon — CAP art et techniques de la bijouterie-joaillerie",
+              "url": "https://greta-cfa.ac-lyon.fr/formation/artisanat-art/cap-art-et-techniques-de-la-bijouterie-joaillerie-option-bijouterie"
+            },
+            {
+              "title": "Homo Faber — Goldsmithing directory",
+              "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing"
+            },
+            {
+              "title": "Homo Faber — Jewellery making directory",
+              "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making"
+            }
+          ]
+        },
+        {
+          "id": "precious-metals",
+          "title": {
+            "fr": "Métallurgie : titre, alliages et propriétés",
+            "en": "Metallurgy: fineness, alloys and properties"
+          },
+          "body": {
+            "fr": "Le titre exprime la proportion massique de métal précieux. Un or de titre 750 millièmes contient nominalement 75 % d'or en masse, soit 18 carats sur une échelle de 24. Le reste de la composition influence couleur, propriétés mécaniques et comportement lors de la mise en forme. Un placage n'est pas un alliage massif de même titre. Le carat utilisé pour la masse des gemmes, égal à 0,2 gramme, constitue une unité différente.",
+            "en": "Fineness expresses the mass fraction of precious metal. Gold of nominal 750 fineness contains 75% gold by mass, equivalent to 18 karat on a 24-point scale. The remaining composition influences colour, mechanical properties and forming behaviour. Plating is not a solid alloy of the same fineness. The gemstone carat, equal to 0.2 grams, is a different unit."
+          },
+          "sources": [
+            {
+              "title": "Douane française — Règles de marque pour la garantie des métaux précieux",
+              "url": "https://www.douane.gouv.fr/fiche/regles-de-marque-pour-la-garantie-des-metaux-precieux"
+            },
+            {
+              "title": "GIA — Gem Encyclopedia",
+              "url": "https://www.gia.edu/gem-encyclopedia"
+            },
+            {
+              "title": "CIBJO — The Blue Books",
+              "url": "https://cibjo.org/the-blue-books/"
+            }
+          ]
+        },
+        {
+          "id": "gemology",
+          "title": {
+            "fr": "Gemmologie : nature, traitement et identification",
+            "en": "Gemology: identity, treatment and identification"
+          },
+          "body": {
+            "fr": "L'espèce minérale, la variété, l'origine géographique et les traitements sont des questions distinctes. Les propriétés optiques, la dureté et les inclusions participent à l'identification mais ne suffisent pas toujours. Un diamant de laboratoire est du diamant, contrairement à un simulant de composition différente. Les travaux du GIA distinguent les procédés de croissance HPHT et CVD et montrent les limites d'un examen visuel pour établir l'origine naturelle ou de laboratoire. La nomenclature CIBJO facilite une description cohérente.",
+            "en": "Mineral species, variety, geographical origin and treatments are distinct questions. Optical properties, hardness and inclusions contribute to identification but are not always sufficient. A laboratory-grown diamond is diamond, unlike a simulant of different composition. GIA research distinguishes HPHT and CVD growth processes and shows the limits of visual examination for establishing natural or laboratory origin. CIBJO nomenclature supports consistent description."
+          },
+          "sources": [
+            {
+              "title": "GIA — Gem Encyclopedia",
+              "url": "https://www.gia.edu/gem-encyclopedia"
+            },
+            {
+              "title": "Gems & Gemology (2024) — Laboratory-Grown Diamonds: An Update on Identification and Products Evaluated at GIA",
+              "url": "https://www.gia.edu/gems-gemology/summer-2024-gia-update-on-laboratory-grown-diamonds"
+            },
+            {
+              "title": "CIBJO — The Blue Books",
+              "url": "https://cibjo.org/the-blue-books/"
+            }
+          ]
+        },
+        {
+          "id": "workshop-processes",
+          "title": {
+            "fr": "Conception, mise en forme et assemblage",
+            "en": "Design, forming and assembly"
+          },
+          "body": {
+            "fr": "Un atelier peut combiner dessin, modelage, découpe, mise en forme, moulage, assemblage, sertissage et finition. La ciselure, le repoussé, le filigrane, la granulation et l'émaillage répondent à des objectifs distincts de forme, de texture et de couleur. Le choix dépend du projet, du matériau et de la compatibilité des opérations. Le dossier de réalisation conserve les dessins, les références des matières et les contrôles effectués. La formation et la pratique restent nécessaires pour la maîtrise des opérations.",
+            "en": "A workshop may combine drawing, modelling, cutting, forming, casting, assembly, setting and finishing. Chasing, repoussé, filigree, granulation and enamelling address distinct goals of shape, texture and colour. Choices depend on the project, material and compatibility of operations. Production records retain designs, material references and inspections. Training and practice remain necessary to master the operations."
+          },
+          "sources": [
+            {
+              "title": "GRETA-CFA Lyon — CAP art et techniques de la bijouterie-joaillerie",
+              "url": "https://greta-cfa.ac-lyon.fr/formation/artisanat-art/cap-art-et-techniques-de-la-bijouterie-joaillerie-option-bijouterie"
+            },
+            {
+              "title": "V&A — A history of jewellery",
+              "url": "https://www.vam.ac.uk/articles/a-history-of-jewellery"
+            },
+            {
+              "title": "V&A — Jewellery designs",
+              "url": "https://www.vam.ac.uk/articles/jewellery-designs"
+            }
+          ]
+        },
+        {
+          "id": "hallmarks",
+          "title": {
+            "fr": "Poinçons, traçabilité et identification professionnelle",
+            "en": "Hallmarks, traceability and professional identification"
+          },
+          "body": {
+            "fr": "En France, le poinçon identifiant le fabricant ou le responsable et le poinçon de garantie répondent à des fonctions différentes. La réglementation fixe des obligations et des exceptions selon le type d'ouvrage et la situation professionnelle. Un poinçon ancien est également une source historique, mais ne suffit pas à reconstituer la provenance complète d'une pièce. Les notices du portail douanier doivent être consultées pour les règles applicables à une opération donnée.",
+            "en": "In France, maker or responsibility marks and guarantee hallmarks serve distinct purposes. Regulations establish obligations and exceptions depending on the object and professional situation. Historic hallmarks are also documentary evidence, but do not by themselves establish complete provenance. Consult official customs records for the rules applicable to a particular transaction."
+          },
+          "sources": [
+            {
+              "title": "Douane française — Métaux précieux",
+              "url": "https://www.douane.gouv.fr/professionnels/formalites-et-procedures/metaux-precieux"
+            },
+            {
+              "title": "Douane française — Règles de marque pour la garantie des métaux précieux",
+              "url": "https://www.douane.gouv.fr/fiche/regles-de-marque-pour-la-garantie-des-metaux-precieux"
+            },
+            {
+              "title": "Douane française — Poinçon de maître ou de responsabilité",
+              "url": "https://www.douane.gouv.fr/demarche/marquer-vos-ouvrages-dun-poincon-de-maitre-ou-de-responsabilite"
+            }
+          ]
+        },
+        {
+          "id": "conservation",
+          "title": {
+            "fr": "Conservation, restauration et documentation des bijoux",
+            "en": "Conservation, restoration and jewellery documentation"
+          },
+          "body": {
+            "fr": "Un bijou peut associer plusieurs métaux, des gemmes, du verre, des matières organiques et des assemblages sensibles. Les phénomènes d'altération et les conditions de conservation dépendent de ces composants. L'état initial, les interventions anciennes et les poinçons doivent être documentés avant une restauration. Un traitement convenant à un métal isolé ne convient pas automatiquement à un objet composite. Les recommandations de conservation muséale ne sont pas un protocole universel de nettoyage des bijoux.",
+            "en": "Jewellery may combine metals, gems, glass, organic materials and sensitive assemblies. Deterioration and storage conditions depend on these components. Initial condition, previous interventions and marks should be documented before restoration. Treatment suitable for an isolated metal is not automatically suitable for a composite object. Museum conservation guidance is not a universal jewellery-cleaning procedure."
+          },
+          "sources": [
+            {
+              "title": "Institut canadien de conservation — Le soin des objets métalliques",
+              "url": "https://www.canada.ca/fr/institut-conservation/services/conservation-preventive/lignes-directrices-collections/objets-metalliques.html"
+            },
+            {
+              "title": "V&A — A history of jewellery",
+              "url": "https://www.vam.ac.uk/articles/a-history-of-jewellery"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "vam-jewellery",
+          "kind": {
+            "fr": "Musée · Royaume-Uni",
+            "en": "Museum · United Kingdom"
+          },
+          "title": "V&A — Jewellery collections",
+          "description": {
+            "fr": "Collections historiques et contemporaines, plus de 3 000 bijoux présentés dans le parcours selon le musée.",
+            "en": "Historic and contemporary collections, with more than 3,000 jewels in the display according to the museum."
+          },
+          "url": "https://www.vam.ac.uk/collections/jewellery"
+        },
+        {
+          "id": "vam-design",
+          "kind": {
+            "fr": "Archives · Royaume-Uni",
+            "en": "Archive · United Kingdom"
+          },
+          "title": "V&A — Jewellery designs",
+          "description": {
+            "fr": "Fonds de dessins, commandes et histoire des relations entre création et fabrication.",
+            "en": "Drawings, commissions and history of relations between design and manufacture."
+          },
+          "url": "https://www.vam.ac.uk/articles/jewellery-designs"
+        },
+        {
+          "id": "met-asante",
+          "kind": {
+            "fr": "Bibliographie · Ghana",
+            "en": "Bibliography · Ghana"
+          },
+          "title": "The Met — Gold in Asante Courtly Arts",
+          "description": {
+            "fr": "Étude d'Alexander Ives Bortolot, octobre 2003.",
+            "en": "Essay by Alexander Ives Bortolot, October 2003."
+          },
+          "url": "https://www.metmuseum.org/ko/essays/gold-in-asante-courtly-arts"
+        },
+        {
+          "id": "met-colombia",
+          "kind": {
+            "fr": "Musée · Colombie",
+            "en": "Museum · Colombia"
+          },
+          "title": "The Met — Figure Pendant",
+          "description": {
+            "fr": "Notice 1974.271.3 ; objet en or coulé, Ve–Xe siècles.",
+            "en": "Record 1974.271.3; cast gold object, fifth–tenth centuries."
+          },
+          "url": "https://www.metmuseum.org/art/collection/search/309939"
+        },
+        {
+          "id": "gia-encyclopedia",
+          "kind": {
+            "fr": "Gemmologie · International",
+            "en": "Gemology · International"
+          },
+          "title": "GIA Gem Encyclopedia",
+          "description": {
+            "fr": "Fiches scientifiques et culturelles sur les gemmes.",
+            "en": "Scientific and cultural gem profiles."
+          },
+          "url": "https://www.gia.edu/gem-encyclopedia"
+        },
+        {
+          "id": "gia-diamond-study",
+          "kind": {
+            "fr": "Recherche · Gemmologie",
+            "en": "Research · Gemology"
+          },
+          "title": "GIA — Laboratory-Grown Diamonds (2024)",
+          "description": {
+            "fr": "Étude sur les propriétés et les limites des méthodes d'identification des diamants de laboratoire.",
+            "en": "Study of properties and limitations of laboratory-grown diamond identification methods."
+          },
+          "url": "https://www.gia.edu/gems-gemology/summer-2024-gia-update-on-laboratory-grown-diamonds"
+        },
+        {
+          "id": "cibjo-blue-books",
+          "kind": {
+            "fr": "Référentiels · International",
+            "en": "Standards · International"
+          },
+          "title": "CIBJO — Blue Books",
+          "description": {
+            "fr": "Nomenclatures et référentiels professionnels d'application volontaire ; vérifier l'édition applicable.",
+            "en": "Voluntary professional nomenclature and standards; check the applicable edition."
+          },
+          "url": "https://cibjo.org/the-blue-books/"
+        },
+        {
+          "id": "douane-metaux",
+          "kind": {
+            "fr": "Réglementation · France",
+            "en": "Regulation · France"
+          },
+          "title": "Douane — Métaux précieux",
+          "description": {
+            "fr": "Portail officiel des obligations professionnelles ; vérifier le champ d'application et les exceptions.",
+            "en": "Official professional obligations portal; check scope and exceptions."
+          },
+          "url": "https://www.douane.gouv.fr/professionnels/formalites-et-procedures/metaux-precieux"
+        },
+        {
+          "id": "douane-garantie",
+          "kind": {
+            "fr": "Réglementation · France",
+            "en": "Regulation · France"
+          },
+          "title": "Douane — Garantie des métaux précieux",
+          "description": {
+            "fr": "Règles de marque et identification du titre.",
+            "en": "Marking rules and identification of fineness."
+          },
+          "url": "https://www.douane.gouv.fr/fiche/regles-de-marque-pour-la-garantie-des-metaux-precieux"
+        },
+        {
+          "id": "douane-maitre",
+          "kind": {
+            "fr": "Réglementation · France",
+            "en": "Regulation · France"
+          },
+          "title": "Douane — Poinçon de maître ou de responsabilité",
+          "description": {
+            "fr": "Identification du professionnel et formalités associées.",
+            "en": "Identification of the professional and associated formalities."
+          },
+          "url": "https://www.douane.gouv.fr/demarche/marquer-vos-ouvrages-dun-poincon-de-maitre-ou-de-responsabilite"
+        },
+        {
+          "id": "greta-lyon",
+          "kind": {
+            "fr": "Formation · France",
+            "en": "Training · France"
+          },
+          "title": "GRETA-CFA Lyon — CAP bijouterie-joaillerie",
+          "description": {
+            "fr": "Présentation du cursus et des compétences professionnelles.",
+            "en": "Course and occupational competencies."
+          },
+          "url": "https://greta-cfa.ac-lyon.fr/formation/artisanat-art/cap-art-et-techniques-de-la-bijouterie-joaillerie-option-bijouterie"
+        },
+        {
+          "id": "cci-metals",
+          "kind": {
+            "fr": "Conservation · Canada",
+            "en": "Conservation · Canada"
+          },
+          "title": "Institut canadien de conservation — Objets métalliques",
+          "description": {
+            "fr": "Conservation préventive des collections métalliques.",
+            "en": "Preventive conservation of metal collections."
+          },
+          "url": "https://www.canada.ca/fr/institut-conservation/services/conservation-preventive/lignes-directrices-collections/objets-metalliques.html"
+        },
+        {
+          "id": "homo-faber-gold",
+          "kind": {
+            "fr": "Annuaire · International",
+            "en": "Directory · International"
+          },
+          "title": "Homo Faber — Goldsmithing",
+          "description": {
+            "fr": "Répertoire d'orfèvres ; sélection institutionnelle, non recensement exhaustif.",
+            "en": "Goldsmith directory; curated selection, not an exhaustive census."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing"
+        },
+        {
+          "id": "homo-faber-jewellery",
+          "kind": {
+            "fr": "Annuaire · International",
+            "en": "Directory · International"
+          },
+          "title": "Homo Faber — Jewellery making",
+          "description": {
+            "fr": "Répertoire d'artisans bijoutiers et créateurs.",
+            "en": "Directory of jewellery craftspeople and designers."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making"
         }
       ]
     },
