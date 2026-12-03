@@ -1,0 +1,93 @@
+{
+  "author": {
+    "name": "François Mathieu",
+    "label": "Lux Ferox Research Collective",
+    "orcid": "0009-0004-1848-870X",
+    "profiles": [
+      "https://francoismathieu.substack.com/",
+      "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox"
+    ],
+    "bio": {
+      "fr": "François Mathieu publie des ouvrages sur l’histoire du renseignement, les phénomènes aérospatiaux non identifiés et le patrimoine artisanal. Ses travaux sont présentés sous la signature Lux Ferox Research Collective.",
+      "en": "François Mathieu writes on intelligence history, unidentified aerospace phenomena and craft heritage. His research is presented under the name Lux Ferox Research Collective."
+    }
+  },
+  "books": [
+    {
+      "slug": "rocket-beast-complex",
+      "title": {
+        "fr": "La Fusée, la Bête et le Complexe",
+        "en": "The Rocket, the Beast, and the Complex"
+      },
+      "description": {
+        "fr": "Une cartographie internationale et historique de la communauté du renseignement, de ses institutions et de ses évolutions technologiques.",
+        "en": "An international and historical overview of the intelligence community, its institutions and technological developments."
+      },
+      "editions": {
+        "fr": {
+          "isbn": "9798186042006",
+          "goodreads": [
+            "https://www.goodreads.com/book/show/255185191-la-fus-e-la-b-te-et-le-complexe",
+            "https://www.goodreads.com/book/show/255186977-la-fus-e-la-b-te-et-le-complexe"
+          ]
+        },
+        "en": {
+          "isbn": null,
+          "goodreads": [
+            "https://www.goodreads.com/book/show/256887995-the-rocket-the-beast-and-the-complex"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "agency-wars",
+      "title": {
+        "fr": "OVNI : La guerre des agences",
+        "en": "UAPs: The Agency Wars"
+      },
+      "description": {
+        "fr": "Une étude des témoignages, des preuves, des secrets d’État et des institutions impliquées dans les enquêtes sur les phénomènes aérospatiaux non identifiés.",
+        "en": "A study of witnesses, evidence, state secrecy and institutions involved in investigations of unidentified aerospace phenomena."
+      },
+      "editions": {
+        "fr": {
+          "isbn": "9798193909408",
+          "goodreads": [
+            "https://www.goodreads.com/book/show/257259439-ovni"
+          ]
+        },
+        "en": {
+          "isbn": null,
+          "goodreads": [
+            "https://www.goodreads.com/book/show/257318066-uaps-the-agency-wars"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "blood-to-spectacle",
+      "title": {
+        "fr": "Du sang au spectacle : Le fouet, de la domination à l’artisanat",
+        "en": "From Blood to Spectacle: The Whip, from Domination to Craft"
+      },
+      "description": {
+        "fr": "Un ouvrage consacré à l’histoire du fouet, à ses usages culturels, à son patrimoine artisanal et à sa transformation en objet de spectacle.",
+        "en": "A book on the history of the whip, its cultural uses, craft heritage and evolution as an object of performance."
+      },
+      "editions": {
+        "fr": {
+          "isbn": "9798190125627",
+          "goodreads": [
+            "https://www.goodreads.com/book/show/256293348-du-sang-au-spectacle"
+          ]
+        },
+        "en": {
+          "isbn": null,
+          "goodreads": [
+            "https://www.goodreads.com/book/show/256363027-from-blood-to-spectacle"
+          ]
+        }
+      }
+    }
+  ]
+}

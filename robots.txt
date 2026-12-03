@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://crowleycoofficial-ops.github.io/sitemap.xml

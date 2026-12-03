@@ -1,0 +1,133 @@
+{
+  "motto": {
+    "la": "NEC PRECES · NEC LIMITES · DEOS CVDIMVS QVOS MARS TIMET",
+    "fr": "Ni prière, ni limite. Nous forgeons les dieux que Mars redoute.",
+    "en": "No prayers, no limits. We forge the gods that Mars fears."
+  },
+  "subtitle": {
+    "fr": "Artisanat · Recherche · Ingénierie · Intelligence artificielle",
+    "en": "Craftsmanship · Research · Engineering · Artificial intelligence"
+  },
+  "sections": [
+    {
+      "slug": "craft",
+      "code": "01 / MATTER",
+      "title": {
+        "fr": "Artisanat",
+        "en": "Craftsmanship"
+      },
+      "description": {
+        "fr": "Matière, savoir-faire et création d’objets.",
+        "en": "Materials, craft and physical creation."
+      }
+    },
+    {
+      "slug": "books",
+      "code": "02 / KNOWLEDGE",
+      "title": {
+        "fr": "Livres",
+        "en": "Books"
+      },
+      "description": {
+        "fr": "Catalogue des ouvrages et éditions bilingues.",
+        "en": "Catalogue of books and bilingual editions."
+      }
+    },
+    {
+      "slug": "research",
+      "code": "03 / RESEARCH",
+      "title": {
+        "fr": "Recherche",
+        "en": "Research"
+      },
+      "description": {
+        "fr": "Publications, références et recherche indépendante.",
+        "en": "Publications, references and independent research."
+      }
+    },
+    {
+      "slug": "technology",
+      "code": "04 / SYSTEMS",
+      "title": {
+        "fr": "Technologies & IA",
+        "en": "Technology & AI"
+      },
+      "description": {
+        "fr": "Ingénierie logicielle, simulation et expérimentation.",
+        "en": "Software engineering, simulation and experimentation."
+      }
+    },
+    {
+      "slug": "archives",
+      "code": "05 / ARCHIVE",
+      "title": {
+        "fr": "Archives",
+        "en": "Archives"
+      },
+      "description": {
+        "fr": "Accès aux références et aux ressources publiques.",
+        "en": "Access to references and public resources."
+      }
+    },
+    {
+      "slug": "ai",
+      "code": "06 / INTERFACE",
+      "title": {
+        "fr": "Ressources IA",
+        "en": "AI Resources"
+      },
+      "description": {
+        "fr": "Interfaces documentaires ouvertes aux agents artificiels.",
+        "en": "Open documentary interfaces for artificial agents."
+      }
+    },
+    {
+      "slug": "about",
+      "code": "07 / IDENTITY",
+      "title": {
+        "fr": "À propos",
+        "en": "About"
+      },
+      "description": {
+        "fr": "François Mathieu et Lux Ferox.",
+        "en": "François Mathieu and Lux Ferox."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Lux Ferox AGI",
+      "status": {
+        "fr": "Dépôt public à consulter",
+        "en": "Repository reference"
+      },
+      "description": {
+        "fr": "Projet d’architecture cognitive expérimentale.",
+        "en": "Experimental cognitive architecture project."
+      },
+      "url": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox"
+    },
+    {
+      "name": "SkyWatch AI",
+      "status": {
+        "fr": "En développement",
+        "en": "In development"
+      },
+      "description": {
+        "fr": "Investigation et analyse documentaire des phénomènes aérospatiaux.",
+        "en": "Aerospace phenomena research and documentary analysis."
+      }
+    },
+    {
+      "name": "TECH MINER",
+      "status": {
+        "fr": "En développement",
+        "en": "In development"
+      },
+      "description": {
+        "fr": "Veille technologique et rapprochement entre recherche et application.",
+        "en": "Technology discovery and research-to-application workflows."
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Lux Ferox
+
+Independent workshop. Public metadata only.
+
+- [Catalogue](https://crowleycoofficial-ops.github.io/catalogue.json)
+- [Portal](https://crowleycoofficial-ops.github.io/portal.json)
+- [FR](https://crowleycoofficial-ops.github.io/fr/)
+- [EN](https://crowleycoofficial-ops.github.io/en/)
