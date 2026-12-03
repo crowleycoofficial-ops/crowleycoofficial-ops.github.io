@@ -927,6 +927,70 @@
         {
           "title": "Commission autrichienne pour l'UNESCO — Aperschnalzen in the historic Rupertiwinkel area",
           "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/aperschnalzen-in-the-historic-rupertiwinkel-area"
+        },
+        {
+          "title": "Argentine — Inventaire national, soguería de Villa Elisa",
+          "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/entre-rios/sogueria-en-cuero-crudo-de"
+        },
+        {
+          "title": "Argentine — Inventaire national, soguería criolla de Loreto",
+          "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/santiago-del-estero/sogueria-tradicional"
+        },
+        {
+          "title": "Uruguay — Inventaire national du patrimoine culturel immatériel, guasquería",
+          "url": "https://www.gub.uy/ministerio-educacion-cultura/patrimonio-uruguay/patrimonio-cultural-inmaterial-del-uruguay"
+        },
+        {
+          "title": "Musée d'art populaire José Hernández — Le cuir cru dans la collection criolla",
+          "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/prendas-con-brillo-propio-el-cuero-crudo-en-nuestra-coleccion-criolla"
+        },
+        {
+          "title": "Musée de Temirtau — Whip, objet du mois",
+          "url": "https://temirtau-museum.kz/en/news/1533-whip.html"
+        },
+        {
+          "title": "Musée-réserve de Saraishyq — Collection ethnographique",
+          "url": "https://saraishyq.kz/en/ethnographic-museum-2/"
+        },
+        {
+          "title": "Musée central d'État du Kazakhstan — Collections",
+          "url": "https://csmrk.kz/en/collections"
+        },
+        {
+          "title": "Musée régional d'Atyrau — Kamshy: where everyday life meets the sacred",
+          "url": "https://atyrau-museum.kz/exhibition_info?lang=en&pkid=1783584023933186"
+        },
+        {
+          "title": "Museums Victoria — Doug Kite, Master Leather Braider (1924–2019)",
+          "url": "https://collections.museumsvictoria.com.au/articles/15052"
+        },
+        {
+          "title": "Museums Victoria — Audio interview with Doug Kite, 11 September 2015",
+          "url": "https://collections.museumsvictoria.com.au/items/2193097"
+        },
+        {
+          "title": "Museums Victoria — Hat, Doug Kite, HT 48284",
+          "url": "https://collections.museumsvictoria.com.au/items/2183272"
+        },
+        {
+          "title": "Museums Victoria — Braces, Doug Kite, HT 48241",
+          "url": "https://collections.museumsvictoria.com.au/items/2183229"
+        },
+        {
+          "title": "Australian Museum — Missions, reserves and stations",
+          "url": "https://australian.museum/learn/first-nations/unsettled/surviving-genocide/missions-reserves-stations/"
+        },
+        {
+          "title": "Victoria and Albert Museum — The story of circus",
+          "url": "https://www.vam.ac.uk/articles/the-story-of-circus"
+        },
+        {
+          "title": "Library of Congress — Great Olympic Circus with Brothers Luigi and Giovanni Guillaume, 1846",
+          "url": "https://www.loc.gov/item/2021670964"
+        },
+        {
+          "title": "Library of Congress — Banner act",
+          "url": "https://www.loc.gov/pictures/item/98502798/"
         }
       ],
       "sections": [
@@ -1311,6 +1375,83 @@
             48,
             49,
             50
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. Río de la Plata : soguería et guasquería",
+            "en": "XXVIII. Río de la Plata: soguería and guasquería"
+          },
+          "body": {
+            "fr": "Les inventaires argentin et uruguayen décrivent des traditions de travail du cuir cru liées aux équipements équestres et à la vie rurale. Les notices de Villa Elisa et de Loreto documentent des communautés de pratique distinctes. Le ministère uruguayen rappelle les échanges entre populations autochtones et espagnoles pendant la période coloniale, ainsi que l'évolution des débouchés contemporains. Le Musée José Hernández de Buenos Aires replace ces objets dans l'histoire des collections et de la représentation du gaucho. Une appellation régionale n'est ni un brevet d'origine ni une catégorie matérielle universelle.",
+            "en": "Argentine and Uruguayan inventories describe rawhide crafts associated with equestrian equipment and rural life. Villa Elisa and Loreto records document distinct communities of practice. Uruguay's ministry notes exchanges between Indigenous and Spanish populations during the colonial period and changing contemporary markets. Buenos Aires's José Hernández Museum places these objects in the history of collections and representations of the gaucho. A regional term is neither a certificate of origin nor a universal material category."
+          },
+          "refs": [
+            51,
+            52,
+            53,
+            54
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. Kazakhstan : objets équestres et collections ethnographiques",
+            "en": "XXIX. Kazakhstan: equestrian objects and ethnographic collections"
+          },
+          "body": {
+            "fr": "Les musées de Temirtau, Saraishyq et Atyrau présentent le kamcha dans des contextes domestiques, équestres et symboliques. Les notices muséales attribuent aux objets des significations sociales et parfois rituelles ; ces interprétations doivent être rapportées aux institutions et aux communautés qui les documentent. La collection ethnographique du Musée central d'État résulte notamment de missions de collecte au Kazakhstan et dans des régions voisines. Les frontières administratives actuelles ne coïncident donc pas nécessairement avec l'aire culturelle des objets.",
+            "en": "Museums in Temirtau, Saraishyq and Atyrau present the kamcha in domestic, equestrian and symbolic contexts. Museum records assign social and sometimes ritual meanings to objects; these interpretations should be attributed to the institutions and communities documenting them. The State Central Museum's ethnographic holdings were assembled partly through collecting expeditions in Kazakhstan and neighbouring regions. Present administrative borders do not necessarily coincide with the cultural distribution of objects."
+          },
+          "refs": [
+            55,
+            56,
+            57,
+            58
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXX. Doug Kite : une biographie d'artisan conservée au musée",
+            "en": "XXX. Doug Kite: a craft biography preserved in a museum"
+          },
+          "body": {
+            "fr": "Doug Kite (1924–2019) a grandi dans l'Australie rurale avant d'exercer plusieurs métiers et de s'établir à Melbourne. Museums Victoria situe en 1984 son retour au travail du cuir et conserve un fonds associant objets finis, témoignages sonores et documents photographiques. Un entretien réalisé par Liza Dale-Hallett en septembre 2015 replace sa trajectoire dans l'histoire des transports, de l'élevage et des conditions de travail. Les vêtements et accessoires du fonds illustrent la diversité du tressage artisanal au-delà d'une seule famille de produits.",
+            "en": "Doug Kite (1924–2019) grew up in rural Australia, worked in several occupations and settled in Melbourne. Museums Victoria dates his return to leather craft to 1984 and holds finished objects alongside oral testimonies and photographic records. A September 2015 interview by Liza Dale-Hallett places his career in the history of transport, pastoral work and labour conditions. Clothing and accessories in the collection illustrate the diversity of braided craft beyond a single product family."
+          },
+          "refs": [
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXI. Australie : patrimoine pastoral et histoire sociale",
+            "en": "XXXI. Australia: pastoral heritage and social history"
+          },
+          "body": {
+            "fr": "L'histoire des métiers ruraux australiens ne se limite pas aux récits de pionniers. L'exposition Unsettled de l'Australian Museum replace certains objets de travail dans l'histoire des missions, des réserves et des stations, et dans les relations entre populations autochtones et colonisation. L'entretien de Doug Kite constitue un autre type de source, issu d'une mémoire individuelle. L'association de ces documents permet de distinguer expérience vécue, contexte collectif et interprétation muséale.",
+            "en": "Australian rural craft history extends beyond pioneering narratives. The Australian Museum's Unsettled exhibition places working objects in the history of missions, reserves and stations, and relationships between Indigenous peoples and colonisation. Doug Kite's interview provides a different kind of evidence, rooted in individual memory. Together these sources distinguish lived experience, collective context and museum interpretation."
+          },
+          "refs": [
+            63,
+            60
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXII. Le cirque comme archive de la culture équestre",
+            "en": "XXXII. Circus as an archive of equestrian culture"
+          },
+          "body": {
+            "fr": "Le Victoria and Albert Museum retrace le développement du cirque moderne à travers les affiches, costumes et documents de spectacle. Une affiche de la compagnie Guillaume datée du 24 mai 1846, conservée dans les collections numériques de la Library of Congress, témoigne de la circulation des spectacles équestres en Europe. Les sources ne permettent pas de reconstituer tous les accessoires ni les gestes des artistes. Elles documentent en revanche les programmes, la publicité, les lieux de représentation et la manière dont le spectacle était proposé au public.",
+            "en": "The Victoria and Albert Museum traces modern circus through posters, costumes and performance records. A Guillaume company poster dated 24 May 1846 in the Library of Congress digital collections documents the circulation of equestrian shows in Europe. Such sources do not establish every prop or performer movement. They do document programmes, publicity, venues and how performances were presented to audiences."
+          },
+          "refs": [
+            64,
+            65,
+            66
           ]
         }
       ]
