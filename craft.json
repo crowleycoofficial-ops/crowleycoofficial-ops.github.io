@@ -68,7 +68,7 @@
           "inventory": "FS65334",
           "url": "https://www.floridamemory.com/items/show/119324",
           "rights": "Public Domain Mark 1.0; State Archives of Florida / Stone",
-          "image": "https://www.floridamemory.com/fpc/folklife/fs65334.jpg"
+          "image": null
         }
       ],
       "artisans": [
@@ -89,6 +89,72 @@
           "url": "https://www.floridamemory.com/items/show/119324",
           "status": "historical",
           "checked": "2026-12-03"
+        }
+      ],
+      "portfolio": [
+        {
+          "file": "nagaika.webp",
+          "title": {
+            "fr": "Nagaïka d’entraînement",
+            "en": "Training nagaika"
+          },
+          "description": {
+            "fr": "Pièce de l’atelier, destinée à l’entraînement.",
+            "en": "Workshop piece intended for training."
+          },
+          "credit": "François Mathieu / Lux Ferox",
+          "rights": {
+            "fr": "Photographie fournie par l’auteur pour publication sur ce portail.",
+            "en": "Photograph provided by the author for publication on this portal."
+          }
+        },
+        {
+          "file": "book-interior.webp",
+          "title": {
+            "fr": "Du sang au spectacle — intérieur de l’ouvrage",
+            "en": "From Blood to Spectacle — interior pages"
+          },
+          "description": {
+            "fr": "Photographie de l’ouvrage ouvert, accompagné de pièces artisanales.",
+            "en": "Photograph of the open book alongside handcrafted objects."
+          },
+          "credit": "François Mathieu / Lux Ferox",
+          "rights": {
+            "fr": "Photographie fournie par l’auteur pour publication sur ce portail.",
+            "en": "Photograph provided by the author for publication on this portal."
+          }
+        },
+        {
+          "file": "bullwhip.webp",
+          "title": {
+            "fr": "Bullwhip noir et rouge",
+            "en": "Black and red bullwhip"
+          },
+          "description": {
+            "fr": "Réalisation en paracorde noire et rouge.",
+            "en": "Black and red paracord piece."
+          },
+          "credit": "François Mathieu / Lux Ferox",
+          "rights": {
+            "fr": "Photographie fournie par l’auteur pour publication sur ce portail.",
+            "en": "Photograph provided by the author for publication on this portal."
+          }
+        },
+        {
+          "file": "snakewhip.webp",
+          "title": {
+            "fr": "Snakewhip tout cuir",
+            "en": "All-leather snakewhip"
+          },
+          "description": {
+            "fr": "Réalisation en cuir.",
+            "en": "Leather piece."
+          },
+          "credit": "François Mathieu / Lux Ferox",
+          "rights": {
+            "fr": "Photographie fournie par l’auteur pour publication sur ce portail.",
+            "en": "Photograph provided by the author for publication on this portal."
+          }
         }
       ]
     },
