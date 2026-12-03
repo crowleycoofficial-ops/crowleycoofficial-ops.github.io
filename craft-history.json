@@ -1866,6 +1866,70 @@
         {
           "title": "V&A — Jewellery designs",
           "url": "https://www.vam.ac.uk/articles/jewellery-designs"
+        },
+        {
+          "title": "Mellerio — Présentation de la maison",
+          "url": "https://www.mellerio.fr/fr"
+        },
+        {
+          "title": "Boucheron — Une histoire faite de premières fois",
+          "url": "https://www.boucheron.com/fr_fr/la-maison/la-liberte-de-creer/une-histoire-faite-de-premieres-fois"
+        },
+        {
+          "title": "Van Cleef & Arpels — Les origines",
+          "url": "https://www.vancleefarpels.com/fr/fr/the-maison/timeline/origins.html"
+        },
+        {
+          "title": "Cartier — The Cartier Collection",
+          "url": "https://int.cartier.com/en/the-maison/the-story/living-heritage/the-cartier-collection.html"
+        },
+        {
+          "title": "Van Cleef & Arpels — Le Serti Mystérieux",
+          "url": "https://the-collection.vancleefarpels.com/fr/corpus/le-serti-mysterieux/"
+        },
+        {
+          "title": "Fabergé — Histoire de la maison",
+          "url": "https://www.faberge.com/pages/history"
+        },
+        {
+          "title": "Royal Collection Trust — Fabergé",
+          "url": "https://www.rct.uk/collection/topics/faberge"
+        },
+        {
+          "title": "Buccellati — Histoire de la maison",
+          "url": "https://www.buccellati.com/fr_fr/maison-history"
+        },
+        {
+          "title": "The Met — Hairpin, Ming dynasty, 26.202.3",
+          "url": "https://www.metmuseum.org/art/collection/search/60860"
+        },
+        {
+          "title": "The Met — Hair Pin, 15.95.183",
+          "url": "https://www.metmuseum.org/art/collection/search/60802"
+        },
+        {
+          "title": "The Met — Hairpin, 34.64.4",
+          "url": "https://www.metmuseum.org/art/collection/search/60876"
+        },
+        {
+          "title": "LACMA — Polished to Perfection: Japanese Cloisonné",
+          "url": "https://www.lacma.org/art/exhibition/polished-perfection-japanese-cloisonne-collection-donald-k-gerber-and-sueann-e"
+        },
+        {
+          "title": "V&A — Enamels",
+          "url": "https://www.vam.ac.uk/collections/enamels"
+        },
+        {
+          "title": "The Met — Treasury of the World: Jeweled Arts of Mughal India (2001)",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2001/jeweled-arts-of-mughal-india"
+        },
+        {
+          "title": "Banco de la República — Museo del Oro",
+          "url": "https://www.banrep.gov.co/es/sucursales/museo-oro"
+        },
+        {
+          "title": "Banco de la República — Colecciones",
+          "url": "https://colecciones.banrepcultural.org/"
         }
       ],
       "sections": [
@@ -2059,6 +2123,96 @@
           "refs": [
             20,
             1
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Cartier, Boucheron, Mellerio et Van Cleef & Arpels : les maisons parisiennes",
+            "en": "XV. Cartier, Boucheron, Mellerio and Van Cleef & Arpels: the Parisian houses"
+          },
+          "body": {
+            "fr": "Mellerio rattache son histoire familiale à 1613, une date qui ne doit pas être confondue avec celle d'une société commerciale moderne. Boucheron date sa fondation de 1858 et son installation au 26 place Vendôme de 1893 ; Van Cleef & Arpels ouvre en 1906. La Collection Cartier, entreprise à partir d'une acquisition en 1973, rassemble plus de 3 000 objets selon la maison. Les archives de création, de commande et de production permettent de distinguer le rôle de la marque, des dessinateurs et des ateliers sous-traitants, notamment l'atelier Langlois dans l'histoire du Serti Mystérieux. Les chronologies des maisons constituent des sources de première main sur leur propre récit, et non des évaluations indépendantes.",
+            "en": "Mellerio traces its family history to 1613, a date not equivalent to incorporation of a modern company. Boucheron dates its foundation to 1858 and its move to 26 Place Vendôme to 1893; Van Cleef & Arpels opened in 1906. Cartier's collection, begun with an acquisition in 1973, holds over 3,000 objects according to the house. Design, commission and production records distinguish brands, designers and subcontractors, including the Langlois workshop in the history of Mystery Set jewellery. Corporate timelines are primary sources for their own accounts, not independent assessments."
+          },
+          "refs": [
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Fabergé et Buccellati : ateliers, commandes et réinterprétation du patrimoine",
+            "en": "XVI. Fabergé and Buccellati: workshops, commissions and reinterpretation of heritage"
+          },
+          "body": {
+            "fr": "Gustav Fabergé fonde son atelier à Saint-Pétersbourg en 1842. Les œuvres de la firme historique, notamment celles conservées par le Royal Collection Trust, témoignent de la division du travail entre créateurs et ateliers spécialisés et de commandes internationales. La marque actuelle et la firme historique ne doivent pas être assimilées sans examen de leur histoire juridique. Mario Buccellati ouvre sa boutique milanaise en 1919. La maison documente ses recherches sur les textures de dentelle métallique et les références à l'orfèvrerie ancienne, dont les coupes inspirées du trésor de Boscoreale.",
+            "en": "Gustav Fabergé founded his workshop in Saint Petersburg in 1842. The historic firm's works, including those in the Royal Collection, document divisions of labour and international commissions. The current brand and historic firm should not be equated without examining their legal history. Mario Buccellati opened his Milan shop in 1919. The house documents its metal lace-like textures and references to historic goldsmithing, including cups inspired by the Boscoreale treasure."
+          },
+          "refs": [
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Chine : les parures capillaires et les matériaux composites",
+            "en": "XVII. China: hair ornaments and composite materials"
+          },
+          "body": {
+            "fr": "Le Met conserve une épingle en or de la dynastie Ming (26.202.3), une épingle en argent doré du XVIIe siècle ou antérieure (34.64.4), et un ornement des XVIIIe–XIXe siècles associant or et pierres naturelles et artificielles (15.95.183). Ces notices illustrent la diversité des métaux, des décors et des assemblages. La présence d'un matériau précieux ne suffit ni à établir le rang social de son propriétaire ni à identifier la technique de fabrication. Les catalogues conservent les incertitudes de datation.",
+            "en": "The Met holds a Ming gold hairpin (26.202.3), a gilt-silver hairpin from the seventeenth century or earlier (34.64.4), and an eighteenth–nineteenth-century ornament combining gold and natural and artificial stones (15.95.183). These records illustrate diverse metals, decorations and assemblies. Precious material alone does not establish an owner's status or a manufacturing method. Catalogues retain dating uncertainty."
+          },
+          "refs": [
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Japon : l'orfèvrerie et les émaux de l'époque Meiji",
+            "en": "XVIII. Japan: metalwork and Meiji-period enamels"
+          },
+          "body": {
+            "fr": "L'exposition Polished to Perfection du LACMA documente l'essor des émaux cloisonnés japonais au XIXe siècle et l'âge d'or situé approximativement entre 1880 et 1910. Namikawa Yasuyuki, Namikawa Sōsuke, Hayashi Kodenji et Kawade Shibatarō représentent plusieurs orientations stylistiques. Le fonds d'émaux du V&A permet d'élargir la comparaison à d'autres régions. Le cloisonné sur vase et l'émaillage de bijou présentent des contraintes distinctes de géométrie, de support et d'assemblage.",
+            "en": "LACMA's Polished to Perfection exhibition documents the nineteenth-century expansion of Japanese cloisonné enamel and its golden age, approximately 1880–1910. Namikawa Yasuyuki, Namikawa Sōsuke, Hayashi Kodenji and Kawade Shibatarō represent different stylistic approaches. The V&A enamel collection supports comparison across regions. Vessel cloisonné and jewellery enamelling present distinct constraints in geometry, substrate and assembly."
+          },
+          "refs": [
+            32,
+            33
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Inde : spécialisation des ateliers et circulation des gemmes",
+            "en": "XIX. India: workshop specialisation and gemstone circulation"
+          },
+          "body": {
+            "fr": "L'exposition Treasury of the World (2001) du Met examine les arts précieux moghols, le commerce des gemmes et la sculpture des pierres dures. Les enquêtes du V&A à Jaipur et Mumbai montrent la spécialisation des intervenants dans le kundan et l'émaillage. Les matières provenant de régions éloignées ne prouvent pas à elles seules le lieu de production d'un bijou. Il faut distinguer provenance des pierres, fabrication, circulation et histoire de collection.",
+            "en": "The Met's 2001 Treasury of the World exhibition examines Mughal jewelled arts, gemstone trade and hardstone carving. V&A documentation from Jaipur and Mumbai shows occupational specialisation in kundan and enamelling. Materials from distant regions do not alone establish where a jewel was made. Stone provenance, manufacture, circulation and collecting history are separate questions."
+          },
+          "refs": [
+            34,
+            11
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Afrique occidentale et Colombie : orfèvrerie et histoire des collections",
+            "en": "XX. West Africa and Colombia: goldworking and collection history"
+          },
+          "body": {
+            "fr": "Les arts asante étudiés par le Met et les collections archéologiques du Museo del Oro de Bogotá éclairent des contextes historiques très différents. Les objets précolombiens doivent être rapportés à leur région et leur chronologie, plutôt qu'à une catégorie unique de l'or américain. Le musée colombien conserve également d'autres matières archéologiques et publie des notices en ligne. Ses conditions de réutilisation des images doivent être respectées : les liens aux collections ne constituent pas une autorisation de reproduction commerciale.",
+            "en": "Asante arts studied by the Met and the archaeological collections of Bogotá's Museo del Oro illuminate very different historical contexts. Pre-Columbian objects should be related to region and chronology rather than a single category of American gold. The Colombian museum also preserves other archaeological materials and publishes online records. Its image reuse terms must be respected: linking to collections does not grant commercial reproduction rights."
+          },
+          "refs": [
+            18,
+            35,
+            36
           ]
         }
       ]

@@ -5393,6 +5393,36 @@
           "url": "https://www.metmuseum.org/art/collection/search/312879",
           "rights": "Public Domain / The Met Open Access — catalogue record",
           "image": ""
+        },
+        {
+          "title": "Hairpin",
+          "creator": "Chinese, maker unknown",
+          "date": "Ming dynasty (1368–1644)",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "26.202.3",
+          "url": "https://www.metmuseum.org/art/collection/search/60860",
+          "rights": "Public Domain / The Met Open Access — catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Hair Pin",
+          "creator": "Chinese, maker unknown",
+          "date": "18th–19th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "15.95.183",
+          "url": "https://www.metmuseum.org/art/collection/search/60802",
+          "rights": "Public Domain / The Met Open Access — catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Hairpin — gilt silver",
+          "creator": "Chinese, maker unknown",
+          "date": "17th century or earlier",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "34.64.4",
+          "url": "https://www.metmuseum.org/art/collection/search/60876",
+          "rights": "Public Domain / The Met Open Access — catalogue record only",
+          "image": ""
         }
       ],
       "artisans": [
@@ -5755,6 +5785,438 @@
           "url": "https://www.homofaber.com/en/artisans?craft=Goldsmithing",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Yoshitsugu Kamikawa — Nisshin Kikinzoku",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie d'argent",
+            "en": "Silversmithing"
+          },
+          "evidence": {
+            "fr": "Profil individuel Homo Faber : douzième génération de l'atelier de Taito, Tokyo.",
+            "en": "Individual Homo Faber profile: twelfth generation of the Taito workshop, Tokyo."
+          },
+          "url": "https://www.homofaber.com/en/artisans/kamikawa-yoshitsugu-wn509t",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Katherine Mary Pichulik — Pichulik",
+          "country": {
+            "fr": "Afrique du Sud",
+            "en": "South Africa"
+          },
+          "specialty": {
+            "fr": "Bijou contemporain, fibres et matériaux mixtes",
+            "en": "Contemporary jewellery, fibres and mixed media"
+          },
+          "evidence": {
+            "fr": "Profil individuel Homo Faber : atelier fondé en 2012 au Cap ; matériaux non conventionnels.",
+            "en": "Individual Homo Faber profile: workshop established in Cape Town in 2012; unconventional materials."
+          },
+          "url": "https://www.homofaber.com/en/artisans/pichulik-jewellery_making-cape_town",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Melania Crocco",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Bijou d'auteur",
+            "en": "Studio jewellery"
+          },
+          "evidence": {
+            "fr": "Profil individuel Homo Faber : carrière depuis 1997, atelier milanais et collaborations.",
+            "en": "Individual Homo Faber profile: career since 1997, Milan studio and collaborations."
+          },
+          "url": "https://www.homofaber.com/en/artisans/melania-crocco-jewellery-making-italy",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Lito",
+          "country": {
+            "fr": "Grèce",
+            "en": "Greece"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Athens ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Athens; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Sowon Joo",
+          "country": {
+            "fr": "Corée du Sud",
+            "en": "South Korea"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Seongnam-si ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Seongnam-si; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Namkyung Lee",
+          "country": {
+            "fr": "Corée du Sud",
+            "en": "South Korea"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Seoul ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Seoul; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "RomoHerrera",
+          "country": {
+            "fr": "Mexique",
+            "en": "Mexico"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Taxco de Alarcón ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Taxco de Alarcón; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Chao-Hsien Kuo",
+          "country": {
+            "fr": "Finlande",
+            "en": "Finland"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Lahti ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Lahti; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Märta Mattsson",
+          "country": {
+            "fr": "Suède",
+            "en": "Sweden"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Gothenburg ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Gothenburg; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Jenny Jansson",
+          "country": {
+            "fr": "Suède",
+            "en": "Sweden"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Gothenburg ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Gothenburg; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Donald Friedlich",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Madison ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Madison; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Barbara Heinrich",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Rochester ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Rochester; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Karin Seufert",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Berlin ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Berlin; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Gabrielle Desmarais",
+          "country": {
+            "fr": "Canada",
+            "en": "Canada"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Chambly ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Chambly; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Kayo Saito",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Ramsgate ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Ramsgate; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Xiaozhe Huang",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Venice ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Venice; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Raquel De la Torre Serrano",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Toledo ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Toledo; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Eva Burton",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Bilbao ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Bilbao; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Catherine Rochtus",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Wijnegem ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Wijnegem; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Isabelle Carpentier",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée du répertoire Homo Faber, Brussels ; profil individuel non examiné.",
+            "en": "Homo Faber directory entry, Brussels; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Namikawa Yasuyuki (1845–1927)",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Émail cloisonné, arts du métal",
+            "en": "Cloisonné enamelling, metal arts"
+          },
+          "evidence": {
+            "fr": "Maître historique (1845–1927) identifié par le LACMA dans l'exposition Polished to Perfection ; métier connexe à l'orfèvrerie.",
+            "en": "Historic master (1845–1927) identified by LACMA in Polished to Perfection; craft related to goldsmithing."
+          },
+          "url": "https://www.lacma.org/art/exhibition/polished-perfection-japanese-cloisonne-collection-donald-k-gerber-and-sueann-e",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Namikawa Sōsuke (1847–1919)",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Émail cloisonné, arts du métal",
+            "en": "Cloisonné enamelling, metal arts"
+          },
+          "evidence": {
+            "fr": "Maître historique (1847–1919) identifié par le LACMA dans l'exposition Polished to Perfection ; métier connexe à l'orfèvrerie.",
+            "en": "Historic master (1847–1919) identified by LACMA in Polished to Perfection; craft related to goldsmithing."
+          },
+          "url": "https://www.lacma.org/art/exhibition/polished-perfection-japanese-cloisonne-collection-donald-k-gerber-and-sueann-e",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Hayashi Kodenji (1831–1915)",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Émail cloisonné, arts du métal",
+            "en": "Cloisonné enamelling, metal arts"
+          },
+          "evidence": {
+            "fr": "Maître historique (1831–1915) identifié par le LACMA dans l'exposition Polished to Perfection ; métier connexe à l'orfèvrerie.",
+            "en": "Historic master (1831–1915) identified by LACMA in Polished to Perfection; craft related to goldsmithing."
+          },
+          "url": "https://www.lacma.org/art/exhibition/polished-perfection-japanese-cloisonne-collection-donald-k-gerber-and-sueann-e",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Kawade Shibatarō (1856–1921)",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Émail cloisonné, arts du métal",
+            "en": "Cloisonné enamelling, metal arts"
+          },
+          "evidence": {
+            "fr": "Maître historique (1856–1921) identifié par le LACMA dans l'exposition Polished to Perfection ; métier connexe à l'orfèvrerie.",
+            "en": "Historic master (1856–1921) identified by LACMA in Polished to Perfection; craft related to goldsmithing."
+          },
+          "url": "https://www.lacma.org/art/exhibition/polished-perfection-japanese-cloisonne-collection-donald-k-gerber-and-sueann-e",
+          "status": "historical",
+          "checked": "2026-12-03"
         }
       ],
       "workshop": [
@@ -5901,6 +6363,172 @@
             {
               "title": "V&A — A history of jewellery",
               "url": "https://www.vam.ac.uk/articles/a-history-of-jewellery"
+            }
+          ]
+        },
+        {
+          "id": "instrumental-gemology",
+          "title": {
+            "fr": "Gemmologie instrumentale : spectroscopies et analyse des phases",
+            "en": "Instrumental gemology: spectroscopy and phase analysis"
+          },
+          "body": {
+            "fr": "UV-Vis-NIR mesure l'absorption optique liée notamment aux centres colorés ; FTIR révèle des signatures vibrationnelles et certains traitements ; Raman caractérise des vibrations de réseau et des inclusions ; la photoluminescence mesure l'émission de centres excités et renseigne sur des défauts cristallins. La diffraction X identifie les phases cristallines. Ces méthodes sont complémentaires. La fluorescence peut masquer un signal Raman ; orientation, géométrie de mesure, étalonnage et bases de référence influencent les interprétations. Une identification de phase ne démontre pas à elle seule une origine géographique ou naturelle.",
+            "en": "UV-Vis-NIR measures optical absorption associated with colour centres; FTIR reveals vibrational signatures and certain treatments; Raman characterises lattice vibrations and inclusions; photoluminescence measures emission from excited centres and reveals crystal defects. X-ray diffraction identifies crystalline phases. These methods are complementary. Fluorescence can obscure Raman signals; orientation, measurement geometry, calibration and reference databases affect interpretation. Phase identification alone does not establish geographical or natural origin."
+          },
+          "sources": [
+            {
+              "title": "GIA — Scientific Instruments Help Researchers Tell Gem Stories",
+              "url": "https://www.gia.edu/research-instruments"
+            },
+            {
+              "title": "Jin et al. (2024) — Application of UV-Vis-NIR Spectroscopy to Gemology",
+              "url": "https://www.gia.edu/gems-gemology/winter-2024-uv-vis-nir-spectroscopy"
+            },
+            {
+              "title": "Breeding & Ahline (2024) — Infrared Spectroscopy and Its Use in Gemology",
+              "url": "https://www.gia.edu/gems-gemology/winter-2024-infrared-spectroscopy"
+            },
+            {
+              "title": "Jin & Smith (2024) — Raman Spectroscopy and X-Ray Diffraction",
+              "url": "https://www.gia.edu/gems-gemology/winter-2024-raman-spectroscopy-and-xrd"
+            },
+            {
+              "title": "Eaton-Magaña et al. (2024) — Photoluminescence Spectroscopy",
+              "url": "https://www.gia.edu/gems-gemology/winter-2024-photoluminescence-spectroscopy"
+            }
+          ]
+        },
+        {
+          "id": "lapidary-setting",
+          "title": {
+            "fr": "Lapidairerie et sertissage : géométrie, optique et assemblage",
+            "en": "Lapidary and setting: geometry, optics and assembly"
+          },
+          "body": {
+            "fr": "Le facettage organise les surfaces d'une gemme selon sa géométrie et ses propriétés optiques. L'angle critique de réflexion totale à une interface gemme-air suit theta_c = arcsin(1/n), pour un milieu homogène d'indice n supérieur à 1 ; il ne définit pas à lui seul les angles optimaux de taille. Le rendement matière, les inclusions, le clivage et l'anisotropie imposent d'autres contraintes. Les sertis à griffes, clos, grains et rail répartissent différemment les contacts entre métal et pierre. La stabilité, l'accessibilité de la lumière et la maintenance doivent être évaluées pour chaque dessin.",
+            "en": "Faceting organises gem surfaces according to geometry and optical properties. The critical angle for total internal reflection at a gem-air interface follows theta_c = arcsin(1/n), for a homogeneous medium with refractive index n above 1; it does not alone prescribe optimal cut angles. Yield, inclusions, cleavage and anisotropy impose other constraints. Prong, bezel, bead and channel settings distribute contacts between metal and stone differently. Stability, light access and maintenance must be assessed for each design."
+          },
+          "sources": [
+            {
+              "title": "International Gem Society — Lapidary Fundamentals: Gemstone Faceting",
+              "url": "https://www.gemsociety.org/article/lapidary-fundamentals-gemstone-faceting/"
+            },
+            {
+              "title": "Haute École de Joaillerie — Formations",
+              "url": "https://hauteecoledejoaillerie.com/formations/"
+            },
+            {
+              "title": "V&A — Traditional Indian jewellery making",
+              "url": "https://www.vam.ac.uk/articles/traditional-indian-jewellery-making"
+            }
+          ]
+        },
+        {
+          "id": "advanced-metallurgy",
+          "title": {
+            "fr": "Métallurgie avancée : microstructure et défauts",
+            "en": "Advanced metallurgy: microstructure and defects"
+          },
+          "body": {
+            "fr": "La composition d'un alliage, son histoire thermique et ses déformations déterminent sa microstructure. Écrouissage, recristallisation, taille de grain, ségrégation et porosité influencent dureté, ductilité et comportement de surface. Une même teneur nominale en métal précieux n'impose pas une microstructure identique. Pour comparer des alliages, conserver leur composition exacte, état métallurgique, méthode d'essai et incertitude. Les fiches commerciales constituent des données déclarées ; elles ne remplacent pas un essai sur la pièce produite.",
+            "en": "Alloy composition, thermal history and deformation determine microstructure. Work hardening, recrystallisation, grain size, segregation and porosity affect hardness, ductility and surface behaviour. Equal nominal precious-metal content does not imply identical microstructure. Alloy comparisons should preserve exact composition, metallurgical condition, test method and uncertainty. Commercial datasheets are declared data, not a substitute for testing the manufactured part."
+          },
+          "sources": [
+            {
+              "title": "Thermophysical Consolidation and Dimensional Fidelity in Precious Metal Additive Manufacturing (2026)",
+              "url": "https://www.mdpi.com/2673-7264/6/3/53"
+            },
+            {
+              "title": "Legor — Alliages maîtres",
+              "url": "https://legor.com/fr/alliages/"
+            },
+            {
+              "title": "Francéclat — Espace fabrication",
+              "url": "https://franceclat.fr/thematiques/performance-industrielle/espace-fabrication"
+            }
+          ]
+        },
+        {
+          "id": "digital-manufacturing",
+          "title": {
+            "fr": "CAO, prototypage et fabrication additive métallique",
+            "en": "CAD, prototyping and metal additive manufacturing"
+          },
+          "body": {
+            "fr": "Une chaîne numérique sépare le modèle paramétrique, la géométrie exportée, la préparation de fabrication et le contrôle de la pièce. L'impression d'un modèle sacrificiel destiné à la cire perdue est distincte de l'impression directe du métal. En fusion laser sur lit de poudre, la consolidation se produit pendant la fabrication ; en jet de liant, la consolidation métallique dépend des opérations ultérieures de déliantage et de frittage. Le retrait, les supports, les contraintes résiduelles et la rugosité doivent être évalués selon le procédé. Francéclat documente des travaux sur la CAO algorithmique et les poudres précieuses ; aucune performance universelle n'en est déduite.",
+            "en": "A digital workflow separates the parametric model, exported geometry, production preparation and part inspection. Printing a sacrificial investment-casting pattern differs from directly printing metal. Laser powder-bed fusion consolidates material during fabrication; binder jetting relies on later debinding and sintering for metallic consolidation. Shrinkage, supports, residual stress and roughness require process-specific assessment. Francéclat documents work on algorithmic CAD and precious powders; no universal performance claim follows."
+          },
+          "sources": [
+            {
+              "title": "Francéclat — Espace fabrication",
+              "url": "https://franceclat.fr/thematiques/performance-industrielle/espace-fabrication"
+            },
+            {
+              "title": "Francéclat — Fabrication additive en métaux précieux",
+              "url": "https://franceclat.fr/thematiques/tech-infos/fabrication-additive-en-metaux-precieux"
+            },
+            {
+              "title": "Réseau CTI — Francéclat",
+              "url": "https://reseau-cti.com/cti/comite-franceclat/"
+            },
+            {
+              "title": "Thermophysical Consolidation and Dimensional Fidelity in Precious Metal Additive Manufacturing (2026)",
+              "url": "https://www.mdpi.com/2673-7264/6/3/53"
+            }
+          ]
+        },
+        {
+          "id": "investment-casting",
+          "title": {
+            "fr": "Microfusion et cire perdue : chaîne de production et contrôle",
+            "en": "Precision investment casting: production chain and control"
+          },
+          "body": {
+            "fr": "La fonte à cire perdue comprend la création d'un modèle, sa reproduction éventuelle, l'intégration à une grappe, la préparation du moule réfractaire, l'élimination du modèle, la coulée et les opérations de finition. Les principaux problèmes de qualité comprennent remplissage incomplet, porosités de gaz ou de retrait, inclusions et écarts dimensionnels. Leur diagnostic exige des données sur le matériau, le moule, la géométrie et le cycle thermique. Les moyens de simulation et de contrôle complètent l'expérience d'atelier ; températures et paramètres doivent être adaptés aux alliages et équipements documentés.",
+            "en": "Investment casting includes pattern creation, optional replication, tree assembly, refractory mould preparation, pattern removal, pouring and finishing. Quality issues include incomplete filling, gas or shrinkage porosity, inclusions and dimensional deviations. Diagnosis requires material, mould, geometry and thermal-cycle data. Simulation and inspection complement workshop experience; temperatures and parameters must match documented alloys and equipment."
+          },
+          "sources": [
+            {
+              "title": "Francéclat — Espace fabrication",
+              "url": "https://franceclat.fr/thematiques/performance-industrielle/espace-fabrication"
+            },
+            {
+              "title": "Réseau CTI — Francéclat",
+              "url": "https://reseau-cti.com/cti/comite-franceclat/"
+            },
+            {
+              "title": "Thermophysical Consolidation and Dimensional Fidelity in Precious Metal Additive Manufacturing (2026)",
+              "url": "https://www.mdpi.com/2673-7264/6/3/53"
+            }
+          ]
+        },
+        {
+          "id": "industry-network",
+          "title": {
+            "fr": "Organisation industrielle, sous-traitance et fournisseurs",
+            "en": "Industrial organisation, subcontracting and suppliers"
+          },
+          "body": {
+            "fr": "Une manufacture intégrée et un atelier indépendant ne répartissent pas de la même façon conception, fabrication, sertissage et contrôles. Les fournisseurs d'alliages, façonniers et centres techniques remplissent des rôles différents. La traçabilité conserve les références de lots, compositions déclarées, opérations sous-traitées et contrôles de réception. AJNOR et Legor sont des exemples de prestataires commerciaux identifiés ; Francéclat est un centre technique et la Haute École de Joaillerie un organisme de formation. Le référencement n'implique ni recommandation ni vérification de leur performance commerciale.",
+            "en": "An integrated manufacturer and an independent workshop distribute design, production, setting and inspection differently. Alloy suppliers, contract manufacturers and technical centres perform distinct roles. Traceability retains batch references, declared composition, outsourced operations and incoming inspection. AJNOR and Legor are examples of identified commercial providers; Francéclat is a technical centre and the Haute École de Joaillerie a training institution. Listing does not imply endorsement or verification of commercial performance."
+          },
+          "sources": [
+            {
+              "title": "AJNOR — Manufacture de bijouterie-joaillerie",
+              "url": "https://www.ajnor.fr/"
+            },
+            {
+              "title": "Legor — Alliages maîtres",
+              "url": "https://legor.com/fr/alliages/"
+            },
+            {
+              "title": "Réseau CTI — Francéclat",
+              "url": "https://reseau-cti.com/cti/comite-franceclat/"
+            },
+            {
+              "title": "Haute École de Joaillerie — Formations",
+              "url": "https://hauteecoledejoaillerie.com/formations/"
             }
           ]
         }
@@ -6087,6 +6715,357 @@
             "en": "Directory of jewellery craftspeople and designers."
           },
           "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making"
+        },
+        {
+          "id": "cartier-collection",
+          "kind": {
+            "fr": "Maison · Archives institutionnelles",
+            "en": "House · Corporate archives"
+          },
+          "title": "Cartier — Collection historique",
+          "description": {
+            "fr": "Source patrimoniale publiée par la maison ; non assimilée à une expertise indépendante.",
+            "en": "Heritage source published by the house; not an independent assessment."
+          },
+          "url": "https://int.cartier.com/en/the-maison/the-story/living-heritage/the-cartier-collection.html"
+        },
+        {
+          "id": "boucheron-history",
+          "kind": {
+            "fr": "Maison · Archives institutionnelles",
+            "en": "House · Corporate archives"
+          },
+          "title": "Boucheron — Chronologie",
+          "description": {
+            "fr": "Source patrimoniale publiée par la maison ; non assimilée à une expertise indépendante.",
+            "en": "Heritage source published by the house; not an independent assessment."
+          },
+          "url": "https://www.boucheron.com/fr_fr/la-maison/la-liberte-de-creer/une-histoire-faite-de-premieres-fois"
+        },
+        {
+          "id": "mellerio-history",
+          "kind": {
+            "fr": "Maison · Archives institutionnelles",
+            "en": "House · Corporate archives"
+          },
+          "title": "Mellerio — Histoire familiale",
+          "description": {
+            "fr": "Source patrimoniale publiée par la maison ; non assimilée à une expertise indépendante.",
+            "en": "Heritage source published by the house; not an independent assessment."
+          },
+          "url": "https://www.mellerio.fr/fr"
+        },
+        {
+          "id": "vca-history",
+          "kind": {
+            "fr": "Maison · Archives institutionnelles",
+            "en": "House · Corporate archives"
+          },
+          "title": "Van Cleef & Arpels — Origines",
+          "description": {
+            "fr": "Source patrimoniale publiée par la maison ; non assimilée à une expertise indépendante.",
+            "en": "Heritage source published by the house; not an independent assessment."
+          },
+          "url": "https://www.vancleefarpels.com/fr/fr/the-maison/timeline/origins.html"
+        },
+        {
+          "id": "faberge-history",
+          "kind": {
+            "fr": "Maison · Archives institutionnelles",
+            "en": "House · Corporate archives"
+          },
+          "title": "Fabergé — Histoire",
+          "description": {
+            "fr": "Source patrimoniale publiée par la maison ; non assimilée à une expertise indépendante.",
+            "en": "Heritage source published by the house; not an independent assessment."
+          },
+          "url": "https://www.faberge.com/pages/history"
+        },
+        {
+          "id": "buccellati-history",
+          "kind": {
+            "fr": "Maison · Archives institutionnelles",
+            "en": "House · Corporate archives"
+          },
+          "title": "Buccellati — Chronologie",
+          "description": {
+            "fr": "Source patrimoniale publiée par la maison ; non assimilée à une expertise indépendante.",
+            "en": "Heritage source published by the house; not an independent assessment."
+          },
+          "url": "https://www.buccellati.com/fr_fr/maison-history"
+        },
+        {
+          "id": "mystery-set",
+          "kind": {
+            "fr": "Archives techniques",
+            "en": "Technical archives"
+          },
+          "title": "Van Cleef & Arpels — Serti Mystérieux",
+          "description": {
+            "fr": "Histoire du sertissage et de la collaboration avec l'atelier Langlois.",
+            "en": "History of setting and collaboration with the Langlois workshop."
+          },
+          "url": "https://the-collection.vancleefarpels.com/fr/corpus/le-serti-mysterieux/"
+        },
+        {
+          "id": "royal-faberge",
+          "kind": {
+            "fr": "Collection · Royaume-Uni",
+            "en": "Collection · United Kingdom"
+          },
+          "title": "Royal Collection Trust — Fabergé",
+          "description": {
+            "fr": "Collection historique et documentation institutionnelle.",
+            "en": "Historic collection and institutional documentation."
+          },
+          "url": "https://www.rct.uk/collection/topics/faberge"
+        },
+        {
+          "id": "china-ming",
+          "kind": {
+            "fr": "Musée · Chine",
+            "en": "Museum · China"
+          },
+          "title": "The Met — Épingle Ming",
+          "description": {
+            "fr": "Notice 26.202.3, or, dynastie Ming.",
+            "en": "Record 26.202.3, gold, Ming dynasty."
+          },
+          "url": "https://www.metmuseum.org/art/collection/search/60860"
+        },
+        {
+          "id": "japanese-cloisonne",
+          "kind": {
+            "fr": "Exposition · Japon",
+            "en": "Exhibition · Japan"
+          },
+          "title": "LACMA — Polished to Perfection",
+          "description": {
+            "fr": "Exposition d'émaux japonais et biographies des maîtres.",
+            "en": "Japanese enamel exhibition and master biographies."
+          },
+          "url": "https://www.lacma.org/art/exhibition/polished-perfection-japanese-cloisonne-collection-donald-k-gerber-and-sueann-e"
+        },
+        {
+          "id": "enamel-collections",
+          "kind": {
+            "fr": "Musée · International",
+            "en": "Museum · International"
+          },
+          "title": "V&A — Enamels",
+          "description": {
+            "fr": "Collections d'émaux de plusieurs régions et périodes.",
+            "en": "Enamel collections from multiple regions and periods."
+          },
+          "url": "https://www.vam.ac.uk/collections/enamels"
+        },
+        {
+          "id": "mughal-treasury",
+          "kind": {
+            "fr": "Exposition · Inde",
+            "en": "Exhibition · India"
+          },
+          "title": "The Met — Treasury of the World",
+          "description": {
+            "fr": "Arts précieux moghols, exposition de 2001.",
+            "en": "Mughal jewelled arts, 2001 exhibition."
+          },
+          "url": "https://www.metmuseum.org/exhibitions/listings/2001/jeweled-arts-of-mughal-india"
+        },
+        {
+          "id": "museo-oro",
+          "kind": {
+            "fr": "Musée · Colombie",
+            "en": "Museum · Colombia"
+          },
+          "title": "Museo del Oro — Bogotá",
+          "description": {
+            "fr": "Conservation et recherche archéologiques.",
+            "en": "Archaeological conservation and research."
+          },
+          "url": "https://www.banrep.gov.co/es/sucursales/museo-oro"
+        },
+        {
+          "id": "oro-catalogue",
+          "kind": {
+            "fr": "Catalogue · Colombie",
+            "en": "Catalogue · Colombia"
+          },
+          "title": "Banco de la República — Collections",
+          "description": {
+            "fr": "Catalogue en ligne ; conditions de reproduction propres au site.",
+            "en": "Online catalogue; site-specific reuse terms."
+          },
+          "url": "https://colecciones.banrepcultural.org/"
+        },
+        {
+          "id": "gia-instruments",
+          "kind": {
+            "fr": "Laboratoire · Gemmologie",
+            "en": "Laboratory · Gemology"
+          },
+          "title": "GIA — Instruments scientifiques",
+          "description": {
+            "fr": "Présentation des techniques analytiques.",
+            "en": "Overview of analytical techniques."
+          },
+          "url": "https://www.gia.edu/research-instruments"
+        },
+        {
+          "id": "gia-uv-vis",
+          "kind": {
+            "fr": "Article · 2024",
+            "en": "Article · 2024"
+          },
+          "title": "Jin et al. (2024) — Application of UV-Vis-NIR Spectroscopy to Gemology",
+          "description": {
+            "fr": "Spectroscopie d'absorption UV-visible-proche infrarouge.",
+            "en": "UV-visible-near infrared absorption spectroscopy."
+          },
+          "url": "https://www.gia.edu/gems-gemology/winter-2024-uv-vis-nir-spectroscopy"
+        },
+        {
+          "id": "gia-ftir",
+          "kind": {
+            "fr": "Article · 2024",
+            "en": "Article · 2024"
+          },
+          "title": "Breeding & Ahline (2024) — Infrared Spectroscopy and Its Use in Gemology",
+          "description": {
+            "fr": "Identification par spectroscopie infrarouge.",
+            "en": "Infrared spectroscopic identification."
+          },
+          "url": "https://www.gia.edu/gems-gemology/winter-2024-infrared-spectroscopy"
+        },
+        {
+          "id": "gia-raman",
+          "kind": {
+            "fr": "Article · 2024",
+            "en": "Article · 2024"
+          },
+          "title": "Jin & Smith (2024) — Raman Spectroscopy and X-Ray Diffraction",
+          "description": {
+            "fr": "Identification des phases minérales.",
+            "en": "Mineral phase identification."
+          },
+          "url": "https://www.gia.edu/gems-gemology/winter-2024-raman-spectroscopy-and-xrd"
+        },
+        {
+          "id": "gia-pl",
+          "kind": {
+            "fr": "Article · 2024",
+            "en": "Article · 2024"
+          },
+          "title": "Eaton-Magaña et al. (2024) — Photoluminescence Spectroscopy",
+          "description": {
+            "fr": "Analyse des défauts cristallins et de la luminescence.",
+            "en": "Crystal defect and luminescence analysis."
+          },
+          "url": "https://www.gia.edu/gems-gemology/winter-2024-photoluminescence-spectroscopy"
+        },
+        {
+          "id": "igs-lapidary",
+          "kind": {
+            "fr": "Formation · Lapidairerie",
+            "en": "Training · Lapidary"
+          },
+          "title": "International Gem Society — Gemstone Faceting",
+          "description": {
+            "fr": "Introduction aux opérations et au vocabulaire du facettage.",
+            "en": "Introduction to faceting operations and terminology."
+          },
+          "url": "https://www.gemsociety.org/article/lapidary-fundamentals-gemstone-faceting/"
+        },
+        {
+          "id": "hej",
+          "kind": {
+            "fr": "École · France",
+            "en": "School · France"
+          },
+          "title": "Haute École de Joaillerie",
+          "description": {
+            "fr": "Formations en bijouterie, sertissage, gemmologie et lapidairerie.",
+            "en": "Training in jewellery, setting, gemology and lapidary arts."
+          },
+          "url": "https://hauteecoledejoaillerie.com/formations/"
+        },
+        {
+          "id": "franceclat-fabrication",
+          "kind": {
+            "fr": "Centre technique · France",
+            "en": "Technical centre · France"
+          },
+          "title": "Francéclat — Espace fabrication",
+          "description": {
+            "fr": "Moyens expérimentaux de fonte à cire perdue et fabrication additive.",
+            "en": "Experimental investment casting and additive manufacturing facilities."
+          },
+          "url": "https://franceclat.fr/thematiques/performance-industrielle/espace-fabrication"
+        },
+        {
+          "id": "franceclat-additive",
+          "kind": {
+            "fr": "Recherche · France",
+            "en": "Research · France"
+          },
+          "title": "Francéclat — Fabrication additive",
+          "description": {
+            "fr": "Travaux 2026 sur les poudres de métaux précieux, dont le platine.",
+            "en": "2026 work on precious-metal powders, including platinum."
+          },
+          "url": "https://franceclat.fr/thematiques/tech-infos/fabrication-additive-en-metaux-precieux"
+        },
+        {
+          "id": "franceclat-cti",
+          "kind": {
+            "fr": "Centre technique · France",
+            "en": "Technical centre · France"
+          },
+          "title": "Réseau CTI — Francéclat",
+          "description": {
+            "fr": "CAO algorithmique, simulation de fonderie et moyens de recherche.",
+            "en": "Algorithmic CAD, casting simulation and research facilities."
+          },
+          "url": "https://reseau-cti.com/cti/comite-franceclat/"
+        },
+        {
+          "id": "am-review",
+          "kind": {
+            "fr": "Article · 2026",
+            "en": "Article · 2026"
+          },
+          "title": "Thermophysical Consolidation and Dimensional Fidelity in Precious Metal Additive Manufacturing (2026)",
+          "description": {
+            "fr": "Revue sur la consolidation, la géométrie et les limites des procédés additifs.",
+            "en": "Review of consolidation, geometry and additive-process limitations."
+          },
+          "url": "https://www.mdpi.com/2673-7264/6/3/53"
+        },
+        {
+          "id": "ajnor",
+          "kind": {
+            "fr": "Manufacture · France",
+            "en": "Manufacturer · France"
+          },
+          "title": "AJNOR",
+          "description": {
+            "fr": "Façonnier industriel ; moyens et prestations déclarés par l'entreprise.",
+            "en": "Contract manufacturer; facilities and services self-reported by the company."
+          },
+          "url": "https://www.ajnor.fr/"
+        },
+        {
+          "id": "legor",
+          "kind": {
+            "fr": "Fournisseur · Italie",
+            "en": "Supplier · Italy"
+          },
+          "title": "Legor — Alliages pour joaillerie",
+          "description": {
+            "fr": "Catalogue commercial d'alliages maîtres ; données à vérifier selon le produit.",
+            "en": "Commercial master-alloy catalogue; verify product-specific data."
+          },
+          "url": "https://legor.com/fr/alliages/"
         }
       ]
     },
