@@ -13,12 +13,12 @@
       "slug": "craft",
       "code": "01 / MATTER",
       "title": {
-        "fr": "Artisanat",
-        "en": "Craftsmanship"
+        "fr": "Atelier & métiers d’art",
+        "en": "Workshop & crafts"
       },
       "description": {
-        "fr": "Matière, savoir-faire et création d’objets.",
-        "en": "Materials, craft and physical creation."
+        "fr": "Sept métiers, patrimoine muséal, annuaire des artisans et galerie.",
+        "en": "Seven crafts, museum heritage, artisan directory and portfolio."
       }
     },
     {
