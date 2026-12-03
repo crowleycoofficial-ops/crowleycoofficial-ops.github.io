@@ -1930,6 +1930,46 @@
         {
           "title": "Banco de la República — Colecciones",
           "url": "https://colecciones.banrepcultural.org/"
+        },
+        {
+          "title": "GIA — Laboratory Growth of Gem Materials and the Attempt to Replicate Nature (2024)",
+          "url": "https://www.gia.edu/gems-gemology/summer-2024-colored-stones-unearthed"
+        },
+        {
+          "title": "SSEF — A hot issue then and now: the history and future of synthetic coloured stones",
+          "url": "https://www.ssef.ch/fr/a-hot-issue-then-and-now-the-history-and-future-of-synthetic-coloured-stones/"
+        },
+        {
+          "title": "Japan Mokumegane Research Institute — History",
+          "url": "https://www.mokumegane.org/e/history.html"
+        },
+        {
+          "title": "Chris Ploof & James Binnion — Mokume Gane History and How-To (2016)",
+          "url": "https://www.santafesymposium.org/2016-santa-fe-symposium-papers/2016-mokume-gane-history-and-how-to-a-survey-of-technique"
+        },
+        {
+          "title": "James Binnion & Bryan Chaix — Old Process, New Technology (2002)",
+          "url": "https://www.santafesymposium.org/2002-santa-fe-symposium-papers/2002-old-process-new-technology-modern-mokum-gane"
+        },
+        {
+          "title": "The Met — Spoon, 65.87",
+          "url": "https://www.metmuseum.org/art/collection/search/468708"
+        },
+        {
+          "title": "The Met — Christ and the Virgin, 51.153",
+          "url": "https://www.metmuseum.org/art/collection/search/201374"
+        },
+        {
+          "title": "The Met — Ornaments, 60.160.2",
+          "url": "https://www.metmuseum.org/art/collection/search/451631"
+        },
+        {
+          "title": "The Met — Gold Jewelry Techniques: Granulation",
+          "url": "https://www.metmuseum.org/de/perspectives/gold-jewelry-techniques-granulation"
+        },
+        {
+          "title": "Niello: an Historical and Technical Survey — Antiquaries Journal",
+          "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/div-classtitleniello-an-historical-and-technical-surveydiv/2C0312F5954432A8704E3767CDF592EE"
         }
       ],
       "sections": [
@@ -2213,6 +2253,52 @@
             18,
             35,
             36
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. De Verneuil aux cristaux de laboratoire",
+            "en": "XXI. From Verneuil to laboratory-grown crystals"
+          },
+          "body": {
+            "fr": "Les travaux d'Auguste Verneuil à la fin du XIXe siècle ouvrent une voie industrielle de production de rubis de synthèse. Le développement ultérieur des méthodes de croissance cristalline relie la joaillerie à l'optique, à l'électronique et à la science des matériaux. Le GIA et le SSEF documentent cette évolution et les problèmes d'identification qui en résultent.",
+            "en": "Auguste Verneuil's late-nineteenth-century work opened an industrial route to synthetic ruby production. Later crystal-growth methods link jewellery to optics, electronics and materials science. GIA and SSEF document this evolution and the resulting identification challenges."
+          },
+          "refs": [
+            37,
+            38
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Les métaux stratifiés du Japon et leur réinterprétation moderne",
+            "en": "XXII. Japanese laminated metals and their modern reinterpretation"
+          },
+          "body": {
+            "fr": "L'institut japonais du mokume-gane rattache cette tradition au début de l'époque Edo et à Shōami Denbei. Ses usages historiques décoratifs se sont étendus à des objets du quotidien. Les publications de Binnion et Ploof témoignent de son adaptation aux ateliers modernes et de l'apport des sciences métallurgiques. Les récits d'origine demeurent attribués aux sources qui les proposent.",
+            "en": "The Japanese Mokumegane Research Institute traces the craft to early Edo-period work associated with Shōami Denbei. Historic decorative applications expanded into everyday objects. Binnion and Ploof document adaptation to modern workshops and contributions from metallurgy. Origin accounts remain attributed to the sources proposing them."
+          },
+          "refs": [
+            39,
+            40,
+            41
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. Nielles et granulations : diversité des décors métalliques",
+            "en": "XXIII. Niello and granulation: diversity of metallic decoration"
+          },
+          "body": {
+            "fr": "Une cuillère byzantine en argent niellé du Ve–VIe siècle (65.87), une plaque florentine de la fin du XVe siècle (51.153) et des ornements attribués au Caucase du milieu du XIXe siècle (60.160.2) documentent la diversité du niellage. Les bijoux étrusques à granulation illustrent un autre principe décoratif. L'analyse des matériaux permet de dépasser les seules ressemblances stylistiques.",
+            "en": "A fifth–sixth-century Byzantine niello silver spoon (65.87), late-fifteenth-century Florentine plaque (51.153) and mid-nineteenth-century ornaments attributed to the Caucasus (60.160.2) document the diversity of niello. Etruscan granulated jewellery illustrates a different decorative principle. Materials analysis allows investigation beyond stylistic similarity."
+          },
+          "refs": [
+            42,
+            43,
+            44,
+            45,
+            46
           ]
         }
       ]
