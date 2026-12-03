@@ -59,3 +59,25 @@ def render_portfolio(l,data,root,out,d,local,trade=None):
             figures.append(f'<figure class="museum-card"><img src="{img}" alt="{title}" loading="lazy" decoding="async"><figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p><p>{h(a["credit"])}</p><p>{h(a["rights"][l])}</p></figcaption></figure>')
     if not figures:return ''
     return f'<section class="section"><h2>{"Réalisations de l’atelier" if fr else "Workshop portfolio"}</h2><div class="museum-grid">{"".join(figures)}</div></section>'
+
+def load_history(root,data):
+    history=json.loads((root/'craft-history.json').read_text(encoding='utf-8'))
+    assert set(history['trades'])=={t['slug'] for t in data['trades']}
+    for slug,dossier in history['trades'].items():
+        assert len(dossier['sections'])>=4
+        for source in dossier['sources']:
+            assert source['url'].startswith('https://') and source['title']
+        for part in dossier['sections']:
+            assert all(part['body'][l] and part['title'][l] for l in ['fr','en'])
+            assert part['refs'] and all(isinstance(n,int) and 1<=n<=len(dossier['sources']) for n in part['refs'])
+    return history
+def render_dossier(l,slug,history):
+    fr=l=='fr'; d=history['trades'][slug]; title='Histoire du métier' if fr else 'History of the craft'
+    prefix='history-'+slug
+    contents=''.join(f'<li><a href="#{prefix}-{i}">{h(p["title"][l])}</a></li>' for i,p in enumerate(d['sections'],1))
+    parts=[]
+    for i,p in enumerate(d['sections'],1):
+        refs=' '.join(f'<a href="#{prefix}-ref-{n}" aria-label="{("Source" if fr else "Reference")} {n}">[{n}]</a>' for n in p['refs'])
+        parts.append(f'<section id="{prefix}-{i}" class="history-part"><h3>{h(p["title"][l])}</h3><p>{h(p["body"][l])} <span class="history-citations">{refs}</span></p></section>')
+    bibliography=''.join(f'<li id="{prefix}-ref-{i}"><a href="{h(s["url"])}">{h(s["title"])}</a></li>' for i,s in enumerate(d['sources'],1))
+    return f'<article class="section history-dossier"><span class="kicker">CRAFT / HISTORICAL DOSSIER</span><h2>{title}</h2><p class="muted">{h(history["status"][l])}</p><div class="history-layout"><aside class="history-toc"><strong>{"Sommaire" if fr else "Contents"}</strong><ol>{contents}</ol></aside><div>{"".join(parts)}<section class="history-sources"><h3>{"Sources et lectures" if fr else "Sources and further reading"}</h3><ol>{bibliography}</ol></section></div></div></article>'
