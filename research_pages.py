@@ -3,6 +3,7 @@ from html import escape as h
 import json, hashlib, re
 import assistant_pages
 ROUTES={
+ 'research/civilizational-cognitive-war':('Civilizational Cognitive War — v3.0','Civilizational Cognitive War — v3.0','Notice de recherche, version et accès à la publication.','Research record, version and publication access.'),
  'research/publications':('Catalogue scientifique','Research catalogue','Notices bibliographiques et provenance.','Bibliographic records and provenance.'),
  'research/methodology':('Méthode et statuts épistémiques','Method and epistemic status','Principes de documentation et d’évaluation.','Documentation and evaluation principles.'),
  'ai/assistant':('Assistant documentaire','Documentary assistant','Questions, extraits et citations du corpus public.','Questions, excerpts and citations from the public corpus.'),
@@ -18,7 +19,7 @@ def load(root):
             ids.add(p['id'])
             assert all(p['description'][l] for l in ('fr','en'))
             if key=='publications':
-                assert p['source'].startswith('https://') and p['doi'] is None
+                assert p['source'].startswith('https://') and (p['doi'] is None or re.fullmatch(r'10\.\d{4,9}/[^\s]+',p['doi']))
             else:
                 assert all(s['url'].startswith('https://') for s in p['sources'])
     return r
@@ -62,11 +63,14 @@ def manifest(out,version):
 def render(l,s,r,public,local,d):
     fr=l=='fr'
     if s=='ai/assistant':return assistant_pages.render(l,local,d)
+    if s=='research/civilizational-cognitive-war':return render_ccw(l,r)
     if s=='research/publications':
         parts=[]
         for p in sorted(r['publications'],key=lambda x:x['date'],reverse=True):
             citation='François Mathieu. '+p['title']+'. '+p['version']+' ('+p['date']+'). '+p['source']
-            parts.append(f'<article class="discovery-record" id="{h(p["id"])}" data-kind="{h(p["layer"])}"><span class="kicker">{h(p["layer"])} · {h(p["version"])} · {h(p["date"])}</span><h2>{h(p["title"])}</h2><p>{h(p["description"][l])}</p><p class="research-status">{h(p["status"][l])} · {"Déclaré par l’auteur" if fr else "Author-reported"}</p><p class="muted">{"DOI non confirmé" if fr else "DOI not confirmed"}</p><a href="{h(p["source"])}">{"Index source" if fr else "Source index"} ↗</a><details><summary>{"Citation indicative" if fr else "Indicative citation"}</summary><p>{h(citation)}</p></details></article>')
+            doi_note=('DOI : '+p['doi']) if p.get('doi') else ('DOI non confirmé' if fr else 'DOI not confirmed')
+            detail=f'<p><a href="{h(local(d,l+"/"+p["detail_route"]))}">{"Dossier dédié" if fr else "Dedicated record"} ↗</a></p>' if p.get('detail_route') else ''
+            parts.append(f'<article class="discovery-record" id="{h(p["id"])}" data-kind="{h(p["layer"])}"><span class="kicker">{h(p["layer"])} · {h(p["version"])} · {h(p["date"])}</span><h2>{h(p["title"])}</h2><p>{h(p["description"][l])}</p><p class="research-status">{h(p["status"][l])} · {"Déclaré par l’auteur" if fr else "Author-reported"}</p><p class="muted">{h(doi_note)}</p>{detail}<a href="{h(p["source"])}">{"Index source" if fr else "Source index"} ↗</a><details><summary>{"Citation indicative" if fr else "Indicative citation"}</summary><p>{h(citation)}</p></details></article>')
         filters=sorted({p['layer'] for p in r['publications']})
         return f'<p class="scope-note">{h(r["publication_scope"][l])}</p><p><a href="{h(r["community"])}">{"Communauté Zenodo" if fr else "Zenodo community"} ↗</a></p>'+filter_panel(l,parts,[(x,x) for x in filters],"Couche" if fr else "Layer")
     if s=='research/methodology':
@@ -93,3 +97,10 @@ def filter_panel(l,parts,filters,label):
     fr=l=='fr'
     opts='<option value="">'+('Tout' if fr else 'All')+'</option>'+''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in filters)
     return f'<section class="section" data-resource-search><div class="discovery-controls"><label>{"Recherche" if fr else "Search"}<input type="search" data-resource-query></label><label>{h(label)}<select data-resource-kind>{opts}</select></label><button class="button ghost" type="button" data-resource-reset>{"Réinitialiser" if fr else "Reset"}</button></div><p data-resource-count aria-live="polite">{len(parts)} {"résultats" if fr else "results"}</p>{"".join(parts)}</section>'
+
+def render_ccw(l,r):
+    fr=l=='fr'; p=next(x for x in r['publications'] if x['id']=='civilizational-cognitive-war')
+    rows=''.join(f'<section class="history-part" id="ccw-note-{i}"><h2>{h(n["title"][l])}</h2><p>{h(n["body"][l])}</p><p class="muted">{"Page du manuscrit" if fr else "Manuscript page"} {n["page"]}</p></section>' for i,n in enumerate(p['notes'],1))
+    citation='Mathieu, François. '+p['title']+' (March 30, 2026). DOI: '+p['doi']
+    scope=('Notice éditoriale établie à partir du PDF communiqué par l’auteur et des métadonnées SSRN fournies. Le PDF intégral n’est pas hébergé sur ce portail. La résolution des DOI n’a pas été vérifiée en direct.' if fr else 'Editorial record based on the author-supplied PDF and SSRN metadata. The complete PDF is not hosted on this portal. DOI resolution has not been verified live.')
+    return f'<article class="section"><span class="kicker">LUX FEROX INDEPENDENT RESEARCH / HWE</span><h2>{h(p["title"])}</h2><p>François Mathieu · {h(p["version"])} · {p["pages"]} pages</p><p>{"Rédigé" if fr else "Written"} : {p["date"]} · {"Mise en ligne SSRN (date communiquée)" if fr else "SSRN posting (supplied date)"} : {p["posted"]}</p><p class="research-status">{h(p["status"][l])}</p><p>{h(p["description"][l])}</p><p class="scope-note">{h(scope)}</p><p><a class="button" href="{h(p["source"])}">{"Publication SSRN" if fr else "SSRN publication"} ↗</a> <a class="button ghost" href="https://doi.org/{h(p["doi"])}">DOI SSRN ↗</a></p><p>Zenodo DOI ({"indiqué sur le manuscrit" if fr else "printed on manuscript"}) : <a href="https://doi.org/{h(p["zenodo_doi"])}">{h(p["zenodo_doi"])}</a></p>{rows}<h2>{"Citation" if fr else "Citation"}</h2><p>{h(citation)}</p><h2>{"Droits et identification du fichier fourni" if fr else "Rights and identification of supplied file"}</h2><p>{h(p["rights"])} · {p["file_bytes"]} bytes</p><pre><code>SHA-256 {h(p["file_sha256"])}</code></pre><p class="muted">{"Empreinte du fichier fourni, non d’un téléchargement vérifié depuis SSRN." if fr else "Hash of the supplied file, not a verified download from SSRN."}</p></article>'

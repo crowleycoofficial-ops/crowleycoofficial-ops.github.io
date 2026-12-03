@@ -17,7 +17,9 @@ def write_corpus(out,craft,history,research,data):
             ident=f'history-{slug}-{i}'
             add(ident,'history',p['title'],p['body'],'craft/'+slug,ident,[dossier['sources'][n-1] for n in p['refs']],context=t['title'])
     for p in research['publications']:
-        add('publication-'+p['id'],'publication',{'fr':p['title'],'en':p['title']},p['description'],'research/publications',p['id'],[dict(title='Public repository index',url=p['source'])],status=p['status'],context={'fr':'Notice éditoriale ; DOI non confirmé','en':'Editorial record; DOI not confirmed'})
+        add('publication-'+p['id'],'publication',{'fr':p['title'],'en':p['title']},p['description'],'research/publications',p['id'],[dict(title='Public repository index',url=p['source'])],status=p['status'],context={'fr':'Notice éditoriale ; DOI communiqué' if p.get('doi') else 'Notice éditoriale ; DOI non confirmé','en':'Editorial record; supplied DOI' if p.get('doi') else 'Editorial record; DOI not confirmed'})
+        for i,n in enumerate(p.get('notes',[]),1):
+            add(f'ccw-note-{i}','publication',n['title'],n['body'],p['detail_route'],f'ccw-note-{i}',[dict(title=f'Manuscript, p. {n["page"]} — SSRN record',url=p['source'])],status=p['status'],context={'fr':'Civilizational Cognitive War · synthèse éditoriale','en':'Civilizational Cognitive War · editorial summary'})
     for p in research['projects']:
         for i,part in enumerate(p['details'],1):
             add(f'project-{p["id"]}-{i}','project',part['title'],part['body'],'technology/'+p['id'],f'detail-{i}',[dict(title=s['label'],url=s['url']) for s in p['sources']],status=p['status'],context={'fr':p['name'],'en':p['name']})

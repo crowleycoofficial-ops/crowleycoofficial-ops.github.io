@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "updated": "2026-12-03",
   "publication_scope": {
-    "fr": "Sélection non exhaustive de notices issues de l’index public du projet. Les titres, dates de référence, versions et qualifications sont ceux de l’index ; la date peut différer de la date effective de dépôt. Les descriptions sont des synthèses éditoriales et non des résumés validés des manuscrits. Aucun DOI non confirmé n’est attribué.",
-    "en": "Non-exhaustive selection from the public project index. Titles, reference dates, versions and classifications derive from the index; dates may differ from actual deposit dates. Descriptions are editorial summaries rather than verified manuscript abstracts. No unconfirmed DOI is assigned."
+    "fr": "Sélection non exhaustive de notices. Les notices provenant de l’index AGI sont des références déclarées par l’auteur ; les métadonnées SSRN de Civilizational Cognitive War ont été communiquées par l’auteur et rapprochées du PDF fourni. Les identifiants absents restent vides. Les résumés éditoriaux ne constituent pas une validation indépendante.",
+    "en": "Non-exhaustive selection of records. AGI index records are author-reported references; SSRN metadata for Civilizational Cognitive War was supplied by the author and compared with the supplied PDF. Missing identifiers remain empty. Editorial summaries do not constitute independent validation."
   },
   "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
   "community": "https://zenodo.org/communities/lux-ferox-francois-mathieu/about",
@@ -169,6 +169,75 @@
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
       "verification": "repository-index-only"
+    },
+    {
+      "id": "civilizational-cognitive-war",
+      "date": "2026-03-30",
+      "posted": "2026-04-27",
+      "version": "v3.0",
+      "title": "Civilizational Cognitive War: Quantitative Analysis of the Reflexive Loop Extension of the HWE v1.3 Framework to the Global Information Ecosystem Version 3.0 -Neuro-EM Bridge, Cross-Domain Inference, and RDF Micro-Institutional Calibration",
+      "layer": "HWE",
+      "status": {
+        "fr": "Manuscrit de recherche · revue collaborative multi-IA",
+        "en": "Research manuscript · multi-AI collaborative review"
+      },
+      "description": {
+        "fr": "Extension du cadre HWE v1.3 à l’écosystème informationnel mondial. Le manuscrit étudie les boucles de rétroaction entre production de contenu, amplification et dynamiques institutionnelles. Il distingue données mesurées, estimations et extrapolations ; les résultats numériques sont présentés comme des résultats du modèle de l’auteur, et non comme une validation indépendante.",
+        "en": "Extension of the HWE v1.3 framework to the global information ecosystem. The manuscript examines feedback loops between content production, amplification and institutional dynamics. It distinguishes measured data, estimates and extrapolations; numerical results are author-reported model results, not independent validation."
+      },
+      "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6496020",
+      "doi": "10.2139/ssrn.6496020",
+      "verification": "author-supplied SSRN metadata; uploaded title page inspected; live record not retrieved",
+      "pages": 461,
+      "zenodo_doi": "10.5281/zenodo.18971259",
+      "file_sha256": "79301dca9db15967cb66f4eb497c78f25d512086353f7cad8ba57ad729f216e8",
+      "file_bytes": 3764955,
+      "rights": "All rights reserved",
+      "detail_route": "research/civilizational-cognitive-war",
+      "keywords": [
+        "Artificial Intelligence",
+        "Cognition",
+        "Army",
+        "Science",
+        "UAP",
+        "Internet",
+        "Darpa"
+      ],
+      "notes": [
+        {
+          "title": {
+            "fr": "Objet et périmètre",
+            "en": "Scope"
+          },
+          "body": {
+            "fr": "Le manuscrit propose une extension quantitative de la boucle réflexive HWE v1.3. Son résumé présente l’amplification informationnelle et les interactions institutionnelles comme des variables du modèle. La version 3.0 ajoute des développements théoriques et une étude de calibration organisationnelle RDF. Ces propositions demeurent à distinguer d’observations empiriques confirmées.",
+            "en": "The manuscript proposes a quantitative extension of the HWE v1.3 reflexive loop. Its abstract presents informational amplification and institutional interactions as model variables. Version 3.0 adds theoretical developments and an RDF organisational calibration case. These proposals remain distinct from confirmed empirical observations."
+          },
+          "page": 1
+        },
+        {
+          "title": {
+            "fr": "Conventions épistémiques",
+            "en": "Epistemic conventions"
+          },
+          "body": {
+            "fr": "Le manuscrit distingue trois catégories : données mesurées issues de sources identifiées, estimations reposant sur des hypothèses explicites, et extrapolations correspondant à des projections de modèle à faible confiance. La qualification d’un résultat dépend donc de son mode d’obtention.",
+            "en": "The manuscript distinguishes three categories: measured data from identified sources, estimates based on explicit assumptions, and extrapolations corresponding to low-confidence model projections. Classification therefore depends on how a result was obtained."
+          },
+          "page": 2
+        },
+        {
+          "title": {
+            "fr": "Historique des versions",
+            "en": "Version history"
+          },
+          "body": {
+            "fr": "Le résumé retrace une évolution depuis la version 1.0, qualitative, vers une calibration empirique et une décomposition analytique dans les versions 2.0 et 2.1. La version 2.2 précise un protocole de mesure proposé pour collaboration externe ; la version 3.0 intègre de nouveaux éléments de modélisation théorique. Il s’agit de l’historique déclaré dans le document.",
+            "en": "The abstract traces development from qualitative version 1.0 towards empirical calibration and analytical decomposition in versions 2.0 and 2.1. Version 2.2 specifies a proposed measurement protocol for external collaboration; version 3.0 incorporates new theoretical modelling elements. This is the history reported in the document."
+          },
+          "page": 1
+        }
+      ]
     }
   ],
   "projects": [
