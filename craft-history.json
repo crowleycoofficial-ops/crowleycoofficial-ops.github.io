@@ -1,5 +1,5 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "updated": "2026-12-03",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -23,6 +23,10 @@
         {
           "title": "Cleveland Museum of Art — The Blacksmith (1771)",
           "url": "https://www.clevelandart.org/art/1995.69"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Figure: Bellows with Face, 1981.483",
+          "url": "https://www.metmuseum.org/art/collection/search/314498"
         }
       ],
       "sections": [
@@ -78,6 +82,19 @@
           "refs": [
             2,
             3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mali : le forgeron bamana et l'objet d'atelier",
+            "en": "Mali: the Bamana smith and the workshop object"
+          },
+          "body": {
+            "fr": "Le soufflet anthropomorphe conservé au Metropolitan Museum sous le numéro 1981.483, attribué à un numu bamana et daté des XIXe–XXe siècles, permet d'étudier un objet d'atelier sous un angle différent de celui des produits finis. Le bois et le fer s'y rencontrent, et la représentation d'un visage invite à ne pas séparer automatiquement équipement professionnel et expression plastique. L'attribution désigne une catégorie culturelle et professionnelle, non un auteur identifié par son nom. Cette distinction est essentielle : le catalogue reconnaît l'existence du fabricant tout en laissant ouverte sa biographie. Comparé à l'estampe européenne de Richard Earlom, l'objet rappelle que les sources sur le travail du métal ne sont pas équivalentes. Une image d'atelier relève de la représentation ; un outil conservé relève de la culture matérielle ; aucun des deux ne permet à lui seul de reconstruire la totalité de l'organisation professionnelle.",
+            "en": "The anthropomorphic bellows held by the Metropolitan Museum under accession 1981.483, attributed to a Bamana numu and dated to the nineteenth or twentieth century, permits study of workshop equipment rather than finished goods. Wood and iron meet in an object bearing a face, challenging a rigid division between professional equipment and artistic expression. The attribution identifies a cultural and occupational category, not a named maker. The catalogue acknowledges the maker while leaving individual biography open. Compared with Richard Earlom's European print, the object highlights differences among sources on metalworking. A workshop image is a representation; a surviving tool is material evidence; neither alone establishes the full organisation of the trade."
+          },
+          "refs": [
+            5
           ]
         }
       ]
@@ -159,6 +176,38 @@
         {
           "title": "A. Goriely and T. McMillen, Shape of a Cracking Whip, Physical Review Letters 88 (2002), 244301 — bibliographic record",
           "url": "https://pubmed.ncbi.nlm.nih.gov/12059302/"
+        },
+        {
+          "title": "Griffith Institute, Oxford — Carter archive, object group 333",
+          "url": "https://tutankhamun.griffith.ox.ac.uk/object-records/333"
+        },
+        {
+          "title": "Griffith Institute — Carter excavation cards, group 333",
+          "url": "https://www-griffith.ames.ox.ac.uk/gri/carter/333.html"
+        },
+        {
+          "title": "Obec Metylovice — Muzeum Kožané město",
+          "url": "https://metylovice.cz/muzeum"
+        },
+        {
+          "title": "Český rozhlas — V Metylovicích se kdysi vyráběly vyhlášené biče (2016)",
+          "url": "https://regiony.rozhlas.cz/v-metylovicich-se-kdysi-vyrabely-vyhlasene-bice-dnes-maji-v-obci-sve-muzeum-7432561"
+        },
+        {
+          "title": "Obec Metylovice — Kronika, III. kniha",
+          "url": "https://metylovice.cz/iii-kniha-1939-1990"
+        },
+        {
+          "title": "City of Westfield — History of Westfield",
+          "url": "https://cityofwestfield.org/245/History-of-Westfield"
+        },
+        {
+          "title": "Österreichische UNESCO-Kommission — Aperschnalzen im historischen Rupertiwinkel",
+          "url": "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/aperschnalzen-im-historischen-rupertiwinkel"
+        },
+        {
+          "title": "Powerhouse Collection — Welcome documentation, Sydney Olympic Games Opening Ceremony, 501847",
+          "url": "https://collection.powerhouse.com.au/object/501847"
         }
       ],
       "sections": [
@@ -193,8 +242,22 @@
         },
         {
           "title": {
-            "fr": "III. Physique et limites de l'interprétation acoustique",
-            "en": "III. Physics and the limits of acoustic interpretation"
+            "fr": "III. Le dossier Carter 333 : anatomie d'une preuve",
+            "en": "III. Carter file 333: anatomy of a historical claim"
+          },
+          "body": {
+            "fr": "Le tombeau de Toutankhamon offre un cas d'école pour comprendre la différence entre un vestige et son dossier documentaire. L'inventaire de Howard Carter réunit sous le numéro 333 des éléments de char et un fouet. Les archives de l'Institut Griffith permettent de remonter au classement de fouille, aux fiches et aux notes, au lieu de s'en tenir à la légende d'une photographie. Le rapprochement entre le char et le fouet appartient d'abord au contexte de découverte ; leur association fonctionnelle exacte mérite un examen distinct. Le vestige conservé ne restitue pas nécessairement l'intégralité de l'objet ancien. L'intérêt de la documentation réside aussi dans l'inscription mentionnée par Carter : elle introduit un individu nommé Thoutmôsis et des titres, mais ne permet pas de reconstituer sa biographie entière. Il faut donc distinguer trois niveaux : la présence matérielle attestée, les relations proposées par les archéologues et les questions que la documentation laisse ouvertes. Cet exemple, étudié dans le premier chapitre de Du sang au spectacle, fournit une méthode transposable aux autres collections : vérifier le numéro d'inventaire, la date de la description et la chaîne qui conduit de la fouille au catalogue actuel.",
+            "en": "Tutankhamun's tomb is a case study in distinguishing an artefact from its documentary record. Howard Carter grouped chariot remains and a whip under inventory number 333. The Griffith Institute archives allow the reader to consult excavation classifications, cards and notes instead of relying on an isolated photograph caption. Association in an excavation context does not automatically settle the precise functional relationship between objects. The preserved remains need not represent the complete ancient object. Carter's reference to an inscription introduces a named individual, Thutmose, and titles, but does not establish a complete biography. Three levels should therefore remain distinct: attested material presence, proposed archaeological relationships and unanswered questions. Discussed in the opening chapter of From Blood to Spectacle, the example provides a method applicable to other collections: verify inventory numbers, dates of descriptions and the chain connecting excavation to the present catalogue."
+          },
+          "refs": [
+            20,
+            21
+          ]
+        },
+        {
+          "title": {
+            "fr": "IV. Physique et limites de l'interprétation acoustique",
+            "en": "IV. Physics and the limits of acoustic interpretation"
           },
           "body": {
             "fr": "Le claquement caractéristique relève de l'acoustique et de la dynamique des corps flexibles. La recherche de Goriely et McMillen, publiée en 2002 dans Physical Review Letters, établit l'interprétation du bruit comme onde de choc associée au déplacement supersonique d'une partie terminale du fouet. Il ne faut pas confondre la propagation d'une perturbation mécanique dans un matériau avec celle d'une onde acoustique dans l'air. L'explication par l'effondrement d'un vide partiel, avancée dans la conférence, n'est pas retenue ici. Le phénomène sonore n'autorise pas davantage à classer tous les objets historiquement nommés fouets dans une seule catégorie physique. La physique constitue un outil d'interprétation des objets, pas une preuve de leur ancienneté.",
@@ -206,8 +269,8 @@
         },
         {
           "title": {
-            "fr": "IV. Égypte : attribut de souveraineté et représentation divine",
-            "en": "IV. Egypt: sovereignty and divine representation"
+            "fr": "V. Égypte : attribut de souveraineté et représentation divine",
+            "en": "V. Egypt: sovereignty and divine representation"
           },
           "body": {
             "fr": "La figure d'Osiris conservée au Metropolitan Museum sous le numéro 2021.41.5, datée de 664 à 30 avant notre ère, offre un exemple précisément catalogué de l'association de la crosse et du fléau à la royauté. L'objet représenté appartient à un système iconographique de souveraineté et de culte. La question de son rapport à des instruments agraires doit être étudiée séparément, sans assimiler d'emblée le signe religieux à une pièce utilitaire. L'iconographie permet de documenter une signification publique ; elle ne permet pas de déduire une filiation matérielle entre deux traditions simplement parce qu'elles emploient des attributs visuellement proches. La relation proposée dans la conférence entre ces attributs et Mars reste une hypothèse non démontrée dans le corpus consulté.",
@@ -219,8 +282,8 @@
         },
         {
           "title": {
-            "fr": "V. Rome : philologie, discipline et statuts sociaux",
-            "en": "V. Rome: philology, discipline and social status"
+            "fr": "VI. Rome : philologie, discipline et statuts sociaux",
+            "en": "VI. Rome: philology, discipline and social status"
           },
           "body": {
             "fr": "Le vocabulaire latin exige une lecture par occurrence. Flagellum est étymologiquement un diminutif de flagrum, mais son usage n'est pas limité à un type produisant un claquement : le dictionnaire Lewis & Short atteste également ses emplois équestres, pastoraux et punitifs. Une taxonomie moderne ne doit donc pas être rétroprojetée comme classification officielle des légions. Tacite, dans les Annales I, 23, rapporte l'hostilité des soldats envers le centurion Lucilius lors de la mutinerie de 14 de notre ère. Le récit met en cause la vitis, le bâton de vigne associé à l'autorité du centurion. Il s'agit d'une source littéraire sur la violence disciplinaire et la contestation de l'autorité, non d'une preuve que tous les centurions portaient un fouet. Dans l'histoire romaine, les différences de statut juridique et la distinction entre armée, esclavage, spectacle et justice doivent guider l'analyse.",
@@ -233,8 +296,8 @@
         },
         {
           "title": {
-            "fr": "VI. Les Lupercales : récit étiologique et rite",
-            "en": "VI. The Lupercalia: aetiological narrative and ritual"
+            "fr": "VII. Les Lupercales : récit étiologique et rite",
+            "en": "VII. The Lupercalia: aetiological narrative and ritual"
           },
           "body": {
             "fr": "Les Lupercales constituent un cas où l'histoire des objets croise celle des croyances. Dans les Fastes II, 425–452, Ovide associe le rite à la fécondité et construit un récit explicatif autour de Romulus et de Junon. Plutarque, dans la Vie de Romulus XXI, souligne pour sa part le thème de la purification et envisage plusieurs rapprochements concernant le nom de la fête. Ces auteurs ne constituent pas deux témoins indépendants de la fondation de Rome : leurs textes sont des élaborations littéraires postérieures, portées par des intentions différentes. Leur comparaison est plus instructive qu'une fusion en un récit unique. La fonction religieuse attribuée à l'objet par les participants doit être distinguée de l'interprétation historique de cette fonction.",
@@ -247,8 +310,8 @@
         },
         {
           "title": {
-            "fr": "VII. Pérouse, 1260 : de la pénitence à la mobilisation collective",
-            "en": "VII. Perugia, 1260: from penance to collective mobilisation"
+            "fr": "VIII. Pérouse, 1260 : de la pénitence à la mobilisation collective",
+            "en": "VIII. Perugia, 1260: from penance to collective mobilisation"
           },
           "body": {
             "fr": "Le mouvement de 1260 marque une étape dans la visibilité publique de la pénitence laïque en Italie centrale. Raniero Fasani est traditionnellement associé à son apparition à Pérouse. La notice biographique de Treccani insiste toutefois sur l'incertitude des témoignages relatifs à sa vie antérieure et sur l'influence de l'hagiographie. L'étude publiée dans Studies in Church History en 1978 permet de distinguer l'essor ponctuel des processions et l'histoire durable des confréries. Les travaux sur les rapports entre le mouvement et les croisades ouvrent également une piste pour situer sa religiosité dans les mobilisations de son siècle. La crise des communes italiennes ne doit pas être transformée en explication monocausale : les sources distinguent plusieurs dimensions de dévotion, de conflit et de pacification. L'enjeu historique est le passage d'une pratique de pénitence à un phénomène public doté d'une mémoire collective.",
@@ -262,8 +325,8 @@
         },
         {
           "title": {
-            "fr": "VIII. 1348–1349 : peste, persécutions et conflits d'autorité",
-            "en": "VIII. 1348–1349: plague, persecution and contested authority"
+            "fr": "IX. 1348–1349 : peste, persécutions et conflits d'autorité",
+            "en": "IX. 1348–1349: plague, persecution and contested authority"
           },
           "body": {
             "fr": "La peste noire favorise un nouvel essor des flagellants, dans un environnement marqué par la recherche d'explications religieuses et par la fragilisation des institutions. La condamnation du mouvement par Clément VI en 1349 s'inscrit dans un conflit concernant notamment la maîtrise ecclésiastique de la pénitence. L'histoire des persécutions antijuives exige une attention particulière aux responsabilités locales. Une étude de 1999 sur les anciens Pays-Bas méridionaux nuance le rôle causal attribué aux flagellants ; Samuel K. Cohn Jr. souligne de son côté les responsabilités documentées des autorités et des élites dans plusieurs régions. Il faut donc distinguer diffusion des accusations mensongères, décisions politiques et violences collectives. Les communautés juives ne doivent pas apparaître uniquement comme victimes anonymes d'une histoire des flagellants : leurs propres documents et mémoires constituent un corpus à part entière. La documentation ne valide en aucun cas les accusations médiévales d'empoisonnement des puits.",
@@ -277,8 +340,8 @@
         },
         {
           "title": {
-            "fr": "IX. Les Bianchi de 1399 et la durée des confréries",
-            "en": "IX. The Bianchi of 1399 and the longevity of confraternities"
+            "fr": "X. Les Bianchi de 1399 et la durée des confréries",
+            "en": "X. The Bianchi of 1399 and the longevity of confraternities"
           },
           "body": {
             "fr": "La période postérieure à 1349 ne se résume pas à la disparition des mouvements pénitentiels. Les chroniques de Luca Dominici et de Giovanni Sercambi, signalées par l'étude de 1978, constituent des points d'entrée pour les mobilisations des Bianchi en 1399. Les confréries laïques, leurs relations avec les autorités religieuses, leurs œuvres collectives et leurs productions artistiques méritent une histoire distincte des bandes itinérantes. La continuité d'un nom ou d'un symbole n'implique pas l'identité des statuts, pratiques ou intentions. C'est également la raison pour laquelle le rapprochement avec les confréries modernes du sud de la France ou les processions corses doit être documenté localement avant de conclure à une transmission directe. Il reste ici à consulter les statuts confraternels et les éditions intégrales des chroniques.",
@@ -290,8 +353,8 @@
         },
         {
           "title": {
-            "fr": "X. Europe orientale, Caucase et Asie centrale : distinguer les corpus",
-            "en": "X. Eastern Europe, Caucasus and Central Asia: distinguishing corpora"
+            "fr": "XI. Europe orientale, Caucase et Asie centrale : distinguer les corpus",
+            "en": "XI. Eastern Europe, Caucasus and Central Asia: distinguishing corpora"
           },
           "body": {
             "fr": "Le terme nagaïka ne recouvre pas automatiquement celui de knout. Le Musée ethnographique russe conserve sous la référence РЭМ 11238-1 une nagaïka du Caucase septentrional, datée de la première moitié du XXe siècle et associée au patrimoine équestre masculin. La notice décrit également une évolution vers des objets d'art populaire au cours de la seconde moitié du siècle. Par contraste, l'étude de Slavic Review consacrée à l'abolition du knout entre 1817 et 1845 étudie un objet à travers l'administration pénale et les réformes de l'autocratie russe. Enfin, le Musée national du Kazakhstan inscrit le Kyz kuu dans son inventaire des pratiques équestres. Ces documents autorisent une comparaison ethnographique ; ils ne démontrent pas une chaîne de descendance unique depuis les cultures anciennes des steppes. Il faut traiter séparément les traditions cosaques, caucasiennes et centrasiatiques, en recherchant pour chacune des collections datées et des témoignages contextualisés.",
@@ -305,8 +368,8 @@
         },
         {
           "title": {
-            "fr": "XI. Les marines et la réforme disciplinaire au XIXe siècle",
-            "en": "XI. Navies and nineteenth-century disciplinary reform"
+            "fr": "XII. Les marines et la réforme disciplinaire au XIXe siècle",
+            "en": "XII. Navies and nineteenth-century disciplinary reform"
           },
           "body": {
             "fr": "Le musée de l'USS Constitution conserve une pièce datée d'environ 1800–1850, inventaire 2109.1. La notice rappelle la suppression de la flagellation par le Congrès américain en 1850. Le cas britannique suit un calendrier différent : une étude sur la discipline dans la Royal Navy situe une suspension effective en temps de paix en 1871, puis une restriction plus générale en 1879. Il est donc préférable de construire des chronologies par pays et par institution plutôt que d'annoncer une disparition simultanée sous l'effet des Lumières. Les débats sur la discipline, les relations d'autorité à bord et la transformation de la gestion des équipages éclairent les objets conservés. Une date d'abolition légale ne renseigne pas, à elle seule, toutes les pratiques informelles ni l'application effective d'une réforme.",
@@ -319,8 +382,8 @@
         },
         {
           "title": {
-            "fr": "XII. Les ateliers ruraux : transmission, identité et documentation",
-            "en": "XII. Rural workshops: transmission, identity and documentation"
+            "fr": "XIII. Les ateliers ruraux : transmission, identité et documentation",
+            "en": "XIII. Rural workshops: transmission, identity and documentation"
           },
           "body": {
             "fr": "En Floride, les collections ethnographiques témoignent d'une tradition de fouets associée à l'élevage bovin. Curly Dekle (1912–2004), dont le Museum of Florida History conserve une réalisation, a appris le métier auprès de son père. Le portrait de George Junior Mills conservé par Florida Memory documente une autre trajectoire de transmission. L'intérêt de ces archives réside autant dans l'identité des artisans et leur milieu de travail que dans l'objet. Une tradition locale ne doit pas être présentée comme la source de toutes les autres. L'étude d'un métier devrait associer à ces portraits des témoignages de parcours, des dates d'activité et des documents d'atelier attribués. La survivance d'un objet dans une collection ne renseigne pas à elle seule la continuité d'une profession.",
@@ -333,8 +396,8 @@
         },
         {
           "title": {
-            "fr": "XIII. Cinéma, attribution et patrimonialisation",
-            "en": "XIII. Cinema, attribution and heritage"
+            "fr": "XIV. Cinéma, attribution et patrimonialisation",
+            "en": "XIV. Cinema, attribution and heritage"
           },
           "body": {
             "fr": "Le cinéma participe à la diffusion d'un imaginaire moderne du fouet, mais il fournit aussi des sources matérielles sur les artisans. Le Smithsonian conserve un exemplaire associé à la trilogie originale Indiana Jones, référence nmah_1191397, attribué à David Morgan et daté d'environ 1981. L'identification du fabricant est ici essentielle : elle distingue l'objet réalisé pour une production cinématographique du personnage qui le popularise. La notice indique également les restrictions de reproduction photographique. La diffusion d'une œuvre de fiction n'est pas la preuve de l'ancienneté d'une forme matérielle. Pour Lux Ferox, l'intérêt de ces collections est d'établir des biographies d'artisans, des filiations documentaires et des parcours d'objets plutôt que de reprendre des images de cinéma décontextualisées.",
@@ -342,6 +405,60 @@
           },
           "refs": [
             18
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Metylovice : l'économie d'un village de cuir",
+            "en": "XV. Metylovice: the economy of a leatherworking village"
+          },
+          "body": {
+            "fr": "Dans le nord-est de la Moravie, Metylovice permet de déplacer l'enquête du fouet isolé vers le territoire qui le produit. Selon le musée communal Kožané město, les activités du cuir structurent l'économie locale du XVIIe au milieu du XXe siècle. La seconde moitié du XIXe siècle correspond à une expansion de la production et de la réputation européenne du village. Le musée, ouvert le 7 août 2010 dans un ancien atelier, associe objets conservés, archives photographiques et mémoire locale ; sa conception a bénéficié d'une collaboration ethnologique avec l'université Masaryk. La radio publique tchèque identifie plusieurs familles actives dans cette économie, notamment les Bílek et les Šigut, et décrit l'effet des transformations politiques de 1948. La chronique municipale complète cette histoire par un témoignage sur les stocks et les confiscations. Elle doit néanmoins être lue comme une source située : ses catégories administratives et son point de vue ne suffisent pas à établir les responsabilités individuelles. Le cas morave montre que la disparition d'une spécialisation artisanale peut dépendre de ruptures dans les institutions et la propriété, autant que des changements de demande. La documentation locale permet également de relier les métiers du cuir : les ateliers ne se limitaient pas à une famille d'objets, et la diversification fait partie de leur histoire économique.",
+            "en": "In northeastern Moravia, Metylovice shifts attention from individual objects to the community that produced them. Its municipal museum, Kožané město, describes leatherworking as a major local occupation from the seventeenth to the mid-twentieth century, with expansion and European recognition in the later nineteenth century. Opened on 7 August 2010 in a former workshop, the museum brings together artefacts, photographs and local memory, with ethnological input from Masaryk University. Czech public radio identifies several craft families, including the Bílek and Šigut families, and discusses the political transformation of 1948. The municipal chronicle provides additional testimony concerning stocks and confiscations. Its administrative language and viewpoint cannot alone establish individual responsibility. This Moravian case illustrates how changes in institutions and ownership, as well as shifts in demand, can undermine a craft specialisation. Local records also connect several leather trades: workshops were not limited to one product family, and diversification belongs to their economic history."
+          },
+          "refs": [
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Westfield : le métier dans la ville industrielle",
+            "en": "XVI. Westfield: the craft in an industrial town"
+          },
+          "body": {
+            "fr": "Au Massachusetts, la trajectoire de Westfield permet une comparaison avec Metylovice. L'histoire municipale situe l'expansion manufacturière au XIXe siècle dans une ville auparavant dominée par les activités agricoles. Le fouet appartient alors à un ensemble d'industries comprenant aussi la brique et le cigare. Son importance ne tient donc pas seulement à la virtuosité d'un artisan isolé : une économie urbaine, des réseaux de distribution, des capitaux et une division du travail se développent autour des besoins du transport hippomobile. La reconversion des anciens établissements constitue aujourd'hui un problème de patrimoine industriel. Il serait imprudent de reprendre les chiffres publicitaires attribuant à cette ville la quasi-totalité de la production mondiale sans séries statistiques indépendantes. La comparaison avec Metylovice doit porter sur les sources disponibles, les marchés desservis et les mutations économiques, non sur la désignation arbitraire d'une capitale universelle du métier. Dans le livre de François Mathieu, cette trajectoire est replacée dans l'histoire du cheval comme force de travail et dans la transformation des transports urbains.",
+            "en": "Westfield, Massachusetts, offers a comparison with Metylovice. Municipal history describes nineteenth-century manufacturing expansion in a previously agricultural community. Whip production developed alongside brickmaking and cigar manufacturing. Its significance therefore cannot be explained solely by individual craftsmanship: urban institutions, distribution networks, capital and divided labour grew around demand from horse-drawn transport. The reuse of former industrial premises is now a heritage issue. Promotional estimates attributing nearly all world production to one town should not be repeated without independent statistical evidence. Comparison with Metylovice should focus on available records, markets and economic transformations rather than a contest over a universal capital of the trade. François Mathieu's book situates this trajectory within the history of the horse as a source of labour and the transformation of urban transport."
+          },
+          "refs": [
+            25
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Du calendrier rural au patrimoine sonore : Rupertiwinkel",
+            "en": "XVII. From rural calendars to sonic heritage: Rupertiwinkel"
+          },
+          "body": {
+            "fr": "L'Aperschnalzen fournit un exemple de tradition que la seule classification des objets ne permet pas de comprendre. La Commission autrichienne pour l'UNESCO documente cette coutume transfrontalière dans le pays historique du Rupertiwinkel, de part et d'autre des frontières entre Salzbourg et Bavière. Elle associe la pratique à une mémoire du travail avec les animaux et à un calendrier collectif. Son inscription à l'inventaire autrichien du patrimoine immatériel en 2013 reconnaît la transmission d'une pratique, et non l'authenticité garantie de chaque objet utilisé. L'ethnologie doit donc examiner conjointement les communautés, l'organisation des rassemblements et la mémoire orale. Une coutume actuelle peut revendiquer une ancienneté sans que tous ses aspects soient inchangés depuis son origine. La notion de patrimoine vivant invite précisément à étudier les transformations plutôt qu'à reconstruire artificiellement un passé immobile.",
+            "en": "Aperschnalzen illustrates a tradition that cannot be understood through object classification alone. The Austrian Commission for UNESCO documents this cross-border custom in the historic Rupertiwinkel, across Salzburg and Bavaria. It connects the practice with memories of animal labour and a shared seasonal calendar. Its 2013 entry in Austria's intangible heritage inventory recognises transmission of a practice, not the guaranteed authenticity of every object involved. Ethnological research must therefore examine communities, gatherings and oral memory together. A contemporary custom may claim a long history without every aspect remaining unchanged. Living heritage invites the study of transformation rather than reconstruction of an artificially static past."
+          },
+          "refs": [
+            26
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Sydney 2000 : la transformation du travail en représentation nationale",
+            "en": "XVIII. Sydney 2000: labour transformed into national representation"
+          },
+          "body": {
+            "fr": "Les collections du Powerhouse Museum permettent de documenter le passage d'un univers pastoral à une représentation nationale médiatisée. Le dossier 501847 concerne la séquence d'accueil de la cérémonie d'ouverture des Jeux olympiques de Sydney du 15 septembre 2000. Le stockwhip y intervient comme signe sonore et visuel, intégré à un spectacle consacré à l'identité australienne. Ce document ne doit pas être lu comme une reproduction fidèle de la vie quotidienne des éleveurs : l'événement sélectionne et met en scène certains traits d'une histoire complexe. Les collections consacrées aux Jeux documentent ainsi non seulement une tradition artisanale, mais aussi sa réinterprétation par des institutions sportives, des organisateurs et les médias. La distinction entre pratique professionnelle, représentation populaire et objet patrimonial est fondamentale pour analyser les formes contemporaines du métier.",
+            "en": "The Powerhouse Museum collections document the transition from pastoral life to mediated national representation. Record 501847 concerns the welcome sequence of the Sydney Olympic opening ceremony on 15 September 2000. The stockwhip served as a visual and acoustic sign within a performance of Australian identity. The event should not be treated as an accurate reproduction of pastoral workers' everyday lives: it selects and stages aspects of a complex history. Olympic collections document both craft traditions and their reinterpretation by sporting institutions, organisers and media. Distinguishing occupational practice, popular representation and heritage objects is essential to understanding the modern trade."
+          },
+          "refs": [
+            27
           ]
         }
       ]
@@ -359,6 +476,14 @@
         {
           "title": "National Gallery of Art — The Goldsmith, Rembrandt",
           "url": "https://www.nga.gov/artworks/10003-goldsmith"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Etruscan set of jewelry, 40.11.7–.18",
+          "url": "https://www.metmuseum.org/art/collection/search/256976"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Gold earrings, 95.15.152–153",
+          "url": "https://www.metmuseum.org/art/collection/search/245881"
         }
       ],
       "sections": [
@@ -414,6 +539,20 @@
           "refs": [
             1
           ]
+        },
+        {
+          "title": {
+            "fr": "Étrurie : parure, circulation des modèles et attribution",
+            "en": "Etruria: adornment, circulation of designs and attribution"
+          },
+          "body": {
+            "fr": "L'ensemble de bijoux étrusques 40.11.7–.18 conservé au Metropolitan Museum constitue un corpus cohérent pour étudier la parure au-delà d'une pièce isolée. Il rassemble plusieurs catégories d'ornements, et le musée rapproche certains modèles de traditions de Lydie et de Grèce orientale. Cette lecture invite à traiter la joaillerie méditerranéenne comme une histoire d'échanges de motifs, de gemmes et de savoir-faire. L'origine d'une forme n'est cependant pas nécessairement celle de l'artisan qui l'a réalisée. L'attribution culturelle doit rester distincte de l'identification d'un atelier individuel. Les boucles d'oreilles 95.15.152–153, datées du IVe ou du début du IIIe siècle avant notre ère, offrent un autre cas : leur motif végétal montre comment la nature devient vocabulaire ornemental. La confrontation de ces ensembles permet de suivre des changements de goût sans supposer que toutes les pratiques techniques se succèdent selon une progression linéaire.",
+            "en": "The Etruscan jewellery ensemble 40.11.7–.18 at the Metropolitan Museum is a coherent corpus for studying adornment beyond isolated objects. It combines several categories of ornament, and the museum links some designs to Lydia and eastern Greece. Mediterranean jewellery can thus be studied through exchanges of motifs, gems and craft knowledge. The origin of a design is not necessarily the origin of its maker, however. Cultural attribution must remain distinct from identifying an individual workshop. Earrings 95.15.152–153, dated to the fourth or early third century BCE, offer another case: their vegetal motif shows how nature becomes ornamental vocabulary. Comparison reveals changing tastes without assuming a linear progression of techniques."
+          },
+          "refs": [
+            4,
+            5
+          ]
         }
       ]
     },
@@ -434,6 +573,18 @@
         {
           "title": "Rijksmuseum — De Saalemaaker",
           "url": "https://id.rijksmuseum.nl/200223646"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Ottoman saddle, catalogue 22398",
+          "url": "https://www.metmuseum.org/art/collection/search/22398"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Japanese saddle (kura), catalogue 35730",
+          "url": "https://www.metmuseum.org/art/collection/search/35730"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Central Asian saddle, catalogue 24289",
+          "url": "https://www.metmuseum.org/art/collection/search/24289"
         }
       ],
       "sections": [
@@ -490,6 +641,21 @@
           "refs": [
             4
           ]
+        },
+        {
+          "title": {
+            "fr": "Comparer les traditions équestres sans effacer leurs différences",
+            "en": "Comparing equestrian traditions without erasing differences"
+          },
+          "body": {
+            "fr": "Le corpus du Metropolitan Museum comporte des selles classées comme ottomanes, japonaises et centrasiatiques. La comparaison de ces notices invite à distinguer l'origine culturelle, la datation et la destination attribuée à chaque objet. Le catalogue emploie parfois une attribution régionale large ou alternative : ce choix signale une limite de connaissance plutôt qu'une insuffisance à masquer. L'objet ottoman 22398, décrit par le musée comme un exemplaire rare de son type, ne saurait représenter à lui seul la sellerie de tout un empire. Les collections de kura japonais permettent quant à elles d'interroger les différences entre équipement équestre, parure et statut social. Le dossier doit donc s'organiser par corpus plutôt que par une prétendue évolution universelle de la selle. Il reste à documenter les ateliers, la circulation des pièces et les documents contemporains de leur usage.",
+            "en": "The Metropolitan Museum catalogues Ottoman, Japanese and Central Asian saddles. Comparing these records requires distinguishing cultural attribution, date and attributed purpose. Broad or alternative geographic attributions signal limits of knowledge rather than deficiencies to conceal. Ottoman object 22398, described as an unusually rare example of its type, cannot alone represent saddlery across an empire. Japanese kura collections likewise invite investigation of the relationship between equestrian equipment, adornment and status. A dossier should therefore be organised around documented corpora rather than a supposed universal evolution of the saddle. Workshops, circulation and contemporary records of use require further investigation."
+          },
+          "refs": [
+            5,
+            6,
+            7
+          ]
         }
       ]
     },
@@ -510,6 +676,10 @@
         {
           "title": "V&A — Making bags",
           "url": "https://www.vam.ac.uk/articles/making-bags"
+        },
+        {
+          "title": "London Museum — Purse, late 13th century, catalogue object 33845",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-33845/purse/"
         }
       ],
       "sections": [
@@ -564,6 +734,19 @@
           "refs": [
             4
           ]
+        },
+        {
+          "title": {
+            "fr": "Londres médiéval : la bourse comme vestige archéologique",
+            "en": "Medieval London: the purse as an archaeological artefact"
+          },
+          "body": {
+            "fr": "Le London Museum conserve une bourse de cuir datée de la fin du XIIIe siècle, dont la notice offre un point de départ pour documenter les contenants médiévaux ordinaires. L'intérêt de cet objet réside dans sa modestie : les collections d'accessoires de prestige ne représentent qu'une partie des usages historiques du cuir. Une pièce archéologique peut renseigner la circulation des biens et le vêtement quotidien sans livrer le nom de son fabricant. La conservation différentielle de la matière limite les comparaisons statistiques entre régions. L'étude de la maroquinerie doit donc rapprocher vestiges urbains, archives des métiers et objets de prestige, et éviter d'écrire l'histoire du sac à partir des seules marques qui ont survécu. Le cas de Metylovice, étudié dans la rubrique whipmaking, montre inversement comment une communauté spécialisée pouvait fournir plusieurs catégories d'articles en cuir.",
+            "en": "London Museum holds a leather purse dated to the late thirteenth century, providing an entry point for studying ordinary medieval containers. Its significance lies in its modesty: collections of prestigious accessories represent only part of historic leather use. An archaeological object may illuminate the circulation of belongings and everyday dress without revealing its maker's identity. Uneven material preservation limits statistical comparisons across regions. Leatherwork history should connect urban finds, occupational records and prestige goods rather than writing the history of bags solely through surviving brands. Metylovice, examined in the whipmaking dossier, conversely illustrates how a specialised community could supply several families of leather products."
+          },
+          "refs": [
+            5
+          ]
         }
       ]
     },
@@ -584,6 +767,14 @@
         {
           "title": "New Bedford Whaling Museum — The Wider World & Scrimshaw",
           "url": "https://www.whalingmuseum.org/exhibitions/wider-world-and-scrimshaw-content/"
+        },
+        {
+          "title": "London Museum — Tooth, scrimshaw, A15600",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-71841/tooth-scrimshaw/"
+        },
+        {
+          "title": "London Museum — Tooth, scrimshaw, A19826",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-71842/tooth-scrimshaw-sperm-whale-tooth/"
         }
       ],
       "sections": [
@@ -640,6 +831,20 @@
           "refs": [
             4
           ]
+        },
+        {
+          "title": {
+            "fr": "Deux pièces de scrimshaw : l'attribution à l'épreuve du catalogue",
+            "en": "Two scrimshaw objects: attribution tested against catalogue records"
+          },
+          "body": {
+            "fr": "Les objets A15600 et A19826 du London Museum, tous deux datés approximativement de 1840 à 1870, sont attribués à des auteurs anonymes. Leurs notices associent prudemment leur réalisation au milieu baleinier. Des figures féminines apparaissent dans le décor ; l'une des pièces porte aussi une composition végétale et étoilée. L'interprétation comme souvenir offert à un proche reste plausible, mais aucune inscription de destinataire citée par ces notices ne permet d'établir la relation. Cette distinction entre décor observable et intention supposée est fondamentale en histoire du scrimshaw. L'identification du matériau historique ne vaut par ailleurs pas autorisation de son commerce actuel. Les images du London Museum sont assorties de restrictions propres : une notice publique ne rend pas automatiquement sa photographie librement réutilisable.",
+            "en": "London Museum objects A15600 and A19826, both dated approximately 1840–1870, have anonymous makers. Their records cautiously associate them with whaling communities. Female figures appear in their decoration, while one also bears floral and star motifs. Interpretation as a gift for a loved one is plausible, but the records cite no recipient inscription establishing such a relationship. Distinguishing observable decoration from inferred intention is fundamental to scrimshaw history. Identifying historic materials does not establish permission for modern trade. London Museum's images have their own rights restrictions: an accessible record does not automatically make its photograph reusable."
+          },
+          "refs": [
+            5,
+            6
+          ]
         }
       ]
     },
@@ -668,6 +873,14 @@
         {
           "title": "Musée Rodin — History",
           "url": "https://www.musee-rodin.paris/en/history"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Plaque with equestrian ọ́bà (king) and attendants",
+          "url": "https://www.metmuseum.org/art/collection/search/310752"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Announcement with Nigerian National Commission for Museums and Monuments, 9 June 2021",
+          "url": "https://www.metmuseum.org/press-releases/met-and-ncmm-announcement-2021-news"
         }
       ],
       "sections": [
@@ -723,6 +936,20 @@
           "refs": [
             5,
             6
+          ]
+        },
+        {
+          "title": {
+            "fr": "Bénin : la corporation des fondeurs et les vies successives d'une œuvre",
+            "en": "Benin: the casting guild and successive lives of an artwork"
+          },
+          "body": {
+            "fr": "Les plaques de cour du royaume du Bénin permettent de restituer un acteur collectif de la production sculpturale : la corporation des fondeurs royaux, nommée dans les catalogues du Metropolitan Museum. La plaque représentant un souverain à cheval et son entourage appartient à un ensemble historiquement associé au décor du palais. L'organisation de l'espace et des figures doit donc être interprétée dans ce contexte architectural plutôt que comme une sculpture autonome conçue pour un musée occidental. L'expédition britannique de 1897 a bouleversé la localisation et les conditions de transmission de ces œuvres. En 2021, le Metropolitan Museum et la commission nigériane compétente ont annoncé la restitution de trois objets, dont deux plaques du XVIe siècle. Il s'agit d'une histoire supplémentaire de ces pièces, distincte de leur création. Une notice scientifique doit rendre visibles le fabricant collectif, le commanditaire, la fonction d'origine et les changements de possession documentés.",
+            "en": "Benin court plaques allow reconstruction of a collective actor in sculptural production: the royal brass-casters' guild, named in Metropolitan Museum records. The plaque depicting a mounted ruler and attendants belongs to a corpus historically associated with palace decoration. Its spatial organisation and figures should therefore be interpreted in that architectural context rather than as an autonomous sculpture made for a Western museum. The British expedition of 1897 transformed the location and transmission of these works. In 2021 the Met and Nigeria's relevant commission announced the return of three objects, including two sixteenth-century plaques. This represents a further stage in their biographies, distinct from their creation. Scholarly documentation should identify collective makers, patrons, original function and recorded transfers of ownership."
+          },
+          "refs": [
+            7,
+            8
           ]
         }
       ]
