@@ -4,6 +4,7 @@ import discovery
 import research_pages
 import assistant_pages
 import library_pages
+import technical_library
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -23,6 +24,7 @@ idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
 assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data)
 library_index=library_pages.build_index(out,data,research,history)
+technical_library.build(root,out)
 for asset in ['style.css','forge.svg','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js']:(out/asset).write_bytes((root/asset).read_bytes())
 def page(l,s,title,desc,body,schema):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
@@ -47,7 +49,7 @@ for l in langs:
   s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
   if s=='books':
    books=[dict(b,slug='books/'+b['slug']) for b in data['books']]; body+=f'<section class="section"><label for="filter">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="filter" type="search" placeholder="Title / titre" data-filter>{cards(l,books,d)}<p class="muted">{"DÆMON : en préparation, fiche à venir." if fr else "DÆMON: in preparation, listing forthcoming."}</p></section>'
-  elif s=='library':body+=library_pages.render(l,library_index,craft,local,d)
+  elif s=='library':body+=technical_library.render(l,local,d)+library_pages.render(l,library_index,craft,local,d)
   elif s=='ai':
    body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('Assistant documentaire extractif disponible. MCP et modèle génératif non connectés. Aucun envoi de question.' if fr else 'Extractive documentary assistant available. MCP and generative model not connected. Questions are not transmitted.')+'</p></section>'
   elif s=='research':body+=research_pages.metrics(l,research,idx)+research_pages.hub(l,s,research,local,d)+external_section(l,{'research'},'Publications et recherche' if fr else 'Publications and research')+external_section(l,{'media'},'Médias associés' if fr else 'Related media')
