@@ -2915,6 +2915,56 @@
           "url": "https://www.loc.gov/item/2021670964",
           "rights": "Catalogue record only; reproduction rights not checked",
           "image": ""
+        },
+        {
+          "title": "Owner, Staff & Dog outside J Kelly Saddlers & Harness Makers",
+          "creator": "Unknown photographer",
+          "date": "early 1870s",
+          "institution": "Museums Victoria",
+          "inventory": "MM 111058",
+          "url": "https://collections.museumsvictoria.com.au/items/1689707",
+          "rights": "Public Domain Mark — Museums Victoria, courtesy of Elizabeth Kelly",
+          "image": "https://collections.museumsvictoria.com.au/items/1689707/media/320288/medium"
+        },
+        {
+          "title": "Staff in Front of Everall's Harness & Collar Maker",
+          "creator": "San Francisco Inst. Pho. Co.",
+          "date": "c. 1895",
+          "institution": "Museums Victoria",
+          "inventory": "MM 341",
+          "url": "https://collections.museumsvictoria.com.au/items/771543",
+          "rights": "Public Domain Mark — Museums Victoria",
+          "image": "https://collections.museumsvictoria.com.au/items/771543/media/152680/small"
+        },
+        {
+          "title": "The Shoemaker",
+          "creator": "Abraham Bosse",
+          "date": "1632–33",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "26.49.58",
+          "url": "https://www.metmuseum.org/art/collection/search/350806",
+          "rights": "Public Domain — catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Tanning the hides in vats",
+          "creator": "Underwood & Underwood",
+          "date": "Date not established here",
+          "institution": "Library of Congress",
+          "inventory": "89709169",
+          "url": "https://www.loc.gov/item/89709169/",
+          "rights": "No known restrictions on publication — catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Algonquin Tannery, Sault Ste. Marie, Michigan",
+          "creator": "Detroit Publishing Company collection",
+          "date": "Date not established here",
+          "institution": "Library of Congress",
+          "inventory": "det.4a22776",
+          "url": "https://www.loc.gov/resource/det.4a22776/",
+          "rights": "No known restrictions on publication — catalogue record only",
+          "image": ""
         }
       ],
       "artisans": [
@@ -3169,6 +3219,24 @@
           "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/entre-rios/sogueria-en-cuero-crudo-de",
           "status": "historical",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "William Dean",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Patrimoine industriel de Westfield",
+            "en": "Westfield industrial heritage"
+          },
+          "evidence": {
+            "fr": "L'Athenaeum conserve ses comptes professionnels et personnels, datés de 1846 à 1870.",
+            "en": "The Athenaeum holds his occupational and personal accounts dated 1846–1870."
+          },
+          "url": "https://www.westath.org/archives-a-z/",
+          "status": "historical",
+          "checked": "2026-12-03"
         }
       ],
       "portfolio": [
@@ -3418,6 +3486,69 @@
             {
               "title": "Musée d'art populaire José Hernández — Le cuir cru dans la collection criolla",
               "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/prendas-con-brillo-propio-el-cuero-crudo-en-nuestra-coleccion-criolla"
+            }
+          ]
+        },
+        {
+          "id": "collagen-and-textiles",
+          "title": {
+            "fr": "Collagène, cellulose et polymères synthétiques",
+            "en": "Collagen, cellulose and synthetic polymers"
+          },
+          "body": {
+            "fr": "Le cuir contient principalement une matrice de collagène ; les fibres végétales contiennent majoritairement de la cellulose. Les fibres manufacturées comprennent notamment les fibres cellulosiques régénérées, les polyamides et les polyesters. Leurs mécanismes de vieillissement diffèrent : les rayonnements ultraviolets peuvent modifier les structures organiques, et les effets de l'humidité dépendent de la matière et de son état. Les publications de l'Institut canadien de conservation portent sur la préservation des collections. Elles ne constituent ni un classement universel des matériaux ni une évaluation des performances d'un fouet.",
+            "en": "Leather principally contains a collagen matrix; plant fibres consist largely of cellulose. Manufactured fibres include regenerated cellulose, polyamides and polyesters. Ageing mechanisms differ: ultraviolet radiation can alter organic structures, while humidity effects depend on the material and its condition. Canadian Conservation Institute publications address collection preservation. They do not establish a universal material ranking or whip performance assessment."
+          },
+          "sources": [
+            {
+              "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for textiles and costumes",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/textiles-costumes.html"
+            }
+          ]
+        },
+        {
+          "id": "industrial-economics",
+          "title": {
+            "fr": "Économie du métier et comptabilité d'atelier",
+            "en": "Craft economics and workshop accounting"
+          },
+          "body": {
+            "fr": "Les registres comptables permettent de distinguer achats, recettes, salaires et charges d'exploitation. Pour un artisan contemporain, un suivi de projet peut identifier le coût des matières, le temps facturable, le temps consacré à la gestion, les frais fixes et la documentation des commandes. Le fonds William Dean et les archives de Westfield constituent des pistes historiques permettant une comparaison avec les archives d'autres métiers. Les chiffres réels dépendent de chaque entreprise et ne peuvent être déduits d'une notice d'inventaire.",
+            "en": "Account books distinguish purchases, revenue, wages and operating expenses. For a contemporary artisan, project records can identify material costs, billable time, administration, overhead and order documentation. The William Dean records and Westfield archives provide historical leads for comparison with other crafts. Actual figures depend on each business and cannot be inferred from a finding aid."
+          },
+          "sources": [
+            {
+              "title": "Westfield Athenaeum — Archives A–Z",
+              "url": "https://www.westath.org/archives-a-z/"
+            },
+            {
+              "title": "European Route of Industrial Heritage — House of Leather Trades",
+              "url": "https://www.erih.net/i-want-to-go-there/house-of-leather-trades"
+            }
+          ]
+        },
+        {
+          "id": "documentary-materials",
+          "title": {
+            "fr": "Identifier et décrire les matériaux de collection",
+            "en": "Identifying and describing collection materials"
+          },
+          "body": {
+            "fr": "La description d'une pièce doit séparer matière identifiée, attribution supposée, état de conservation et provenance. Une fibre colorée ou un aspect de surface ne suffit pas à identifier un polymère, une espèce animale ou un traitement historique. Un catalogue peut consigner une incertitude et indiquer les analyses déjà réalisées par une institution. Les recommandations de conservation distinguent également les conditions d'exposition et les dommages préexistants. Un constat d'état n'est pas une certification d'aptitude à l'usage.",
+            "en": "Object descriptions should separate identified materials, proposed attribution, condition and provenance. Fibre colour or surface appearance alone cannot identify a polymer, animal species or historic treatment. A catalogue can record uncertainty and existing institutional analyses. Conservation guidance also distinguishes display conditions from pre-existing damage. A condition report is not a certification of fitness for use."
+          },
+          "sources": [
+            {
+              "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for textiles and costumes",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/textiles-costumes.html"
             }
           ]
         }
@@ -3903,6 +4034,136 @@
             "en": "Historic poster digitised by the Library of Congress."
           },
           "url": "https://www.loc.gov/item/2021670964"
+        },
+        {
+          "id": "westfield-archives",
+          "kind": {
+            "fr": "Archives · États-Unis",
+            "en": "Archive · United States"
+          },
+          "title": "Westfield Athenaeum — fonds industriels",
+          "description": {
+            "fr": "Inventaire des archives de la filière de 1831 à 1936 et des comptes de William Dean de 1846 à 1870 ; originaux non dépouillés.",
+            "en": "Inventory of industry records from 1831 to 1936 and William Dean accounts from 1846 to 1870; originals not examined."
+          },
+          "url": "https://www.westath.org/archives-a-z/"
+        },
+        {
+          "id": "westfield-city",
+          "kind": {
+            "fr": "Histoire municipale · États-Unis",
+            "en": "Municipal history · United States"
+          },
+          "title": "Westfield — Whip City",
+          "description": {
+            "fr": "Présentation municipale de l'identité industrielle locale.",
+            "en": "Municipal account of local industrial identity."
+          },
+          "url": "https://www.cityofwestfield.org/382/Whips"
+        },
+        {
+          "id": "igualada",
+          "kind": {
+            "fr": "Musée · Espagne",
+            "en": "Museum · Spain"
+          },
+          "title": "Museu de la Pell — Igualada",
+          "description": {
+            "fr": "Patrimoine industriel du quartier des tanneries du Rec.",
+            "en": "Industrial heritage of the Rec tanning district."
+          },
+          "url": "https://patrimoni.gencat.cat/en/article/rec-tanning-district-igualada"
+        },
+        {
+          "id": "offenbach",
+          "kind": {
+            "fr": "Musée · Allemagne",
+            "en": "Museum · Germany"
+          },
+          "title": "Deutsches Ledermuseum — Offenbach",
+          "description": {
+            "fr": "Histoire d'un musée du cuir issu d'une collection pédagogique.",
+            "en": "History of a leather museum founded from a teaching collection."
+          },
+          "url": "https://www.ledermuseum.de/en/museum"
+        },
+        {
+          "id": "graulhet",
+          "kind": {
+            "fr": "Musée · France",
+            "en": "Museum · France"
+          },
+          "title": "Maison des Métiers du Cuir",
+          "description": {
+            "fr": "Documentation du patrimoine industriel du cuir à Graulhet.",
+            "en": "Documentation of Graulhet's industrial leather heritage."
+          },
+          "url": "https://www.erih.net/i-want-to-go-there/house-of-leather-trades"
+        },
+        {
+          "id": "cci-textiles",
+          "kind": {
+            "fr": "Conservation · Canada",
+            "en": "Conservation · Canada"
+          },
+          "title": "Institut canadien de conservation — textiles et costumes",
+          "description": {
+            "fr": "Classification des fibres, vieillissement et conservation préventive des collections.",
+            "en": "Fibre classification, ageing and preventive collection conservation."
+          },
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/textiles-costumes.html"
+        },
+        {
+          "id": "nylon-history",
+          "kind": {
+            "fr": "Histoire des sciences · États-Unis",
+            "en": "History of science · United States"
+          },
+          "title": "Science History Institute — Nylon: A Revolution in Textiles",
+          "description": {
+            "fr": "Histoire de l'industrialisation et de la commercialisation du nylon.",
+            "en": "History of nylon industrialisation and commercialisation."
+          },
+          "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+        },
+        {
+          "id": "nylon-exhibition",
+          "kind": {
+            "fr": "Exposition · États-Unis",
+            "en": "Exhibition · United States"
+          },
+          "title": "Nylon: From Labs to Legs",
+          "description": {
+            "fr": "Exposition numérique sur le développement des fibres synthétiques.",
+            "en": "Digital exhibition about the development of synthetic fibres."
+          },
+          "url": "https://www.sciencehistory.org/visit/exhibitions/nylon-from-labs-to-legs/"
+        },
+        {
+          "id": "nylon-archive",
+          "kind": {
+            "fr": "Archives · États-Unis",
+            "en": "Archive · United States"
+          },
+          "title": "Review of Nylon Textile Fibers Scrapbook",
+          "description": {
+            "fr": "Fonds daté de juillet 1948 ; reproduction soumise aux conditions des archives.",
+            "en": "Collection dated July 1948; reproduction subject to archive terms."
+          },
+          "url": "https://archives.sciencehistory.org/repositories/3/resources/35"
+        },
+        {
+          "id": "nylon-correspondence",
+          "kind": {
+            "fr": "Archives · États-Unis",
+            "en": "Archive · United States"
+          },
+          "title": "Correspondance DuPont sur le nylon",
+          "description": {
+            "fr": "Fonds 2022-522, lettres datées de 1937 à 1969.",
+            "en": "Collection 2022-522, letters dated 1937–1969."
+          },
+          "url": "https://archives.sciencehistory.org/repositories/3/resources/291"
         }
       ]
     },
