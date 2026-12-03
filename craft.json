@@ -126,6 +126,66 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co38801/model-of-ancient-chinese-plough-farming-ploughs-agricultural-equipment",
           "rights": "Catalogue record only / no image reproduced",
           "image": ""
+        },
+        {
+          "title": "A Blacksmith",
+          "creator": "Eugène Delacroix",
+          "date": "1833 or earlier",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "22.60.13",
+          "url": "https://www.metmuseum.org/art/collection/search/336629",
+          "rights": "Public Domain / The Met Open Access",
+          "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/336629/1477808/main-image"
+        },
+        {
+          "title": "The English Blacksmith",
+          "creator": "Théodore Géricault",
+          "date": "1822",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "20.17.15",
+          "url": "https://www.metmuseum.org/art/collection/search/358104",
+          "rights": "Public Domain / The Met Open Access",
+          "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/358104/1707357/main-image"
+        },
+        {
+          "title": "Anvil",
+          "creator": "Italian, maker unknown",
+          "date": "16th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "21.125.1",
+          "url": "https://www.metmuseum.org/art/collection/search/33025",
+          "rights": "Public Domain / The Met Open Access",
+          "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/33025/1652625/main-image"
+        },
+        {
+          "title": "Blacksmiths Hammering on Anvil",
+          "creator": "Eadweard Muybridge",
+          "date": "1884–1886",
+          "institution": "Smithsonian National Museum of American History",
+          "inventory": "PG.003856.0294",
+          "url": "https://www.si.edu/object/blacksmiths-hammering-anvil%3Anmah_1351920",
+          "rights": "Public domain; institutional record only",
+          "image": ""
+        },
+        {
+          "title": "Occupational portrait of a blacksmith",
+          "creator": "Photographer unidentified",
+          "date": "1840–1860",
+          "institution": "Library of Congress",
+          "inventory": "DAG no. 1198",
+          "url": "https://www.loc.gov/item/2004664287/",
+          "rights": "Public domain; institutional record only",
+          "image": ""
+        },
+        {
+          "title": "Upoto blacksmith at his anvil — helper blowing bellows",
+          "creator": "Creator not established",
+          "date": "",
+          "institution": "Smithsonian Archives Center",
+          "inventory": "sova-nmah-ac-0143-ref21402",
+          "url": "https://americanhistory.si.edu/collections/archival-item/sova-nmah-ac-0143-ref21402",
+          "rights": "Public domain; institutional record only",
+          "image": ""
         }
       ],
       "artisans": [
@@ -1672,6 +1732,135 @@
               "url": "https://finance.people.com.cn/n1/2025/0120/c1004-40404945.html"
             }
           ]
+        },
+        {
+          "id": "civil-steel-supply",
+          "title": {
+            "fr": "Approvisionnement et traçabilité en métallerie",
+            "en": "Material supply and traceability in architectural metalwork"
+          },
+          "body": {
+            "fr": "Pour les ouvrages de bâtiment et les travaux de ferronnerie, la documentation des fournisseurs distingue les produits plats, profils, tubes et autres formes commerciales. Le choix dépend du projet, de la nuance spécifiée, des dimensions, des tolérances, de l'état de livraison et des exigences du bureau d'études. La résistance, la ductilité, la ténacité, la soudabilité et la durabilité ne sont pas synonymes : les documents de produit et les contrôles doivent être rapprochés des exigences réelles de l'ouvrage. Les fiches de fournisseurs décrivent leur offre, sans attester indépendamment la qualité d'un lot particulier. Conserver les références de commande et les documents de contrôle facilite le suivi d'une restauration et l'identification des matériaux.",
+            "en": "For construction and architectural ironwork, supplier documentation distinguishes flats, sections, tubes and other commercial product forms. Selection depends on the project, specified grade, dimensions, tolerances, delivery condition and engineering requirements. Strength, ductility, toughness, weldability and durability are distinct properties: product documentation and inspection should be compared with the actual requirements of the work. Supplier records describe their offering without independently certifying a particular batch. Keeping order references and inspection documents helps track restoration work and identify materials."
+          },
+          "sources": [
+            {
+              "title": "SteelConstruction.info — Steel material properties for structural design and performance",
+              "url": "https://steelconstruction.info/topics/design/steel-material-properties"
+            },
+            {
+              "title": "ArcelorMittal Distribution France — Produits sidérurgiques",
+              "url": "https://distribution.arcelormittal.com/fr-FR/nos-produits"
+            },
+            {
+              "title": "KDI — Produits de construction, agence de Lyon",
+              "url": "https://kdi.fr/qui-sommes-nous/nos-agences/kdi-lyon/"
+            },
+            {
+              "title": "PROLIANS — Aciers de construction",
+              "url": "https://www.prolians.fr/aciers-construction.htm"
+            }
+          ]
+        },
+        {
+          "id": "circular-workshop",
+          "title": {
+            "fr": "Réparer, réemployer ou recycler : économie de la matière",
+            "en": "Repair, reuse or recycle: material economics"
+          },
+          "body": {
+            "fr": "Une pièce réparée conserve une partie de son histoire et de sa valeur d'usage. Le réemploi vise à prolonger le service d'un objet ou d'un élément de construction ; le recyclage transforme sa matière en une nouvelle production. La remise en état industrielle obéit encore à une autre logique. Pour comparer ces trajectoires, il faut tenir compte de la durée de vie, du transport, de l'énergie consommée et de la qualité exigée. Les données de l'association mondiale de l'acier éclairent les filières industrielles, mais ne permettent pas d'attribuer automatiquement un bilan environnemental précis à un atelier artisanal.",
+            "en": "A repaired component retains part of its history and functional value. Reuse extends the service of an object or construction element; recycling transforms its material into new production. Industrial remanufacture follows a different logic. Comparing these paths requires attention to service life, transport, energy use and required quality. Worldsteel data illuminate industrial supply chains but cannot automatically establish a precise environmental balance for an individual workshop."
+          },
+          "sources": [
+            {
+              "title": "worldsteel — Circular economy",
+              "url": "https://worldsteel.org/wider-sustainability/circular-economy/"
+            },
+            {
+              "title": "worldsteel — What is steel?",
+              "url": "https://worldsteel.org/about-steel/what-is-steel/"
+            }
+          ]
+        },
+        {
+          "id": "workshop-economics",
+          "title": {
+            "fr": "Organisation et économie d'un atelier contemporain",
+            "en": "Organisation and economics of a contemporary workshop"
+          },
+          "body": {
+            "fr": "Un atelier indépendant doit articuler production, conception, achats, suivi des commandes, entretien des équipements et documentation. Le coût d'une commande comprend notamment la matière, le temps de préparation, le travail, les consommables et les frais fixes. Les tâches de restauration ajoutent l'examen de l'existant, l'échange avec les spécialistes du bâti et la rédaction du dossier de conservation. Une comptabilité par projet distingue temps réellement travaillé et temps facturable. Les critères de qualité diffèrent selon qu'il s'agit d'une pièce d'art, d'un équipement agricole ou d'un élément architectural.",
+            "en": "An independent workshop coordinates production, design, procurement, order tracking, equipment upkeep and documentation. A commission includes material, preparation, labour, consumables and overhead costs. Conservation adds assessment of existing fabric, consultation with building specialists and conservation documentation. Project accounting distinguishes hours worked from billable time. Quality criteria differ among artworks, farm equipment and architectural components."
+          },
+          "sources": [
+            {
+              "title": "Heritage Crafts — Blacksmithing",
+              "url": "https://heritagecrafts.org.uk/craft/blacksmithing/"
+            },
+            {
+              "title": "National Heritage Ironwork Group — About",
+              "url": "https://nhig.org.uk/about-us/"
+            },
+            {
+              "title": "National Heritage Ironwork Group — National Occupational Standards",
+              "url": "https://nhig.org.uk/standards/nos/"
+            }
+          ]
+        },
+        {
+          "id": "transmission-ecosystems",
+          "title": {
+            "fr": "Former et transmettre : l'écosystème des métiers",
+            "en": "Training and transmission: craft ecosystems"
+          },
+          "body": {
+            "fr": "Une qualification individuelle, un inventaire patrimonial et une inscription au patrimoine mondial répondent à des objectifs distincts. Les référentiels britanniques publiés depuis 2010 décrivent des compétences de conservation ; l'inventaire de Heritage Crafts examine les difficultés de renouvellement des praticiens. Ybbsitz illustre pour sa part une collaboration entre familles, écoles et entreprises locales. Les données de viabilité d'un métier sont territoriales et datées : il faut éviter de transposer une estimation britannique à l'ensemble du monde.",
+            "en": "Individual qualifications, heritage inventories and World Heritage inscriptions serve distinct purposes. British occupational standards first published in 2010 describe conservation competencies; Heritage Crafts examines practitioner succession. Ybbsitz illustrates cooperation among families, schools and local firms. Craft viability data are territorial and time-specific: British estimates should not be extrapolated worldwide."
+          },
+          "sources": [
+            {
+              "title": "National Heritage Ironwork Group — National Occupational Standards",
+              "url": "https://nhig.org.uk/standards/nos/"
+            },
+            {
+              "title": "Heritage Crafts — Edge tool making",
+              "url": "https://heritagecrafts.org.uk/craft/edge-tool-making/"
+            },
+            {
+              "title": "Commission autrichienne pour l’UNESCO — Forging in Ybbsitz",
+              "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/forging-in-ybbsitz"
+            }
+          ]
+        },
+        {
+          "id": "metal-trades",
+          "title": {
+            "fr": "Cartographie des métiers connexes du métal",
+            "en": "Mapping neighbouring metal trades"
+          },
+          "body": {
+            "fr": "La forge du fer, la taillanderie, la clouterie, la chaînerie, la dinanderie, la serrurerie et la conservation des ouvrages anciens partagent certains équipements ou marchés, mais ne constituent pas une profession unique. La dinanderie se rattache à la fabrication d'objets en cuivre et alliages cuivreux ; les autres métiers se distinguent par les familles de produits et les besoins des utilisateurs. Les collections muséales et inventaires de pratiques vivantes fournissent des critères de comparaison : matière, fonction, spécialisation, organisation du travail et transmission.",
+            "en": "Iron forging, edge-tool making, nail making, chain making, coppersmithing, metal fabrication and conservation share some equipment or markets but do not constitute a single profession. Coppersmithing concerns objects made from copper and related alloys; other trades differ by product families and user needs. Museums and living craft inventories offer comparison criteria: material, function, specialisation, labour organisation and transmission."
+          },
+          "sources": [
+            {
+              "title": "Black Country Living Museum — Industrial Enthusiasts Trail",
+              "url": "https://bclm.com/plan-your-visit/trails/industrial-enthusiasts/"
+            },
+            {
+              "title": "Heritage Crafts — Chain making",
+              "url": "https://heritagecrafts.org.uk/craft/chain-making/"
+            },
+            {
+              "title": "Heritage Crafts — Coppersmithing (objects)",
+              "url": "https://heritagecrafts.org.uk/craft/coppersmithing-objects/"
+            },
+            {
+              "title": "UNESCO — Copper craftsmanship of Lahij",
+              "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675"
+            }
+          ]
         }
       ],
       "resources": [
@@ -2311,6 +2500,318 @@
             "en": "Official overview of metal crafts and regional traditions."
           },
           "url": "https://chileartesania.cultura.gob.cl/disciplinas/orfebreria-metales"
+        },
+        {
+          "id": "reigniez-article",
+          "kind": {
+            "fr": "Bibliographie · Ethnologie",
+            "en": "Bibliography · Ethnology"
+          },
+          "title": "Pascal Reigniez — La technique du forgeage de l'outil (1997)",
+          "description": {
+            "fr": "Anthropologie et Sociétés, vol. 21, nos 2–3, p. 251–273. Référence confirmée dans le sommaire de la revue ; texte intégral non contrôlé.",
+            "en": "Anthropologie et Sociétés, vol. 21, nos. 2–3, pp. 251–273. Reference confirmed in journal contents; full text not checked."
+          },
+          "url": "https://www.erudit.org/fr/revues/as/1997-v21-n2-3-as803/"
+        },
+        {
+          "id": "reigniez-outil",
+          "kind": {
+            "fr": "Bibliographie · Anthropologie",
+            "en": "Bibliography · Anthropology"
+          },
+          "title": "Pascal Reigniez — L'outil, du forgeron à l'utilisateur (1998)",
+          "description": {
+            "fr": "Techniques & Culture, no 30 ; DOI 10.4000/tc.431.",
+            "en": "Techniques & Culture, no. 30; DOI 10.4000/tc.431."
+          },
+          "url": "https://doi.org/10.4000/tc.431"
+        },
+        {
+          "id": "mucem-bibliography",
+          "kind": {
+            "fr": "Catalogue · France",
+            "en": "Catalogue · France"
+          },
+          "title": "Mucem — Taillanderie",
+          "description": {
+            "fr": "Le catalogue recense notamment l'étude de Bernard Guyot et Robert Bouiller sur les maréchaux et taillandiers (1987).",
+            "en": "The catalogue includes Bernard Guyot and Robert Bouiller's study of farriers and edge-tool makers (1987)."
+          },
+          "url": "https://mucem.org/les-collections-du-mucem/explorez-les-collections/?keyword=Taillanderie"
+        },
+        {
+          "id": "nans-museum",
+          "kind": {
+            "fr": "Musée · France",
+            "en": "Museum · France"
+          },
+          "title": "Musée de la taillanderie — Nans-sous-Sainte-Anne",
+          "description": {
+            "fr": "Présentation des ateliers, de l'énergie hydraulique et de la collection d'outillage agricole.",
+            "en": "Presentation of workshops, water power and the collection of agricultural implements."
+          },
+          "url": "https://museedelataillanderie.fr/le-musee/les-visites-guidees/"
+        },
+        {
+          "id": "atelier-inventory",
+          "kind": {
+            "fr": "Inventaire · France",
+            "en": "Inventory · France"
+          },
+          "title": "Atelier de taillanderie — IA45000779",
+          "description": {
+            "fr": "Notice Mérimée décrivant le bâtiment et son mobilier d'atelier, notamment des équipements datés de la fin du XIXe siècle.",
+            "en": "Mérimée record describing the building and workshop furnishings, including equipment dating from the late nineteenth century."
+          },
+          "url": "https://pop.culture.gouv.fr/notice/merimee/IA45000779"
+        },
+        {
+          "id": "steel-definition",
+          "kind": {
+            "fr": "Documentation · Métallurgie",
+            "en": "Documentation · Metallurgy"
+          },
+          "title": "World Steel Association — What is steel?",
+          "description": {
+            "fr": "Présentation générale des familles d'aciers et des filières sidérurgiques.",
+            "en": "Overview of steel families and steelmaking routes."
+          },
+          "url": "https://worldsteel.org/about-steel/what-is-steel/"
+        },
+        {
+          "id": "steel-circular",
+          "kind": {
+            "fr": "Documentation · Économie circulaire",
+            "en": "Documentation · Circular economy"
+          },
+          "title": "World Steel Association — Circular Economy",
+          "description": {
+            "fr": "Distinctions entre réduction, réemploi, remise en état industrielle et recyclage.",
+            "en": "Distinctions among reduction, reuse, remanufacture and recycling."
+          },
+          "url": "https://worldsteel.org/wider-sustainability/circular-economy/"
+        },
+        {
+          "id": "steel-structural",
+          "kind": {
+            "fr": "Documentation · Construction",
+            "en": "Documentation · Construction"
+          },
+          "title": "SteelConstruction.info — Material properties",
+          "description": {
+            "fr": "Référence sur les propriétés mécaniques et la spécification des aciers de construction.",
+            "en": "Reference on mechanical properties and structural steel specification."
+          },
+          "url": "https://steelconstruction.info/topics/design/steel-material-properties"
+        },
+        {
+          "id": "arcelor-construction",
+          "kind": {
+            "fr": "Fournisseur · Construction",
+            "en": "Supplier · Construction"
+          },
+          "title": "ArcelorMittal Distribution France",
+          "description": {
+            "fr": "Gamme de produits sidérurgiques pour les activités industrielles et de construction.",
+            "en": "Steel products for industrial and construction activities."
+          },
+          "url": "https://distribution.arcelormittal.com/fr-FR/nos-produits"
+        },
+        {
+          "id": "kdi-construction",
+          "kind": {
+            "fr": "Fournisseur · Construction",
+            "en": "Supplier · Construction"
+          },
+          "title": "KDI Lyon",
+          "description": {
+            "fr": "Présentation des produits métallurgiques courants pour le bâtiment et la métallerie.",
+            "en": "Overview of common metal products for building and architectural metalwork."
+          },
+          "url": "https://kdi.fr/qui-sommes-nous/nos-agences/kdi-lyon/"
+        },
+        {
+          "id": "prolians-construction",
+          "kind": {
+            "fr": "Fournisseur · Construction",
+            "en": "Supplier · Construction"
+          },
+          "title": "PROLIANS — Aciers de construction",
+          "description": {
+            "fr": "Documentation commerciale sur les produits de charpente, ferronnerie et enveloppe du bâtiment.",
+            "en": "Commercial documentation on structural, architectural and building-envelope products."
+          },
+          "url": "https://www.prolians.fr/aciers-construction.htm"
+        },
+        {
+          "id": "engelsberg",
+          "kind": {
+            "fr": "Patrimoine mondial · Suède",
+            "en": "World Heritage · Sweden"
+          },
+          "title": "Engelsberg Ironworks",
+          "description": {
+            "fr": "Complexe historique de la sidérurgie suédoise.",
+            "en": "Historic Swedish ironmaking complex."
+          },
+          "url": "https://whc.unesco.org/en/list/556/"
+        },
+        {
+          "id": "volklingen",
+          "kind": {
+            "fr": "Patrimoine mondial · Allemagne",
+            "en": "World Heritage · Germany"
+          },
+          "title": "Völklingen Ironworks",
+          "description": {
+            "fr": "Usine intégrée de production de fonte, arrêtée en 1986.",
+            "en": "Integrated pig-iron plant, closed in 1986."
+          },
+          "url": "https://whc.unesco.org/en/list/687/"
+        },
+        {
+          "id": "ybbsitz",
+          "kind": {
+            "fr": "Patrimoine vivant · Autriche",
+            "en": "Living heritage · Austria"
+          },
+          "title": "Forging in Ybbsitz",
+          "description": {
+            "fr": "Tradition inscrite à l'inventaire national autrichien en 2010.",
+            "en": "Tradition added to Austria's national inventory in 2010."
+          },
+          "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/forging-in-ybbsitz"
+        },
+        {
+          "id": "ferrum",
+          "kind": {
+            "fr": "Musée · Autriche",
+            "en": "Museum · Austria"
+          },
+          "title": "FeRRUM — Schmiedemeile",
+          "description": {
+            "fr": "Documentation du paysage des forges hydrauliques.",
+            "en": "Documentation of the water-powered ironworking landscape."
+          },
+          "url": "https://schmieden-ybbsitz.at/schmiedemeile"
+        },
+        {
+          "id": "black-country",
+          "kind": {
+            "fr": "Musée · Royaume-Uni",
+            "en": "Museum · United Kingdom"
+          },
+          "title": "Black Country Living Museum",
+          "description": {
+            "fr": "Ateliers historiques de clouterie et de chaînerie ; histoire sociale.",
+            "en": "Historic nail and chain workshops; social history."
+          },
+          "url": "https://bclm.com/plan-your-visit/trails/industrial-enthusiasts/"
+        },
+        {
+          "id": "lahij",
+          "kind": {
+            "fr": "Patrimoine vivant · Azerbaïdjan",
+            "en": "Living heritage · Azerbaijan"
+          },
+          "title": "Copper craftsmanship of Lahij",
+          "description": {
+            "fr": "Tradition de dinanderie et de transmission, inscrite en 2015.",
+            "en": "Copperware and craft transmission tradition, inscribed in 2015."
+          },
+          "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675"
+        },
+        {
+          "id": "heritage-smith",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Blacksmithing",
+          "description": {
+            "fr": "État de la pratique, spécialisations et enjeux de formation.",
+            "en": "Current practice, specialisms and training issues."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/blacksmithing/"
+        },
+        {
+          "id": "heritage-edge",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Edge tool making",
+          "description": {
+            "fr": "Documentation sur la taillanderie et la transmission du métier.",
+            "en": "Documentation on edge-tool making and craft transmission."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/edge-tool-making/"
+        },
+        {
+          "id": "heritage-chain",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Chain making",
+          "description": {
+            "fr": "Notice de métier et contexte de conservation.",
+            "en": "Craft record and preservation context."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/chain-making/"
+        },
+        {
+          "id": "heritage-copper",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Coppersmithing",
+          "description": {
+            "fr": "Notice sur les objets de cuivre et la rareté des spécialistes.",
+            "en": "Record on copper objects and scarcity of specialists."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/coppersmithing-objects/"
+        },
+        {
+          "id": "heritage-ironwork",
+          "kind": {
+            "fr": "Organisation · Royaume-Uni",
+            "en": "Organisation · United Kingdom"
+          },
+          "title": "National Heritage Ironwork Group",
+          "description": {
+            "fr": "Conservation de la ferronnerie historique, recherche et formation.",
+            "en": "Historic ironwork conservation, research and education."
+          },
+          "url": "https://nhig.org.uk/about-us/"
+        },
+        {
+          "id": "heritage-standards",
+          "kind": {
+            "fr": "Référentiel · Royaume-Uni",
+            "en": "Occupational standards · United Kingdom"
+          },
+          "title": "NHIG — National Occupational Standards",
+          "description": {
+            "fr": "Référentiels de compétences en conservation du métal historique publiés depuis 2010.",
+            "en": "Historic metalwork conservation occupational standards first published in 2010."
+          },
+          "url": "https://nhig.org.uk/standards/nos/"
+        },
+        {
+          "id": "meiji-industry",
+          "kind": {
+            "fr": "Patrimoine mondial · Japon",
+            "en": "World Heritage · Japan"
+          },
+          "title": "Sites de la révolution industrielle Meiji",
+          "description": {
+            "fr": "Ensemble de sites documentant la sidérurgie, les mines et la construction navale.",
+            "en": "Sites documenting ironmaking, mining and shipbuilding."
+          },
+          "url": "https://whc.unesco.org/en/list/1484"
         }
       ]
     },
