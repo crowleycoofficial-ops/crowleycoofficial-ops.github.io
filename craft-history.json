@@ -1,0 +1,541 @@
+{
+  "version": "0.3.0",
+  "updated": "2026-12-03",
+  "status": {
+    "fr": "Dossiers introductifs sourcés, non exhaustifs ; synthèse éditoriale originale à relire.",
+    "en": "Sourced introductory dossiers, not exhaustive; original editorial synthesis awaiting review."
+  },
+  "trades": {
+    "metalwork": {
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art — The Age of Iron in West Africa",
+          "url": "https://www.metmuseum.org/it/essays/the-age-of-iron-in-west-africa"
+        },
+        {
+          "title": "Smithsonian Libraries — Blacksmiths’ and Farriers’ Tools at Shelburne Museum",
+          "url": "https://www.si.edu/object/blacksmiths-and-farriers-tools-shelburne-museum-history-their-development-forge-factory%3Asiris_sil_15515"
+        },
+        {
+          "title": "UNESCO — Gorge d’Ironbridge",
+          "url": "https://whc.unesco.org/fr/list/371/"
+        },
+        {
+          "title": "Cleveland Museum of Art — The Blacksmith (1771)",
+          "url": "https://www.clevelandart.org/art/1995.69"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "Distinguer les métiers du fer",
+            "en": "Distinguishing iron trades"
+          },
+          "body": {
+            "fr": "Le forgeron transforme le métal ; le taillandier est historiquement spécialisé dans les outils tranchants. Le ferronnier travaille notamment les ouvrages architecturaux, tandis que le maréchal-ferrant intervient dans le soin et l'équipement du pied des équidés. Ces appellations se recouvrent selon les lieux et les époques. Il faut également distinguer la production du fer à partir du minerai, le travail de mise en forme et la fonderie : une même société peut répartir ces activités entre des ateliers différents.",
+            "en": "The smith shapes metal; the edge-tool maker historically specialises in edged implements. Architectural ironworkers and farriers occupy other overlapping territories. These occupational labels vary by place and period. Ore reduction, shaping and casting are also distinct activities, frequently undertaken in separate workshops."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Antiquité : des chronologies multiples",
+            "en": "Antiquity: multiple chronologies"
+          },
+          "body": {
+            "fr": "L'âge du fer ne commence pas partout à la même date. Les objets retrouvés, les scories et les vestiges d'ateliers renseignent des phénomènes différents : circulation d'un matériau, production locale et organisation du travail. En Afrique occidentale, le Metropolitan Museum situe de possibles activités sidérurgiques chez les populations de la culture Nok dès le VIe siècle avant notre ère. Cette datation n'autorise ni à imposer une origine unique à la métallurgie africaine ni à projeter la chronologie européenne sur le continent. La forge est aussi un lieu de statut social et de symbolisme, non un simple poste de production.",
+            "en": "The Iron Age did not begin everywhere at once. Artefacts, slag and workshop remains testify to different phenomena: trade, local production and labour organisation. The Metropolitan Museum notes possible ironworking among Nok communities by the sixth century BCE. This does not establish a single African origin or justify applying European chronology to the continent. Smithing also acquired social and symbolic significance."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "L'atelier préindustriel et ses réseaux",
+            "en": "The preindustrial workshop and its networks"
+          },
+          "body": {
+            "fr": "L'atelier de forge dépend de métiers rarement visibles dans l'objet achevé : extraction, charbonnage, transport, commerce et entretien des équipements. Dans les campagnes européennes, les commandes agricoles et la réparation soutiennent l'activité ; dans les villes, la spécialisation et les marchés favorisent des ateliers distincts. L'estampe de Richard Earlom d'après Joseph Wright of Derby (1771) documente la représentation du travail à la veille des grandes mutations industrielles. Ce n'est pas un relevé photographique : l'artiste organise la lumière et les personnages pour produire une scène signifiante.",
+            "en": "The workshop relied on mining, charcoal production, transport, trade and maintenance, occupations often invisible in finished objects. Rural European demand centred partly on agriculture and repair; urban markets encouraged specialisation. Richard Earlom's 1771 print after Joseph Wright of Derby shows how work was represented on the eve of industrial transformation. Its lighting and composition are artistic choices rather than photographic evidence."
+          },
+          "refs": [
+            2,
+            4
+          ]
+        },
+        {
+          "title": {
+            "fr": "Industrialisation et survivance des ateliers",
+            "en": "Industrialisation and workshop survival"
+          },
+          "body": {
+            "fr": "En 1709, Abraham Darby emploie le coke pour la fonte à Coalbrookdale, jalon majeur de la transformation sidérurgique britannique. Le changement d'échelle redistribue les tâches entre producteurs de matière, usines d'outillage et artisans. Il ne fait pas disparaître le travail manuel : réparation, restauration, petites séries et commandes architecturales restent des domaines où la connaissance de l'objet et l'adaptation au contexte comptent. La taillanderie contemporaine appartient à cette histoire de coexistence plutôt qu'à un passé figé.",
+            "en": "In 1709 Abraham Darby used coke in iron smelting at Coalbrookdale, a milestone in British industrial metallurgy. Larger-scale production redistributed work among material suppliers, tool factories and independent smiths. Handwork survived in repair, conservation, small series and architectural commissions. Contemporary toolmaking belongs to this history of coexistence rather than to a frozen past."
+          },
+          "refs": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "whipmaking": {
+      "sources": [
+        {
+          "title": "Museum of Florida History — Cracker Whip",
+          "url": "https://museumoffloridahistory.com/explore/collections/19th-20th-century-artifacts/florida-history/cracker-whip/"
+        },
+        {
+          "title": "USS Constitution Museum — Cat o’ Nine Tails",
+          "url": "https://ussconstitutionmuseum.org/collection-items/cat-o-nine-tails/"
+        },
+        {
+          "title": "Florida Memory — George Junior Mills",
+          "url": "https://www.floridamemory.com/items/show/119324"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "Un métier à la frontière des usages",
+            "en": "A craft at the intersection of uses"
+          },
+          "body": {
+            "fr": "L'histoire du fouet ne se confond pas avec celle du whipmaker. Les objets réunis sous ce nom ont servi à des activités pastorales, à des rites, à des pratiques disciplinaires et à des spectacles. Les fabricants pouvaient appartenir à des traditions rurales, aux métiers du cuir ou à des ateliers spécialisés. La fragilité des matières organiques limite la documentation ancienne : les images, les textes et les objets préservés ne constituent pas une chronologie universelle de l'invention.",
+            "en": "The history of the whip is not identical to that of the whipmaker. Objects under this broad name belonged to pastoral life, ritual, discipline and performance. Makers emerged from rural traditions, leather trades or specialist workshops. Organic materials survive unevenly, so surviving texts, images and artefacts cannot establish a universal invention chronology."
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Travail pastoral et transmission",
+            "en": "Pastoral work and transmission"
+          },
+          "body": {
+            "fr": "En Floride, les collections ethnographiques témoignent d'une tradition de fouets associée à l'élevage bovin. Curly Dekle (1912–2004), dont le Museum of Florida History conserve une réalisation, a appris le métier auprès de son père. Le portrait de George Junior Mills conservé par Florida Memory documente une autre trajectoire de transmission. L'intérêt de ces archives réside autant dans l'identité des artisans et leur milieu de travail que dans l'objet. Une tradition locale ne doit pas être présentée comme la source de toutes les autres.",
+            "en": "Florida ethnographic collections document a whip tradition associated with cattle raising. Curly Dekle (1912–2004), represented in the Museum of Florida History, learned the craft from his father. Florida Memory's record of George Junior Mills offers another example of transmission. These archives matter for the maker's identity and social setting as much as for the object itself. No local tradition should be treated as the origin of all others."
+          },
+          "refs": [
+            1,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Discipline institutionnelle et patrimoine sensible",
+            "en": "Institutional discipline and difficult heritage"
+          },
+          "body": {
+            "fr": "Les collections navales documentent aussi l'usage historique du fouet dans les systèmes de punition corporelle. Le musée de l'USS Constitution conserve un objet associé à la discipline de la marine américaine de la première moitié du XIXe siècle. Une lecture muséographique doit distinguer l'histoire matérielle, les règles institutionnelles et l'expérience des personnes soumises à ces pratiques. La conservation de ces objets sert à documenter une institution et ses rapports de pouvoir, non à reproduire ses pratiques.",
+            "en": "Naval collections also document corporal punishment. The USS Constitution Museum holds an object associated with discipline in the US Navy in the first half of the nineteenth century. Museum interpretation must distinguish material history, institutional rules and the experiences of those subjected to them. Preservation documents institutions and power relations rather than reproducing their practices."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Spectacle, collection et identité du fabricant",
+            "en": "Performance, collecting and maker identity"
+          },
+          "body": {
+            "fr": "Le déplacement du fouet vers des contextes de spectacle, de collection et de patrimoine donne une visibilité nouvelle au fabricant. L'objet peut être étudié comme témoin d'une culture matérielle, avec sa provenance, sa datation, ses matériaux identifiés et son attribution. La documentation moderne doit distinguer les photographies d'atelier, les pièces historiques et les reproductions. L'étude comparative des traditions australiennes, européennes, asiatiques et américaines reste un chantier documentaire à développer ici.",
+            "en": "As whips enter performance, collecting and heritage contexts, the maker gains new visibility. An object can be studied as material culture through its provenance, date, identified materials and attribution. Modern documentation should distinguish workshop photographs, historic objects and reproductions. A comparative study of Australian, European, Asian and American traditions remains a research task for this dossier."
+          },
+          "refs": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    "jewellery": {
+      "sources": [
+        {
+          "title": "V&A — A history of jewellery",
+          "url": "https://www.vam.ac.uk/articles/a-history-of-jewellery"
+        },
+        {
+          "title": "Deborah Schorsch, Metropolitan Museum of Art — Gold in Ancient Egypt (2017)",
+          "url": "https://www.metmuseum.org/fr/essays/gold-in-ancient-egypt"
+        },
+        {
+          "title": "National Gallery of Art — The Goldsmith, Rembrandt",
+          "url": "https://www.nga.gov/artworks/10003-goldsmith"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "Parure, bijou et orfèvrerie",
+            "en": "Adornment, jewellery and goldsmithing"
+          },
+          "body": {
+            "fr": "La parure précède la métallurgie : coquillages, pierres et autres matières naturelles servent à signaler une identité ou un statut. La joaillerie met l'accent sur les pierres et leur composition ; l'orfèvrerie couvre plus largement les objets en métal précieux, y compris les pièces non portées. Le bijou se situe au croisement du corps, de l'économie et de la représentation sociale. Sa valeur ne peut donc pas être réduite au poids du métal ou au prix des gemmes.",
+            "en": "Adornment predates metallurgy, employing shells, stones and other natural materials to express identity or status. Jewellery design foregrounds gems and composition, while goldsmithing also includes precious-metal objects not worn on the body. A jewel connects the body, economy and social representation; its value cannot be reduced to metal weight or gemstone price."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "L'Égypte ancienne : atelier et pouvoir",
+            "en": "Ancient Egypt: workshop and power"
+          },
+          "body": {
+            "fr": "Les collections égyptiennes témoignent d'un usage de l'or dès le IVe millénaire avant notre ère. Les approvisionnements, notamment depuis les régions désertiques et la Nubie, sont liés à l'économie du royaume. Les bijoux de cour et funéraires témoignent de savoir-faire spécialisés et de fonctions rituelles, tandis que des objets plus modestes montrent que la parure en or n'est pas réservée aux seuls souverains. La composition des alliages et les traces du travail permettent aux conservateurs d'étudier les choix des artisans au-delà de l'apparence actuelle des objets.",
+            "en": "Egyptian collections testify to gold adornment from the fourth millennium BCE. Supply from desert regions and Nubia was connected to the kingdom's economy. Court and funerary jewellery attest specialist skills and ritual functions, while more modest objects show that gold adornment was not exclusively royal. Alloy composition and traces of manufacture allow conservators to investigate makers' choices beyond an object's present appearance."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Du Moyen Âge aux cours modernes",
+            "en": "From medieval workshops to early modern courts"
+          },
+          "body": {
+            "fr": "Dans l'Europe médiévale, la parure manifeste des différences de rang et peut recevoir une valeur religieuse ou protectrice. À la Renaissance, les références antiques et les portraits rejoignent les formes de représentation du pouvoir. Au XVIIe et XVIIIe siècles, les transformations du commerce des gemmes, de la mode et de la taille des pierres modifient les commandes. Les bijoux de cour sont souvent démontés ou remaniés : le corpus survivant n'est pas un inventaire fidèle de toute la production. L'eau-forte de Rembrandt consacrée à l'orfèvre offre un regard sur le métier plutôt que sur le seul objet de prestige.",
+            "en": "In medieval Europe, adornment expressed rank and could carry protective or religious meanings. Renaissance jewellery added classical imagery and portraits to its language of power. Changing gem trade, fashion and cutting styles shaped seventeenth- and eighteenth-century commissions. Court jewels were often dismantled and remodelled, so surviving pieces are not a representative census. Rembrandt's print redirects attention to the goldsmith rather than the luxury object alone."
+          },
+          "refs": [
+            1,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "L'industrie et le retour de l'auteur",
+            "en": "Industry and the maker as author"
+          },
+          "body": {
+            "fr": "Au XIXe siècle, la production mécanisée élargit l'offre tandis que les découvertes archéologiques nourrissent des courants historicistes. Les mouvements Arts and Crafts réinterrogent ensuite la valeur du geste et de la création individuelle. Cette opposition n'est pas absolue : le bijou contemporain peut réunir conception numérique, production spécialisée et finitions manuelles. Pour comprendre un atelier, il convient de documenter les responsabilités respectives du dessinateur, du joaillier, du sertisseur et des autres intervenants plutôt que d'attribuer automatiquement tout le travail à une marque.",
+            "en": "Nineteenth-century mechanisation expanded supply while archaeological discoveries encouraged historical revivals. Arts and Crafts movements later reconsidered handwork and individual design. The opposition is not absolute: contemporary jewellery can combine digital design, specialist production and hand finishing. Workshop documentation should distinguish the designer, jeweller, setter and other contributors instead of automatically attributing all labour to a brand."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ]
+    },
+    "saddlery": {
+      "sources": [
+        {
+          "title": "Archaeological Research in Asia 35 (2023), 100451 — The earliest directly dated saddle for horse-riding",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352226723000235"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Saddle (gser sga), object 26656",
+          "url": "https://www.metmuseum.org/art/collection/search/26656"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Saddle commissioned by Yuthok Tashi Dundrup",
+          "url": "https://www.metmuseum.org/art/collection/search/35891"
+        },
+        {
+          "title": "Rijksmuseum — De Saalemaaker",
+          "url": "https://id.rijksmuseum.nl/200223646"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "Un métier qui relie l'animal et l'humain",
+            "en": "A craft connecting animal and human"
+          },
+          "body": {
+            "fr": "La sellerie équestre recouvre la production et l'entretien d'équipements liés au cheval. Elle associe savoirs sur les matières, géométrie des formes et observation de l'animal. Le sellier ne doit pas être confondu avec le seul maroquinier : les contraintes de l'équipement équestre diffèrent de celles d'un sac. La distinction professionnelle varie toutefois selon les périodes et les économies locales.",
+            "en": "Equestrian saddlery encompasses manufacture and maintenance of horse equipment. It links material knowledge, shape and observation of the animal. A saddler is not simply a leather-goods maker: equestrian equipment has different requirements from a bag, although occupational boundaries vary historically and locally."
+          },
+          "refs": [
+            1,
+            4
+          ]
+        },
+        {
+          "title": {
+            "fr": "Archéologie des origines",
+            "en": "Archaeology of origins"
+          },
+          "body": {
+            "fr": "Une étude publiée en 2023 décrit une selle ancienne issue d'une tombe féminine de Yanghai, dans le bassin de Turfan au nord-ouest de la Chine. Datée approximativement de 700 à 400 avant notre ère, elle élargit la connaissance des équipements équestres anciens. Le contexte funéraire est particulièrement important : il invite à ne pas réduire l'histoire du cheval monté aux seuls guerriers masculins. Une première attestation archéologique n'est jamais la preuve de la date d'invention ; les matières périssables rendent le corpus nécessairement lacunaire.",
+            "en": "A 2023 study describes an early saddle from a woman's grave at Yanghai in northwestern China's Turfan Basin. Dated approximately 700–400 BCE, it expands knowledge of ancient equestrian equipment. Its burial context challenges narratives limited to male warriors. An earliest archaeological attestation is not an invention date: perishable materials make the record incomplete."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Circulation des formes en Eurasie",
+            "en": "Circulation of forms across Eurasia"
+          },
+          "body": {
+            "fr": "Le matériel équestre circule entre régions avec les personnes, les échanges et les objets de prestige. Une selle conservée au Metropolitan Museum illustre des influences chinoises dans un contexte tibétain. Un autre ensemble, commandé au XXe siècle par Yuthok Tashi Dundrup, permet d'associer une pièce à un commanditaire nommé et à un milieu régional de production. Ces objets montrent pourquoi une typologie ne doit pas être automatiquement assimilée à une identité ethnique fixe.",
+            "en": "Equestrian objects circulate alongside people, trade and prestige goods. A saddle in the Metropolitan Museum illustrates Chinese influences in a Tibetan context. A twentieth-century commission for Yuthok Tashi Dundrup links another ensemble to an identified patron and regional production setting. Such objects demonstrate why a formal type should not automatically be equated with a fixed ethnic identity."
+          },
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "De l'atelier urbain à la spécialisation contemporaine",
+            "en": "From urban workshop to contemporary specialisation"
+          },
+          "body": {
+            "fr": "La gravure néerlandaise du sellier datée de 1694 témoigne de la visibilité de ce métier dans la représentation des professions européennes. Les transports hippomobiles, les pratiques équestres et les marchés urbains ont longtemps soutenu les ateliers. La motorisation a transformé cette demande sans supprimer les pratiques sportives, patrimoniales et de loisir. Aujourd'hui, l'ajustement à l'animal, l'entretien et la traçabilité du travail constituent des axes particulièrement importants pour présenter le métier sans le réduire au luxe.",
+            "en": "A Dutch print of a saddler dated 1694 documents the occupation's visibility in European representations of trades. Horse transport, riding and urban markets sustained workshops for centuries. Motorisation transformed demand without eliminating sport, heritage and recreational riding. Fit, maintenance and traceable workmanship are central to explaining the modern trade beyond luxury branding."
+          },
+          "refs": [
+            4
+          ]
+        }
+      ]
+    },
+    "leatherwork": {
+      "sources": [
+        {
+          "title": "Pinhasi et al., PLOS ONE (2010), e10984 — First Direct Evidence of Chalcolithic Footwear",
+          "url": "https://doi.org/10.1371/journal.pone.0010984"
+        },
+        {
+          "title": "Hampshire Cultural Trust — A Brief History of Bags and Purses",
+          "url": "https://collections.hampshireculture.org.uk/topic/brief-history-bags-and-purses"
+        },
+        {
+          "title": "V&A — Bags: Inside Out",
+          "url": "https://www.vam.ac.uk/articles/about-the-bags-inside-out-exhibition"
+        },
+        {
+          "title": "V&A — Making bags",
+          "url": "https://www.vam.ac.uk/articles/making-bags"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "Peaux, cuir et archéologie",
+            "en": "Hides, leather and archaeology"
+          },
+          "body": {
+            "fr": "La maroquinerie moderne n'est qu'une branche des métiers historiques de la peau. Il faut distinguer la préparation du cuir, sa transformation en articles et les spécialités de la chaussure ou de la sellerie. À Areni-1, en Arménie, une chaussure en cuir datée de 3653 à 3627 avant notre ère a été décrite dans PLOS ONE en 2010. Cette découverte ne constitue pas un premier sac : elle atteste le travail ancien de la peau et rappelle que sa conservation dépend de conditions archéologiques exceptionnelles.",
+            "en": "Modern leather goods form only one branch of historic hide-working trades. Leather preparation, manufacture of articles, shoemaking and saddlery are distinct occupations. At Areni-1 in Armenia, a leather shoe dated 3653–3627 BCE was described in PLOS ONE in 2010. It is not evidence of the first bag; it demonstrates ancient leatherworking and the importance of exceptional preservation conditions."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Porter, protéger, dissimuler",
+            "en": "Carrying, protecting, concealing"
+          },
+          "body": {
+            "fr": "Les bourses et étuis documentés en Europe médiévale et moderne répondent à un problème élémentaire : transporter des objets avant la généralisation des poches intégrées aux vêtements. Les contenants sont portés par des hommes autant que par des femmes. Leur forme reflète le vêtement, les habitudes monétaires, les déplacements et les activités quotidiennes. L'histoire du sac ne commence donc pas avec l'industrie contemporaine du sac à main.",
+            "en": "Purses and cases documented in medieval and early modern Europe addressed the need to carry belongings before integrated garment pockets became widespread. Men and women both used containers. Their forms reflected clothing, monetary habits, travel and everyday activity. The history of bags therefore does not begin with the modern handbag industry."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Voyages, industrie et consommation",
+            "en": "Travel, industry and consumption"
+          },
+          "body": {
+            "fr": "À partir de l'époque moderne, la diversité des contenants accompagne celle des mobilités : coffrets administratifs, bagages, accessoires de toilette et sacs de travail. L'exposition Bags: Inside Out du V&A rassemble des exemples du XVIe siècle à aujourd'hui et montre que le sac peut signaler une fonction politique, une activité professionnelle ou un statut social. Le développement des transports et des manufactures conduit à une segmentation croissante des produits, entre robustesse, standardisation et distinction esthétique.",
+            "en": "From the early modern period, diverse mobility patterns encouraged diverse containers: official cases, luggage, vanity accessories and work bags. The V&A exhibition Bags: Inside Out assembled examples from the sixteenth century onwards, showing how a bag can convey political function, occupation or social status. Transport and manufacturing encouraged product segmentation between durability, standardisation and aesthetic distinction."
+          },
+          "refs": [
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "L'atelier derrière la marque",
+            "en": "The workshop behind the brand"
+          },
+          "body": {
+            "fr": "La maroquinerie contemporaine associe dessin, conception, préparation des matières, assemblage et finition, répartis entre des spécialistes selon la taille de l'atelier. Le V&A documente aussi bien l'artisanat sur mesure que la production industrielle et le réemploi. La provenance du cuir, la durabilité, la réparabilité et l'attribution réelle du travail méritent autant d'attention que le prestige commercial. Pour le portfolio, une photographie d'un objet achevé doit être distinguée d'une preuve concernant son origine ou ses matériaux.",
+            "en": "Contemporary leather goods combine design, material preparation, assembly and finishing, divided among specialists according to workshop scale. The V&A documents bespoke work, industrial production and reuse. Leather provenance, durability, repairability and attribution deserve as much attention as commercial prestige. A finished-object photograph should not be confused with proof of origin or materials."
+          },
+          "refs": [
+            4
+          ]
+        }
+      ]
+    },
+    "engraving": {
+      "sources": [
+        {
+          "title": "Wendy Thompson, Metropolitan Museum of Art — The Printed Image in the West: History and Techniques (2003)",
+          "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-history-and-techniques"
+        },
+        {
+          "title": "Metropolitan Museum of Art — The Renaissance of Etching (2019–2020)",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2019/renaissance-of-etching"
+        },
+        {
+          "title": "New Bedford Whaling Museum — Art and Literature: Scrimshaw",
+          "url": "https://www.whalingmuseum.org/research/research-resources/whaling-history/art-and-literature/"
+        },
+        {
+          "title": "New Bedford Whaling Museum — The Wider World & Scrimshaw",
+          "url": "https://www.whalingmuseum.org/exhibitions/wider-world-and-scrimshaw-content/"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "Graver un objet ou produire une image",
+            "en": "Engraving an object or producing an image"
+          },
+          "body": {
+            "fr": "Le mot gravure réunit des pratiques différentes : décorer directement un objet et produire une matrice destinée à multiplier des images. La distinction est essentielle car un bijou gravé reste un objet singulier, tandis qu'une estampe appartient potentiellement à une série. Les transferts de savoir entre orfèvres, décorateurs et imprimeurs ont donné naissance à des spécialisations qui ne se comprennent pas en isolant les beaux-arts des métiers d'atelier.",
+            "en": "Engraving encompasses distinct practices: decorating an object directly and making a matrix for multiple images. An engraved jewel remains a singular object while a print potentially belongs to an edition. Transfers among goldsmiths, decorators and printers produced specialisations that cannot be understood by separating fine art from workshop trades."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "La révolution de l'image imprimée",
+            "en": "The revolution of the printed image"
+          },
+          "body": {
+            "fr": "En Europe, la diffusion du papier et de l'estampe au XVe siècle transforme la circulation des images. La gravure en creux et l'eau-forte deviennent des moyens de diffuser des compositions, des modèles décoratifs et des connaissances. L'exposition du Metropolitan Museum consacrée à l'eau-forte retrace notamment ses débuts autour de Daniel Hopfer et ses déplacements entre ateliers. Cette histoire européenne ne doit pas être confondue avec l'histoire mondiale de l'impression, dont les traditions asiatiques sont bien antérieures.",
+            "en": "In Europe, the spread of paper and printing in the fifteenth century transformed image circulation. Intaglio and etching disseminated compositions, decorative models and knowledge. The Met's exhibition on etching follows its early development around Daniel Hopfer and its transfer between workshops. This European history must not be confused with the global history of printing, whose Asian traditions are much older."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Scrimshaw : une culture maritime située",
+            "en": "Scrimshaw: a situated maritime culture"
+          },
+          "body": {
+            "fr": "Le New Bedford Whaling Museum situe l'épanouissement du scrimshaw figuratif au début du XIXe siècle, avec des témoignages britanniques précoces puis américains, notamment Edward Burdett et Frederick Myrick. Les marins produisent des souvenirs et objets destinés à leur entourage, en puisant parfois dans l'imagerie imprimée. Le terme ne doit pas être étendu sans distinction à toutes les traditions de sculpture sur os ou ivoire : les arts autochtones et les productions des baleiniers relèvent de contextes différents.",
+            "en": "The New Bedford Whaling Museum locates the flourishing of pictorial scrimshaw in the early nineteenth century, with early British examples followed by American makers including Edward Burdett and Frederick Myrick. Seafarers made souvenirs and gifts, sometimes drawing on printed imagery. The label should not indiscriminately encompass every bone- or ivory-carving tradition: Indigenous arts and whalers' production have distinct contexts."
+          },
+          "refs": [
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Échanges, extraction et provenance",
+            "en": "Exchange, extraction and provenance"
+          },
+          "body": {
+            "fr": "L'histoire maritime ne se résume pas à un loisir de marins isolés. Les collections de New Bedford documentent des équipages multinationaux et leurs rencontres avec des peuples du Pacifique et de l'Arctique, dans le contexte d'une économie extractive et coloniale. L'attribution d'une œuvre et la provenance de ses matières sont donc centrales. Aujourd'hui, le patrimoine historique doit être distingué de la création contemporaine sur des supports licites et traçables ; l'existence d'objets anciens en collection ne vaut pas autorisation commerciale pour des matières protégées.",
+            "en": "Maritime history is more than isolated sailors' leisure. New Bedford collections document multinational crews and encounters with Pacific and Arctic peoples within an extractive and colonial economy. Attribution and material provenance are therefore central. Historic objects must be distinguished from contemporary work on lawful, traceable substrates; museum holdings do not establish commercial permission for protected materials."
+          },
+          "refs": [
+            4
+          ]
+        }
+      ]
+    },
+    "sculpture": {
+      "sources": [
+        {
+          "title": "Museum Ulm — Archaeology collection",
+          "url": "https://museumulm.de/en/collections/archaeology/"
+        },
+        {
+          "title": "Séan Hemingway, Metropolitan Museum of Art — How to Read Greek Sculpture (2021)",
+          "url": "https://www.metmuseum.org/fr/met-publications/how-to-read-greek-sculpture"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Gothic Art",
+          "url": "https://www.metmuseum.org/it/essays/gothic-art"
+        },
+        {
+          "title": "Metropolitan Museum of Art — The Legacy of Benin Court Art",
+          "url": "https://www.metmuseum.org/es/perspectives/benin-court-art-legacy?rss=1"
+        },
+        {
+          "title": "Musée Rodin — Sculpture and architecture",
+          "url": "https://www.musee-rodin.fr/en/sculpture-and-architecture"
+        },
+        {
+          "title": "Musée Rodin — History",
+          "url": "https://www.musee-rodin.paris/en/history"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "La forme avant l'écriture",
+            "en": "Form before writing"
+          },
+          "body": {
+            "fr": "La sculpture ne commence pas avec les monuments de pierre. L'Homme-lion conservé au Museum Ulm, façonné il y a environ 40 000 ans dans une matière animale, témoigne de l'ancienneté de la représentation figurative et de l'invention de formes hybrides. Son sens précis reste inaccessible : l'interprétation symbolique n'est pas une traduction certaine de l'intention de son auteur. Les œuvres en bois et autres matériaux périssables sont sous-représentées dans les corpus préhistoriques.",
+            "en": "Sculpture did not begin with stone monuments. The Lion Man at Museum Ulm, made around 40,000 years ago from animal material, attests the antiquity of figurative and hybrid forms. Its exact meaning remains inaccessible: symbolic interpretations are not certain translations of its maker's intention. Wood and other perishable materials are underrepresented in prehistoric collections."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Antiquités plurielles",
+            "en": "Multiple antiquities"
+          },
+          "body": {
+            "fr": "La sculpture grecque entre la période géométrique et l'époque hellénistique montre des évolutions de la figure, de l'échelle et des usages, mais n'est pas la mesure universelle de toutes les traditions. La sculpture peut relever du culte, de la mémoire, de l'architecture ou d'objets domestiques. Les matières conservées orientent notre regard : la survie d'une œuvre ne signifie pas que son matériau dominait la production de son époque.",
+            "en": "Greek sculpture from the Geometric to the Hellenistic period illustrates shifts in figuration, scale and use, but is not a universal standard for all traditions. Sculpture can serve worship, remembrance, architecture or domestic life. Surviving materials shape our view: preservation does not prove that a medium dominated production in its period."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Ateliers, commanditaires et pouvoirs",
+            "en": "Workshops, patrons and power"
+          },
+          "body": {
+            "fr": "L'art gothique européen associe architecture et sculpture, avec des équipes de praticiens dont certains circulent entre chantiers. Une autre organisation se manifeste dans les arts de cour du royaume du Bénin, où les ateliers produisent des œuvres liées à la mémoire dynastique et aux espaces du palais. L'exemple du Bénin impose aussi de documenter les déplacements forcés d'objets et les questions de provenance. Ces traditions ne sont ni des étapes successives d'un même progrès ni de simples variantes d'un modèle occidental.",
+            "en": "European Gothic art integrated sculpture and architecture through groups of practitioners, some moving between building sites. A different organisation appears in the court arts of the Kingdom of Benin, whose workshops made works connected to dynastic memory and palace space. Benin collections also require attention to forced displacement and provenance. These traditions are neither stages of a single progression nor variants of a Western model."
+          },
+          "refs": [
+            3,
+            4
+          ]
+        },
+        {
+          "title": {
+            "fr": "De l'atelier collectif à la sculpture contemporaine",
+            "en": "From collective workshops to contemporary sculpture"
+          },
+          "body": {
+            "fr": "Au XIXe siècle, les grands chantiers urbains alimentent des ateliers collectifs. La carrière de Rodin, notamment auprès de Carrier-Belleuse, montre le lien entre sculpture décorative et création reconnue comme œuvre d'auteur. La modernité remet en question la forme achevée, la surface et l'autonomie de la sculpture. Les pratiques actuelles peuvent employer des matériaux industriels et la conception numérique ; elles ne rendent pas obsolètes la taille, le modelage ou la collaboration entre ateliers. L'enjeu documentaire est d'identifier les contributeurs et les procédés réellement attestés.",
+            "en": "Nineteenth-century urban building programmes sustained collective workshops. Rodin's career, including his work with Carrier-Belleuse, demonstrates the link between decorative sculpture and the recognised individual author. Modern sculpture questioned finish, surface and autonomy. Contemporary practice may involve industrial materials and digital design without rendering carving, modelling or collaborative workshops obsolete. Documentation should identify contributors and genuinely attested processes."
+          },
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  }
+}
