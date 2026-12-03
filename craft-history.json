@@ -223,6 +223,34 @@
         {
           "title": "Chile Artesanía — Orfebrería/Metalistería",
           "url": "https://chileartesania.cultura.gob.cl/disciplinas/orfebreria-metales"
+        },
+        {
+          "title": "Pascal Reigniez (1997) — La technique du forgeage de l'outil chez l'un des derniers taillandiers de France, Anthropologie et Sociétés 21(2–3), 251–273",
+          "url": "https://www.erudit.org/fr/revues/as/1997-v21-n2-3-as803/"
+        },
+        {
+          "title": "Pascal Reigniez (1998) — L'outil, du forgeron à l'utilisateur. Fabrication, réparation et transformation",
+          "url": "https://doi.org/10.4000/tc.431"
+        },
+        {
+          "title": "Mucem — Catalogue, recherche Taillanderie",
+          "url": "https://mucem.org/les-collections-du-mucem/explorez-les-collections/?keyword=Taillanderie"
+        },
+        {
+          "title": "Metropolitan Museum — Théodore Géricault, The English Blacksmith, 20.17.15",
+          "url": "https://www.metmuseum.org/art/collection/search/358104"
+        },
+        {
+          "title": "Metropolitan Museum — Eugène Delacroix, A Blacksmith, 22.60.13",
+          "url": "https://www.metmuseum.org/art/collection/search/336629"
+        },
+        {
+          "title": "Library of Congress — Occupational portrait of a blacksmith, DAG no. 1198",
+          "url": "https://www.loc.gov/item/2004664287/"
+        },
+        {
+          "title": "Smithsonian — Eadweard Muybridge, Blacksmiths Hammering on Anvil, PG.003856.0294",
+          "url": "https://www.si.edu/object/blacksmiths-hammering-anvil%3Anmah_1351920"
         }
       ],
       "sections": [
@@ -570,6 +598,37 @@
             52,
             53,
             54
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. L'atelier documenté par l'ethnologie",
+            "en": "XXV. The workshop documented through ethnology"
+          },
+          "body": {
+            "fr": "Les recherches de Pascal Reigniez de 1997 et 1998 offrent des références bibliographiques pour étudier la fabrication, la réparation et la circulation des outils dans une société. Le catalogue du Mucem recense également une enquête de 1987 sur les artisans de la forge par Bernard Guyot et Robert Bouiller. Ces références complètent les inventaires matériels : elles orientent vers l'étude des relations entre artisan, utilisateur et équipement. Le texte intégral de l'article de 1997 n'ayant pas pu être consulté ici, aucun résultat précis ne lui est attribué.",
+            "en": "Pascal Reigniez's 1997 and 1998 studies provide bibliographic references for investigating tool production, repair and circulation in society. The Mucem catalogue also lists Bernard Guyot and Robert Bouiller's 1987 survey of smithing crafts. These references complement material inventories, pointing towards relationships among craftspeople, users and equipment. The full 1997 article was not accessible for review here, so no specific findings are attributed to it."
+          },
+          "refs": [
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. Le forgeron dans l'art et la photographie du XIXe siècle",
+            "en": "XXVI. The blacksmith in nineteenth-century art and photography"
+          },
+          "body": {
+            "fr": "La lithographie de Géricault de 1822 associe le travail du métal au monde équestre ; l'aquatinte de Delacroix datée de 1833 ou avant met en scène un forgeron dans un intérieur contrasté. Ces images ne sont pas des relevés techniques. Le daguerréotype américain conservé à la Library of Congress, daté entre 1840 et 1860, relève du portrait professionnel. Les cyanotypes de Muybridge réalisés entre 1884 et 1886 relèvent quant à eux de l'étude photographique du mouvement. Comparer les genres permet de séparer représentation artistique, identité professionnelle et observation expérimentale.",
+            "en": "Géricault's 1822 lithograph links metalwork with the equestrian world; Delacroix's aquatint dated 1833 or earlier places a smith in a dramatically lit interior. These images are not technical surveys. The American daguerreotype at the Library of Congress, dated between 1840 and 1860, belongs to occupational portraiture. Muybridge's cyanotypes of 1884–1886 belong to photographic motion studies. Comparing these genres separates artistic representation, professional identity and experimental observation."
+          },
+          "refs": [
+            58,
+            59,
+            60,
+            61
           ]
         }
       ]
