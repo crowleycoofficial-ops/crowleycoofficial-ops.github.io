@@ -1,0 +1,300 @@
+{
+  "version": "0.2.0",
+  "updated": "2026-12-03",
+  "selectionPolicy": {
+    "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
+    "en": "Open editorial selection, without ranking or sponsorship. Recognition claims require a source. Historical records are distinct from contemporary profiles. Images require identified provenance and rights."
+  },
+  "trades": [
+    {
+      "slug": "metalwork",
+      "title": {
+        "fr": "Forge et taillanderie",
+        "en": "Forging and toolmaking"
+      },
+      "description": {
+        "fr": "Ferronnerie, patrimoine des outils et travail artistique du métal.",
+        "en": "Architectural ironwork, tool heritage and artistic metalwork."
+      },
+      "heritage": [
+        {
+          "title": "The Blacksmith",
+          "creator": "Richard Earlom, after Joseph Wright of Derby",
+          "date": "1771",
+          "institution": "Cleveland Museum of Art",
+          "inventory": "1995.69",
+          "url": "https://www.clevelandart.org/art/1995.69",
+          "rights": "Open Access / CC0",
+          "image": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D2531DC867A1262ECDE3019CA63867630466771F9C2C06222B2497FCBB5DEDBB4%26s%3D24247294%26se%3D399313166%26v%3D0%26f%3D1995.69_o5.jpg&w=640"
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Josselin Méhat",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Ferronnerie architecturale",
+            "en": "Architectural ironwork"
+          },
+          "evidence": {
+            "fr": "Maître artisan selon Homo Faber, atelier fondé en 2001.",
+            "en": "Homo Faber master artisan; established workshop in 2001."
+          },
+          "url": "https://www.homofaber.com/en/artisans/josselin_m%C3%A9hat-blacksmithing-sor%C3%A8ze",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "slug": "whipmaking",
+      "title": {
+        "fr": "Whipmaking",
+        "en": "Whipmaking"
+      },
+      "description": {
+        "fr": "Histoire du fouet, traditions artisanales et patrimoine du spectacle.",
+        "en": "Whip history, craft traditions and performance heritage."
+      },
+      "heritage": [
+        {
+          "title": "Cow whip maker George “Junior” Mills",
+          "creator": "Robert L. Stone",
+          "date": "2003",
+          "institution": "State Archives of Florida / Florida Memory",
+          "inventory": "FS65334",
+          "url": "https://www.floridamemory.com/items/show/119324",
+          "rights": "Public Domain Mark 1.0; State Archives of Florida / Stone",
+          "image": "https://www.floridamemory.com/fpc/folklife/fs65334.jpg"
+        }
+      ],
+      "artisans": [
+        {
+          "name": "George “Junior” Mills (1918–2006)",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Patrimoine rural de Floride",
+            "en": "Florida rural craft heritage"
+          },
+          "evidence": {
+            "fr": "Portrait conservé dans la collection ethnographique de l’État de Floride.",
+            "en": "Portrait preserved in Florida’s folklife collection."
+          },
+          "url": "https://www.floridamemory.com/items/show/119324",
+          "status": "historical",
+          "checked": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "slug": "jewellery",
+      "title": {
+        "fr": "Joaillerie et orfèvrerie",
+        "en": "Jewellery and goldsmithing"
+      },
+      "description": {
+        "fr": "Arts du bijou, métaux précieux et patrimoine des ateliers.",
+        "en": "Jewellery, precious metals and workshop heritage."
+      },
+      "heritage": [
+        {
+          "title": "The Goldsmith",
+          "creator": "Rembrandt van Rijn",
+          "date": "1655",
+          "institution": "National Gallery of Art, Washington",
+          "inventory": "1943.3.7207",
+          "url": "https://www.nga.gov/artworks/10003-goldsmith",
+          "rights": "Public domain",
+          "image": "https://api.nga.gov/iiif/7f09c00d-e11d-4021-9dac-ee8b99b0d71b/full/%21800%2C800/0/default.jpg"
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Heather Woof",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Joaillerie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Maître artisan selon Homo Faber ; enseigne depuis 2019.",
+            "en": "Homo Faber master artisan; teaching since 2019."
+          },
+          "url": "https://www.homofaber.com/en/artisans/heather_woof-jewellery_making-edinburgh",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "slug": "saddlery",
+      "title": {
+        "fr": "Sellerie",
+        "en": "Saddlery"
+      },
+      "description": {
+        "fr": "Patrimoine équestre, selles et harnachement.",
+        "en": "Equestrian heritage, saddles and horse tack."
+      },
+      "heritage": [
+        {
+          "title": "De Saalemaaker / Zadelmaker",
+          "creator": "Caspar Luyken, after Jan Luyken",
+          "date": "1694",
+          "institution": "Rijksmuseum",
+          "inventory": "RP-P-OB-44.508",
+          "url": "https://id.rijksmuseum.nl/200223646",
+          "rights": "Public domain",
+          "image": null
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Pere Pons Andreu",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Sellerie équestre",
+            "en": "Equestrian saddlery"
+          },
+          "evidence": {
+            "fr": "Expert artisan selon Homo Faber ; carrière commencée en 1977.",
+            "en": "Homo Faber expert artisan; career began in 1977."
+          },
+          "url": "https://www.homofaber.com/en/artisans/pere_pons_andreu-saddlery-ciutadella",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "slug": "leatherwork",
+      "title": {
+        "fr": "Maroquinerie",
+        "en": "Leather goods"
+      },
+      "description": {
+        "fr": "Objets en cuir, sacs, accessoires et arts du cuir.",
+        "en": "Leather objects, bags, accessories and leather arts."
+      },
+      "heritage": [],
+      "artisans": [
+        {
+          "name": "Chris Murner",
+          "country": {
+            "fr": "Suisse",
+            "en": "Switzerland"
+          },
+          "specialty": {
+            "fr": "Sacs et accessoires en cuir",
+            "en": "Leather handbags and accessories"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : création, formation d’apprentis et transmission.",
+            "en": "Homo Faber profile: design, apprenticeships and transmission."
+          },
+          "url": "https://www.homofaber.com/en/artisans/murner-chris-7moaq0",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "slug": "engraving",
+      "title": {
+        "fr": "Gravure et scrimshaw",
+        "en": "Engraving and scrimshaw"
+      },
+      "description": {
+        "fr": "Gravure décorative et patrimoine du scrimshaw, avec attention à la provenance des matières.",
+        "en": "Decorative engraving and scrimshaw heritage, with attention to material provenance."
+      },
+      "heritage": [
+        {
+          "title": "Plaatsnijder",
+          "creator": "After Caspar Luyken",
+          "date": "",
+          "institution": "Rijksmuseum",
+          "inventory": "Persistent record 200627160",
+          "url": "https://id.rijksmuseum.nl/200627160",
+          "rights": "Rights to confirm",
+          "image": null
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Katharine Coleman",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "MBE en 2009 pour la gravure sur verre ; profil Homo Faber.",
+            "en": "MBE for glass engraving in 2009; Homo Faber profile."
+          },
+          "url": "https://www.homofaber.com/en/artisans/katharine-coleman-glass-engraving-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "slug": "sculpture",
+      "title": {
+        "fr": "Sculpture",
+        "en": "Sculpture"
+      },
+      "description": {
+        "fr": "Création sculpturale, volume, bois et autres matériaux.",
+        "en": "Sculptural creation, form, wood and other materials."
+      },
+      "heritage": [
+        {
+          "title": "Beeldhouwer",
+          "creator": "Caspar Luyken",
+          "date": "",
+          "institution": "Rijksmuseum",
+          "inventory": "Persistent record 200223680",
+          "url": "https://id.rijksmuseum.nl/200223680",
+          "rights": "Rights to confirm",
+          "image": null
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Naomi McIntosh",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois",
+            "en": "Wood sculpture"
+          },
+          "evidence": {
+            "fr": "Maître artisan selon Homo Faber ; enseigne depuis 2018.",
+            "en": "Homo Faber master artisan; teaching since 2018."
+          },
+          "url": "https://www.homofaber.com/en/artisans/naomi_mcintosh-wood_sculpting-crathie_aberdeenshire",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}
