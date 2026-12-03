@@ -2875,6 +2875,46 @@
           "url": "https://www.floridamemory.com/items/show/240652",
           "rights": "Not digitised — catalogue record only",
           "image": ""
+        },
+        {
+          "title": "Hat — Leather Braided",
+          "creator": "Doug Kite",
+          "date": "c. 1996",
+          "institution": "Museums Victoria",
+          "inventory": "HT 48284",
+          "url": "https://collections.museumsvictoria.com.au/items/2183272",
+          "rights": "Catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Braces — Leather Braiding",
+          "creator": "Doug Kite",
+          "date": "c. 1986",
+          "institution": "Museums Victoria",
+          "inventory": "HT 48241",
+          "url": "https://collections.museumsvictoria.com.au/items/2183229",
+          "rights": "Catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Audio — Interview with Doug Kite",
+          "creator": "Liza Dale-Hallett",
+          "date": "11 September 2015",
+          "institution": "Museums Victoria",
+          "inventory": "MM 142803",
+          "url": "https://collections.museumsvictoria.com.au/items/2193097",
+          "rights": "Catalogue record only; audio not reproduced",
+          "image": ""
+        },
+        {
+          "title": "Great Olympic Circus with Brothers Luigi and Giovanni Guillaume",
+          "creator": "Taddei (printer)",
+          "date": "24 May 1846",
+          "institution": "Library of Congress",
+          "inventory": "2021670964",
+          "url": "https://www.loc.gov/item/2021670964",
+          "rights": "Catalogue record only; reproduction rights not checked",
+          "image": ""
         }
       ],
       "artisans": [
@@ -3093,6 +3133,42 @@
           "url": "https://www.peitschenmuseum.de/de/index.html",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Doug Kite (1924–2019)",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Tressage du cuir et arts décoratifs",
+            "en": "Leather braiding and decorative arts"
+          },
+          "evidence": {
+            "fr": "Biographie et fonds d'atelier conservés par Museums Victoria.",
+            "en": "Biography and workshop collection held by Museums Victoria."
+          },
+          "url": "https://collections.museumsvictoria.com.au/articles/15052",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Mario Fabre",
+          "country": {
+            "fr": "Argentine",
+            "en": "Argentina"
+          },
+          "specialty": {
+            "fr": "Soguería et patrimoine rural",
+            "en": "Soguería and rural heritage"
+          },
+          "evidence": {
+            "fr": "Identifié comme maître soguero dans l'inventaire national de Villa Elisa ; activité actuelle non vérifiée.",
+            "en": "Identified as master soguero in the Villa Elisa national inventory; present activity unverified."
+          },
+          "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/entre-rios/sogueria-en-cuero-crudo-de",
+          "status": "historical",
+          "checked": "2026-12-03"
         }
       ],
       "portfolio": [
@@ -3296,6 +3372,52 @@
             {
               "title": "Lux Ferox — From Blood to Spectacle, catalogue",
               "url": "https://crowleycoofficial-ops.github.io/en/books/blood-to-spectacle/"
+            }
+          ]
+        },
+        {
+          "id": "oral-history",
+          "title": {
+            "fr": "Histoire orale et documentation d'atelier",
+            "en": "Oral history and workshop documentation"
+          },
+          "body": {
+            "fr": "Un fonds d'artisan peut réunir entretiens, photographies, correspondances, inventaires et objets. Pour conserver leur valeur documentaire, les notices doivent distinguer les dates de création, de collecte et de publication, ainsi que les droits associés. Le fonds Doug Kite offre un exemple de documentation biographique institutionnelle ; une notice d'entretien ne signifie pas que son contenu sonore a été intégralement transcrit.",
+            "en": "A craft archive may include interviews, photographs, correspondence, inventories and objects. To preserve evidentiary value, records should distinguish creation, acquisition and publication dates as well as associated rights. The Doug Kite collection exemplifies institutional biographical documentation; an interview record does not imply a complete audio transcription."
+          },
+          "sources": [
+            {
+              "title": "Museums Victoria — Doug Kite, Master Leather Braider (1924–2019)",
+              "url": "https://collections.museumsvictoria.com.au/articles/15052"
+            },
+            {
+              "title": "Museums Victoria — Audio interview with Doug Kite, 11 September 2015",
+              "url": "https://collections.museumsvictoria.com.au/items/2193097"
+            }
+          ]
+        },
+        {
+          "id": "rawhide-culture",
+          "title": {
+            "fr": "Cuir cru et traditions régionales : lecture comparative",
+            "en": "Rawhide and regional traditions: comparative interpretation"
+          },
+          "body": {
+            "fr": "La soguería et la guasquería témoignent d'un vocabulaire lié à des économies rurales, des matières et des usages locaux. Le cuir cru se distingue du cuir tanné par son état de transformation. Les collections muséales doivent documenter l'identification du matériau, le lieu, la période et l'attribution de l'objet plutôt que déduire une tradition de sa seule apparence. Les inventaires argentin et uruguayen fournissent des contextes comparatifs, sans autoriser une généralisation à toute l'Amérique du Sud.",
+            "en": "Soguería and guasquería reflect vocabulary tied to rural economies, materials and local uses. Rawhide differs from tanned leather in processing state. Museum records should document material identification, location, period and attribution rather than infer a tradition solely from appearance. Argentine and Uruguayan inventories provide comparative contexts without supporting generalisations across South America."
+          },
+          "sources": [
+            {
+              "title": "Argentine — Inventaire national, soguería de Villa Elisa",
+              "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/entre-rios/sogueria-en-cuero-crudo-de"
+            },
+            {
+              "title": "Uruguay — Inventaire national du patrimoine culturel immatériel, guasquería",
+              "url": "https://www.gub.uy/ministerio-educacion-cultura/patrimonio-uruguay/patrimonio-cultural-inmaterial-del-uruguay"
+            },
+            {
+              "title": "Musée d'art populaire José Hernández — Le cuir cru dans la collection criolla",
+              "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/prendas-con-brillo-propio-el-cuero-crudo-en-nuestra-coleccion-criolla"
             }
           ]
         }
@@ -3599,6 +3721,188 @@
             "en": "Biographical record of the artist and folklore collector."
           },
           "url": "https://www.printsandprintmaking.gov.au/artists/15260/"
+        },
+        {
+          "id": "villa-elisa",
+          "kind": {
+            "fr": "Patrimoine · Argentine",
+            "en": "Heritage · Argentina"
+          },
+          "title": "Soguería — Villa Elisa",
+          "description": {
+            "fr": "Inventaire national du métier traditionnel du cuir cru.",
+            "en": "National inventory of traditional rawhide craft."
+          },
+          "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/entre-rios/sogueria-en-cuero-crudo-de"
+        },
+        {
+          "id": "loreto",
+          "kind": {
+            "fr": "Patrimoine · Argentine",
+            "en": "Heritage · Argentina"
+          },
+          "title": "Soguería criolla — Loreto",
+          "description": {
+            "fr": "Notice de transmission communautaire dans la province de Santiago del Estero.",
+            "en": "Community transmission record in Santiago del Estero province."
+          },
+          "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/santiago-del-estero/sogueria-tradicional"
+        },
+        {
+          "id": "guasqueria",
+          "kind": {
+            "fr": "Patrimoine · Uruguay",
+            "en": "Heritage · Uruguay"
+          },
+          "title": "Guasquería — Inventaire national",
+          "description": {
+            "fr": "Patrimoine immatériel et culture rurale ; documentation ministérielle.",
+            "en": "Intangible heritage and rural culture; ministry documentation."
+          },
+          "url": "https://www.gub.uy/ministerio-educacion-cultura/patrimonio-uruguay/patrimonio-cultural-inmaterial-del-uruguay"
+        },
+        {
+          "id": "jose-hernandez",
+          "kind": {
+            "fr": "Musée · Argentine",
+            "en": "Museum · Argentina"
+          },
+          "title": "Museo de Arte Popular José Hernández",
+          "description": {
+            "fr": "Collections d'art populaire et de cuir criollo.",
+            "en": "Folk art and criollo leather collections."
+          },
+          "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/prendas-con-brillo-propio-el-cuero-crudo-en-nuestra-coleccion-criolla"
+        },
+        {
+          "id": "gaucho-museum",
+          "kind": {
+            "fr": "Musée · Uruguay",
+            "en": "Museum · Uruguay"
+          },
+          "title": "El gaucho — Fundación Banco República",
+          "description": {
+            "fr": "Parcours sur les métiers, l'habitat, les arts du cuir et l'identité rurale.",
+            "en": "Exhibition on crafts, housing, leather arts and rural identity."
+          },
+          "url": "https://www.fundacionbrou.com.uy/visitas/el-gaucho/"
+        },
+        {
+          "id": "temirtau",
+          "kind": {
+            "fr": "Musée · Kazakhstan",
+            "en": "Museum · Kazakhstan"
+          },
+          "title": "Temirtau — Collection ethnographique",
+          "description": {
+            "fr": "Notice d'objet et contexte culturel.",
+            "en": "Object record and cultural context."
+          },
+          "url": "https://temirtau-museum.kz/en/news/1533-whip.html"
+        },
+        {
+          "id": "saraishyq",
+          "kind": {
+            "fr": "Musée · Kazakhstan",
+            "en": "Museum · Kazakhstan"
+          },
+          "title": "Saraishyq — Ethnographie",
+          "description": {
+            "fr": "Présentation des objets du quotidien et des traditions équestres.",
+            "en": "Everyday objects and equestrian traditions."
+          },
+          "url": "https://saraishyq.kz/en/ethnographic-museum-2/"
+        },
+        {
+          "id": "kazakhstan-collections",
+          "kind": {
+            "fr": "Musée · Kazakhstan",
+            "en": "Museum · Kazakhstan"
+          },
+          "title": "State Central Museum — Collections",
+          "description": {
+            "fr": "Présentation des fonds ethnographiques et de leur histoire.",
+            "en": "Overview of ethnographic holdings and collection history."
+          },
+          "url": "https://csmrk.kz/en/collections"
+        },
+        {
+          "id": "atyrau-exhibition",
+          "kind": {
+            "fr": "Exposition · Kazakhstan",
+            "en": "Exhibition · Kazakhstan"
+          },
+          "title": "Atyrau — Kamshy",
+          "description": {
+            "fr": "Notice d'exposition sur les dimensions sociales et symboliques des objets équestres.",
+            "en": "Exhibition record on social and symbolic meanings of equestrian objects."
+          },
+          "url": "https://atyrau-museum.kz/exhibition_info?lang=en&pkid=1783584023933186"
+        },
+        {
+          "id": "doug-kite",
+          "kind": {
+            "fr": "Biographie · Australie",
+            "en": "Biography · Australia"
+          },
+          "title": "Doug Kite — Museums Victoria",
+          "description": {
+            "fr": "Biographie institutionnelle d'un artisan du cuir.",
+            "en": "Institutional biography of a leather craftsperson."
+          },
+          "url": "https://collections.museumsvictoria.com.au/articles/15052"
+        },
+        {
+          "id": "kite-oral",
+          "kind": {
+            "fr": "Histoire orale · Australie",
+            "en": "Oral history · Australia"
+          },
+          "title": "Entretien Doug Kite — 2015",
+          "description": {
+            "fr": "Notice de l'entretien de Liza Dale-Hallett, MM 142803 ; audio non analysé ici.",
+            "en": "Record of Liza Dale-Hallett's interview, MM 142803; audio not analysed here."
+          },
+          "url": "https://collections.museumsvictoria.com.au/items/2193097"
+        },
+        {
+          "id": "unsettled",
+          "kind": {
+            "fr": "Exposition · Australie",
+            "en": "Exhibition · Australia"
+          },
+          "title": "Australian Museum — Unsettled",
+          "description": {
+            "fr": "Contexte social et historique des stations, missions et réserves.",
+            "en": "Social and historical context of stations, missions and reserves."
+          },
+          "url": "https://australian.museum/learn/first-nations/unsettled/surviving-genocide/missions-reserves-stations/"
+        },
+        {
+          "id": "circus-history",
+          "kind": {
+            "fr": "Musée · Royaume-Uni",
+            "en": "Museum · United Kingdom"
+          },
+          "title": "V&A — The story of circus",
+          "description": {
+            "fr": "Histoire du cirque à travers les collections du musée.",
+            "en": "Circus history through museum collections."
+          },
+          "url": "https://www.vam.ac.uk/articles/the-story-of-circus"
+        },
+        {
+          "id": "guillaume-poster",
+          "kind": {
+            "fr": "Archives · Italie",
+            "en": "Archive · Italy"
+          },
+          "title": "Gran Circo Olimpico — 1846",
+          "description": {
+            "fr": "Affiche historique numérisée par la Library of Congress.",
+            "en": "Historic poster digitised by the Library of Congress."
+          },
+          "url": "https://www.loc.gov/item/2021670964"
         }
       ]
     },
