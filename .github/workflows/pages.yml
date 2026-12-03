@@ -28,6 +28,8 @@ jobs:
         id: pages
       - name: Build and validate site
         run: python3 build.py --base '${{ steps.pages.outputs.base_url }}'
+      - name: Test documentary retrieval
+        run: node --test assistant.test.js
       - uses: actions/upload-pages-artifact@v5
         id: upload
         with:
