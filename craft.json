@@ -36,6 +36,26 @@
           "url": "https://www.metmuseum.org/art/collection/search/913853",
           "rights": "Public Domain / The Met Open Access",
           "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/913853/2348274/main-image"
+        },
+        {
+          "title": "Figure: Bellows with Face",
+          "creator": "Bamana numu (blacksmith)",
+          "date": "19th–20th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "1981.483",
+          "url": "https://www.metmuseum.org/art/collection/search/314498",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Pallet containing Six Boxes of Blacksmith Tools",
+          "creator": "British Rail (collection credit)",
+          "date": "",
+          "institution": "Science Museum Group",
+          "inventory": "1978-23/6",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co47533/pallet-containing-six-boxes-of-blacksmith-tools",
+          "rights": "Catalogue record / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -56,6 +76,339 @@
           "url": "https://www.homofaber.com/en/artisans/josselin_m%C3%A9hat-blacksmithing-sor%C3%A8ze",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "James O’Riordan & Gus Knight",
+          "country": {
+            "fr": "Irlande",
+            "en": "Ireland"
+          },
+          "specialty": {
+            "fr": "Ferronnerie architecturale et restauration",
+            "en": "Architectural ironwork and restoration"
+          },
+          "evidence": {
+            "fr": "Leeside Forge, atelier établi à Cork en 2020 par deux anciens ingénieurs, selon Homo Faber.",
+            "en": "Leeside Forge, established in Cork in 2020 by two former engineers, according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/homofaber-veww1h",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Gabriele & Leonardo Vazzoler",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Ferronnerie d'art et design",
+            "en": "Artistic ironwork and design"
+          },
+          "evidence": {
+            "fr": "Bottega Vazzoler à Trévise ; collaborations avec des architectes et designers documentées par Homo Faber.",
+            "en": "Bottega Vazzoler in Treviso; collaboration with architects and designers documented by Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/gabriele--leonardo-vazzoler-tzn2yl",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Bertille Laguet",
+          "country": {
+            "fr": "Suisse",
+            "en": "Switzerland"
+          },
+          "specialty": {
+            "fr": "Forge artistique et design industriel",
+            "en": "Artistic forging and industrial design"
+          },
+          "evidence": {
+            "fr": "Atelier à Puidoux, parcours de design et forge documenté par Homo Faber.",
+            "en": "Workshop in Puidoux; design and blacksmithing background documented by Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/bertille-laguet-blacksmithing-switzerland",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "David Tucker",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Ferronnerie architecturale et sculpture",
+            "en": "Architectural ironwork and sculpture"
+          },
+          "evidence": {
+            "fr": "Site professionnel présentant ses commandes et son parcours ; informations déclarées par l'artisan.",
+            "en": "Professional website presenting commissions and career; artisan-reported information."
+          },
+          "url": "https://www.blacksmith-artist.co.uk/about",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Jim de Missolz",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Serrurerie d'art et mobilier",
+            "en": "Fine architectural metalwork and furniture"
+          },
+          "evidence": {
+            "fr": "Atelier parisien historique et apprentissage via les Compagnons du Devoir, selon Homo Faber.",
+            "en": "Historic Paris workshop and apprenticeship through the Compagnons du Devoir, according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/jim-de-missolz-metalworking-france",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Steaven Richard",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Métal artistique et décoration",
+            "en": "Artistic metalwork and interiors"
+          },
+          "evidence": {
+            "fr": "Ancien maréchal-ferrant, atelier fondé en 2001 selon Homo Faber.",
+            "en": "Former farrier, workshop established in 2001 according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/steaven-richard-blacksmithing-france",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "trades",
+          "title": {
+            "fr": "Métiers et spécialisations",
+            "en": "Trades and specialisations"
+          },
+          "body": {
+            "fr": "La forge désigne un ensemble de procédés de mise en forme du métal solide. Le ferronnier conçoit des garde-corps, grilles, mobilier et ouvrages décoratifs ; le taillandier produit des outils professionnels pour l'agriculture, le jardinage et le travail du bois ; le maréchal-ferrant relève du domaine équestre. La métallerie, la chaudronnerie, la fonderie et l'usinage constituent des activités voisines, avec leurs propres équipements et compétences. Dans un atelier contemporain, ces métiers se rencontrent fréquemment autour d'une même commande.",
+            "en": "Forging encompasses processes that shape solid metal. Architectural ironworkers design railings, gates, furniture and ornamental work; edge-tool makers produce professional tools for farming, gardening and woodworking; farriers specialise in equine work. Metal fabrication, boilermaking, casting and machining are neighbouring disciplines with distinct equipment and expertise. Contemporary workshops frequently combine contributions from several trades on a single commission."
+          },
+          "sources": [
+            {
+              "title": "Ken Hawley Collection — Edge tools",
+              "url": "https://www.hawleytoolcollection.com/index.php?sheffield-tool=edge-tools"
+            },
+            {
+              "title": "Historic England — Metals in conservation",
+              "url": "https://historicengland.org.uk/advice/technical-advice/buildings/maintain-and-conserve-metals/"
+            }
+          ]
+        },
+        {
+          "id": "materials",
+          "title": {
+            "fr": "Fer, aciers, fontes et alliages",
+            "en": "Iron, steels, cast irons and alloys"
+          },
+          "body": {
+            "fr": "Le vocabulaire commercial et historique ne suffit pas à identifier un métal. Le fer puddlé historique peut présenter des inclusions allongées ; les aciers constituent une famille d'alliages à base de fer et de carbone, dont les propriétés dépendent aussi des éléments d'alliage et de la microstructure. Les fontes forment une famille distincte, couramment employée en fonderie. Un acier inoxydable doit sa résistance à la corrosion notamment à sa teneur en chrome, sans être invulnérable. Pour une restauration ou un ouvrage porteur, l'identification du matériau, sa provenance, son état et ses caractéristiques documentées priment sur la seule apparence.",
+            "en": "Historical and commercial names alone do not identify a metal. Historic puddled wrought iron may contain elongated inclusions; steels form a family of iron-carbon alloys whose properties also depend on alloying elements and microstructure. Cast irons form a distinct family commonly used in foundry work. Stainless steel owes much of its corrosion resistance to chromium, but is not immune to corrosion. For restoration or load-bearing work, material identity, provenance, condition and documented properties matter more than appearance alone."
+          },
+          "sources": [
+            {
+              "title": "worldsteel — What is steel?",
+              "url": "https://worldsteel.org/about-steel/what-is-steel/"
+            },
+            {
+              "title": "Historic England — Metals in conservation",
+              "url": "https://historicengland.org.uk/advice/technical-advice/buildings/maintain-and-conserve-metals/"
+            }
+          ]
+        },
+        {
+          "id": "processes",
+          "title": {
+            "fr": "Procédés artisanaux et industriels",
+            "en": "Artisanal and industrial processes"
+          },
+          "body": {
+            "fr": "La déformation plastique modifie la géométrie d'une pièce sans passer nécessairement par la fusion. Le forgeage manuel, les marteaux mécaniques et les presses illustrent différentes manières d'appliquer un effort. Dans l'industrie, le forgeage libre et le forgeage en matrice correspondent à des modes de production distincts ; les choix dépendent notamment de la géométrie, des séries et des exigences dimensionnelles. La fonderie, le découpage et l'usinage répondent à d'autres besoins. La fabrication d'une pièce peut associer plusieurs procédés, suivis de contrôles dimensionnels et d'un examen de son état de surface.",
+            "en": "Plastic deformation changes a component's geometry without necessarily melting it. Hand forging, power hammers and presses represent different ways of applying force. Industrial open-die and impression-die forging serve different production needs; geometry, batch size and dimensional requirements influence the choice. Casting, cutting and machining address other needs. A component may combine multiple processes, followed by dimensional checks and surface examination."
+          },
+          "sources": [
+            {
+              "title": "Forging Industry Association — What is forging?",
+              "url": "https://www.forging.org/fia/content/about/What_is_Forging.aspx"
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "title": {
+            "fr": "Inventaire raisonné de l'outillage",
+            "en": "A functional inventory of workshop tools"
+          },
+          "body": {
+            "fr": "L'atelier réunit des équipements de chauffage, de maintien, de mise en forme, de mesure et de manutention. L'enclume fournit une surface de travail ; marteaux et outils d'enclume appartiennent au mobilier de mise en forme ; pinces et étaux servent au maintien ; équerres, règles et calibres permettent la vérification dimensionnelle. Les collections ferroviaires britanniques illustrent la diversité des accessoires propres à un atelier de maintenance. Un inventaire patrimonial devrait consigner le fabricant, les dimensions, le numéro de collection, la fonction attestée et l'état de conservation de chaque objet.",
+            "en": "A workshop brings together heating, holding, shaping, measurement and handling equipment. The anvil provides a working surface; hammers and anvil tools belong to the forming equipment; tongs and vices hold work; squares, rulers and gauges support dimensional checks. British railway collections illustrate the variety of accessories in a maintenance workshop. A heritage inventory should record the maker, dimensions, accession number, documented purpose and condition of each object."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Blacksmith tools, 1978-23/6",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co47533/pallet-containing-six-boxes-of-blacksmith-tools"
+            },
+            {
+              "title": "Boerenbondsmuseum — The forge",
+              "url": "https://www.boerenbondsmuseum.nl/en/museum/the-forge/"
+            }
+          ]
+        },
+        {
+          "id": "objects",
+          "title": {
+            "fr": "Typologie des productions",
+            "en": "Product typology"
+          },
+          "body": {
+            "fr": "Les objets se classent par usage plutôt que par leur silhouette : ferronnerie de bâtiment (grilles, garde-corps, ferrures), mobilier et luminaires, outillage agricole et horticole, outils de menuiserie, pièces de maintenance et sculpture. Une pièce ancienne peut avoir connu plusieurs usages et réparations. Les catalogues d'entreprise, les poinçons et les photographies d'atelier permettent de confronter la fonction supposée à la documentation historique. Les métiers de la taillanderie ont longtemps accompagné l'évolution des pratiques agricoles et des marchés locaux.",
+            "en": "Objects can be classified by use rather than silhouette: architectural ironwork (gates, railings and fittings), furniture and lighting, agricultural and horticultural tools, woodworking tools, maintenance components and sculpture. Historic objects may have undergone changes of use and repair. Trade catalogues, maker's marks and workshop photographs help compare supposed function with historical evidence. Edge-tool trades developed alongside changes in farming and local markets."
+          },
+          "sources": [
+            {
+              "title": "Inventaire général — Taillanderies de Franche-Comté",
+              "url": "https://pop.culture.gouv.fr/notice/merimee/IA00141446"
+            },
+            {
+              "title": "Ken Hawley Collection — Edge tools",
+              "url": "https://www.hawleytoolcollection.com/index.php?sheffield-tool=edge-tools"
+            }
+          ]
+        },
+        {
+          "id": "conservation",
+          "title": {
+            "fr": "Restauration et réemploi",
+            "en": "Conservation and reuse"
+          },
+          "body": {
+            "fr": "La conservation d'une ferronnerie ancienne commence par sa documentation : localisation, éléments originaux, réparations, corrosion et contexte architectural. Le remplacement intégral peut effacer des informations historiques et des traces de travail. Réparer, réemployer ou recycler sont des stratégies différentes ; le réemploi conserve la forme de la pièce quand elle reste adaptée, tandis que le recyclage transforme sa matière. Les exigences de stabilité et de sécurité de l'ouvrage doivent être examinées indépendamment de sa valeur esthétique.",
+            "en": "Conservation of historic ironwork begins with documentation: location, original components, repairs, corrosion and architectural context. Wholesale replacement can erase historical information and traces of workmanship. Repair, reuse and recycling are different strategies; reuse preserves a component's form when it remains suitable, whereas recycling transforms its material. Structural stability and safety requirements must be assessed separately from aesthetic value."
+          },
+          "sources": [
+            {
+              "title": "Historic England — Metals in conservation",
+              "url": "https://historicengland.org.uk/advice/technical-advice/buildings/maintain-and-conserve-metals/"
+            },
+            {
+              "title": "worldsteel — Circular economy",
+              "url": "https://worldsteel.org/sustainable-steel/circular-economy/"
+            }
+          ]
+        },
+        {
+          "id": "health",
+          "title": {
+            "fr": "Ergonomie et conditions de travail",
+            "en": "Ergonomics and working conditions"
+          },
+          "body": {
+            "fr": "La chaleur rayonnante, le bruit, les projections, la manutention et les fumées sont des contraintes à considérer dès la conception d'un atelier. L'organisation de l'espace, l'entretien des équipements, la ventilation et l'évaluation de l'exposition conditionnent la qualité du travail autant que la disponibilité des outils. Les documents de prévention de l'INRS constituent une entrée pour identifier ces facteurs et préparer une évaluation adaptée à l'installation réelle.",
+            "en": "Radiant heat, noise, flying particles, manual handling and fumes are factors to consider when designing a workshop. Layout, equipment maintenance, ventilation and exposure assessment influence working quality as much as the availability of tools. INRS occupational guidance provides a starting point for identifying these factors and preparing an assessment suited to the actual facility."
+          },
+          "sources": [
+            {
+              "title": "INRS — Métallerie, risques du métier",
+              "url": "https://www.inrs.fr/metiers/industrie/metallerie/les-risques-du-metier.html"
+            },
+            {
+              "title": "INRS — Travail à la chaleur",
+              "url": "https://www.inrs.fr/risques/chaleur/exposition-risques.html"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "fourneau",
+          "kind": {
+            "fr": "Musée · Belgique",
+            "en": "Museum · Belgium"
+          },
+          "title": "Domaine du Fourneau Saint-Michel",
+          "description": {
+            "fr": "Patrimoine sidérurgique préindustriel autour d'un haut-fourneau au charbon de bois de la fin du XVIIIe siècle.",
+            "en": "Pre-industrial ironmaking heritage centred on a late eighteenth-century charcoal blast furnace."
+          },
+          "url": "https://www.fourneausaintmichel.be/galery"
+        },
+        {
+          "id": "nans",
+          "kind": {
+            "fr": "Patrimoine industriel · France",
+            "en": "Industrial heritage · France"
+          },
+          "title": "Taillanderie de Nans-sous-Sainte-Anne",
+          "description": {
+            "fr": "Ferme-atelier fondée en 1828, installations hydrauliques et mécaniques conservées ; notice Mérimée PA00101695.",
+            "en": "Workshop-farm founded in 1828, retaining hydraulic and mechanical equipment; heritage record PA00101695."
+          },
+          "url": "https://pop.culture.gouv.fr/notice/merimee/PA00101695"
+        },
+        {
+          "id": "hawley",
+          "kind": {
+            "fr": "Collection · Royaume-Uni",
+            "en": "Collection · United Kingdom"
+          },
+          "title": "Ken Hawley Collection Trust",
+          "description": {
+            "fr": "Archives d'entreprises, outils et histoire industrielle de Sheffield.",
+            "en": "Company records, tools and Sheffield industrial history."
+          },
+          "url": "https://hawleytoolcollection.com/"
+        },
+        {
+          "id": "boerenbond",
+          "kind": {
+            "fr": "Musée · Pays-Bas",
+            "en": "Museum · Netherlands"
+          },
+          "title": "Boerenbondsmuseum — Forge",
+          "description": {
+            "fr": "Atelier de forge présenté dans le contexte du patrimoine rural.",
+            "en": "Smithy presented in the context of rural heritage."
+          },
+          "url": "https://www.boerenbondsmuseum.nl/en/museum/the-forge/"
+        },
+        {
+          "id": "abana",
+          "kind": {
+            "fr": "Association · Amérique du Nord",
+            "en": "Association · North America"
+          },
+          "title": "Artist-Blacksmith's Association of North America",
+          "description": {
+            "fr": "Réseau d'artisans, enseignement et publications professionnelles.",
+            "en": "Craft network, education and professional publications."
+          },
+          "url": "https://abana.org/"
+        },
+        {
+          "id": "fia",
+          "kind": {
+            "fr": "Organisation industrielle",
+            "en": "Industry association"
+          },
+          "title": "Forging Industry Association",
+          "description": {
+            "fr": "Documentation sur la forge industrielle et ses familles de procédés.",
+            "en": "Documentation on industrial forging and process families."
+          },
+          "url": "https://www.forging.org/fia/content/about/What_is_Forging.aspx"
         }
       ]
     },

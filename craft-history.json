@@ -71,6 +71,14 @@
         {
           "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
+        },
+        {
+          "title": "Domaine du Fourneau Saint-Michel — Musée du Fer",
+          "url": "https://www.fourneausaintmichel.be/galery"
+        },
+        {
+          "title": "Historic England — Metals in conservation",
+          "url": "https://historicengland.org.uk/advice/technical-advice/buildings/maintain-and-conserve-metals/"
         }
       ],
       "sections": [
@@ -209,6 +217,34 @@
             "en": "A historic metal object is not an intact surface bearing only traces of its creation. Its condition also reflects use, environment and treatments after abandonment. Canadian Conservation Institute guidance distinguishes the vulnerabilities of metals and alloys and the influence of moisture and pollutants. Corrosion can obscure workshop marks, while earlier restoration may have removed evidence. Surface colour or shine cannot independently establish composition or history. Visual identification, material analysis and historical interpretation are separate activities. Condition reports and dated photographs are research records in their own right. Conservation preserves an object's information rather than arbitrarily returning it to a new-looking state."
           },
           "refs": [
+            16
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Ardenne belge : le Fourneau Saint-Michel",
+            "en": "XI. Belgian Ardennes: Fourneau Saint-Michel"
+          },
+          "body": {
+            "fr": "Le Musée du Fer du Fourneau Saint-Michel conserve un site sidérurgique de la fin du XVIIIe siècle. Son haut-fourneau fonctionnait au charbon de bois, ce qui relie le patrimoine métallurgique à celui des ressources forestières et de l'approvisionnement. La comparaison avec Nans-sous-Sainte-Anne montre deux échelles complémentaires de l'histoire du métal : production de matière et fabrication d'outillage. Un haut-fourneau et une forge de transformation ne sont pas des installations interchangeables. Les collections et les bâtiments documentent ces fonctions distinctes dans l'économie régionale.",
+            "en": "The Fourneau Saint-Michel Iron Museum preserves a late eighteenth-century ironmaking site. Its charcoal blast furnace connects metallurgical heritage with woodland resources and supply. Comparison with Nans-sous-Sainte-Anne illustrates two complementary scales of metal history: material production and tool manufacture. A blast furnace and a shaping forge are not interchangeable facilities. Collections and buildings document these different roles in the regional economy."
+          },
+          "refs": [
+            17,
+            15
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. Ferronnerie architecturale : continuité et transformation",
+            "en": "XII. Architectural ironwork: continuity and change"
+          },
+          "body": {
+            "fr": "Les grilles et garde-corps historiques ne sont pas tous constitués du même matériau. Historic England distingue notamment fer forgé ancien, fonte et acier dans le patrimoine architectural. Les pièces peuvent combiner des éléments de plusieurs périodes ; leur analyse exige de regarder les assemblages, les formes et les réparations. L'histoire d'un ouvrage métallique se poursuit après sa fabrication, au fil des transformations du bâtiment et de l'évolution des usages.",
+            "en": "Historic gates and railings do not all consist of the same material. Historic England distinguishes historic wrought iron, cast iron and steel in architectural heritage. Components may belong to several periods; studying them requires examination of joints, forms and repairs. The history of architectural metalwork continues after manufacture, through changes to buildings and patterns of use."
+          },
+          "refs": [
+            18,
             16
           ]
         }

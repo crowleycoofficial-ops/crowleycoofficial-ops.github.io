@@ -12,6 +12,15 @@ def load(root):
         for a in t['heritage']:
             assert a['url'].startswith('https://') and a['institution'] and a['inventory']
             if a['image']: assert a['image'].startswith('https://') and a['rights']!='Rights to confirm'
+        for item in t.get('workshop', []):
+            assert re.fullmatch(r'[a-z-]+',item['id'])
+            assert all(item['title'][l] and item['body'][l] for l in ['fr','en'])
+            assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources'])
+        for item in t.get('resources', []):
+            assert re.fullmatch(r'[a-z-]+',item['id']) and item['url'].startswith('https://')
+            assert item['title'] and all(item['kind'][l] and item['description'][l] for l in ['fr','en'])
+        assert len({i['id'] for i in t.get('workshop',[])})==len(t.get('workshop',[]))
+        assert len({i['id'] for i in t.get('resources',[])})==len(t.get('resources',[]))
     return data
 def routes(data):
     return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']
@@ -32,10 +41,26 @@ def directory(l,t,data):
         rows.append(f'<article class="card"><span class="kicker">{status} · {h(a["country"][l])}</span><h2>{h(a["name"])}</h2><p>{h(a["specialty"][l])}</p><p>{h(a["evidence"][l])}</p><a href="{h(a["url"])}">{"Source documentaire" if fr else "Documentary source"} ↗</a><p class="record-date">{("Vérifié" if fr else "Checked")} : {h(a["checked"])}</p></article>')
     empty='Aucune fiche publiée pour le moment.' if fr else 'No profile published yet.'
     return f'<section class="section"><h2>{"Annuaire des artisans" if fr else "Artisan directory"}</h2><p>{h(data["selectionPolicy"][l])}</p>'+ (f'<label for="filter">{"Rechercher par nom, pays ou spécialité" if fr else "Search by name, country or specialty"}</label><input id="filter" type="search" data-filter><div class="grid">{"".join(rows)}</div>' if rows else f'<p>{empty}</p>')+'</section>'
+def render_workshop(l,t):
+    fr=l=='fr'; items=t.get('workshop',[]); resources=t.get('resources',[])
+    if not items and not resources:return ''
+    parts=[]
+    if items:
+        toc=''.join(f'<li><a href="#workshop-{h(i["id"])}">{h(i["title"][l])}</a></li>' for i in items)
+        sections=[]
+        for i in items:
+            sources=' · '.join(f'<a href="{h(s["url"])}">{h(s["title"])}</a>' for s in i['sources'])
+            sections.append(f'<section class="history-part" id="workshop-{h(i["id"])}"><h3>{h(i["title"][l])}</h3><p>{h(i["body"][l])}</p><p class="muted">{sources}</p></section>')
+        parts.append(f'<article class="section history-dossier"><span class="kicker">CRAFT / MATERIAL CULTURE</span><h2>{"Métiers, matériaux et techniques" if fr else "Trades, materials and techniques"}</h2><div class="history-layout"><aside class="history-toc"><strong>{"Sommaire" if fr else "Contents"}</strong><ol>{toc}</ol></aside><div>{"".join(sections)}</div></div></article>')
+    if resources:
+        cards=''.join(f'<article class="card" id="resource-{h(i["id"])}"><span class="kicker">{h(i["kind"][l])}</span><h3><a href="{h(i["url"])}">{h(i["title"])} ↗</a></h3><p>{h(i["description"][l])}</p></article>' for i in resources)
+        parts.append(f'<section class="section"><h2>{"Musées, collections et réseaux professionnels" if fr else "Museums, collections and professional networks"}</h2><div class="grid">{cards}</div></section>')
+    return ''.join(parts)
+
 def render_trade(l,t,data):
     fr=l=='fr'
     heritage=''.join(museum(l,a) for a in t['heritage'])
-    return f'<section class="section"><h2>{"Patrimoine et iconographie" if fr else "Heritage and imagery"}</h2>'+ (f'<div class="museum-grid">{heritage}</div>' if heritage else '<p>'+('Sélection de reproductions authentiques en cours.' if fr else 'Authentic reproductions pending.')+'</p>')+'</section>'+directory(l,t,data)
+    return render_workshop(l,t)+f'<section class="section"><h2>{"Patrimoine et iconographie" if fr else "Heritage and imagery"}</h2>'+ (f'<div class="museum-grid">{heritage}</div>' if heritage else '<p>'+('Sélection de reproductions authentiques en cours.' if fr else 'Authentic reproductions pending.')+'</p>')+'</section>'+directory(l,t,data)
 def render_history(l,data):
     return '<section class="section museum-grid">'+''.join(museum(l,a) for t in data['trades'] for a in t['heritage'])+'</section>'
 
