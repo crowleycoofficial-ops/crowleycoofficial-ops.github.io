@@ -20,3 +20,13 @@ for(const scope of document.querySelectorAll('[data-resource-search]')){
  q.addEventListener('input',update);k.addEventListener('change',update);
  scope.querySelector('[data-resource-reset]').addEventListener('click',()=>{q.value='';k.value='';update();q.focus();});update();
 }
+
+for(const scope of document.querySelectorAll('[data-artisan-directory]')){
+ const q=scope.querySelector('[data-artisan-query]'),country=scope.querySelector('[data-artisan-country]'),status=scope.querySelector('[data-artisan-status]'),count=scope.querySelector('[data-artisan-count]');
+ if(!q||!country||!status||!count)continue;
+ const rows=[...scope.querySelectorAll('[data-artisan-record]')].map(e=>[e,normalize(e.textContent)]);
+ const update=()=>{let n=0;const words=normalize(q.value).split(/\s+/).filter(Boolean);
+ for(const [e,body] of rows){e.hidden=!((!country.value||e.dataset.country===country.value)&&(!status.value||e.dataset.status===status.value)&&words.every(w=>body.includes(w)));if(!e.hidden)n++;}
+ count.textContent=n+(document.documentElement.lang==='fr'?' fiches':' records');};
+ scope.addEventListener('input',update);scope.addEventListener('change',update);update();
+}

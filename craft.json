@@ -268,6 +268,870 @@
           "url": "https://lesateliersdufeu.org/ateliers-du-feu/",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Martin Claudel — Taillanderie Claudel",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Taillanderie et outillage manuel",
+            "en": "Edge-tool making and hand tools"
+          },
+          "evidence": {
+            "fr": "Atelier créé en 2014, établi à La Chapelle-de-Brain (Ille-et-Vilaine), selon son site.",
+            "en": "Workshop established in 2014, based in La Chapelle-de-Brain (Ille-et-Vilaine), according to its website."
+          },
+          "url": "https://www.taillanderie-claudel.fr/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Jérémy — Atelier LET",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Taillanderie, restauration d’outils",
+            "en": "Toolmaking and tool restoration"
+          },
+          "evidence": {
+            "fr": "Clelles ; maître artisan d’art depuis 2024 selon l’office de tourisme du Trièves.",
+            "en": "Clelles; master craftsperson since 2024 according to Trièves tourism."
+          },
+          "url": "https://www.trieves-vercors.fr/pratique/commerces-et-services/5681986_forge-coutellerie-taillanderie-atelier-let/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Bex Simon",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Forge artistique et ferronnerie",
+            "en": "Artistic blacksmithing and ironwork"
+          },
+          "evidence": {
+            "fr": "Devon ; parcours depuis 1999, installations publiques documentées par QEST.",
+            "en": "Devon; working since 1999, with public installations documented by QEST."
+          },
+          "url": "https://www.qest.org.uk/alumni/bex-simon/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Fredrik Spåre",
+          "country": {
+            "fr": "Suède",
+            "en": "Sweden"
+          },
+          "specialty": {
+            "fr": "Coutellerie culinaire",
+            "en": "Kitchen cutlery"
+          },
+          "evidence": {
+            "fr": "Örebro ; ancien cuisinier, parcours présenté par son atelier.",
+            "en": "Örebro; former chef, career described by his workshop."
+          },
+          "url": "https://spareknives.se/about.php",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Johan Sandström — SméJohan",
+          "country": {
+            "fr": "Suède",
+            "en": "Sweden"
+          },
+          "specialty": {
+            "fr": "Forge d’art et objets du quotidien",
+            "en": "Artistic smithing and everyday objects"
+          },
+          "evidence": {
+            "fr": "Forge de Högbo Bruk depuis 2000, selon le site patrimonial.",
+            "en": "At Högbo Bruk since 2000, according to the heritage site."
+          },
+          "url": "https://www.hogbobruk.se/butikerhantverk/smejohan.267.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Pekka Tuominen",
+          "country": {
+            "fr": "Finlande",
+            "en": "Finland"
+          },
+          "specialty": {
+            "fr": "Coutellerie traditionnelle et art populaire",
+            "en": "Traditional cutlery and folk art"
+          },
+          "evidence": {
+            "fr": "Tossavanlahti ; distinction Artisan de l’année 2018 rapportée par Homo Faber.",
+            "en": "Tossavanlahti; Artisan of the Year 2018 reported by Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/pekka-tuominen-knife-making-finland",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Palli Kristjánsson & Soffía Sigurðardóttir",
+          "country": {
+            "fr": "Islande",
+            "en": "Iceland"
+          },
+          "specialty": {
+            "fr": "Artisanat du métal et coutellerie",
+            "en": "Metal craft and cutlery"
+          },
+          "evidence": {
+            "fr": "Mosfellsbær ; atelier et travail des matières naturelles présentés par Homo Faber.",
+            "en": "Mosfellsbær; workshop and natural-material craft featured by Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/objects/a1VTG000000f1dL2AQ",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Conrad Hicks",
+          "country": {
+            "fr": "Afrique du Sud",
+            "en": "South Africa"
+          },
+          "specialty": {
+            "fr": "Forge artistique et sculpture",
+            "en": "Artistic blacksmithing and sculpture"
+          },
+          "evidence": {
+            "fr": "Le Cap ; œuvres fonctionnelles et sculpturales, notamment pour Kirstenbosch, selon Homo Faber.",
+            "en": "Cape Town; functional and sculptural works, including for Kirstenbosch, according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/conrad_hicks-blacksmithing-cape_town",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Raimi Adesina",
+          "country": {
+            "fr": "Nigeria",
+            "en": "Nigeria"
+          },
+          "specialty": {
+            "fr": "Forge et sculpture yoruba",
+            "en": "Yoruba blacksmithing and carving"
+          },
+          "evidence": {
+            "fr": "Ìlá Òràngún ; portrait documentaire de Marilyn Houlberg daté du 21 juin 1975, archives Smithsonian. Activité actuelle non établie.",
+            "en": "Ìlá Òràngún; documentary portrait by Marilyn Houlberg dated 21 June 1975, Smithsonian archives. Current activity not established."
+          },
+          "url": "https://n2t.net/ark:/65665/xo711d62742-ebb2-4958-b5d1-4a0e8209c010",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Matt Sicard",
+          "country": {
+            "fr": "Canada",
+            "en": "Canada"
+          },
+          "specialty": {
+            "fr": "Coutellerie culinaire de style japonais",
+            "en": "Japanese-style kitchen cutlery"
+          },
+          "evidence": {
+            "fr": "Matheson, Ontario ; parcours présenté dans un profil professionnel de KnifeMaker.",
+            "en": "Matheson, Ontario; career featured in a KnifeMaker professional profile."
+          },
+          "url": "https://www.knifemaker.ca/blogs/knifemaker-profile-feature/matt-sicard",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "José Ojeda Larios",
+          "country": {
+            "fr": "Mexique",
+            "en": "Mexico"
+          },
+          "specialty": {
+            "fr": "Métallerie et coutellerie de tradition familiale",
+            "en": "Metalwork and family cutlery tradition"
+          },
+          "evidence": {
+            "fr": "Sayula, Jalisco ; œuvre représentée au Museo de Metalistería Salvador Ojeda Silva, registre culturel mexicain. Activité actuelle non présumée.",
+            "en": "Sayula, Jalisco; work represented at Museo de Metalistería Salvador Ojeda Silva, Mexican cultural register. Current activity not assumed."
+          },
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1140",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Ulises Pereda",
+          "country": {
+            "fr": "Chili",
+            "en": "Chile"
+          },
+          "specialty": {
+            "fr": "Patrimoine artisanal de Patagonie",
+            "en": "Patagonian craft heritage"
+          },
+          "evidence": {
+            "fr": "Puerto Ibáñez, Aysén ; fiche patrimoniale SIGPA CI2746, enregistrée en 2016.",
+            "en": "Puerto Ibáñez, Aysén; SIGPA heritage record CI2746, registered in 2016."
+          },
+          "url": "https://www.sigpa.cl/ficha-individual/ulises-pereda",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Adolfo Guerrero Arriagada",
+          "country": {
+            "fr": "Chili",
+            "en": "Chile"
+          },
+          "specialty": {
+            "fr": "Forge, réparation d’outils et enseignement",
+            "en": "Smithing, tool repair and teaching"
+          },
+          "evidence": {
+            "fr": "Coyhaique ; parcours de forgeron et formateur documenté par SIGPA. Artisan décédé selon la notice.",
+            "en": "Coyhaique; career as smith and teacher documented by SIGPA. Deceased according to the record."
+          },
+          "url": "https://www.sigpa.cl/ficha-individual/adolfo-guerrero-arriagada",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Denilson Braga da Silva",
+          "country": {
+            "fr": "Brésil",
+            "en": "Brazil"
+          },
+          "specialty": {
+            "fr": "Métallerie artisanale et arts de la table",
+            "en": "Artisanal metalwork and tableware"
+          },
+          "evidence": {
+            "fr": "Cachoeirinha, Rio Grande do Sul ; inscription au programme Artesanato Gaúcho, fiche 87300.",
+            "en": "Cachoeirinha, Rio Grande do Sul; listed by Artesanato Gaúcho, record 87300."
+          },
+          "url": "https://artesanatogaucho.rs.gov.br/d-braga-87300-cachoeirinha",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Yitzhak Menegassi",
+          "country": {
+            "fr": "Brésil",
+            "en": "Brazil"
+          },
+          "specialty": {
+            "fr": "Coutellerie d’art et patrimoine paléontologique",
+            "en": "Art cutlery and palaeontological heritage"
+          },
+          "evidence": {
+            "fr": "Agudo ; reportage GZH du 31 mai 2025 sur ses créations inspirées des fossiles régionaux.",
+            "en": "Agudo; GZH feature of 31 May 2025 on creations inspired by local fossils."
+          },
+          "url": "https://gauchazh.clicrbs.com.br/comportamento/noticia/2025/05/conheca-as-facas-tematicas-de-dinossauros-criadas-por-cuteleiro-de-agudo-para-divulgar-fosseis-do-rs-cmayax97b00na013b5egeq0nb.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Héctor Ruiz Díaz",
+          "country": {
+            "fr": "Paraguay",
+            "en": "Paraguay"
+          },
+          "specialty": {
+            "fr": "Coutellerie artisanale",
+            "en": "Artisan cutlery"
+          },
+          "evidence": {
+            "fr": "General Artigas, Itapúa ; activité documentée par Última Hora en 2021. Situation actuelle non vérifiée.",
+            "en": "General Artigas, Itapúa; activity documented by Última Hora in 2021. Current status unverified."
+          },
+          "url": "https://www.ultimahora.com/cuchillos-personalizados-hechos-artesano-marito-y-el-vice-n2927289",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Jesudas Puthumana — Urukk Blades",
+          "country": {
+            "fr": "Inde",
+            "en": "India"
+          },
+          "specialty": {
+            "fr": "Coutellerie culinaire contemporaine",
+            "en": "Contemporary kitchen cutlery"
+          },
+          "evidence": {
+            "fr": "Kochi, Kerala ; ancien ingénieur mécanicien, parcours documenté dans Homegrown en 2026.",
+            "en": "Kochi, Kerala; former mechanical engineer, career documented in Homegrown in 2026."
+          },
+          "url": "https://homegrown.co.in/homegrown-supply/how-jesudas-puthumana-is-reviving-the-legacy-of-south-indias-legendary-urukku-steel",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Katsuyoshi Nishimura · 西村 功勝",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1986.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1986."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "山本 英明",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1986.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1986."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Koichi Morimoto · 森本 光一",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1987.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1987."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Yoshikazu Ikeda · 池田 美和",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1988.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1988."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Shotaro Nomura · 野村 祥太郎",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1988.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1988."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "平川 康弘",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Fabrication de ciseaux",
+            "en": "Scissor making"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1988.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1988."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Toshikazu Tahara · 田原 俊一",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1990.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1990."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Shigehiro Kasahara · 笠原 重廣",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1996.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1996."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Yoshikazu Tanaka · 田中 義一",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1996.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1996."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Kenji Togashi · 富樫 憲治",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1996.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1996."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Tomoyuki Ajioka · 味岡 知行",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1999.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1999."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "伊野 信平",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1999.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1999."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Kiyoshi Matsuo · 松尾 清",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1999.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1999."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Mitsuo Yamatsuka · 山塚 光雄",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1999.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1999."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "山本 真一郎",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 1999.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 1999."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Tadashi Enami · 榎並 正",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2003.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2003."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "池田 良一",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2008.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2008."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "富樫 憲幸",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2008.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2008."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "森本 守",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2012.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2012."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "山塚 尚剛",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2012.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2012."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "伊野 英樹",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2018.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2018."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "朝倉 信輔",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2019.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2019."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "田中 義久",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2022.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2022."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "富樫 龍生",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2022.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2022."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Satoshi Nakagawa · 中川 悟志",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2022.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2022."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "山塚 拓志",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Forge de coutellerie culinaire",
+            "en": "Kitchen cutlery forging"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2022.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2022."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "山塚 直人",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2022.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2022."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "住本 和徳",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Affûtage de coutellerie culinaire",
+            "en": "Kitchen cutlery sharpening"
+          },
+          "evidence": {
+            "fr": "Sakai ; inscrit au registre municipal des artisans traditionnels (mise à jour du 20 octobre 2026), certification 2025.",
+            "en": "Sakai; listed in municipal traditional craftspeople register (updated 20 October 2026), certified 2025."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Kitaoka Knives · 北岡刃物製作所",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Atelier de coutellerie",
+            "en": "Cutlery workshop"
+          },
+          "evidence": {
+            "fr": "Echizen, Fukui ; atelier membre de la coopérative Takefu Knife Village.",
+            "en": "Echizen, Fukui; workshop listed as a member of Takefu Knife Village."
+          },
+          "url": "https://en.takefu-knifevillage.jp/members",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Kato Knife Manufacturing · カトウ打刃物製作所",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Manufacture de coutellerie",
+            "en": "Cutlery manufacturer"
+          },
+          "evidence": {
+            "fr": "Echizen, Fukui ; atelier membre de la coopérative Takefu Knife Village.",
+            "en": "Echizen, Fukui; workshop listed as a member of Takefu Knife Village."
+          },
+          "url": "https://en.takefu-knifevillage.jp/members",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Saji Knives · 佐治打刃物",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Atelier de coutellerie",
+            "en": "Cutlery workshop"
+          },
+          "evidence": {
+            "fr": "Echizen, Fukui ; atelier membre de la coopérative Takefu Knife Village.",
+            "en": "Echizen, Fukui; workshop listed as a member of Takefu Knife Village."
+          },
+          "url": "https://en.takefu-knifevillage.jp/members",
+          "status": "contemporary",
+          "checked": "2026-12-03"
         }
       ],
       "workshop": [
@@ -681,6 +1545,162 @@
             "en": "Official programme for 16–17 May 2026; archive, not an announcement of a future edition."
           },
           "url": "https://www.coutellia.fr/programme/"
+        },
+        {
+          "id": "corcelles",
+          "kind": {
+            "fr": "Musée · Suisse",
+            "en": "Museum · Switzerland"
+          },
+          "title": "Martinet de Corcelles",
+          "description": {
+            "fr": "Ancienne taillanderie hydraulique, collection de plus de 300 outils.",
+            "en": "Former water-powered toolmaking workshop, collection of over 300 tools."
+          },
+          "url": "https://www.martinet-de-corcelles.ch/index.php/fr/"
+        },
+        {
+          "id": "sakai-register",
+          "kind": {
+            "fr": "Registre · Japon",
+            "en": "Register · Japan"
+          },
+          "title": "Sakai — 堺の伝統工芸士",
+          "description": {
+            "fr": "Registre municipal des artisans traditionnels, édition du 20 octobre 2026 ; métiers distincts de forge, affûtage et ciseaux.",
+            "en": "Municipal traditional crafts register, 20 October 2026 edition; separate forging, sharpening and scissors disciplines."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/dentokougeishi.html"
+        },
+        {
+          "id": "sakai-meister",
+          "kind": {
+            "fr": "Registre · Japon",
+            "en": "Register · Japan"
+          },
+          "title": "Sakai — マイスター名簿",
+          "description": {
+            "fr": "Registre du label Meister, distinct de la certification nationale.",
+            "en": "Meister register, distinct from national craft certification."
+          },
+          "url": "https://www.city.sakai.lg.jp/sangyo/dentosangyo/meister/meibo.html"
+        },
+        {
+          "id": "takefu",
+          "kind": {
+            "fr": "Coopérative · Japon",
+            "en": "Cooperative · Japan"
+          },
+          "title": "Takefu Knife Village",
+          "description": {
+            "fr": "Liste des 14 ateliers membres de la coopérative d’Echizen.",
+            "en": "List of 14 member workshops of the Echizen cooperative."
+          },
+          "url": "https://en.takefu-knifevillage.jp/members"
+        },
+        {
+          "id": "tosa",
+          "kind": {
+            "fr": "Patrimoine · Japon",
+            "en": "Heritage · Japan"
+          },
+          "title": "Tosa Uchihamono",
+          "description": {
+            "fr": "Tradition régionale liée à l’outillage agricole et forestier.",
+            "en": "Regional tradition associated with agricultural and forestry tools."
+          },
+          "url": "https://kougeihin.jp/en/craft/0713/"
+        },
+        {
+          "id": "banshu",
+          "kind": {
+            "fr": "Patrimoine · Japon",
+            "en": "Heritage · Japan"
+          },
+          "title": "Banshu Miki Uchihamono",
+          "description": {
+            "fr": "Tradition d’outillage pour la menuiserie et le bâtiment, reconnue en 1996.",
+            "en": "Woodworking and building tool tradition, recognised in 1996."
+          },
+          "url": "https://kougeihin.jp/en/craft/0712/"
+        },
+        {
+          "id": "sanjo",
+          "kind": {
+            "fr": "Patrimoine · Japon",
+            "en": "Heritage · Japan"
+          },
+          "title": "Echigo Sanjo Uchihamono",
+          "description": {
+            "fr": "Centre de production d’outils à Niigata.",
+            "en": "Toolmaking centre in Niigata."
+          },
+          "url": "https://kogeijapan.com/locale/en_US/echigosanjouchihamono"
+        },
+        {
+          "id": "striking-iron",
+          "kind": {
+            "fr": "Exposition · Afrique",
+            "en": "Exhibition · Africa"
+          },
+          "title": "Striking Iron: The Art of African Blacksmiths",
+          "description": {
+            "fr": "Exposition du Fowler Museum consacrée au patrimoine des forgerons africains.",
+            "en": "Fowler Museum exhibition on the heritage of African smiths."
+          },
+          "url": "https://fowler.ucla.edu/exhibitions/striking-iron/"
+        },
+        {
+          "id": "sayula-museum",
+          "kind": {
+            "fr": "Musée · Mexique",
+            "en": "Museum · Mexico"
+          },
+          "title": "Museo de Metalistería Salvador Ojeda Silva",
+          "description": {
+            "fr": "Collection publique de métallerie et d’art populaire de Sayula.",
+            "en": "Public collection of metalwork and folk art in Sayula."
+          },
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1140"
+        },
+        {
+          "id": "sigpa",
+          "kind": {
+            "fr": "Registre · Chili",
+            "en": "Register · Chile"
+          },
+          "title": "SIGPA",
+          "description": {
+            "fr": "Registre public chilien des pratiques et détenteurs de savoir-faire patrimoniaux.",
+            "en": "Chilean public register of heritage practices and practitioners."
+          },
+          "url": "https://www.sigpa.cl/buscar"
+        },
+        {
+          "id": "artesanato-gaucho",
+          "kind": {
+            "fr": "Registre · Brésil",
+            "en": "Register · Brazil"
+          },
+          "title": "Artesanato Gaúcho",
+          "description": {
+            "fr": "Programme public régional d’enregistrement des artisans.",
+            "en": "Regional public artisan registration programme."
+          },
+          "url": "https://artesanatogaucho.rs.gov.br/"
+        },
+        {
+          "id": "qest",
+          "kind": {
+            "fr": "Fondation · Royaume-Uni",
+            "en": "Foundation · United Kingdom"
+          },
+          "title": "QEST — Queen Elizabeth Scholarship Trust",
+          "description": {
+            "fr": "Fiches d’artisans et parcours de transmission.",
+            "en": "Craft practitioner profiles and training histories."
+          },
+          "url": "https://www.qest.org.uk/alumni/bex-simon/"
         }
       ]
     },

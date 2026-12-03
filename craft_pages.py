@@ -34,13 +34,17 @@ def museum(l,a):
     image=f'<img src="{h(a["image"])}" alt="{h(a["title"])}" loading="lazy" referrerpolicy="no-referrer">' if a.get('image') else ''
     return f'<figure class="museum-card">{image}<figcaption><strong>{h(a["title"])}</strong><p>{h(a["creator"])} · {h(a["date"] or ("Date à confirmer" if fr else "Date pending"))}</p><p>{h(a["institution"])} · {h(a["inventory"])}</p><p>{h(a["rights"])}</p><a href="{h(a["url"])}">{"Notice institutionnelle" if fr else "Institutional record"} ↗</a></figcaption></figure>'
 def directory(l,t,data):
-    fr=l=='fr'
-    rows=[]
-    for a in sorted(t['artisans'],key=lambda a:a['name'].casefold()):
-        status=('Historique' if fr else 'Historical') if a['status']=='historical' else ('Contemporain' if fr else 'Contemporary')
-        rows.append(f'<article class="card"><span class="kicker">{status} · {h(a["country"][l])}</span><h2>{h(a["name"])}</h2><p>{h(a["specialty"][l])}</p><p>{h(a["evidence"][l])}</p><a href="{h(a["url"])}">{"Source documentaire" if fr else "Documentary source"} ↗</a><p class="record-date">{("Vérifié" if fr else "Checked")} : {h(a["checked"])}</p></article>')
+    fr=l=='fr'; rows=[]
+    countries=sorted({a['country'][l] for a in t['artisans']},key=str.casefold)
+    options=''.join(f'<option value="{h(c)}">{h(c)}</option>' for c in countries)
+    for a in sorted(t['artisans'],key=lambda a:(a['country'][l].casefold(),a['name'].casefold())):
+        historical=a['status']=='historical'
+        status=('Historique / archives' if fr else 'Historical / archival') if historical else ('Contemporain' if fr else 'Contemporary')
+        rows.append(f'<article class="card" data-artisan-record data-country="{h(a["country"][l])}" data-status="{h(a["status"])}"><span class="kicker">{status} · {h(a["country"][l])}</span><h2>{h(a["name"])}</h2><p>{h(a["specialty"][l])}</p><p>{h(a["evidence"][l])}</p><a href="{h(a["url"])}">{"Source documentaire" if fr else "Documentary source"} ↗</a><p class="record-date">{"Vérifié" if fr else "Checked"} : {h(a["checked"])}</p></article>')
     empty='Aucune fiche publiée pour le moment.' if fr else 'No profile published yet.'
-    return f'<section class="section"><h2>{"Annuaire des artisans" if fr else "Artisan directory"}</h2><p>{h(data["selectionPolicy"][l])}</p>'+ (f'<label for="filter">{"Rechercher par nom, pays ou spécialité" if fr else "Search by name, country or specialty"}</label><input id="filter" type="search" data-filter><div class="grid">{"".join(rows)}</div>' if rows else f'<p>{empty}</p>')+'</section>'
+    controls=f'<label for="artisan-query">{"Rechercher par nom, pays ou spécialité" if fr else "Search by name, country or specialty"}</label><input id="artisan-query" type="search" data-artisan-query><label for="artisan-country">{"Pays" if fr else "Country"}</label><select id="artisan-country" data-artisan-country><option value="">{"Tous les pays" if fr else "All countries"}</option>{options}</select><label for="artisan-status">{"Statut documentaire" if fr else "Record status"}</label><select id="artisan-status" data-artisan-status><option value="">{"Tous" if fr else "All"}</option><option value="contemporary">{"Contemporains" if fr else "Contemporary"}</option><option value="historical">{"Historiques / archives" if fr else "Historical / archival"}</option></select><p role="status" data-artisan-count>{len(rows)} {"fiches" if fr else "records"}</p><div class="grid">{"".join(rows)}</div>'
+    return f'<section class="section" data-artisan-directory><h2>{"Annuaire des artisans" if fr else "Artisan directory"}</h2><p>{h(data["selectionPolicy"][l])}</p>'+(controls if rows else f'<p>{empty}</p>')+'</section>'
+
 def render_workshop(l,t):
     fr=l=='fr'; items=t.get('workshop',[]); resources=t.get('resources',[])
     if not items and not resources:return ''
