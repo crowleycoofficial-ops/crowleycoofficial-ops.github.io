@@ -7722,6 +7722,193 @@
               "url": "https://doi.org/10.3390/biomimetics10120819"
             }
           ]
+        },
+        {
+          "id": "wearable-energy-harvesting",
+          "title": {
+            "fr": "Récupération d'énergie et autonomie des dispositifs portables",
+            "en": "Energy harvesting and wearable device autonomy"
+          },
+          "body": {
+            "fr": "Un bijou autonome associe transducteur, conditionnement électrique, stockage et charge utile. Photovoltaïque : dépend de l'éclairement, du spectre et de la surface ; thermoélectrique : du gradient réellement maintenu entre les faces ; piézoélectrique et triboélectrique : du mouvement, de la fréquence et de l'impédance de charge. La récupération RF ne constitue pas une source universelle et le transfert inductif depuis un chargeur est un apport externe. Le bilan s'écrit ΔE = ∫(η P_récupérée − P_charge − P_pertes) dt, où η représente la conversion non déjà comptabilisée. Exemple purement illustratif : 200 µW durant 8 h fournissent 1,6 mWh avant pertes ; à 60 % de rendement net, 0,96 mWh, soit une puissance moyenne de 40 µW sur 24 h. Une surface métallique, un vêtement ou une pierre peuvent modifier la collecte ou l'évacuation thermique. Pour un pendentif photovoltaïque ou un bracelet cinétique, comparer énergie journalière utile, puissance de pointe, démarrage à froid, jours défavorables, fatigue et confort. Une tension à vide ou une puissance crête ne démontre pas l'autonomie. Aucun dispositif Lux Ferox n'a été testé.",
+            "en": "An autonomous jewel combines a transducer, electrical conditioning, storage and a functional load. Photovoltaics depend on illumination, spectrum and area; thermoelectrics on the temperature gradient actually maintained across their faces; piezoelectrics and triboelectrics on motion, frequency and load impedance. RF harvesting is not a universal source and inductive charging is externally supplied power. The balance is ΔE = ∫(η P_harvested − P_load − P_losses) dt, with η representing conversion not already counted. Illustrative example only: 200 µW for 8 h yields 1.6 mWh before losses; at 60% net efficiency, 0.96 mWh, equivalent to 40 µW averaged over 24 h. Metal, clothing or gemstones can affect collection or heat transfer. For a photovoltaic pendant or kinetic bracelet, compare useful daily energy, peak power, cold-start performance, unfavourable days, fatigue and comfort. Open-circuit voltage or peak power does not establish autonomy. No Lux Ferox device has been tested."
+          },
+          "sources": [
+            {
+              "title": "Ambient energy harvesters in wearable electronics: fundamentals, methodologies, and applications (2024)",
+              "url": "https://doi.org/10.1186/s12951-024-02774-0"
+            },
+            {
+              "title": "Advances in Energy Harvesting Technologies for Wearable Devices (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11279352/"
+            },
+            {
+              "title": "Powering the future of wearable electronics: integrated energy harvest and storage for self-sustaining systems (2026)",
+              "url": "https://doi.org/10.1088/2631-7990/ae6a4c"
+            }
+          ]
+        },
+        {
+          "id": "wearable-energy-storage",
+          "title": {
+            "fr": "Microbatteries, supercondensateurs et recharge inductive",
+            "en": "Microbatteries, supercapacitors and inductive charging"
+          },
+          "body": {
+            "fr": "Une microbatterie privilégie l'énergie disponible tandis qu'un micro-supercondensateur peut fournir des appels de courant brefs et supporter de nombreux cycles, selon la technologie. Comparer énergie volumique, puissance, résistance interne, autodécharge, durée de vie et volume complet encapsulé. Pour un condensateur idéal, E = ½ C(Vmax² − Vmin²). Exemple théorique : 0,1 F entre 3 et 2 V libère 0,25 J, soit 0,0694 mWh ; ce n'est pas l'énergie utile d'un système réel. Une batterie hypothétique de 20 mAh à 3,7 V contient nominalement 74 mWh ; une charge moyenne de 1 mW donne 74 h idéales, avant limites de tension, conversion et vieillissement. La recharge inductive dépend du couplage, de l'alignement, des pertes et des matériaux voisins ; une monture conductrice peut provoquer des courants induits et un échauffement. Prévoir un module protégé, une encapsulation, une surveillance thermique, un mode de remplacement et une vérification des conditions d'utilisation. Ne pas assimiler un prototype inductif à un produit certifié Qi. Applications : bracelet avec stockage réparti, bague à électronique amovible, pendentif sur socle de recharge.",
+            "en": "A microbattery prioritizes available energy whereas a microsupercapacitor may support brief current bursts and many cycles, depending on technology. Compare volumetric energy, power, internal resistance, self-discharge, lifespan and total packaged volume. For an ideal capacitor, E = ½ C(Vmax² − Vmin²). Theoretical example: 0.1 F between 3 and 2 V releases 0.25 J, or 0.0694 mWh; this is not the useful energy of a real system. A hypothetical 20 mAh, 3.7 V battery nominally contains 74 mWh; a 1 mW average load gives 74 ideal hours before voltage limits, conversion and ageing. Inductive charging depends on coupling, alignment, losses and surrounding materials; a conductive setting can cause induced currents and heating. Provide a protected module, encapsulation, thermal monitoring, replaceability and verification of use conditions. Do not equate an inductive prototype with a Qi-certified product. Applications include distributed storage in bracelets, removable ring electronics and charging docks for pendants."
+          },
+          "sources": [
+            {
+              "title": "Synergistic Miniaturization of Micro-Supercapacitors, Micro-Flexible Batteries, and Triboelectric Nanogenerators for Wearable Electronics (2026)",
+              "url": "https://doi.org/10.1021/acsaelm.6c00836"
+            },
+            {
+              "title": "Flexible micro-supercapacitors: Materials and architectures for smart integrated wearable and implantable devices (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2405829724006172"
+            },
+            {
+              "title": "Wireless Power Consortium — Principle of Inductive Power",
+              "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/"
+            },
+            {
+              "title": "Wireless Power Consortium — How Qi Works",
+              "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/"
+            }
+          ]
+        },
+        {
+          "id": "microfluidic-chromic",
+          "title": {
+            "fr": "Microfluidique et matériaux chromiques",
+            "en": "Microfluidics and chromic materials"
+          },
+          "body": {
+            "fr": "Les canaux miniaturisés peuvent acheminer un fluide vers des réservoirs optiques. Dans un capillaire cylindrique idéal, Δp = 2γ cos θ/r ; la pression capillaire dépend de la tension superficielle γ, de l'angle de contact θ et du rayon r. Les dispositifs réels exigent de tenir compte des pertes visqueuses, des bulles, de l'évaporation, des interfaces et de la contamination. Les matériaux thermochromes, photochromes, mécanochromes et électrochromes répondent à des stimuli différents ; la couleur peut être réversible ou non selon le système. Un motif peut indiquer une température locale ou un état électronique sans écran émissif. Pour une lecture quantitative, employer une référence colorimétrique, un éclairage défini et mesurer temps de réponse, hystérésis, dérive, fatigue et étanchéité. Les prototypes de collecte de sueur documentés en 2016 et 2024 ne permettent pas d'inférer automatiquement une concentration sanguine ni un diagnostic. Applications conceptuelles : cabochon à canal microfluidique remplaçable, médaillon électrochrome, parure sensible à la lumière. Isoler les réactifs du contact cutané et contrôler la stabilité des matériaux.",
+            "en": "Miniaturized channels can route fluid to optical reservoirs. In an ideal cylindrical capillary, Δp = 2γ cos θ/r; capillary pressure depends on surface tension γ, contact angle θ and radius r. Real devices require accounting for viscous losses, bubbles, evaporation, interfaces and contamination. Thermochromic, photochromic, mechanochromic and electrochromic materials respond to different stimuli; colour may or may not be reversible depending on the system. A pattern can indicate local temperature or an electronic state without an emissive display. For quantitative readout, use a colour reference and defined illumination, and measure response time, hysteresis, drift, fatigue and sealing. Sweat-collection prototypes published in 2016 and 2024 cannot automatically establish blood concentrations or a diagnosis. Conceptual applications include replaceable microfluidic cabochons, electrochromic medallions and light-responsive adornment. Isolate reagents from skin contact and check material stability."
+          },
+          "sources": [
+            {
+              "title": "Koh et al. — A soft, wearable microfluidic device for the capture, storage, and colorimetric sensing of sweat (2016)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27881826/"
+            },
+            {
+              "title": "A skin-interfaced microfluidic platform supports dynamic sweat biochemical analysis during human exercise (2024)",
+              "url": "https://doi.org/10.1126/scitranslmed.ado5366"
+            },
+            {
+              "title": "Advanced Design for Stimuli-Reversible Chromic Wearables With Customizable Functionalities (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39690864/"
+            },
+            {
+              "title": "Smart Electrochromic Devices for Wearables (2025)",
+              "url": "https://doi.org/10.1002/admt.202501015"
+            }
+          ]
+        },
+        {
+          "id": "printed-jewellery-electronics",
+          "title": {
+            "fr": "Électronique imprimée et encres conductrices",
+            "en": "Printed electronics and conductive inks"
+          },
+          "body": {
+            "fr": "La sérigraphie dépose des couches fonctionnelles via un écran ; le jet d'encre permet des motifs numériques ; l'impression directe ou le transfert peuvent adapter le motif à une géométrie non plane. Les encres argent, carbone et polymères conducteurs présentent des compromis de résistance, adhésion, flexibilité, coût, traitement thermique et stabilité chimique. Pour une piste uniforme, R = ρL/A = R□ L/w, avec R□ la résistance par carré d'une couche homogène et w sa largeur. Exemple : 0,5 Ω/□, L = 40 mm, w = 0,5 mm donnent 40 Ω, hors résistance de contact et fissures. Ce calcul ne constitue pas une mesure d'encre. Sur une monture métallique, un diélectrique et des interfaces stables sont nécessaires pour séparer les fonctions électrique et structurelle. Concevoir des éprouvettes, mesurer résistance quatre fils lorsque pertinent, adhésion, rayon de courbure, vieillissement sous humidité et cycles de flexion ; suivre également les variations de résistance. Applications : pistes décoratives fonctionnelles, antennes, capteurs capacitifs et électrodes sur inserts isolants. Distinguer une piste imprimée d'un circuit intégré complet.",
+            "en": "Screen printing deposits functional layers through a mesh; inkjet enables digital patterns; direct printing or transfer may adapt patterns to nonplanar geometry. Silver, carbon and conductive polymer inks trade off resistance, adhesion, flexibility, cost, thermal processing and chemical stability. For a uniform trace, R = ρL/A = R□ L/w, where R□ is sheet resistance for a homogeneous layer and w its width. Example: 0.5 Ω/□, L = 40 mm, w = 0.5 mm gives 40 Ω, excluding contact resistance and cracking. This is not a measured ink property. On a metallic setting, a dielectric and stable interfaces are required to separate electrical and structural functions. Design coupons and measure four-wire resistance where appropriate, adhesion, bending radius, humidity ageing and bending cycles; track resistance variation as well. Applications include functional decorative traces, antennas, capacitive sensors and electrodes on insulating inserts. A printed trace is not a complete integrated circuit."
+          },
+          "sources": [
+            {
+              "title": "Recent advances in conductive materials for printed electronics and printed technology (2024)",
+              "url": "https://doi.org/10.1002/pat.6581"
+            },
+            {
+              "title": "Recent Advances in Inkjet Printing for Flexible Electronics: Technologies, Materials, Devices, and Applications (2026)",
+              "url": "https://doi.org/10.1002/admt.71055"
+            },
+            {
+              "title": "Ink formulation design strategies for printed electronics: a review on fundamentals, materials, and processing (2026)",
+              "url": "https://doi.org/10.1007/s00170-026-18295-z"
+            },
+            {
+              "title": "Screen Printing for Energy Storage and Functional Electronics: A Review (2025)",
+              "url": "https://doi.org/10.3390/electronicmat6020007"
+            }
+          ]
+        },
+        {
+          "id": "miniature-displays",
+          "title": {
+            "fr": "Afficheurs miniaturisés, OLED et microLED",
+            "en": "Miniaturized displays, OLED and microLED"
+          },
+          "body": {
+            "fr": "Les OLED utilisent des couches organiques électroluminescentes ; les microLED des émetteurs semi-conducteurs inorganiques microscopiques ; les mini-LED sont notamment employées dans les rétroéclairages segmentés. Comparer rendement à la luminosité visée, contraste en lumière ambiante, densité de pixels, pilotage, encapsulation, durée de vie, uniformité et disponibilité. Pour une largeur active hypothétique de 10 mm avec 100 pixels, le pas est 100 µm (254 pixels par pouce), indépendamment du taux de remplissage et de l'optique. L'affichage peut être protégé sous une fenêtre transparente ou combiné à une optique de diffusion ; la pierre, le sertissage et les réflexions modifient la lisibilité. Les affichages électrochromes ou bistables constituent une alternative pour des informations mises à jour rarement ; ils ne sont pas équivalents à des écrans vidéo. Prévoir un budget énergétique par contenu et luminosité, mesurer angle de lecture, contraste, échauffement et vieillissement. Applications conceptuelles : médaillon à motif évolutif, bracelet de notification, bijou à microaffichage intermittent. Les performances comparées dans les revues ne préjugent pas de celles d'une monture fabriquée.",
+            "en": "OLEDs use organic electroluminescent layers; microLEDs use microscopic inorganic semiconductor emitters; mini-LEDs are notably used in segmented backlights. Compare efficiency at target brightness, ambient contrast, pixel density, driving electronics, encapsulation, lifetime, uniformity and availability. For a hypothetical 10 mm active width with 100 pixels, pitch is 100 µm (254 pixels per inch), irrespective of fill factor and optics. Displays may sit behind transparent protective windows or be combined with diffusing optics; stones, settings and reflections change readability. Electrochromic or bistable displays offer an alternative for infrequently updated information; they are not equivalent to video screens. Budget energy by content and brightness, and measure viewing angle, contrast, heating and ageing. Conceptual applications include a changing-pattern medallion, notification bracelet and intermittent microdisplay jewel. Literature performance comparisons do not predict the performance of a manufactured setting."
+          },
+          "sources": [
+            {
+              "title": "Huang et al. — Mini-LED, Micro-LED and OLED displays: present status and future perspectives (2020)",
+              "url": "https://doi.org/10.1038/s41377-020-0341-9"
+            },
+            {
+              "title": "MicroLED Displays: Industry Status and Roadmap (2024)",
+              "url": "https://doi.org/10.1002/msid.1531"
+            },
+            {
+              "title": "Smart Electrochromic Devices for Wearables (2025)",
+              "url": "https://doi.org/10.1002/admt.202501015"
+            }
+          ]
+        },
+        {
+          "id": "haptics-gesture",
+          "title": {
+            "fr": "Retour haptique et interfaces gestuelles",
+            "en": "Haptic feedback and gesture interfaces"
+          },
+          "body": {
+            "fr": "Le retour haptique peut employer vibration, déplacement ou pression mécanique localisée. Les actionneurs électromagnétiques et piézoélectriques diffèrent en amplitude, bande passante, puissance, volume et couplage à la peau. Les gestes peuvent être mesurés par centrale inertielle, capteur capacitif ou déformation d'une structure, puis reconnus par des règles ou un modèle calibré. Un système sépare acquisition, segmentation, classification, confirmation et action. Le retour doit être perceptible sans douleur et désactivable par le porteur. Évaluer matrice de confusion, faux déclenchements par heure, latence médiane et P95, autonomie, confort et variabilité entre personnes ; réserver un ensemble d'essais distinct de l'entraînement. La recherche de 2019 a démontré une interface haptique cutanée alimentée sans batterie locale, mais avec transfert d'énergie externe. Applications conceptuelles : bague de commande gestuelle, bracelet de retour tactile, navigation discrète. Ne pas confondre détection de mouvement et lecture d'intention certaine ; le bijou ne commande pas d'action irréversible sans confirmation.",
+            "en": "Haptic feedback may use vibration, displacement or localized mechanical pressure. Electromagnetic and piezoelectric actuators differ in amplitude, bandwidth, power, volume and skin coupling. Gestures may be sensed by inertial, capacitive or strain sensors and recognized by rules or a calibrated model. A system separates acquisition, segmentation, classification, confirmation and action. Feedback should be perceptible without pain and disableable by the wearer. Evaluate confusion matrices, false activations per hour, median and P95 latency, endurance, comfort and inter-user variability; reserve a test set separate from training. The 2019 study demonstrated a skin haptic interface without a local battery but with external power transfer. Conceptual applications include a gesture-input ring, tactile-feedback bracelet and discreet navigation. Motion detection is not certain intent recognition; the jewel should not trigger irreversible actions without confirmation."
+          },
+          "sources": [
+            {
+              "title": "Yu et al. — Skin-integrated wireless haptic interfaces for virtual and augmented reality (2019)",
+              "url": "https://doi.org/10.1038/s41586-019-1687-0"
+            },
+            {
+              "title": "Wearable multi-sensory haptic devices (2025)",
+              "url": "https://www.nature.com/articles/s44222-025-00274-w"
+            },
+            {
+              "title": "Recent Advances in Cutaneous Haptic Interfaces: A Review (2026)",
+              "url": "https://doi.org/10.1002/sys3.70018"
+            }
+          ]
+        },
+        {
+          "id": "jewellery-digital-twins",
+          "title": {
+            "fr": "Simulation multiphysique et jumeaux numériques de bijoux augmentés",
+            "en": "Multiphysics simulation and digital twins for augmented jewellery"
+          },
+          "body": {
+            "fr": "Un modèle CAO paramétrique décrit la géométrie ; un modèle multiphysique ajoute matériaux, interfaces, conditions aux limites et lois constitutives. Coupler mécanique (déformation, fatigue), thermique (pertes Joule P = I²R et échanges avec l'air et la peau), électrique (alimentation, pistes), électromagnétisme (antenne ou recharge) et optique (fenêtre, diffusion) selon les phénomènes dominants. La microfluidique peut ajouter écoulement et transport de matière. Définir les charges, les plages de propriétés, les conditions d'exposition et les incertitudes avant de résoudre. Organiser une chaîne : CAO → maillage → convergence numérique → analyse de sensibilité → prototype instrumenté → comparaison et recalage. Un modèle hors ligne reste une simulation ; un jumeau numérique au sens opérationnel retenu ici associe un objet identifié, des données de mesure, un état synchronisé et une gestion des versions. Distinguer vérification numérique, validation par mesures indépendantes et quantification des incertitudes. Livrables de référence : géométrie versionnée, paramètres et unités, hypothèses, provenance des matériaux, résultats reproductibles, écarts mesurés. Exemple conceptuel : bracelet associant capteur, stockage, afficheur et actionneur, simulé avant réalisation. Aucun calcul multiphysique ni jumeau connecté n'a été exécuté dans cette campagne documentaire.",
+            "en": "A parametric CAD model describes geometry; a multiphysics model adds materials, interfaces, boundary conditions and constitutive laws. Couple mechanics (deformation, fatigue), thermal behaviour (Joule loss P = I²R and exchange with air and skin), electrical behaviour (power and traces), electromagnetics (antenna or charging) and optics (window, diffusion) according to dominant effects. Microfluidics may add flow and mass transport. Specify loads, property ranges, exposure conditions and uncertainties before solving. Organize a workflow: CAD → mesh → numerical convergence → sensitivity analysis → instrumented prototype → comparison and recalibration. An offline model remains a simulation; a digital twin in the operational sense adopted here combines an identified object, measured data, a synchronized state and version management. Distinguish numerical verification, validation against independent measurements and uncertainty quantification. Reference deliverables include versioned geometry, parameters and units, assumptions, material provenance, reproducible results and measured discrepancies. Conceptual example: a bracelet combining sensor, storage, display and actuator, simulated before fabrication. No multiphysics computation or connected twin was executed in this documentary campaign."
+          },
+          "sources": [
+            {
+              "title": "NIST — Digital Twins: Definitions and State of the Art",
+              "url": "https://www.nist.gov/digital-twins/definitions-and-state-art"
+            },
+            {
+              "title": "NIST — Digital Twins: Essential Elements",
+              "url": "https://www.nist.gov/digital-twins/essential-elements"
+            },
+            {
+              "title": "Shao, Hightower & Schindel — Credibility consideration for digital twins in manufacturing (2022)",
+              "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing"
+            }
+          ]
         }
       ],
       "resources": [
@@ -9622,6 +9809,331 @@
             "en": "2025 systematic review, clinical study limitations and biases."
           },
           "url": "https://doi.org/10.3390/biomimetics10120819"
+        },
+        {
+          "id": "wearable-ambient-energy",
+          "title": "Ambient energy harvesters in wearable electronics: fundamentals, methodologies, and applications (2024)",
+          "url": "https://doi.org/10.1186/s12951-024-02774-0",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des modes de récupération et architectures hybrides.",
+            "en": "Review of harvesting modes and hybrid architectures."
+          }
+        },
+        {
+          "id": "wearable-energy-module",
+          "title": "Advances in Energy Harvesting Technologies for Wearable Devices (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11279352/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des modules de gestion et stockage.",
+            "en": "Review of power management and storage modules."
+          }
+        },
+        {
+          "id": "integrated-harvest-storage",
+          "title": "Powering the future of wearable electronics: integrated energy harvest and storage for self-sustaining systems (2026)",
+          "url": "https://doi.org/10.1088/2631-7990/ae6a4c",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des systèmes couplés à des supercondensateurs souples.",
+            "en": "Review of systems coupled to flexible supercapacitors."
+          }
+        },
+        {
+          "id": "miniaturized-storage",
+          "title": "Synergistic Miniaturization of Micro-Supercapacitors, Micro-Flexible Batteries, and Triboelectric Nanogenerators for Wearable Electronics (2026)",
+          "url": "https://doi.org/10.1021/acsaelm.6c00836",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des architectures miniaturisées et limites d'intégration.",
+            "en": "Review of miniaturized architectures and integration limits."
+          }
+        },
+        {
+          "id": "flexible-microcaps",
+          "title": "Flexible micro-supercapacitors: Materials and architectures for smart integrated wearable and implantable devices (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2405829724006172",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des matériaux, architectures et limitations des micro-supercondensateurs.",
+            "en": "Review of microsupercapacitor materials, architectures and limitations."
+          }
+        },
+        {
+          "id": "wpc-induction",
+          "title": "Wireless Power Consortium — Principle of Inductive Power",
+          "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Principe de couplage inductif ; documentation industrielle.",
+            "en": "Inductive coupling principle; industry documentation."
+          }
+        },
+        {
+          "id": "wpc-qi",
+          "title": "Wireless Power Consortium — How Qi Works",
+          "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/how-qi-works/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Transfert d'énergie et contrôle ; ne vaut pas certification d'un bijou.",
+            "en": "Power transfer and control; does not certify jewellery."
+          }
+        },
+        {
+          "id": "koh-microfluidics",
+          "title": "Koh et al. — A soft, wearable microfluidic device for the capture, storage, and colorimetric sensing of sweat (2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27881826/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Prototype de collecte et lecture colorimétrique cutanée.",
+            "en": "Skin-worn collection and colorimetric readout prototype."
+          }
+        },
+        {
+          "id": "dynamic-sweat",
+          "title": "A skin-interfaced microfluidic platform supports dynamic sweat biochemical analysis during human exercise (2024)",
+          "url": "https://doi.org/10.1126/scitranslmed.ado5366",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude expérimentale de collecte temporelle de sueur.",
+            "en": "Experimental study of time-resolved sweat collection."
+          }
+        },
+        {
+          "id": "chromic-wearables",
+          "title": "Advanced Design for Stimuli-Reversible Chromic Wearables With Customizable Functionalities (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39690864/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des matériaux thermo-, mécano-, photo- et électrochromes.",
+            "en": "Review of thermo-, mechano-, photo- and electrochromic materials."
+          }
+        },
+        {
+          "id": "electrochromic-wearables",
+          "title": "Smart Electrochromic Devices for Wearables (2025)",
+          "url": "https://doi.org/10.1002/admt.202501015",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des dispositifs électrochromes portables.",
+            "en": "Review of wearable electrochromic devices."
+          }
+        },
+        {
+          "id": "printed-conductors",
+          "title": "Recent advances in conductive materials for printed electronics and printed technology (2024)",
+          "url": "https://doi.org/10.1002/pat.6581",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des charges conductrices, encres et procédés.",
+            "en": "Review of conductive fillers, inks and processes."
+          }
+        },
+        {
+          "id": "inkjet-flex",
+          "title": "Recent Advances in Inkjet Printing for Flexible Electronics: Technologies, Materials, Devices, and Applications (2026)",
+          "url": "https://doi.org/10.1002/admt.71055",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue du jet d'encre fonctionnel.",
+            "en": "Review of functional inkjet printing."
+          }
+        },
+        {
+          "id": "ink-formulation",
+          "title": "Ink formulation design strategies for printed electronics: a review on fundamentals, materials, and processing (2026)",
+          "url": "https://doi.org/10.1007/s00170-026-18295-z",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Rhéo­logie, séchage, interfaces et propriétés des dépôts.",
+            "en": "Rheology, drying, interfaces and deposited properties."
+          }
+        },
+        {
+          "id": "screen-printing",
+          "title": "Screen Printing for Energy Storage and Functional Electronics: A Review (2025)",
+          "url": "https://doi.org/10.3390/electronicmat6020007",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de la sérigraphie fonctionnelle.",
+            "en": "Review of functional screen printing."
+          }
+        },
+        {
+          "id": "display-comparison",
+          "title": "Huang et al. — Mini-LED, Micro-LED and OLED displays: present status and future perspectives (2020)",
+          "url": "https://doi.org/10.1038/s41377-020-0341-9",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Comparaison optique, énergétique et architecturale.",
+            "en": "Optical, energy and architectural comparison."
+          }
+        },
+        {
+          "id": "microled-roadmap",
+          "title": "MicroLED Displays: Industry Status and Roadmap (2024)",
+          "url": "https://doi.org/10.1002/msid.1531",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "État industriel ; annonces à distinguer des produits disponibles.",
+            "en": "Industry status; announcements distinct from available products."
+          }
+        },
+        {
+          "id": "haptic-skin",
+          "title": "Yu et al. — Skin-integrated wireless haptic interfaces for virtual and augmented reality (2019)",
+          "url": "https://doi.org/10.1038/s41586-019-1687-0",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur haptique cutané sans batterie locale.",
+            "en": "Skin-integrated haptic demonstrator without local battery."
+          }
+        },
+        {
+          "id": "multisensory-haptics",
+          "title": "Wearable multi-sensory haptic devices (2025)",
+          "url": "https://www.nature.com/articles/s44222-025-00274-w",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des modalités et des contraintes de contact.",
+            "en": "Review of modalities and contact constraints."
+          }
+        },
+        {
+          "id": "cutaneous-haptics",
+          "title": "Recent Advances in Cutaneous Haptic Interfaces: A Review (2026)",
+          "url": "https://doi.org/10.1002/sys3.70018",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des actionneurs et interfaces cutanées.",
+            "en": "Review of actuators and cutaneous interfaces."
+          }
+        },
+        {
+          "id": "nist-twin-definition",
+          "title": "NIST — Digital Twins: Definitions and State of the Art",
+          "url": "https://www.nist.gov/digital-twins/definitions-and-state-art",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Définitions et portée du jumeau numérique.",
+            "en": "Digital twin definitions and scope."
+          }
+        },
+        {
+          "id": "nist-twin-elements",
+          "title": "NIST — Digital Twins: Essential Elements",
+          "url": "https://www.nist.gov/digital-twins/essential-elements",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Synchronisation, acquisition et simulation.",
+            "en": "Synchronization, acquisition and simulation."
+          }
+        },
+        {
+          "id": "nist-twin-credibility",
+          "title": "Shao, Hightower & Schindel — Credibility consideration for digital twins in manufacturing (2022)",
+          "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Vérification, validation et quantification des incertitudes.",
+            "en": "Verification, validation and uncertainty quantification."
+          }
+        },
+        {
+          "id": "pulsar-1972",
+          "title": "Smithsonian — Pulsar Electronic Wristwatch",
+          "url": "https://www.si.edu/object/pulsar-electronic-wristwatch%3Anmah_1173538",
+          "kind": {
+            "fr": "Notice historique institutionnelle",
+            "en": "Institutional historical record"
+          },
+          "description": {
+            "fr": "Notice historique de la montre électronique commercialisée en 1972.",
+            "en": "Historical record of the electronic watch marketed in 1972."
+          }
+        },
+        {
+          "id": "pulsar-1975",
+          "title": "Smithsonian — Pulsar Calculator Watch",
+          "url": "https://www.si.edu/object/pulsar-calculator-watch%3Anmah_1173543",
+          "kind": {
+            "fr": "Notice historique institutionnelle",
+            "en": "Institutional historical record"
+          },
+          "description": {
+            "fr": "Notice de la montre-calculatrice commercialisée en 1975.",
+            "en": "Record of the calculator watch marketed in 1975."
+          }
         }
       ]
     },

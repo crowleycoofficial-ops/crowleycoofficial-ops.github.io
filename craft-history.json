@@ -2050,6 +2050,30 @@
         {
           "title": "Smart Ring in Clinical Medicine: A Systematic Review (2025)",
           "url": "https://doi.org/10.3390/biomimetics10120819"
+        },
+        {
+          "title": "Smithsonian — Pulsar Electronic Wristwatch",
+          "url": "https://www.si.edu/object/pulsar-electronic-wristwatch%3Anmah_1173538"
+        },
+        {
+          "title": "Smithsonian — Pulsar Calculator Watch",
+          "url": "https://www.si.edu/object/pulsar-calculator-watch%3Anmah_1173543"
+        },
+        {
+          "title": "Koh et al. — A soft, wearable microfluidic device for the capture, storage, and colorimetric sensing of sweat (2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27881826/"
+        },
+        {
+          "title": "Yu et al. — Skin-integrated wireless haptic interfaces for virtual and augmented reality (2019)",
+          "url": "https://doi.org/10.1038/s41586-019-1687-0"
+        },
+        {
+          "title": "A skin-interfaced microfluidic platform supports dynamic sweat biochemical analysis during human exercise (2024)",
+          "url": "https://doi.org/10.1126/scitranslmed.ado5366"
+        },
+        {
+          "title": "Shao, Hightower & Schindel — Credibility consideration for digital twins in manufacturing (2022)",
+          "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing"
         }
       ],
       "sections": [
@@ -2447,6 +2471,36 @@
             64,
             65,
             66
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. De la montre électronique à l'objet informatique",
+            "en": "XXVIII. From electronic watches to computing objects"
+          },
+          "body": {
+            "fr": "Les notices du Smithsonian situent la commercialisation de la Pulsar électronique en 1972 et celle de sa montre-calculatrice en 1975. L'association d'un boîtier de parure, d'un affichage à LED et d'une électronique numérique montre que l'objet porté peut intégrer des fonctions informatiques avant l'époque du smartphone. L'évolution ne constitue pas une rupture totale avec l'horlogerie : le boîtier, l'alimentation, la lisibilité et l'entretien restent des questions de conception. Les notices documentent ces objets précis et leur commercialisation, non l'invention universelle de l'informatique corporelle.",
+            "en": "Smithsonian records date the commercialization of the Pulsar electronic wristwatch to 1972 and its calculator watch to 1975. Combining an ornamental case, LED display and digital electronics shows that worn objects could integrate computing functions before the smartphone era. This evolution was not a complete break with watchmaking: casing, power, readability and maintenance remain design concerns. The records document specific objects and their commercialization, not the universal invention of wearable computing."
+          },
+          "refs": [
+            67,
+            68
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. De la parure électronique au système instrumenté",
+            "en": "XXIX. From electronic adornment to instrumented systems"
+          },
+          "body": {
+            "fr": "Les démonstrateurs de microfluidique cutanée de 2016, les interfaces haptiques sans batterie locale de 2019 et les travaux de collecte dynamique de sueur de 2024 illustrent des recherches distinctes sur les interactions entre dispositif et corps. Le bijou technologique peut réunir énergie, mesure, traitement et restitution, mais chaque combinaison exige ses propres validations. Les travaux sur la crédibilité des jumeaux numériques publiés en 2022 relient la simulation à la vérification, aux mesures et à l'incertitude. Cette chronologie juxtapose des résultats de recherche et non une adoption historique attestée de toutes ces techniques par les ateliers de joaillerie.",
+            "en": "Skin microfluidic demonstrators in 2016, battery-free-on-device haptic interfaces in 2019 and dynamic sweat-collection research in 2024 illustrate distinct investigations of device–body interaction. Technological jewellery may combine energy, sensing, processing and feedback, but each combination requires its own validation. Digital-twin credibility research published in 2022 connects simulation to verification, measurements and uncertainty. This timeline juxtaposes research results rather than documenting historical adoption of every technique by jewellery workshops."
+          },
+          "refs": [
+            69,
+            70,
+            71,
+            72
           ]
         }
       ]
