@@ -6,7 +6,7 @@ Prototype statique bilingue, sans dépendance d’exécution externe. Design ori
 Dans Settings → Pages, sélectionner GitHub Actions comme source. Dans Actions, lancer « Publish author catalogue » si nécessaire. Le workflow exécute build.py et publie le dossier site/. Les fichiers HTML à la racine sont un instantané initial de secours ; pour les utiliser, choisir plutôt Deploy from a branch → main → /(root), sans reconstruction automatique. URL cible : https://crowleycoofficial-ops.github.io/
 
 ## Craft heritage
-Seven bilingual trades, a history section and a portfolio placeholder. `craft.json` stores museum metadata and sourced directory entries; `craft_pages.py` renders them. No rankings or paid placement. Three remote image URLs are recorded; browser loading and local archival copies remain to be verified. No generated historical images. Whipmaking entries are historical/documentary. Contemporary artisan entries are a non-exhaustive editorial selection, not an endorsement. Gallery photos pending.
+Six bilingual trades, a history section and a portfolio placeholder. `craft.json` stores museum metadata and sourced directory entries; `craft_pages.py` renders them. No rankings or paid placement. Three remote image URLs are recorded; browser loading and local archival copies remain to be verified. No generated historical images. Whipmaking entries are historical/documentary. Contemporary artisan entries are a non-exhaustive editorial selection, not an endorsement. Gallery photos pending.
 
 ## Structure
 - portal.json : devise, traductions, navigation, projets.

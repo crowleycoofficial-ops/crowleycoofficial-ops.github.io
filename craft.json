@@ -10138,16 +10138,26 @@
       ]
     },
     {
-      "slug": "saddlery",
+      "slug": "leatherwork",
       "title": {
-        "fr": "Sellerie",
-        "en": "Saddlery"
+        "fr": "Sellerie et maroquinerie",
+        "en": "Saddlery and leather goods"
       },
       "description": {
-        "fr": "Patrimoine équestre, selles et harnachement.",
-        "en": "Equestrian heritage, saddles and horse tack."
+        "fr": "Arts du cuir : sellerie équestre, harnachement, sacs, accessoires et patrimoine des métiers du cuir.",
+        "en": "Leather arts: equestrian saddlery, horse tack, bags, accessories and leatherworking heritage."
       },
       "heritage": [
+        {
+          "title": "Bookbinding (Jild-i kitab)",
+          "creator": "Attributed to Iran or Turkey, unidentified maker",
+          "date": "17th century",
+          "institution": "The Metropolitan Museum of Art, New York",
+          "inventory": "13.228.25",
+          "url": "https://www.metmuseum.org/art/collection/search/446559",
+          "rights": "Public Domain / The Met Open Access",
+          "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/446559/874747/main-image"
+        },
         {
           "title": "De Saalemaaker / Zadelmaker",
           "creator": "Caspar Luyken, after Jan Luyken",
@@ -10171,49 +10181,6 @@
       ],
       "artisans": [
         {
-          "name": "Pere Pons Andreu",
-          "country": {
-            "fr": "Espagne",
-            "en": "Spain"
-          },
-          "specialty": {
-            "fr": "Sellerie équestre",
-            "en": "Equestrian saddlery"
-          },
-          "evidence": {
-            "fr": "Expert artisan selon Homo Faber ; carrière commencée en 1977.",
-            "en": "Homo Faber expert artisan; career began in 1977."
-          },
-          "url": "https://www.homofaber.com/en/artisans/pere_pons_andreu-saddlery-ciutadella",
-          "status": "contemporary",
-          "checked": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "slug": "leatherwork",
-      "title": {
-        "fr": "Maroquinerie",
-        "en": "Leather goods"
-      },
-      "description": {
-        "fr": "Objets en cuir, sacs, accessoires et arts du cuir.",
-        "en": "Leather objects, bags, accessories and leather arts."
-      },
-      "heritage": [
-        {
-          "title": "Bookbinding (Jild-i kitab)",
-          "creator": "Attributed to Iran or Turkey, unidentified maker",
-          "date": "17th century",
-          "institution": "The Metropolitan Museum of Art, New York",
-          "inventory": "13.228.25",
-          "url": "https://www.metmuseum.org/art/collection/search/446559",
-          "rights": "Public Domain / The Met Open Access",
-          "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/446559/874747/main-image"
-        }
-      ],
-      "artisans": [
-        {
           "name": "Chris Murner",
           "country": {
             "fr": "Suisse",
@@ -10228,6 +10195,24 @@
             "en": "Homo Faber profile: design, apprenticeships and transmission."
           },
           "url": "https://www.homofaber.com/en/artisans/murner-chris-7moaq0",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Pere Pons Andreu",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Sellerie équestre",
+            "en": "Equestrian saddlery"
+          },
+          "evidence": {
+            "fr": "Expert artisan selon Homo Faber ; carrière commencée en 1977.",
+            "en": "Homo Faber expert artisan; career began in 1977."
+          },
+          "url": "https://www.homofaber.com/en/artisans/pere_pons_andreu-saddlery-ciutadella",
           "status": "contemporary",
           "checked": "2026-12-03"
         }

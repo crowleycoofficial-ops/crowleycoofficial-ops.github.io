@@ -2505,231 +2505,6 @@
         }
       ]
     },
-    "saddlery": {
-      "sources": [
-        {
-          "title": "Archaeological Research in Asia 35 (2023), 100451 — The earliest directly dated saddle for horse-riding",
-          "url": "https://www.sciencedirect.com/science/article/pii/S2352226723000235"
-        },
-        {
-          "title": "Metropolitan Museum of Art — Saddle (gser sga), object 26656",
-          "url": "https://www.metmuseum.org/art/collection/search/26656"
-        },
-        {
-          "title": "Metropolitan Museum of Art — Saddle commissioned by Yuthok Tashi Dundrup",
-          "url": "https://www.metmuseum.org/art/collection/search/35891"
-        },
-        {
-          "title": "Rijksmuseum — De Saalemaaker",
-          "url": "https://id.rijksmuseum.nl/200223646"
-        },
-        {
-          "title": "Metropolitan Museum of Art — Ottoman saddle, catalogue 22398",
-          "url": "https://www.metmuseum.org/art/collection/search/22398"
-        },
-        {
-          "title": "Metropolitan Museum of Art — Japanese saddle (kura), catalogue 35730",
-          "url": "https://www.metmuseum.org/art/collection/search/35730"
-        },
-        {
-          "title": "Metropolitan Museum of Art — Central Asian saddle, catalogue 24289",
-          "url": "https://www.metmuseum.org/art/collection/search/24289"
-        },
-        {
-          "title": "Metropolitan Museum of Art — Saddle (Kura) with Stylized Flowers",
-          "url": "https://www.metmuseum.org/art/collection/search/40468"
-        },
-        {
-          "title": "Metropolitan Museum of Art — Art of the Samurai, exhibition gallery (2009)",
-          "url": "https://www.metmuseum.org/exhibitions/listings/2009/art-of-the-samurai/photo-gallery"
-        },
-        {
-          "title": "Autry Museum — California saddle, 99.6.1",
-          "url": "https://collections.theautry.org/mwebcgi/mweb.exe?request=record%3Bid%3DM567247%3Btype%3D101"
-        },
-        {
-          "title": "Autry Museum — Main and Winchester saddle, 87.152.1",
-          "url": "https://collections.theautry.org/mwebcgi/mweb.exe?request=record%3Bid%3DM512856%3Btype%3D101"
-        },
-        {
-          "title": "Santa Ynez Valley Historical Museum — Evolution of the California Stock Saddle",
-          "url": "https://santaynezmuseum.org/art-of-the-western-saddle-2/"
-        },
-        {
-          "title": "Cowboy Arts & Gear Museum — History of G. S. Garcia and the saddle shop",
-          "url": "https://cowboyartsandgearmuseum.org/about/"
-        },
-        {
-          "title": "Ministère de la Culture — Le cheval et ses patrimoines : Les métiers de la voiture",
-          "url": "https://cheval-patrimoine.culture.gouv.fr/fr/les-metiers-de-la-voiture"
-        },
-        {
-          "title": "Ministère de la Culture — Le Haras national du Pin",
-          "url": "https://cheval-patrimoine.culture.gouv.fr/fr/le-haras-national-du-pin"
-        },
-        {
-          "title": "Institut canadien de conservation — Caring for leather, skin and fur",
-          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
-        },
-        {
-          "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
-          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
-        }
-      ],
-      "sections": [
-        {
-          "title": {
-            "fr": "I. Un métier qui relie l'animal et l'humain",
-            "en": "I. A craft connecting animal and human"
-          },
-          "body": {
-            "fr": "La sellerie équestre recouvre la production et l'entretien d'équipements liés au cheval. Elle associe savoirs sur les matières, géométrie des formes et observation de l'animal. Le sellier ne doit pas être confondu avec le seul maroquinier : les contraintes de l'équipement équestre diffèrent de celles d'un sac. La distinction professionnelle varie toutefois selon les périodes et les économies locales.",
-            "en": "Equestrian saddlery encompasses manufacture and maintenance of horse equipment. It links material knowledge, shape and observation of the animal. A saddler is not simply a leather-goods maker: equestrian equipment has different requirements from a bag, although occupational boundaries vary historically and locally."
-          },
-          "refs": [
-            1,
-            4
-          ]
-        },
-        {
-          "title": {
-            "fr": "II. Archéologie des origines",
-            "en": "II. Archaeology of origins"
-          },
-          "body": {
-            "fr": "Une étude publiée en 2023 décrit une selle ancienne issue d'une tombe féminine de Yanghai, dans le bassin de Turfan au nord-ouest de la Chine. Datée approximativement de 700 à 400 avant notre ère, elle élargit la connaissance des équipements équestres anciens. Le contexte funéraire est particulièrement important : il invite à ne pas réduire l'histoire du cheval monté aux seuls guerriers masculins. Une première attestation archéologique n'est jamais la preuve de la date d'invention ; les matières périssables rendent le corpus nécessairement lacunaire.",
-            "en": "A 2023 study describes an early saddle from a woman's grave at Yanghai in northwestern China's Turfan Basin. Dated approximately 700–400 BCE, it expands knowledge of ancient equestrian equipment. Its burial context challenges narratives limited to male warriors. An earliest archaeological attestation is not an invention date: perishable materials make the record incomplete."
-          },
-          "refs": [
-            1
-          ]
-        },
-        {
-          "title": {
-            "fr": "III. Circulation des formes en Eurasie",
-            "en": "III. Circulation of forms across Eurasia"
-          },
-          "body": {
-            "fr": "Le matériel équestre circule entre régions avec les personnes, les échanges et les objets de prestige. Une selle conservée au Metropolitan Museum illustre des influences chinoises dans un contexte tibétain. Un autre ensemble, commandé au XXe siècle par Yuthok Tashi Dundrup, permet d'associer une pièce à un commanditaire nommé et à un milieu régional de production. Ces objets montrent pourquoi une typologie ne doit pas être automatiquement assimilée à une identité ethnique fixe.",
-            "en": "Equestrian objects circulate alongside people, trade and prestige goods. A saddle in the Metropolitan Museum illustrates Chinese influences in a Tibetan context. A twentieth-century commission for Yuthok Tashi Dundrup links another ensemble to an identified patron and regional production setting. Such objects demonstrate why a formal type should not automatically be equated with a fixed ethnic identity."
-          },
-          "refs": [
-            2,
-            3
-          ]
-        },
-        {
-          "title": {
-            "fr": "IV. De l'atelier urbain à la spécialisation contemporaine",
-            "en": "IV. From urban workshop to contemporary specialisation"
-          },
-          "body": {
-            "fr": "La gravure néerlandaise du sellier datée de 1694 témoigne de la visibilité de ce métier dans la représentation des professions européennes. Les transports hippomobiles, les pratiques équestres et les marchés urbains ont longtemps soutenu les ateliers. La motorisation a transformé cette demande sans supprimer les pratiques sportives, patrimoniales et de loisir. Aujourd'hui, l'ajustement à l'animal, l'entretien et la traçabilité du travail constituent des axes particulièrement importants pour présenter le métier sans le réduire au luxe.",
-            "en": "A Dutch print of a saddler dated 1694 documents the occupation's visibility in European representations of trades. Horse transport, riding and urban markets sustained workshops for centuries. Motorisation transformed demand without eliminating sport, heritage and recreational riding. Fit, maintenance and traceable workmanship are central to explaining the modern trade beyond luxury branding."
-          },
-          "refs": [
-            4
-          ]
-        },
-        {
-          "title": {
-            "fr": "V. Comparer les traditions équestres sans effacer leurs différences",
-            "en": "V. Comparing equestrian traditions without erasing differences"
-          },
-          "body": {
-            "fr": "Le corpus du Metropolitan Museum comporte des selles classées comme ottomanes, japonaises et centrasiatiques. La comparaison de ces notices invite à distinguer l'origine culturelle, la datation et la destination attribuée à chaque objet. Le catalogue emploie parfois une attribution régionale large ou alternative : ce choix signale une limite de connaissance plutôt qu'une insuffisance à masquer. L'objet ottoman 22398, décrit par le musée comme un exemplaire rare de son type, ne saurait représenter à lui seul la sellerie de tout un empire. Les collections de kura japonais permettent quant à elles d'interroger les différences entre équipement équestre, parure et statut social. Le dossier doit donc s'organiser par corpus plutôt que par une prétendue évolution universelle de la selle. Il reste à documenter les ateliers, la circulation des pièces et les documents contemporains de leur usage.",
-            "en": "The Metropolitan Museum catalogues Ottoman, Japanese and Central Asian saddles. Comparing these records requires distinguishing cultural attribution, date and attributed purpose. Broad or alternative geographic attributions signal limits of knowledge rather than deficiencies to conceal. Ottoman object 22398, described as an unusually rare example of its type, cannot alone represent saddlery across an empire. Japanese kura collections likewise invite investigation of the relationship between equestrian equipment, adornment and status. A dossier should therefore be organised around documented corpora rather than a supposed universal evolution of the saddle. Workshops, circulation and contemporary records of use require further investigation."
-          },
-          "refs": [
-            5,
-            6,
-            7
-          ]
-        },
-        {
-          "title": {
-            "fr": "VI. Le kura japonais : un objet composite et plusieurs ateliers",
-            "en": "VI. The Japanese kura: a composite object and several trades"
-          },
-          "body": {
-            "fr": "Une selle japonaise à décor floral conservée au Met, notice 40468, est attribuée à une période couvrant la fin du Japon médiéval et l'époque d'Edo. Le catalogue distingue le bois et plusieurs formes de décoration à la laque et à la poudre métallique. L'objet permet de comprendre pourquoi la sellerie ne doit pas être réduite à la seule transformation du cuir. La fabrication d'un équipement équestre de prestige mobilise potentiellement des métiers du bois, du métal, de la laque et du textile. Une attribution chronologique large rappelle cependant que les différents éléments d'un ensemble ne sont pas nécessairement contemporains. Le décor floral n'établit pas à lui seul l'appartenance de son propriétaire à un clan nommé. L'étude comparative des kura doit donc s'appuyer sur les inscriptions, les marques, les archives familiales et les historiques de collection, lorsqu'ils existent. Le catalogue de l'exposition Art of the Samurai de 2009 fournit des exemples supplémentaires de cette diversité matérielle. L'enjeu est ici l'histoire des collaborations artisanales et des codes de représentation, non l'assimilation de tous les équipements japonais à un modèle unique.",
-            "en": "A Japanese saddle with stylised flowers at the Met, catalogue 40468, is attributed to a period spanning late medieval Japan and the Edo era. The record distinguishes wood and several forms of lacquer and metallic decoration. The object shows why saddlery cannot be reduced to leatherworking alone. Prestigious equestrian equipment may involve woodworkers, metalworkers, lacquer artists and textile specialists. A broad date range nevertheless reminds us that components of an ensemble are not necessarily contemporary. Floral imagery does not independently establish a named clan ownership. Comparative kura research should draw on inscriptions, marks, family records and collection histories when available. The 2009 Art of the Samurai exhibition provides further examples of material diversity. The issue is collaborative craft and representation, not treating all Japanese equestrian equipment as a single model."
-          },
-          "refs": [
-            8,
-            9
-          ]
-        },
-        {
-          "title": {
-            "fr": "VII. Californie, vers 1855 : deux selles et deux biographies",
-            "en": "VII. California, circa 1855: two saddles and two biographies"
-          },
-          "body": {
-            "fr": "Les selles conservées par l'Autry Museum of the American West sous les numéros 99.6.1 et 87.152.1 documentent une culture équestre issue des traditions hispano-mexicaines. La première porte un décor figuratif associé à Charles Christian Nahl ; la seconde est attribuée à Main and Winchester, une entreprise de San Francisco, et le musée la rattache à la famille Moraga. Les deux notices permettent de distinguer la biographie commerciale d'un objet, sa provenance familiale et l'attribution de son décor. Elles éclairent également le prestige social d'une selle dans l'économie californienne du XIXe siècle, où le vaquero constitue un acteur du travail pastoral et non seulement un personnage du folklore. La catégorie western, devenue familière au public contemporain, masque la diversité des traditions régionales et l'histoire coloniale de leur formation. L'exposition organisée en 2023 au Santa Ynez Valley Historical Museum replace ces objets dans la transformation du ranch et de la culture équestre locale. Il serait néanmoins incorrect de déduire une origine identique pour toutes les selles américaines à partir de deux pièces de collection.",
-            "en": "Autry Museum of the American West saddles 99.6.1 and 87.152.1 document equestrian culture shaped by Hispanic-Mexican traditions. The first bears figurative decoration associated with Charles Christian Nahl; the second is attributed to San Francisco firm Main and Winchester and linked by the museum to the Moraga family. The records distinguish an object's commercial biography, family provenance and decorative attribution. They also illuminate the social prestige of saddles in nineteenth-century California, where the vaquero was a pastoral worker rather than merely a folkloric character. The familiar modern category Western obscures regional diversity and colonial history. A 2023 exhibition at Santa Ynez Valley Historical Museum situates these objects in changing ranch life and equestrian culture. Two collection objects cannot, however, establish a single origin for every American saddle."
-          },
-          "refs": [
-            10,
-            11,
-            12
-          ]
-        },
-        {
-          "title": {
-            "fr": "VIII. G. S. Garcia : atelier, catalogue et marché national",
-            "en": "VIII. G. S. Garcia: workshop, catalogue and national market"
-          },
-          "body": {
-            "fr": "Le Cowboy Arts & Gear Museum d'Elko, Nevada, occupe un ancien atelier de sellerie construit en 1907. L'institution retrace l'arrivée de G. S. Garcia et de son épouse Sauternina à Elko en 1894, puis le lancement d'un catalogue de vente par correspondance en 1897. Cet exemple donne une dimension économique à l'histoire du métier. L'implantation ferroviaire, les réseaux commerciaux et la diffusion des catalogues permettent à un atelier de dépasser le marché local sans perdre nécessairement son identité artisanale. Le bâtiment conservé est lui-même une source sur l'inscription de la production dans l'espace urbain. Il faut toutefois distinguer la date de construction de l'atelier actuel de la fondation de l'entreprise, ainsi que l'attribution des objets à la maison Garcia de la participation effective de chaque employé. Les catalogues commerciaux montrent ce qui était proposé à la vente, pas les quantités effectivement produites. Leur confrontation aux factures, aux registres d'emploi et aux commandes serait nécessaire pour reconstituer le fonctionnement complet de cette entreprise.",
-            "en": "The Cowboy Arts & Gear Museum in Elko, Nevada, occupies a former saddlery workshop built in 1907. It traces the arrival of G. S. Garcia and his wife Sauternina in Elko in 1894 and the introduction of a mail-order catalogue in 1897. The example gives economic depth to craft history. Railway infrastructure, trade networks and catalogue distribution let a workshop move beyond local markets without necessarily losing its artisanal identity. The surviving building documents production's place in urban space. Its construction date must be distinguished from the foundation of the firm, and a Garcia attribution from the actual participation of individual employees. Catalogues show what was offered, not quantities sold. Invoices, employment records and orders would be needed to reconstruct the firm's complete operation."
-          },
-          "refs": [
-            13
-          ]
-        },
-        {
-          "title": {
-            "fr": "IX. Selliers, bourreliers et carrossiers : les métiers de la voiture",
-            "en": "IX. Saddlers, harness makers and coachbuilders: carriage trades"
-          },
-          "body": {
-            "fr": "Dans L’Art du bourrelier et du sellier (1774), François-Alexandre de Garsault décrit un univers professionnel dont le ministère de la Culture rappelle la pluralité : quinze corps de métier interviennent dans la production des voitures. Le sellier-garnisseur travaille aux garnitures et aux équipements en cuir, tandis que le sellier-harnacheur et le bourrelier répondent à des marchés dont les usages diffèrent. Les carrosseries mobilisent également le bois, les textiles, le métal et les arts décoratifs. Cette organisation montre qu’une voiture de prestige est un produit collectif : le nom du carrossier ne résume pas le travail des autres ateliers. Au XIXe siècle, la spécialisation industrielle transforme la fourniture des pièces et les relations entre les professions. Il faut donc étudier les catégories professionnelles dans les documents de leur époque, plutôt que leur appliquer automatiquement les définitions contemporaines. La source ministérielle constitue un guide vers les métiers ; une analyse des tarifs, des contrats et des éditions de Garsault serait nécessaire pour reconstituer précisément la répartition des responsabilités.",
-            "en": "In L’Art du bourrelier et du sellier (1774), François-Alexandre de Garsault describes a professional world whose diversity is highlighted by France's Ministry of Culture: fifteen trades contributed to carriage production. Upholstery saddlers worked on furnishings and leather equipment, while harness specialists and bourreliers served markets with different uses. Coachbuilding also involved wood, textiles, metal and decorative arts. A prestigious carriage is therefore a collective product: the coachbuilder's name does not encompass the work of every workshop. Nineteenth-century industrial specialisation transformed component supply and relationships between trades. Occupational categories should be studied in contemporary records rather than assigned modern definitions automatically. The ministry's account guides readers towards these occupations; tariffs, contracts and editions of Garsault would be needed to reconstruct the precise allocation of responsibilities."
-          },
-          "refs": [
-            14
-          ]
-        },
-        {
-          "title": {
-            "fr": "X. Le Haras du Pin : architecture, institutions et transmission",
-            "en": "X. Haras du Pin: architecture, institutions and transmission"
-          },
-          "body": {
-            "fr": "Construit de 1715 à 1730 dans l’Orne d’après des plans associés à Robert de Cotte, le Haras du Pin montre comment une politique d’élevage s’inscrit dans un ensemble architectural durable. Le dossier du ministère de la Culture documente l’arrivée de chevaux en 1717, la continuité du site après la Révolution et son changement de statut en 1806. Au XIXe siècle, le développement des courses accompagne de nouvelles installations et l’organisation de la formation professionnelle. Les métiers de la sellerie et de la maréchalerie s’inscrivent ainsi dans une histoire institutionnelle, qui ne se confond pas avec celle des fabricants travaillant pour des particuliers. Le passage d’écuries de production et de service à des espaces de formation et d’interprétation du patrimoine modifie les modalités de transmission. Une comparaison avec les ateliers californiens documentés précédemment révèle deux modèles économiques distincts : d’un côté une institution publique durable, de l’autre une entreprise développant ses débouchés commerciaux. Ni l’un ni l’autre ne représente toute la profession.",
-            "en": "Built from 1715 to 1730 in the Orne according to plans associated with Robert de Cotte, Haras du Pin illustrates how breeding policy became embedded in durable architecture. France's Ministry of Culture documents the arrival of horses in 1717, the site's survival after the Revolution and its change of status in 1806. Nineteenth-century racing development accompanied new facilities and vocational education. Saddlery and farriery thus belong to an institutional history distinct from that of manufacturers serving private customers. Conversion from service stables towards training and heritage interpretation changed the means of transmission. Comparison with the Californian workshops discussed earlier reveals different economic models: a durable public institution and an enterprise expanding its commercial reach. Neither represents the profession as a whole."
-          },
-          "refs": [
-            15
-          ]
-        },
-        {
-          "title": {
-            "fr": "XI. Conserver une selle : un patrimoine composite",
-            "en": "XI. Conserving a saddle: composite heritage"
-          },
-          "body": {
-            "fr": "La sellerie réunit fréquemment des matières dont les réactions au vieillissement diffèrent : cuir, bois, textiles et métaux. Le guide de l’Institut canadien de conservation sur les peaux souligne que les procédés de préparation influencent la vulnérabilité des objets. Sur une selle ancienne, une dégradation visible peut provenir de la matière elle-même, de contraintes mécaniques passées ou d’interactions entre composants. L’histoire d’une pièce exige donc un constat d’état qui documente séparément les éléments, leurs remplacements et leurs réparations. Les interventions nécessaires à la conservation muséale ne répondent pas aux mêmes objectifs que l’entretien d’un équipement encore utilisé. Une pièce patrimoniale ne doit pas être considérée comme apte au service simplement parce que son apparence semble satisfaisante. Cette distinction permet d’articuler histoire du métier, bien-être animal et préservation de l’information matérielle.",
-            "en": "Saddlery often combines materials that age differently: leather, wood, textiles and metals. Canadian Conservation Institute guidance on skins notes that preparation methods influence vulnerability. On a historic saddle, visible deterioration may arise from the material itself, past mechanical stress or interactions among components. Its history requires condition records distinguishing parts, replacements and repairs. Museum conservation has different objectives from maintenance of equipment still in use. A heritage object should not be deemed serviceable merely because it looks satisfactory. The distinction connects craft history, animal welfare and preservation of material evidence."
-          },
-          "refs": [
-            16,
-            17
-          ]
-        }
-      ]
-    },
     "leatherwork": {
       "sources": [
         {
@@ -2795,6 +2570,70 @@
         {
           "title": "Institut canadien de conservation — Caring for leather, skin and fur",
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        },
+        {
+          "title": "Archaeological Research in Asia 35 (2023), 100451 — The earliest directly dated saddle for horse-riding",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352226723000235"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Saddle (gser sga), object 26656",
+          "url": "https://www.metmuseum.org/art/collection/search/26656"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Saddle commissioned by Yuthok Tashi Dundrup",
+          "url": "https://www.metmuseum.org/art/collection/search/35891"
+        },
+        {
+          "title": "Rijksmuseum — De Saalemaaker",
+          "url": "https://id.rijksmuseum.nl/200223646"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Ottoman saddle, catalogue 22398",
+          "url": "https://www.metmuseum.org/art/collection/search/22398"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Japanese saddle (kura), catalogue 35730",
+          "url": "https://www.metmuseum.org/art/collection/search/35730"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Central Asian saddle, catalogue 24289",
+          "url": "https://www.metmuseum.org/art/collection/search/24289"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Saddle (Kura) with Stylized Flowers",
+          "url": "https://www.metmuseum.org/art/collection/search/40468"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Art of the Samurai, exhibition gallery (2009)",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2009/art-of-the-samurai/photo-gallery"
+        },
+        {
+          "title": "Autry Museum — California saddle, 99.6.1",
+          "url": "https://collections.theautry.org/mwebcgi/mweb.exe?request=record%3Bid%3DM567247%3Btype%3D101"
+        },
+        {
+          "title": "Autry Museum — Main and Winchester saddle, 87.152.1",
+          "url": "https://collections.theautry.org/mwebcgi/mweb.exe?request=record%3Bid%3DM512856%3Btype%3D101"
+        },
+        {
+          "title": "Santa Ynez Valley Historical Museum — Evolution of the California Stock Saddle",
+          "url": "https://santaynezmuseum.org/art-of-the-western-saddle-2/"
+        },
+        {
+          "title": "Cowboy Arts & Gear Museum — History of G. S. Garcia and the saddle shop",
+          "url": "https://cowboyartsandgearmuseum.org/about/"
+        },
+        {
+          "title": "Ministère de la Culture — Le cheval et ses patrimoines : Les métiers de la voiture",
+          "url": "https://cheval-patrimoine.culture.gouv.fr/fr/les-metiers-de-la-voiture"
+        },
+        {
+          "title": "Ministère de la Culture — Le Haras national du Pin",
+          "url": "https://cheval-patrimoine.culture.gouv.fr/fr/le-haras-national-du-pin"
+        },
+        {
+          "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
         }
       ],
       "sections": [
@@ -2932,6 +2771,157 @@
           },
           "refs": [
             16
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Un métier qui relie l'animal et l'humain",
+            "en": "XI. A craft connecting animal and human"
+          },
+          "body": {
+            "fr": "La sellerie équestre recouvre la production et l'entretien d'équipements liés au cheval. Elle associe savoirs sur les matières, géométrie des formes et observation de l'animal. Le sellier ne doit pas être confondu avec le seul maroquinier : les contraintes de l'équipement équestre diffèrent de celles d'un sac. La distinction professionnelle varie toutefois selon les périodes et les économies locales.",
+            "en": "Equestrian saddlery encompasses manufacture and maintenance of horse equipment. It links material knowledge, shape and observation of the animal. A saddler is not simply a leather-goods maker: equestrian equipment has different requirements from a bag, although occupational boundaries vary historically and locally."
+          },
+          "refs": [
+            17,
+            20
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. Archéologie des origines",
+            "en": "XII. Archaeology of origins"
+          },
+          "body": {
+            "fr": "Une étude publiée en 2023 décrit une selle ancienne issue d'une tombe féminine de Yanghai, dans le bassin de Turfan au nord-ouest de la Chine. Datée approximativement de 700 à 400 avant notre ère, elle élargit la connaissance des équipements équestres anciens. Le contexte funéraire est particulièrement important : il invite à ne pas réduire l'histoire du cheval monté aux seuls guerriers masculins. Une première attestation archéologique n'est jamais la preuve de la date d'invention ; les matières périssables rendent le corpus nécessairement lacunaire.",
+            "en": "A 2023 study describes an early saddle from a woman's grave at Yanghai in northwestern China's Turfan Basin. Dated approximately 700–400 BCE, it expands knowledge of ancient equestrian equipment. Its burial context challenges narratives limited to male warriors. An earliest archaeological attestation is not an invention date: perishable materials make the record incomplete."
+          },
+          "refs": [
+            17
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. Circulation des formes en Eurasie",
+            "en": "XIII. Circulation of forms across Eurasia"
+          },
+          "body": {
+            "fr": "Le matériel équestre circule entre régions avec les personnes, les échanges et les objets de prestige. Une selle conservée au Metropolitan Museum illustre des influences chinoises dans un contexte tibétain. Un autre ensemble, commandé au XXe siècle par Yuthok Tashi Dundrup, permet d'associer une pièce à un commanditaire nommé et à un milieu régional de production. Ces objets montrent pourquoi une typologie ne doit pas être automatiquement assimilée à une identité ethnique fixe.",
+            "en": "Equestrian objects circulate alongside people, trade and prestige goods. A saddle in the Metropolitan Museum illustrates Chinese influences in a Tibetan context. A twentieth-century commission for Yuthok Tashi Dundrup links another ensemble to an identified patron and regional production setting. Such objects demonstrate why a formal type should not automatically be equated with a fixed ethnic identity."
+          },
+          "refs": [
+            18,
+            19
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. De l'atelier urbain à la spécialisation contemporaine",
+            "en": "XIV. From urban workshop to contemporary specialisation"
+          },
+          "body": {
+            "fr": "La gravure néerlandaise du sellier datée de 1694 témoigne de la visibilité de ce métier dans la représentation des professions européennes. Les transports hippomobiles, les pratiques équestres et les marchés urbains ont longtemps soutenu les ateliers. La motorisation a transformé cette demande sans supprimer les pratiques sportives, patrimoniales et de loisir. Aujourd'hui, l'ajustement à l'animal, l'entretien et la traçabilité du travail constituent des axes particulièrement importants pour présenter le métier sans le réduire au luxe.",
+            "en": "A Dutch print of a saddler dated 1694 documents the occupation's visibility in European representations of trades. Horse transport, riding and urban markets sustained workshops for centuries. Motorisation transformed demand without eliminating sport, heritage and recreational riding. Fit, maintenance and traceable workmanship are central to explaining the modern trade beyond luxury branding."
+          },
+          "refs": [
+            20
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Comparer les traditions équestres sans effacer leurs différences",
+            "en": "XV. Comparing equestrian traditions without erasing differences"
+          },
+          "body": {
+            "fr": "Le corpus du Metropolitan Museum comporte des selles classées comme ottomanes, japonaises et centrasiatiques. La comparaison de ces notices invite à distinguer l'origine culturelle, la datation et la destination attribuée à chaque objet. Le catalogue emploie parfois une attribution régionale large ou alternative : ce choix signale une limite de connaissance plutôt qu'une insuffisance à masquer. L'objet ottoman 22398, décrit par le musée comme un exemplaire rare de son type, ne saurait représenter à lui seul la sellerie de tout un empire. Les collections de kura japonais permettent quant à elles d'interroger les différences entre équipement équestre, parure et statut social. Le dossier doit donc s'organiser par corpus plutôt que par une prétendue évolution universelle de la selle. Il reste à documenter les ateliers, la circulation des pièces et les documents contemporains de leur usage.",
+            "en": "The Metropolitan Museum catalogues Ottoman, Japanese and Central Asian saddles. Comparing these records requires distinguishing cultural attribution, date and attributed purpose. Broad or alternative geographic attributions signal limits of knowledge rather than deficiencies to conceal. Ottoman object 22398, described as an unusually rare example of its type, cannot alone represent saddlery across an empire. Japanese kura collections likewise invite investigation of the relationship between equestrian equipment, adornment and status. A dossier should therefore be organised around documented corpora rather than a supposed universal evolution of the saddle. Workshops, circulation and contemporary records of use require further investigation."
+          },
+          "refs": [
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Le kura japonais : un objet composite et plusieurs ateliers",
+            "en": "XVI. The Japanese kura: a composite object and several trades"
+          },
+          "body": {
+            "fr": "Une selle japonaise à décor floral conservée au Met, notice 40468, est attribuée à une période couvrant la fin du Japon médiéval et l'époque d'Edo. Le catalogue distingue le bois et plusieurs formes de décoration à la laque et à la poudre métallique. L'objet permet de comprendre pourquoi la sellerie ne doit pas être réduite à la seule transformation du cuir. La fabrication d'un équipement équestre de prestige mobilise potentiellement des métiers du bois, du métal, de la laque et du textile. Une attribution chronologique large rappelle cependant que les différents éléments d'un ensemble ne sont pas nécessairement contemporains. Le décor floral n'établit pas à lui seul l'appartenance de son propriétaire à un clan nommé. L'étude comparative des kura doit donc s'appuyer sur les inscriptions, les marques, les archives familiales et les historiques de collection, lorsqu'ils existent. Le catalogue de l'exposition Art of the Samurai de 2009 fournit des exemples supplémentaires de cette diversité matérielle. L'enjeu est ici l'histoire des collaborations artisanales et des codes de représentation, non l'assimilation de tous les équipements japonais à un modèle unique.",
+            "en": "A Japanese saddle with stylised flowers at the Met, catalogue 40468, is attributed to a period spanning late medieval Japan and the Edo era. The record distinguishes wood and several forms of lacquer and metallic decoration. The object shows why saddlery cannot be reduced to leatherworking alone. Prestigious equestrian equipment may involve woodworkers, metalworkers, lacquer artists and textile specialists. A broad date range nevertheless reminds us that components of an ensemble are not necessarily contemporary. Floral imagery does not independently establish a named clan ownership. Comparative kura research should draw on inscriptions, marks, family records and collection histories when available. The 2009 Art of the Samurai exhibition provides further examples of material diversity. The issue is collaborative craft and representation, not treating all Japanese equestrian equipment as a single model."
+          },
+          "refs": [
+            24,
+            25
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Californie, vers 1855 : deux selles et deux biographies",
+            "en": "XVII. California, circa 1855: two saddles and two biographies"
+          },
+          "body": {
+            "fr": "Les selles conservées par l'Autry Museum of the American West sous les numéros 99.6.1 et 87.152.1 documentent une culture équestre issue des traditions hispano-mexicaines. La première porte un décor figuratif associé à Charles Christian Nahl ; la seconde est attribuée à Main and Winchester, une entreprise de San Francisco, et le musée la rattache à la famille Moraga. Les deux notices permettent de distinguer la biographie commerciale d'un objet, sa provenance familiale et l'attribution de son décor. Elles éclairent également le prestige social d'une selle dans l'économie californienne du XIXe siècle, où le vaquero constitue un acteur du travail pastoral et non seulement un personnage du folklore. La catégorie western, devenue familière au public contemporain, masque la diversité des traditions régionales et l'histoire coloniale de leur formation. L'exposition organisée en 2023 au Santa Ynez Valley Historical Museum replace ces objets dans la transformation du ranch et de la culture équestre locale. Il serait néanmoins incorrect de déduire une origine identique pour toutes les selles américaines à partir de deux pièces de collection.",
+            "en": "Autry Museum of the American West saddles 99.6.1 and 87.152.1 document equestrian culture shaped by Hispanic-Mexican traditions. The first bears figurative decoration associated with Charles Christian Nahl; the second is attributed to San Francisco firm Main and Winchester and linked by the museum to the Moraga family. The records distinguish an object's commercial biography, family provenance and decorative attribution. They also illuminate the social prestige of saddles in nineteenth-century California, where the vaquero was a pastoral worker rather than merely a folkloric character. The familiar modern category Western obscures regional diversity and colonial history. A 2023 exhibition at Santa Ynez Valley Historical Museum situates these objects in changing ranch life and equestrian culture. Two collection objects cannot, however, establish a single origin for every American saddle."
+          },
+          "refs": [
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. G. S. Garcia : atelier, catalogue et marché national",
+            "en": "XVIII. G. S. Garcia: workshop, catalogue and national market"
+          },
+          "body": {
+            "fr": "Le Cowboy Arts & Gear Museum d'Elko, Nevada, occupe un ancien atelier de sellerie construit en 1907. L'institution retrace l'arrivée de G. S. Garcia et de son épouse Sauternina à Elko en 1894, puis le lancement d'un catalogue de vente par correspondance en 1897. Cet exemple donne une dimension économique à l'histoire du métier. L'implantation ferroviaire, les réseaux commerciaux et la diffusion des catalogues permettent à un atelier de dépasser le marché local sans perdre nécessairement son identité artisanale. Le bâtiment conservé est lui-même une source sur l'inscription de la production dans l'espace urbain. Il faut toutefois distinguer la date de construction de l'atelier actuel de la fondation de l'entreprise, ainsi que l'attribution des objets à la maison Garcia de la participation effective de chaque employé. Les catalogues commerciaux montrent ce qui était proposé à la vente, pas les quantités effectivement produites. Leur confrontation aux factures, aux registres d'emploi et aux commandes serait nécessaire pour reconstituer le fonctionnement complet de cette entreprise.",
+            "en": "The Cowboy Arts & Gear Museum in Elko, Nevada, occupies a former saddlery workshop built in 1907. It traces the arrival of G. S. Garcia and his wife Sauternina in Elko in 1894 and the introduction of a mail-order catalogue in 1897. The example gives economic depth to craft history. Railway infrastructure, trade networks and catalogue distribution let a workshop move beyond local markets without necessarily losing its artisanal identity. The surviving building documents production's place in urban space. Its construction date must be distinguished from the foundation of the firm, and a Garcia attribution from the actual participation of individual employees. Catalogues show what was offered, not quantities sold. Invoices, employment records and orders would be needed to reconstruct the firm's complete operation."
+          },
+          "refs": [
+            29
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Selliers, bourreliers et carrossiers : les métiers de la voiture",
+            "en": "XIX. Saddlers, harness makers and coachbuilders: carriage trades"
+          },
+          "body": {
+            "fr": "Dans L’Art du bourrelier et du sellier (1774), François-Alexandre de Garsault décrit un univers professionnel dont le ministère de la Culture rappelle la pluralité : quinze corps de métier interviennent dans la production des voitures. Le sellier-garnisseur travaille aux garnitures et aux équipements en cuir, tandis que le sellier-harnacheur et le bourrelier répondent à des marchés dont les usages diffèrent. Les carrosseries mobilisent également le bois, les textiles, le métal et les arts décoratifs. Cette organisation montre qu’une voiture de prestige est un produit collectif : le nom du carrossier ne résume pas le travail des autres ateliers. Au XIXe siècle, la spécialisation industrielle transforme la fourniture des pièces et les relations entre les professions. Il faut donc étudier les catégories professionnelles dans les documents de leur époque, plutôt que leur appliquer automatiquement les définitions contemporaines. La source ministérielle constitue un guide vers les métiers ; une analyse des tarifs, des contrats et des éditions de Garsault serait nécessaire pour reconstituer précisément la répartition des responsabilités.",
+            "en": "In L’Art du bourrelier et du sellier (1774), François-Alexandre de Garsault describes a professional world whose diversity is highlighted by France's Ministry of Culture: fifteen trades contributed to carriage production. Upholstery saddlers worked on furnishings and leather equipment, while harness specialists and bourreliers served markets with different uses. Coachbuilding also involved wood, textiles, metal and decorative arts. A prestigious carriage is therefore a collective product: the coachbuilder's name does not encompass the work of every workshop. Nineteenth-century industrial specialisation transformed component supply and relationships between trades. Occupational categories should be studied in contemporary records rather than assigned modern definitions automatically. The ministry's account guides readers towards these occupations; tariffs, contracts and editions of Garsault would be needed to reconstruct the precise allocation of responsibilities."
+          },
+          "refs": [
+            30
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Le Haras du Pin : architecture, institutions et transmission",
+            "en": "XX. Haras du Pin: architecture, institutions and transmission"
+          },
+          "body": {
+            "fr": "Construit de 1715 à 1730 dans l’Orne d’après des plans associés à Robert de Cotte, le Haras du Pin montre comment une politique d’élevage s’inscrit dans un ensemble architectural durable. Le dossier du ministère de la Culture documente l’arrivée de chevaux en 1717, la continuité du site après la Révolution et son changement de statut en 1806. Au XIXe siècle, le développement des courses accompagne de nouvelles installations et l’organisation de la formation professionnelle. Les métiers de la sellerie et de la maréchalerie s’inscrivent ainsi dans une histoire institutionnelle, qui ne se confond pas avec celle des fabricants travaillant pour des particuliers. Le passage d’écuries de production et de service à des espaces de formation et d’interprétation du patrimoine modifie les modalités de transmission. Une comparaison avec les ateliers californiens documentés précédemment révèle deux modèles économiques distincts : d’un côté une institution publique durable, de l’autre une entreprise développant ses débouchés commerciaux. Ni l’un ni l’autre ne représente toute la profession.",
+            "en": "Built from 1715 to 1730 in the Orne according to plans associated with Robert de Cotte, Haras du Pin illustrates how breeding policy became embedded in durable architecture. France's Ministry of Culture documents the arrival of horses in 1717, the site's survival after the Revolution and its change of status in 1806. Nineteenth-century racing development accompanied new facilities and vocational education. Saddlery and farriery thus belong to an institutional history distinct from that of manufacturers serving private customers. Conversion from service stables towards training and heritage interpretation changed the means of transmission. Comparison with the Californian workshops discussed earlier reveals different economic models: a durable public institution and an enterprise expanding its commercial reach. Neither represents the profession as a whole."
+          },
+          "refs": [
+            31
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. Conserver une selle : un patrimoine composite",
+            "en": "XXI. Conserving a saddle: composite heritage"
+          },
+          "body": {
+            "fr": "La sellerie réunit fréquemment des matières dont les réactions au vieillissement diffèrent : cuir, bois, textiles et métaux. Le guide de l’Institut canadien de conservation sur les peaux souligne que les procédés de préparation influencent la vulnérabilité des objets. Sur une selle ancienne, une dégradation visible peut provenir de la matière elle-même, de contraintes mécaniques passées ou d’interactions entre composants. L’histoire d’une pièce exige donc un constat d’état qui documente séparément les éléments, leurs remplacements et leurs réparations. Les interventions nécessaires à la conservation muséale ne répondent pas aux mêmes objectifs que l’entretien d’un équipement encore utilisé. Une pièce patrimoniale ne doit pas être considérée comme apte au service simplement parce que son apparence semble satisfaisante. Cette distinction permet d’articuler histoire du métier, bien-être animal et préservation de l’information matérielle.",
+            "en": "Saddlery often combines materials that age differently: leather, wood, textiles and metals. Canadian Conservation Institute guidance on skins notes that preparation methods influence vulnerability. On a historic saddle, visible deterioration may arise from the material itself, past mechanical stress or interactions among components. Its history requires condition records distinguishing parts, replacements and repairs. Museum conservation has different objectives from maintenance of equipment still in use. A heritage object should not be deemed serviceable merely because it looks satisfactory. The distinction connects craft history, animal welfare and preservation of material evidence."
+          },
+          "refs": [
+            16,
+            32
           ]
         }
       ]

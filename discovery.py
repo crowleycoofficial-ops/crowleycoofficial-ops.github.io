@@ -22,9 +22,9 @@ LANDMARKS=[
  ('jewellery','Étrurie',-350,'IVe siècle av. n.è.','4th c. BCE','Étrurie / Etruria','Italie / Italy','Europe',42.8,11.3),
  ('jewellery','Inde moghole',1590,'Fin du XVIe siècle','Late 16th century','Jaipur / Mumbai','Inde / India','Asia',26.92,75.79),
  ('jewellery','Paris au XVIIIe',1733,'1733','1733','Paris','France','Europe',48.86,2.35),
- ('saddlery','Archéologie des origines',-550,'700–400 av. n.è.','700–400 BCE','Yanghai / Turfan','Chine / China','Asia',42.9,89.2),
- ('saddlery','Californie, vers',1855,'Vers 1855','Circa 1855','California','États-Unis / United States','Americas',37,-120),
- ('saddlery','Le Haras du Pin',1715,'1715–1730','1715–1730','Le Pin-au-Haras','France','Europe',48.74,0.15),
+ ('leatherwork','Archéologie des origines',-550,'700–400 av. n.è.','700–400 BCE','Yanghai / Turfan','Chine / China','Asia',42.9,89.2),
+ ('leatherwork','Californie, vers',1855,'Vers 1855','Circa 1855','California','États-Unis / United States','Americas',37,-120),
+ ('leatherwork','Le Haras du Pin',1715,'1715–1730','1715–1730','Le Pin-au-Haras','France','Europe',48.74,0.15),
  ('leatherwork','Peaux, cuir et archéologie',-3640,'3653–3627 av. n.è.','3653–3627 BCE','Areni','Arménie / Armenia','Asia',39.72,45.18),
  ('leatherwork','Londres médiéval',1280,'Fin du XIIIe siècle','Late 13th century','London','Royaume-Uni / United Kingdom','Europe',51.51,-0.13),
  ('leatherwork','Graulhet et Mazamet',None,'','', 'Graulhet / Mazamet','France','Europe',43.76,1.99),
@@ -38,12 +38,11 @@ LANDMARKS=[
 ]
 RELATIONS=[
  ('metalwork','jewellery','Métaux et histoire des ateliers','Metals and workshop history'),
- ('saddlery','leatherwork','Culture matérielle du cuir','Leather material culture'),
  ('leatherwork','whipmaking','Patrimoine des métiers du cuir','Leatherworking heritage'),
  ('jewellery','engraving','Décor et attribution','Decoration and attribution'),
  ('engraving','sculpture','Représentation et auteur','Representation and authorship'),
  ('sculpture','metalwork','Patrimoine des métiers du métal','Metalworking heritage'),
- ('saddlery','metalwork','Métiers associés à la culture équestre','Trades linked to equestrian culture')
+ ('leatherwork','metalwork','Métiers associés à la culture équestre','Trades linked to equestrian culture')
 ]
 def records(craft,history):
     result=[]
@@ -84,7 +83,7 @@ def graph(l,names,link,relations):
     for a,b,f,e in relations:
         x,y=pos[a]; xx,yy=pos[b]
         lines.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{xx:.1f}" y2="{yy:.1f}"><title>{h(f if fr else e)}</title></line>')
-    short={'metalwork':('Forge','Metalwork'),'whipmaking':('Whipmaking','Whipmaking'),'jewellery':('Joaillerie','Jewellery'),'saddlery':('Sellerie','Saddlery'),'leatherwork':('Maroquinerie','Leather goods'),'engraving':('Gravure','Engraving'),'sculpture':('Sculpture','Sculpture')}
+    short={'metalwork':('Forge','Metalwork'),'whipmaking':('Whipmaking','Whipmaking'),'jewellery':('Joaillerie','Jewellery'),'leatherwork':('Métiers du cuir','Leather crafts'),'engraving':('Gravure','Engraving'),'sculpture':('Sculpture','Sculpture')}
     nodes=[]
     for k,(x,y) in pos.items():
         nodes.append(f'<a href="{link(k)}" aria-label="{h(names[k])}"><title>{h(names[k])}</title><rect x="{x-82:.1f}" y="{y-22:.1f}" width="164" height="44" rx="3"/><text x="{x:.1f}" y="{y+5:.1f}">{h(short[k][0 if fr else 1])}</text></a>')
