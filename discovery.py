@@ -16,7 +16,7 @@ LANDMARKS=[
  ('metalwork','Sheffield',1870,'1870','1870','Sheffield','Royaume-Uni / United Kingdom','Europe',53.38,-1.47),
  ('metalwork','Franche-Comté',1828,'1828','1828','Nans-sous-Sainte-Anne','France','Europe',46.97,6),
  ('whipmaking','Metylovice',2010,'2010','2010','Metylovice','Tchéquie / Czechia','Europe',49.61,18.34),
- ('whipmaking','Westfield',1850,'XIXe siècle','19th century','Westfield','États-Unis / United States','Americas',42.12,-72.75),
+ ('whipmaking','XVI. Westfield :',1850,'XIXe siècle','19th century','Westfield','États-Unis / United States','Americas',42.12,-72.75),
  ('whipmaking','Sydney 2000',2000,'2000','2000','Sydney','Australie / Australia','Oceania',-33.87,151.21),
  ('whipmaking','Pérouse',1260,'1260','1260','Perugia','Italie / Italy','Europe',43.11,12.39),
  ('jewellery','Étrurie',-350,'IVe siècle av. n.è.','4th c. BCE','Étrurie / Etruria','Italie / Italy','Europe',42.8,11.3),
