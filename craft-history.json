@@ -1,5 +1,5 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.3",
   "updated": "2026-12-03",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -27,13 +27,45 @@
         {
           "title": "Metropolitan Museum of Art — Figure: Bellows with Face, 1981.483",
           "url": "https://www.metmuseum.org/art/collection/search/314498"
+        },
+        {
+          "title": "UNESCO — Sites de métallurgie ancienne du fer du Burkina Faso (2019)",
+          "url": "https://whc.unesco.org/fr/list/1602/"
+        },
+        {
+          "title": "UNESCO — Decision 43 COM 8B, inscription criteria",
+          "url": "https://whc.unesco.org/en/decisions/7368/"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Ōnishi Gorōzaemon, Kettle with Willow and Cherry",
+          "url": "https://www.metmuseum.org/art/collection/search/913853"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Hata Shunsai III, Kettle with Stripes and Rhomboid Pattern",
+          "url": "https://www.metmuseum.org/art/collection/search/839559"
+        },
+        {
+          "title": "Ken Hawley Collection Trust — The collection",
+          "url": "https://hawleytoolcollection.com/"
+        },
+        {
+          "title": "Ken Hawley Collection Trust — Edge tools",
+          "url": "https://www.hawleytoolcollection.com/index.php?sheffield-tool=edge-tools"
+        },
+        {
+          "title": "Ken Hawley Collection Trust — Under the Spotlight archive",
+          "url": "https://www.hawleytoolcollection.com/index.php?sheffield-tool=under-the-spotlight-archive"
+        },
+        {
+          "title": "Ken Hawley Collection Trust — Individual objects",
+          "url": "https://www.hawleytoolcollection.com/index.php?sheffield-tool=individual-objects"
         }
       ],
       "sections": [
         {
           "title": {
-            "fr": "Distinguer les métiers du fer",
-            "en": "Distinguishing iron trades"
+            "fr": "I. Distinguer les métiers du fer",
+            "en": "I. Distinguishing iron trades"
           },
           "body": {
             "fr": "Le forgeron transforme le métal ; le taillandier est historiquement spécialisé dans les outils tranchants. Le ferronnier travaille notamment les ouvrages architecturaux, tandis que le maréchal-ferrant intervient dans le soin et l'équipement du pied des équidés. Ces appellations se recouvrent selon les lieux et les époques. Il faut également distinguer la production du fer à partir du minerai, le travail de mise en forme et la fonderie : une même société peut répartir ces activités entre des ateliers différents.",
@@ -45,8 +77,8 @@
         },
         {
           "title": {
-            "fr": "Antiquité : des chronologies multiples",
-            "en": "Antiquity: multiple chronologies"
+            "fr": "II. Antiquité : des chronologies multiples",
+            "en": "II. Antiquity: multiple chronologies"
           },
           "body": {
             "fr": "L'âge du fer ne commence pas partout à la même date. Les objets retrouvés, les scories et les vestiges d'ateliers renseignent des phénomènes différents : circulation d'un matériau, production locale et organisation du travail. En Afrique occidentale, le Metropolitan Museum situe de possibles activités sidérurgiques chez les populations de la culture Nok dès le VIe siècle avant notre ère. Cette datation n'autorise ni à imposer une origine unique à la métallurgie africaine ni à projeter la chronologie européenne sur le continent. La forge est aussi un lieu de statut social et de symbolisme, non un simple poste de production.",
@@ -58,8 +90,8 @@
         },
         {
           "title": {
-            "fr": "L'atelier préindustriel et ses réseaux",
-            "en": "The preindustrial workshop and its networks"
+            "fr": "III. L'atelier préindustriel et ses réseaux",
+            "en": "III. The preindustrial workshop and its networks"
           },
           "body": {
             "fr": "L'atelier de forge dépend de métiers rarement visibles dans l'objet achevé : extraction, charbonnage, transport, commerce et entretien des équipements. Dans les campagnes européennes, les commandes agricoles et la réparation soutiennent l'activité ; dans les villes, la spécialisation et les marchés favorisent des ateliers distincts. L'estampe de Richard Earlom d'après Joseph Wright of Derby (1771) documente la représentation du travail à la veille des grandes mutations industrielles. Ce n'est pas un relevé photographique : l'artiste organise la lumière et les personnages pour produire une scène signifiante.",
@@ -72,8 +104,8 @@
         },
         {
           "title": {
-            "fr": "Industrialisation et survivance des ateliers",
-            "en": "Industrialisation and workshop survival"
+            "fr": "IV. Industrialisation et survivance des ateliers",
+            "en": "IV. Industrialisation and workshop survival"
           },
           "body": {
             "fr": "En 1709, Abraham Darby emploie le coke pour la fonte à Coalbrookdale, jalon majeur de la transformation sidérurgique britannique. Le changement d'échelle redistribue les tâches entre producteurs de matière, usines d'outillage et artisans. Il ne fait pas disparaître le travail manuel : réparation, restauration, petites séries et commandes architecturales restent des domaines où la connaissance de l'objet et l'adaptation au contexte comptent. La taillanderie contemporaine appartient à cette histoire de coexistence plutôt qu'à un passé figé.",
@@ -86,8 +118,8 @@
         },
         {
           "title": {
-            "fr": "Mali : le forgeron bamana et l'objet d'atelier",
-            "en": "Mali: the Bamana smith and the workshop object"
+            "fr": "V. Mali : le forgeron bamana et l'objet d'atelier",
+            "en": "V. Mali: the Bamana smith and the workshop object"
           },
           "body": {
             "fr": "Le soufflet anthropomorphe conservé au Metropolitan Museum sous le numéro 1981.483, attribué à un numu bamana et daté des XIXe–XXe siècles, permet d'étudier un objet d'atelier sous un angle différent de celui des produits finis. Le bois et le fer s'y rencontrent, et la représentation d'un visage invite à ne pas séparer automatiquement équipement professionnel et expression plastique. L'attribution désigne une catégorie culturelle et professionnelle, non un auteur identifié par son nom. Cette distinction est essentielle : le catalogue reconnaît l'existence du fabricant tout en laissant ouverte sa biographie. Comparé à l'estampe européenne de Richard Earlom, l'objet rappelle que les sources sur le travail du métal ne sont pas équivalentes. Une image d'atelier relève de la représentation ; un outil conservé relève de la culture matérielle ; aucun des deux ne permet à lui seul de reconstruire la totalité de l'organisation professionnelle.",
@@ -95,6 +127,50 @@
           },
           "refs": [
             5
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Douroula : chronologie de la sidérurgie au Sahel",
+            "en": "VI. Douroula: chronology of Sahelian iron production"
+          },
+          "body": {
+            "fr": "En 2019, cinq sites de métallurgie ancienne du Burkina Faso ont été inscrits au patrimoine mondial. Celui de Douroula, dont les vestiges remontent au VIIIe siècle avant notre ère, fournit un repère chronologique régional. Les quatre autres sites, Tiwêga, Yamané, Kindibo et Békuy, documentent une diversité d'installations et la longue durée de la production. Il faut distinguer le minerai, les structures de réduction, les déchets métallurgiques et les objets finis : ces témoins n'appartiennent pas nécessairement au même moment de la chaîne économique. La datation de Douroula ne constitue ni une date d'invention universelle du fer ni une preuve de l'origine de toutes les traditions sahéliennes. La documentation de l'UNESCO souligne également le rôle actuel des forgerons dans les communautés locales, alors même que la réduction traditionnelle a largement cessé. Cette dissociation entre production de matière et travail artisanal montre que les transformations de l'approvisionnement n'entraînent pas automatiquement la disparition d'un métier. Il convient toutefois de ne pas confondre reconnaissance patrimoniale et démonstration d'une continuité technique ininterrompue sur vingt-huit siècles.",
+            "en": "In 2019 five ancient ferrous metallurgy sites in Burkina Faso entered the World Heritage List. Douroula, with remains dating to the eighth century BCE, supplies a regional chronological marker. Tiwêga, Yamané, Kindibo and Békuy document diverse installations and the long history of production. Ore, reduction structures, metallurgical waste and finished objects must be distinguished: they need not represent the same stage of the economy. Douroula's date establishes neither a universal invention date for iron nor the origin of all Sahelian traditions. UNESCO documentation also highlights the continuing community role of blacksmiths despite the widespread cessation of traditional smelting. Changes in material supply do not automatically eliminate the artisan's occupation. Heritage recognition, however, must not be mistaken for proof of uninterrupted technical continuity across twenty-eight centuries."
+          },
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Japon : les ateliers de la cérémonie du thé",
+            "en": "VII. Japan: workshops serving the tea ceremony"
+          },
+          "body": {
+            "fr": "Le travail du fer japonais ne se réduit pas aux lames. La bouilloire à motifs de saule et de cerisier d'Ōnishi Gorōzaemon (1594–1692), conservée au Metropolitan Museum sous le numéro 2024.553.6a, b, relève de la fonte et non de la forge au sens strict. Cette distinction permet d'expliquer la coexistence de métiers métallurgiques différents au sein d'une même culture. La famille Ōnishi, établie à Kyoto, appartient aux lignées d'artisans liées aux écoles de thé issues de Sen no Rikyū. Le catalogue cite les relations du fabricant avec Furuta Oribe et Kobori Enshū : la réputation d'un atelier dépend donc aussi des réseaux de commanditaires et de la reconnaissance des objets dans une pratique sociale codifiée. À Takaoka, Hata Shunsai III, né en 1976, a poursuivi une tradition familiale de bouilloires en fer ; le Met conserve une œuvre de 2020, inventaire 2020.76.8a–d. Sa notice rappelle une distinction obtenue lors de l'exposition nationale des arts traditionnels en 2013. Ces deux cas, séparés de plusieurs siècles, illustrent des institutions de transmission différentes. Ils ne démontrent pas une technique demeurée immuable : le patrimoine peut intégrer des formes contemporaines.",
+            "en": "Japanese ironworking extends far beyond blades. The willow-and-cherry kettle by Ōnishi Gorōzaemon (1594–1692), Met accession 2024.553.6a, b, belongs to casting rather than forging in the strict sense. This distinction reveals the coexistence of different metal trades within one culture. The Kyoto-based Ōnishi family belongs to artisan lineages associated with tea schools descended from Sen no Rikyū. The catalogue identifies connections with Furuta Oribe and Kobori Enshū, illustrating how workshop reputation also depends on patronage and recognition within a codified social practice. In Takaoka, Hata Shunsai III, born in 1976, continued a family tradition of iron kettles; the Met holds a 2020 work, accession 2020.76.8a–d. Its record notes an award at Japan's traditional crafts exhibition in 2013. Separated by centuries, these cases illustrate distinct institutions of transmission. They do not prove an immutable technique: heritage can incorporate contemporary forms."
+          },
+          "refs": [
+            8,
+            9
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Sheffield : la taillanderie comme système industriel",
+            "en": "VIII. Sheffield: edge-tool making as an industrial system"
+          },
+          "body": {
+            "fr": "La collection Ken Hawley, installée au Kelham Island Museum, réunit plus de cent mille objets relatifs aux industries spécialisées de Sheffield. Son intérêt pour la taillanderie est de conserver non seulement les produits vendus mais également des équipements d'atelier, des catalogues et des archives d'entreprises. Le Sheffield Illustrated List de 1870, référence PR.ILL.05, permet par exemple de confronter la classification commerciale du XIXe siècle aux catégories professionnelles actuelles. La spécialisation d'une ville ne signifie pas que chaque ouvrier maîtrisait tous les métiers : la division du travail, les fournisseurs, les sous-traitants et la distribution faisaient partie du système productif. Les objets syndicaux conservés par le Hawley Trust documentent en outre les conflits autour des conditions de travail. Cette dimension est souvent absente des histoires exclusivement consacrées aux innovations techniques. Les trajectoires individuelles complètent ces archives : le travail de Tanya Schmoller sur Joseph Smith, graveur et fabricant d'outils, montre que les frontières entre orfèvrerie, gravure et taillanderie pouvaient être traversées au cours d'une même carrière. Les annuaires commerciaux éclairent les entreprises déclarées, mais non tous les travailleurs anonymes ; l'histoire orale et les fonds photographiques sont nécessaires pour les retrouver.",
+            "en": "The Ken Hawley Collection at Kelham Island Museum holds more than one hundred thousand objects relating to Sheffield's specialist industries. It preserves workshop equipment, catalogues and company records as well as products offered for sale. The 1870 Sheffield Illustrated List, reference PR.ILL.05, allows comparison between nineteenth-century commercial classifications and modern occupational categories. A city's specialisation does not mean each worker mastered every trade: divided labour, suppliers, subcontractors and distribution belonged to the productive system. Trade-union objects preserved by the Hawley Trust also document conflicts over working conditions, an aspect often absent from accounts centred exclusively on innovation. Individual careers complement these archives: Tanya Schmoller's research on engraver and edge-tool maker Joseph Smith shows that boundaries between silversmithing, engraving and toolmaking could be crossed in a single working life. Commercial directories illuminate registered firms rather than every anonymous worker; oral history and photographic archives are needed to recover those lives."
+          },
+          "refs": [
+            10,
+            11,
+            12,
+            13
           ]
         }
       ]
@@ -484,13 +560,37 @@
         {
           "title": "Metropolitan Museum of Art — Gold earrings, 95.15.152–153",
           "url": "https://www.metmuseum.org/art/collection/search/245881"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Dress ornament, Scythian",
+          "url": "https://www.metmuseum.org/art/collection/search/328962"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Gold, Griffins, and Greeks: Scythian Art and Cultural Interactions",
+          "url": "https://www.metmuseum.org/fr/essays/scythian-art"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Gold Necklace with Pendants, 17.190.1656",
+          "url": "https://www.metmuseum.org/art/collection/search/464061"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Gold Necklace with Pendant Cross, 17.190.1659",
+          "url": "https://www.metmuseum.org/art/collection/search/464064"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Gold Necklace with Ornaments, 17.190.151",
+          "url": "https://www.metmuseum.org/art/collection/search/464034"
+        },
+        {
+          "title": "Victoria and Albert Museum — Traditional Indian jewellery making",
+          "url": "https://www.vam.ac.uk/articles/traditional-indian-jewellery-making"
         }
       ],
       "sections": [
         {
           "title": {
-            "fr": "Parure, bijou et orfèvrerie",
-            "en": "Adornment, jewellery and goldsmithing"
+            "fr": "I. Parure, bijou et orfèvrerie",
+            "en": "I. Adornment, jewellery and goldsmithing"
           },
           "body": {
             "fr": "La parure précède la métallurgie : coquillages, pierres et autres matières naturelles servent à signaler une identité ou un statut. La joaillerie met l'accent sur les pierres et leur composition ; l'orfèvrerie couvre plus largement les objets en métal précieux, y compris les pièces non portées. Le bijou se situe au croisement du corps, de l'économie et de la représentation sociale. Sa valeur ne peut donc pas être réduite au poids du métal ou au prix des gemmes.",
@@ -502,8 +602,8 @@
         },
         {
           "title": {
-            "fr": "L'Égypte ancienne : atelier et pouvoir",
-            "en": "Ancient Egypt: workshop and power"
+            "fr": "II. L'Égypte ancienne : atelier et pouvoir",
+            "en": "II. Ancient Egypt: workshop and power"
           },
           "body": {
             "fr": "Les collections égyptiennes témoignent d'un usage de l'or dès le IVe millénaire avant notre ère. Les approvisionnements, notamment depuis les régions désertiques et la Nubie, sont liés à l'économie du royaume. Les bijoux de cour et funéraires témoignent de savoir-faire spécialisés et de fonctions rituelles, tandis que des objets plus modestes montrent que la parure en or n'est pas réservée aux seuls souverains. La composition des alliages et les traces du travail permettent aux conservateurs d'étudier les choix des artisans au-delà de l'apparence actuelle des objets.",
@@ -515,8 +615,8 @@
         },
         {
           "title": {
-            "fr": "Du Moyen Âge aux cours modernes",
-            "en": "From medieval workshops to early modern courts"
+            "fr": "III. Du Moyen Âge aux cours modernes",
+            "en": "III. From medieval workshops to early modern courts"
           },
           "body": {
             "fr": "Dans l'Europe médiévale, la parure manifeste des différences de rang et peut recevoir une valeur religieuse ou protectrice. À la Renaissance, les références antiques et les portraits rejoignent les formes de représentation du pouvoir. Au XVIIe et XVIIIe siècles, les transformations du commerce des gemmes, de la mode et de la taille des pierres modifient les commandes. Les bijoux de cour sont souvent démontés ou remaniés : le corpus survivant n'est pas un inventaire fidèle de toute la production. L'eau-forte de Rembrandt consacrée à l'orfèvre offre un regard sur le métier plutôt que sur le seul objet de prestige.",
@@ -529,8 +629,8 @@
         },
         {
           "title": {
-            "fr": "L'industrie et le retour de l'auteur",
-            "en": "Industry and the maker as author"
+            "fr": "IV. L'industrie et le retour de l'auteur",
+            "en": "IV. Industry and the maker as author"
           },
           "body": {
             "fr": "Au XIXe siècle, la production mécanisée élargit l'offre tandis que les découvertes archéologiques nourrissent des courants historicistes. Les mouvements Arts and Crafts réinterrogent ensuite la valeur du geste et de la création individuelle. Cette opposition n'est pas absolue : le bijou contemporain peut réunir conception numérique, production spécialisée et finitions manuelles. Pour comprendre un atelier, il convient de documenter les responsabilités respectives du dessinateur, du joaillier, du sertisseur et des autres intervenants plutôt que d'attribuer automatiquement tout le travail à une marque.",
@@ -542,8 +642,8 @@
         },
         {
           "title": {
-            "fr": "Étrurie : parure, circulation des modèles et attribution",
-            "en": "Etruria: adornment, circulation of designs and attribution"
+            "fr": "V. Étrurie : parure, circulation des modèles et attribution",
+            "en": "V. Etruria: adornment, circulation of designs and attribution"
           },
           "body": {
             "fr": "L'ensemble de bijoux étrusques 40.11.7–.18 conservé au Metropolitan Museum constitue un corpus cohérent pour étudier la parure au-delà d'une pièce isolée. Il rassemble plusieurs catégories d'ornements, et le musée rapproche certains modèles de traditions de Lydie et de Grèce orientale. Cette lecture invite à traiter la joaillerie méditerranéenne comme une histoire d'échanges de motifs, de gemmes et de savoir-faire. L'origine d'une forme n'est cependant pas nécessairement celle de l'artisan qui l'a réalisée. L'attribution culturelle doit rester distincte de l'identification d'un atelier individuel. Les boucles d'oreilles 95.15.152–153, datées du IVe ou du début du IIIe siècle avant notre ère, offrent un autre cas : leur motif végétal montre comment la nature devient vocabulaire ornemental. La confrontation de ces ensembles permet de suivre des changements de goût sans supposer que toutes les pratiques techniques se succèdent selon une progression linéaire.",
@@ -552,6 +652,48 @@
           "refs": [
             4,
             5
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Les mondes scythes : l'ornement comme langage mobile",
+            "en": "VI. Scythian worlds: ornament as a mobile language"
+          },
+          "body": {
+            "fr": "Les collections de parures associées aux Scythes obligent à déplacer l'analyse du bijou porté sur un corps sédentaire vers des traditions de mobilité et de circulation des objets. Le Metropolitan Museum conserve une plaque à décor de griffon, pourvue d'un dispositif d'attache au vêtement, dans un groupe d'ornements acquis par des musées occidentaux au début du XXe siècle. Les motifs animaux y côtoient des compositions végétales et géométriques. L'étude du Met sur les interactions autour de la mer Noire rapproche ces répertoires d'œuvres provenant de Thrace, d'Iran et de régions plus orientales. Ces ressemblances ne constituent pas une preuve de migrations individuelles d'orfèvres ; plusieurs mécanismes peuvent expliquer la diffusion d'un motif, notamment le commerce, les commandes, les échanges d'objets et les imitations. Le contexte de collection importe autant que le style : une pièce acquise hors fouille documentée ne permet pas de reconstituer avec certitude son association à un vêtement funéraire précis. Le rapprochement avec les ensembles étrusques introduit une histoire comparée des échanges, sans réduire la créativité des sociétés des steppes à une influence grecque.",
+            "en": "Adornments associated with Scythian communities shift analysis from jewellery on sedentary bodies towards traditions of mobility and object circulation. The Metropolitan Museum holds a griffin ornament intended for attachment to clothing, belonging to a group acquired by Western museums in the early twentieth century. Animal imagery coexists with geometric and vegetal designs. The Met's study of Black Sea interactions relates these repertoires to works from Thrace, Iran and regions further east. Resemblance does not prove individual goldsmith migration: trade, commissions, object exchanges and imitation may all account for the movement of motifs. Collection history matters as much as style: a piece acquired outside a documented excavation cannot establish its precise funerary clothing context. Comparison with Etruscan ensembles introduces a history of exchange without reducing steppe creativity to Greek influence."
+          },
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Byzance : de la parure au signe de dévotion",
+            "en": "VII. Byzantium: from adornment to devotional sign"
+          },
+          "body": {
+            "fr": "Trois colliers byzantins du Metropolitan Museum permettent d'étudier les relations entre forme, lumière et iconographie religieuse sans supposer que tous les bijoux avaient une fonction identique. Le collier 17.190.1656, attribué approximativement au VIIe siècle, présente des pendentifs ajourés ; le catalogue nomme cette tradition opus interrasile. Le collier 17.190.1659, des VIe–VIIe siècles, porte une croix, tandis que le collier 17.190.151, daté du VIe siècle, associe des ornements de formes variées évoquant notamment l'architecture et les récipients. Les motifs chrétiens entrent progressivement dans le répertoire de la parure de l'Antiquité tardive, sans effacer immédiatement les formes antérieures. L'objet peut manifester richesse, identité et dévotion à la fois. Il est cependant impossible de déterminer les croyances personnelles de chaque porteur à partir d'une croix seule. La comparaison des notices met en évidence des choix esthétiques et des traditions de métier ; elle ne permet pas de mesurer la proportion de la population ayant accès à ces objets de prestige. Une histoire sociale de la joaillerie doit donc aussi rechercher les parures modestes et les sources commerciales.",
+            "en": "Three Byzantine necklaces at the Metropolitan Museum allow comparison of form, light and religious imagery without assuming that jewellery had a single function. Necklace 17.190.1656, dated approximately to the seventh century, has openwork pendants; the catalogue identifies the tradition as opus interrasile. Necklace 17.190.1659, dated to the sixth or seventh century, bears a cross, while sixth-century necklace 17.190.151 combines varied ornaments recalling architecture and vessels. Christian motifs gradually entered Late Antique adornment without immediately replacing older forms. An object could express wealth, identity and devotion simultaneously. A cross alone cannot establish the personal beliefs of every wearer. The records reveal aesthetic choices and craft traditions but do not establish how much of the population could afford such prestigious objects. Social history must also seek modest ornaments and commercial records."
+          },
+          "refs": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Inde moghole : le bijou et la pluralité des métiers",
+            "en": "VIII. Mughal India: jewellery and specialised trades"
+          },
+          "body": {
+            "fr": "À la fin du XVIe siècle, les orfèvres des cours mogholes développent des compositions associant le sertissage kundan et le décor émaillé. Le Victoria and Albert Museum présente cette tradition à partir de collections historiques et d'enquêtes dans des ateliers contemporains de Mumbai et Jaipur. L'association de plusieurs spécialités modifie la notion d'auteur : une pièce signée par une maison peut être l'œuvre de personnes distinctes, responsables du dessin, du travail des pierres, du métal et de l'émail. Il serait donc réducteur de considérer les bijoux moghols comme de simples assemblages de gemmes importées ou comme des imitations de modèles européens. Ils répondent à des traditions locales de commande, à la circulation des ressources et à des institutions de cour. L'enquête contemporaine du V&A permet d'aborder la transmission de cette culture professionnelle, mais elle ne doit pas servir à reconstruire sans précaution l'organisation précise d'un atelier du XVIe siècle. Les conditions de rémunération, les hiérarchies et les marchés ont évolué. La comparaison entre objet historique et témoignage actuel doit expliciter ce que chacun permet réellement d'établir.",
+            "en": "In the late sixteenth century, Mughal court goldsmiths developed compositions combining kundan gemstone settings with enamel decoration. The Victoria and Albert Museum presents this tradition through historical collections and research in contemporary Mumbai and Jaipur workshops. Multiple specialisations complicate authorship: a piece attributed to a house may embody the work of distinct people responsible for design, stones, metal and enamel. Mughal jewellery cannot be reduced to imported gemstones or imitation of European designs. It belongs to local traditions of commissioning, resource circulation and court institutions. The V&A's contemporary research illuminates transmission of professional culture, but cannot reconstruct a sixteenth-century workshop organisation without further evidence. Payment, hierarchy and markets have changed. Comparison between historic objects and present-day testimony must identify what each can actually establish."
+          },
+          "refs": [
+            11
           ]
         }
       ]
@@ -585,13 +727,37 @@
         {
           "title": "Metropolitan Museum of Art — Central Asian saddle, catalogue 24289",
           "url": "https://www.metmuseum.org/art/collection/search/24289"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Saddle (Kura) with Stylized Flowers",
+          "url": "https://www.metmuseum.org/art/collection/search/40468"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Art of the Samurai, exhibition gallery (2009)",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2009/art-of-the-samurai/photo-gallery"
+        },
+        {
+          "title": "Autry Museum — California saddle, 99.6.1",
+          "url": "https://collections.theautry.org/mwebcgi/mweb.exe?request=record%3Bid%3DM567247%3Btype%3D101"
+        },
+        {
+          "title": "Autry Museum — Main and Winchester saddle, 87.152.1",
+          "url": "https://collections.theautry.org/mwebcgi/mweb.exe?request=record%3Bid%3DM512856%3Btype%3D101"
+        },
+        {
+          "title": "Santa Ynez Valley Historical Museum — Evolution of the California Stock Saddle",
+          "url": "https://santaynezmuseum.org/art-of-the-western-saddle-2/"
+        },
+        {
+          "title": "Cowboy Arts & Gear Museum — History of G. S. Garcia and the saddle shop",
+          "url": "https://cowboyartsandgearmuseum.org/about/"
         }
       ],
       "sections": [
         {
           "title": {
-            "fr": "Un métier qui relie l'animal et l'humain",
-            "en": "A craft connecting animal and human"
+            "fr": "I. Un métier qui relie l'animal et l'humain",
+            "en": "I. A craft connecting animal and human"
           },
           "body": {
             "fr": "La sellerie équestre recouvre la production et l'entretien d'équipements liés au cheval. Elle associe savoirs sur les matières, géométrie des formes et observation de l'animal. Le sellier ne doit pas être confondu avec le seul maroquinier : les contraintes de l'équipement équestre diffèrent de celles d'un sac. La distinction professionnelle varie toutefois selon les périodes et les économies locales.",
@@ -604,8 +770,8 @@
         },
         {
           "title": {
-            "fr": "Archéologie des origines",
-            "en": "Archaeology of origins"
+            "fr": "II. Archéologie des origines",
+            "en": "II. Archaeology of origins"
           },
           "body": {
             "fr": "Une étude publiée en 2023 décrit une selle ancienne issue d'une tombe féminine de Yanghai, dans le bassin de Turfan au nord-ouest de la Chine. Datée approximativement de 700 à 400 avant notre ère, elle élargit la connaissance des équipements équestres anciens. Le contexte funéraire est particulièrement important : il invite à ne pas réduire l'histoire du cheval monté aux seuls guerriers masculins. Une première attestation archéologique n'est jamais la preuve de la date d'invention ; les matières périssables rendent le corpus nécessairement lacunaire.",
@@ -617,8 +783,8 @@
         },
         {
           "title": {
-            "fr": "Circulation des formes en Eurasie",
-            "en": "Circulation of forms across Eurasia"
+            "fr": "III. Circulation des formes en Eurasie",
+            "en": "III. Circulation of forms across Eurasia"
           },
           "body": {
             "fr": "Le matériel équestre circule entre régions avec les personnes, les échanges et les objets de prestige. Une selle conservée au Metropolitan Museum illustre des influences chinoises dans un contexte tibétain. Un autre ensemble, commandé au XXe siècle par Yuthok Tashi Dundrup, permet d'associer une pièce à un commanditaire nommé et à un milieu régional de production. Ces objets montrent pourquoi une typologie ne doit pas être automatiquement assimilée à une identité ethnique fixe.",
@@ -631,8 +797,8 @@
         },
         {
           "title": {
-            "fr": "De l'atelier urbain à la spécialisation contemporaine",
-            "en": "From urban workshop to contemporary specialisation"
+            "fr": "IV. De l'atelier urbain à la spécialisation contemporaine",
+            "en": "IV. From urban workshop to contemporary specialisation"
           },
           "body": {
             "fr": "La gravure néerlandaise du sellier datée de 1694 témoigne de la visibilité de ce métier dans la représentation des professions européennes. Les transports hippomobiles, les pratiques équestres et les marchés urbains ont longtemps soutenu les ateliers. La motorisation a transformé cette demande sans supprimer les pratiques sportives, patrimoniales et de loisir. Aujourd'hui, l'ajustement à l'animal, l'entretien et la traçabilité du travail constituent des axes particulièrement importants pour présenter le métier sans le réduire au luxe.",
@@ -644,8 +810,8 @@
         },
         {
           "title": {
-            "fr": "Comparer les traditions équestres sans effacer leurs différences",
-            "en": "Comparing equestrian traditions without erasing differences"
+            "fr": "V. Comparer les traditions équestres sans effacer leurs différences",
+            "en": "V. Comparing equestrian traditions without erasing differences"
           },
           "body": {
             "fr": "Le corpus du Metropolitan Museum comporte des selles classées comme ottomanes, japonaises et centrasiatiques. La comparaison de ces notices invite à distinguer l'origine culturelle, la datation et la destination attribuée à chaque objet. Le catalogue emploie parfois une attribution régionale large ou alternative : ce choix signale une limite de connaissance plutôt qu'une insuffisance à masquer. L'objet ottoman 22398, décrit par le musée comme un exemplaire rare de son type, ne saurait représenter à lui seul la sellerie de tout un empire. Les collections de kura japonais permettent quant à elles d'interroger les différences entre équipement équestre, parure et statut social. Le dossier doit donc s'organiser par corpus plutôt que par une prétendue évolution universelle de la selle. Il reste à documenter les ateliers, la circulation des pièces et les documents contemporains de leur usage.",
@@ -655,6 +821,48 @@
             5,
             6,
             7
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Le kura japonais : un objet composite et plusieurs ateliers",
+            "en": "VI. The Japanese kura: a composite object and several trades"
+          },
+          "body": {
+            "fr": "Une selle japonaise à décor floral conservée au Met, notice 40468, est attribuée à une période couvrant la fin du Japon médiéval et l'époque d'Edo. Le catalogue distingue le bois et plusieurs formes de décoration à la laque et à la poudre métallique. L'objet permet de comprendre pourquoi la sellerie ne doit pas être réduite à la seule transformation du cuir. La fabrication d'un équipement équestre de prestige mobilise potentiellement des métiers du bois, du métal, de la laque et du textile. Une attribution chronologique large rappelle cependant que les différents éléments d'un ensemble ne sont pas nécessairement contemporains. Le décor floral n'établit pas à lui seul l'appartenance de son propriétaire à un clan nommé. L'étude comparative des kura doit donc s'appuyer sur les inscriptions, les marques, les archives familiales et les historiques de collection, lorsqu'ils existent. Le catalogue de l'exposition Art of the Samurai de 2009 fournit des exemples supplémentaires de cette diversité matérielle. L'enjeu est ici l'histoire des collaborations artisanales et des codes de représentation, non l'assimilation de tous les équipements japonais à un modèle unique.",
+            "en": "A Japanese saddle with stylised flowers at the Met, catalogue 40468, is attributed to a period spanning late medieval Japan and the Edo era. The record distinguishes wood and several forms of lacquer and metallic decoration. The object shows why saddlery cannot be reduced to leatherworking alone. Prestigious equestrian equipment may involve woodworkers, metalworkers, lacquer artists and textile specialists. A broad date range nevertheless reminds us that components of an ensemble are not necessarily contemporary. Floral imagery does not independently establish a named clan ownership. Comparative kura research should draw on inscriptions, marks, family records and collection histories when available. The 2009 Art of the Samurai exhibition provides further examples of material diversity. The issue is collaborative craft and representation, not treating all Japanese equestrian equipment as a single model."
+          },
+          "refs": [
+            8,
+            9
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Californie, vers 1855 : deux selles et deux biographies",
+            "en": "VII. California, circa 1855: two saddles and two biographies"
+          },
+          "body": {
+            "fr": "Les selles conservées par l'Autry Museum of the American West sous les numéros 99.6.1 et 87.152.1 documentent une culture équestre issue des traditions hispano-mexicaines. La première porte un décor figuratif associé à Charles Christian Nahl ; la seconde est attribuée à Main and Winchester, une entreprise de San Francisco, et le musée la rattache à la famille Moraga. Les deux notices permettent de distinguer la biographie commerciale d'un objet, sa provenance familiale et l'attribution de son décor. Elles éclairent également le prestige social d'une selle dans l'économie californienne du XIXe siècle, où le vaquero constitue un acteur du travail pastoral et non seulement un personnage du folklore. La catégorie western, devenue familière au public contemporain, masque la diversité des traditions régionales et l'histoire coloniale de leur formation. L'exposition organisée en 2023 au Santa Ynez Valley Historical Museum replace ces objets dans la transformation du ranch et de la culture équestre locale. Il serait néanmoins incorrect de déduire une origine identique pour toutes les selles américaines à partir de deux pièces de collection.",
+            "en": "Autry Museum of the American West saddles 99.6.1 and 87.152.1 document equestrian culture shaped by Hispanic-Mexican traditions. The first bears figurative decoration associated with Charles Christian Nahl; the second is attributed to San Francisco firm Main and Winchester and linked by the museum to the Moraga family. The records distinguish an object's commercial biography, family provenance and decorative attribution. They also illuminate the social prestige of saddles in nineteenth-century California, where the vaquero was a pastoral worker rather than merely a folkloric character. The familiar modern category Western obscures regional diversity and colonial history. A 2023 exhibition at Santa Ynez Valley Historical Museum situates these objects in changing ranch life and equestrian culture. Two collection objects cannot, however, establish a single origin for every American saddle."
+          },
+          "refs": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. G. S. Garcia : atelier, catalogue et marché national",
+            "en": "VIII. G. S. Garcia: workshop, catalogue and national market"
+          },
+          "body": {
+            "fr": "Le Cowboy Arts & Gear Museum d'Elko, Nevada, occupe un ancien atelier de sellerie construit en 1907. L'institution retrace l'arrivée de G. S. Garcia et de son épouse Sauternina à Elko en 1894, puis le lancement d'un catalogue de vente par correspondance en 1897. Cet exemple donne une dimension économique à l'histoire du métier. L'implantation ferroviaire, les réseaux commerciaux et la diffusion des catalogues permettent à un atelier de dépasser le marché local sans perdre nécessairement son identité artisanale. Le bâtiment conservé est lui-même une source sur l'inscription de la production dans l'espace urbain. Il faut toutefois distinguer la date de construction de l'atelier actuel de la fondation de l'entreprise, ainsi que l'attribution des objets à la maison Garcia de la participation effective de chaque employé. Les catalogues commerciaux montrent ce qui était proposé à la vente, pas les quantités effectivement produites. Leur confrontation aux factures, aux registres d'emploi et aux commandes serait nécessaire pour reconstituer le fonctionnement complet de cette entreprise.",
+            "en": "The Cowboy Arts & Gear Museum in Elko, Nevada, occupies a former saddlery workshop built in 1907. It traces the arrival of G. S. Garcia and his wife Sauternina in Elko in 1894 and the introduction of a mail-order catalogue in 1897. The example gives economic depth to craft history. Railway infrastructure, trade networks and catalogue distribution let a workshop move beyond local markets without necessarily losing its artisanal identity. The surviving building documents production's place in urban space. Its construction date must be distinguished from the foundation of the firm, and a Garcia attribution from the actual participation of individual employees. Catalogues show what was offered, not quantities sold. Invoices, employment records and orders would be needed to reconstruct the firm's complete operation."
+          },
+          "refs": [
+            13
           ]
         }
       ]
@@ -680,13 +888,41 @@
         {
           "title": "London Museum — Purse, late 13th century, catalogue object 33845",
           "url": "https://www.londonmuseum.org.uk/collections/v/object-33845/purse/"
+        },
+        {
+          "title": "London Museum — London is a shoemaking city",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/london-shoemaking-city/"
+        },
+        {
+          "title": "London Museum — Leather shoe, SH74[484]<246>",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-142699/leather-shoe/"
+        },
+        {
+          "title": "London Museum — Shoe, BC72[83]<1989>",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-311157/shoe/"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Qur'an Bookbinding Inset with Turquoise",
+          "url": "https://www.metmuseum.org/art/collection/search/451368"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Bookbinding (Jild-i kitab)",
+          "url": "https://www.metmuseum.org/art/collection/search/446559"
+        },
+        {
+          "title": "London Museum — Shoe, circa 1350, BC72[250]<3777/1>",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-310965/shoe/"
+        },
+        {
+          "title": "London Museum — Saxo-Norman shoe, ONE94[6011]<2810>",
+          "url": "https://www.londonmuseum.org.uk/collections/v/object-298064/leather-shoe/"
         }
       ],
       "sections": [
         {
           "title": {
-            "fr": "Peaux, cuir et archéologie",
-            "en": "Hides, leather and archaeology"
+            "fr": "I. Peaux, cuir et archéologie",
+            "en": "I. Hides, leather and archaeology"
           },
           "body": {
             "fr": "La maroquinerie moderne n'est qu'une branche des métiers historiques de la peau. Il faut distinguer la préparation du cuir, sa transformation en articles et les spécialités de la chaussure ou de la sellerie. À Areni-1, en Arménie, une chaussure en cuir datée de 3653 à 3627 avant notre ère a été décrite dans PLOS ONE en 2010. Cette découverte ne constitue pas un premier sac : elle atteste le travail ancien de la peau et rappelle que sa conservation dépend de conditions archéologiques exceptionnelles.",
@@ -698,8 +934,8 @@
         },
         {
           "title": {
-            "fr": "Porter, protéger, dissimuler",
-            "en": "Carrying, protecting, concealing"
+            "fr": "II. Porter, protéger, dissimuler",
+            "en": "II. Carrying, protecting, concealing"
           },
           "body": {
             "fr": "Les bourses et étuis documentés en Europe médiévale et moderne répondent à un problème élémentaire : transporter des objets avant la généralisation des poches intégrées aux vêtements. Les contenants sont portés par des hommes autant que par des femmes. Leur forme reflète le vêtement, les habitudes monétaires, les déplacements et les activités quotidiennes. L'histoire du sac ne commence donc pas avec l'industrie contemporaine du sac à main.",
@@ -711,8 +947,8 @@
         },
         {
           "title": {
-            "fr": "Voyages, industrie et consommation",
-            "en": "Travel, industry and consumption"
+            "fr": "III. Voyages, industrie et consommation",
+            "en": "III. Travel, industry and consumption"
           },
           "body": {
             "fr": "À partir de l'époque moderne, la diversité des contenants accompagne celle des mobilités : coffrets administratifs, bagages, accessoires de toilette et sacs de travail. L'exposition Bags: Inside Out du V&A rassemble des exemples du XVIe siècle à aujourd'hui et montre que le sac peut signaler une fonction politique, une activité professionnelle ou un statut social. Le développement des transports et des manufactures conduit à une segmentation croissante des produits, entre robustesse, standardisation et distinction esthétique.",
@@ -724,8 +960,8 @@
         },
         {
           "title": {
-            "fr": "L'atelier derrière la marque",
-            "en": "The workshop behind the brand"
+            "fr": "IV. L'atelier derrière la marque",
+            "en": "IV. The workshop behind the brand"
           },
           "body": {
             "fr": "La maroquinerie contemporaine associe dessin, conception, préparation des matières, assemblage et finition, répartis entre des spécialistes selon la taille de l'atelier. Le V&A documente aussi bien l'artisanat sur mesure que la production industrielle et le réemploi. La provenance du cuir, la durabilité, la réparabilité et l'attribution réelle du travail méritent autant d'attention que le prestige commercial. Pour le portfolio, une photographie d'un objet achevé doit être distinguée d'une preuve concernant son origine ou ses matériaux.",
@@ -737,8 +973,8 @@
         },
         {
           "title": {
-            "fr": "Londres médiéval : la bourse comme vestige archéologique",
-            "en": "Medieval London: the purse as an archaeological artefact"
+            "fr": "V. Londres médiéval : la bourse comme vestige archéologique",
+            "en": "V. Medieval London: the purse as an archaeological artefact"
           },
           "body": {
             "fr": "Le London Museum conserve une bourse de cuir datée de la fin du XIIIe siècle, dont la notice offre un point de départ pour documenter les contenants médiévaux ordinaires. L'intérêt de cet objet réside dans sa modestie : les collections d'accessoires de prestige ne représentent qu'une partie des usages historiques du cuir. Une pièce archéologique peut renseigner la circulation des biens et le vêtement quotidien sans livrer le nom de son fabricant. La conservation différentielle de la matière limite les comparaisons statistiques entre régions. L'étude de la maroquinerie doit donc rapprocher vestiges urbains, archives des métiers et objets de prestige, et éviter d'écrire l'histoire du sac à partir des seules marques qui ont survécu. Le cas de Metylovice, étudié dans la rubrique whipmaking, montre inversement comment une communauté spécialisée pouvait fournir plusieurs catégories d'articles en cuir.",
@@ -746,6 +982,49 @@
           },
           "refs": [
             5
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Cordouan, cordonniers et savetiers : le vocabulaire du commerce",
+            "en": "VI. Cordovan, cordwainers and cobblers: the vocabulary of trade"
+          },
+          "body": {
+            "fr": "Le London Museum documente l'appellation anglaise cordwainer, issue du nom d'un cuir associé à Cordoue. Cette étymologie illustre les liens entre circulation des matières et définition professionnelle, mais elle ne prouve pas que chaque cordonnier londonien utilisait effectivement un cuir importé d'Espagne. Dans le Londres médiéval, les métiers de la préparation des peaux, de la fabrication de chaussures neuves et de la réparation relevaient de fonctions distinctes. Les limites juridiques de ces métiers variaient selon les communautés et nécessitent une consultation des archives corporatives. Deux chaussures archéologiques permettent de dépasser les définitions : SH74[484]<246>, du XIIIe siècle, associe plusieurs catégories de peau selon la notice ; BC72[83]<1989>, datée de 1375–1400, présente un décor végétal et une silhouette à la mode. La seconde provient d'un contexte proche de l'ancienne garde-robe royale, sans que cela permette d'attribuer l'objet à un porteur de la cour. La chaussure n'est pas de la maroquinerie au sens moderne, mais ses vestiges éclairent les ressources, les spécialisations et les pratiques commerciales partagées par les métiers du cuir.",
+            "en": "London Museum documents the English occupational word cordwainer, derived from a leather associated with Córdoba. This etymology connects material circulation with professional identity but does not prove every London shoemaker used imported Spanish leather. Medieval tanning, new shoemaking and repair performed distinct functions, whose legal boundaries varied and require guild records. Two archaeological shoes move beyond definitions: thirteenth-century SH74[484]<246> combines several categories of hide according to its record; BC72[83]<1989>, dated 1375–1400, bears vegetal decoration and a fashionable silhouette. The latter was found near the former royal wardrobe, but this does not establish a court owner. Shoemaking is not leather goods manufacture in the modern sense, yet its remains illuminate resources, specialisations and commercial practices shared by leather trades."
+          },
+          "refs": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. La reliure islamique : protéger le texte, représenter le savoir",
+            "en": "VII. Islamic bookbinding: protecting texts, representing knowledge"
+          },
+          "body": {
+            "fr": "Le cuir participe également à l'histoire des bibliothèques. Le Metropolitan Museum conserve une reliure de Coran ornée de turquoises, notice 451368, et une reliure cataloguée sous le nom jild-i kitab, notice 446559. Ces pièces illustrent des traditions décoratives dans lesquelles le contenant protège le texte tout en exprimant son importance. Le vocabulaire du catalogue distingue les matières et les décors estampés et dorés. Les motifs en médaillon et les compositions d'angle relèvent d'un langage partagé entre plusieurs arts du livre ; ils ne permettent pas toujours d'identifier un atelier précis. Le musée rapproche ces traditions des mondes iranien et ottoman. Il faut toutefois éviter de déduire la provenance de tous les éléments d'un manuscrit de la seule reliure, susceptible d'avoir été changée au cours de son histoire. Ce corpus élargit l'étude des métiers du cuir au-delà du sac et de l'accessoire vestimentaire. La conservation d'une reliure est aussi une question d'intégrité documentaire : restaurer un objet sans enregistrer ses états successifs peut effacer les traces de son utilisation et de sa circulation.",
+            "en": "Leather also belongs to the history of libraries. The Metropolitan Museum holds a Qur'an binding inset with turquoise, catalogue 451368, and a binding catalogued as jild-i kitab, record 446559. These illustrate decorative traditions in which a container protects a text while expressing its significance. Catalogue terminology distinguishes materials, stamped decoration and gilding. Medallions and corner compositions belong to a visual language shared across book arts; they do not always identify a particular workshop. The museum relates these traditions to Iranian and Ottoman contexts. The provenance of every manuscript component cannot, however, be inferred from its binding, which may have been replaced. This corpus extends leather-trade history beyond bags and dress accessories. Binding conservation is also a question of documentary integrity: restoration without recording successive states may erase traces of use and circulation."
+          },
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Réparation et économie de la seconde main",
+            "en": "VIII. Repair and second-hand economies"
+          },
+          "body": {
+            "fr": "La chaussure londonienne BC72[250]<3777/1>, datée d'environ 1350, est interprétée par le musée comme un objet probablement acquis d'occasion et modifié pour répondre aux besoins d'un pied déformé. Cette lecture repose sur l'examen des traces de modification ; elle ne constitue pas un diagnostic médical individuel certain. Elle montre néanmoins comment l'archéologie du cuir peut éclairer le corps et les conditions de vie. Une autre chaussure, ONE94[6011]<2810>, du XIe siècle, présente une semelle usée et une réparation attestée. Ces vestiges rappellent que les objets anciens n'étaient pas nécessairement remplacés dès l'apparition de signes d'usure. Le coût de la matière, l'accès aux artisans et la valeur d'usage déterminaient leur durée de circulation. Cette perspective est utile à l'histoire de la maroquinerie : les inventaires de créations neuves ne documentent pas à eux seuls les économies de réparation, de revente et de réemploi. Les traces anciennes ne doivent toutefois pas être confondues avec les interventions de conservation modernes. L'enregistrement de ces dernières est indispensable pour restituer une biographie matérielle fiable.",
+            "en": "London shoe BC72[250]<3777/1>, dated around 1350, is interpreted by the museum as probably second-hand and modified to accommodate a deformed foot. This reading rests on physical alterations and is not a certain individual medical diagnosis. It nevertheless shows how leather archaeology can illuminate bodies and living conditions. Another shoe, eleventh-century ONE94[6011]<2810>, has a worn sole and documented repair. Historic objects were not necessarily discarded at the first signs of wear. Material cost, access to craftspeople and utility shaped their circulation. The perspective matters for leather goods: inventories of newly made products cannot alone document repair, resale and reuse economies. Ancient traces must nonetheless be distinguished from modern conservation interventions, whose documentation is essential to reconstruct reliable material biographies."
+          },
+          "refs": [
+            11,
+            12
           ]
         }
       ]
@@ -775,13 +1054,37 @@
         {
           "title": "London Museum — Tooth, scrimshaw, A19826",
           "url": "https://www.londonmuseum.org.uk/collections/v/object-71842/tooth-scrimshaw-sperm-whale-tooth/"
+        },
+        {
+          "title": "International Dunhuang Programme — Diamond Sutra, Or.8210/P.2",
+          "url": "https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/"
+        },
+        {
+          "title": "International Dunhuang Programme — Cave 17 collection items",
+          "url": "https://idp.bl.uk/discover/learning/dunhuang/collection-items/cave-17-the-library-cave/"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Albrecht Dürer (1471–1528)",
+          "url": "https://www.metmuseum.org/de/essays/albrecht-durer-1471-1528"
+        },
+        {
+          "title": "Metropolitan Museum of Art — The Printed Image in the West: Engraving",
+          "url": "https://www.metmuseum.org/de/essays/the-printed-image-in-the-west-engraving"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Woodblock Prints in the Ukiyo-e Style",
+          "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style"
+        },
+        {
+          "title": "Colta Feller Ives, Metropolitan Museum of Art — Japonisme",
+          "url": "https://www.metmuseum.org/ja/essays/japonisme"
         }
       ],
       "sections": [
         {
           "title": {
-            "fr": "Graver un objet ou produire une image",
-            "en": "Engraving an object or producing an image"
+            "fr": "I. Graver un objet ou produire une image",
+            "en": "I. Engraving an object or producing an image"
           },
           "body": {
             "fr": "Le mot gravure réunit des pratiques différentes : décorer directement un objet et produire une matrice destinée à multiplier des images. La distinction est essentielle car un bijou gravé reste un objet singulier, tandis qu'une estampe appartient potentiellement à une série. Les transferts de savoir entre orfèvres, décorateurs et imprimeurs ont donné naissance à des spécialisations qui ne se comprennent pas en isolant les beaux-arts des métiers d'atelier.",
@@ -794,8 +1097,8 @@
         },
         {
           "title": {
-            "fr": "La révolution de l'image imprimée",
-            "en": "The revolution of the printed image"
+            "fr": "II. La révolution de l'image imprimée",
+            "en": "II. The revolution of the printed image"
           },
           "body": {
             "fr": "En Europe, la diffusion du papier et de l'estampe au XVe siècle transforme la circulation des images. La gravure en creux et l'eau-forte deviennent des moyens de diffuser des compositions, des modèles décoratifs et des connaissances. L'exposition du Metropolitan Museum consacrée à l'eau-forte retrace notamment ses débuts autour de Daniel Hopfer et ses déplacements entre ateliers. Cette histoire européenne ne doit pas être confondue avec l'histoire mondiale de l'impression, dont les traditions asiatiques sont bien antérieures.",
@@ -808,8 +1111,8 @@
         },
         {
           "title": {
-            "fr": "Scrimshaw : une culture maritime située",
-            "en": "Scrimshaw: a situated maritime culture"
+            "fr": "III. Scrimshaw : une culture maritime située",
+            "en": "III. Scrimshaw: a situated maritime culture"
           },
           "body": {
             "fr": "Le New Bedford Whaling Museum situe l'épanouissement du scrimshaw figuratif au début du XIXe siècle, avec des témoignages britanniques précoces puis américains, notamment Edward Burdett et Frederick Myrick. Les marins produisent des souvenirs et objets destinés à leur entourage, en puisant parfois dans l'imagerie imprimée. Le terme ne doit pas être étendu sans distinction à toutes les traditions de sculpture sur os ou ivoire : les arts autochtones et les productions des baleiniers relèvent de contextes différents.",
@@ -821,8 +1124,8 @@
         },
         {
           "title": {
-            "fr": "Échanges, extraction et provenance",
-            "en": "Exchange, extraction and provenance"
+            "fr": "IV. Échanges, extraction et provenance",
+            "en": "IV. Exchange, extraction and provenance"
           },
           "body": {
             "fr": "L'histoire maritime ne se résume pas à un loisir de marins isolés. Les collections de New Bedford documentent des équipages multinationaux et leurs rencontres avec des peuples du Pacifique et de l'Arctique, dans le contexte d'une économie extractive et coloniale. L'attribution d'une œuvre et la provenance de ses matières sont donc centrales. Aujourd'hui, le patrimoine historique doit être distingué de la création contemporaine sur des supports licites et traçables ; l'existence d'objets anciens en collection ne vaut pas autorisation commerciale pour des matières protégées.",
@@ -834,8 +1137,8 @@
         },
         {
           "title": {
-            "fr": "Deux pièces de scrimshaw : l'attribution à l'épreuve du catalogue",
-            "en": "Two scrimshaw objects: attribution tested against catalogue records"
+            "fr": "V. Deux pièces de scrimshaw : l'attribution à l'épreuve du catalogue",
+            "en": "V. Two scrimshaw objects: attribution tested against catalogue records"
           },
           "body": {
             "fr": "Les objets A15600 et A19826 du London Museum, tous deux datés approximativement de 1840 à 1870, sont attribués à des auteurs anonymes. Leurs notices associent prudemment leur réalisation au milieu baleinier. Des figures féminines apparaissent dans le décor ; l'une des pièces porte aussi une composition végétale et étoilée. L'interprétation comme souvenir offert à un proche reste plausible, mais aucune inscription de destinataire citée par ces notices ne permet d'établir la relation. Cette distinction entre décor observable et intention supposée est fondamentale en histoire du scrimshaw. L'identification du matériau historique ne vaut par ailleurs pas autorisation de son commerce actuel. Les images du London Museum sont assorties de restrictions propres : une notice publique ne rend pas automatiquement sa photographie librement réutilisable.",
@@ -844,6 +1147,61 @@
           "refs": [
             5,
             6
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Dunhuang, 868 : la gravure et l'économie du mérite",
+            "en": "VI. Dunhuang, 868: woodblock printing and the economy of merit"
+          },
+          "body": {
+            "fr": "Le Sutra du Diamant conservé à la British Library sous la cote Or.8210/P.2 offre un jalon exceptionnel dans l'histoire de l'image imprimée. Son colophon date la commande de Wang Jie du 11 mai 868. L'International Dunhuang Programme le présente comme le plus ancien livre imprimé complet portant une date connue, non comme le premier usage de l'impression. Cette nuance évite de confondre date de conservation et date d'invention. Le rouleau associe texte et image de frontispice ; il révèle une relation entre l'activité des graveurs, la reproduction de textes religieux et les intentions du commanditaire. La diffusion des écrits bouddhiques appartient à une économie du mérite religieux, différente du marché européen de l'estampe des siècles suivants. Il reste impossible de tirer du colophon une biographie individuelle de chaque artisan. La découverte dans la grotte-bibliothèque de Dunhuang et la conservation actuelle à Londres ajoutent des étapes à l'histoire de l'objet. La gravure d'imprimerie doit ainsi être étudiée à travers les manuscrits, les bibliothèques et les réseaux de circulation des textes, et non à partir des seuls outils.",
+            "en": "The Diamond Sutra at the British Library, pressmark Or.8210/P.2, supplies a remarkable milestone in printed-image history. Its colophon dates Wang Jie's commission to 11 May 868. The International Dunhuang Programme describes it as the earliest known dated complete printed book, not the first use of printing. This distinction separates survival dates from invention dates. The scroll combines text and an illustrated frontispiece, connecting carvers' labour, religious-text reproduction and patronal intent. Buddhist textual dissemination belonged to an economy of religious merit distinct from the later European print market. The colophon cannot establish the biography of every artisan. Discovery in Dunhuang's Library Cave and present conservation in London add stages to the object's history. Printmaking must therefore be studied through manuscripts, libraries and textual circulation as well as equipment."
+          },
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Dürer et Nuremberg : l'estampe devient une œuvre de collection",
+            "en": "VII. Dürer and Nuremberg: the print becomes a collector's object"
+          },
+          "body": {
+            "fr": "Albrecht Dürer (1471–1528) naît dans un important centre commercial et artistique du Saint-Empire. Son parcours, étudié par le Metropolitan Museum, permet de relier la diffusion européenne des images à la formation dans les métiers d'art. Son estampe Adam et Ève de 1504, inventaire 19.73.1 au Met, et Melencolia I de 1514, inventaire 43.106.1, illustrent la reconnaissance de l'estampe comme œuvre autonome. La multiplication des exemplaires n'empêche ni la recherche d'originalité ni la formation d'un marché de collectionneurs. Les états successifs d'une matrice et la circulation des impressions constituent des problèmes d'attribution spécifiques, différents de ceux d'un objet gravé unique. L'histoire du métier doit en outre distinguer l'auteur de la composition, le graveur, l'imprimeur et l'éditeur lorsqu'ils ne sont pas la même personne. Le développement du statut d'artiste reconnu ne fait pas disparaître le travail des ateliers. La comparaison avec les traditions d'impression asiatiques permet de replacer l'expérience de Nuremberg dans une histoire mondiale des images, sans transformer la Renaissance européenne en origine universelle de l'estampe.",
+            "en": "Albrecht Dürer (1471–1528) was born in a major commercial and artistic centre of the Holy Roman Empire. His career, studied by the Metropolitan Museum, connects European image circulation with training in craft trades. Adam and Eve (1504), Met accession 19.73.1, and Melencolia I (1514), accession 43.106.1, illustrate recognition of prints as independent artworks. Multiplication of impressions did not prevent originality or the emergence of a collectors' market. Successive matrix states and circulating impressions present attribution problems distinct from those of a unique engraved object. Occupational history should distinguish designer, engraver, printer and publisher when these are different people. Recognition of individual artists did not eliminate workshop labour. Comparison with Asian printing traditions situates Nuremberg in a global image history without treating European Renaissance printing as a universal origin."
+          },
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Edo : le graveur derrière le nom de l'artiste",
+            "en": "VIII. Edo: the engraver behind the artist's name"
+          },
+          "body": {
+            "fr": "Dans le Japon de l'époque d'Edo, l'ukiyo-e devient un marché d'images urbaines. Le Metropolitan Museum situe un moment majeur de l'évolution des estampes polychromes en 1765, avec les nishiki-e et les commandes de calendriers. La notoriété de Suzuki Harunobu ou d'Utagawa Hiroshige ne doit pas dissimuler la collaboration entre concepteur, graveur, imprimeur et éditeur. L'éditeur intervient dans le choix du sujet et la mise sur le marché ; le graveur apporte une compétence matérielle distincte de celle du dessinateur. Les images du théâtre kabuki, puis les paysages, montrent la transformation de la demande au fil du temps. Au XIXe siècle, la réception européenne des estampes japonaises nourrit le japonisme, mais cette réception constitue une seconde histoire, qui ne se confond pas avec les usages initiaux au Japon. Le succès ultérieur d'une image à Paris ne renseigne pas directement les conditions économiques de sa production à Edo. L'analyse de l'estampe doit donc croiser attribution artistique, division professionnelle du travail et histoire des marchés.",
+            "en": "In Edo-period Japan, ukiyo-e developed into a market for urban imagery. The Metropolitan Museum identifies 1765 as a milestone in polychrome prints, associated with nishiki-e and commissioned calendars. The fame of Suzuki Harunobu and Utagawa Hiroshige should not obscure collaboration among designer, carver, printer and publisher. Publishers shaped subjects and markets, while engravers contributed material expertise distinct from design. Kabuki imagery and later landscapes reflect changing demand. Nineteenth-century European reception contributed to Japonisme, a second history distinct from original Japanese uses. Later success in Paris cannot directly establish production economics in Edo. Print analysis therefore connects artistic attribution, division of professional labour and market history."
+          },
+          "refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "title": {
+            "fr": "IX. Adam, Origon, Susan : dater les débuts du scrimshaw figuratif",
+            "en": "IX. Adam, Origon, Susan: dating the early pictorial scrimshaw"
+          },
+          "body": {
+            "fr": "Le New Bedford Whaling Museum distingue les objets utilitaires anciens de la gravure figurative sur les matières issues de la pêche à la baleine. Il signale une pièce anonyme datée de 1817 associée au navire londonien Adam ; parmi les premiers exemples américains datés figure une œuvre d'Edward Burdett de 1827 liée à l'Origon. Frederick Myrick, quant à lui, a signé et daté des œuvres réalisées pendant un voyage du Susan en 1828–1829. Ces noms de navires constituent des points d'entrée dans les archives maritimes et permettent de dépasser le récit abstrait du marin-artisan. Le rapprochement entre inscriptions, journaux de bord et images sources peut établir des attributions, mais il faut distinguer signature contemporaine, attribution stylistique et tradition orale. Le corpus ancien demeure lacunaire : un premier objet daté ne constitue pas nécessairement la première création de son genre. Cette chronologie documentaire nuance l'idée d'une invention exclusivement américaine. Elle doit également être distinguée des traditions autochtones de gravure, dont les histoires et les systèmes de transmission ne se réduisent pas à l'économie baleinière.",
+            "en": "The New Bedford Whaling Museum distinguishes earlier utilitarian objects from pictorial engraving on whaling-derived materials. It identifies an anonymous dated 1817 piece associated with the London ship Adam; early dated American examples include an 1827 work by Edward Burdett associated with the Origon. Frederick Myrick signed and dated works made during the Susan's 1828–1829 voyage. Ship names open paths into maritime archives beyond an abstract account of sailor-artists. Inscriptions, logbooks and source images can support attribution, but contemporary signatures, stylistic attribution and oral tradition must be distinguished. The early corpus remains incomplete: the first dated object need not be the first ever produced. This documentary chronology qualifies claims of an exclusively American invention. It must also remain distinct from Indigenous engraving traditions, whose histories and transmission cannot be reduced to the whaling economy."
+          },
+          "refs": [
+            3
           ]
         }
       ]
@@ -881,13 +1239,37 @@
         {
           "title": "Metropolitan Museum of Art — Announcement with Nigerian National Commission for Museums and Monuments, 9 June 2021",
           "url": "https://www.metmuseum.org/press-releases/met-and-ncmm-announcement-2021-news"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Gandhara",
+          "url": "https://www.metmuseum.org/essays/gandhara"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Buddhism and Buddhist Art",
+          "url": "https://www.metmuseum.org/essays/buddhism-and-buddhist-art"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Intan, The Bodhisattva Jizō",
+          "url": "https://www.metmuseum.org/art/collection/search/76084"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Acquisition of two medieval Japanese religious sculptures (2024)",
+          "url": "https://www.metmuseum.org/press-releases/japanese-acquisitions-2024-2024-news"
+        },
+        {
+          "title": "UNESCO — Woodcrafting knowledge of the Zafimaniry",
+          "url": "https://ich.unesco.org/en/RL/keris-indonesia-00080"
+        },
+        {
+          "title": "UNESCO — Action Plan for the Safeguarding of the Woodcrafting Knowledge of the Zafimaniry",
+          "url": "https://ich.unesco.org/en/projects/action-plan-for-the-safeguarding-of-the-woodcrafting-knowledge-of-the-zafimaniry-00015"
         }
       ],
       "sections": [
         {
           "title": {
-            "fr": "La forme avant l'écriture",
-            "en": "Form before writing"
+            "fr": "I. La forme avant l'écriture",
+            "en": "I. Form before writing"
           },
           "body": {
             "fr": "La sculpture ne commence pas avec les monuments de pierre. L'Homme-lion conservé au Museum Ulm, façonné il y a environ 40 000 ans dans une matière animale, témoigne de l'ancienneté de la représentation figurative et de l'invention de formes hybrides. Son sens précis reste inaccessible : l'interprétation symbolique n'est pas une traduction certaine de l'intention de son auteur. Les œuvres en bois et autres matériaux périssables sont sous-représentées dans les corpus préhistoriques.",
@@ -899,8 +1281,8 @@
         },
         {
           "title": {
-            "fr": "Antiquités plurielles",
-            "en": "Multiple antiquities"
+            "fr": "II. Antiquités plurielles",
+            "en": "II. Multiple antiquities"
           },
           "body": {
             "fr": "La sculpture grecque entre la période géométrique et l'époque hellénistique montre des évolutions de la figure, de l'échelle et des usages, mais n'est pas la mesure universelle de toutes les traditions. La sculpture peut relever du culte, de la mémoire, de l'architecture ou d'objets domestiques. Les matières conservées orientent notre regard : la survie d'une œuvre ne signifie pas que son matériau dominait la production de son époque.",
@@ -912,8 +1294,8 @@
         },
         {
           "title": {
-            "fr": "Ateliers, commanditaires et pouvoirs",
-            "en": "Workshops, patrons and power"
+            "fr": "III. Ateliers, commanditaires et pouvoirs",
+            "en": "III. Workshops, patrons and power"
           },
           "body": {
             "fr": "L'art gothique européen associe architecture et sculpture, avec des équipes de praticiens dont certains circulent entre chantiers. Une autre organisation se manifeste dans les arts de cour du royaume du Bénin, où les ateliers produisent des œuvres liées à la mémoire dynastique et aux espaces du palais. L'exemple du Bénin impose aussi de documenter les déplacements forcés d'objets et les questions de provenance. Ces traditions ne sont ni des étapes successives d'un même progrès ni de simples variantes d'un modèle occidental.",
@@ -926,8 +1308,8 @@
         },
         {
           "title": {
-            "fr": "De l'atelier collectif à la sculpture contemporaine",
-            "en": "From collective workshops to contemporary sculpture"
+            "fr": "IV. De l'atelier collectif à la sculpture contemporaine",
+            "en": "IV. From collective workshops to contemporary sculpture"
           },
           "body": {
             "fr": "Au XIXe siècle, les grands chantiers urbains alimentent des ateliers collectifs. La carrière de Rodin, notamment auprès de Carrier-Belleuse, montre le lien entre sculpture décorative et création reconnue comme œuvre d'auteur. La modernité remet en question la forme achevée, la surface et l'autonomie de la sculpture. Les pratiques actuelles peuvent employer des matériaux industriels et la conception numérique ; elles ne rendent pas obsolètes la taille, le modelage ou la collaboration entre ateliers. L'enjeu documentaire est d'identifier les contributeurs et les procédés réellement attestés.",
@@ -940,8 +1322,8 @@
         },
         {
           "title": {
-            "fr": "Bénin : la corporation des fondeurs et les vies successives d'une œuvre",
-            "en": "Benin: the casting guild and successive lives of an artwork"
+            "fr": "V. Bénin : la corporation des fondeurs et les vies successives d'une œuvre",
+            "en": "V. Benin: the casting guild and successive lives of an artwork"
           },
           "body": {
             "fr": "Les plaques de cour du royaume du Bénin permettent de restituer un acteur collectif de la production sculpturale : la corporation des fondeurs royaux, nommée dans les catalogues du Metropolitan Museum. La plaque représentant un souverain à cheval et son entourage appartient à un ensemble historiquement associé au décor du palais. L'organisation de l'espace et des figures doit donc être interprétée dans ce contexte architectural plutôt que comme une sculpture autonome conçue pour un musée occidental. L'expédition britannique de 1897 a bouleversé la localisation et les conditions de transmission de ces œuvres. En 2021, le Metropolitan Museum et la commission nigériane compétente ont annoncé la restitution de trois objets, dont deux plaques du XVIe siècle. Il s'agit d'une histoire supplémentaire de ces pièces, distincte de leur création. Une notice scientifique doit rendre visibles le fabricant collectif, le commanditaire, la fonction d'origine et les changements de possession documentés.",
@@ -950,6 +1332,48 @@
           "refs": [
             7,
             8
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Gandhara : sculpture, monastères et réseaux de commanditaires",
+            "en": "VI. Gandhara: sculpture, monasteries and patronage networks"
+          },
+          "body": {
+            "fr": "Les collections du Metropolitan Museum permettent de situer la sculpture du Gandhara dans des institutions bouddhiques et dans les échanges culturels du nord-ouest du sous-continent indien. Un reliquaire portant une inscription, inventaire 1987.142.70a,b, associe un don du prince Indravarman en 5–6 de notre ère à des intentions religieuses et dynastiques. Le document éclaire le commanditaire et le contexte rituel, sans identifier nécessairement les artisans. Les reliefs narratifs, tels que 1980.527.4, appartenaient à des ensembles architecturaux et cultuels dont leur présentation muséale les a séparés. Les transformations du patronage entre les premiers siècles de notre ère et l'Antiquité tardive s'accompagnent de variations dans les matériaux et les échelles. Le Met souligne notamment l'importance accrue du stuc lors de l'expansion de certains centres monastiques. Les rapprochements formels avec l'art méditerranéen ne doivent pas effacer l'autonomie de ces communautés ni leurs intentions bouddhiques. Une ressemblance de drapé n'établit ni la nationalité d'un sculpteur ni une transmission directe de maître à élève. La sculpture doit être replacée dans les lieux de culte, les réseaux de donations et les ressources des ateliers.",
+            "en": "Metropolitan Museum collections situate Gandharan sculpture within Buddhist institutions and cultural exchanges in the northwestern Indian subcontinent. An inscribed reliquary, accession 1987.142.70a,b, links Prince Indravarman's donation in 5–6 CE to religious and dynastic intentions. It illuminates patronage and ritual context without necessarily identifying artisans. Narrative reliefs such as 1980.527.4 belonged to architectural and devotional ensembles from which museum display has separated them. Changes in patronage from the early centuries CE into Late Antiquity accompanied variations in material and scale. The Met highlights the growing importance of stucco during expansion of certain monastic centres. Formal parallels with Mediterranean art should not obscure local agency or Buddhist intent. Similar drapery establishes neither a sculptor's nationality nor direct teacher-pupil transmission. Sculpture must be situated within sacred sites, donation networks and workshop resources."
+          },
+          "refs": [
+            9,
+            10
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Japon médiéval : Intan et la signature retrouvée",
+            "en": "VII. Medieval Japan: Intan and the recovered signature"
+          },
+          "body": {
+            "fr": "Le bodhisattva Jizō attribué au sculpteur Intan, conservé au Metropolitan Museum sous la notice 76084, constitue un cas important pour l'histoire de l'auteur dans les ateliers médiévaux japonais. L'institution indique que seules trois œuvres portant le nom d'Intan sont actuellement connues. Une signature située sur un élément de liaison avec le socle permet de relier cette sculpture à un fabricant nommé. La visibilité publique de l'œuvre ne correspond donc pas nécessairement à celle de sa signature : certains indices d'attribution ne deviennent accessibles qu'à l'occasion d'un examen de conservation. Le musée a annoncé en 2024 l'acquisition de cette figure et d'une représentation de divinité féminine liée au shintō. Leur rapprochement met en évidence des contextes religieux différents au sein d'un même espace culturel. L'attribution d'une œuvre à Intan ne prouve pas qu'il ait réalisé seul chaque intervention, notamment les décors ou éléments rapportés. La sculpture polychrome associe potentiellement plusieurs compétences ; le dossier historique doit rechercher les contributions attestées plutôt que projeter la notion moderne d'artiste solitaire sur l'atelier médiéval.",
+            "en": "The Jizō bodhisattva attributed to Intan, Metropolitan Museum record 76084, is an important case in the history of authorship in medieval Japanese workshops. The institution identifies only three known surviving works bearing Intan's name. A signature on a component connecting the figure to its base links the sculpture to a named maker. The public visibility of the work therefore differs from that of the signature: some attribution evidence becomes accessible only during conservation examination. In 2024 the museum announced acquisition of this figure and a female deity associated with Shintō. Their comparison highlights distinct religious settings within one cultural area. Attribution to Intan does not prove he personally performed every intervention, including decoration and separate components. Polychrome sculpture may combine several skills; historical research should identify attested contributions rather than project modern solitary authorship onto medieval workshops."
+          },
+          "refs": [
+            11,
+            12
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Madagascar : le bois sculpté comme patrimoine collectif",
+            "en": "VIII. Madagascar: carved wood as collective heritage"
+          },
+          "body": {
+            "fr": "Le savoir-faire des Zafimaniry a été inscrit en 2008 sur la Liste représentative du patrimoine culturel immatériel de l'humanité, après une première proclamation en 2003. Le dossier de l'UNESCO situe cette culture du bois dans les hautes terres du sud-est malgache et relie l'activité artisanale aux ressources forestières. L'ornementation ne concerne pas seulement les sculptures autonomes : elle investit l'habitat, les meubles et les ustensiles. Le cas met donc en question une définition de la sculpture héritée des beaux-arts occidentaux, qui isolerait une statue de son environnement architectural et quotidien. La transmission du répertoire décoratif implique un ensemble de savoirs sociaux et matériels. La sauvegarde du patrimoine ne peut se limiter à acheter et exposer des objets : les conditions d'accès aux ressources et la transmission intergénérationnelle comptent également. Le programme de sauvegarde documenté par l'UNESCO associe ainsi recherche, formation et préservation de l'environnement. Les catégories patrimoniales contemporaines ne doivent toutefois pas être présentées comme les catégories historiques employées par tous les artisans. L'enquête doit maintenir la distinction entre vocabulaire local et classification muséale.",
+            "en": "Zafimaniry woodcraft entered the Representative List of the Intangible Cultural Heritage of Humanity in 2008 after its original proclamation in 2003. UNESCO locates this wood culture in Madagascar's southeastern highlands and connects craft with forest resources. Ornament extends beyond autonomous sculpture to housing, furniture and utensils. The case challenges a Western fine-art definition that isolates statues from architecture and everyday life. Transmission of decorative repertories involves social and material knowledge. Safeguarding cannot be limited to acquiring and exhibiting objects: access to resources and intergenerational transmission also matter. UNESCO's safeguarding programme combines research, training and environmental preservation. Contemporary heritage classifications must not, however, be treated as the historical categories of every artisan. Research must distinguish local terminology from museum classification."
+          },
+          "refs": [
+            13,
+            14
           ]
         }
       ]
