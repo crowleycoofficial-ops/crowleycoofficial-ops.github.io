@@ -147,6 +147,82 @@
         {
           "title": "UNESCO — Chine, listes du patrimoine immatériel",
           "url": "https://ich.unesco.org/en/state/china-CN?info=elements-on-the-lists"
+        },
+        {
+          "title": "National Museum of China — Ancient China, Qin and Han: Economy and Daily Life",
+          "url": "https://www.chnmuseum.cn/portals/0/web/zt/gudai/en/detail4.html"
+        },
+        {
+          "title": "National Museum of China — Spring and Autumn and Warring States periods",
+          "url": "https://www.chnmuseum.cn/portals/0/web/zt/gudai/en/detail3.html"
+        },
+        {
+          "title": "Nanjing Agricultural University — Chinese Agricultural Civilization Museum",
+          "url": "https://www.icac.edu.cn/English/Chinese_Agricultural_Civilization_Museum.htm"
+        },
+        {
+          "title": "Hu Ruoxin, Liu Qin (2023), Research on typical agricultural implements in ancient China",
+          "url": "https://doi.org/10.13733/j.jcam.issn.2095-5553.2023.12.040"
+        },
+        {
+          "title": "Xinhua — Profile: Man builds solid career on iron painting, 9 January 2020",
+          "url": "https://www.xinhuanet.com/english/2020-01/09/c_138690739.htm"
+        },
+        {
+          "title": "Municipality of Wuhu — Cultural and Natural Heritage Day 2026",
+          "url": "https://www.wuhu.gov.cn/WuhuEnglish/LocalNews/41227279.html"
+        },
+        {
+          "title": "On the Artistic Characteristics and Inheritance Path of Wuhu Iron Painting (2020)",
+          "url": "https://xuebaosk.ahut.edu.cn/en/article/doi/10.3969/j.issn.1671-9247.2020.06.010"
+        },
+        {
+          "title": "Palash Vaswani, IDC IIT Bombay — Wrought Iron Craft of Bastar",
+          "url": "https://dsource.in/resource/wrought-iron-craft-bastar/introduction"
+        },
+        {
+          "title": "Intellectual Property India — Bastar Iron Craft, GI application 82",
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/82"
+        },
+        {
+          "title": "District Administration Kondagaon — One District One Product",
+          "url": "https://kondagaon.gov.in/en/one-district-one-product/"
+        },
+        {
+          "title": "IDC IIT Bombay — Bastar iron craft design gallery",
+          "url": "https://dsource.in/gallery/wrought-iron-craft-bastar"
+        },
+        {
+          "title": "Museums Victoria — Blacksmiths' Shop at Sunshine Harvester Works",
+          "url": "https://collections.museumsvictoria.com.au/articles/12669"
+        },
+        {
+          "title": "Museums Victoria — McKay Smithy Interior, c.1928, MM 128164",
+          "url": "https://collections.museumsvictoria.com.au/items/1826087"
+        },
+        {
+          "title": "Museums Victoria — Blacksmiths Operating a Forging Machine, 1950, MM 21932",
+          "url": "https://collections.museumsvictoria.com.au/items/783924"
+        },
+        {
+          "title": "Te Papa Tongarewa — Fred Brockett, Blacksmith at His Forge, B.027899",
+          "url": "https://collections.tepapa.govt.nz/object/175662"
+        },
+        {
+          "title": "MOTAT — Blacksmith's Forge",
+          "url": "https://www.motat.nz/experiences/the-forge/"
+        },
+        {
+          "title": "Museo Nacional Estancia Jesuítica de Alta Gracia — La herrería",
+          "url": "https://museoliniers.cultura.gob.ar/info/texto_herreria/"
+        },
+        {
+          "title": "SIGPA — Edith Ceferina Soza Romero, CI2796",
+          "url": "https://www.sigpa.cl/ficha-individual/edith-ceferina-soza-romero"
+        },
+        {
+          "title": "Chile Artesanía — Orfebrería/Metalistería",
+          "url": "https://chileartesania.cultura.gob.cl/disciplinas/orfebreria-metales"
         }
       ],
       "sections": [
@@ -415,6 +491,85 @@
             33,
             34,
             35
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Chine ancienne : fer et outillage agricole",
+            "en": "XX. Ancient China: iron and agricultural implements"
+          },
+          "body": {
+            "fr": "Le Musée national de Chine documente des moules à outils attribués aux Royaumes combattants, puis des socs et herses de l'époque des Han occidentaux. Ces objets permettent de distinguer production de métal, moulage et fabrication d'outils. Les maquettes modernes de machines conservées au musée ont un autre statut documentaire que les objets anciens. L'exposition universitaire de Nanjing apporte un contexte agricole plus large ; les formes d'outils sont à rapprocher des cultures, des sols et des systèmes de traction, sans établir une évolution uniforme à travers toutes les régions.",
+            "en": "The National Museum of China documents tool moulds assigned to the Warring States period and ploughshares and harrows from the Western Han. These objects distinguish metal production, casting and tool manufacture. Modern machinery models in the museum have a different evidentiary status from ancient objects. Nanjing's university exhibition provides broader agricultural context; tool forms relate to crops, soils and traction systems without implying uniform development across regions."
+          },
+          "refs": [
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. Wuhu : le dessin transposé dans le fer",
+            "en": "XXI. Wuhu: drawing translated into iron"
+          },
+          "body": {
+            "fr": "Dans l'Anhui, les tableaux de fer de Wuhu transposent des motifs issus de la peinture chinoise dans des compositions métalliques. La reconnaissance nationale de cette tradition date de 2006 selon Xinhua. Le portrait de Xu Gang publié en 2020 documente le passage du travail industriel à une activité artistique. En 2026, la municipalité présente encore ce métier dans ses manifestations patrimoniales. Cette chronologie concerne la reconnaissance et la transmission du métier ; elle ne permet pas de confirmer l'activité actuelle d'un artisan individuel.",
+            "en": "In Anhui, Wuhu iron paintings translate motifs from Chinese painting into metal compositions. Xinhua dates national recognition of the craft to 2006. Its 2020 profile of Xu Gang documents a transition from industrial work to artistic practice. In 2026 the municipality continues to feature the craft at heritage events. This chronology concerns recognition and transmission, not confirmation of any individual's present activity."
+          },
+          "refs": [
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Bastar : des objets de travail aux arts du fer",
+            "en": "XXII. Bastar: from working objects to iron arts"
+          },
+          "body": {
+            "fr": "Dans le Chhattisgarh, le lohshilp de Bastar comprend des objets décoratifs, des luminaires et des figures liés aux traditions locales. L'étude de l'IDC à l'IIT Bombay décrit le passage de la production d'outillage à un répertoire artistique diversifié. La protection par indication géographique, enregistrée sous le numéro 82, est un mécanisme juridique distinct d'un classement UNESCO. Le programme territorial de Kondagaon distingue la ferronnerie du dhokra, qui relève de la fonte à la cire perdue de métaux non ferreux. Ces activités voisines ne doivent donc pas être regroupées sous une seule technique.",
+            "en": "In Chhattisgarh, Bastar lohshilp includes decorative objects, lamps and figures connected with local traditions. The IDC IIT Bombay study describes the shift from tool production towards a varied artistic repertoire. Geographical-indication protection, recorded under application 82, is a legal mechanism distinct from UNESCO listing. Kondagaon's district programme distinguishes ironwork from dhokra, a lost-wax non-ferrous casting tradition. These neighbouring trades should not be treated as one technique."
+          },
+          "refs": [
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. Australie et Nouvelle-Zélande : la forge au service des machines",
+            "en": "XXIII. Australia and New Zealand: smithing in the service of machinery"
+          },
+          "body": {
+            "fr": "Les photographies de la collection McKay permettent de comparer un atelier rural reconstitué en 1928 et le travail en usine photographié en 1950. Elles éclairent la transformation de la production de matériel agricole en Australie. À Masterton, une photographie de Fred Brockett vers 1910 témoigne d'un atelier néo-zélandais ; le MOTAT conserve aujourd'hui une forge participant à l'entretien des collections. Il s'agit de l'histoire de la forge du fer introduite dans les économies coloniales, non d'une histoire exhaustive des techniques autochtones du Pacifique.",
+            "en": "McKay collection photographs allow comparison of a rural smithy reassembled in 1928 and factory work photographed in 1950. They illuminate changes in Australian agricultural-equipment production. In Masterton, Fred Brockett's photograph around 1910 documents a New Zealand workshop; MOTAT now maintains a forge supporting its collections. This concerns ironworking introduced into colonial economies, not a comprehensive history of Indigenous Pacific technologies."
+          },
+          "refs": [
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. Argentine et Chili : travail, architecture et création",
+            "en": "XXIV. Argentina and Chile: labour, architecture and creation"
+          },
+          "body": {
+            "fr": "Le musée de l'estancia jésuite d'Alta Gracia rappelle que la fabrication des ferrures, grilles et instruments agricoles reposait notamment sur le travail de personnes réduites en esclavage. Les réseaux d'approvisionnement en fer reliaient l'économie coloniale à des circuits transatlantiques. Dans un contexte contemporain différent, la notice chilienne d'Edith Soza Romero documente une pratique artistique et pédagogique du métal. Ces deux cas illustrent des rapports distincts entre métier, organisation sociale, identité et transmission.",
+            "en": "The museum at Alta Gracia's Jesuit estancia records the role of enslaved labour in making architectural fittings, grilles and agricultural implements. Iron supply networks linked the colonial economy to transatlantic trade. In a different contemporary context, the Chilean record of Edith Soza Romero documents an artistic and educational metalworking practice. These cases illustrate distinct relationships between craft, social organisation, identity and transmission."
+          },
+          "refs": [
+            52,
+            53,
+            54
           ]
         }
       ]

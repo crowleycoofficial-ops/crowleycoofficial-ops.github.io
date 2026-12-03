@@ -86,6 +86,46 @@
           "url": "https://pop.culture.gouv.fr/notice/memoire/IVR43_20172501235NUC4A",
           "rights": "Reproduction subject to permission; catalogue link only",
           "image": ""
+        },
+        {
+          "title": "McKay Smithy Interior",
+          "creator": "Photographer not identified in catalogue summary",
+          "date": "c. 1928",
+          "institution": "Museums Victoria",
+          "inventory": "MM 128164",
+          "url": "https://collections.museumsvictoria.com.au/items/1826087",
+          "rights": "Public Domain Mark — credit: Museums Victoria",
+          "image": "https://collections.museumsvictoria.com.au/items/1826087/media/644871/medium"
+        },
+        {
+          "title": "Blacksmiths Operating a Forging Machine",
+          "creator": "Photographer not identified in catalogue summary",
+          "date": "December 1950",
+          "institution": "Museums Victoria",
+          "inventory": "MM 21932",
+          "url": "https://collections.museumsvictoria.com.au/items/783924",
+          "rights": "Public Domain Mark — credit: Museums Victoria",
+          "image": "https://collections.museumsvictoria.com.au/items/783924/media/15341/medium"
+        },
+        {
+          "title": "Blacksmith at His Forge",
+          "creator": "Fred Brockett",
+          "date": "c. 1910",
+          "institution": "Museum of New Zealand Te Papa Tongarewa",
+          "inventory": "B.027899",
+          "url": "https://collections.tepapa.govt.nz/object/175662",
+          "rights": "No Known Copyright Restrictions — institutional record only",
+          "image": ""
+        },
+        {
+          "title": "Model of Ancient Chinese plough",
+          "creator": "Maker not established",
+          "date": "Model of an ancient implement",
+          "institution": "Science Museum Group",
+          "inventory": "1926-820",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co38801/model-of-ancient-chinese-plough-farming-ploughs-agricultural-equipment",
+          "rights": "Catalogue record only / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -1240,6 +1280,132 @@
           "url": "https://aps.sn/les-metiers-de-la-forge-se-cherchent-un-souffle-de-modernite-a-kaffrine/",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Xu Gang",
+          "country": {
+            "fr": "Chine",
+            "en": "China"
+          },
+          "specialty": {
+            "fr": "Ferronnerie artistique, tableaux de fer",
+            "en": "Artistic ironwork, iron painting"
+          },
+          "evidence": {
+            "fr": "Wuhu, Anhui ; ancien ouvrier de la métallurgie, portrait publié par Xinhua en janvier 2020. Activité actuelle non vérifiée.",
+            "en": "Wuhu, Anhui; former metalworker profiled by Xinhua in January 2020. Current activity unverified."
+          },
+          "url": "https://www.xinhuanet.com/english/2020-01/09/c_138690739.htm",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Tiju Ram Vishwakarma",
+          "country": {
+            "fr": "Inde",
+            "en": "India"
+          },
+          "specialty": {
+            "fr": "Lohshilp, ferronnerie d'art de Bastar",
+            "en": "Lohshilp, Bastar artistic ironwork"
+          },
+          "evidence": {
+            "fr": "Kondagaon ; artisan identifié dans les crédits de l'étude de Palash Vaswani, IDC IIT Bombay. Activité actuelle non vérifiée.",
+            "en": "Kondagaon; craftsperson identified in Palash Vaswani's IDC IIT Bombay study credits. Current activity unverified."
+          },
+          "url": "https://dsource.in/resource/wrought-iron-craft-bastar/credits",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "David Wood — Bent Metal",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Sculpture et ferronnerie architecturale",
+            "en": "Sculpture and architectural ironwork"
+          },
+          "evidence": {
+            "fr": "Référencé dans l'annuaire artistique de Port Phillip, pour ses réalisations en métal dans l'espace public.",
+            "en": "Listed in Port Phillip's artist directory for public-space metalwork."
+          },
+          "url": "https://www.portphillip.vic.gov.au/explore-the-city/arts-and-entertainment/public-art/urban-artist-directory/david-wood",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Will Maguire",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Forge artistique et sculpture",
+            "en": "Artistic blacksmithing and sculpture"
+          },
+          "evidence": {
+            "fr": "Nouvelle-Galles du Sud ; œuvre Contrary Man présentée au Woollahra Small Sculpture Prize en 2018. Situation actuelle non vérifiée.",
+            "en": "New South Wales; Contrary Man exhibited at the 2018 Woollahra Small Sculpture Prize. Current status unverified."
+          },
+          "url": "https://sculptureprize.woollahra.nsw.gov.au/sculptures/2018/contrary_man",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Noel Gregg",
+          "country": {
+            "fr": "Nouvelle-Zélande",
+            "en": "New Zealand"
+          },
+          "specialty": {
+            "fr": "Ferronnerie d'art et sculpture",
+            "en": "Artistic ironwork and sculpture"
+          },
+          "evidence": {
+            "fr": "Parcours documenté par l'Université de Canterbury en 2023 ; président fondateur de l'Artist Blacksmith Association of New Zealand. Activité actuelle non vérifiée.",
+            "en": "Career documented by the University of Canterbury in 2023; founding president of the Artist Blacksmith Association of New Zealand. Current activity unverified."
+          },
+          "url": "https://www.canterbury.ac.nz/about-uc/what-we-do/uc-in-the-community/exhibitions-and-collections/sculpture-trail/artists/noel-gregg--new-zealander--",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Oliver Stretton-Pow",
+          "country": {
+            "fr": "Nouvelle-Zélande",
+            "en": "New Zealand"
+          },
+          "specialty": {
+            "fr": "Sculpture et travail artistique du métal",
+            "en": "Sculpture and artistic metalwork"
+          },
+          "evidence": {
+            "fr": "Son parcours publié sur son site retrace ses débuts à la forge du Stone Store de Kerikeri et son travail entre la Nouvelle-Zélande et l'Australie.",
+            "en": "His published biography traces his early work at Kerikeri's Stone Store forge and his practice across New Zealand and Australia."
+          },
+          "url": "https://oliverstrettonpow.com/bio/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Edith Ceferina Soza Romero",
+          "country": {
+            "fr": "Chili",
+            "en": "Chile"
+          },
+          "specialty": {
+            "fr": "Sculpture métallique et repoussé",
+            "en": "Metal sculpture and repoussé"
+          },
+          "evidence": {
+            "fr": "Arica ; inscrite au SIGPA en 2016, notice CI2796, qui documente sa pratique et son enseignement. Activité actuelle non vérifiée.",
+            "en": "Arica; registered in SIGPA in 2016, record CI2796, documenting her practice and teaching. Current activity unverified."
+          },
+          "url": "https://www.sigpa.cl/ficha-individual/edith-ceferina-soza-romero",
+          "status": "historical",
+          "checked": "2026-12-03"
         }
       ],
       "workshop": [
@@ -1963,6 +2129,188 @@
             "en": "Municipal report of 21 October 2026 on industry modernisation."
           },
           "url": "https://www.yangjiang.gov.cn/yj/ywdt/bmzx/content/post_987866.html"
+        },
+        {
+          "id": "china-han",
+          "kind": {
+            "fr": "Musée · Chine",
+            "en": "Museum · China"
+          },
+          "title": "National Museum of China — Qin et Han",
+          "description": {
+            "fr": "Collections archéologiques relatives au fer, aux outils agricoles et à l'économie antique.",
+            "en": "Archaeological collections on iron, farm tools and ancient economies."
+          },
+          "url": "https://www.chnmuseum.cn/portals/0/web/zt/gudai/en/detail4.html"
+        },
+        {
+          "id": "nanjing-agriculture",
+          "kind": {
+            "fr": "Musée universitaire · Chine",
+            "en": "University museum · China"
+          },
+          "title": "Chinese Agricultural Civilization Museum",
+          "description": {
+            "fr": "Collection universitaire d'outillage agricole, ouverte en 2004 à Nanjing.",
+            "en": "University collection of agricultural implements, opened in 2004 in Nanjing."
+          },
+          "url": "https://www.icac.edu.cn/English/Chinese_Agricultural_Civilization_Museum.htm"
+        },
+        {
+          "id": "china-tools-study",
+          "kind": {
+            "fr": "Bibliographie · Chine",
+            "en": "Bibliography · China"
+          },
+          "title": "Hu Ruoxin & Liu Qin — Research on typical agricultural implements in ancient China",
+          "description": {
+            "fr": "Étude publiée en 2023 dans le Journal of Chinese Agricultural Mechanization ; DOI vérifiable.",
+            "en": "2023 study in the Journal of Chinese Agricultural Mechanization; verifiable DOI."
+          },
+          "url": "https://doi.org/10.13733/j.jcam.issn.2095-5553.2023.12.040"
+        },
+        {
+          "id": "wuhu-iron",
+          "kind": {
+            "fr": "Patrimoine · Chine",
+            "en": "Heritage · China"
+          },
+          "title": "Wuhu — tableaux de fer",
+          "description": {
+            "fr": "Compte rendu municipal de la journée du patrimoine de 2026, incluant la ferronnerie artistique.",
+            "en": "Municipal report of the 2026 heritage day, including artistic ironwork."
+          },
+          "url": "https://www.wuhu.gov.cn/WuhuEnglish/LocalNews/41227279.html"
+        },
+        {
+          "id": "wuhu-study",
+          "kind": {
+            "fr": "Bibliographie · Chine",
+            "en": "Bibliography · China"
+          },
+          "title": "On the Artistic Characteristics and Inheritance Path of Wuhu Iron Painting",
+          "description": {
+            "fr": "Article universitaire de 2020 sur la création et la transmission du métier.",
+            "en": "2020 academic article on artistic production and craft transmission."
+          },
+          "url": "https://xuebaosk.ahut.edu.cn/en/article/doi/10.3969/j.issn.1671-9247.2020.06.010"
+        },
+        {
+          "id": "bastar-gi",
+          "kind": {
+            "fr": "Registre · Inde",
+            "en": "Register · India"
+          },
+          "title": "Bastar Iron Craft — GI 82",
+          "description": {
+            "fr": "Notice officielle de l'indication géographique de la ferronnerie de Bastar.",
+            "en": "Official geographical-indication record for Bastar ironwork."
+          },
+          "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/82"
+        },
+        {
+          "id": "bastar-iit",
+          "kind": {
+            "fr": "Documentation · Inde",
+            "en": "Documentation · India"
+          },
+          "title": "IIT Bombay — Wrought Iron Craft of Bastar",
+          "description": {
+            "fr": "Dossier de Palash Vaswani sur l'histoire, les artisans et les objets.",
+            "en": "Palash Vaswani's dossier on history, artisans and objects."
+          },
+          "url": "https://dsource.in/resource/wrought-iron-craft-bastar/introduction"
+        },
+        {
+          "id": "bastar-gallery",
+          "kind": {
+            "fr": "Iconographie · Inde",
+            "en": "Imagery · India"
+          },
+          "title": "IIT Bombay — Bastar Design Gallery",
+          "description": {
+            "fr": "Galerie documentaire de luminaires, figures et objets d'art ; consultation sur le site source.",
+            "en": "Documentary gallery of lighting, figures and art objects; view on source website."
+          },
+          "url": "https://dsource.in/gallery/wrought-iron-craft-bastar"
+        },
+        {
+          "id": "kondagaon",
+          "kind": {
+            "fr": "Filière · Inde",
+            "en": "Craft economy · India"
+          },
+          "title": "Kondagaon — One District One Product",
+          "description": {
+            "fr": "Programme territorial distinguant notamment le fer forgé et la fonte de métal non ferreux.",
+            "en": "District programme distinguishing wrought iron and non-ferrous casting."
+          },
+          "url": "https://kondagaon.gov.in/en/one-district-one-product/"
+        },
+        {
+          "id": "sunshine-forge",
+          "kind": {
+            "fr": "Archives · Australie",
+            "en": "Archive · Australia"
+          },
+          "title": "Museums Victoria — Sunshine Harvester Works",
+          "description": {
+            "fr": "Dossier historique de la forge industrielle de l'usine d'équipement agricole.",
+            "en": "Historical dossier on the agricultural-equipment factory's industrial smithy."
+          },
+          "url": "https://collections.museumsvictoria.com.au/articles/12669"
+        },
+        {
+          "id": "motat",
+          "kind": {
+            "fr": "Musée · Nouvelle-Zélande",
+            "en": "Museum · New Zealand"
+          },
+          "title": "MOTAT — Blacksmith's Forge",
+          "description": {
+            "fr": "Atelier patrimonial associé à l'entretien des collections techniques.",
+            "en": "Heritage workshop associated with maintenance of technical collections."
+          },
+          "url": "https://www.motat.nz/experiences/the-forge/"
+        },
+        {
+          "id": "te-papa-forge",
+          "kind": {
+            "fr": "Archives · Nouvelle-Zélande",
+            "en": "Archive · New Zealand"
+          },
+          "title": "Te Papa — Blacksmith at His Forge",
+          "description": {
+            "fr": "Photographie de Fred Brockett vers 1910 ; notice B.027899.",
+            "en": "Fred Brockett photograph, c.1910; record B.027899."
+          },
+          "url": "https://collections.tepapa.govt.nz/object/175662"
+        },
+        {
+          "id": "alta-gracia",
+          "kind": {
+            "fr": "Musée · Argentine",
+            "en": "Museum · Argentina"
+          },
+          "title": "Estancia Jesuítica de Alta Gracia — La herrería",
+          "description": {
+            "fr": "Exposition sur le travail du fer, les outils et le système colonial, incluant l'esclavage.",
+            "en": "Exhibition on ironwork, tools and the colonial economy, including slavery."
+          },
+          "url": "https://museoliniers.cultura.gob.ar/info/texto_herreria/"
+        },
+        {
+          "id": "chile-metals",
+          "kind": {
+            "fr": "Registre · Chili",
+            "en": "Register · Chile"
+          },
+          "title": "Chile Artesanía — Orfebrería / Metalistería",
+          "description": {
+            "fr": "Présentation officielle des métiers du métal et de leurs traditions régionales.",
+            "en": "Official overview of metal crafts and regional traditions."
+          },
+          "url": "https://chileartesania.cultura.gob.cl/disciplinas/orfebreria-metales"
         }
       ]
     },
