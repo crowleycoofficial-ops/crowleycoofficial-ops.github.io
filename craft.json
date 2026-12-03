@@ -7519,6 +7519,209 @@
               "url": "https://fem-online.de/en/layer-systems-and-coatings/"
             }
           ]
+        },
+        {
+          "id": "optical-metamaterials",
+          "title": {
+            "fr": "Métamatériaux optiques et plasmonique",
+            "en": "Optical metamaterials and plasmonics"
+          },
+          "body": {
+            "fr": "Une métasurface optique organise des éléments dont les dimensions peuvent être inférieures à la longueur d'onde afin de modifier amplitude, phase ou polarisation. Une résonance plasmonique localisée correspond à l'oscillation collective des électrons de conduction d'une nanostructure métallique. Dans l'approximation quasistatique d'une petite sphère isolée, plongée dans un diélectrique non absorbant de permittivité εd, la condition approximative de résonance dipolaire est Re(εm)≈−2εd. La géométrie, les pertes, la dispersion et les interactions entre particules limitent ce modèle. Les résonances diélectriques de Mie offrent d'autres mécanismes de coloration. Pour une parure, mesurer spectre, angle, rugosité, stabilité et adhérence du décor avant d'extrapoler les résultats sur éprouvettes planes. Aucun bijou expérimental n'est présenté ici comme commercialisé.",
+            "en": "An optical metasurface arranges elements that may be smaller than the wavelength to modify amplitude, phase or polarization. Localized plasmon resonance is a collective oscillation of conduction electrons in a metallic nanostructure. In the quasistatic approximation for an isolated small sphere in a nonabsorbing dielectric of permittivity εd, the approximate dipolar resonance condition is Re(εm)≈−2εd. Geometry, losses, dispersion and particle interactions limit this model. Dielectric Mie resonances provide alternative colour mechanisms. Jewellery evaluation should measure spectrum, angle, roughness, stability and coating adhesion before extrapolating from flat specimens. No experimental jewel is represented here as a commercial product."
+          },
+          "sources": [
+            {
+              "title": "Nanophotonic Structural Colors — ACS Photonics (2021)",
+              "url": "https://doi.org/10.1021/acsphotonics.0c00947"
+            },
+            {
+              "title": "Wang et al. — Structural color generation: from layered thin films to optical metasurfaces (2023)",
+              "url": "https://doi.org/10.1515/nanoph-2022-0063"
+            },
+            {
+              "title": "Lee et al. — Plasmonic- and dielectric-based structural coloring (2018)",
+              "url": "https://doi.org/10.1186/s40580-017-0133-y"
+            }
+          ]
+        },
+        {
+          "id": "photonic-crystals",
+          "title": {
+            "fr": "Couleurs structurelles et cristaux photoniques",
+            "en": "Structural colours and photonic crystals"
+          },
+          "body": {
+            "fr": "Un cristal photonique est une modulation périodique des propriétés diélectriques, susceptible de produire des bandes de fréquences interdites ou des bandes de réflexion. Un empilement diélectrique unidimensionnel idéal présente un centre de bande de Bragg approximatif λB≈2(n₁d₁+n₂d₂) à incidence normale pour une conception de premier ordre. Cette relation ne prédit pas la largeur de bande, la couleur perceptuelle ou les effets de courbure. La couleur structurelle peut aussi résulter de réseaux diffractifs, de résonateurs isolés ou d'interférences sans périodicité à longue distance. Les revues de 2025 et 2026 traitent des couleurs actives, des mesures colorimétriques et de la dépendance angulaire. La validation doit documenter spectres, éclairage, géométrie, dispersion et durabilité ; un échantillon coloré n'est pas nécessairement un cristal photonique.",
+            "en": "A photonic crystal is a periodic modulation of dielectric properties that may produce forbidden frequency ranges or reflection bands. An ideal one-dimensional dielectric stack has an approximate Bragg band centre λB≈2(n₁d₁+n₂d₂) at normal incidence for a first-order design. This relation does not predict bandwidth, perceived colour or curvature effects. Structural colour can also arise from gratings, isolated resonators or interference without long-range periodicity. Reviews from 2025 and 2026 discuss active colour, colorimetric measurements and angular dependence. Validation should document spectra, illumination, geometry, dispersion and durability; a coloured sample is not necessarily a photonic crystal."
+          },
+          "sources": [
+            {
+              "title": "Yu, Ku & Chung — Advances in Structural Colors (2026)",
+              "url": "https://doi.org/10.3390/nano16161031"
+            },
+            {
+              "title": "Structural Colors Go Active (2025)",
+              "url": "https://doi.org/10.1002/advs.202413027"
+            },
+            {
+              "title": "Li, Li & Song — Structural-color materials based on total internal reflection (2026)",
+              "url": "https://doi.org/10.1016/j.revmat.2026.100329"
+            },
+            {
+              "title": "Wang et al. — Structural color generation: from layered thin films to optical metasurfaces (2023)",
+              "url": "https://doi.org/10.1515/nanoph-2022-0063"
+            }
+          ]
+        },
+        {
+          "id": "multimaterial-printing",
+          "title": {
+            "fr": "Impression 3D multi-matériaux et impression 4D",
+            "en": "Multimaterial 3D printing and 4D printing"
+          },
+          "body": {
+            "fr": "L'impression multi-matériaux distribue des compositions ou propriétés distinctes dans un volume fabriqué. L'impression 4D ajoute une évolution programmée de la forme ou de la fonction sous stimulus. Les travaux du MIT Self-Assembly Lab et les revues spécialisées documentent les structures actives à base de polymères, composites et matériaux à mémoire. Une architecture bimatière peut convertir une différence de déformation libre Δε en courbure ; la valeur réelle dépend des épaisseurs, modules et conditions aux limites. Une transformation unique n'implique pas une réversibilité cyclique. Les contraintes de joaillerie comprennent les interfaces, la tenue des gemmes, les tolérances, la température de contact et le vieillissement. Les démonstrateurs multimatières du MIT ne constituent pas une qualification industrielle de métaux précieux imprimés ensemble.",
+            "en": "Multimaterial printing distributes distinct compositions or properties through a fabricated volume. 4D printing adds programmed evolution of shape or function under a stimulus. MIT Self-Assembly Lab and specialist reviews document active structures based on polymers, composites and shape-memory materials. A bilayer architecture can convert a difference in free strain Δε into curvature; actual curvature depends on thicknesses, moduli and boundary conditions. A one-way transformation does not imply cyclic reversibility. Jewellery constraints include interfaces, stone retention, tolerances, contact temperature and ageing. MIT multimaterial demonstrators do not qualify simultaneous printing of precious metals for industrial use."
+          },
+          "sources": [
+            {
+              "title": "MIT Self-Assembly Lab — 4D Printing",
+              "url": "https://selfassemblylab.mit.edu/4d-printing/"
+            },
+            {
+              "title": "4D Printing: A Comprehensive Review of Technologies, Materials, Stimuli, Design, and Emerging Applications (2025)",
+              "url": "https://doi.org/10.1021/acs.chemrev.4c00070"
+            },
+            {
+              "title": "Multi-Material 3D and 4D Printing: A Survey (2020)",
+              "url": "https://doi.org/10.1002/advs.201902307"
+            },
+            {
+              "title": "Multimaterial actinic spatial control 3D and 4D printing (2019)",
+              "url": "https://www.nature.com/articles/s41467-019-08639-7"
+            },
+            {
+              "title": "MIT News — This 3D printer can watch itself fabricate objects (2023)",
+              "url": "https://news.mit.edu/2023/3d-printer-can-watch-itself-fabricate-objects-1115"
+            }
+          ]
+        },
+        {
+          "id": "kinetic-electronics",
+          "title": {
+            "fr": "Joaillerie cinétique et électronique embarquée",
+            "en": "Kinetic jewellery and embedded electronics"
+          },
+          "body": {
+            "fr": "Le bijou cinétique peut être passif, articulé manuellement ou actionné. Kino du MIT Media Lab documente des robots portables sur vêtement capables de participer à des compositions reconfigurables, dont broche et collier. Ce démonstrateur n'est pas une gamme de bijoux disponible à la vente. Un système embarqué associe énergie, commande, capteurs éventuels, actionneur et structure mécanique. L'énergie disponible E≈UQ pour une batterie de tension nominale U et capacité Q exprimée en Ah donne des Wh ; l'autonomie idéale E/Pmoy doit être corrigée des pertes, des pointes de courant et de la capacité réellement utilisable. Le choix du mouvement dépend de l'encombrement, de la fatigue, du risque de pincement, de l'échauffement et des conditions de maintenance.",
+            "en": "Kinetic jewellery can be passive, manually articulated or actuated. MIT Media Lab's Kino documents clothing-worn robots involved in reconfigurable compositions, including a brooch and necklace. This demonstrator is not a retail jewellery range. An embedded system combines energy, control, optional sensors, actuator and mechanical structure. Approximate available energy E≈UQ for a battery of nominal voltage U and capacity Q in Ah yields Wh; ideal endurance E/Pavg must be adjusted for losses, current peaks and usable capacity. Movement choices depend on envelope, fatigue, pinching, heating and maintenance conditions."
+          },
+          "sources": [
+            {
+              "title": "MIT Media Lab — Kino: kinetic wearable",
+              "url": "https://www.media.mit.edu/projects/kino-kinetic-wearable/overview/"
+            },
+            {
+              "title": "MIT CSAIL — MultiFab (2015)",
+              "url": "https://www.csail.mit.edu/news/multifab-3d-prints-record-10-materials-once-no-assembly-required"
+            },
+            {
+              "title": "Skin-Integrated Wearable Electronics: A Dual-Interface Perspective (2026)",
+              "url": "https://doi.org/10.1002/sys3.70013"
+            }
+          ]
+        },
+        {
+          "id": "flexible-wearables",
+          "title": {
+            "fr": "Microélectronique flexible et capteurs portables",
+            "en": "Flexible microelectronics and wearable sensors"
+          },
+          "body": {
+            "fr": "La flexibilité en flexion et l'extensibilité en traction sont deux propriétés distinctes. Dans un modèle homogène de plaque mince en flexion pure, la déformation superficielle vaut approximativement ε=t/(2R), avec épaisseur t et rayon R de la fibre neutre. Un empilement hétérogène exige le calcul de sa fibre neutre réelle. Les pistes serpentines, les îlots rigides et les substrats souples peuvent répartir les déformations. Les capteurs résistifs se décrivent notamment par GF=(ΔR/R₀)/ε dans un domaine caractérisé. Les capteurs optiques de photopléthysmographie, de température et inertiels permettent d'autres mesures. La sueur, le mouvement, la pression de contact, l'hystérésis et la dérive affectent la qualité du signal. Les mesures physiologiques d'un bijou grand public ne constituent pas à elles seules un diagnostic médical.",
+            "en": "Bending flexibility and tensile stretchability are distinct properties. In a homogeneous thin plate under pure bending, surface strain is approximately ε=t/(2R), with thickness t and neutral-axis radius R. A heterogeneous stack requires its actual neutral axis to be calculated. Serpentine traces, rigid islands and soft substrates can distribute strain. Resistive sensors may be described by GF=(ΔR/R₀)/ε over a characterised range. Optical photoplethysmography, temperature and inertial sensors provide other measurements. Sweat, motion, contact pressure, hysteresis and drift affect signal quality. Consumer jewellery physiological measurements do not alone establish a medical diagnosis."
+          },
+          "sources": [
+            {
+              "title": "Skin-Integrated Wearable Electronics: A Dual-Interface Perspective (2026)",
+              "url": "https://doi.org/10.1002/sys3.70013"
+            },
+            {
+              "title": "Tabrizi et al. — Flexible Resistive Sensors for Wearable and Ergonomics Applications (2026)",
+              "url": "https://doi.org/10.3390/s26082563"
+            },
+            {
+              "title": "Design, Fabrication, and Application of Large-Area Flexible Pressure and Strain Sensor Arrays (2025)",
+              "url": "https://doi.org/10.3390/mi16030330"
+            },
+            {
+              "title": "Ultrathin Soft Wearable Sensor Materials and Structures (2025)",
+              "url": "https://doi.org/10.1021/acsami.5c14329"
+            },
+            {
+              "title": "Svensson et al. — Validity and reliability of Oura Ring Gen3 versus ambulatory polysomnography (2024)",
+              "url": "https://doi.org/10.1016/j.sleep.2024.01.020"
+            }
+          ]
+        },
+        {
+          "id": "mems-microfabrication",
+          "title": {
+            "fr": "Microfabrication et MEMS : du capteur à son encapsulation",
+            "en": "Microfabrication and MEMS: from sensor to packaging"
+          },
+          "body": {
+            "fr": "Les MEMS intègrent des structures mécaniques micrométriques et leurs moyens de transduction. La microfabrication combine selon le procédé lithographie, dépôts, gravure, libération de structures et encapsulation. Un accéléromètre peut utiliser une masse mobile et une lecture capacitive ; le modèle idéal C=εA/g suppose deux plaques parallèles de surface A, séparation g et permittivité ε, sans effets de bord. NIST documente aussi des accéléromètres à lecture optomécanique. Le CEA-Leti a annoncé le 9 juin 2026 l'accès à LUMIK, plateforme de prototypage intégrant MEMS et photonique silicium sur une puce. La date de candidature à la première fabrication annoncée était le 20 novembre 2026, déjà passée lors de cette notice. Les contraintes de mise en boîtier, d'humidité, de chocs et d'étalonnage ne disparaissent pas avec la miniaturisation.",
+            "en": "MEMS integrate micrometre-scale mechanical structures and transducers. Depending on the process, microfabrication combines lithography, deposition, etching, structural release and packaging. An accelerometer may use a moving proof mass and capacitive readout; ideal C=εA/g assumes parallel plates of area A, gap g and permittivity ε, excluding fringe effects. NIST also documents optomechanical readout accelerometers. On 9 June 2026 CEA-Leti announced access to LUMIK, a prototyping platform integrating MEMS and silicon photonics on one chip. The announced first-run submission deadline was 20 November 2026, already past when this record was written. Packaging, humidity, shock and calibration constraints remain despite miniaturisation."
+          },
+          "sources": [
+            {
+              "title": "NIST — Optomechanical Accelerometers",
+              "url": "https://www.nist.gov/noac/technology/mass-force-and-acceleration/optomechanical-accelerometers"
+            },
+            {
+              "title": "CEA-Leti — Opens Access to LUMIK Technology for Prototyping Next-Generation Sensors (9 June 2026)",
+              "url": "https://www.leti-cea.com/cea-tech/leti/english/Pages/What's-On/News/LUMIK-Technology.aspx"
+            }
+          ]
+        },
+        {
+          "id": "augmented-jewellery",
+          "title": {
+            "fr": "Joaillerie augmentée et interfaces homme-machine",
+            "en": "Augmented jewellery and human–machine interfaces"
+          },
+          "body": {
+            "fr": "Un bijou-interface convertit une interaction volontaire, tactile ou gestuelle en commande et peut fournir un retour visuel ou haptique. NailO explore une interface portée sur l'ongle ; DuoSkin associe l'esthétique des tatouages métalliques à des fonctions électroniques. Les revues sur les interfaces conformables à la peau examinent la reconnaissance gestuelle, le traitement du signal et l'intégration mécanique. Les communications NFC et BLE répondent à des besoins différents d'énergie, portée et débit ; aucune fonction de reconnaissance n'implique une lecture des pensées. Une architecture de référence sépare acquisition, calibration, traitement, décision et retour à l'utilisateur. Mesurer taux d'erreurs, latence, autonomie, confort et robustesse au changement d'utilisateur. Les données doivent être minimisées, accessibles à leur porteur et protégées ; la sécurité d'un échange radio ne découle pas de la forme du bijou. Les bagues connectées commercialisées et les prototypes de recherche sont documentés séparément.",
+            "en": "Interface jewellery converts voluntary touch or gesture into commands and may provide visual or haptic feedback. NailO explores a fingernail-worn interface; DuoSkin combines metallic temporary-tattoo aesthetics with electronic functions. Reviews of skin-conformal interfaces examine gesture recognition, signal processing and mechanical integration. NFC and BLE address different energy, range and throughput requirements; recognition does not imply mind reading. A reference architecture separates acquisition, calibration, processing, decision and user feedback. Measure error rates, latency, endurance, comfort and robustness across users. Data should be minimised, accessible to the wearer and protected; radio security does not follow from jewellery shape. Commercial smart rings and research prototypes are documented separately."
+          },
+          "sources": [
+            {
+              "title": "MIT Media Lab — NailO",
+              "url": "https://www-prod.media.mit.edu/projects/nailo/overview/"
+            },
+            {
+              "title": "MIT Media Lab — DuoSkin",
+              "url": "https://www.media.mit.edu/projects/2ndskin/overview/"
+            },
+            {
+              "title": "Skin-conformal electronics for intelligent gesture recognition (2025)",
+              "url": "https://www.nature.com/articles/s44287-025-00215-0"
+            },
+            {
+              "title": "Skin-Integrated Wearable Electronics: A Dual-Interface Perspective (2026)",
+              "url": "https://doi.org/10.1002/sys3.70013"
+            },
+            {
+              "title": "Oura — Science et recherche",
+              "url": "https://ouraring.com/fr/science-and-research"
+            },
+            {
+              "title": "Smart Ring in Clinical Medicine: A Systematic Review (2025)",
+              "url": "https://doi.org/10.3390/biomimetics10120819"
+            }
+          ]
         }
       ],
       "resources": [
@@ -9094,6 +9297,331 @@
             "en": "Functional and decorative coatings."
           },
           "url": "https://fem-online.de/en/layer-systems-and-coatings/"
+        },
+        {
+          "id": "nanophotonic-colors",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Nanophotonic Structural Colors — ACS Photonics (2021)",
+          "description": {
+            "fr": "Résonances optiques et couleurs nanophotoniques.",
+            "en": "Optical resonances and nanophotonic colours."
+          },
+          "url": "https://doi.org/10.1021/acsphotonics.0c00947"
+        },
+        {
+          "id": "optical-metasurfaces",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Wang et al. — Structural color generation: from layered thin films to optical metasurfaces (2023)",
+          "description": {
+            "fr": "Revue des couches minces et métasurfaces.",
+            "en": "Review of thin films and metasurfaces."
+          },
+          "url": "https://doi.org/10.1515/nanoph-2022-0063"
+        },
+        {
+          "id": "plasmonic-dielectric",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Lee et al. — Plasmonic- and dielectric-based structural coloring (2018)",
+          "description": {
+            "fr": "Revue des mécanismes plasmoniques et diélectriques.",
+            "en": "Review of plasmonic and dielectric mechanisms."
+          },
+          "url": "https://doi.org/10.1186/s40580-017-0133-y"
+        },
+        {
+          "id": "structural-color-review",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Yu, Ku & Chung — Advances in Structural Colors (2026)",
+          "description": {
+            "fr": "Revue 2026, caractérisation quantitative et dépendance angulaire.",
+            "en": "2026 review, quantitative characterisation and angular response."
+          },
+          "url": "https://doi.org/10.3390/nano16161031"
+        },
+        {
+          "id": "active-color",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Structural Colors Go Active (2025)",
+          "description": {
+            "fr": "Revue des stratégies de modulation de couleurs.",
+            "en": "Review of colour modulation strategies."
+          },
+          "url": "https://doi.org/10.1002/advs.202413027"
+        },
+        {
+          "id": "tir-structural-color",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Li, Li & Song — Structural-color materials based on total internal reflection (2026)",
+          "description": {
+            "fr": "Revue d'octobre 2026 sur les interfaces courbes et interférences.",
+            "en": "October 2026 review of curved interfaces and interference."
+          },
+          "url": "https://doi.org/10.1016/j.revmat.2026.100329"
+        },
+        {
+          "id": "mit-printing",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "MIT Self-Assembly Lab — 4D Printing",
+          "description": {
+            "fr": "Projet de fabrication programmable du MIT.",
+            "en": "MIT programmable manufacturing project."
+          },
+          "url": "https://selfassemblylab.mit.edu/4d-printing/"
+        },
+        {
+          "id": "four-d-review",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "4D Printing: A Comprehensive Review of Technologies, Materials, Stimuli, Design, and Emerging Applications (2025)",
+          "description": {
+            "fr": "Revue des matériaux actifs et stimuli.",
+            "en": "Review of active materials and stimuli."
+          },
+          "url": "https://doi.org/10.1021/acs.chemrev.4c00070"
+        },
+        {
+          "id": "multi-print-survey",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Multi-Material 3D and 4D Printing: A Survey (2020)",
+          "description": {
+            "fr": "Revue des procédés multi-matériaux.",
+            "en": "Multimaterial process survey."
+          },
+          "url": "https://doi.org/10.1002/advs.201902307"
+        },
+        {
+          "id": "actinic-printing",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Multimaterial actinic spatial control 3D and 4D printing (2019)",
+          "description": {
+            "fr": "Recherche sur le contrôle spatial de composition par lumière.",
+            "en": "Research on spatial composition control using light."
+          },
+          "url": "https://www.nature.com/articles/s41467-019-08639-7"
+        },
+        {
+          "id": "vision-printing",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "MIT News — This 3D printer can watch itself fabricate objects (2023)",
+          "description": {
+            "fr": "Démonstrateur de fabrication avec rétroaction optique.",
+            "en": "Manufacturing demonstrator with optical feedback."
+          },
+          "url": "https://news.mit.edu/2023/3d-printer-can-watch-itself-fabricate-objects-1115"
+        },
+        {
+          "id": "multifab",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "MIT CSAIL — MultiFab (2015)",
+          "description": {
+            "fr": "Prototype MIT de fabrication multi-matériaux, 2015.",
+            "en": "MIT multimaterial manufacturing prototype, 2015."
+          },
+          "url": "https://www.csail.mit.edu/news/multifab-3d-prints-record-10-materials-once-no-assembly-required"
+        },
+        {
+          "id": "kino",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "MIT Media Lab — Kino: kinetic wearable",
+          "description": {
+            "fr": "Démonstrateur de parure cinétique et robotique vestimentaire.",
+            "en": "Kinetic adornment and clothing robotics demonstrator."
+          },
+          "url": "https://www.media.mit.edu/projects/kino-kinetic-wearable/overview/"
+        },
+        {
+          "id": "duoskin",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "MIT Media Lab — DuoSkin",
+          "description": {
+            "fr": "Prototype de dispositifs électroniques inspirés de la parure.",
+            "en": "Prototype jewellery-inspired electronic devices."
+          },
+          "url": "https://www.media.mit.edu/projects/2ndskin/overview/"
+        },
+        {
+          "id": "nailo",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "MIT Media Lab — NailO",
+          "description": {
+            "fr": "Prototype d'interface portée sur l'ongle.",
+            "en": "Fingernail-worn interface prototype."
+          },
+          "url": "https://www-prod.media.mit.edu/projects/nailo/overview/"
+        },
+        {
+          "id": "skin-interface",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Skin-Integrated Wearable Electronics: A Dual-Interface Perspective (2026)",
+          "description": {
+            "fr": "Revue 2026 des interfaces peau-capteur et communications.",
+            "en": "2026 review of skin-sensor interfaces and communications."
+          },
+          "url": "https://doi.org/10.1002/sys3.70013"
+        },
+        {
+          "id": "flexible-resistive",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Tabrizi et al. — Flexible Resistive Sensors for Wearable and Ergonomics Applications (2026)",
+          "description": {
+            "fr": "Revue systématique des capteurs résistifs souples, avril 2026.",
+            "en": "Systematic review of flexible resistive sensors, April 2026."
+          },
+          "url": "https://doi.org/10.3390/s26082563"
+        },
+        {
+          "id": "flexible-arrays",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Design, Fabrication, and Application of Large-Area Flexible Pressure and Strain Sensor Arrays (2025)",
+          "description": {
+            "fr": "Revue des réseaux de capteurs de pression et déformation.",
+            "en": "Review of pressure and strain sensor arrays."
+          },
+          "url": "https://doi.org/10.3390/mi16030330"
+        },
+        {
+          "id": "ultrathin-wearables",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Ultrathin Soft Wearable Sensor Materials and Structures (2025)",
+          "description": {
+            "fr": "Revue sur la conformité mécanique et les capteurs ultrafins.",
+            "en": "Review of mechanical conformity and ultrathin sensors."
+          },
+          "url": "https://doi.org/10.1021/acsami.5c14329"
+        },
+        {
+          "id": "gesture-recognition",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Skin-conformal electronics for intelligent gesture recognition (2025)",
+          "description": {
+            "fr": "Revue des interfaces conformables et de la reconnaissance gestuelle.",
+            "en": "Review of conformal interfaces and gesture recognition."
+          },
+          "url": "https://www.nature.com/articles/s44287-025-00215-0"
+        },
+        {
+          "id": "nist-mems",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "NIST — Optomechanical Accelerometers",
+          "description": {
+            "fr": "Accéléromètres et lecture optomécanique.",
+            "en": "Accelerometers and optomechanical readout."
+          },
+          "url": "https://www.nist.gov/noac/technology/mass-force-and-acceleration/optomechanical-accelerometers"
+        },
+        {
+          "id": "leti-lumik",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "CEA-Leti — Opens Access to LUMIK Technology for Prototyping Next-Generation Sensors (9 June 2026)",
+          "description": {
+            "fr": "Annonce de plateforme MEMS-photonique du 9 juin 2026 ; première échéance passée.",
+            "en": "MEMS-photonics platform announcement, 9 June 2026; first deadline passed."
+          },
+          "url": "https://www.leti-cea.com/cea-tech/leti/english/Pages/What's-On/News/LUMIK-Technology.aspx"
+        },
+        {
+          "id": "oura-science",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Oura — Science et recherche",
+          "description": {
+            "fr": "Documentation du fabricant ; performances déclarées à distinguer des études.",
+            "en": "Manufacturer documentation; reported performance distinct from studies."
+          },
+          "url": "https://ouraring.com/fr/science-and-research"
+        },
+        {
+          "id": "oura-validation",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Svensson et al. — Validity and reliability of Oura Ring Gen3 versus ambulatory polysomnography (2024)",
+          "description": {
+            "fr": "Étude de validation d'un modèle et algorithme précis sur 96 personnes.",
+            "en": "Validation study of a specific model and algorithm in 96 participants."
+          },
+          "url": "https://doi.org/10.1016/j.sleep.2024.01.020"
+        },
+        {
+          "id": "smart-ring-review",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "title": "Smart Ring in Clinical Medicine: A Systematic Review (2025)",
+          "description": {
+            "fr": "Revue systématique de 2025, limites et biais des études cliniques.",
+            "en": "2025 systematic review, clinical study limitations and biases."
+          },
+          "url": "https://doi.org/10.3390/biomimetics10120819"
         }
       ]
     },

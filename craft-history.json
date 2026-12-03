@@ -2010,6 +2010,46 @@
         {
           "title": "Pd- and Zr-based bulk metallic glasses for jewellery applications: Scratch, wear and tarnish behaviour (2025)",
           "url": "https://www.sciencedirect.com/science/article/pii/S0921509325000097"
+        },
+        {
+          "title": "Lee et al. — Plasmonic- and dielectric-based structural coloring (2018)",
+          "url": "https://doi.org/10.1186/s40580-017-0133-y"
+        },
+        {
+          "title": "Nanophotonic Structural Colors — ACS Photonics (2021)",
+          "url": "https://doi.org/10.1021/acsphotonics.0c00947"
+        },
+        {
+          "title": "Wang et al. — Structural color generation: from layered thin films to optical metasurfaces (2023)",
+          "url": "https://doi.org/10.1515/nanoph-2022-0063"
+        },
+        {
+          "title": "Yu, Ku & Chung — Advances in Structural Colors (2026)",
+          "url": "https://doi.org/10.3390/nano16161031"
+        },
+        {
+          "title": "Structural Colors Go Active (2025)",
+          "url": "https://doi.org/10.1002/advs.202413027"
+        },
+        {
+          "title": "MIT Media Lab — NailO",
+          "url": "https://www-prod.media.mit.edu/projects/nailo/overview/"
+        },
+        {
+          "title": "MIT Media Lab — DuoSkin",
+          "url": "https://www.media.mit.edu/projects/2ndskin/overview/"
+        },
+        {
+          "title": "MIT Media Lab — Kino: kinetic wearable",
+          "url": "https://www.media.mit.edu/projects/kino-kinetic-wearable/overview/"
+        },
+        {
+          "title": "Svensson et al. — Validity and reliability of Oura Ring Gen3 versus ambulatory polysomnography (2024)",
+          "url": "https://doi.org/10.1016/j.sleep.2024.01.020"
+        },
+        {
+          "title": "Smart Ring in Clinical Medicine: A Systematic Review (2025)",
+          "url": "https://doi.org/10.3390/biomimetics10120819"
         }
       ],
       "sections": [
@@ -2373,6 +2413,40 @@
             54,
             55,
             56
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. De la coloration physique à la photonique programmable",
+            "en": "XXVI. From physical colour to programmable photonics"
+          },
+          "body": {
+            "fr": "Les recherches sur les surfaces nanostructurées élargissent les procédés de coloration au-delà des pigments et des couches minces traditionnelles. Les publications de 2018, 2021, 2023 et 2026 documentent la diversification des mécanismes plasmoniques, diélectriques et photoniques. Les couleurs actives étudiées en 2025 introduisent des fonctions de modulation. Cette chronologie retrace des publications de recherche ; elle ne date pas leur adoption commerciale en joaillerie.",
+            "en": "Research on nanostructured surfaces extends colouring beyond pigments and traditional thin films. Publications from 2018, 2021, 2023 and 2026 document diversification of plasmonic, dielectric and photonic mechanisms. Active colours reviewed in 2025 introduce modulation functions. This timeline tracks research publications, not commercial adoption in jewellery."
+          },
+          "refs": [
+            57,
+            58,
+            59,
+            60,
+            61
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. La parure comme interface informatique",
+            "en": "XXVII. Adornment as a computing interface"
+          },
+          "body": {
+            "fr": "Les projets NailO, DuoSkin et Kino du MIT illustrent trois voies de convergence entre esthétique corporelle et interaction numérique : commande portée sur l'ongle, électronique cutanée et objets cinétiques. Les bagues connectées commercialisées illustrent une autre voie, celle de la mesure portable. Une étude de 2024 compare une génération précise d'Oura Ring à la polysomnographie chez 96 participants ; les résultats concernent le modèle, l'algorithme et la population étudiés. Les prototypes et études ne démontrent pas une efficacité générale de toutes les interfaces corporelles.",
+            "en": "MIT's NailO, DuoSkin and Kino projects illustrate three converging paths between body adornment and digital interaction: fingernail input, skin electronics and kinetic objects. Commercial smart rings illustrate another path, wearable measurement. A 2024 study compares a specific Oura Ring generation against polysomnography in 96 participants; findings concern the studied model, algorithm and population. Prototypes and studies do not establish general effectiveness of all bodily interfaces."
+          },
+          "refs": [
+            62,
+            63,
+            64,
+            65,
+            66
           ]
         }
       ]
