@@ -69,11 +69,27 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.4.0',corpus_version=history['version'],records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.5.0',corpus_version=history['version'],records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
-    return '<nav class="discovery-nav" aria-label="Documentation">'+''.join(f'<a href="{h(local(d,l+"/craft/"+slug))}">{h(v[0 if l=="fr" else 1])}</a>' for slug,v in ROUTES.items())+'</nav>'
+    return '<nav class="discovery-nav" aria-label="Documentation">'+''.join(f'<a href="{h(local(d,l+"/craft/"+slug))}"'+(' aria-current="page"' if d.name==slug else '')+f'>{h(v[0 if l=="fr" else 1])}</a>' for slug,v in ROUTES.items())+'</nav>'
+def graph(l,names,link,relations):
+    import math
+    fr=l=='fr'; keys=list(names); pos={}
+    for i,k in enumerate(keys):
+        angle=-math.pi/2+2*math.pi*i/len(keys)
+        pos[k]=(400+265*math.cos(angle),210+145*math.sin(angle))
+    lines=[]
+    for a,b,f,e in relations:
+        x,y=pos[a]; xx,yy=pos[b]
+        lines.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{xx:.1f}" y2="{yy:.1f}"><title>{h(f if fr else e)}</title></line>')
+    short={'metalwork':('Forge','Metalwork'),'whipmaking':('Whipmaking','Whipmaking'),'jewellery':('Joaillerie','Jewellery'),'saddlery':('Sellerie','Saddlery'),'leatherwork':('Maroquinerie','Leather goods'),'engraving':('Gravure','Engraving'),'sculpture':('Sculpture','Sculpture')}
+    nodes=[]
+    for k,(x,y) in pos.items():
+        nodes.append(f'<a href="{link(k)}" aria-label="{h(names[k])}"><title>{h(names[k])}</title><rect x="{x-82:.1f}" y="{y-22:.1f}" width="164" height="44" rx="3"/><text x="{x:.1f}" y="{y+5:.1f}">{h(short[k][0 if fr else 1])}</text></a>')
+    return f'<svg class="knowledge-graph" viewBox="0 0 800 420" role="group" aria-label="{"Relations entre les métiers" if fr else "Relationships among crafts"}"><g class="graph-edges">{"".join(lines)}</g><text class="graph-center" x="400" y="215">LUX FEROX</text><g class="graph-nodes">{"".join(nodes)}</g></svg>'
+
 def render(l,slug,craft,idx,local,d):
     fr=l=='fr'; names={t['slug']:t['title'][l] for t in craft['trades']}
     def link(t,anchor=''):
@@ -99,7 +115,8 @@ def render(l,slug,craft,idx,local,d):
     elif slug=='collections':
         for p in idx['records']:
             if p['kind']!='museum':continue
-            items.append(row(p['trade'],f'<a href="{h(p["url"])}">{h(title(p))}</a>',f'<p>{h(p["creator"])} · {h(p["date"] or ("Date à confirmer" if fr else "Date pending"))}</p><p>{h(p["institution"])} · {h(p["inventory"])}</p><p>{h(p["rights"])}</p>'))
+            image=f'<a href="{h(p["url"])}"><img class="collection-image" src="{h(p["image"])}" alt="{h(title(p))}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>' if p.get('image') else ''
+            items.append(row(p['trade'],f'<a href="{h(p["url"])}">{h(title(p))}</a>',image+f'<p>{h(p["creator"])} · {h(p["date"] or ("Date à confirmer" if fr else "Date pending"))}</p><p>{h(p["institution"])} · {h(p["inventory"])}</p><p>{h(p["rights"])}</p>'))
         extra='<p class="muted">'+('Catalogue initial des notices enregistrées. Les droits concernent chaque reproduction et restent à confirmer lorsque signalé.' if fr else 'Initial catalogue of registered records. Image rights are specific to each reproduction and remain unconfirmed where indicated.')+'</p>'
     elif slug in ('timeline','atlas'):
         marks=idx['landmarks']
@@ -110,9 +127,9 @@ def render(l,slug,craft,idx,local,d):
             dots=[]
             for n,p in enumerate(marks,1):
                 x=(p['lon']+180)*2;y=(90-p['lat'])*2
-                dots.append(f'<a href="#place-{n}" aria-label="{h(p["place"])}"><circle cx="{x:.2f}" cy="{y:.2f}" r="5"><title>{h(p["place"])}</title></circle></a>')
+                dots.append(f'<a href="#place-{n}" data-place="place-{n}" data-trade="{h(p["trade"])}" aria-label="{h(p["place"])}"><circle cx="{x:.2f}" cy="{y:.2f}" r="5"><title>{h(p["place"])}</title></circle></a>')
             grid=''.join(f'<path d="M{x} 0V360"/>' for x in range(0,721,60))+''.join(f'<path d="M0 {y}H720"/>' for y in range(0,361,60))
-            extra+=f'<svg class="atlas-grid" viewBox="0 0 720 360" role="group" aria-label="{"Grille géographique" if fr else "Geographic grid"}"><g class="graticule">{grid}</g><g class="atlas-points">{"".join(dots)}</g></svg>'
+            extra+=f'<svg class="atlas-grid" viewBox="0 0 720 360" role="group" aria-label="{"Grille géographique" if fr else "Geographic grid"}"><image href="{h(local(d,"atlas-land.svg"))}" width="720" height="360"/><g class="graticule">{grid}</g><g class="atlas-points">{"".join(dots)}</g></svg><p class="map-credit">Made with <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · 1:110m</p>'
         for n,p in enumerate(marks,1):
             date=p['date'][l];heading=f'<a href="{link(p["trade"],p["anchor"])}">{h(title(p))}</a>'
             items.append(row(p['trade'],heading,f'<p><strong>{h(date)}</strong> {h(p["place"])} · {h(p["country"])}</p>',p['region'],f'place-{n}'))
@@ -120,9 +137,9 @@ def render(l,slug,craft,idx,local,d):
         for p in idx['records']:
             if p['kind']!='artisan':continue
             items.append(row(p['trade'],h(p['name']),f'<p>{h(p["country"][l])} · {h(p["specialty"][l])}</p><p>{h(p["evidence"][l])}</p><a href="{link(p["trade"])}">{"Dossier métier" if fr else "Craft dossier"}</a>'))
-        extra='<section class="relations"><h2>'+('Relations documentaires' if fr else 'Documentary relationships')+'</h2>'+''.join(f'<p><a href="{link(a)}">{h(names[a])}</a> ↔ <a href="{link(b)}">{h(names[b])}</a> · {h(f if fr else e)}</p>' for a,b,f,e in RELATIONS)+'</section>'
+        extra=graph(l,names,link,RELATIONS)+'<section class="relations"><h2>'+('Relations documentaires' if fr else 'Documentary relationships')+'</h2>'+''.join(f'<p><a href="{link(a)}">{h(names[a])}</a> ↔ <a href="{link(b)}">{h(names[b])}</a> · {h(f if fr else e)}</p>' for a,b,f,e in RELATIONS)+'</section>'
     opts='<option value="">'+('Tous les métiers' if fr else 'All crafts')+'</option>'+''.join(f'<option value="{h(t)}">{h(n)}</option>' for t,n in names.items())
     regions=''
     if slug in ('atlas','timeline'):
         regions='<label>'+('Région' if fr else 'Region')+'<select data-region-filter><option value="">'+('Toutes' if fr else 'All')+'</option>'+''.join(f'<option value="{k}">{v}</option>' for k,v in [('Africa','Afrique' if fr else 'Africa'),('Asia','Asie' if fr else 'Asia'),('Europe','Europe'),('Americas','Amériques' if fr else 'Americas'),('Oceania','Océanie' if fr else 'Oceania')])+'</select></label>'
-    return hub(l,local,d)+extra+f'<section class="section discovery" data-discovery><div class="discovery-controls"><label>{"Recherche" if fr else "Search"}<input type="search" data-query></label><label>{"Métier" if fr else "Craft"}<select data-trade-filter>{opts}</select></label>{regions}</div><p aria-live="polite" data-count>{len(items)} {"résultats" if fr else "results"}</p><div>{"".join(items)}</div></section>'
+    return hub(l,local,d)+extra+f'<section class="section discovery discovery-{h(slug)}" data-discovery><div class="discovery-controls"><label>{"Recherche" if fr else "Search"}<input type="search" data-query></label><label>{"Métier" if fr else "Craft"}<select data-trade-filter>{opts}</select></label>{regions}<button type="button" class="button ghost" data-reset>{"Réinitialiser" if fr else "Reset"}</button></div><p aria-live="polite" data-count>{len(items)} {"résultats" if fr else "results"}</p><div>{"".join(items)}</div></section>'

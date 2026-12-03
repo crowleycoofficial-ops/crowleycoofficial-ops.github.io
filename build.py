@@ -16,7 +16,7 @@ def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/ta
 for l in langs:
  for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*['craft/'+s for s in discovery.ROUTES]]:(out/l/s).mkdir(parents=True,exist_ok=True)
 idx=discovery.write_index(out,craft,history)
-for asset in ['style.css','forge.svg','app.js']:(out/asset).write_bytes((root/asset).read_bytes())
+for asset in ['style.css','forge.svg','app.js','atlas-land.svg']:(out/asset).write_bytes((root/asset).read_bytes())
 def page(l,s,title,desc,body,schema):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
