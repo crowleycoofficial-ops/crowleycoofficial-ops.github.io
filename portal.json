@@ -34,6 +34,18 @@
       }
     },
     {
+      "slug": "library",
+      "code": "08 / LIBRARY",
+      "title": {
+        "fr": "Bibliothèque",
+        "en": "Library"
+      },
+      "description": {
+        "fr": "Catalogue bibliographique, versions et dossiers de lecture.",
+        "en": "Bibliographic catalogue, versions and reading records."
+      }
+    },
+    {
       "slug": "research",
       "code": "03 / RESEARCH",
       "title": {
