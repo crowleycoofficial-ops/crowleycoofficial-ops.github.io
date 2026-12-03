@@ -44,9 +44,12 @@ def render_portfolio(l,data,root,out,d,local,trade=None):
     for t in data['trades']:
         if trade and t['slug']!=trade: continue
         for a in t.get('portfolio',[]):
-            assert re.fullmatch(r'[a-z0-9-]+\.webp',a['file'])
+            assert re.fullmatch(r'[a-z0-9-]+\.(?:webp|jpg|png)',a['file'])
+            original=a.get('source_file',a['file'])
+            assert re.fullmatch(r'[A-Za-z0-9_ .-]+\.(?:webp|jpg|png)',original) and '..' not in original
+            assert original.rsplit('.',1)[1]==a['file'].rsplit('.',1)[1]
             path='assets/portfolio/'+a['file']
-            src=root/path
+            src=root/'assets/portfolio'/original
             if not src.is_file(): continue
             dst=out/path
             dst.parent.mkdir(parents=True,exist_ok=True)
