@@ -991,6 +991,50 @@
         {
           "title": "Library of Congress — Banner act",
           "url": "https://www.loc.gov/pictures/item/98502798/"
+        },
+        {
+          "title": "Westfield Athenaeum — Archives A–Z",
+          "url": "https://www.westath.org/archives-a-z/"
+        },
+        {
+          "title": "City of Westfield — Whips",
+          "url": "https://www.cityofwestfield.org/382/Whips"
+        },
+        {
+          "title": "Westfield Historic Industries Preservation Project",
+          "url": "https://westfieldmuseum.org/"
+        },
+        {
+          "title": "Generalitat de Catalunya — The Rec, the tanning district of Igualada",
+          "url": "https://patrimoni.gencat.cat/en/article/rec-tanning-district-igualada"
+        },
+        {
+          "title": "European Route of Industrial Heritage — House of Leather Trades",
+          "url": "https://www.erih.net/i-want-to-go-there/house-of-leather-trades"
+        },
+        {
+          "title": "Deutsches Ledermuseum — Museum history",
+          "url": "https://www.ledermuseum.de/en/museum"
+        },
+        {
+          "title": "Museums Victoria — J Kelly Saddlers & Harness Makers, MM 111058",
+          "url": "https://collections.museumsvictoria.com.au/items/1689707"
+        },
+        {
+          "title": "Museums Victoria — Everall's Harness & Collar Maker, MM 341",
+          "url": "https://collections.museumsvictoria.com.au/items/771543"
+        },
+        {
+          "title": "Science History Institute — Nylon: A Revolution in Textiles",
+          "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+        },
+        {
+          "title": "Science History Institute — Review of Nylon Textile Fibers Scrapbook, July 1948",
+          "url": "https://archives.sciencehistory.org/repositories/3/resources/35"
+        },
+        {
+          "title": "Science History Institute — Nylon correspondence, 1937–1969",
+          "url": "https://archives.sciencehistory.org/repositories/3/resources/291"
         }
       ],
       "sections": [
@@ -1452,6 +1496,65 @@
             64,
             65,
             66
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIII. Westfield : les archives économiques d'une ville industrielle",
+            "en": "XXXIII. Westfield: economic archives of an industrial town"
+          },
+          "body": {
+            "fr": "L'inventaire de l'Athenaeum de Westfield signale une collection consacrée aux entreprises du fouet couvrant 1831–1936, avec correspondances, documents fiscaux, actes, photographies et documents commerciaux. Le fonds William Dean contient aussi des comptes datés de 1846 à 1870. Ces documents permettent d'étudier le travail, le capital et les marchés à partir de séries d'archives plutôt que de simples récits rétrospectifs. Le musée industriel actuel conserve la mémoire des bâtiments et des activités de la ville. Les documents originaux n'ont pas été dépouillés ici : aucune estimation de coût ou de productivité n'en est déduite.",
+            "en": "Westfield Athenaeum lists a collection of whip-industry business records covering 1831–1936, including correspondence, tax records, deeds, photographs and commercial papers. Its William Dean collection also includes accounts dated 1846–1870. These records support research on labour, capital and markets through archival series rather than retrospective accounts alone. The present industrial museum preserves the memory of the town's buildings and trades. The original records have not been examined here, and no cost or productivity estimates are inferred."
+          },
+          "refs": [
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIV. Tanneurs et métiers du cuir : territoires européens",
+            "en": "XXXIV. Tanneries and leather trades: European industrial landscapes"
+          },
+          "body": {
+            "fr": "À Igualada, le quartier du Rec illustre les liens entre eau, ateliers et urbanisation industrielle. Son musée, créé en 1954, occupe notamment l'ancienne usine textile Cal Boyer. À Graulhet, la Maison des Métiers du Cuir documente la production et les métiers dans une ancienne tannerie. Le Deutsches Ledermuseum d'Offenbach, issu d'une collection pédagogique, offre une perspective comparative sur les usages artistiques et quotidiens du cuir. Ces institutions documentent des maillons voisins de la filière, sans supposer que chacune ait produit des fouets.",
+            "en": "Igualada's Rec district illustrates connections between water, workshops and industrial urbanisation. Its museum, founded in 1954, occupies the former Cal Boyer textile factory among other buildings. At Graulhet the House of Leather Trades documents leather work in a former tannery. Offenbach's Deutsches Ledermuseum originated as an educational collection and offers comparative perspectives on artistic and everyday leather use. These institutions document neighbouring parts of the supply chain without implying that each produced whips."
+          },
+          "refs": [
+            70,
+            71,
+            72
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXV. Selleries australiennes : familles, travail et commerce",
+            "en": "XXXV. Australian saddleries: families, labour and commerce"
+          },
+          "body": {
+            "fr": "Museums Victoria conserve une photographie de la sellerie J. Kelly à St Kilda prise au début des années 1870, et une vue du personnel de l'atelier Everall à Ballarat vers 1895. La première notice rattache John Kelly à l'immigration irlandaise et à une entreprise familiale. Les images montrent les devantures, les personnes et l'identité commerciale des ateliers. Elles ne permettent pas, à elles seules, d'établir la répartition des tâches ou de reconstruire les procédés de production. Elles éclairent le contexte équestre et artisanal dans lequel les métiers du cuir évoluaient.",
+            "en": "Museums Victoria holds an early-1870s photograph of J. Kelly's St Kilda saddlery and a photograph of Everall's Ballarat staff around 1895. The first record connects John Kelly with Irish migration and a family business. The images document shopfronts, people and commercial identity. Alone they cannot establish the division of labour or reconstruct manufacturing processes. They illuminate the equestrian and craft context in which leather trades developed."
+          },
+          "refs": [
+            73,
+            74
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVI. Nylon : une rupture dans l'histoire des textiles",
+            "en": "XXXVI. Nylon: a turning point in textile history"
+          },
+          "body": {
+            "fr": "Le Science History Institute situe la découverte du nylon en 1935, les premières ventes de bas en 1939 et leur diffusion nationale américaine en 1940. Les archives de 1948 et la correspondance de 1937 à 1969 éclairent le développement industriel et commercial du matériau. Les polyamides synthétiques ont progressivement rejoint les fibres naturelles et les fibres cellulosiques régénérées dans les collections textiles. Ces dates ne permettent pas de dater l'apparition de la paracorde dans le whipmaking : cette histoire spécifique nécessite des sources distinctes.",
+            "en": "The Science History Institute dates nylon's discovery to 1935, initial hosiery sales to 1939 and US nationwide release to 1940. Its 1948 archive and correspondence from 1937 to 1969 illuminate industrial and commercial development. Synthetic polyamides progressively joined natural and regenerated cellulosic fibres in textile collections. These dates do not establish when paracord entered whipmaking; that specific history requires separate evidence."
+          },
+          "refs": [
+            75,
+            76,
+            77
           ]
         }
       ]
