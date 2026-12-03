@@ -1970,6 +1970,46 @@
         {
           "title": "Niello: an Historical and Technical Survey — Antiquaries Journal",
           "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/div-classtitleniello-an-historical-and-technical-surveydiv/2C0312F5954432A8704E3767CDF592EE"
+        },
+        {
+          "title": "Santa Fe Symposium — Physical Vapor Deposition of Decorative Coatings for Jewelry (1996)",
+          "url": "https://www.santafesymposium.org/1996-santa-fe-symposium-papers/1996-physical-vapor-deposition-of-decorative-coatings-for-jewelry"
+        },
+        {
+          "title": "L. Bartlett — An unusual phenomenon observed when anodising CP titanium to produce coloured surfaces for jewellery and other decorative uses (2006)",
+          "url": "https://doi.org/10.1016/j.optlastec.2005.06.026"
+        },
+        {
+          "title": "O’Hana et al. — Laser surface colouring of titanium for contemporary jewellery (2008)",
+          "url": "https://doi.org/10.1179/174329408X315607"
+        },
+        {
+          "title": "Advanced AlN/SiO₂/AlN multilayer coatings for protecting gold-like decorative surfaces (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1567173925001671"
+        },
+        {
+          "title": "Advances in Doping Modification and Processing of Diamond-like Carbon Coatings: A Review (2026)",
+          "url": "https://doi.org/10.1021/acsomega.5c12232"
+        },
+        {
+          "title": "Boucheron — Une nouvelle vision du précieux",
+          "url": "https://www.boucheron.com/lu_fr/la-maison/la-liberte-de-creer/une-nouvelle-vision-du-precieux"
+        },
+        {
+          "title": "Boucheron — Les capsules innovation",
+          "url": "https://www.boucheron.com/int_fr/la-maison/la-liberte-de-creer/les-capsules-innovation"
+        },
+        {
+          "title": "Boucheron — Collections Carte Blanche",
+          "url": "https://www.boucheron.com/fr_fr/haute-joaillerie/collections-carte-blanche"
+        },
+        {
+          "title": "CALPHAD-enabled design of metallic glasses with target properties: Gold-based glass for jewellery (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0264127524008621"
+        },
+        {
+          "title": "Pd- and Zr-based bulk metallic glasses for jewellery applications: Scratch, wear and tarnish behaviour (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0921509325000097"
         }
       ],
       "sections": [
@@ -2299,6 +2339,40 @@
             44,
             45,
             46
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. Des couches décoratives aux surfaces fonctionnelles",
+            "en": "XXIV. From decorative coatings to functional surfaces"
+          },
+          "body": {
+            "fr": "Une communication du Santa Fe Symposium de 1996 documente déjà le dépôt physique de couches décoratives en bijouterie. Les travaux sur les oxydes interférentiels du titane puis sur la coloration laser illustrent des liens entre recherche de surface et création contemporaine. Les études de couches multiples et de DLC prolongent cette histoire ; leurs résultats ne sont pas transférables sans essais sur les objets concernés.",
+            "en": "A 1996 Santa Fe Symposium paper already documents physical deposition of decorative jewellery coatings. Research into titanium interference oxides and later laser colouring illustrates links between surface science and contemporary creation. Multilayer and DLC studies extend this history; their findings require object-specific validation."
+          },
+          "refs": [
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. Le précieux au XXIe siècle : légèreté, matière et expérimentation",
+            "en": "XXV. Preciousness in the twenty-first century: lightness, material and experimentation"
+          },
+          "body": {
+            "fr": "Les collections de haute joaillerie de 2022 à 2026 de Boucheron illustrent un élargissement des matériaux et du langage de la parure. Les études sur les verres métalliques précieux abordent quant à elles l'innovation à partir de la structure atomique et des propriétés mécaniques. Il faut distinguer pièces effectivement présentées, publications de recherche et pistes conceptuelles.",
+            "en": "Boucheron's high jewellery collections from 2022 to 2026 illustrate an expanding material repertoire and language of adornment. Research on precious-metal glasses approaches innovation through atomic structure and mechanical properties. Exhibited objects, research publications and conceptual proposals must remain distinct."
+          },
+          "refs": [
+            52,
+            53,
+            54,
+            55,
+            56
           ]
         }
       ]

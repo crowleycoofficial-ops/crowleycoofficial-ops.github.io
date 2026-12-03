@@ -7295,6 +7295,230 @@
               "url": "https://durston.com/about-us/"
             }
           ]
+        },
+        {
+          "id": "nano-surfaces",
+          "title": {
+            "fr": "Nanotechnologies de surface : couches minces et interfaces",
+            "en": "Surface nanotechnology: thin films and interfaces"
+          },
+          "body": {
+            "fr": "Les propriétés d'une couche nanométrique peuvent différer de celles du massif : nucléation, taille des grains, défauts et interfaces modifient la réponse optique, chimique et mécanique. L'ALD repose sur des réactions de surface successives auto-limitantes ; dans un régime de croissance stabilisé, e≈Ng, avec N cycles et g croissance moyenne par cycle. Ce modèle ne tient pas compte du délai de nucléation ni des variations locales. L'ellipsométrie, la microscopie en coupe et la profilométrie fournissent des informations complémentaires, dépendantes de la nature du film. Une étude de 2025 examine des empilements AlN/SiO₂/AlN sur argent revêtu d'or : résultat de recherche sur des éprouvettes, pas une garantie de durée de vie d'un bijou.",
+            "en": "Nanometre-scale films may differ from bulk materials: nucleation, grain size, defects and interfaces affect optical, chemical and mechanical responses. ALD uses successive self-limiting surface reactions; in steady growth, e≈Ng, where N is cycle count and g average growth per cycle. This model excludes nucleation delay and local variations. Ellipsometry, cross-sectional microscopy and profilometry provide complementary film-dependent information. A 2025 study examines AlN/SiO₂/AlN stacks on gold-coated silver: research on specimens, not a jewellery lifetime guarantee."
+          },
+          "sources": [
+            {
+              "title": "S. M. George — Atomic Layer Deposition: An Overview (2010)",
+              "url": "https://doi.org/10.1021/cr900056b"
+            },
+            {
+              "title": "Detavernier et al. — Tailoring nanoporous materials by atomic layer deposition (2011)",
+              "url": "https://doi.org/10.1039/c1cs15091j"
+            },
+            {
+              "title": "Advanced AlN/SiO₂/AlN multilayer coatings for protecting gold-like decorative surfaces (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1567173925001671"
+            }
+          ]
+        },
+        {
+          "id": "pvd-cvd",
+          "title": {
+            "fr": "Dépôts PVD et CVD : transport, réaction et adhérence",
+            "en": "PVD and CVD coatings: transport, reaction and adhesion"
+          },
+          "body": {
+            "fr": "Le PVD transfère physiquement des espèces vers le substrat, par exemple par évaporation ou pulvérisation ; des variantes réactives produisent également des composés. Le CVD forme un dépôt par réactions de précurseurs gazeux, avec des variantes assistées par plasma. Ces familles ne fixent ni température universelle ni épaisseur unique. La géométrie, le masquage, les contraintes internes et la préparation de surface déterminent l'uniformité et l'adhérence. Les nitrures décoratifs et les films métalliques sont documentés en joaillerie depuis les actes du Santa Fe Symposium de 1996. Un revêtement doré n'établit pas le titre du métal massif.",
+            "en": "PVD physically transfers species to a substrate, for example through evaporation or sputtering; reactive variants also form compounds. CVD forms deposits through gaseous precursor reactions, including plasma-assisted variants. Neither family specifies a universal temperature or thickness. Geometry, shadowing, residual stresses and surface condition determine uniformity and adhesion. Decorative nitrides and metallic films were documented in jewellery in the 1996 Santa Fe Symposium proceedings. A gold-coloured coating does not establish bulk metal fineness."
+          },
+          "sources": [
+            {
+              "title": "TWI — Physical vapour deposition",
+              "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-physical-vapour-deposition-pvd"
+            },
+            {
+              "title": "TWI — Chemical vapour deposition",
+              "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-chemical-vapour-deposition-cvd"
+            },
+            {
+              "title": "Santa Fe Symposium — Physical Vapor Deposition of Decorative Coatings for Jewelry (1996)",
+              "url": "https://www.santafesymposium.org/1996-santa-fe-symposium-papers/1996-physical-vapor-deposition-of-decorative-coatings-for-jewelry"
+            },
+            {
+              "title": "fem — Plasma surface technology",
+              "url": "https://fem-online.de/en/plasma-surface-technology/"
+            }
+          ]
+        },
+        {
+          "id": "diamond-like-carbon",
+          "title": {
+            "fr": "DLC : carbone amorphe, frottement et durabilité",
+            "en": "DLC: amorphous carbon, friction and durability"
+          },
+          "body": {
+            "fr": "Les DLC forment une famille de revêtements carbonés amorphes comportant des liaisons sp² et sp³, avec ou sans hydrogène et éléments additionnels. Ils ne sont ni du diamant cristallin ni un matériau de propriétés uniques. Les films a-C:H et ta-C présentent des compromis différents selon leur structure, leur adhérence et leur environnement. Le coefficient de frottement μ=Ft/Fn décrit une mesure sous charge normale non nulle ; il dépend du couple de matériaux, du milieu et de l'essai. Dureté, usure, corrosion et aspect doivent être mesurés séparément. La revue ACS Omega de mars 2026 examine les modifications de composition et leurs effets tribologiques, optiques et biologiques. Le transfert à une pièce de joaillerie exige une qualification du système couche-substrat.",
+            "en": "DLC is a family of amorphous carbon coatings containing sp² and sp³ bonds, with or without hydrogen and additional elements. They are neither crystalline diamond nor a single material with fixed properties. a-C:H and ta-C films have different trade-offs depending on structure, adhesion and environment. Friction coefficient μ=Ft/Fn describes a measurement under nonzero normal load; it depends on material pair, environment and test. Hardness, wear, corrosion and appearance require separate measurements. The March 2026 ACS Omega review examines compositional modifications and tribological, optical and biological effects. Transfer to jewellery requires qualification of the coating-substrate system."
+          },
+          "sources": [
+            {
+              "title": "Advances in Doping Modification and Processing of Diamond-like Carbon Coatings: A Review (2026)",
+              "url": "https://doi.org/10.1021/acsomega.5c12232"
+            },
+            {
+              "title": "Diamond and diamond-like carbon for tribology and corrosion protection: a retrospective review",
+              "url": "https://doi.org/10.1080/26941112.2025.2599451"
+            }
+          ]
+        },
+        {
+          "id": "anodic-interference",
+          "title": {
+            "fr": "Anodisation : oxydes minces et couleurs interférentielles",
+            "en": "Anodising: thin oxides and interference colours"
+          },
+          "body": {
+            "fr": "L'anodisation transforme la surface par croissance électrochimique d'un oxyde ; elle se distingue du dépôt d'un film rapporté. Sur titane, les couleurs peuvent résulter des interférences entre amplitudes réfléchies aux interfaces. Pour un film homogène transparent, le déphasage de propagation aller-retour est δ=4πnd cosθt/λ, avec d épaisseur, n indice, θt angle interne et λ longueur d'onde dans le vide. Les déphasages à la réflexion, l'absorption, la rugosité et la dispersion doivent être inclus pour prédire une couleur réelle. Les travaux de Bartlett, de Charrière et de Choi et Jeong documentent les variations de couleur, la structure des oxydes et les liens avec la corrosion. Un nuancier ne remplace pas une mesure spectrale.",
+            "en": "Anodising transforms a surface through electrochemical oxide growth rather than depositing a separate film. On titanium, colours may arise from interference between amplitudes reflected at interfaces. For a homogeneous transparent film, round-trip propagation phase is δ=4πnd cosθt/λ, with thickness d, refractive index n, internal angle θt and vacuum wavelength λ. Reflection phase shifts, absorption, roughness and dispersion must be included to predict actual colour. Bartlett, Charrière and Choi and Jeong document colour variation, oxide structure and corrosion relationships. A colour chart is not a spectral measurement."
+          },
+          "sources": [
+            {
+              "title": "L. Bartlett — An unusual phenomenon observed when anodising CP titanium to produce coloured surfaces for jewellery and other decorative uses (2006)",
+              "url": "https://doi.org/10.1016/j.optlastec.2005.06.026"
+            },
+            {
+              "title": "Charrière et al. — Characterization of the gonioapparent character of colored anodized titanium surfaces (2015)",
+              "url": "https://doi.org/10.1002/col.21911"
+            },
+            {
+              "title": "Choi & Jeong — Correlation of oxide film thickness with interference coloration and corrosion resistance in anodized titanium (2026)",
+              "url": "https://doi.org/10.1016/j.electacta.2025.147737"
+            },
+            {
+              "title": "Diamanti et al. — Robust anodic colouring of titanium: Effect of electrolyte and colour durability (2016)",
+              "url": "https://doi.org/10.1016/j.matdes.2015.11.063"
+            }
+          ]
+        },
+        {
+          "id": "biomaterials-contact",
+          "title": {
+            "fr": "Biomatériaux et bijoux : interface cutanée, migration et vieillissement",
+            "en": "Biomaterials and jewellery: skin interface, migration and ageing"
+          },
+          "body": {
+            "fr": "Un matériau utilisé dans un dispositif médical n'est pas automatiquement approprié à tout bijou. La nuance exacte, la finition, les assemblages, l'usure, la durée de contact et les produits de dégradation modifient l'exposition. La restriction REACH annexe XVII entrée 27 vise la libération de nickel : moins de 0,2 µg/cm²/semaine pour les tiges insérées dans les parties percées, et pas plus de 0,5 µg/cm²/semaine pour les articles concernés en contact direct prolongé avec la peau. Les revêtements sans nickel des articles de cette seconde catégorie doivent maintenir la conformité au moins deux ans d'usage normal. Consulter le texte applicable et les méthodes d'essai pertinentes. Les références FDA relatives à ISO 10993 concernent les dispositifs médicaux : elles illustrent une approche fondée sur le produit fini et ne constituent pas une certification de bijouterie. Les matériaux biosourcés ne sont pas synonymes de biocompatibilité.",
+            "en": "A material used in a medical device is not automatically suitable for all jewellery. Exact grade, finish, assemblies, wear, contact duration and degradation products change exposure. REACH Annex XVII entry 27 restricts nickel release: below 0.2 µg/cm²/week for post assemblies inserted into pierced body parts, and no more than 0.5 µg/cm²/week for covered articles in direct prolonged skin contact. Non-nickel coatings in the latter category must maintain compliance for at least two years of normal use. Consult applicable text and relevant test methods. FDA references to ISO 10993 concern medical devices: they illustrate a finished-product evaluation approach, not jewellery certification. Bio-based materials are not synonymous with biocompatibility."
+          },
+          "sources": [
+            {
+              "title": "ECHA — Nickel and its compounds, REACH Annex XVII, entry 27",
+              "url": "https://echa.europa.eu/substances-restricted-under-reach/-/dislist/details/0b0236e1807e266a"
+            },
+            {
+              "title": "EUR-Lex — REACH, consolidated text 29 June 2023",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02006R1907-20230629"
+            },
+            {
+              "title": "FDA — Biocompatibility Assessment Resource Center",
+              "url": "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/biocompatibility-assessment-resource-center"
+            }
+          ]
+        },
+        {
+          "id": "metallic-glasses",
+          "title": {
+            "fr": "Verres métalliques massifs : structure amorphe et mise en forme",
+            "en": "Bulk metallic glasses: amorphous structure and forming"
+          },
+          "body": {
+            "fr": "Un verre métallique ne possède pas d'ordre cristallin à longue distance, mais conserve un ordre local. Sa formation suppose d'éviter la cristallisation ; la cinétique et la composition gouvernent l'aptitude à vitrifier. La transition vitreuse Tg et le début de cristallisation Tx définissent une fenêtre ΔT=Tx−Tg mesurée selon un protocole thermique, sans garantir à elle seule une bonne aptitude à la mise en forme. Les recherches CALPHAD visent notamment des verres à base d'or satisfaisant 75 % massique d'Au ; des études comparatives de 2025 portent sur l'usure et le ternissement des systèmes Pd et Zr. Les travaux sur Pt et Pd soulignent le compromis entre titre précieux, stabilité et propriétés. Une résistance élevée ne garantit pas la ductilité ; la localisation des déformations, les défauts et la cristallisation pendant la fabrication doivent être évalués.",
+            "en": "Metallic glasses lack long-range crystalline order but retain local order. Their formation requires avoiding crystallisation; kinetics and composition govern glass-forming ability. Glass transition Tg and crystallisation onset Tx define a window ΔT=Tx−Tg measured under a specified thermal protocol, but do not by themselves guarantee formability. CALPHAD research targets gold-based glasses meeting 75 wt% Au; 2025 comparative studies investigate wear and tarnishing of Pd- and Zr-based systems. Pt and Pd studies highlight trade-offs between precious metal fineness, stability and properties. High strength does not guarantee ductility; deformation localisation, defects and crystallisation during manufacture require evaluation."
+          },
+          "sources": [
+            {
+              "title": "J. Schroers — Processing of bulk metallic glass (2010)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20496386/"
+            },
+            {
+              "title": "CALPHAD-enabled design of metallic glasses with target properties: Gold-based glass for jewellery (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0264127524008621"
+            },
+            {
+              "title": "Pd- and Zr-based bulk metallic glasses for jewellery applications: Scratch, wear and tarnish behaviour (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0921509325000097"
+            },
+            {
+              "title": "Study on Technical Parameters and Suitability of Platinum-Based Metallic Glasses for Jewellery Applications (2023)",
+              "url": "https://doi.org/10.1595/205651323X16577027080875"
+            },
+            {
+              "title": "A Conflict of Fineness and Stability: Platinum- and Palladium-Based Bulk Metallic Glasses for Jewellery, Part I",
+              "url": "https://doi.org/10.1595/205651321X16045078967011"
+            }
+          ]
+        },
+        {
+          "id": "shape-memory",
+          "title": {
+            "fr": "Alliages à mémoire de forme : transformations et superélasticité",
+            "en": "Shape memory alloys: transformations and superelasticity"
+          },
+          "body": {
+            "fr": "Les alliages à mémoire de forme reposent notamment sur des transformations martensitiques réversibles. Le chauffage peut restaurer une géométrie après déformation dans le domaine approprié ; la superélasticité repose sur une transformation induite par contrainte et sa réversion au déchargement. Les températures Ms, Mf, As et Af décrivent les débuts et fins des transformations au refroidissement et au chauffage selon les conditions de mesure. Le NiTi présente un comportement dépendant de la composition, de l'histoire thermomécanique et du cyclage. Des fermoirs adaptatifs et des formes mobiles constituent des pistes de conception, non des produits validés par les revues citées. Fatigue, pincement, température de contact et libération de nickel doivent faire partie du cahier d'essai.",
+            "en": "Shape memory alloys rely in particular on reversible martensitic transformations. Heating can restore geometry after deformation in the appropriate regime; superelasticity relies on a stress-induced transformation and reversal upon unloading. Ms, Mf, As and Af describe transformation start and finish temperatures during cooling and heating under specified measurement conditions. NiTi behaviour depends on composition, thermomechanical history and cycling. Adaptive clasps and moving forms are design concepts, not products validated by the cited reviews. Fatigue, pinching, contact temperature and nickel release belong in the test specification."
+          },
+          "sources": [
+            {
+              "title": "Ahmed et al. — A comprehensive overview of shape memory alloys (2026)",
+              "url": "https://doi.org/10.1016/j.nxmate.2025.101441"
+            },
+            {
+              "title": "Fu & Al-Humairi — Computational modeling of the shape memory effect in shape memory alloys (2026)",
+              "url": "https://doi.org/10.1016/j.nxmate.2026.102085"
+            },
+            {
+              "title": "Adaptive nickel–titanium shape memory alloy for smart systems (2026)",
+              "url": "https://doi.org/10.1016/j.mtcomm.2025.114564"
+            },
+            {
+              "title": "ECHA — Nickel and its compounds, REACH Annex XVII, entry 27",
+              "url": "https://echa.europa.eu/substances-restricted-under-reach/-/dislist/details/0b0236e1807e266a"
+            }
+          ]
+        },
+        {
+          "id": "high-jewellery-innovation",
+          "title": {
+            "fr": "Haute joaillerie : transfert de technologie et matériaux inattendus",
+            "en": "High jewellery: technology transfer and unexpected materials"
+          },
+          "body": {
+            "fr": "Les collections Carte Blanche de Boucheron documentent des associations de matériaux hors du répertoire classique. La maison décrit notamment un aérogel de silice encapsulé dans du cristal de roche, des associations bois, rotin et pierres dans Ailleurs (2022), et l'impression 3D de sable lié par un polymère dans Quatre Sand Cuff (2025). Ce sont des réalisations déclarées par la maison, distinctes d'essais indépendants. L'encapsulation, les interfaces, la masse, la fragilité et la réparabilité sont des axes de qualification. Une démarche de transfert sépare idée, preuve de concept, éprouvettes, prototype, contrôle d'usage et documentation de maintenance. Le fem allemand constitue un exemple de centre de recherche sur les alliages précieux et les couches fonctionnelles.",
+            "en": "Boucheron's Carte Blanche collections document material combinations outside the traditional repertoire. The house describes silica aerogel encapsulated in rock crystal, combinations of wood, rattan and stones in Ailleurs (2022), and polymer-bound 3D-printed sand in Quatre Sand Cuff (2025). These are house-reported objects, distinct from independent testing. Encapsulation, interfaces, mass, fragility and repairability are qualification topics. Technology transfer separates concept, proof of concept, test specimens, prototype, use testing and maintenance documentation. Germany's fem institute exemplifies research into precious alloys and functional coatings."
+          },
+          "sources": [
+            {
+              "title": "Boucheron — Une nouvelle vision du précieux",
+              "url": "https://www.boucheron.com/lu_fr/la-maison/la-liberte-de-creer/une-nouvelle-vision-du-precieux"
+            },
+            {
+              "title": "Boucheron — Ailleurs, 2022",
+              "url": "https://www.boucheron.com/int_fr/haute-joaillerie/collections-carte-blanche/ailleurs"
+            },
+            {
+              "title": "Boucheron — Les capsules innovation",
+              "url": "https://www.boucheron.com/int_fr/la-maison/la-liberte-de-creer/les-capsules-innovation"
+            },
+            {
+              "title": "fem — Precious metals research",
+              "url": "https://fem-online.de/en/precious-metals-research/"
+            },
+            {
+              "title": "fem — Layer systems and coatings",
+              "url": "https://fem-online.de/en/layer-systems-and-coatings/"
+            }
+          ]
         }
       ],
       "resources": [
@@ -8467,6 +8691,409 @@
             "en": "International supplier directory; reported data."
           },
           "url": "https://www.jewellersacademy.com/jewellery-supplies"
+        },
+        {
+          "id": "ald-overview",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "S. M. George — Atomic Layer Deposition: An Overview (2010)",
+          "description": {
+            "fr": "Revue de référence sur les dépôts par couches atomiques.",
+            "en": "Reference review of atomic layer deposition."
+          },
+          "url": "https://doi.org/10.1021/cr900056b"
+        },
+        {
+          "id": "ald-porous",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Detavernier et al. — Tailoring nanoporous materials by atomic layer deposition (2011)",
+          "description": {
+            "fr": "Réactions auto-limitantes et structures complexes.",
+            "en": "Self-limiting reactions and complex structures."
+          },
+          "url": "https://doi.org/10.1039/c1cs15091j"
+        },
+        {
+          "id": "multilayer-coatings",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Advanced AlN/SiO₂/AlN multilayer coatings for protecting gold-like decorative surfaces (2025)",
+          "description": {
+            "fr": "Étude de couches protectrices sur argent doré ; résumé consulté.",
+            "en": "Study of protective layers on gold-coated silver; abstract reviewed."
+          },
+          "url": "https://www.sciencedirect.com/science/article/pii/S1567173925001671"
+        },
+        {
+          "id": "pvd-principles",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "TWI — Physical vapour deposition",
+          "description": {
+            "fr": "Principes des dépôts physiques.",
+            "en": "Physical deposition principles."
+          },
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-physical-vapour-deposition-pvd"
+        },
+        {
+          "id": "cvd-principles",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "TWI — Chemical vapour deposition",
+          "description": {
+            "fr": "Principes des dépôts chimiques.",
+            "en": "Chemical deposition principles."
+          },
+          "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-chemical-vapour-deposition-cvd"
+        },
+        {
+          "id": "pvd-jewellery",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Santa Fe Symposium — Physical Vapor Deposition of Decorative Coatings for Jewelry (1996)",
+          "description": {
+            "fr": "Communication de 1996 sur les couches décoratives.",
+            "en": "1996 paper on decorative coatings."
+          },
+          "url": "https://www.santafesymposium.org/1996-santa-fe-symposium-papers/1996-physical-vapor-deposition-of-decorative-coatings-for-jewelry"
+        },
+        {
+          "id": "dlc-review",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Advances in Doping Modification and Processing of Diamond-like Carbon Coatings: A Review (2026)",
+          "description": {
+            "fr": "Revue ACS Omega 2026, carbone amorphe et dopage.",
+            "en": "2026 ACS Omega review of amorphous carbon and doping."
+          },
+          "url": "https://doi.org/10.1021/acsomega.5c12232"
+        },
+        {
+          "id": "dlc-tribology",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Diamond and diamond-like carbon for tribology and corrosion protection: a retrospective review",
+          "description": {
+            "fr": "Revue des propriétés tribologiques et anticorrosion.",
+            "en": "Review of tribological and corrosion properties."
+          },
+          "url": "https://doi.org/10.1080/26941112.2025.2599451"
+        },
+        {
+          "id": "titanium-oxide",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Choi & Jeong — Correlation of oxide film thickness with interference coloration and corrosion resistance in anodized titanium (2026)",
+          "description": {
+            "fr": "Article de janvier 2026 sur les oxydes et la corrosion.",
+            "en": "January 2026 article on oxides and corrosion."
+          },
+          "url": "https://doi.org/10.1016/j.electacta.2025.147737"
+        },
+        {
+          "id": "titanium-colour-angle",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Charrière et al. — Characterization of the gonioapparent character of colored anodized titanium surfaces (2015)",
+          "description": {
+            "fr": "Mesure de la dépendance angulaire de la couleur.",
+            "en": "Measurement of angular colour dependence."
+          },
+          "url": "https://doi.org/10.1002/col.21911"
+        },
+        {
+          "id": "bartlett-titanium",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "L. Bartlett — An unusual phenomenon observed when anodising CP titanium to produce coloured surfaces for jewellery and other decorative uses (2006)",
+          "description": {
+            "fr": "Recherche appliquée à la joaillerie, 2006.",
+            "en": "Jewellery-oriented research, 2006."
+          },
+          "url": "https://doi.org/10.1016/j.optlastec.2005.06.026"
+        },
+        {
+          "id": "anodic-durability",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Diamanti et al. — Robust anodic colouring of titanium: Effect of electrolyte and colour durability (2016)",
+          "description": {
+            "fr": "Étude de la durabilité des couleurs.",
+            "en": "Study of colour durability."
+          },
+          "url": "https://doi.org/10.1016/j.matdes.2015.11.063"
+        },
+        {
+          "id": "laser-colour",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "O’Hana et al. — Laser surface colouring of titanium for contemporary jewellery (2008)",
+          "description": {
+            "fr": "Recherche de création et ingénierie laser, 2008.",
+            "en": "Artistic research and laser engineering, 2008."
+          },
+          "url": "https://doi.org/10.1179/174329408X315607"
+        },
+        {
+          "id": "biocompatibility-fda",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "FDA — Biocompatibility Assessment Resource Center",
+          "description": {
+            "fr": "Méthodologie d'évaluation des dispositifs médicaux, non certification des bijoux.",
+            "en": "Medical-device evaluation methodology, not jewellery certification."
+          },
+          "url": "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/biocompatibility-assessment-resource-center"
+        },
+        {
+          "id": "nickel-reach",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "ECHA — Nickel and its compounds, REACH Annex XVII, entry 27",
+          "description": {
+            "fr": "Restriction européenne du nickel, entrée 27.",
+            "en": "European nickel restriction, entry 27."
+          },
+          "url": "https://echa.europa.eu/substances-restricted-under-reach/-/dislist/details/0b0236e1807e266a"
+        },
+        {
+          "id": "reach-consolidated",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "EUR-Lex — REACH, consolidated text 29 June 2023",
+          "description": {
+            "fr": "Texte consolidé daté de 2023 ; vérifier la version en vigueur.",
+            "en": "Consolidated 2023 text; check current version."
+          },
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02006R1907-20230629"
+        },
+        {
+          "id": "metallic-glass-processing",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "J. Schroers — Processing of bulk metallic glass (2010)",
+          "description": {
+            "fr": "Revue de la mise en forme des verres métalliques.",
+            "en": "Review of metallic-glass processing."
+          },
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20496386/"
+        },
+        {
+          "id": "gold-glass-calphad",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "CALPHAD-enabled design of metallic glasses with target properties: Gold-based glass for jewellery (2024)",
+          "description": {
+            "fr": "Conception thermodynamique d'un verre métallique à base d'or.",
+            "en": "Thermodynamic design of gold-based metallic glass."
+          },
+          "url": "https://www.sciencedirect.com/science/article/pii/S0264127524008621"
+        },
+        {
+          "id": "palladium-glass-wear",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Pd- and Zr-based bulk metallic glasses for jewellery applications: Scratch, wear and tarnish behaviour (2025)",
+          "description": {
+            "fr": "Comparaison usure, rayures et ternissement, 2025.",
+            "en": "Wear, scratch and tarnish comparison, 2025."
+          },
+          "url": "https://www.sciencedirect.com/science/article/pii/S0921509325000097"
+        },
+        {
+          "id": "platinum-glass-tests",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Study on Technical Parameters and Suitability of Platinum-Based Metallic Glasses for Jewellery Applications (2023)",
+          "description": {
+            "fr": "Essais d'alliages amorphes à base de platine.",
+            "en": "Testing platinum-based amorphous alloys."
+          },
+          "url": "https://doi.org/10.1595/205651323X16577027080875"
+        },
+        {
+          "id": "precious-glass-review",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "A Conflict of Fineness and Stability: Platinum- and Palladium-Based Bulk Metallic Glasses for Jewellery, Part I",
+          "description": {
+            "fr": "Revue sur le compromis titre et stabilité.",
+            "en": "Review of fineness and stability trade-offs."
+          },
+          "url": "https://doi.org/10.1595/205651321X16045078967011"
+        },
+        {
+          "id": "shape-memory-review",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Ahmed et al. — A comprehensive overview of shape memory alloys (2026)",
+          "description": {
+            "fr": "Revue de janvier 2026.",
+            "en": "January 2026 review."
+          },
+          "url": "https://doi.org/10.1016/j.nxmate.2025.101441"
+        },
+        {
+          "id": "shape-memory-modelling",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Fu & Al-Humairi — Computational modeling of the shape memory effect in shape memory alloys (2026)",
+          "description": {
+            "fr": "Revue de modélisation, juillet 2026.",
+            "en": "Modelling review, July 2026."
+          },
+          "url": "https://doi.org/10.1016/j.nxmate.2026.102085"
+        },
+        {
+          "id": "nitinol-review",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Adaptive nickel–titanium shape memory alloy for smart systems (2026)",
+          "description": {
+            "fr": "Revue NiTi, transformations et applications.",
+            "en": "NiTi review, transformations and applications."
+          },
+          "url": "https://doi.org/10.1016/j.mtcomm.2025.114564"
+        },
+        {
+          "id": "boucheron-innovation",
+          "kind": {
+            "fr": "Archives de maison",
+            "en": "Corporate archive"
+          },
+          "title": "Boucheron — Les capsules innovation",
+          "description": {
+            "fr": "Innovations déclarées par la maison.",
+            "en": "House-reported innovations."
+          },
+          "url": "https://www.boucheron.com/int_fr/la-maison/la-liberte-de-creer/les-capsules-innovation"
+        },
+        {
+          "id": "boucheron-materials",
+          "kind": {
+            "fr": "Archives de maison",
+            "en": "Corporate archive"
+          },
+          "title": "Boucheron — Une nouvelle vision du précieux",
+          "description": {
+            "fr": "Matériaux et création ; source de marque.",
+            "en": "Materials and design; corporate source."
+          },
+          "url": "https://www.boucheron.com/lu_fr/la-maison/la-liberte-de-creer/une-nouvelle-vision-du-precieux"
+        },
+        {
+          "id": "boucheron-ailleurs",
+          "kind": {
+            "fr": "Archives de maison",
+            "en": "Corporate archive"
+          },
+          "title": "Boucheron — Ailleurs, 2022",
+          "description": {
+            "fr": "Collection 2022 ; source de marque.",
+            "en": "2022 collection; corporate source."
+          },
+          "url": "https://www.boucheron.com/int_fr/haute-joaillerie/collections-carte-blanche/ailleurs"
+        },
+        {
+          "id": "boucheron-carte-blanche",
+          "kind": {
+            "fr": "Archives de maison",
+            "en": "Corporate archive"
+          },
+          "title": "Boucheron — Collections Carte Blanche",
+          "description": {
+            "fr": "Archives des collections, dont 2026.",
+            "en": "Collection archives, including 2026."
+          },
+          "url": "https://www.boucheron.com/fr_fr/haute-joaillerie/collections-carte-blanche"
+        },
+        {
+          "id": "fem-precious",
+          "kind": {
+            "fr": "Centre de recherche · Allemagne",
+            "en": "Research centre · Germany"
+          },
+          "title": "fem — Precious metals research",
+          "description": {
+            "fr": "Recherche appliquée allemande sur les métaux précieux.",
+            "en": "German applied research on precious metals."
+          },
+          "url": "https://fem-online.de/en/precious-metals-research/"
+        },
+        {
+          "id": "fem-plasma",
+          "kind": {
+            "fr": "Centre de recherche · Allemagne",
+            "en": "Research centre · Germany"
+          },
+          "title": "fem — Plasma surface technology",
+          "description": {
+            "fr": "Recherche et développement des revêtements plasma.",
+            "en": "Plasma coating research and development."
+          },
+          "url": "https://fem-online.de/en/plasma-surface-technology/"
+        },
+        {
+          "id": "fem-layer-systems",
+          "kind": {
+            "fr": "Centre de recherche · Allemagne",
+            "en": "Research centre · Germany"
+          },
+          "title": "fem — Layer systems and coatings",
+          "description": {
+            "fr": "Revêtements fonctionnels et décoratifs.",
+            "en": "Functional and decorative coatings."
+          },
+          "url": "https://fem-online.de/en/layer-systems-and-coatings/"
         }
       ]
     },
