@@ -2965,6 +2965,46 @@
           "url": "https://www.loc.gov/resource/det.4a22776/",
           "rights": "No known restrictions on publication — catalogue record only",
           "image": ""
+        },
+        {
+          "title": "Basket — Leather Braided",
+          "creator": "Doug Kite",
+          "date": "c. 1990",
+          "institution": "Museums Victoria",
+          "inventory": "HT 48250",
+          "url": "https://collections.museumsvictoria.com.au/items/2183238",
+          "rights": "© Museums Victoria, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — image unmodified",
+          "image": "https://collections.museumsvictoria.com.au/content/media/28/901778-small.jpg"
+        },
+        {
+          "title": "Bow Tie — Leather Braiding",
+          "creator": "Doug Kite",
+          "date": "2015",
+          "institution": "Museums Victoria",
+          "inventory": "HT 48281",
+          "url": "https://collections.museumsvictoria.com.au/items/2183269",
+          "rights": "© Museums Victoria, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — image unmodified",
+          "image": "https://collections.museumsvictoria.com.au/content/media/6/901856-small.jpg"
+        },
+        {
+          "title": "Saddle and Bridle",
+          "creator": "Mongol or Korean, maker unknown",
+          "date": "probably 19th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "36.25.577a–c",
+          "url": "https://www.metmuseum.org/art/collection/search/31907",
+          "rights": "Public Domain — The Met Open Access",
+          "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/31907/63015/main-image"
+        },
+        {
+          "title": "Horse Trappings",
+          "creator": "Japanese, maker unknown",
+          "date": "late 18th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "14.100.544",
+          "url": "https://www.metmuseum.org/art/collection/search/22586",
+          "rights": "Catalogue record only; no image available",
+          "image": ""
         }
       ],
       "artisans": [
@@ -3235,6 +3275,114 @@
             "en": "The Athenaeum holds his occupational and personal accounts dated 1846–1870."
           },
           "url": "https://www.westath.org/archives-a-z/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Mary Wing To",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Sellerie, artisanat du cuir et création artistique",
+            "en": "Saddlery, leather craft and artistic design"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : parcours professionnel depuis 2009, pratique du cuir entre patrimoine et création contemporaine.",
+            "en": "Homo Faber profile: professional career from 2009, connecting leather heritage and contemporary design."
+          },
+          "url": "https://www.homofaber.com/en/artisans/mary-wing-to-leatherworking-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Aaron Worldon",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Tressage du cuir et patrimoine pastoral",
+            "en": "Leather plaiting and pastoral heritage"
+          },
+          "evidence": {
+            "fr": "Portrait de Tasmanian Country du 22 novembre 2026, qui rapporte son titre national de tressage et sa reconversion professionnelle.",
+            "en": "Tasmanian Country profile, 22 November 2026, reporting his national plaiting title and career change."
+          },
+          "url": "https://www.tasmaniancountry.com/newspaper/tasmanian-country/old-whip-making-skills-safe-young-hands",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Chris Barr",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Transmission artisanale",
+            "en": "Craft transmission"
+          },
+          "evidence": {
+            "fr": "Cité dans le portrait d'Aaron Worldon de novembre 2026 comme ancien champion australien et mentor. Situation professionnelle actuelle non établie.",
+            "en": "Named in Aaron Worldon's November 2026 profile as a former Australian champion and mentor. Current professional status not established."
+          },
+          "url": "https://www.tasmaniancountry.com/newspaper/tasmanian-country/old-whip-making-skills-safe-young-hands",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Jack Lepiarz — Jacques Ze Whipper",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Artiste de cirque et spectacle",
+            "en": "Circus and performance artist"
+          },
+          "evidence": {
+            "fr": "Portrait du Harvard Crimson de novembre 2024 ; trajectoire entre radio, cirque et scène. Artiste, non fabricant attesté.",
+            "en": "November 2024 Harvard Crimson profile; career across radio, circus and stage. Performer, not an attested maker."
+          },
+          "url": "https://www.thecrimson.com/article/2024/11/19/jack-the-whipper-whip-crack-clown-renaissance-faire-street-performer/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Adam Winrich",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Artiste de spectacle",
+            "en": "Performance artist"
+          },
+          "evidence": {
+            "fr": "Portrait de Wisconsin Public Radio en 2026 sur sa carrière scénique et les festivals. Artiste, non fabricant attesté par cette source.",
+            "en": "2026 Wisconsin Public Radio profile on his stage career and festivals. Performer, not an attested maker in this source."
+          },
+          "url": "https://www.wpr.org/news/wisconsin-record-breaking-viral-whip-cracker-adam-winrich",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Famille Oumba et Ouhoulou",
+          "country": {
+            "fr": "Niger",
+            "en": "Niger"
+          },
+          "specialty": {
+            "fr": "Arts du cuir et artisanat touareg",
+            "en": "Tuareg leather and decorative arts"
+          },
+          "evidence": {
+            "fr": "Atelier familial d'Agadez et Niamey documenté dans l'exposition du Fowler Museum de 2006–2007. Activité actuelle non vérifiée ; métier connexe, non whipmaking attesté.",
+            "en": "Agadez and Niamey family workshop documented in the Fowler Museum's 2006–2007 exhibition. Current activity unverified; related craft, not attested whipmaking."
+          },
+          "url": "https://fowler.ucla.edu/exhibitions/art-of-being-tuareg-sahara-nomads-in-a-modern-world/",
           "status": "historical",
           "checked": "2026-12-03"
         }
@@ -3549,6 +3697,56 @@
             {
               "title": "Canadian Conservation Institute — Caring for textiles and costumes",
               "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/textiles-costumes.html"
+            }
+          ]
+        },
+        {
+          "id": "craft-performance",
+          "title": {
+            "fr": "Métiers du spectacle et métiers d'art : distinctions",
+            "en": "Performance and craft: distinctions"
+          },
+          "body": {
+            "fr": "Un artiste de scène, un artisan du cuir et un conservateur de musée peuvent participer à la même histoire culturelle tout en exerçant des métiers différents. Les annuaires doivent rendre explicite cette distinction. Les archives de cirque documentent les spectacles ; les notices d'objets documentent les créations et leurs attributions. Les biographies professionnelles permettent d'étudier les parcours sans les transformer en classements commerciaux.",
+            "en": "Performers, leather craftspeople and museum conservators can contribute to the same cultural history while practising different occupations. Directories should explicitly distinguish these roles. Circus archives document performances; object records document creations and attribution. Professional biographies support career research without becoming commercial rankings."
+          },
+          "sources": [
+            {
+              "title": "CNAC — CIRCODATA",
+              "url": "https://cnac.fr/fr/ressources/circodata"
+            },
+            {
+              "title": "Homo Faber — Mary Wing To, Leatherworker",
+              "url": "https://www.homofaber.com/en/artisans/mary-wing-to-leatherworking-united-kingdom"
+            },
+            {
+              "title": "The Harvard Crimson — Artist Profile: Jacques Ze Whipper, 19 November 2024",
+              "url": "https://www.thecrimson.com/article/2024/11/19/jack-the-whipper-whip-crack-clown-renaissance-faire-street-performer/"
+            }
+          ]
+        },
+        {
+          "id": "image-provenance",
+          "title": {
+            "fr": "Photographies, licences et provenance des collections",
+            "en": "Photographs, licences and collection provenance"
+          },
+          "body": {
+            "fr": "La licence de la photographie est distincte du statut de l'objet photographié. Une notice de collection peut fournir un inventaire, une attribution, une date et des conditions de réutilisation spécifiques. Le fonds Doug Kite comprend des reproductions sous licence CC BY 4.0 ; le Met publie certaines images dans le domaine public. Une autorisation portant sur une image ne s'étend pas automatiquement aux autres images d'un fonds. Le crédit et l'adresse de la notice sont conservés avec chaque reproduction.",
+            "en": "A photograph's licence is distinct from the status of the depicted object. Collection records can supply accession numbers, attribution, dates and specific reuse terms. The Doug Kite collection includes images licensed CC BY 4.0; the Met releases certain images into the public domain. Permission for one image does not automatically extend to others in a collection. Credit and catalogue address accompany each reproduction."
+          },
+          "sources": [
+            {
+              "title": "Museums Victoria — Basket, Doug Kite, HT 48250",
+              "url": "https://collections.museumsvictoria.com.au/items/2183238"
+            },
+            {
+              "title": "Museums Victoria — Bow Tie, Doug Kite, HT 48281",
+              "url": "https://collections.museumsvictoria.com.au/items/2183269"
+            },
+            {
+              "title": "Metropolitan Museum — Saddle and Bridle, Mongol or Korean, 36.25.577a–c",
+              "url": "https://www.metmuseum.org/art/collection/search/31907"
             }
           ]
         }
@@ -4164,6 +4362,162 @@
             "en": "Collection 2022-522, letters dated 1937–1969."
           },
           "url": "https://archives.sciencehistory.org/repositories/3/resources/291"
+        },
+        {
+          "id": "tuareg-fowler",
+          "kind": {
+            "fr": "Exposition · Afrique",
+            "en": "Exhibition · Africa"
+          },
+          "title": "Art of Being Tuareg",
+          "description": {
+            "fr": "Archives de l'exposition 2006–2007 sur les arts et l'évolution des ateliers.",
+            "en": "Archive of the 2006–2007 exhibition on arts and changing workshop practices."
+          },
+          "url": "https://fowler.ucla.edu/exhibitions/art-of-being-tuareg-sahara-nomads-in-a-modern-world/"
+        },
+        {
+          "id": "tuareg-peabody",
+          "kind": {
+            "fr": "Musée · Afrique",
+            "en": "Museum · Africa"
+          },
+          "title": "Peabody Museum — Imazighen",
+          "description": {
+            "fr": "Contexte ethnographique des collections sahariennes.",
+            "en": "Ethnographic context of Saharan collections."
+          },
+          "url": "https://peabody.harvard.edu/galleries/imazighen-tuareg-nomads-sahara"
+        },
+        {
+          "id": "timidwa",
+          "kind": {
+            "fr": "Collectif · Mali",
+            "en": "Collective · Mali"
+          },
+          "title": "Association Timidwa",
+          "description": {
+            "fr": "Collectif de métiers d'art ; histoire et mission déclarées par l'association.",
+            "en": "Craft collective; history and mission as described by the association."
+          },
+          "url": "https://www.associationtimidwa.com/"
+        },
+        {
+          "id": "tuareg-bibliography",
+          "kind": {
+            "fr": "Bibliographie · Afrique",
+            "en": "Bibliography · Africa"
+          },
+          "title": "Smithsonian Libraries — Leatherwork, Tuareg",
+          "description": {
+            "fr": "Index bibliographique de publications ethnographiques, dont des références de 1921, 1974, 1989, 1994 et 2009.",
+            "en": "Bibliographic index of ethnographic publications, including records from 1921, 1974, 1989, 1994 and 2009."
+          },
+          "url": "https://collections.si.edu/search/results.htm?q=%22Leatherwork%2C+Tuareg%22"
+        },
+        {
+          "id": "mongol-ger",
+          "kind": {
+            "fr": "Patrimoine vivant · Mongolie",
+            "en": "Living heritage · Mongolia"
+          },
+          "title": "Artisanat du ger mongol",
+          "description": {
+            "fr": "Inscription UNESCO de 2013 ; contexte comparatif des métiers du textile, sans attribution spécifique au fouet.",
+            "en": "2013 UNESCO inscription; comparative textile craft context, not a whip-specific listing."
+          },
+          "url": "https://ich.unesco.org/en/RL/traditional-craftsmanship-of-the-mongol-ger-and-its-associated-customs-00872"
+        },
+        {
+          "id": "east-asian-trappings",
+          "kind": {
+            "fr": "Musée · Asie",
+            "en": "Museum · Asia"
+          },
+          "title": "The Met — Horse Trappings",
+          "description": {
+            "fr": "Ensemble japonais de la fin du XVIIIe siècle comprenant des tressages cérémoniels.",
+            "en": "Late-eighteenth-century Japanese set including ceremonial braids."
+          },
+          "url": "https://www.metmuseum.org/art/collection/search/22586"
+        },
+        {
+          "id": "circodata",
+          "kind": {
+            "fr": "Archives · France",
+            "en": "Archive · France"
+          },
+          "title": "CNAC — CIRCODATA",
+          "description": {
+            "fr": "Catalogue des ressources documentaires et iconographiques sur le cirque.",
+            "en": "Catalogue of documentary and visual resources on circus."
+          },
+          "url": "https://cnac.fr/fr/ressources/circodata"
+        },
+        {
+          "id": "cnac-centre",
+          "kind": {
+            "fr": "Recherche · France",
+            "en": "Research · France"
+          },
+          "title": "CNAC — Centre de ressources",
+          "description": {
+            "fr": "Fonds de plus de 30 000 documents consultables sur place selon l'institution.",
+            "en": "More than 30,000 documents available onsite according to the institution."
+          },
+          "url": "https://cnac.fr/fr/ressources/centre-de-ressources"
+        },
+        {
+          "id": "circus-encyclopedia",
+          "kind": {
+            "fr": "Encyclopédie · France",
+            "en": "Encyclopedia · France"
+          },
+          "title": "BnF / CNAC — Encyclopédie des arts du cirque",
+          "description": {
+            "fr": "Présentation du projet encyclopédique par ARTCENA.",
+            "en": "ARTCENA introduction to the encyclopedia project."
+          },
+          "url": "https://www.artcena.fr/fil-vie-pro/la-bnf-et-le-cnac-lancent-lencyclopedie-des-arts-du-cirque-en-ligne"
+        },
+        {
+          "id": "circus-poster-archive",
+          "kind": {
+            "fr": "Archives · États-Unis",
+            "en": "Archive · United States"
+          },
+          "title": "Library of Congress — Circus, carnival and rodeo posters",
+          "description": {
+            "fr": "Environ 500 affiches de 1840 à 1950 ; droits à vérifier pour chaque reproduction.",
+            "en": "Approximately 500 posters from 1840 to 1950; rights must be checked for each reproduction."
+          },
+          "url": "https://www.loc.gov/pictures/item/2005675800/"
+        },
+        {
+          "id": "morgan-history",
+          "kind": {
+            "fr": "Bibliographie · États-Unis",
+            "en": "Bibliography · United States"
+          },
+          "title": "David W. Morgan — Whips of the West",
+          "description": {
+            "fr": "Histoire illustrée du métier et de son industrialisation ; référence bibliographique, texte intégral non analysé.",
+            "en": "Illustrated history of the craft and its industrialisation; bibliographic record, full text not analysed."
+          },
+          "url": "https://books.google.com/books/about/Whips_of_the_West.html?hl=en&id=Dc-YOt7uMZIC&output=html_text"
+        },
+        {
+          "id": "kite-objects",
+          "kind": {
+            "fr": "Collection · Australie",
+            "en": "Collection · Australia"
+          },
+          "title": "Doug Kite — Objets décoratifs en cuir",
+          "description": {
+            "fr": "Notice de panier conservé par Museums Victoria ; illustration des arts décoratifs du tressage.",
+            "en": "Basket record held by Museums Victoria; example of decorative braiding arts."
+          },
+          "url": "https://collections.museumsvictoria.com.au/items/2183238"
         }
       ]
     },

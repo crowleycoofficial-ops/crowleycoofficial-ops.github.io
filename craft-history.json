@@ -1035,6 +1035,62 @@
         {
           "title": "Science History Institute — Nylon correspondence, 1937–1969",
           "url": "https://archives.sciencehistory.org/repositories/3/resources/291"
+        },
+        {
+          "title": "Fowler Museum at UCLA — Art of Being Tuareg, 2006–2007",
+          "url": "https://fowler.ucla.edu/exhibitions/art-of-being-tuareg-sahara-nomads-in-a-modern-world/"
+        },
+        {
+          "title": "Peabody Museum — Imazighen: The Tuareg",
+          "url": "https://peabody.harvard.edu/galleries/imazighen-tuareg-nomads-sahara"
+        },
+        {
+          "title": "Association Timidwa — Timbuktu craft collective",
+          "url": "https://www.associationtimidwa.com/"
+        },
+        {
+          "title": "Smithsonian Libraries — Bibliographic index of Tuareg leatherwork",
+          "url": "https://collections.si.edu/search/results.htm?q=%22Leatherwork%2C+Tuareg%22"
+        },
+        {
+          "title": "Metropolitan Museum — Saddle and Bridle, Mongol or Korean, 36.25.577a–c",
+          "url": "https://www.metmuseum.org/art/collection/search/31907"
+        },
+        {
+          "title": "Metropolitan Museum — Horse Trappings, Japan, 14.100.544",
+          "url": "https://www.metmuseum.org/art/collection/search/22586"
+        },
+        {
+          "title": "UNESCO — Traditional craftsmanship of the Mongol Ger",
+          "url": "https://ich.unesco.org/en/RL/traditional-craftsmanship-of-the-mongol-ger-and-its-associated-customs-00872"
+        },
+        {
+          "title": "Homo Faber — Mary Wing To, Leatherworker",
+          "url": "https://www.homofaber.com/en/artisans/mary-wing-to-leatherworking-united-kingdom"
+        },
+        {
+          "title": "Tasmanian Country — Old whip making skills in safe, young hands, 22 November 2026",
+          "url": "https://www.tasmaniancountry.com/newspaper/tasmanian-country/old-whip-making-skills-safe-young-hands"
+        },
+        {
+          "title": "The Harvard Crimson — Artist Profile: Jacques Ze Whipper, 19 November 2024",
+          "url": "https://www.thecrimson.com/article/2024/11/19/jack-the-whipper-whip-crack-clown-renaissance-faire-street-performer/"
+        },
+        {
+          "title": "Wisconsin Public Radio — Adam Winrich, portrait",
+          "url": "https://www.wpr.org/news/wisconsin-record-breaking-viral-whip-cracker-adam-winrich"
+        },
+        {
+          "title": "Current — Jack Lepiarz's transition from broadcasting to performance, 2023",
+          "url": "https://current.org/2023/02/wbur-anchor-puts-down-the-mic-picks-up-the-whip-for-full-time-circus-performing/"
+        },
+        {
+          "title": "CNAC — CIRCODATA",
+          "url": "https://cnac.fr/fr/ressources/circodata"
+        },
+        {
+          "title": "ARTCENA — Encyclopédie des Arts du cirque, BnF et CNAC",
+          "url": "https://www.artcena.fr/fil-vie-pro/la-bnf-et-le-cnac-lancent-lencyclopedie-des-arts-du-cirque-en-ligne"
         }
       ],
       "sections": [
@@ -1555,6 +1611,68 @@
             75,
             76,
             77
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVII. Sahara et Sahel : les ateliers du cuir",
+            "en": "XXXVII. Sahara and Sahel: leather workshops"
+          },
+          "body": {
+            "fr": "L'exposition Art of Being Tuareg du Fowler Museum (2006–2007) présente les créations en cuir et en métal de familles d'artisans d'Agadez et de Niamey. Les fonds du Peabody Museum et les références bibliographiques du Smithsonian complètent cette documentation. Au Mali, l'association Timidwa décrit une organisation collective des métiers du cuir, du bois et de l'argent depuis 1997. Ces sources éclairent l'économie et la transmission d'un artisanat voisin du travail des matières souples, sans attester une spécialisation de ces ateliers dans le fouet.",
+            "en": "The Fowler Museum exhibition Art of Being Tuareg (2006–2007) presents leather and metal work by artisan families in Agadez and Niamey. Peabody Museum holdings and Smithsonian bibliographic records complement this documentation. In Mali, Association Timidwa describes a collective organisation of leather, wood and silver crafts since 1997. These sources illuminate the economics and transmission of related flexible-material crafts without establishing that these workshops specialised in whips."
+          },
+          "refs": [
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVIII. Asie orientale : équipements équestres et tressages cérémoniels",
+            "en": "XXXVIII. East Asia: equestrian equipment and ceremonial braiding"
+          },
+          "body": {
+            "fr": "Le Metropolitan Museum conserve une selle et une bride attribuées à une origine mongole ou coréenne, probablement du XIXe siècle, et un ensemble japonais de la fin du XVIIIe siècle comprenant des tressages cérémoniels. L'incertitude d'attribution du premier objet doit être conservée. Le dossier UNESCO sur le ger mongol documente, dans un autre domaine, la coopération familiale et les métiers de l'assemblage textile. Ces références constituent un contexte comparatif pour les arts des matières souples ; elles ne démontrent ni une filiation technique ni une tradition unique du fouet en Asie.",
+            "en": "The Metropolitan Museum holds a saddle and bridle attributed to Mongol or Korean origin, probably nineteenth century, and a late-eighteenth-century Japanese set including ceremonial braids. The first object's uncertain attribution must be retained. UNESCO's record on the Mongol ger documents, in a different field, household cooperation and textile assembly crafts. These records provide comparative context for flexible-material arts without demonstrating technical lineage or a single Asian whip tradition."
+          },
+          "refs": [
+            82,
+            83,
+            84
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIX. Renouvellement générationnel et métiers rares",
+            "en": "XXXIX. Generational renewal and rare crafts"
+          },
+          "body": {
+            "fr": "Le profil de Mary Wing To publié par Homo Faber documente le passage entre sellerie, travail du cuir et création contemporaine. En Australie, le journal Tasmanian Country présente en novembre 2026 la reconversion d'Aaron Worldon et sa reconnaissance dans le milieu du tressage. Ces exemples documentent des trajectoires individuelles, non une mesure statistique de la viabilité mondiale du métier. Ils montrent le rôle de l'apprentissage, des rencontres professionnelles et des formes de reconnaissance.",
+            "en": "Homo Faber's profile of Mary Wing To documents a career connecting saddlery, leather craft and contemporary design. In Australia, Tasmanian Country's November 2026 profile describes Aaron Worldon's career change and recognition in plaiting. These cases document individual trajectories, not a statistical measure of worldwide craft viability. They highlight apprenticeship, professional encounters and forms of recognition."
+          },
+          "refs": [
+            85,
+            86
+          ]
+        },
+        {
+          "title": {
+            "fr": "XL. Cirque contemporain : de la piste aux médias numériques",
+            "en": "XL. Contemporary circus: from the ring to digital media"
+          },
+          "body": {
+            "fr": "Les parcours de Jack Lepiarz et d'Adam Winrich, documentés par la presse américaine, éclairent le passage entre scène, festivals et médias numériques. En France, CIRCODATA et l'encyclopédie commune de la BnF et du CNAC donnent accès à des fonds de programmes, affiches, archives et études sur les arts du cirque. Une biographie d'artiste ne vaut pas attestation de qualification artisanale. Les archives de spectacle permettent d'étudier les formes scéniques, leur réception et leur transmission documentaire.",
+            "en": "The careers of Jack Lepiarz and Adam Winrich, documented by US media, illuminate movement among stage, festivals and digital media. In France, CIRCODATA and the joint BnF–CNAC circus encyclopedia provide access to programmes, posters, archives and circus studies. A performer biography does not attest craft qualifications. Performance archives support research into stage forms, reception and documentary transmission."
+          },
+          "refs": [
+            87,
+            88,
+            89,
+            90,
+            91
           ]
         }
       ]
