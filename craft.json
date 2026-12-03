@@ -6283,6 +6283,222 @@
           "url": "https://www.santafesymposium.org/2016-santa-fe-symposium-papers/2016-mokume-gane-history-and-how-to-a-survey-of-technique",
           "status": "historical",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Nicola Heidemann",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine en titane",
+            "en": "Contemporary titanium jewellery"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : pratique de la bijouterie depuis 1985, travail de la couleur du titane.",
+            "en": "Homo Faber profile: jewellery practice since 1985, exploration of titanium colour."
+          },
+          "url": "https://www.homofaber.com/en/artisans/nicola_heidemann-jewellery_making-passau",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Andrea D’Agostino",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Joaillerie et titane",
+            "en": "Jewellery and titanium"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Venise : carrière depuis 1988, enseignement depuis 1995.",
+            "en": "Homo Faber Venice profile: career since 1988, teaching since 1995."
+          },
+          "url": "https://www.homofaber.com/en/artisans/dagostino-andrea-dlh9cp",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Anna Davern",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Melbourne : carrière depuis 1995, enseignement depuis 2005.",
+            "en": "Homo Faber Melbourne profile: career since 1995, teaching since 2005."
+          },
+          "url": "https://www.homofaber.com/en/artisans/anna_davern-jewellery_making-melbourne",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Gabriela Horvat",
+          "country": {
+            "fr": "Argentine",
+            "en": "Argentina"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Buenos Aires ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Buenos Aires; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Hicham Aguedach",
+          "country": {
+            "fr": "Maroc",
+            "en": "Morocco"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Casablanca ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Casablanca; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Patricia Lemaire",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Hérisson ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Hérisson; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Eliza & Krzysztof Bondaruk",
+          "country": {
+            "fr": "Pologne",
+            "en": "Poland"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Niewodnica Kościelna ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Niewodnica Kościelna; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Misun Won",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Edinburgh ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Edinburgh; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Silke Lazarević",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Husum ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Husum; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Sue-Yee Leung & Ian Henderson",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Brooklyn ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Brooklyn; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Yoko Takirai & Pietro Pellitteri",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, Florence ; profil individuel non examiné.",
+            "en": "Homo Faber entry, Florence; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Riddhi Patel",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Bijouterie contemporaine",
+            "en": "Contemporary jewellery"
+          },
+          "evidence": {
+            "fr": "Entrée Homo Faber, London ; profil individuel non examiné.",
+            "en": "Homo Faber entry, London; individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/artisans?craft=Jewellery+making",
+          "status": "contemporary",
+          "checked": "2026-12-03"
         }
       ],
       "workshop": [
@@ -6853,6 +7069,230 @@
             {
               "title": "INRS — Rayonnement laser",
               "url": "https://www.inrs.fr/risques/rayonnements-optiques/rayonnement-laser"
+            }
+          ]
+        },
+        {
+          "id": "quantitative-optics",
+          "title": {
+            "fr": "Gemmologie quantitative : réfraction, dispersion et biréfringence",
+            "en": "Quantitative gemology: refraction, dispersion and birefringence"
+          },
+          "body": {
+            "fr": "L'indice n = c/v est défini pour une longueur d'onde et un milieu donnés. La relation de Snell-Descartes n₁ sin θ₁ = n₂ sin θ₂ s'applique aux milieux isotropes ; pour une gemme anisotrope, il faut tenir compte de la polarisation et de l'orientation. La dispersion peut être décrite par n(λ) ou par une différence d'indices entre deux longueurs d'onde spécifiées. La biréfringence maximale Δn = nmax − nmin est distincte du pléochroïsme, qui relève de l'absorption selon la polarisation. À incidence normale, la réflectance d'une interface transparente sans absorption vaut R = ((n₁ − n₂)/(n₁ + n₂))². Pour n₁=1 et n₂=2,42, R≈17,2 % par interface : illustration idéale, non mesure d'éclat d'un diamant. Les inclusions, la géométrie des facettes et l'éclairage modifient le rendu. Le projet Gübelin du GIA fournit des mesures documentées permettant des comparaisons.",
+            "en": "Refractive index n = c/v is defined for a given wavelength and medium. Snell's law n₁ sin θ₁ = n₂ sin θ₂ applies to isotropic media; anisotropic gems require attention to polarization and orientation. Dispersion may be expressed as n(λ) or an index difference between specified wavelengths. Maximum birefringence Δn = nmax − nmin differs from pleochroism, which concerns polarization-dependent absorption. At normal incidence, reflectance at a transparent nonabsorbing interface is R = ((n₁ − n₂)/(n₁ + n₂))². For n₁=1 and n₂=2.42, R≈17.2% per interface: an ideal illustration, not a diamond brilliance measurement. Inclusions, facet geometry and lighting alter appearance. GIA's Gübelin project provides documented measurements for comparison."
+          },
+          "sources": [
+            {
+              "title": "GIA — Gübelin Gem Collection and Gem Project",
+              "url": "https://www.gia.edu/about-gia-gem-project-gubelin-collection"
+            },
+            {
+              "title": "GIA — Pleochroism in Faceted Gems: An Introduction",
+              "url": "https://www.gia.edu/gems-gemology/fall-2014-introduction-pleochroism-faceted-gems"
+            },
+            {
+              "title": "GIA — Application of UV-Vis-NIR Spectroscopy to Gemology",
+              "url": "https://www.gia.edu/gems-gemology/winter-2024-uv-vis-nir-spectroscopy"
+            }
+          ]
+        },
+        {
+          "id": "metallography-microanalysis",
+          "title": {
+            "fr": "Métallographie, MEB-EDS et fluorescence X",
+            "en": "Metallography, SEM-EDS and X-ray fluorescence"
+          },
+          "body": {
+            "fr": "Une coupe métallographique renseigne sur grains, porosités, inclusions et interfaces. En microscopie électronique à balayage, les électrons secondaires renseignent principalement sur la topographie et les rétrodiffusés sur les contrastes de composition et d'orientation. L'EDS analyse les rayons X caractéristiques ; la fluorescence X utilise une excitation photonique et fournit une composition moyennée dans un volume dépendant de l'énergie, de la matrice et de la géométrie. Un placage peut biaiser l'estimation du titre global. Les résultats quantitatifs exigent étalonnage, corrections de matrice et incertitudes ; un spectre élémentaire ne distingue pas nécessairement les polymorphes. Une coupe est invasive, alors qu'une mesure XRF peut être non destructive. Les méthodes sont choisies en fonction de l'objet et de la question analytique.",
+            "en": "A metallographic cross-section reveals grains, pores, inclusions and interfaces. In scanning electron microscopy, secondary electrons primarily provide topographic contrast and backscattered electrons composition and orientation contrast. EDS analyses characteristic X-rays; XRF uses photon excitation and provides a composition averaged over a volume dependent on energy, matrix and geometry. Plating may bias bulk-fineness estimates. Quantitative results require calibration, matrix corrections and uncertainties; elemental spectra do not necessarily distinguish polymorphs. Sectioning is invasive, while XRF may be nondestructive. Method selection depends on the object and analytical question."
+          },
+          "sources": [
+            {
+              "title": "NIST — Electron-excited X-ray Microanalysis by EDS at 50 (2019)",
+              "url": "https://www.nist.gov/publications/electron-excited-x-ray-microanalysis-energy-dispersive-spectrometry-50-analytical"
+            },
+            {
+              "title": "NIST — X-ray Methods for Chemical Imaging at Micro to Mesoscales",
+              "url": "https://www.nist.gov/mml/mmsd/microscopy-and-microanalysis-research-group/x-ray-methods-chemical-imaging-micro-mesoscales"
+            },
+            {
+              "title": "NIST — Energy Dispersive Spectrometry",
+              "url": "https://www.nist.gov/publications/energy-dispersive-spectrometry"
+            }
+          ]
+        },
+        {
+          "id": "tribology-finishing",
+          "title": {
+            "fr": "Tribologie, abrasifs et métrologie des surfaces",
+            "en": "Tribology, abrasives and surface metrology"
+          },
+          "body": {
+            "fr": "Frottement, usure et lubrification déterminent l'interaction entre pièce, abrasif et outil. La dureté seule ne prédit pas le rendement ni les dommages : forme des grains, distribution granulométrique, charge et chimie interviennent. Les abrasifs usuels incluent alumine, carbure de silicium et diamant. Pour un profil de rugosité filtré z(x), Ra = (1/L)∫₀ᴸ |z(x)| dx ; Rq = √[(1/L)∫₀ᴸ z(x)² dx]. Le filtrage, la longueur d'évaluation et la direction doivent être consignés. Ra n'est ni la brillance ni une mesure exhaustive des rayures. Les surfaces courbes et les arêtes exigent un contrôle géométrique adapté. Le polissage manuel, la tribofinition et les procédés électrochimiques doivent être comparés sur des pièces et critères définis.",
+            "en": "Friction, wear and lubrication govern interaction between workpiece, abrasive and tool. Hardness alone does not predict removal or damage: grain shape, size distribution, load and chemistry matter. Common abrasives include alumina, silicon carbide and diamond. For filtered roughness profile z(x), Ra = (1/L)∫₀ᴸ |z(x)| dx; Rq = √[(1/L)∫₀ᴸ z(x)² dx]. Filtering, evaluation length and direction must be recorded. Ra is neither gloss nor a comprehensive scratch measure. Curved surfaces and edges need suitable geometrical inspection. Manual polishing, mass finishing and electrochemical processes should be compared on defined parts and criteria."
+          },
+          "sources": [
+            {
+              "title": "NIST — Surface Texture and Forensic Topography",
+              "url": "https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography"
+            },
+            {
+              "title": "Gesswein — Jewellery tools and equipment",
+              "url": "https://www.gesswein.com/pages/jewelry"
+            }
+          ]
+        },
+        {
+          "id": "reactive-metals",
+          "title": {
+            "fr": "Titane, tantale, niobium et zirconium : métaux et oxydes",
+            "en": "Titanium, tantalum, niobium and zirconium: metals and oxides"
+          },
+          "body": {
+            "fr": "Ces métaux présentent des propriétés et des températures de fusion élevées différentes. Le tantale et le niobium sont classiquement réfractaires ; le titane et le zirconium sont souvent classés comme métaux réactifs, et non dans la définition stricte des métaux réfractaires. Valeurs RSC pour les éléments purs, approximatives : Ti 1670 °C et 4,506 g/cm³ ; Ta 3017 °C et 16,4 g/cm³ ; Nb 2477 °C et 8,57 g/cm³ ; Zr 1854 °C et 6,52 g/cm³. Ne pas appliquer ces chiffres à leurs alliages. Les couleurs de certains oxydes minces proviennent d'interférences optiques dépendant de l'épaisseur, des indices et de l'angle. Les procédés thermiques et de surface doivent prendre en compte la réactivité et la contamination ; la compatibilité cutanée dépend de la nuance et de l'objet fini.",
+            "en": "These metals differ in properties and high melting temperatures. Tantalum and niobium are conventionally refractory; titanium and zirconium are often grouped as reactive metals rather than refractory metals in the narrow sense. Approximate RSC pure-element values: Ti 1670 °C and 4.506 g/cm³; Ta 3017 °C and 16.4 g/cm³; Nb 2477 °C and 8.57 g/cm³; Zr 1854 °C and 6.52 g/cm³. Do not apply these values to their alloys. Colours of some thin oxides result from optical interference depending on thickness, indices and angle. Thermal and surface processes must account for reactivity and contamination; skin compatibility depends on grade and finished object."
+          },
+          "sources": [
+            {
+              "title": "Royal Society of Chemistry — Titanium",
+              "url": "https://periodic-table.rsc.org/element/22/titanium"
+            },
+            {
+              "title": "Royal Society of Chemistry — Tantalum",
+              "url": "https://periodic-table.rsc.org/element/73/tantalum"
+            },
+            {
+              "title": "Royal Society of Chemistry — Niobium",
+              "url": "https://periodic-table.rsc.org/element/41/Niobium"
+            },
+            {
+              "title": "Royal Society of Chemistry — Zirconium",
+              "url": "https://periodic-table.rsc.org/element/40/"
+            },
+            {
+              "title": "Homo Faber — Nicola Heidemann",
+              "url": "https://www.homofaber.com/en/artisans/nicola_heidemann-jewellery_making-passau"
+            },
+            {
+              "title": "Homo Faber — Andrea D’Agostino",
+              "url": "https://www.homofaber.com/en/artisans/dagostino-andrea-dlh9cp"
+            }
+          ]
+        },
+        {
+          "id": "platinum-powders",
+          "title": {
+            "fr": "Platine et métallurgie des poudres",
+            "en": "Platinum and powder metallurgy"
+          },
+          "body": {
+            "fr": "Le platine pur fond vers 1768 °C ; les alliages de joaillerie ont leurs propres plages de transformation, propriétés et titres. Les poudres se caractérisent par la distribution granulométrique, la morphologie, la densité apparente, l'écoulement et la composition. Le compactage-frittage et la fusion sur lit de poudre sont des procédés distincts. Pour un matériau monophasé homogène, une estimation de la porosité volumique est p≈1−ρmesurée/ρthéorique, sous réserve d'une méthode de mesure adaptée et de l'absence de phases secondaires significatives. Francéclat rapporte le 12 juin 2026 une densité supérieure à 99,9 % dans une première phase d'essais de fabrication additive d'un alliage contenant 951 ‰ de Pt et 20 ‰ d'Au. Ce résultat préliminaire ne constitue ni une qualification universelle ni une mesure des autres propriétés. Le catalogue ISO distingue notamment le dosage du platine ISO 11210:2023 et les titres ISO 9202:2026.",
+            "en": "Pure platinum melts at approximately 1768 °C; jewellery alloys have their own transformation ranges, properties and fineness. Powders are characterised by particle-size distribution, morphology, apparent density, flow and composition. Press-and-sinter and powder-bed fusion are distinct processes. For a homogeneous single-phase material, estimated volume porosity is p≈1−ρmeasured/ρtheoretical, assuming suitable density measurement and no significant secondary phases. On 12 June 2026 Francéclat reported density above 99.9% in preliminary additive-manufacturing trials on an alloy containing 951‰ Pt and 20‰ Au. This result is neither universal qualification nor a measurement of other properties. The ISO catalogue distinguishes platinum determination ISO 11210:2023 and fineness ISO 9202:2026."
+          },
+          "sources": [
+            {
+              "title": "Royal Society of Chemistry — Platinum",
+              "url": "https://periodic-table.rsc.org/element/78/"
+            },
+            {
+              "title": "MPIF — Powder metallurgy industry facts",
+              "url": "https://www.mpif.org/Resources/IndustryFacts.aspx"
+            },
+            {
+              "title": "MPIF — Powder metallurgy self-study course",
+              "url": "https://www.mpif.org/EventsCourses/PMSelf-StudyCourses/PMSelf-StudyCourse.aspx"
+            },
+            {
+              "title": "Francéclat — Fabrication additive en métaux précieux, 12 juin 2026",
+              "url": "https://franceclat.fr/thematiques/tech-infos/fabrication-additive-en-metaux-precieux"
+            },
+            {
+              "title": "ISO 11210:2023 — Determination of platinum",
+              "url": "https://www.iso.org/standard/81399.html"
+            },
+            {
+              "title": "ISO/TC 174 — Jewellery and precious metals catalogue",
+              "url": "https://committee.iso.org/committee/53874/x/catalogue/p/0/u/1/w/0/d/0"
+            }
+          ]
+        },
+        {
+          "id": "ceramics-composites",
+          "title": {
+            "fr": "Céramiques techniques et composites : dureté, ténacité et interfaces",
+            "en": "Technical ceramics and composites: hardness, toughness and interfaces"
+          },
+          "body": {
+            "fr": "L'alumine (Al₂O₃), la zircone (ZrO₂) et les composites alumine-zircone ont des propriétés dépendantes de la nuance, de la porosité et de la microstructure. La zircone stabilisée peut bénéficier d'un mécanisme de renforcement par transformation de phase. La ténacité KIC caractérise la résistance à la propagation d'une fissure dans les conditions d'essai ; elle ne se confond pas avec la dureté. En mécanique linéaire de la rupture, KI=Yσ√(πa), avec Y facteur géométrique, σ contrainte et a taille de fissure caractéristique. Une céramique dure peut donc rester sensible aux chocs. Dans un assemblage métal-céramique ou un composite à matrice polymère, les interfaces, l'adhérence, la dilatation différentielle et le vieillissement sont essentiels. Les données SICT et CeramTec sont des références comparatives, non des certifications de bijoux.",
+            "en": "Alumina (Al₂O₃), zirconia (ZrO₂) and alumina-zirconia composites have properties dependent on grade, porosity and microstructure. Stabilised zirconia may benefit from transformation toughening. Fracture toughness KIC characterises resistance to crack propagation under test conditions; it differs from hardness. In linear elastic fracture mechanics, KI=Yσ√(πa), with geometric factor Y, stress σ and characteristic crack size a. Hard ceramics can therefore remain impact-sensitive. In metal-ceramic assemblies or polymer-matrix composites, interfaces, adhesion, differential expansion and ageing matter. SICT and CeramTec data are comparative references, not jewellery certifications."
+          },
+          "sources": [
+            {
+              "title": "SICT — Fracture toughness of technical ceramics",
+              "url": "https://ceramique-technique.com/en/properties/mechanical-shock-resistance-tenacity"
+            },
+            {
+              "title": "CeramTec — Zirconia reinforced alumina substrates",
+              "url": "https://www.ceramtec-industrial.com/en/products-applications/substrates/zta-substrates"
+            }
+          ]
+        },
+        {
+          "id": "topology-generative",
+          "title": {
+            "fr": "Optimisation topologique et conception générative",
+            "en": "Topology optimisation and generative design"
+          },
+          "body": {
+            "fr": "Une optimisation topologique recherche une distribution de matière satisfaisant un objectif et des contraintes. Pour une étude élastique linéaire, un exemple de problème est la minimisation de la compliance C=fᵀu, sous Ku=f et V/V₀≤vmax. La solution dépend des appuis, des charges, du modèle et du maillage ; une forme organique ne prouve pas qu'elle est optimisée. La conception générative explore plusieurs solutions sous contraintes géométriques, de matière et de fabrication. En joaillerie, conserver les zones de sertissage, les surfaces de contact, les accès de finition et les limites dimensionnelles est nécessaire. Le modèle doit être vérifié après conversion en CAO, puis confronté à des mesures sur pièces. NIST documente la métrologie des géométries complexes, des défauts et des contraintes résiduelles en fabrication additive.",
+            "en": "Topology optimisation seeks a material distribution meeting an objective and constraints. For linear elasticity, an example is minimising compliance C=fᵀu subject to Ku=f and V/V₀≤vmax. The solution depends on supports, loads, model and mesh; an organic shape does not prove optimisation. Generative design explores multiple solutions under geometric, material and manufacturing constraints. Jewellery requires preservation of setting zones, contact surfaces, finishing access and dimensional limits. The model must be checked after CAD conversion and compared with measurements on parts. NIST documents metrology of complex geometries, defects and residual stresses in additive manufacturing."
+          },
+          "sources": [
+            {
+              "title": "Autodesk — Manufacturing methods in the Generative Design workspace",
+              "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-GenerativeDesign/files/GD-MFG-METHODS.htm"
+            },
+            {
+              "title": "NIST — Additive Manufacturing Part Qualification",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification"
+            }
+          ]
+        },
+        {
+          "id": "supplier-qualification",
+          "title": {
+            "fr": "Qualification des fournisseurs et traçabilité technique",
+            "en": "Supplier qualification and technical traceability"
+          },
+          "body": {
+            "fr": "Le répertoire distingue fabricants d'outillage, distributeurs, centres techniques et laboratoires. Les critères de qualification comprennent disponibilité des fiches de composition, identification du lot, tolérances, compatibilité des consommables, calibration des instruments et documentation du service après-vente. Les références commerciales sont des points de contact documentaires, sans notation ni garantie. Pour les poudres et abrasifs, la distribution granulométrique et l'identité chimique ne sont pas interchangeables avec une simple appellation commerciale.",
+            "en": "The directory distinguishes tool manufacturers, distributors, technical centres and laboratories. Qualification criteria include composition data, lot identification, tolerances, consumable compatibility, instrument calibration and service documentation. Commercial references are documentary contacts, without rating or warranty. For powders and abrasives, particle-size distribution and chemical identity are not interchangeable with trade names."
+          },
+          "sources": [
+            {
+              "title": "MPIF — Powder metallurgy self-study course",
+              "url": "https://www.mpif.org/EventsCourses/PMSelf-StudyCourses/PMSelf-StudyCourse.aspx"
+            },
+            {
+              "title": "La BOCI — Annuaire adhérents",
+              "url": "https://www.boci.org/annuaire-adherent/"
+            },
+            {
+              "title": "Jewellers Academy — International jewellery supplies",
+              "url": "https://www.jewellersacademy.com/jewellery-supplies"
+            },
+            {
+              "title": "Rio Grande — Jewellery tools and materials",
+              "url": "https://www.riogrande.com/"
+            },
+            {
+              "title": "Gesswein — Jewellery tools and equipment",
+              "url": "https://www.gesswein.com/pages/jewelry"
+            },
+            {
+              "title": "Durston Tools — Manufacturer profile",
+              "url": "https://durston.com/about-us/"
             }
           ]
         }
@@ -7715,6 +8155,318 @@
             "en": "2016 paper index: granulation, micro-welding and additive manufacture."
           },
           "url": "https://www.santafesymposium.org/2016-santa-fe-symposium-papers"
+        },
+        {
+          "id": "gubelin-gem",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "GIA — Gübelin Gem Collection and Gem Project",
+          "description": {
+            "fr": "Base de mesures gemmologiques documentées.",
+            "en": "Database of documented gemological measurements."
+          },
+          "url": "https://www.gia.edu/about-gia-gem-project-gubelin-collection"
+        },
+        {
+          "id": "pleochroism",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "GIA — Pleochroism in Faceted Gems: An Introduction",
+          "description": {
+            "fr": "Propriétés optiques anisotropes et pléochroïsme.",
+            "en": "Anisotropic optical properties and pleochroism."
+          },
+          "url": "https://www.gia.edu/gems-gemology/fall-2014-introduction-pleochroism-faceted-gems"
+        },
+        {
+          "id": "nist-sem",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "NIST — Electron-excited X-ray Microanalysis by EDS at 50 (2019)",
+          "description": {
+            "fr": "Microanalyse quantitative et cartographie EDS.",
+            "en": "Quantitative microanalysis and EDS mapping."
+          },
+          "url": "https://www.nist.gov/publications/electron-excited-x-ray-microanalysis-energy-dispersive-spectrometry-50-analytical"
+        },
+        {
+          "id": "nist-xrf",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "NIST — X-ray Methods for Chemical Imaging at Micro to Mesoscales",
+          "description": {
+            "fr": "Fluorescence X et effets de matrice.",
+            "en": "XRF and matrix effects."
+          },
+          "url": "https://www.nist.gov/mml/mmsd/microscopy-and-microanalysis-research-group/x-ray-methods-chemical-imaging-micro-mesoscales"
+        },
+        {
+          "id": "nist-eds",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "NIST — Energy Dispersive Spectrometry",
+          "description": {
+            "fr": "Principes, étalonnage et artefacts spectraux.",
+            "en": "Principles, calibration and spectral artefacts."
+          },
+          "url": "https://www.nist.gov/publications/energy-dispersive-spectrometry"
+        },
+        {
+          "id": "nist-surface",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "NIST — Surface Texture and Forensic Topography",
+          "description": {
+            "fr": "Métrologie de texture et rugosité.",
+            "en": "Surface texture and roughness metrology."
+          },
+          "url": "https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography"
+        },
+        {
+          "id": "rsc-titanium",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Royal Society of Chemistry — Titanium",
+          "description": {
+            "fr": "Données de l'élément pur.",
+            "en": "Pure-element data."
+          },
+          "url": "https://periodic-table.rsc.org/element/22/titanium"
+        },
+        {
+          "id": "rsc-tantalum",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Royal Society of Chemistry — Tantalum",
+          "description": {
+            "fr": "Données de l'élément pur.",
+            "en": "Pure-element data."
+          },
+          "url": "https://periodic-table.rsc.org/element/73/tantalum"
+        },
+        {
+          "id": "rsc-niobium",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Royal Society of Chemistry — Niobium",
+          "description": {
+            "fr": "Données de l'élément pur.",
+            "en": "Pure-element data."
+          },
+          "url": "https://periodic-table.rsc.org/element/41/Niobium"
+        },
+        {
+          "id": "rsc-zirconium",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Royal Society of Chemistry — Zirconium",
+          "description": {
+            "fr": "Données de l'élément pur.",
+            "en": "Pure-element data."
+          },
+          "url": "https://periodic-table.rsc.org/element/40/"
+        },
+        {
+          "id": "rsc-platinum",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Royal Society of Chemistry — Platinum",
+          "description": {
+            "fr": "Données de l'élément pur.",
+            "en": "Pure-element data."
+          },
+          "url": "https://periodic-table.rsc.org/element/78/"
+        },
+        {
+          "id": "iso-platinum",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "ISO 11210:2023 — Determination of platinum",
+          "description": {
+            "fr": "Notice officielle ISO 11210:2023 ; texte intégral non reproduit.",
+            "en": "Official ISO 11210:2023 record; full text not reproduced."
+          },
+          "url": "https://www.iso.org/standard/81399.html"
+        },
+        {
+          "id": "iso-jewellery",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "ISO/TC 174 — Jewellery and precious metals catalogue",
+          "description": {
+            "fr": "Catalogue des normes, incluant ISO 9202:2026.",
+            "en": "Standards catalogue, including ISO 9202:2026."
+          },
+          "url": "https://committee.iso.org/committee/53874/x/catalogue/p/0/u/1/w/0/d/0"
+        },
+        {
+          "id": "mpif-powder",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "MPIF — Powder metallurgy industry facts",
+          "description": {
+            "fr": "Vue d'ensemble industrielle des procédés de poudres.",
+            "en": "Industrial overview of powder processes."
+          },
+          "url": "https://www.mpif.org/Resources/IndustryFacts.aspx"
+        },
+        {
+          "id": "mpif-training",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "MPIF — Powder metallurgy self-study course",
+          "description": {
+            "fr": "Programme de formation en caractérisation des poudres.",
+            "en": "Powder characterisation training syllabus."
+          },
+          "url": "https://www.mpif.org/EventsCourses/PMSelf-StudyCourses/PMSelf-StudyCourse.aspx"
+        },
+        {
+          "id": "sict-ceramics",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "SICT — Fracture toughness of technical ceramics",
+          "description": {
+            "fr": "Comparaison indicative des propriétés des céramiques techniques.",
+            "en": "Indicative comparison of technical ceramic properties."
+          },
+          "url": "https://ceramique-technique.com/en/properties/mechanical-shock-resistance-tenacity"
+        },
+        {
+          "id": "ceramtec-zta",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "CeramTec — Zirconia reinforced alumina substrates",
+          "description": {
+            "fr": "Fiche industrielle d'une nuance ZTA ; valeurs spécifiques au produit.",
+            "en": "Industrial ZTA grade datasheet; product-specific values."
+          },
+          "url": "https://www.ceramtec-industrial.com/en/products-applications/substrates/zta-substrates"
+        },
+        {
+          "id": "generative-design",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "Autodesk — Manufacturing methods in the Generative Design workspace",
+          "description": {
+            "fr": "Documentation logicielle des contraintes de fabrication.",
+            "en": "Software documentation on manufacturing constraints."
+          },
+          "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-GenerativeDesign/files/GD-MFG-METHODS.htm"
+        },
+        {
+          "id": "nist-am-qualification",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "title": "NIST — Additive Manufacturing Part Qualification",
+          "description": {
+            "fr": "Recherche sur la qualification des pièces additives.",
+            "en": "Research on additive part qualification."
+          },
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification"
+        },
+        {
+          "id": "rio-grande",
+          "kind": {
+            "fr": "Réseau professionnel",
+            "en": "Professional network"
+          },
+          "title": "Rio Grande — Jewellery tools and materials",
+          "description": {
+            "fr": "Distributeur américain de métaux et d'outillage.",
+            "en": "US metals and tool distributor."
+          },
+          "url": "https://www.riogrande.com/"
+        },
+        {
+          "id": "gesswein",
+          "kind": {
+            "fr": "Réseau professionnel",
+            "en": "Professional network"
+          },
+          "title": "Gesswein — Jewellery tools and equipment",
+          "description": {
+            "fr": "Outillage, abrasifs, instruments et équipements de bijouterie.",
+            "en": "Jewellery tools, abrasives, instruments and equipment."
+          },
+          "url": "https://www.gesswein.com/pages/jewelry"
+        },
+        {
+          "id": "durston",
+          "kind": {
+            "fr": "Réseau professionnel",
+            "en": "Professional network"
+          },
+          "title": "Durston Tools — Manufacturer profile",
+          "description": {
+            "fr": "Fabricant britannique de laminoirs et équipements d'atelier.",
+            "en": "British rolling mill and workshop equipment manufacturer."
+          },
+          "url": "https://durston.com/about-us/"
+        },
+        {
+          "id": "boci",
+          "kind": {
+            "fr": "Réseau professionnel",
+            "en": "Professional network"
+          },
+          "title": "La BOCI — Annuaire adhérents",
+          "description": {
+            "fr": "Annuaire professionnel français, dont Cookson CLAL.",
+            "en": "French professional directory, including Cookson CLAL."
+          },
+          "url": "https://www.boci.org/annuaire-adherent/"
+        },
+        {
+          "id": "jewellers-academy",
+          "kind": {
+            "fr": "Réseau professionnel",
+            "en": "Professional network"
+          },
+          "title": "Jewellers Academy — International jewellery supplies",
+          "description": {
+            "fr": "Répertoire international de fournisseurs ; données déclarées.",
+            "en": "International supplier directory; reported data."
+          },
+          "url": "https://www.jewellersacademy.com/jewellery-supplies"
         }
       ]
     },
