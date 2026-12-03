@@ -1,0 +1,3 @@
+# Discovery layer v0.4.0
+
+Six bilingual routes under craft/: search, bibliography, collections, timeline, atlas, index. Built from the public craft registers; no private manuscript, remote model or search telemetry. Timeline dates are curated milestones, not invention dates. Atlas uses an approximate coordinate grid and regional filters, not a basemap or historical borders. Bibliography filters by craft; shared sources can occur once per discipline. Museum records are limited to the explicit heritage register. The search covers public historical dossiers only. The current artisan directory is non-exhaustive. No MCP or dynamic API. Rebuild with python3 build.py.
