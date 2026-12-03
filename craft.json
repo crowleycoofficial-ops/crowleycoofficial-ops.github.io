@@ -2835,6 +2835,46 @@
           "url": "https://www.floridamemory.com/items/show/119324",
           "rights": "Public Domain Mark 1.0; State Archives of Florida / Stone",
           "image": null
+        },
+        {
+          "title": "Whip used by Rodeo Star Jack Cavanaugh",
+          "creator": "Maker not established",
+          "date": "1930s",
+          "institution": "Smithsonian National Museum of American History",
+          "inventory": "1984.0088.09",
+          "url": "https://www.americanhistory.si.edu/es/collections/object/nmah_679540",
+          "rights": "Usage conditions apply — catalogue record only",
+          "image": ""
+        },
+        {
+          "title": "Whipmaker Ernest “Shelby” Braddock",
+          "creator": "Robert L. Stone",
+          "date": "c. 2001",
+          "institution": "State Archives of Florida / Florida Memory",
+          "inventory": "FS01321",
+          "url": "https://floridamemory.com/items/show/118551",
+          "rights": "Institutional record only; reproduction rights not confirmed",
+          "image": ""
+        },
+        {
+          "title": "Cow whip maker George “Junior” Mills",
+          "creator": "Robert L. Stone",
+          "date": "c. 1993",
+          "institution": "State Archives of Florida / Florida Memory",
+          "inventory": "FA2400",
+          "url": "https://floridamemory.com/items/show/108340",
+          "rights": "Institutional record only; reproduction rights not confirmed",
+          "image": ""
+        },
+        {
+          "title": "Claude Sheppard making a cow whip",
+          "creator": "Brenda McCallum (fieldworker)",
+          "date": "Date not established here",
+          "institution": "State Archives of Florida / Florida Memory",
+          "inventory": "P86-65",
+          "url": "https://www.floridamemory.com/items/show/240652",
+          "rights": "Not digitised — catalogue record only",
+          "image": ""
         }
       ],
       "artisans": [
@@ -2853,6 +2893,150 @@
             "en": "Portrait preserved in Florida’s folklife collection."
           },
           "url": "https://www.floridamemory.com/items/show/119324",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Sylvia Rosat — Silver Whips",
+          "country": {
+            "fr": "Suisse",
+            "en": "Switzerland"
+          },
+          "specialty": {
+            "fr": "Whipmaking, arts du spectacle et trick roping",
+            "en": "Whipmaking, performance and trick roping"
+          },
+          "evidence": {
+            "fr": "Artiste suisse qui présente sa double pratique du spectacle et du travail artisanal dans sa biographie.",
+            "en": "Swiss artist whose biography describes her work in performance and craft."
+          },
+          "url": "https://silverwhips.jimdofree.com/about-1/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Giovanni Celeste",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Travail du cuir et accessoires de spectacle",
+            "en": "Leather craft and performance props"
+          },
+          "evidence": {
+            "fr": "Entretien accordé à Circo.it en 2012, reproduit sur son site, retraçant son parcours et ses liens avec les cirques italiens. Activité récente non établie par cet entretien seul.",
+            "en": "2012 Circo.it interview reproduced on his site, describing his career and connections to Italian circuses. Current activity is not established by that interview alone."
+          },
+          "url": "https://giovanniceleste.it/it/biografia/segreti-e-passioni-di-un-costruttore-di-fruste/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Johnny Öhgren — Witchcraft Whips",
+          "country": {
+            "fr": "Suède",
+            "en": "Sweden"
+          },
+          "specialty": {
+            "fr": "Artisanat du cuir tressé",
+            "en": "Braided leather craft"
+          },
+          "evidence": {
+            "fr": "Biographie personnelle mentionnant son entrée au Bullwhip Hall of Fame en décembre 2023 ; distinction rapportée par l'intéressé.",
+            "en": "Personal biography reports induction into the Bullwhip Hall of Fame in December 2023; self-reported distinction."
+          },
+          "url": "https://www.witchcraftwhips.se/about-me",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Simon Martin",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Artisanat du cuir et patrimoine rural de Tasmanie",
+            "en": "Leather craft and Tasmanian rural heritage"
+          },
+          "evidence": {
+            "fr": "Portrait Agfest et récompense de tourisme en 2026 attribuée à son établissement par le Tourism Industry Council Tasmania.",
+            "en": "Agfest profile and 2026 tourism award to his business from the Tourism Industry Council Tasmania."
+          },
+          "url": "https://tict.com.au/tourism-awards-programs/tourism-awards/2026-tasmanian-tourism-awards-results/",
+          "status": "contemporary",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "David W. Morgan",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Accessoires cinématographiques et patrimoine du cuir",
+            "en": "Film props and leather craft heritage"
+          },
+          "evidence": {
+            "fr": "Décédé en 2015 ; le Smithsonian attribue à Morgan un accessoire conservé de la série Indiana Jones.",
+            "en": "Died in 2015; the Smithsonian attributes a surviving Indiana Jones film-series prop to Morgan."
+          },
+          "url": "https://www.si.edu/object/whip-used-production-indiana-jones-film-series%3Anmah_1191397",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Ron Edwards (1930–2008)",
+          "country": {
+            "fr": "Australie",
+            "en": "Australia"
+          },
+          "specialty": {
+            "fr": "Folklore, artisanat et édition patrimoniale",
+            "en": "Folklore, craft and heritage publishing"
+          },
+          "evidence": {
+            "fr": "Biographie de Keith McKenry présentée en 2023 par la Folk Federation of NSW.",
+            "en": "Keith McKenry biography presented in 2023 by the Folk Federation of NSW."
+          },
+          "url": "https://folkfednsw.org.au/new-ron-edwards-biography-to-launch-at-national-folk-festival/",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Ernest « Shelby » Braddock (1924–2007)",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Artisanat rural de Floride",
+            "en": "Florida rural craft heritage"
+          },
+          "evidence": {
+            "fr": "Portrait de Robert L. Stone vers 2001 à DeLand, collection folklorique des archives de Floride.",
+            "en": "Robert L. Stone portrait c.2001 in DeLand, Florida state folklife archive."
+          },
+          "url": "https://floridamemory.com/items/show/118551",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Claude Sheppard (1907–1986)",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Patrimoine professionnel et travail du cuir",
+            "en": "Occupational heritage and leather craft"
+          },
+          "evidence": {
+            "fr": "Notice P86-65 du Florida Folklife Program ; photographie non numérisée.",
+            "en": "Florida Folklife Program record P86-65; photograph not digitised."
+          },
+          "url": "https://www.floridamemory.com/items/show/240652",
           "status": "historical",
           "checked": "2026-12-03"
         }
@@ -2925,6 +3109,263 @@
             "en": "Photograph provided by the author for publication on this portal."
           },
           "source_file": "82478137_2696958980402516_6468859229024288768_n.jpg"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "craft-identities",
+          "title": {
+            "fr": "Whipmaker, plaiter et artiste de spectacle",
+            "en": "Whipmaker, plaiter and performance artist"
+          },
+          "body": {
+            "fr": "Le vocabulaire professionnel varie selon les régions et les parcours. Le whipmaker se rattache à la fabrication artisanale, le plaiter au travail de matières tressées, et le performer aux arts du spectacle. Une personne peut exercer plusieurs activités, sans que ces termes soient interchangeables. Les biographies de Sylvia Rosat, Giovanni Celeste et Simon Martin offrent des exemples de parcours différents, entre scène, cuir et patrimoine rural.",
+            "en": "Occupational terms vary by region and career. Whipmaker denotes a craft practice, plaiter refers to braided-material work, and performer belongs to the performing arts. One person may combine occupations, without making the terms interchangeable. Sylvia Rosat, Giovanni Celeste and Simon Martin illustrate distinct paths across performance, leather craft and rural heritage."
+          },
+          "sources": [
+            {
+              "title": "Sylvia Rosat — présentation biographique",
+              "url": "https://silverwhips.jimdofree.com/about-1/"
+            },
+            {
+              "title": "Giovanni Celeste — entretien Circo.it du 14 mars 2012, version italienne",
+              "url": "https://giovanniceleste.it/it/biografia/segreti-e-passioni-di-un-costruttore-di-fruste/"
+            },
+            {
+              "title": "Agfest — Whipping up Tasmanian quality leather",
+              "url": "https://agfest.com.au/news/whipping-up-tasmanian-quality-leather"
+            }
+          ]
+        },
+        {
+          "id": "materials-and-preservation",
+          "title": {
+            "fr": "Matières, vieillissement et conservation",
+            "en": "Materials, ageing and conservation"
+          },
+          "body": {
+            "fr": "Le cuir, les fibres végétales et les textiles synthétiques appartiennent à des familles de matériaux différentes. Les collections historiques doivent être décrites selon leur matière attestée, leur provenance et leur état. Pour les pièces anciennes en cuir, les variations d'humidité, la lumière et les contaminations peuvent altérer les surfaces. Les recommandations de conservation préventive s'adressent aux collections et ne doivent pas être confondues avec l'entretien d'un objet en usage.",
+            "en": "Leather, plant fibres and synthetic textiles belong to distinct material families. Historic collections should be described by documented material, provenance and condition. Humidity fluctuations, light and contaminants can affect leather surfaces. Preventive conservation recommendations concern collections and should not be confused with maintenance of an object in use."
+          },
+          "sources": [
+            {
+              "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+            },
+            {
+              "title": "Smithsonian — Whip used by Rodeo Star Jack Cavanaugh, 1984.0088.09",
+              "url": "https://www.americanhistory.si.edu/es/collections/object/nmah_679540"
+            }
+          ]
+        },
+        {
+          "id": "directory-method",
+          "title": {
+            "fr": "Lire et vérifier un annuaire professionnel",
+            "en": "Reading and verifying a craft directory"
+          },
+          "body": {
+            "fr": "Une fiche peut documenter une personne, un atelier, une association ou une archive. Les dates de publication et de consultation sont différentes. Les annuaires anciens constituent des pistes historiques, non des preuves d'activité ou d'offre commerciale actuelle. Les biographies personnelles sont identifiées comme telles ; les titres, prix et distinctions doivent être recoupés lorsque cela est possible. Les comptes communautaires et les invitations temporaires ne sont pas des identifiants pérennes.",
+            "en": "A record may document a person, workshop, association or archive. Publication and consultation dates differ. Older directories provide historical leads, not evidence of present activity or commercial offerings. Personal biographies are identified as such; awards and distinctions should be cross-checked where possible. Community accounts and temporary invitations are not durable identifiers."
+          },
+          "sources": [
+            {
+              "title": "PANDORA — Australian Whipcrackers & Plaiters Association, archive de juillet 2021",
+              "url": "https://www.archive.org.au/newtitles/new_aug21.html"
+            },
+            {
+              "title": "Whip Basics — index du forum",
+              "url": "https://www.whip-basics.com/"
+            },
+            {
+              "title": "Tourism Industry Council Tasmania — 2026 Tourism Awards Results",
+              "url": "https://tict.com.au/tourism-awards-programs/tourism-awards/2026-tasmanian-tourism-awards-results/"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "awpa",
+          "kind": {
+            "fr": "Association sportive · Australie",
+            "en": "Sport association · Australia"
+          },
+          "title": "Australian Whipcrackers & Plaiters Association (AWPA)",
+          "description": {
+            "fr": "Association fondée en mars 1992 selon son site ; organisation de manifestations sportives.",
+            "en": "Association founded in March 1992 according to its website; organisation of sporting events."
+          },
+          "url": "https://australianwhipcracking.org/"
+        },
+        {
+          "id": "awpa-archive",
+          "kind": {
+            "fr": "Archives web · Australie",
+            "en": "Web archive · Australia"
+          },
+          "title": "PANDORA — AWPA",
+          "description": {
+            "fr": "Référencement de l'association dans le relevé des sites archivés en juillet 2021.",
+            "en": "Association listed in the July 2021 web archive accession record."
+          },
+          "url": "https://www.archive.org.au/newtitles/new_aug21.html"
+        },
+        {
+          "id": "apwa-archive",
+          "kind": {
+            "fr": "Association · référence historique",
+            "en": "Association · historical reference"
+          },
+          "title": "Australian Plaiters & Whipmakers Association (APWA)",
+          "description": {
+            "fr": "Association distincte de l'AWPA, attestée dans une publication de 2009 ; coordonnées, cotisations et activité actuelle non confirmées.",
+            "en": "Distinct from AWPA, attested in a 2009 publication; current contact information, dues and activity unconfirmed."
+          },
+          "url": "https://whips.wordpress.com/2009/07/21/australian-plaiters-whipmakers-association/"
+        },
+        {
+          "id": "whip-basics",
+          "kind": {
+            "fr": "Communauté · Allemagne",
+            "en": "Community · Germany"
+          },
+          "title": "Whip Basics Forum",
+          "description": {
+            "fr": "Forum public et fonds de discussions archivées ; consultation de l'index en 2026, activité variable selon les sections.",
+            "en": "Public forum and archived discussions; index reviewed in 2026, activity varies by section."
+          },
+          "url": "https://www.whip-basics.com/"
+        },
+        {
+          "id": "reddit-whips",
+          "kind": {
+            "fr": "Communauté · International",
+            "en": "Community · International"
+          },
+          "title": "r/whips",
+          "description": {
+            "fr": "Communauté en ligne généraliste consacrée à l'artisanat et au spectacle ; effectifs et invitations Discord non vérifiés.",
+            "en": "General online craft and performance community; subscriber counts and Discord invitations unverified."
+          },
+          "url": "https://www.reddit.com/r/whips/"
+        },
+        {
+          "id": "indygear-history",
+          "kind": {
+            "fr": "Archives · Cinéma",
+            "en": "Archive · Film"
+          },
+          "title": "IndyGear — hommage à David Morgan",
+          "description": {
+            "fr": "Article commémoratif du 13 juillet 2015 sur l'artisan et l'histoire du cinéma.",
+            "en": "13 July 2015 commemorative article on the artisan and film history."
+          },
+          "url": "https://indygear.net/2015/07/13/1693/"
+        },
+        {
+          "id": "ron-edwards-biography",
+          "kind": {
+            "fr": "Bibliographie · Australie",
+            "en": "Bibliography · Australia"
+          },
+          "title": "Keith McKenry — Ron Edwards and the Fight for Australian Tradition",
+          "description": {
+            "fr": "Biographie publiée en 2023 ; étude de la collecte et de la transmission du folklore.",
+            "en": "Biography published in 2023; study of folklore collection and transmission."
+          },
+          "url": "https://folkfednsw.org.au/new-ron-edwards-biography-to-launch-at-national-folk-festival/"
+        },
+        {
+          "id": "agfest-profile",
+          "kind": {
+            "fr": "Patrimoine professionnel · Australie",
+            "en": "Craft heritage · Australia"
+          },
+          "title": "Agfest — Simon Martin",
+          "description": {
+            "fr": "Portrait d'une entreprise artisanale tasmanienne et de sa participation aux manifestations rurales.",
+            "en": "Profile of a Tasmanian craft business and participation in rural events."
+          },
+          "url": "https://agfest.com.au/news/whipping-up-tasmanian-quality-leather"
+        },
+        {
+          "id": "florida-archive",
+          "kind": {
+            "fr": "Archives · États-Unis",
+            "en": "Archive · United States"
+          },
+          "title": "Florida Memory — Folklife Collection",
+          "description": {
+            "fr": "Portraits d'artisans ruraux ; exemple de George Mills, FA2400, vers 1993.",
+            "en": "Rural craft portraits; example of George Mills, FA2400, c.1993."
+          },
+          "url": "https://floridamemory.com/items/show/108340"
+        },
+        {
+          "id": "smithsonian-film",
+          "kind": {
+            "fr": "Musée · États-Unis",
+            "en": "Museum · United States"
+          },
+          "title": "Smithsonian — Indiana Jones",
+          "description": {
+            "fr": "Notice d'un accessoire de film attribué à David Morgan.",
+            "en": "Record of a film prop attributed to David Morgan."
+          },
+          "url": "https://www.si.edu/object/whip-used-production-indiana-jones-film-series%3Anmah_1191397"
+        },
+        {
+          "id": "smithsonian-rodeo",
+          "kind": {
+            "fr": "Musée · États-Unis",
+            "en": "Museum · United States"
+          },
+          "title": "Smithsonian — Jack Cavanaugh",
+          "description": {
+            "fr": "Objet de collection associé à la circulation du patrimoine rural australien dans le monde du rodéo américain.",
+            "en": "Collection object associated with the circulation of Australian rural heritage in American rodeo."
+          },
+          "url": "https://www.americanhistory.si.edu/es/collections/object/nmah_679540"
+        },
+        {
+          "id": "wicks-family",
+          "kind": {
+            "fr": "Presse · Australie",
+            "en": "Press · Australia"
+          },
+          "title": "Outback Magazine — famille Wicks",
+          "description": {
+            "fr": "Portrait d'une famille engagée dans le spectacle et les manifestations sportives.",
+            "en": "Profile of a family involved in performance and sporting events."
+          },
+          "url": "https://www.outbackmag.com.au/cracking-the-whip/"
+        },
+        {
+          "id": "winrich-profile",
+          "kind": {
+            "fr": "Presse · États-Unis",
+            "en": "Press · United States"
+          },
+          "title": "Wisconsin Public Radio — Adam Winrich",
+          "description": {
+            "fr": "Portrait radiophonique d'un artiste de spectacle américain en 2026.",
+            "en": "2026 public radio profile of an American performer."
+          },
+          "url": "https://www.wpr.org/news/wisconsin-record-breaking-viral-whip-cracker-adam-winrich"
+        },
+        {
+          "id": "leather-conservation",
+          "kind": {
+            "fr": "Conservation · Canada",
+            "en": "Conservation · Canada"
+          },
+          "title": "Institut canadien de conservation — cuir, peau et fourrure",
+          "description": {
+            "fr": "Documentation de conservation préventive des collections en cuir.",
+            "en": "Preventive conservation guidance for leather collections."
+          },
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
         }
       ]
     },
