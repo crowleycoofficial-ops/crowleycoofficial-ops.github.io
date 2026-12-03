@@ -251,6 +251,42 @@
         {
           "title": "Smithsonian — Eadweard Muybridge, Blacksmiths Hammering on Anvil, PG.003856.0294",
           "url": "https://www.si.edu/object/blacksmiths-hammering-anvil%3Anmah_1351920"
+        },
+        {
+          "title": "UNESCO — Engelsberg Ironworks",
+          "url": "https://whc.unesco.org/en/list/556/"
+        },
+        {
+          "title": "Commission autrichienne pour l’UNESCO — Forging in Ybbsitz",
+          "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/forging-in-ybbsitz"
+        },
+        {
+          "title": "FeRRUM — Schmiedemeile",
+          "url": "https://schmieden-ybbsitz.at/schmiedemeile"
+        },
+        {
+          "title": "UNESCO — Völklingen Ironworks",
+          "url": "https://whc.unesco.org/en/list/687/"
+        },
+        {
+          "title": "UNESCO — Sites of Japan's Meiji Industrial Revolution",
+          "url": "https://whc.unesco.org/en/list/1484"
+        },
+        {
+          "title": "Black Country Living Museum — Industrial Enthusiasts Trail",
+          "url": "https://bclm.com/plan-your-visit/trails/industrial-enthusiasts/"
+        },
+        {
+          "title": "Heritage Crafts — Chain making",
+          "url": "https://heritagecrafts.org.uk/craft/chain-making/"
+        },
+        {
+          "title": "UNESCO — Copper craftsmanship of Lahij",
+          "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675"
+        },
+        {
+          "title": "Heritage Crafts — Coppersmithing (objects)",
+          "url": "https://heritagecrafts.org.uk/craft/coppersmithing-objects/"
         }
       ],
       "sections": [
@@ -629,6 +665,63 @@
             59,
             60,
             61
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. Engelsberg et Ybbsitz : l'énergie hydraulique et les territoires du fer",
+            "en": "XXVII. Engelsberg and Ybbsitz: water power and ironworking territories"
+          },
+          "body": {
+            "fr": "Le complexe suédois d'Engelsberg permet d'étudier l'organisation de la sidérurgie des XVIIe–XIXe siècles. À Ybbsitz, en Basse-Autriche, le paysage de la Schmiedemeile conserve des ateliers associés à l'énergie des cours d'eau. La Commission autrichienne pour l'UNESCO a inscrit la tradition de forge locale à l'inventaire national en 2010. Cette reconnaissance d'une pratique vivante est distincte du classement d'un site bâti au patrimoine mondial. Dans les deux cas, l'implantation des ateliers dépendait autant des ressources et des voies de circulation que de l'habileté des ouvriers.",
+            "en": "The Swedish Engelsberg complex documents the organisation of seventeenth- to nineteenth-century iron production. In Lower Austria, Ybbsitz's Schmiedemeile preserves workshops associated with water power. Austria's UNESCO commission added the local forging tradition to its national inventory in 2010. This recognition of living practice differs from World Heritage listing of a built site. In both cases workshop location depended on resources and transport networks as well as craft skills."
+          },
+          "refs": [
+            62,
+            63,
+            64
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. Völklingen et le Japon Meiji : changements d'échelle",
+            "en": "XXVIII. Völklingen and Meiji Japan: changes of scale"
+          },
+          "body": {
+            "fr": "L'usine de Völklingen, arrêtée en 1986, conserve un ensemble intégré de production de fonte. Les sites industriels de l'époque Meiji, inscrits au patrimoine mondial en 2015, documentent une autre trajectoire de transformation économique, avec des emprunts techniques et des adaptations locales. Le passage de l'atelier à l'usine ne se résume pas à la mécanisation du marteau : il transforme les chaînes d'approvisionnement, les qualifications, les infrastructures et les conditions du travail. La production de fonte et la forge de transformation restent deux activités distinctes.",
+            "en": "Völklingen, which stopped production in 1986, preserves an integrated pig-iron manufacturing complex. The Meiji industrial sites, inscribed in 2015, document another trajectory of economic change through imported technology and local adaptation. The transition from workshop to factory involves more than mechanising the hammer: it reshapes supply chains, qualifications, infrastructure and labour. Pig-iron production and shaping metal by forging remain distinct activities."
+          },
+          "refs": [
+            65,
+            66
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. Black Country : cloutiers, chaîniers et travail à domicile",
+            "en": "XXIX. Black Country: nail makers, chain makers and home workshops"
+          },
+          "body": {
+            "fr": "Les ateliers conservés au Black Country Living Museum distinguent la fabrication manuelle de petits objets métalliques et les grandes installations industrielles. La production de clous et de chaînes faisait intervenir des ateliers familiaux et du travail à domicile. En 1910, la grève des chaînières de Cradley Heath, soutenue par Mary Macarthur, rend visible la question des rémunérations. Le musée estime qu'environ 50 000 cloutiers travaillaient dans la région au sommet de l'activité vers 1830. Ce chiffre historique concerne ce bassin et ne saurait être extrapolé à toute la Grande-Bretagne.",
+            "en": "Workshops preserved at the Black Country Living Museum distinguish small handmade iron products from large industrial installations. Nail and chain manufacture involved family workshops and outwork. The 1910 strike by Cradley Heath women chain makers, supported by Mary Macarthur, brought wages into public view. The museum estimates around 50,000 nail makers worked in the region at the industry's peak around 1830. This historical regional estimate cannot be extrapolated to all Britain."
+          },
+          "refs": [
+            67,
+            68
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXX. Lahij : le cuivre et les métiers voisins de la forge",
+            "en": "XXX. Lahij: copper and neighbouring metal trades"
+          },
+          "body": {
+            "fr": "L'artisanat du cuivre de Lahij, en Azerbaïdjan, figure depuis 2015 sur la Liste représentative du patrimoine culturel immatériel. Il associe plusieurs spécialités autour des objets domestiques et décoratifs, avec une transmission familiale et une coordination par le maître d'atelier. Ce cas permet d'élargir l'étude des métiers du métal sans assimiler la dinanderie à la taillanderie du fer. La comparaison avec les inventaires britanniques rappelle que le maintien des savoir-faire dépend de marchés, d'apprentissages et de réseaux professionnels différents.",
+            "en": "Copper craftsmanship in Lahij, Azerbaijan, has been on UNESCO's Representative List of Intangible Cultural Heritage since 2015. Several specialisms contribute to domestic and decorative objects through family transmission and workshop coordination. This broadens the study of metalworking without conflating copperware manufacture with iron edge-tool making. Comparison with British inventories highlights how survival depends on differing markets, apprenticeships and professional networks."
+          },
+          "refs": [
+            69,
+            70
           ]
         }
       ]

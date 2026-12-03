@@ -1782,6 +1782,85 @@
               "url": "https://worldsteel.org/about-steel/what-is-steel/"
             }
           ]
+        },
+        {
+          "id": "workshop-economics",
+          "title": {
+            "fr": "Organisation et économie d'un atelier contemporain",
+            "en": "Organisation and economics of a contemporary workshop"
+          },
+          "body": {
+            "fr": "Un atelier indépendant doit articuler production, conception, achats, suivi des commandes, entretien des équipements et documentation. Le coût d'une commande comprend notamment la matière, le temps de préparation, le travail, les consommables et les frais fixes. Les tâches de restauration ajoutent l'examen de l'existant, l'échange avec les spécialistes du bâti et la rédaction du dossier de conservation. Une comptabilité par projet distingue temps réellement travaillé et temps facturable. Les critères de qualité diffèrent selon qu'il s'agit d'une pièce d'art, d'un équipement agricole ou d'un élément architectural.",
+            "en": "An independent workshop coordinates production, design, procurement, order tracking, equipment upkeep and documentation. A commission includes material, preparation, labour, consumables and overhead costs. Conservation adds assessment of existing fabric, consultation with building specialists and conservation documentation. Project accounting distinguishes hours worked from billable time. Quality criteria differ among artworks, farm equipment and architectural components."
+          },
+          "sources": [
+            {
+              "title": "Heritage Crafts — Blacksmithing",
+              "url": "https://heritagecrafts.org.uk/craft/blacksmithing/"
+            },
+            {
+              "title": "National Heritage Ironwork Group — About",
+              "url": "https://nhig.org.uk/about-us/"
+            },
+            {
+              "title": "National Heritage Ironwork Group — National Occupational Standards",
+              "url": "https://nhig.org.uk/standards/nos/"
+            }
+          ]
+        },
+        {
+          "id": "transmission-ecosystems",
+          "title": {
+            "fr": "Former et transmettre : l'écosystème des métiers",
+            "en": "Training and transmission: craft ecosystems"
+          },
+          "body": {
+            "fr": "Une qualification individuelle, un inventaire patrimonial et une inscription au patrimoine mondial répondent à des objectifs distincts. Les référentiels britanniques publiés depuis 2010 décrivent des compétences de conservation ; l'inventaire de Heritage Crafts examine les difficultés de renouvellement des praticiens. Ybbsitz illustre pour sa part une collaboration entre familles, écoles et entreprises locales. Les données de viabilité d'un métier sont territoriales et datées : il faut éviter de transposer une estimation britannique à l'ensemble du monde.",
+            "en": "Individual qualifications, heritage inventories and World Heritage inscriptions serve distinct purposes. British occupational standards first published in 2010 describe conservation competencies; Heritage Crafts examines practitioner succession. Ybbsitz illustrates cooperation among families, schools and local firms. Craft viability data are territorial and time-specific: British estimates should not be extrapolated worldwide."
+          },
+          "sources": [
+            {
+              "title": "National Heritage Ironwork Group — National Occupational Standards",
+              "url": "https://nhig.org.uk/standards/nos/"
+            },
+            {
+              "title": "Heritage Crafts — Edge tool making",
+              "url": "https://heritagecrafts.org.uk/craft/edge-tool-making/"
+            },
+            {
+              "title": "Commission autrichienne pour l’UNESCO — Forging in Ybbsitz",
+              "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/forging-in-ybbsitz"
+            }
+          ]
+        },
+        {
+          "id": "metal-trades",
+          "title": {
+            "fr": "Cartographie des métiers connexes du métal",
+            "en": "Mapping neighbouring metal trades"
+          },
+          "body": {
+            "fr": "La forge du fer, la taillanderie, la clouterie, la chaînerie, la dinanderie, la serrurerie et la conservation des ouvrages anciens partagent certains équipements ou marchés, mais ne constituent pas une profession unique. La dinanderie se rattache à la fabrication d'objets en cuivre et alliages cuivreux ; les autres métiers se distinguent par les familles de produits et les besoins des utilisateurs. Les collections muséales et inventaires de pratiques vivantes fournissent des critères de comparaison : matière, fonction, spécialisation, organisation du travail et transmission.",
+            "en": "Iron forging, edge-tool making, nail making, chain making, coppersmithing, metal fabrication and conservation share some equipment or markets but do not constitute a single profession. Coppersmithing concerns objects made from copper and related alloys; other trades differ by product families and user needs. Museums and living craft inventories offer comparison criteria: material, function, specialisation, labour organisation and transmission."
+          },
+          "sources": [
+            {
+              "title": "Black Country Living Museum — Industrial Enthusiasts Trail",
+              "url": "https://bclm.com/plan-your-visit/trails/industrial-enthusiasts/"
+            },
+            {
+              "title": "Heritage Crafts — Chain making",
+              "url": "https://heritagecrafts.org.uk/craft/chain-making/"
+            },
+            {
+              "title": "Heritage Crafts — Coppersmithing (objects)",
+              "url": "https://heritagecrafts.org.uk/craft/coppersmithing-objects/"
+            },
+            {
+              "title": "UNESCO — Copper craftsmanship of Lahij",
+              "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675"
+            }
+          ]
         }
       ],
       "resources": [
@@ -2423,7 +2502,7 @@
           "url": "https://chileartesania.cultura.gob.cl/disciplinas/orfebreria-metales"
         },
         {
-          "id": "reigniez-1997",
+          "id": "reigniez-article",
           "kind": {
             "fr": "Bibliographie · Ethnologie",
             "en": "Bibliography · Ethnology"
@@ -2436,7 +2515,7 @@
           "url": "https://www.erudit.org/fr/revues/as/1997-v21-n2-3-as803/"
         },
         {
-          "id": "reigniez-1998",
+          "id": "reigniez-outil",
           "kind": {
             "fr": "Bibliographie · Anthropologie",
             "en": "Bibliography · Anthropology"
@@ -2564,6 +2643,175 @@
             "en": "Commercial documentation on structural, architectural and building-envelope products."
           },
           "url": "https://www.prolians.fr/aciers-construction.htm"
+        },
+        {
+          "id": "engelsberg",
+          "kind": {
+            "fr": "Patrimoine mondial · Suède",
+            "en": "World Heritage · Sweden"
+          },
+          "title": "Engelsberg Ironworks",
+          "description": {
+            "fr": "Complexe historique de la sidérurgie suédoise.",
+            "en": "Historic Swedish ironmaking complex."
+          },
+          "url": "https://whc.unesco.org/en/list/556/"
+        },
+        {
+          "id": "volklingen",
+          "kind": {
+            "fr": "Patrimoine mondial · Allemagne",
+            "en": "World Heritage · Germany"
+          },
+          "title": "Völklingen Ironworks",
+          "description": {
+            "fr": "Usine intégrée de production de fonte, arrêtée en 1986.",
+            "en": "Integrated pig-iron plant, closed in 1986."
+          },
+          "url": "https://whc.unesco.org/en/list/687/"
+        },
+        {
+          "id": "ybbsitz",
+          "kind": {
+            "fr": "Patrimoine vivant · Autriche",
+            "en": "Living heritage · Austria"
+          },
+          "title": "Forging in Ybbsitz",
+          "description": {
+            "fr": "Tradition inscrite à l'inventaire national autrichien en 2010.",
+            "en": "Tradition added to Austria's national inventory in 2010."
+          },
+          "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/article/forging-in-ybbsitz"
+        },
+        {
+          "id": "ferrum",
+          "kind": {
+            "fr": "Musée · Autriche",
+            "en": "Museum · Austria"
+          },
+          "title": "FeRRUM — Schmiedemeile",
+          "description": {
+            "fr": "Documentation du paysage des forges hydrauliques.",
+            "en": "Documentation of the water-powered ironworking landscape."
+          },
+          "url": "https://schmieden-ybbsitz.at/schmiedemeile"
+        },
+        {
+          "id": "black-country",
+          "kind": {
+            "fr": "Musée · Royaume-Uni",
+            "en": "Museum · United Kingdom"
+          },
+          "title": "Black Country Living Museum",
+          "description": {
+            "fr": "Ateliers historiques de clouterie et de chaînerie ; histoire sociale.",
+            "en": "Historic nail and chain workshops; social history."
+          },
+          "url": "https://bclm.com/plan-your-visit/trails/industrial-enthusiasts/"
+        },
+        {
+          "id": "lahij",
+          "kind": {
+            "fr": "Patrimoine vivant · Azerbaïdjan",
+            "en": "Living heritage · Azerbaijan"
+          },
+          "title": "Copper craftsmanship of Lahij",
+          "description": {
+            "fr": "Tradition de dinanderie et de transmission, inscrite en 2015.",
+            "en": "Copperware and craft transmission tradition, inscribed in 2015."
+          },
+          "url": "https://ich.unesco.org/en/RL/copper-craftsmanship-of-lahij-00675"
+        },
+        {
+          "id": "heritage-smith",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Blacksmithing",
+          "description": {
+            "fr": "État de la pratique, spécialisations et enjeux de formation.",
+            "en": "Current practice, specialisms and training issues."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/blacksmithing/"
+        },
+        {
+          "id": "heritage-edge",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Edge tool making",
+          "description": {
+            "fr": "Documentation sur la taillanderie et la transmission du métier.",
+            "en": "Documentation on edge-tool making and craft transmission."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/edge-tool-making/"
+        },
+        {
+          "id": "heritage-chain",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Chain making",
+          "description": {
+            "fr": "Notice de métier et contexte de conservation.",
+            "en": "Craft record and preservation context."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/chain-making/"
+        },
+        {
+          "id": "heritage-copper",
+          "kind": {
+            "fr": "Inventaire · Royaume-Uni",
+            "en": "Inventory · United Kingdom"
+          },
+          "title": "Heritage Crafts — Coppersmithing",
+          "description": {
+            "fr": "Notice sur les objets de cuivre et la rareté des spécialistes.",
+            "en": "Record on copper objects and scarcity of specialists."
+          },
+          "url": "https://heritagecrafts.org.uk/craft/coppersmithing-objects/"
+        },
+        {
+          "id": "heritage-ironwork",
+          "kind": {
+            "fr": "Organisation · Royaume-Uni",
+            "en": "Organisation · United Kingdom"
+          },
+          "title": "National Heritage Ironwork Group",
+          "description": {
+            "fr": "Conservation de la ferronnerie historique, recherche et formation.",
+            "en": "Historic ironwork conservation, research and education."
+          },
+          "url": "https://nhig.org.uk/about-us/"
+        },
+        {
+          "id": "heritage-standards",
+          "kind": {
+            "fr": "Référentiel · Royaume-Uni",
+            "en": "Occupational standards · United Kingdom"
+          },
+          "title": "NHIG — National Occupational Standards",
+          "description": {
+            "fr": "Référentiels de compétences en conservation du métal historique publiés depuis 2010.",
+            "en": "Historic metalwork conservation occupational standards first published in 2010."
+          },
+          "url": "https://nhig.org.uk/standards/nos/"
+        },
+        {
+          "id": "meiji-industry",
+          "kind": {
+            "fr": "Patrimoine mondial · Japon",
+            "en": "World Heritage · Japan"
+          },
+          "title": "Sites de la révolution industrielle Meiji",
+          "description": {
+            "fr": "Ensemble de sites documentant la sidérurgie, les mines et la construction navale.",
+            "en": "Sites documenting ironmaking, mining and shipbuilding."
+          },
+          "url": "https://whc.unesco.org/en/list/1484"
         }
       ]
     },
