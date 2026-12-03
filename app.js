@@ -12,3 +12,11 @@ for(const scope of document.querySelectorAll('[data-discovery]')){
  for(const a of document.querySelectorAll('.atlas-points a'))a.addEventListener('click',()=>{q.value='';t.value='';if(r)r.value='';update();});
  update();
 }
+
+for(const scope of document.querySelectorAll('[data-resource-search]')){
+ const q=scope.querySelector('[data-resource-query]'),k=scope.querySelector('[data-resource-kind]'),count=scope.querySelector('[data-resource-count]');
+ const rows=[...scope.querySelectorAll('.discovery-record')].map(e=>[e,normalize(e.textContent)]);
+ const update=()=>{let n=0;const words=normalize(q.value).split(/\s+/).filter(Boolean);for(const [e,t] of rows){e.hidden=!((!k.value||e.dataset.kind===k.value)&&words.every(w=>t.includes(w)));if(!e.hidden)n++;}count.textContent=n+(document.documentElement.lang==='fr'?' résultats':' results');};
+ q.addEventListener('input',update);k.addEventListener('change',update);
+ scope.querySelector('[data-resource-reset]').addEventListener('click',()=>{q.value='';k.value='';update();q.focus();});update();
+}

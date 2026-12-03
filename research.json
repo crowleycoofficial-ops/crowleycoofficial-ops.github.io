@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-03",
+  "publication_scope": {
+    "fr": "Sélection non exhaustive de notices issues de l’index public du projet. Les titres, dates de référence, versions et qualifications sont ceux de l’index ; la date peut différer de la date effective de dépôt. Les descriptions sont des synthèses éditoriales et non des résumés validés des manuscrits. Aucun DOI non confirmé n’est attribué.",
+    "en": "Non-exhaustive selection from the public project index. Titles, reference dates, versions and classifications derive from the index; dates may differ from actual deposit dates. Descriptions are editorial summaries rather than verified manuscript abstracts. No unconfirmed DOI is assigned."
+  },
+  "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+  "community": "https://zenodo.org/communities/lux-ferox-francois-mathieu/about",
+  "publications": [
+    {
+      "id": "tcus",
+      "date": "2025-11-28",
+      "version": "v1",
+      "title": "Unified Field Theory of Sovereign Systems: Mathematical Framework for Adaptive Technological Resilience (TCUS)",
+      "layer": "L1",
+      "status": {
+        "fr": "STRUCTUREL",
+        "en": "Formal framework"
+      },
+      "description": {
+        "fr": "Cadre mathématique proposé pour l’étude de la résilience adaptative des systèmes technologiques. La notice ne permet pas de conclure à une validation empirique.",
+        "en": "Proposed mathematical framework for adaptive technological resilience. The record does not establish empirical validation."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "qhf",
+      "date": "2025-12-09",
+      "version": "v1",
+      "title": "Quantum Holographic Framework for UAP: From Schwinger Pair Production to Testable Gravitational Signatures",
+      "layer": "L0",
+      "status": {
+        "fr": "STRUCTUREL / SPÉCULATIF",
+        "en": "Formal / speculative"
+      },
+      "description": {
+        "fr": "Hypothèse théorique reliant des questions de physique quantique et de signatures gravitationnelles à l’interprétation des phénomènes aérospatiaux. Les liens proposés ne constituent pas une identification physique de phénomènes observés.",
+        "en": "A theoretical hypothesis connecting quantum physics and gravitational signatures with interpretation of aerospace phenomena. Proposed connections do not establish the physical identity of observed phenomena."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "formal-ai",
+      "date": "2025-12-29",
+      "version": "v1",
+      "title": "Formal Analysis of Artificial Intelligence Architectures from Bayesian Inference to Fractal Topology",
+      "layer": "L1–L2",
+      "status": {
+        "fr": "STRUCTUREL",
+        "en": "Formal framework"
+      },
+      "description": {
+        "fr": "Étude théorique des architectures d’intelligence artificielle, de l’inférence bayésienne aux représentations topologiques. La qualification structurelle est celle du registre de l’auteur.",
+        "en": "Theoretical study of AI architectures, from Bayesian inference to topological representations. The structural classification is taken from the author's index."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "metric-g",
+      "date": "2026-01-02",
+      "version": "v1",
+      "title": "Quantitative Analysis of Federal Budget Efficiency Anomalies: The Metric G Approach",
+      "layer": "L4",
+      "status": {
+        "fr": "MESURÉ / ESTIMÉ",
+        "en": "Measured / estimated (author-reported)"
+      },
+      "description": {
+        "fr": "Travail sur la lecture quantitative des données budgétaires publiques. Les anomalies statistiques demandent une interprétation indépendante de toute conclusion sur leur cause.",
+        "en": "Quantitative study of public budget data. Statistical anomalies require interpretation independently of conclusions about their causes."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "tls",
+      "date": "2026-01-03",
+      "version": "v1",
+      "title": "Theory of Limit States (TLS): Principles of Semantic Physics and Egregore Engineering",
+      "layer": "L1",
+      "status": {
+        "fr": "STRUCTUREL / SPÉCULATIF",
+        "en": "Formal / speculative"
+      },
+      "description": {
+        "fr": "Construction conceptuelle proposée autour de la sémantique et des états limites. Les concepts employés sont des éléments d’un modèle de recherche, non des entités physiques dont l’existence serait établie.",
+        "en": "Proposed conceptual construction involving semantics and limit states. Its concepts are elements of a research model, not independently established physical entities."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "aaro",
+      "date": "2026-01-04",
+      "version": "v1",
+      "title": "The AARO 2024 Report: When Mathematics Reveals Institutional Paradoxicality",
+      "layer": "L4",
+      "status": {
+        "fr": "MESURÉ (AP framework)",
+        "en": "Measured (author-reported)"
+      },
+      "description": {
+        "fr": "Analyse documentaire d’un rapport institutionnel. La notice distingue la démarche d’analyse des conclusions éventuelles sur la nature des phénomènes.",
+        "en": "Documentary analysis of an institutional report. The record distinguishes the analytical approach from any conclusions about the nature of the phenomena."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "janus",
+      "date": "2026-01-05",
+      "version": "v1",
+      "title": "Janusian Quantum Topology: A Paraconsistent Framework for Irreducible Anomalies",
+      "layer": "L0",
+      "status": {
+        "fr": "STRUCTUREL",
+        "en": "Formal framework"
+      },
+      "description": {
+        "fr": "Proposition de formalisation paraconsistante appliquée au traitement d’anomalies. Le statut théorique ne constitue pas une confirmation physique.",
+        "en": "Proposed paraconsistent formalisation for the treatment of anomalies. The theoretical status does not establish physical confirmation."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "qhf-computational",
+      "date": "2026-01-07",
+      "version": "v1",
+      "title": "Quantum Holographic Framework for UAP: Computational Challenges and Numerical Instabilities",
+      "layer": "L0–L1",
+      "status": {
+        "fr": "MESURÉ (instabilités numériques)",
+        "en": "Measured (numerical results, author-reported)"
+      },
+      "description": {
+        "fr": "Étude annoncée des difficultés numériques d’un modèle. Une instabilité de simulation est un résultat portant sur le calcul et ne démontre pas à elle seule une instabilité du système physique supposé.",
+        "en": "Reported study of numerical challenges in a model. A simulation instability concerns computation and does not by itself establish instability of the hypothesised physical system."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    },
+    {
+      "id": "ontology",
+      "date": "2026-05-23",
+      "version": "v28",
+      "title": "Lux Ferox Research Collective — A Holographic-Thermodynamic Ontology of Information",
+      "layer": "META",
+      "status": {
+        "fr": "META-STRUCTUREL",
+        "en": "Meta-structural"
+      },
+      "description": {
+        "fr": "Tentative de synthèse conceptuelle articulant information, thermodynamique et ontologie. Le dépôt la présente comme une construction méta-structurelle.",
+        "en": "Conceptual synthesis attempting to connect information, thermodynamics and ontology. The repository presents it as a meta-structural construction."
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "verification": "repository-index-only"
+    }
+  ],
+  "projects": [
+    {
+      "id": "agi-lux-ferox",
+      "name": "AGI Lux Ferox",
+      "status": {
+        "fr": "Dépôt public · expérimental",
+        "en": "Public repository · experimental"
+      },
+      "description": {
+        "fr": "Programme de recherche sur les architectures cognitives et les relations entre information, calcul et contraintes physiques.",
+        "en": "Research programme on cognitive architectures and relationships between information, computation and physical constraints."
+      },
+      "details": [
+        {
+          "title": {
+            "fr": "Architecture documentaire",
+            "en": "Documentary architecture"
+          },
+          "body": {
+            "fr": "Le dépôt décrit cinq couches, L0 à L4, couvrant des modèles physiques, la thermodynamique de l’information, le matériel, les boucles réflexives et les études documentaires. Ce classement organise un programme de recherche ; il ne signifie pas que les cinq couches sont implémentées ni intégrées dans un système autonome.",
+            "en": "The repository describes five layers, L0 through L4, covering physical models, information thermodynamics, hardware, reflexive loops and documentary studies. This classification organises a research programme; it does not mean all five layers are implemented or integrated in an autonomous system."
+          }
+        },
+        {
+          "title": {
+            "fr": "Évaluation et maturité",
+            "en": "Evaluation and maturity"
+          },
+          "body": {
+            "fr": "Le README annonce un passage TRL 3 vers TRL 4 et décrit un noyau logiciel expérimental. Ces indications sont déclaratives. La maturité d’une preuve de concept ne doit pas être confondue avec la démonstration d’une intelligence générale, d’une conscience ou d’une nouvelle loi physique. La page ne revendique aucune certification ni validation indépendante.",
+            "en": "The README reports a transition from TRL 3 towards TRL 4 and describes an experimental software core. These are author-reported claims. Proof-of-concept maturity should not be confused with demonstration of general intelligence, consciousness or a new physical law. This page claims no certification or independent validation."
+          }
+        },
+        {
+          "title": {
+            "fr": "Information et thermodynamique",
+            "en": "Information and thermodynamics"
+          },
+          "body": {
+            "fr": "Le dépôt rapproche la divergence de Kullback–Leibler et la borne de Landauer. La divergence quantifie un écart entre distributions de probabilité ; la borne de Landauer concerne le coût thermodynamique minimal de certaines opérations logiquement irréversibles. Leur rapprochement dans le projet est une proposition de modélisation dont les hypothèses physiques demandent une justification spécifique.",
+            "en": "The repository connects Kullback–Leibler divergence and the Landauer bound. Divergence measures discrepancy between probability distributions; Landauer's bound concerns the minimal thermodynamic cost of certain logically irreversible operations. Combining them in this project is a modelling proposal whose physical assumptions require specific justification."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "README — public repository snapshot",
+          "url": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/README.md"
+        },
+        {
+          "label": "Research index — repository snapshot",
+          "url": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md"
+        }
+      ]
+    },
+    {
+      "id": "skywatch",
+      "name": "SkyWatch AI",
+      "status": {
+        "fr": "En développement · présentation conceptuelle",
+        "en": "In development · conceptual overview"
+      },
+      "description": {
+        "fr": "Investigation et analyse documentaire des phénomènes aérospatiaux.",
+        "en": "Research and documentary analysis of aerospace phenomena."
+      },
+      "details": [
+        {
+          "title": {
+            "fr": "Objet du programme",
+            "en": "Programme scope"
+          },
+          "body": {
+            "fr": "Un système documentaire consacré aux observations aérospatiales doit distinguer le signal collecté, son enregistrement et l’interprétation qui en est faite. Il doit rendre consultables les sources et les incertitudes associées, sans transformer une absence d’identification en preuve d’une origine extraordinaire.",
+            "en": "An aerospace documentary system should distinguish collected signals, records and interpretations. Sources and associated uncertainty should be inspectable, without converting lack of identification into evidence of an extraordinary origin."
+          }
+        },
+        {
+          "title": {
+            "fr": "Évaluation envisagée",
+            "en": "Evaluation envisaged"
+          },
+          "body": {
+            "fr": "Les critères pertinents comprennent la traçabilité, la qualité des données, la couverture temporelle et la reproductibilité des classifications. Aucun accès opérationnel à des collecteurs ni aucune performance chiffrée ne sont annoncés sur ce portail.",
+            "en": "Relevant criteria include traceability, data quality, temporal coverage and reproducibility of classifications. This portal announces no operational collector access or quantitative performance claims."
+          }
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "tech-miner",
+      "name": "TECH MINER",
+      "status": {
+        "fr": "En développement · présentation conceptuelle",
+        "en": "In development · conceptual overview"
+      },
+      "description": {
+        "fr": "Veille scientifique et technologique, de la découverte de publications à l’évaluation de pistes d’application.",
+        "en": "Scientific and technological discovery, from identifying publications to evaluating application pathways."
+      },
+      "details": [
+        {
+          "title": {
+            "fr": "Du résultat scientifique à l'application",
+            "en": "From research result to application"
+          },
+          "body": {
+            "fr": "La distance entre un résultat publié et une technologie utilisable dépend de la reproductibilité, de la disponibilité des matériaux, de l’énergie, du coût et de l’intégration. Le projet vise à organiser ces informations et à identifier les connaissances manquantes avant une expérimentation.",
+            "en": "The gap between a published result and a usable technology depends on reproducibility, materials, energy, cost and integration. The project aims to organise these constraints and identify missing knowledge before experimentation."
+          }
+        },
+        {
+          "title": {
+            "fr": "Le virtuel comme banc d'essai",
+            "en": "Virtual environments as testbeds"
+          },
+          "body": {
+            "fr": "Les simulations et essais numériques permettent de comparer des hypothèses et de documenter leurs limites. Leur utilité dépend de la validité des modèles et des données de référence. Une simulation réussie ne constitue pas automatiquement une preuve de faisabilité matérielle. Ce programme est présenté comme une orientation, non un service disponible.",
+            "en": "Simulations and digital experiments allow comparison of hypotheses and documentation of their limits. Their value depends on model validity and reference data. A successful simulation does not automatically establish physical feasibility. This programme is presented as a direction, not an available service."
+          }
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "daemon",
+      "name": "DÆMON",
+      "status": {
+        "fr": "Ouvrage en préparation",
+        "en": "Book in preparation"
+      },
+      "description": {
+        "fr": "Projet éditorial consacré à la cryptographie, aux systèmes autonomes et à la vérifiabilité.",
+        "en": "Editorial project on cryptography, autonomous systems and verifiability."
+      },
+      "details": [
+        {
+          "title": {
+            "fr": "Périmètre éditorial",
+            "en": "Editorial scope"
+          },
+          "body": {
+            "fr": "Présentation générale d’un ouvrage en préparation. Le portail ne publie ni manuscrit, ni annexes, ni code privé. Les références bibliographiques de l’édition seront ajoutées lorsqu’elles seront confirmées.",
+            "en": "General overview of a book in preparation. This portal publishes no manuscript, appendices or private code. Edition metadata will be added when confirmed."
+          }
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "method": [
+    {
+      "title": {
+        "fr": "Provenance",
+        "en": "Provenance"
+      },
+      "body": {
+        "fr": "Chaque notice distingue le document source de son commentaire éditorial. Les sources publiques sont liées, les versions datées et les identifiants absents laissés vides.",
+        "en": "Each record distinguishes its source from editorial commentary. Public sources are linked, versions dated and missing identifiers left empty."
+      }
+    },
+    {
+      "title": {
+        "fr": "Statut épistémique",
+        "en": "Epistemic status"
+      },
+      "body": {
+        "fr": "Les statuts MESURÉ, ESTIMÉ, STRUCTUREL et SPÉCULATIF sont repris de l’index du projet. Un résultat mesuré annoncé peut concerner un calcul ou un jeu de données synthétique, et ne constitue pas en lui-même une confirmation expérimentale indépendante.",
+        "en": "MEASURED, ESTIMATED, STRUCTURAL and SPECULATIVE labels are taken from the project index. A reported measured result may concern computation or synthetic data; it does not by itself constitute independent experimental confirmation."
+      }
+    },
+    {
+      "title": {
+        "fr": "Reproductibilité",
+        "en": "Reproducibility"
+      },
+      "body": {
+        "fr": "Le code, les hypothèses, les jeux de données, les conditions d’exécution et les mesures d’incertitude constituent des éléments distincts de l’évaluation. Une notice bibliographique ne remplace pas leur examen.",
+        "en": "Code, assumptions, datasets, execution conditions and uncertainty measures are distinct components of evaluation. A bibliographic record cannot substitute for examining them."
+      }
+    }
+  ]
+}

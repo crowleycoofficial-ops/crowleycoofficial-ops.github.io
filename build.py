@@ -1,6 +1,7 @@
 import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
 import craft_pages
 import discovery
+import research_pages
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -8,14 +9,16 @@ data=json.loads((root/'catalogue.json').read_text()); author=data['author']; lan
 identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','sameAs':[x['url'] for x in author['links'] if x.get('sameAs')]}
 craft=craft_pages.load(root)
 history=craft_pages.load_history(root,craft)
+research=research_pages.load(root)
 config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
 def h(s):return html.escape(str(s),quote=True)
 def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*['craft/'+s for s in discovery.ROUTES]]:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research)]:(out/l/s).mkdir(parents=True,exist_ok=True)
 idx=discovery.write_index(out,craft,history)
+public_index=research_pages.make_public_index(out,research,idx,data)
 for asset in ['style.css','forge.svg','app.js','atlas-land.svg']:(out/asset).write_bytes((root/asset).read_bytes())
 def page(l,s,title,desc,body,schema):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
@@ -41,9 +44,9 @@ for l in langs:
   if s=='books':
    books=[dict(b,slug='books/'+b['slug']) for b in data['books']]; body+=f'<section class="section"><label for="filter">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="filter" type="search" placeholder="Title / titre" data-filter>{cards(l,books,d)}<p class="muted">{"DÆMON : en préparation, fiche à venir." if fr else "DÆMON: in preparation, listing forthcoming."}</p></section>'
   elif s=='ai':
-   body+='<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('MCP et assistant documentaire : prévus, non opérationnels. Aucun appel de modèle ni collecte de données.' if fr else 'MCP and document assistant: planned, not operational. No model calls or data collection.')+'</p></section>'
-  elif s=='research':body+=external_section(l,{'research'},'Publications et recherche' if fr else 'Publications and research')+external_section(l,{'media'},'Médias associés' if fr else 'Related media')
-  elif s=='technology':body+='<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">{h(x["status"][l])}</span><h2>{h(x["name"])}</h2><p>{h(x["description"][l])}</p>'+ (f'<a href="{h(x["url"])}">GitHub ↗</a>' if x.get('url') else '')+'</article>' for x in projects)+'</div></section>'
+   body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('MCP et assistant documentaire : prévus, non opérationnels. Aucun appel de modèle ni collecte de données.' if fr else 'MCP and document assistant: planned, not operational. No model calls or data collection.')+'</p></section>'
+  elif s=='research':body+=research_pages.metrics(l,research,idx)+research_pages.hub(l,s,research,local,d)+external_section(l,{'research'},'Publications et recherche' if fr else 'Publications and research')+external_section(l,{'media'},'Médias associés' if fr else 'Related media')
+  elif s=='technology':body+=research_pages.hub(l,s,research,local,d)
   elif s=='about':body+=f'<section class="section"><h2>{h(author["name"])}</h2><p>{h(author["bio"][l])}</p></section>'+external_section(l,{'research','craft','technology','archive'},'Sites et profils' if fr else 'Websites and profiles')+external_section(l,{'media'},'Médias externes' if fr else 'External media')
   elif s=='archives':body+=f'<section class="section"><a class="button" href="{local(d,"catalogue.json")}">Catalogue JSON ↗</a> <a class="button ghost" href="{h(author["profiles"][0])}">Substack ↗</a></section>'+external_section(l,{'archive'},'Ancien site' if fr else 'Former website')
   elif s=='craft':body+=discovery.hub(l,local,d)+craft_pages.render_home(l,craft,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
@@ -55,6 +58,13 @@ for l in langs:
  for slug, meta in discovery.ROUTES.items():
   s='craft/'+slug; d=out/l/s; title=meta[0 if fr else 1]; desc=meta[2 if fr else 3]
   page(l,s,title,desc,intro(l,title,desc)+discovery.render(l,slug,craft,idx,local,d),[person])
+ for s in research_pages.routes(research):
+  d=out/l/s
+  if s in research_pages.ROUTES:
+   meta=research_pages.ROUTES[s]; title=meta[0 if fr else 1]; desc=meta[2 if fr else 3]
+  else:
+   p=next(p for p in research['projects'] if s.endswith('/'+p['id'])); title=p['name']; desc=p['description'][l]
+  page(l,s,title,desc,intro(l,title,desc)+research_pages.render(l,s,research,public_index,local,d),[person])
  for b in data['books']:
   s='books/'+b['slug']; workid=url('fr',s)+'#work'; eds=[]; body=intro(l,b['title'][l],b['description'][l])+'<section class="section grid">'
   for el,e in b['editions'].items():
@@ -64,8 +74,9 @@ for l in langs:
    eds.append(record); body+=f'<article class="card"><span class="kicker">{el.upper()}</span><h2>{h(b["title"][el])}</h2><p>{"ISBN-13 : "+h(isbn) if isbn else ("ISBN à confirmer" if fr else "ISBN pending confirmation")}</p><a href="{h(e["goodreads"][0])}">Goodreads ↗</a>'+ (f' · <a href="https://www.amazon.fr/s?k={h(isbn)}">Amazon ↗</a>' if isbn else '')+'</article>'
   body+='</section>';page(l,s,b['title'][l],b['description'][l],body,[person,{'@type':'Book','@id':workid,'name':b['title']['fr'],'alternateName':b['title']['en'],'author':{'@id':identity},'workExample':eds}])
 (out/'index.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox</title><link rel="canonical" href="{base}"><link rel="alternate" hreflang="fr" href="{url('fr')}"><link rel="alternate" hreflang="en" href="{url('en')}"><link rel="alternate" hreflang="x-default" href="{base}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway"><span class="kicker">INDEPENDENT WORKSHOP / 001</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la">{h(motto['la'])}</p><div class="actions"><a class="button" href="fr/">Français ↗</a><a class="button ghost" href="en/" lang="en">English ↗</a></div></main></body></html>''',encoding='utf-8')
-for f in ['catalogue.json','portal.json','craft.json','craft-history.json']:(out/f).write_bytes((root/f).read_bytes())
-(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Discovery index]('+base+'discovery.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
+for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json']:(out/f).write_bytes((root/f).read_bytes())
+(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
+research_pages.manifest(out,idx['version'])
 ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns); tree=ET.Element('{'+ns+'}urlset')
 for u in [base]+urls: ET.SubElement(ET.SubElement(tree,'{'+ns+'}url'),'{'+ns+'}loc').text=u
 ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
