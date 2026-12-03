@@ -1,0 +1,58 @@
+import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
+p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
+base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
+root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
+data=json.loads((root/'catalogue.json').read_text()); author=data['author']; langs=['fr','en']; urls=[]
+identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','sameAs':['https://orcid.org/'+author['orcid'],author['profiles'][0]]}
+config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
+def h(s):return html.escape(str(s),quote=True)
+def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
+def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
+# Build targets before calculating relative links.
+for l in langs:
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']]]:(out/l/s).mkdir(parents=True,exist_ok=True)
+for asset in ['style.css','forge.svg','app.js']:(out/asset).write_bytes((root/asset).read_bytes())
+def page(l,s,title,desc,body,schema):
+ d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
+ link=lambda target:local(d,target)
+ nav=''.join(f'<a {"aria-current=page" if s==x["slug"] or s.startswith(x["slug"]+"/") else ""} href="{h(link(l+"/"+x["slug"]))}">{h(x["title"][l])}</a>' for x in sections)
+ ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
+ footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="https://orcid.org/{h(author["orcid"])}">ORCID</a><a href="{h(author["profiles"][0])}">Substack</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>PROTOTYPE · v0.1</small></footer>'
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a><nav aria-label="Navigation">{nav}</nav><a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{body}</main>{footer}</body></html>''',encoding='utf-8')
+def intro(l,title,desc):return f'<section class="intro"><span class="kicker">LUX FEROX / {"PORTAIL" if l=="fr" else "PORTAL"}</span><h1>{h(title)}</h1><p>{h(desc)}</p></section>'
+def cards(l,items,dir):return '<div class="grid">'+''.join(f'<article class="card"><span class="kicker">{h(x.get("code","FR / EN"))}</span><h2><a href="{h(local(dir,l+"/"+x["slug"]))}">{h(x["title"][l])}</a></h2><p>{h(x["description"][l])}</p><span class="arrow" aria-hidden="true">↗</span></article>' for x in items)+'</div>'
+for l in langs:
+ fr=l=='fr'; d=out/l; label='français' if fr else 'English'; subtitle=config['subtitle'][l]
+ hero=f'''<section class="hero"><div class="hero-copy"><span class="kicker"><span class="pulse"></span>{'ATELIER INDÉPENDANT' if fr else 'INDEPENDENT WORKSHOP'} / 001</span><h1>LUX<br>FEROX<span class="dot">.</span></h1><p class="subtitle">{h(subtitle)}</p><div class="motto"><p lang="la">{h(motto['la'])}</p><p>{h(motto[l])}</p></div><div class="actions"><a class="button" href="{local(d,l+'/books')}">{'Explorer les ouvrages' if fr else 'Explore the books'} ↗</a><a class="button ghost" href="{local(d,l+'/ai')}">{'Interface machine' if fr else 'Machine interface'} ↗</a></div></div><div class="hero-art"><img src="{local(d,'forge.svg')}" alt=""><div class="art-label">LF / FORGE SYSTEM <span>01</span></div></div></section>'''
+ page(l,'','Lux Ferox',subtitle,hero+f'<section class="section"><span class="kicker">01 / {"EXPLORATION" if fr else "EXPLORE"}</span><h2>{"Les pôles de la forge" if fr else "The forge domains"}</h2>{cards(l,sections,d)}</section>',[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
+ for x in sections:
+  s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
+  if s=='books':
+   books=[dict(b,slug='books/'+b['slug']) for b in data['books']]; body+=f'<section class="section"><label for="filter">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="filter" type="search" placeholder="Title / titre" data-filter>{cards(l,books,d)}<p class="muted">{"DÆMON : en préparation, fiche à venir." if fr else "DÆMON: in preparation, listing forthcoming."}</p></section>'
+  elif s=='ai':
+   body+='<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation')])+'</div><p class="muted">'+('MCP et assistant documentaire : prévus, non opérationnels. Aucun appel de modèle ni collecte de données.' if fr else 'MCP and document assistant: planned, not operational. No model calls or data collection.')+'</p></section>'
+  elif s=='research':body+=f'<section class="section"><div class="grid"><article class="card"><h2>ORCID</h2><p>{h(author["orcid"])}</p><a href="https://orcid.org/{h(author["orcid"])}">ORCID ↗</a></article><article class="card"><h2>Zenodo</h2><p>Lux Ferox Research Collective</p><a href="https://zenodo.org/search?q=Lux%20Ferox">Zenodo ↗</a></article></div></section>'
+  elif s=='technology':body+='<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">{h(x["status"][l])}</span><h2>{h(x["name"])}</h2><p>{h(x["description"][l])}</p>'+ (f'<a href="{h(x["url"])}">GitHub ↗</a>' if x.get('url') else '')+'</article>' for x in projects)+'</div></section>'
+  elif s=='about':body+=f'<section class="section"><h2>{h(author["name"])}</h2><p>{h(author["bio"][l])}</p><p><a href="https://orcid.org/{h(author["orcid"])}">ORCID ↗</a></p></section>'
+  elif s=='archives':body+=f'<section class="section"><a class="button" href="{local(d,"catalogue.json")}">Catalogue JSON ↗</a> <a class="button ghost" href="{h(author["profiles"][0])}">Substack ↗</a></section>'
+  elif s=='craft':body+=f'<section class="section"><div class="grid">'+''.join(f'<article class="card"><h2>{h(t)}</h2></article>' for t in (['Forge et travail du métal','Joaillerie','Travail du cuir et patrimoine artisanal'] if fr else ['Forging and metalwork','Jewellery','Leatherwork and craft heritage']))+'</div></section>'
+  page(l,s,x['title'][l],x['description'][l],body,[person])
+ for b in data['books']:
+  s='books/'+b['slug']; workid=url('fr',s)+'#work'; eds=[]; body=intro(l,b['title'][l],b['description'][l])+'<section class="section grid">'
+  for el,e in b['editions'].items():
+   isbn=e['isbn']; record={'@type':'Book','@id':url(el,s)+'#edition','name':b['title'][el],'inLanguage':el,'author':{'@id':identity},'url':url(el,s),'exampleOfWork':{'@id':workid}}
+   if isbn:
+    assert len(isbn)==13 and isbn.isdigit() and sum(int(c)*(1 if i%2==0 else 3) for i,c in enumerate(isbn))%10==0; record['isbn']=isbn
+   eds.append(record); body+=f'<article class="card"><span class="kicker">{el.upper()}</span><h2>{h(b["title"][el])}</h2><p>{"ISBN-13 : "+h(isbn) if isbn else ("ISBN à confirmer" if fr else "ISBN pending confirmation")}</p><a href="{h(e["goodreads"][0])}">Goodreads ↗</a>'+ (f' · <a href="https://www.amazon.fr/s?k={h(isbn)}">Amazon ↗</a>' if isbn else '')+'</article>'
+  body+='</section>';page(l,s,b['title'][l],b['description'][l],body,[person,{'@type':'Book','@id':workid,'name':b['title']['fr'],'alternateName':b['title']['en'],'author':{'@id':identity},'workExample':eds}])
+(out/'index.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox</title><link rel="canonical" href="{base}"><link rel="alternate" hreflang="fr" href="{url('fr')}"><link rel="alternate" hreflang="en" href="{url('en')}"><link rel="alternate" hreflang="x-default" href="{base}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway"><span class="kicker">INDEPENDENT WORKSHOP / 001</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la">{h(motto['la'])}</p><div class="actions"><a class="button" href="fr/">Français ↗</a><a class="button ghost" href="en/" lang="en">English ↗</a></div></main></body></html>''',encoding='utf-8')
+for f in ['catalogue.json','portal.json']:(out/f).write_bytes((root/f).read_bytes())
+(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
+ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns); tree=ET.Element('{'+ns+'}urlset')
+for u in [base]+urls: ET.SubElement(ET.SubElement(tree,'{'+ns+'}url'),'{'+ns+'}loc').text=u
+ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
+for f in out.rglob('*.html'):
+ for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
+ for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
+  if not link.startswith(('https://','#')):assert (f.parent/link).exists(),(f,link)
+print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN checksums.')
