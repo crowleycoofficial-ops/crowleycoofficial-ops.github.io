@@ -3039,6 +3039,60 @@
           "url": "https://www.floridamemory.com/items/show/240652",
           "status": "historical",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Karl Simmendinger",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Peitschenmacher historique",
+            "en": "Historical whipmaking"
+          },
+          "evidence": {
+            "fr": "Profession attestée par un document d'identité de 1935 reproduit par le musée.",
+            "en": "Occupation attested by a 1935 identity document reproduced by the museum."
+          },
+          "url": "https://www.peitschenmuseum.de/de/geschichte.html",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Jürgen Simmendinger",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Histoire du métier et conservation",
+            "en": "Craft history and conservation"
+          },
+          "evidence": {
+            "fr": "Auteur d'une documentation historique en 1989 et fondateur du musée de Killer en 1993 ; décédé en 2007.",
+            "en": "Author of a 1989 historical study and founder of the Killer museum in 1993; died in 2007."
+          },
+          "url": "https://www.peitschenmuseum.de/de/geschichte.html",
+          "status": "historical",
+          "checked": "2026-12-03"
+        },
+        {
+          "name": "Oliver Simmendinger",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Conservation et médiation patrimoniale",
+            "en": "Heritage conservation and interpretation"
+          },
+          "evidence": {
+            "fr": "Directeur du musée depuis 2007 selon sa présentation institutionnelle.",
+            "en": "Museum director since 2007 according to its institutional presentation."
+          },
+          "url": "https://www.peitschenmuseum.de/de/index.html",
+          "status": "contemporary",
+          "checked": "2026-12-03"
         }
       ],
       "portfolio": [
@@ -3180,6 +3234,68 @@
             {
               "title": "Tourism Industry Council Tasmania — 2026 Tourism Awards Results",
               "url": "https://tict.com.au/tourism-awards-programs/tourism-awards/2026-tasmanian-tourism-awards-results/"
+            }
+          ]
+        },
+        {
+          "id": "regional-terminology",
+          "title": {
+            "fr": "Terminologie régionale et inventaires",
+            "en": "Regional terminology and inventories"
+          },
+          "body": {
+            "fr": "Les termes Peitschenmacher, karikás ostor, Greiflet et Goasslschnöllen désignent des métiers, des objets ou des pratiques différentes. Un index multilingue doit conserver le terme local, préciser son contexte et éviter les équivalences artificielles. Les inventaires ethnographiques et les archives des métiers constituent les sources prioritaires pour cette classification.",
+            "en": "Peitschenmacher, karikás ostor, Greiflet and Goasslschnöllen refer to different occupations, objects or practices. A multilingual index should preserve the local term, specify context and avoid artificial equivalence. Ethnographic inventories and occupational archives are primary sources for this classification."
+          },
+          "sources": [
+            {
+              "title": "Deutsches Peitschenmuseum — Geschichte",
+              "url": "https://www.peitschenmuseum.de/de/geschichte.html"
+            },
+            {
+              "title": "Collection of Hungarikums — Karikás ostor",
+              "url": "https://www.hungarikum.hu/en/node/7752"
+            },
+            {
+              "title": "Office fédéral de la culture — Greiflet",
+              "url": "https://www.lebendige-traditionen.ch/en/greiflet-5"
+            },
+            {
+              "title": "Südtirolerland — Goasslschnöllen",
+              "url": "https://www.suedtirolerland.it/en/highlights/tradition-and-culture/goasslschnoellen-whip-cracking/"
+            }
+          ]
+        },
+        {
+          "id": "research-bibliography",
+          "title": {
+            "fr": "Bibliographie : histoire du métier et culture matérielle",
+            "en": "Bibliography: craft history and material culture"
+          },
+          "body": {
+            "fr": "Les études archéologiques, les monographies locales et les catalogues muséaux complètent les biographies professionnelles. L'étude de Tabaka de 2013, le travail de Jürgen Simmendinger sur Killer et les notices relatives à Ron Edwards constituent trois types de documentation. Le catalogue Lux Ferox présente par ailleurs les éditions française et anglaise de Du sang au spectacle, consacrées à l'histoire et aux usages culturels du fouet. Les références bibliographiques n'impliquent pas l'hébergement ni l'analyse intégrale des textes.",
+            "en": "Archaeological studies, local monographs and museum catalogues complement professional biographies. Tabaka's 2013 study, Jürgen Simmendinger's work on Killer and records concerning Ron Edwards represent three kinds of documentation. The Lux Ferox catalogue also presents the French and English editions of From Blood to Spectacle, covering the whip's history and cultural uses. Bibliographic references do not imply hosting or full-text analysis."
+          },
+          "sources": [
+            {
+              "title": "Arkadiusz Tabaka (2013) — Znalezisko ozdobnego zakończenia rękojeści wczesnośredniowiecznej nahajki z Ostrowa Lednickiego",
+              "url": "https://rcin.org.pl/dlibra/publication/67814/edition/55377"
+            },
+            {
+              "title": "Deutsches Peitschenmuseum — Geschichte",
+              "url": "https://www.peitschenmuseum.de/de/geschichte.html"
+            },
+            {
+              "title": "Australian Prints + Printmaking — Ron Edwards (1930–2008)",
+              "url": "https://www.printsandprintmaking.gov.au/artists/15260/"
+            },
+            {
+              "title": "Lux Ferox — Du sang au spectacle, catalogue",
+              "url": "https://crowleycoofficial-ops.github.io/fr/books/blood-to-spectacle/"
+            },
+            {
+              "title": "Lux Ferox — From Blood to Spectacle, catalogue",
+              "url": "https://crowleycoofficial-ops.github.io/en/books/blood-to-spectacle/"
             }
           ]
         }
@@ -3366,6 +3482,123 @@
             "en": "Preventive conservation guidance for leather collections."
           },
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        },
+        {
+          "id": "killer-museum",
+          "kind": {
+            "fr": "Musée · Allemagne",
+            "en": "Museum · Germany"
+          },
+          "title": "Deutsches Peitschenmuseum",
+          "description": {
+            "fr": "Musée ouvert en 1993, archives de la profession et histoire industrielle du Killertal.",
+            "en": "Museum opened in 1993, occupational archives and industrial history of the Killertal."
+          },
+          "url": "https://www.peitschenmuseum.de/de/geschichte.html"
+        },
+        {
+          "id": "hungarikum",
+          "kind": {
+            "fr": "Patrimoine national · Hongrie",
+            "en": "National heritage · Hungary"
+          },
+          "title": "Karikás ostor — Collection of Hungarikums",
+          "description": {
+            "fr": "Notice consacrée à la culture pastorale et à la transmission familiale.",
+            "en": "Record on pastoral culture and family transmission."
+          },
+          "url": "https://www.hungarikum.hu/en/node/7752"
+        },
+        {
+          "id": "eger-ethnography",
+          "kind": {
+            "fr": "Musée · Hongrie",
+            "en": "Museum · Hungary"
+          },
+          "title": "István Dobó Castle Museum",
+          "description": {
+            "fr": "Collection ethnographique et objets de la vie pastorale.",
+            "en": "Ethnographic collection and pastoral objects."
+          },
+          "url": "https://archiv.egrivar.hu/en/istvan-dobo-castle-museum/collections/c/ethnography-collection"
+        },
+        {
+          "id": "budapest-ethnography",
+          "kind": {
+            "fr": "Musée · Hongrie",
+            "en": "Museum · Hungary"
+          },
+          "title": "Néprajzi Múzeum — Ostor",
+          "description": {
+            "fr": "Notice du catalogue ethnographique ; consultation sur le site d'origine.",
+            "en": "Ethnographic catalogue record; view at source."
+          },
+          "url": "https://gyujtemeny.neprajz.hu/en/collection/item/101227976/"
+        },
+        {
+          "id": "ostrow-archaeology",
+          "kind": {
+            "fr": "Bibliographie · Pologne",
+            "en": "Bibliography · Poland"
+          },
+          "title": "Arkadiusz Tabaka — Archeologia Polski (2013)",
+          "description": {
+            "fr": "Article et résumé sur une attribution archéologique médiévale ; texte intégral non analysé ici.",
+            "en": "Article and abstract on a medieval archaeological attribution; full text not analysed here."
+          },
+          "url": "https://rcin.org.pl/dlibra/publication/67814/edition/55377"
+        },
+        {
+          "id": "lenzburg",
+          "kind": {
+            "fr": "Patrimoine vivant · Suisse",
+            "en": "Living heritage · Switzerland"
+          },
+          "title": "Traditions de Lenzburg",
+          "description": {
+            "fr": "Notice de l'Office fédéral de la culture sur un patrimoine sonore collectif.",
+            "en": "Federal Office of Culture record on collective sound heritage."
+          },
+          "url": "https://www.lebendige-traditionen.ch/en/whip-cracking-in-lenzburg"
+        },
+        {
+          "id": "greiflet",
+          "kind": {
+            "fr": "Patrimoine vivant · Suisse",
+            "en": "Living heritage · Switzerland"
+          },
+          "title": "Greiflet",
+          "description": {
+            "fr": "Notice fédérale sur les traditions de Suisse centrale.",
+            "en": "Federal record on central Swiss traditions."
+          },
+          "url": "https://www.lebendige-traditionen.ch/en/greiflet-5"
+        },
+        {
+          "id": "south-tyrol",
+          "kind": {
+            "fr": "Tradition · Italie",
+            "en": "Tradition · Italy"
+          },
+          "title": "Goasslschnöllen — Tyrol du Sud",
+          "description": {
+            "fr": "Description régionale des manifestations festives ; source touristique.",
+            "en": "Regional account of festive events; tourism source."
+          },
+          "url": "https://www.suedtirolerland.it/en/highlights/tradition-and-culture/goasslschnoellen-whip-cracking/"
+        },
+        {
+          "id": "edwards-arts",
+          "kind": {
+            "fr": "Biographie · Australie",
+            "en": "Biography · Australia"
+          },
+          "title": "Ron Edwards — Australian Prints + Printmaking",
+          "description": {
+            "fr": "Notice biographique de l'artiste et collecteur de folklore.",
+            "en": "Biographical record of the artist and folklore collector."
+          },
+          "url": "https://www.printsandprintmaking.gov.au/artists/15260/"
         }
       ]
     },
