@@ -18,7 +18,7 @@ def routes(data):
 def render_home(l,data,local,d):
     fr=l=='fr'
     items=[(t['slug'],t['title'][l],t['description'][l]) for t in data['trades']]
-    items += [('history','Histoire des métiers' if fr else 'Craft history','Sources muséales et archives' if fr else 'Museum and archival sources'),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales à intégrer' if fr else 'Original photographs to be added')]
+    items += [('history','Histoire des métiers' if fr else 'Craft history','Sources muséales et archives' if fr else 'Museum and archival sources'),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier' if fr else 'Original workshop photographs')]
     return '<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">CRAFT / HERITAGE</span><h2><a href="{h(local(d,l+"/craft/"+slug))}">{h(title)}</a></h2><p>{h(desc)}</p></article>' for slug,title,desc in items)+'</div></section>'
 def museum(l,a):
     fr=l=='fr'
@@ -38,3 +38,21 @@ def render_trade(l,t,data):
     return f'<section class="section"><h2>{"Patrimoine et iconographie" if fr else "Heritage and imagery"}</h2>'+ (f'<div class="museum-grid">{heritage}</div>' if heritage else '<p>'+('Sélection de reproductions authentiques en cours.' if fr else 'Authentic reproductions pending.')+'</p>')+'</section>'+directory(l,t,data)
 def render_history(l,data):
     return '<section class="section museum-grid">'+''.join(museum(l,a) for t in data['trades'] for a in t['heritage'])+'</section>'
+
+def render_portfolio(l,data,root,out,d,local,trade=None):
+    fr=l=='fr'; figures=[]
+    for t in data['trades']:
+        if trade and t['slug']!=trade: continue
+        for a in t.get('portfolio',[]):
+            assert re.fullmatch(r'[a-z0-9-]+\.webp',a['file'])
+            path='assets/portfolio/'+a['file']
+            src=root/path
+            if not src.is_file(): continue
+            dst=out/path
+            dst.parent.mkdir(parents=True,exist_ok=True)
+            dst.write_bytes(src.read_bytes())
+            img=h(local(d,path))
+            title=h(a['title'][l])
+            figures.append(f'<figure class="museum-card"><img src="{img}" alt="{title}" loading="lazy" decoding="async"><figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p><p>{h(a["credit"])}</p><p>{h(a["rights"][l])}</p></figcaption></figure>')
+    if not figures:return ''
+    return f'<section class="section"><h2>{"Réalisations de l’atelier" if fr else "Workshop portfolio"}</h2><div class="museum-grid">{"".join(figures)}</div></section>'
