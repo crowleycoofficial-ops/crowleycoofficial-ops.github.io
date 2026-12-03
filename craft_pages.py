@@ -1,0 +1,40 @@
+"""Museum-based craft pages and sourced artisan directory."""
+import json,re
+from html import escape as h
+def load(root):
+    data=json.loads((root/'craft.json').read_text(encoding='utf-8'))
+    seen=set()
+    for t in data['trades']:
+        assert re.fullmatch(r'[a-z-]+',t['slug']) and t['slug'] not in seen
+        seen.add(t['slug'])
+        for a in t['artisans']:
+            assert a['url'].startswith('https://') and a['checked'] and a['evidence']['fr'] and a['evidence']['en']
+        for a in t['heritage']:
+            assert a['url'].startswith('https://') and a['institution'] and a['inventory']
+            if a['image']: assert a['image'].startswith('https://') and a['rights']!='Rights to confirm'
+    return data
+def routes(data):
+    return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']
+def render_home(l,data,local,d):
+    fr=l=='fr'
+    items=[(t['slug'],t['title'][l],t['description'][l]) for t in data['trades']]
+    items += [('history','Histoire des métiers' if fr else 'Craft history','Sources muséales et archives' if fr else 'Museum and archival sources'),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales à intégrer' if fr else 'Original photographs to be added')]
+    return '<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">CRAFT / HERITAGE</span><h2><a href="{h(local(d,l+"/craft/"+slug))}">{h(title)}</a></h2><p>{h(desc)}</p></article>' for slug,title,desc in items)+'</div></section>'
+def museum(l,a):
+    fr=l=='fr'
+    image=f'<img src="{h(a["image"])}" alt="{h(a["title"])}" loading="lazy" referrerpolicy="no-referrer">' if a.get('image') else ''
+    return f'<figure class="museum-card">{image}<figcaption><strong>{h(a["title"])}</strong><p>{h(a["creator"])} · {h(a["date"] or ("Date à confirmer" if fr else "Date pending"))}</p><p>{h(a["institution"])} · {h(a["inventory"])}</p><p>{h(a["rights"])}</p><a href="{h(a["url"])}">{"Notice institutionnelle" if fr else "Institutional record"} ↗</a></figcaption></figure>'
+def directory(l,t,data):
+    fr=l=='fr'
+    rows=[]
+    for a in sorted(t['artisans'],key=lambda a:a['name'].casefold()):
+        status=('Historique' if fr else 'Historical') if a['status']=='historical' else ('Contemporain' if fr else 'Contemporary')
+        rows.append(f'<article class="card"><span class="kicker">{status} · {h(a["country"][l])}</span><h2>{h(a["name"])}</h2><p>{h(a["specialty"][l])}</p><p>{h(a["evidence"][l])}</p><a href="{h(a["url"])}">{"Source documentaire" if fr else "Documentary source"} ↗</a><p class="record-date">{("Vérifié" if fr else "Checked")} : {h(a["checked"])}</p></article>')
+    empty='Aucune fiche publiée pour le moment.' if fr else 'No profile published yet.'
+    return f'<section class="section"><h2>{"Annuaire des artisans" if fr else "Artisan directory"}</h2><p>{h(data["selectionPolicy"][l])}</p>'+ (f'<label for="filter">{"Rechercher par nom, pays ou spécialité" if fr else "Search by name, country or specialty"}</label><input id="filter" type="search" data-filter><div class="grid">{"".join(rows)}</div>' if rows else f'<p>{empty}</p>')+'</section>'
+def render_trade(l,t,data):
+    fr=l=='fr'
+    heritage=''.join(museum(l,a) for a in t['heritage'])
+    return f'<section class="section"><h2>{"Patrimoine et iconographie" if fr else "Heritage and imagery"}</h2>'+ (f'<div class="museum-grid">{heritage}</div>' if heritage else '<p>'+('Sélection de reproductions authentiques en cours.' if fr else 'Authentic reproductions pending.')+'</p>')+'</section>'+directory(l,t,data)
+def render_history(l,data):
+    return '<section class="section museum-grid">'+''.join(museum(l,a) for t in data['trades'] for a in t['heritage'])+'</section>'
