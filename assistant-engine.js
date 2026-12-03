@@ -1,7 +1,7 @@
 /* Deterministic bilingual lexical retrieval, no model or external requests. */
 (function(root){
 'use strict';
-const stop=new Set('a au aux avec ce ces cet cette dans de des du elle en est et eux il ils je la le les leur lui ma mais me mes mon ne nos notre nous on ou par pas pour qu que quel quelle quels quelles qui sa se ses si son sur ta te tes ton tu un une vos votre vous y d l s c n m t j plus comment pourquoi quand quoi combien savoir peux peut faut fait entre comme dont quelles what which when where why how who is are was were do does did have has had can could would should the of to in on at for from by as and or an it its be been this that those these their they we you your about tell me explain know much many'.split(' '));
+const stop=new Set('a au aux avec ce ces cet cette dans de des du elle en est et eux il ils je la le les leur lui ma mais me mes mon ne nos notre nous on ou par pas pour qu que quel quelle quels quelles qui sa se ses si son sur ta te tes ton tu un une vos votre vous y d l s c n m t j plus ca comment pourquoi quand quoi combien savoir peux peut faut fait entre comme dont quelles what which when where why how who is are was were do does did have has had can could would should the of to in on at for from by as and or an it its be been this that those these their they we you your about tell me explain know much many'.split(' '));
 function norm(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae');}
 function tokens(s){return (norm(s).match(/[a-z0-9]+/g)||[]).filter(t=>t.length>1&&!stop.has(t));}
 const aliases=[['fouet','fouets','whip','whips','whipmaking'],['forge','forgeron','forgerons','forging','blacksmith','blacksmiths'],['taillanderie','taillandier','edge-tool','toolmaking'],['cuir','leather'],['sellerie','saddle','saddlery','selles','selle'],['joaillerie','jewellery','jewelry','orfèvrerie','goldsmithing'],['gravure','engraving','printmaking'],['sculpture','sculptures'],['thermodynamique','thermodynamics'],['borne','bound'],['diamant','diamond'],['conservation','preservation'],['intelligence','intelligence'],['daemon','dæmon']];
@@ -46,7 +46,7 @@ function search(index,question,kind='',limit=4){
   // Return contiguous original sentences; never invent or paraphrase.
   const start=Math.max(0,best.i-1),end=Math.min(x.d.sentences.length,best.i+3);
   const excerpt=x.d.sentences.slice(start,end).join(' ');
-  return {passage:x.d.p,excerpt,score:x.score,matched:x.matched,coverage:x.coverage};
+  return {p:x.d.p,excerpt,score:x.score,matched:x.matched,coverage:x.coverage};
  });
  return {status:ranked[0].coverage<.65?'partial':'matched',results,terms:query};
 }
