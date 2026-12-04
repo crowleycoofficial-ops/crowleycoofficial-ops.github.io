@@ -1598,6 +1598,623 @@ def render_production(l,data,local,d):
     loops=''.join(f'<p>{label(ops[x["source"]])} → {label(resources[x["residue"]])} → {label(ops[x["target"]])} · {h(x["conditions"][l])} <a href="{ref_link(x["reference"])}">{"Dossier" if fr else "Dossier"}</a></p>' for x in g['recovery'])
     return f'<section class="section"><h2>{"Dépendances productives" if fr else "Production dependencies"}</h2><p>{h(g["policy"][l])}</p><div class="grid">{"".join(programs)}</div>{"".join(rows)}<h3>{"Boucles de récupération conditionnelles" if fr else "Conditional recovery loops"}</h3>{loops}</section>'
 
+
+# Campaign IV: generic component families, interface contracts and documented candidates.
+INTERFACE_TYPES=[
+  [
+    "geometry",
+    "Géométrie et fixation",
+    "Geometry and mounting",
+    [
+      [
+        "datum",
+        "Référence géométrique",
+        "Datum",
+        None
+      ],
+      [
+        "mounting_pattern",
+        "Motif de fixation",
+        "Mounting pattern",
+        None
+      ],
+      [
+        "envelope_m",
+        "Encombrement",
+        "Envelope",
+        "m"
+      ],
+      [
+        "tolerance_m",
+        "Tolérance",
+        "Tolerance",
+        "m"
+      ]
+    ]
+  ],
+  [
+    "mechanical",
+    "Transmission mécanique",
+    "Mechanical transmission",
+    [
+      [
+        "load_N",
+        "Charge admissible",
+        "Permissible load",
+        "N"
+      ],
+      [
+        "degrees_of_freedom",
+        "Degrés de liberté",
+        "Degrees of freedom",
+        None
+      ],
+      [
+        "service_environment",
+        "Environnement de service",
+        "Service environment",
+        None
+      ]
+    ]
+  ],
+  [
+    "electrical",
+    "Électricité basse tension",
+    "Low-voltage electrical",
+    [
+      [
+        "voltage_range_V",
+        "Plage de tension",
+        "Voltage range",
+        "V"
+      ],
+      [
+        "current_A",
+        "Courant",
+        "Current",
+        "A"
+      ],
+      [
+        "connector",
+        "Connecteur",
+        "Connector",
+        None
+      ],
+      [
+        "pinout",
+        "Brochage",
+        "Pinout",
+        None
+      ]
+    ]
+  ],
+  [
+    "data",
+    "Communication et données",
+    "Communication and data",
+    [
+      [
+        "protocol",
+        "Protocole",
+        "Protocol",
+        None
+      ],
+      [
+        "version",
+        "Version",
+        "Version",
+        None
+      ],
+      [
+        "encoding",
+        "Encodage",
+        "Encoding",
+        None
+      ],
+      [
+        "timing_s",
+        "Contraintes temporelles",
+        "Timing constraints",
+        "s"
+      ]
+    ]
+  ],
+  [
+    "thermal",
+    "Interface thermique",
+    "Thermal interface",
+    [
+      [
+        "temperature_range_K",
+        "Plage de température",
+        "Temperature range",
+        "K"
+      ],
+      [
+        "thermal_resistance_K_W",
+        "Résistance thermique",
+        "Thermal resistance",
+        "K/W"
+      ],
+      [
+        "contact_condition",
+        "Conditions de contact",
+        "Contact conditions",
+        None
+      ]
+    ]
+  ],
+  [
+    "material",
+    "Contact matière et environnement",
+    "Material contact and environment",
+    [
+      [
+        "composition",
+        "Composition",
+        "Composition",
+        None
+      ],
+      [
+        "surface_condition",
+        "État de surface",
+        "Surface condition",
+        None
+      ],
+      [
+        "environment",
+        "Environnement",
+        "Environment",
+        None
+      ]
+    ]
+  ],
+  [
+    "measurement",
+    "Chaîne métrologique",
+    "Measurement chain",
+    [
+      [
+        "measurand",
+        "Mesurande",
+        "Measurand",
+        None
+      ],
+      [
+        "unit",
+        "Unité",
+        "Unit",
+        None
+      ],
+      [
+        "range",
+        "Étendue de mesure",
+        "Measurement range",
+        None
+      ],
+      [
+        "uncertainty",
+        "Incertitude",
+        "Uncertainty",
+        None
+      ],
+      [
+        "calibration_ref",
+        "Référence d'étalonnage",
+        "Calibration reference",
+        None
+      ]
+    ]
+  ],
+  [
+    "service",
+    "Maintenance et remplacement",
+    "Service and replacement",
+    [
+      [
+        "access",
+        "Accessibilité",
+        "Accessibility",
+        None
+      ],
+      [
+        "replacement_ref",
+        "Référence de remplacement",
+        "Replacement reference",
+        None
+      ],
+      [
+        "inspection_method",
+        "Méthode de contrôle",
+        "Inspection method",
+        None
+      ]
+    ]
+  ]
+]
+COMPONENT_FAMILIES=[
+  [
+    "fixture",
+    "Montage de contrôle",
+    "Inspection fixture",
+    "precision-machining",
+    "precision-machining-workholding",
+    [
+      "geometry",
+      "mechanical",
+      "measurement",
+      "service"
+    ],
+    "fixture"
+  ],
+  [
+    "linear-guide",
+    "Guidage linéaire",
+    "Linear guide",
+    "precision-machining",
+    "precision-machining-linear-guides",
+    [
+      "geometry",
+      "mechanical",
+      "material",
+      "service"
+    ],
+    None
+  ],
+  [
+    "bearing",
+    "Palier ou roulement",
+    "Bearing",
+    "automata-robotics",
+    "horology-bearings",
+    [
+      "geometry",
+      "mechanical",
+      "material",
+      "service"
+    ],
+    None
+  ],
+  [
+    "mount",
+    "Support démontable",
+    "Detachable mounting bracket",
+    "sculpture",
+    "sculpture-foundry-joining",
+    [
+      "geometry",
+      "mechanical",
+      "material",
+      "service"
+    ],
+    None
+  ],
+  [
+    "enclosure",
+    "Enveloppe de protection",
+    "Protective enclosure",
+    "electrical-electronics",
+    "electrical-electronics-viii-demonstrator",
+    [
+      "geometry",
+      "material",
+      "thermal",
+      "service"
+    ],
+    "housing"
+  ],
+  [
+    "sensor",
+    "Module capteur",
+    "Sensor module",
+    "electrical-electronics",
+    "electrical-electronics-viii-sensors",
+    [
+      "geometry",
+      "electrical",
+      "data",
+      "measurement",
+      "thermal",
+      "service"
+    ],
+    "sensor"
+  ],
+  [
+    "controller",
+    "Contrôleur embarqué",
+    "Embedded controller",
+    "electrical-electronics",
+    "electrical-electronics-viii-mcu",
+    [
+      "geometry",
+      "electrical",
+      "data",
+      "thermal",
+      "service"
+    ],
+    "controller"
+  ],
+  [
+    "interface-board",
+    "Carte d'interconnexion",
+    "Interconnect board",
+    "electrical-electronics",
+    "electrical-electronics-viii-pcb",
+    [
+      "geometry",
+      "electrical",
+      "data",
+      "thermal",
+      "service"
+    ],
+    None
+  ],
+  [
+    "bus-interface",
+    "Interface de communication industrielle",
+    "Industrial communications interface",
+    "electrical-electronics",
+    "electrical-electronics-viii-bus",
+    [
+      "electrical",
+      "data",
+      "service"
+    ],
+    None
+  ],
+  [
+    "ceramic-insulator",
+    "Support isolant céramique",
+    "Ceramic insulating support",
+    "glass-ceramics",
+    "glass-ceramics-robot-thermal-validation",
+    [
+      "geometry",
+      "material",
+      "thermal",
+      "service"
+    ],
+    None
+  ],
+  [
+    "thermal-interface",
+    "Interface de transfert thermique",
+    "Heat transfer interface",
+    "glass-ceramics",
+    "glass-ceramics-thermal-transfer",
+    [
+      "geometry",
+      "material",
+      "thermal"
+    ],
+    None
+  ],
+  [
+    "reference-gauge",
+    "Référence dimensionnelle",
+    "Dimensional reference",
+    "precision-machining",
+    "precision-machining-dimensional-metrology",
+    [
+      "geometry",
+      "measurement",
+      "thermal",
+      "service"
+    ],
+    None
+  ],
+  [
+    "flexible-cover",
+    "Enveloppe souple",
+    "Flexible cover",
+    "leatherwork",
+    "polymer-textiles",
+    [
+      "geometry",
+      "material",
+      "service"
+    ],
+    None
+  ],
+  [
+    "surface-coupon",
+    "Témoin de finition métallique",
+    "Metal surface finishing coupon",
+    "jewellery",
+    "tribology-finishing",
+    [
+      "geometry",
+      "material",
+      "measurement"
+    ],
+    None
+  ],
+  [
+    "inspection-target",
+    "Matrice témoin de surface",
+    "Surface inspection reference plate",
+    "engraving",
+    "engraving-metrology",
+    [
+      "geometry",
+      "material",
+      "measurement"
+    ],
+    None
+  ]
+]
+COMPONENT_PAIRS=[
+  [
+    "fixture",
+    "reference-gauge",
+    [
+      "geometry",
+      "measurement"
+    ],
+    "Références dimensionnelles et incertitude à confronter.",
+    "Compare dimensional references and uncertainty."
+  ],
+  [
+    "linear-guide",
+    "mount",
+    [
+      "geometry",
+      "mechanical",
+      "material"
+    ],
+    "Ajustements, charges et conditions de contact à documenter.",
+    "Document fits, loads and contact conditions."
+  ],
+  [
+    "bearing",
+    "mount",
+    [
+      "geometry",
+      "mechanical",
+      "material"
+    ],
+    "Interface et sollicitations à qualifier.",
+    "Qualify interface and loads."
+  ],
+  [
+    "sensor",
+    "controller",
+    [
+      "electrical",
+      "data"
+    ],
+    "Comparer plages, brochage, protocole et temporalité.",
+    "Compare ranges, pinout, protocol and timing."
+  ],
+  [
+    "interface-board",
+    "controller",
+    [
+      "geometry",
+      "electrical",
+      "data",
+      "thermal"
+    ],
+    "Vérifier configuration, interfaces et environnement.",
+    "Verify configuration, interfaces and environment."
+  ],
+  [
+    "bus-interface",
+    "controller",
+    [
+      "electrical",
+      "data"
+    ],
+    "Vérifier couches physiques et versions de protocole.",
+    "Verify physical layers and protocol versions."
+  ],
+  [
+    "sensor",
+    "enclosure",
+    [
+      "geometry",
+      "thermal",
+      "service"
+    ],
+    "Vérifier encombrement, environnement et accès.",
+    "Verify envelope, environment and access."
+  ],
+  [
+    "controller",
+    "enclosure",
+    [
+      "geometry",
+      "thermal",
+      "service"
+    ],
+    "Vérifier encombrement, dissipation et remplacement.",
+    "Verify envelope, heat dissipation and replacement."
+  ],
+  [
+    "ceramic-insulator",
+    "thermal-interface",
+    [
+      "geometry",
+      "material",
+      "thermal"
+    ],
+    "Évaluer contacts, température et propriétés mesurées.",
+    "Assess contact, temperature and measured properties."
+  ],
+  [
+    "flexible-cover",
+    "enclosure",
+    [
+      "geometry",
+      "material",
+      "service"
+    ],
+    "Contrôler compatibilité matière et démontabilité.",
+    "Check material compatibility and removability."
+  ],
+  [
+    "surface-coupon",
+    "inspection-target",
+    [
+      "geometry",
+      "material",
+      "measurement"
+    ],
+    "Comparer les références et méthodes de contrôle, pas supposer l'équivalence.",
+    "Compare references and inspection methods, not presumed equivalence."
+  ]
+]
+
+def component_library(catalog,production):
+    def bilingual(fr,en):
+        assert fr.strip() and en.strip()
+        return dict(fr=fr,en=en)
+    contracts={}; components={}
+    resource_ids={r['id'] for r in production['resources']}
+    for ident,fr,en,fields in INTERFACE_TYPES:
+        assert ident not in contracts and len({f[0] for f in fields})==len(fields)
+        contracts[ident]=dict(id=ident,title=bilingual(fr,en),fields=[dict(id=k,title=bilingual(f,e),unit=u) for k,f,e,u in fields])
+    for ident,fr,en,trade,dossier,kinds,resource in COMPONENT_FAMILIES:
+        assert ident not in components and len(set(kinds))==len(kinds) and set(kinds)<=set(contracts)
+        assert (trade,dossier) in catalog and catalog[trade,dossier].get('sources')
+        assert resource is None or resource in resource_ids
+        ports=[dict(id=kind,contract=kind,values={f['id']:None for f in contracts[kind]['fields']},evidence=None,status='unspecified') for kind in kinds]
+        components[ident]=dict(id=ident,title=bilingual(fr,en),reference=dict(trade=trade,dossier=dossier,route='craft/'+trade,anchor='workshop-'+dossier),production_resource=resource,interfaces=ports,manufacturer=None,part_number=None,revision=None,availability='unknown',qualification='not_validated',cad=dict(format=None,uri=None,sha256=None,license=None,unit=None,coordinate_system=None,parameters=[],status='not_supplied'))
+    pairs=[]; seen=set()
+    for a,b,kinds,fr,en in COMPONENT_PAIRS:
+        key=tuple(sorted((a,b)))
+        assert a!=b and key not in seen and a in components and b in components
+        seen.add(key)
+        assessments=[]
+        for kind in kinds:
+            pa=next(p for p in components[a]['interfaces'] if p['contract']==kind)
+            pb=next(p for p in components[b]['interfaces'] if p['contract']==kind)
+            # Matching field names or values alone cannot establish compatibility.
+            missing=sorted(k for k in pa['values'] if pa['values'][k] is None or pb['values'][k] is None)
+            assessments.append(dict(contract=kind,missing_fields=missing,status='unknown' if missing else 'requires_review',evidence=None))
+        pairs.append(dict(source=a,target=b,interfaces=assessments,conditions=bilingual(fr,en),status='not_assessed',substitution_approved=False))
+    return dict(version='0.1.0',contracts=list(contracts.values()),components=list(components.values()),candidate_pairs=pairs,policy=bilingual('Les familles sont des modèles documentaires, non des références commerciales qualifiées. La présence d’un contrat commun n’établit pas une compatibilité. Les valeurs et fichiers CAO manquants restent nuls. Toute substitution exige des critères, des données vérifiées et une validation adaptée.','Families are documentary models, not qualified commercial parts. Sharing a contract does not establish compatibility. Missing values and CAD files remain null. Substitution requires criteria, verified data and appropriate validation.'))
+
+def render_components(l,data,local,d):
+    fr=l=='fr'; lib=data['component_library']; contracts={x['id']:x for x in lib['contracts']}; components={x['id']:x for x in lib['components']}
+    def label(x):
+        return h(x['title'][l])
+    schemas=[]
+    for contract in contracts.values():
+        fields=' · '.join(label(f)+(' ['+h(f['unit'])+']' if f['unit'] else '') for f in contract['fields'])
+        schemas.append(f'<article class="card"><h3>{label(contract)}</h3><p>{fields}</p></article>')
+    rows=[]
+    for part in components.values():
+        ref=part['reference']; href=h(local(d,l+'/'+ref['route'])+'#'+ref['anchor'])
+        ports=' · '.join(label(contracts[p['contract']]) for p in part['interfaces'])
+        rows.append(f'<article class="discovery-record" id="component-{h(part["id"])}"><h3><a href="{href}">{label(part)}</a></h3><p>{ports}</p><p class="muted">{"Référence réelle, CAO, disponibilité et qualification non établies" if fr else "Actual part reference, CAD, availability and qualification not established"}</p></article>')
+    pairs=[]
+    for p in lib['candidate_pairs']:
+        a=components[p['source']]; b=components[p['target']]
+        checks=' · '.join(label(contracts[x['contract']])+' ('+str(len(x['missing_fields']))+(' champs inconnus' if fr else ' unknown fields')+')' for x in p['interfaces'])
+        pairs.append(f'<article class="discovery-record"><h3><a href="#component-{h(a["id"])}">{label(a)}</a> ↔ <a href="#component-{h(b["id"])}">{label(b)}</a></h3><p>{checks}</p><p>{h(p["conditions"][l])}</p><p class="muted">{"Compatibilité non évaluée" if fr else "Compatibility not assessed"}</p></article>')
+    return f'<section class="section"><h2>{"Bibliothèque de composants" if fr else "Component library"}</h2><p>{h(lib["policy"][l])}</p><h3>{"Contrats d’interface" if fr else "Interface contracts"}</h3><div class="grid">{"".join(schemas)}</div><h3>{"Familles de composants" if fr else "Component families"}</h3>{"".join(rows)}<h3>{"Associations candidates" if fr else "Candidate pairings"}</h3>{"".join(pairs)}</section>'
+
 def convergence(craft):
     catalog={(t['slug'],p['id']):p for t in craft['trades'] for p in t.get('workshop',[])}
     kinds={k:dict(title={'fr':f,'en':e},definition={'fr':df,'en':de}) for k,f,e,df,de in CONVERGENCE_TYPES}
@@ -1616,7 +2233,8 @@ def convergence(craft):
         seen.add((a,b,relation))
         edges.append(dict(source=a,target=b,relation=relation,rationale={'fr':fr,'en':en},status='editorial_hypothesis'))
     physical=physical_graph(catalog)
-    return dict(version='0.3.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production_graph(catalog,physical,nodes),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
+    production=production_graph(catalog,physical,nodes)
+    return dict(version='0.4.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=component_library(catalog,production),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
 
 def render_convergence(l,craft,idx,local,d):
     fr=l=='fr'; data=idx['convergence']; names={n['id']:n['title'][l] for n in data['nodes']}
@@ -1628,7 +2246,7 @@ def render_convergence(l,craft,idx,local,d):
         rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
     rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
     plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
-    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)
 
 def records(craft,history):
     result=[]
@@ -1654,7 +2272,7 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.11.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.12.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
