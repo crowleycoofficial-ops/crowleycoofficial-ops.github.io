@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "version": "1.0",
+  "updated": "2026-12-04",
+  "name": "François Mathieu",
+  "identities": [
+    "Lux Ferox",
+    "WhipsFromChaos"
+  ],
+  "source": {
+    "type": "author-supplied-cv",
+    "status": "self-reported",
+    "note": {
+      "fr": "Synthèse du CV fourni par l’auteur. Les expériences et dates sont déclaratives, non vérifiées indépendamment. Les périodes peuvent se chevaucher.",
+      "en": "Summary of the author-supplied CV. Experience and dates are self-reported, not independently verified. Periods may overlap."
+    }
+  },
+  "summary": {
+    "fr": "Praticien transdisciplinaire issu des métiers d’art, François Mathieu associe forge, sellerie, polissage joaillier, médiation du patrimoine, direction de projets et recherche indépendante. Son parcours relie la pratique de la matière à la transmission des savoir-faire et à la documentation scientifique.",
+    "en": "A transdisciplinary practitioner rooted in arts and crafts, François Mathieu combines blacksmithing, saddlery, jewellery polishing, heritage interpretation, project direction and independent research. His background connects material practice, knowledge transmission and scientific documentation."
+  },
+  "education": {
+    "fr": "CESS — biotechnologie",
+    "en": "CESS — biotechnology"
+  },
+  "languages": [
+    {
+      "language": "fr",
+      "level": {
+        "fr": "Langue maternelle",
+        "en": "Native"
+      }
+    },
+    {
+      "language": "en",
+      "level": {
+        "fr": "Courant",
+        "en": "Fluent"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "id": "waaarpg",
+      "organization": "Waaarpg",
+      "start": "2008",
+      "end": "2016",
+      "place": null,
+      "role": {
+        "fr": "Directeur artistique et technique — métiers d’art et formation",
+        "en": "Artistic & Technical Director — Arts, Crafts & Training"
+      },
+      "details": [
+        {
+          "fr": "Direction de projets sur mesure : costumes, décors, sellerie, coutellerie et accessoires.",
+          "en": "Direction of bespoke projects: costumes, sets, saddlery, cutlery and accessories."
+        },
+        {
+          "fr": "Gestion de clientèle dans les secteurs du luxe et de la reconstitution historique ; encadrement et formation d’apprentis.",
+          "en": "Client management in luxury and historical reenactment; supervision and training of apprentices."
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/gallery",
+        "craft/history"
+      ]
+    },
+    {
+      "id": "bois-du-cazier",
+      "organization": "Musée du Bois du Cazier",
+      "start": "2016",
+      "end": "2018",
+      "place": "Belgique / Belgium",
+      "role": {
+        "fr": "Responsable des démonstrations et de la médiation — forge",
+        "en": "Demonstrations & Mediation Manager — Blacksmithing"
+      },
+      "details": [
+        {
+          "fr": "Démonstrations de forge et médiation patrimoniale autour de l’histoire minière.",
+          "en": "Forge demonstrations and heritage interpretation around mining history."
+        }
+      ],
+      "related": [
+        "craft/metalwork",
+        "craft/history"
+      ]
+    },
+    {
+      "id": "guedelon",
+      "organization": "Château de Guédelon",
+      "start": "2018",
+      "end": "2024",
+      "place": null,
+      "role": {
+        "fr": "Chargé de mission culturelle — patrimoine vivant",
+        "en": "Cultural Mission Officer — Living Heritage"
+      },
+      "details": [
+        {
+          "fr": "Coordination d’équipes pluridisciplinaires réunissant forgerons, charpentiers et tailleurs de pierre.",
+          "en": "Coordination of multidisciplinary teams of blacksmiths, carpenters and stonemasons."
+        },
+        {
+          "fr": "Conception et animation d’ateliers de médiation pour différents publics.",
+          "en": "Design and facilitation of heritage interpretation workshops for diverse audiences."
+        }
+      ],
+      "related": [
+        "craft/history",
+        "craft/metalwork"
+      ]
+    },
+    {
+      "id": "dalloz",
+      "organization": "Dalloz Joaillerie",
+      "start": "2020-11",
+      "end": "2022-02",
+      "place": "Paris",
+      "role": {
+        "fr": "Artisan en atelier joaillier — spécialiste du polissage",
+        "en": "Jewellery Workshop Craftsman — Polishing Specialist"
+      },
+      "details": [
+        {
+          "fr": "Finition et polissage de pièces de joaillerie haut de gamme ; travail des matériaux précieux.",
+          "en": "Finishing and polishing high-end jewellery pieces; working with precious materials."
+        }
+      ],
+      "related": [
+        "craft/jewellery"
+      ]
+    },
+    {
+      "id": "godot",
+      "organization": "Godot et Fils",
+      "start": "2022-03",
+      "end": "2024-11",
+      "place": "Lyon",
+      "role": {
+        "fr": "Responsable commercial — métaux précieux et numismatique",
+        "en": "Commercial Manager — Precious Metals & Numismatics"
+      },
+      "details": [
+        {
+          "fr": "Gestion d’un portefeuille clients dans le secteur des métaux précieux et de la numismatique.",
+          "en": "Client portfolio management in the precious metals and numismatics sector."
+        },
+        {
+          "fr": "Expertise en estimation, approvisionnement et transactions de valeur élevée.",
+          "en": "Expertise in asset valuation, sourcing and high-value transactions."
+        }
+      ],
+      "related": [
+        "craft/jewellery",
+        "craft/profile"
+      ]
+    },
+    {
+      "id": "sentinel",
+      "organization": "Sentinel News",
+      "start": "2023",
+      "end": null,
+      "place": null,
+      "role": {
+        "fr": "Rédacteur web — journalisme d’investigation",
+        "en": "Web Writer — Investigative Journalism"
+      },
+      "details": [
+        {
+          "fr": "Rédaction et enquêtes documentaires.",
+          "en": "Writing and documentary investigations."
+        }
+      ],
+      "related": [
+        "research",
+        "archives"
+      ]
+    },
+    {
+      "id": "lux-ferox",
+      "organization": "Lux Ferox Independent Research",
+      "start": "2024",
+      "end": null,
+      "place": null,
+      "role": {
+        "fr": "Chercheur indépendant — intelligence artificielle et épistémologie",
+        "en": "Independent Researcher — Artificial Intelligence & Epistemology"
+      },
+      "details": [
+        {
+          "fr": "Recherche indépendante sur la thermodynamique de l’information et les méthodes d’évaluation des connaissances ; collaboration critique humain–IA.",
+          "en": "Independent research on information thermodynamics and methods of knowledge evaluation; critical human–AI collaboration."
+        },
+        {
+          "fr": "Rédaction scientifique et technique en anglais, manuscrits et annexes.",
+          "en": "Scientific and technical writing in English, manuscripts and annexes."
+        }
+      ],
+      "related": [
+        "research",
+        "notes",
+        "notes/lab",
+        "technology"
+      ]
+    }
+  ],
+  "expertise": [
+    {
+      "id": "material",
+      "title": {
+        "fr": "Pratique des métiers d’art",
+        "en": "Arts and crafts practice"
+      },
+      "description": {
+        "fr": "Forge, sellerie et polissage joaillier ; expérience de projets artisanaux sur mesure.",
+        "en": "Blacksmithing, saddlery and jewellery polishing; experience in bespoke craft projects."
+      },
+      "evidence": [
+        "waaarpg",
+        "bois-du-cazier",
+        "dalloz"
+      ],
+      "related": [
+        "craft/metalwork",
+        "craft/leatherwork",
+        "craft/jewellery"
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": {
+        "fr": "Patrimoine vivant et transmission",
+        "en": "Living heritage and knowledge transmission"
+      },
+      "description": {
+        "fr": "Démonstrations, médiation, coordination d’équipes de métiers et formation d’apprentis.",
+        "en": "Demonstrations, heritage interpretation, craft team coordination and apprentice training."
+      },
+      "evidence": [
+        "waaarpg",
+        "bois-du-cazier",
+        "guedelon"
+      ],
+      "related": [
+        "craft/history",
+        "craft/works"
+      ]
+    },
+    {
+      "id": "commercial",
+      "title": {
+        "fr": "Métaux précieux et numismatique",
+        "en": "Precious metals and numismatics"
+      },
+      "description": {
+        "fr": "Estimation, relation clientèle, approvisionnement et gestion commerciale.",
+        "en": "Valuation, client relationships, sourcing and commercial management."
+      },
+      "evidence": [
+        "godot"
+      ],
+      "related": [
+        "craft/jewellery"
+      ]
+    },
+    {
+      "id": "research",
+      "title": {
+        "fr": "Recherche et rédaction scientifique",
+        "en": "Research and scientific writing"
+      },
+      "description": {
+        "fr": "Épistémologie, thermodynamique de l’information, collaboration critique humain–IA et documentation technique.",
+        "en": "Epistemology, information thermodynamics, critical human–AI collaboration and technical documentation."
+      },
+      "evidence": [
+        "lux-ferox"
+      ],
+      "related": [
+        "research",
+        "notes",
+        "notes/lab"
+      ]
+    }
+  ]
+}
