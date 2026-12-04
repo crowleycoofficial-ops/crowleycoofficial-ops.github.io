@@ -1,5 +1,5 @@
 {
-  "version": "0.2.13",
+  "version": "0.2.14",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19697,6 +19697,222 @@
           "url": "https://www.homofaber.com/en/artisans/hermann--luca-freymadl-0e11kn",
           "status": "contemporary",
           "checked": "2026-12-04"
+        },
+        {
+          "name": "Nicolas de la Barre d’Erquelinnes",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Sculpture et taille du bois",
+            "en": "Wood sculpting and carving"
+          },
+          "evidence": {
+            "fr": "Formation en ébénisterie et sculpture sur bois au Portugal selon Homo Faber.",
+            "en": "Training in cabinetmaking and woodcarving in Portugal according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/nicolas_de_la_barre_derquelinnes-wood_sculpting-overijse",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Alain Mailland",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Tournage et sculpture organique",
+            "en": "Woodturning and organic sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente ses formes végétales sculptées et tournées.",
+            "en": "Homo Faber documents his carved and turned plant-inspired forms."
+          },
+          "url": "https://www.homofaber.com/en/artisans/alain-mailland-woodturning-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Maxime Perrolle",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Tournage artistique",
+            "en": "Artistic woodturning"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son travail sculptural issu du tournage.",
+            "en": "Homo Faber features sculptural work developed through turning."
+          },
+          "url": "https://www.homofaber.com/en/artisans/maxime-perrolle-wood-sculpting-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Steve Miller",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Volumes tournés, sculpture et pyrogravure",
+            "en": "Turned volumes, carving and pyrography"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Black Mountain, décrivant ces procédés.",
+            "en": "Homo Faber profile in Black Mountain describing these processes."
+          },
+          "url": "https://www.homofaber.com/en/artisans/steve_miller-wood_sculpting-black_mountain_nc",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Joohyung Park",
+          "country": {
+            "fr": "Corée du Sud",
+            "en": "South Korea"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois et laque ottchil",
+            "en": "Wood carving and ottchil lacquer"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente le travail au ciseau et les couches de laque.",
+            "en": "Homo Faber documents chisel carving and lacquer layers."
+          },
+          "url": "https://www.homofaber.com/en/artisans/joohyung-park-8ezrvr",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Andy DiPietro",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois vert",
+            "en": "Green wood sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son expérimentation sur le bois frais et les formes plissées.",
+            "en": "Homo Faber features experimentation with fresh wood and folded forms."
+          },
+          "url": "https://www.homofaber.com/en/artisans/andy_dipietro-wood_sculpting-burlington_nj",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Peter Hromek",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Tournage et sculpture sur bois",
+            "en": "Woodturning and sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son parcours de tourneur et formateur.",
+            "en": "Homo Faber presents his career as a turner and teacher."
+          },
+          "url": "https://www.homofaber.com/en/artisans/peter-hromek-kgpnx9",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Andrea Gandini",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Sculpture de troncs",
+            "en": "Trunk sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son travail de bois morts dans l'espace public.",
+            "en": "Homo Faber documents work on dead wood in public spaces."
+          },
+          "url": "https://www.homofaber.com/en/artisans/homofaber-vnj4rk",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Shogo Watari",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Sculpture et cintrage du bois",
+            "en": "Wood sculpture and bending"
+          },
+          "evidence": {
+            "fr": "Homo Faber décrit sa pratique de sculpture par courbure du bois.",
+            "en": "Homo Faber describes sculpture through wood bending."
+          },
+          "url": "https://www.homofaber.com/en/artisans/shogo_watari-wood_sculpting-kyoto",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Daniele Nencioni",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois et restauration",
+            "en": "Wood carving and restoration"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente la reproduction de mobilier, modèles et restauration.",
+            "en": "Homo Faber documents furniture reproductions, models and restoration."
+          },
+          "url": "https://www.homofaber.com/en/artisans/nencioni-daniele-ezs4gi",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Fabio Ottaviano",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Camée, coquille et nacre",
+            "en": "Cameo, shell and mother-of-pearl"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente ses sculptures lapidaires et sur coquille.",
+            "en": "Homo Faber presents gemstone and shell carving."
+          },
+          "url": "https://www.homofaber.com/en/artisans/fabio-ottaviano-awykaf",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Samyong Hwang",
+          "country": {
+            "fr": "Corée du Sud",
+            "en": "South Korea"
+          },
+          "specialty": {
+            "fr": "Art de la nacre",
+            "en": "Mother-of-pearl art"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente sa pratique de la nacre et la transmission familiale.",
+            "en": "Homo Faber features his mother-of-pearl practice and family transmission."
+          },
+          "url": "https://www.homofaber.com/en/artisans/samyong-hwang-2dwwcw",
+          "status": "contemporary",
+          "checked": "2026-12-04"
         }
       ],
       "workshop": [
@@ -20772,6 +20988,539 @@
             {
               "title": "OSHA — Crystalline silica",
               "url": "https://www.osha.gov/silica-crystalline"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-xylology",
+          "title": {
+            "fr": "Xylologie : anatomie végétale et plans d'observation",
+            "en": "Xylology: plant anatomy and observation planes"
+          },
+          "body": {
+            "fr": "Le bois est du xylème secondaire. Vaisseaux des angiospermes, trachéides, fibres et rayons varient selon taxon. Observer coupes transversale, radiale et tangentielle ; InsideWood fournit des caractères codés et images, non une identification automatique. Consigner orientation, grossissement et degré de confiance ; une couleur seule ne détermine pas une essence.",
+            "en": "Wood is secondary xylem. Angiosperm vessels, tracheids, fibres and rays vary by taxon. Examine transverse, radial and tangential sections; InsideWood provides coded features and images, not automatic identification. Record orientation, magnification and confidence; colour alone does not determine species."
+          },
+          "sources": [
+            {
+              "title": "USFS — Wood Handbook (2021), overview",
+              "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+            },
+            {
+              "title": "InsideWood — Database details",
+              "url": "https://insidewood.lib.ncsu.edu/databasedetails"
+            },
+            {
+              "title": "InsideWood — Identification key",
+              "url": "https://insidewood.lib.ncsu.edu/search"
+            },
+            {
+              "title": "USFS — Structure and function of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62242"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood-species",
+          "title": {
+            "fr": "Dendrologie et sélection des essences",
+            "en": "Dendrology and species selection"
+          },
+          "body": {
+            "fr": "Comparer tilleul, buis, noyer, chêne et essences locales par densité, grain, porosité, dureté, stabilité et provenance. Une essence à grain fin peut convenir au détail sans être optimale pour une grande structure. Distinguer aubier, duramen et lot réel ; documenter nom scientifique lorsque établi, humidité et défauts. Les propriétés tabulées sur éprouvettes sans défaut ne certifient pas un bloc.",
+            "en": "Compare limewood, boxwood, walnut, oak and local species by density, grain, porosity, hardness, stability and provenance. Fine-grained wood may suit detail without being optimal for a large structure. Distinguish sapwood, heartwood and actual stock; record scientific name where established, moisture and defects. Clear-specimen tables do not certify a block."
+          },
+          "sources": [
+            {
+              "title": "USFS — Wood Handbook (2021), overview",
+              "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+            },
+            {
+              "title": "InsideWood — Database details",
+              "url": "https://insidewood.lib.ncsu.edu/databasedetails"
+            },
+            {
+              "title": "USFS — Mechanical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62244"
+            },
+            {
+              "title": "USFS — Structure and function of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62242"
+            },
+            {
+              "title": "CITES — Species checklist",
+              "url": "https://checklist.cites.org/"
+            },
+            {
+              "title": "Met — Netsuke: From Fashion Fobs to Coveted Collectibles",
+              "url": "https://www.metmuseum.org/it/essays/netsuke-from-fashion-fobs-to-coveted-collectibles"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood-hygromechanics",
+          "title": {
+            "fr": "Orthotropie et hygromécanique quantitative",
+            "en": "Orthotropy and quantitative hygromechanics"
+          },
+          "body": {
+            "fr": "Définir axes longitudinal L, radial R et tangentiel T. La teneur en eau sur masse sèche vaut u=100(m-m0)/m0, m0 étant la masse anhydre. L'humidité relative de l'air n'est pas u. Sous le domaine de saturation des fibres, le retrait peut être approximé localement par une relation directionnelle avec u ; coefficients, hystérésis et domaine de validité dépendent du matériau. Les retraits tangentiels et radiaux diffèrent généralement ; ne pas appliquer un coefficient universel. Atelier : suivre masse et trois dimensions d'un témoin de provenance connue.",
+            "en": "Define longitudinal L, radial R and tangential T axes. Dry-basis moisture content is u=100(m-m0)/m0, where m0 is oven-dry mass. Air relative humidity is not u. Below fibre saturation, shrinkage may be locally approximated by a directional relation with u; coefficients, hysteresis and validity depend on the material. Tangential and radial shrinkage generally differ; do not apply a universal coefficient. Workshop: track mass and three dimensions of a known-provenance witness sample."
+          },
+          "sources": [
+            {
+              "title": "USFS — Moisture relations and physical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62243"
+            },
+            {
+              "title": "USFS — Drying and dimensional changes",
+              "url": "https://research.fs.usda.gov/treesearch/62261"
+            },
+            {
+              "title": "USFS — Mechanical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62244"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood-drying",
+          "title": {
+            "fr": "Séchage, gradients, contraintes et fissuration",
+            "en": "Drying, gradients, stresses and cracking"
+          },
+          "body": {
+            "fr": "Les gradients hydriques entre surface et cœur peuvent engendrer contraintes et fentes ; la géométrie, l'orientation et l'épaisseur affectent l'évolution. Distinguer séchage de la matière première, équilibre avec l'environnement et évolution d'une sculpture terminée. Documenter masse, dimensions et fissures dans le temps. Un revêtement ralentit parfois les échanges sans les supprimer. Aucun calendrier universel de séchage ne convient à toutes les essences.",
+            "en": "Moisture gradients between surface and core can cause stress and checking; geometry, orientation and thickness affect evolution. Distinguish stock drying, environmental equilibrium and change in a finished sculpture. Record mass, dimensions and cracks over time. A coating may slow exchanges without eliminating them. No universal drying schedule fits all species."
+          },
+          "sources": [
+            {
+              "title": "USFS — Moisture relations and physical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62243"
+            },
+            {
+              "title": "USFS — Drying and dimensional changes",
+              "url": "https://research.fs.usda.gov/treesearch/62261"
+            },
+            {
+              "title": "USFS — Finishing wood",
+              "url": "https://research.fs.usda.gov/treesearch/62269"
+            },
+            {
+              "title": "CCI — Basic care of wooden objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/furniture-wooden-objects-basketry/basic-care-furniture-objects-wood.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood-growth",
+          "title": {
+            "fr": "Bois de réaction, nœuds, loupes, ronces et contraintes de croissance",
+            "en": "Reaction wood, knots, burls, crotch figure and growth stresses"
+          },
+          "body": {
+            "fr": "Le bois de compression des gymnospermes et le bois de tension de nombreuses angiospermes répondent aux sollicitations de croissance. Nœuds, loupes et zones de fourche perturbent localement le fil ; une figure décorative n'est ni une preuve de défaut ni une garantie de résistance. Cartographier les orientations, fissures et variations de densité ; distinguer la morphologie de croissance de la dégradation fongique. Les contraintes libérées lors d'une transformation peuvent déplacer le volume.",
+            "en": "Compression wood in gymnosperms and tension wood in many angiosperms respond to growth demands. Knots, burls and crotches locally disrupt grain; decorative figure neither proves a flaw nor guarantees strength. Map orientations, checks and density variation; distinguish growth morphology from fungal degradation. Stress released during transformation may shift the volume."
+          },
+          "sources": [
+            {
+              "title": "USFS — Mechanical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62244"
+            },
+            {
+              "title": "Alméras & Clair (2016) — Maturation stresses in trees",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27605169/"
+            },
+            {
+              "title": "USFS — Structure and function of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62242"
+            },
+            {
+              "title": "Thibaut et al. — Wood machining: French research over 50 years",
+              "url": "https://doi.org/10.1007/s13595-015-0460-2"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood-cutting",
+          "title": {
+            "fr": "Géométrie des gouges, coupe et fracture des fibres",
+            "en": "Gouge geometry, cutting and fibre fracture"
+          },
+          "body": {
+            "fr": "Distinguer profil de gouge, courbure, angle de coupe, dépouille, état de l'arête et direction locale des fibres. Le copeau peut résulter de cisaillement, séparation ou rupture mixte ; un changement de fil modifie les efforts et les arrachements. Les études de sciage et de coupe orthogonale éclairent les mécanismes sans remplacer les essais de gouge manuelle. Comparer les traces sur témoins, en tenant matériau et état d'outil constants. Relier la qualité de surface à la taillanderie et à la tribologie.",
+            "en": "Distinguish gouge profile, curvature, rake, clearance, edge condition and local fibre direction. Chips may arise from shear, separation or mixed fracture; changing grain alters forces and tear-out. Sawing and orthogonal cutting studies illuminate mechanisms but do not replace hand-gouge trials. Compare marks on witness samples with material and tool condition held constant. Connect surface quality to toolmaking and tribology."
+          },
+          "sources": [
+            {
+              "title": "USFS — Mechanical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62244"
+            },
+            {
+              "title": "BioResources — Review of wood machining literature",
+              "url": "https://doi.org/10.15376/biores.8.2.3122-3135"
+            },
+            {
+              "title": "Thibaut et al. — Wood machining: French research over 50 years",
+              "url": "https://doi.org/10.1007/s13595-015-0460-2"
+            },
+            {
+              "title": "INRS — Poussières de bois",
+              "url": "https://www.inrs.fr/risques/poussieres-bois/ce-qu-il-faut-retenir.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood-turning",
+          "title": {
+            "fr": "Tournage sculptural, creux et stabilité des volumes",
+            "en": "Sculptural turning, hollows and volume stability"
+          },
+          "body": {
+            "fr": "Le tournage crée des surfaces de révolution ou des formes excentrées ; la variation de section et le bois hétérogène affectent l'équilibre mécanique. Distinguer forme géométrique, épaisseur réelle et défauts internes. Comparer des profils et épaisseurs de pièces immobiles par des mesures indépendantes. Les opérations rotatives exigent une machine adaptée, un montage contrôlé, la formation et la protection appropriées ; aucune vitesse admissible n'est déduite d'un seul diamètre.",
+            "en": "Turning creates surfaces of revolution or eccentric shapes; changing section and heterogeneous wood affect mechanical balance. Distinguish geometry, actual thickness and internal flaws. Compare profiles and thicknesses of stationary pieces using independent measurements. Rotating operations require suitable machinery, verified mounting, training and protection; permissible speed cannot be inferred from diameter alone."
+          },
+          "sources": [
+            {
+              "title": "USFS — Wood Handbook (2021), overview",
+              "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+            },
+            {
+              "title": "USFS — Mechanical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62244"
+            },
+            {
+              "title": "Thibaut et al. — Wood machining: French research over 50 years",
+              "url": "https://doi.org/10.1007/s13595-015-0460-2"
+            },
+            {
+              "title": "INRS — Poussières de bois",
+              "url": "https://www.inrs.fr/risques/poussieres-bois/ce-qu-il-faut-retenir.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood-assembly",
+          "title": {
+            "fr": "Assemblages, lamellés, collage et polychromie",
+            "en": "Joinery, laminates, bonding and polychromy"
+          },
+          "body": {
+            "fr": "Une sculpture peut associer pièces orientées, évidements, joints, charges et couches picturales. Les variations dimensionnelles différentielles sollicitent les interfaces ; documenter préparation, composition de l'adhésif, orientation et conditions d'usage. La résistance d'une colle n'est pas celle de l'assemblage. Distinguer joint structurel, réparation historique et couche de finition. Étudier la réversibilité comme propriété contextuelle, non garantie par une seule famille d'adhésifs.",
+            "en": "A sculpture may combine oriented pieces, hollows, joints, fillers and paint layers. Differential dimensional changes load interfaces; document preparation, adhesive composition, orientation and service conditions. Adhesive strength is not assembly strength. Distinguish structural joints, historic repairs and finishing layers. Treat reversibility as contextual rather than guaranteed by one adhesive family."
+          },
+          "sources": [
+            {
+              "title": "USFS — Moisture relations and physical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62243"
+            },
+            {
+              "title": "USFS — Wood adhesives: bond formation and performance",
+              "url": "https://research.fs.usda.gov/treesearch/62250"
+            },
+            {
+              "title": "USFS — Finishing wood",
+              "url": "https://research.fs.usda.gov/treesearch/62269"
+            },
+            {
+              "title": "Met — Late Medieval German Sculpture: Materials and Techniques",
+              "url": "https://www.metmuseum.org/essays/late-medieval-german-sculpture-materials-and-techniques"
+            },
+            {
+              "title": "Met — Late Medieval German Sculpture: Polychromy and Monochromy",
+              "url": "https://www.metmuseum.org/de/essays/late-medieval-german-sculpture-polychromy-and-monochromy"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-xylography",
+          "title": {
+            "fr": "Xylographie : relief, bois de fil et bois de bout",
+            "en": "Woodcut: relief, plank grain and end grain"
+          },
+          "body": {
+            "fr": "La xylographie est une impression à partir d'une matrice en relief : les parties conservées portent l'encre. Distinguer gravure sur bois de fil et gravure sur bois de bout, traditionnellement associée à des outils et rendus différents ; ne pas assimiler toute sculpture de bois à une matrice imprimante. Contrôler inversion de l'image, repérage des blocs, reliefs et conservation de l'épreuve. Les traces d'impression fournissent des données distinctes de la surface sculptée.",
+            "en": "Woodcut is relief printing: retained areas carry ink. Distinguish plank-grain woodcut and end-grain wood engraving, traditionally associated with different tools and effects; not every wood carving is a printing block. Check image reversal, block registration, relief and print preservation. Printed marks provide evidence distinct from the carved surface."
+          },
+          "sources": [
+            {
+              "title": "BioResources — Review of wood machining literature",
+              "url": "https://doi.org/10.15376/biores.8.2.3122-3135"
+            },
+            {
+              "title": "Met — Woodcut",
+              "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut"
+            },
+            {
+              "title": "Met — The Printed Image in the West: Woodcut",
+              "url": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-bone",
+          "title": {
+            "fr": "Os, dentine et tissus minéralisés",
+            "en": "Bone, dentine and mineralised tissues"
+          },
+          "body": {
+            "fr": "L'os combine une matrice organique riche en collagène et une phase minérale ; son architecture corticale et trabéculaire varie. La dentine dentaire constitue un tissu différent, à ne pas confondre avec l'émail ni l'os. La porosité, l'hydratation et les orientations influencent les propriétés. Identifier la matière et sa provenance avant intervention ; réserver les références à l'ivoire protégé aux objets patrimoniaux documentés et employer des témoins légaux non protégés pour l'expérimentation.",
+            "en": "Bone combines a collagen-rich organic matrix and mineral phase; cortical and trabecular architecture varies. Dental dentine is a different tissue, not enamel or bone. Porosity, hydration and orientation affect properties. Identify material and provenance before intervention; restrict protected ivory references to documented heritage objects and use lawful non-protected witness materials for experiments."
+          },
+          "sources": [
+            {
+              "title": "Rho, Kuhn-Spearing & Zioupos (1998) — Hierarchical structure of bone",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9679227/"
+            },
+            {
+              "title": "CCI — Care of ivory, bone, horn and antler",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html"
+            },
+            {
+              "title": "CITES — Species checklist",
+              "url": "https://checklist.cites.org/"
+            },
+            {
+              "title": "CITES — The CITES species",
+              "url": "https://cites.org/eng/disc/species.php"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-antler",
+          "title": {
+            "fr": "Bois de cervidé : croissance, minéralisation et variabilité",
+            "en": "Cervid antler: growth, mineralisation and variability"
+          },
+          "body": {
+            "fr": "Le bois de cervidé est un tissu osseux, non du bois végétal ni une corne kératinisée. Sa formation rapide, ses zones compactes et poreuses et son état d'hydratation influencent les propriétés. Ne pas extrapoler une valeur mesurée à une autre espèce ou zone du spécimen. Documenter taxon, origine légale et état ; comparer les témoins par masse volumique et observations de section sans supposer une homogénéité.",
+            "en": "Cervid antler is bone tissue, not plant wood or keratinous horn. Rapid formation, compact and porous regions and hydration affect properties. Do not extrapolate measurements to another species or specimen region. Record taxon, lawful origin and condition; compare witness samples by density and section observations without assuming homogeneity."
+          },
+          "sources": [
+            {
+              "title": "Organic and mechanical properties of Cervidae antlers: a review",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27618827/"
+            },
+            {
+              "title": "Tubular frameworks guiding bone formation in red deer antler",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21704707/"
+            },
+            {
+              "title": "CCI — Care of ivory, bone, horn and antler",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html"
+            },
+            {
+              "title": "CITES — Species checklist",
+              "url": "https://checklist.cites.org/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-horn",
+          "title": {
+            "fr": "Corne, kératine et comportement hygrosensible",
+            "en": "Horn, keratin and moisture-sensitive behaviour"
+          },
+          "body": {
+            "fr": "La gaine cornée bovine est principalement kératinisée, distincte du noyau osseux. Les structures lamellaires et tubulaires varient entre espèces et orientations ; l'eau modifie les propriétés mécaniques. La déformation observable n'est pas nécessairement réversible. Documenter état initial, orientation et variations dimensionnelles ; ne pas appliquer un protocole de traitement unique à toutes les cornes ou matières kératinisées.",
+            "en": "The bovine horn sheath is mainly keratinised, distinct from its bony core. Lamellar and tubular structures vary across species and orientations; water changes mechanical properties. Observable deformation is not necessarily reversible. Record initial condition, orientation and dimensional changes; do not apply a single treatment protocol to all horn or keratinous materials."
+          },
+          "sources": [
+            {
+              "title": "Experimental study of cattle horn sheaths",
+              "url": "https://doi.org/10.1242/jeb.035428"
+            },
+            {
+              "title": "Microstructure and mechanical properties of different keratinous horns",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030630/"
+            },
+            {
+              "title": "CCI — Care of ivory, bone, horn and antler",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html"
+            },
+            {
+              "title": "CCI — Caring for keratinous materials",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/feathers-quills-horn-keratinous-materials.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-nacre",
+          "title": {
+            "fr": "Nacre, coquilles et composites biominéralisés",
+            "en": "Nacre, shells and biomineralised composites"
+          },
+          "body": {
+            "fr": "La nacre présente des plaquettes minérales, généralement d'aragonite, associées à des interfaces organiques. Les mécanismes de dissipation incluent déviation de fissures et glissements interfaciaux ; la structure varie selon espèces. L'iridescence dépend des interactions optiques avec les couches et de l'orientation d'observation. Ne pas confondre toute coquille avec la nacre. Comparer des surfaces documentées sous éclairage constant ; contrôler poussières et provenance.",
+            "en": "Nacre contains mineral platelets, generally aragonite, associated with organic interfaces. Dissipation mechanisms include crack deflection and interfacial sliding; structure varies by species. Iridescence depends on optical interactions with layers and viewing orientation. Not every shell is nacre. Compare documented surfaces under constant lighting; control dust and provenance."
+          },
+          "sources": [
+            {
+              "title": "Hierarchical structure and mechanical properties of nacre: a review",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2012/ra/c2ra20218b"
+            },
+            {
+              "title": "Barthelat et al. — On the mechanics of mother-of-pearl",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0022509606001268"
+            },
+            {
+              "title": "The toughening mechanism of nacre and structural materials inspired by nacre",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090675/"
+            },
+            {
+              "title": "Bioinspired structural materials",
+              "url": "https://www.nature.com/articles/nmat4089"
+            },
+            {
+              "title": "CITES — Species checklist",
+              "url": "https://checklist.cites.org/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-scrimshaw",
+          "title": {
+            "fr": "Scrimshaw, microgravure et lecture des contrastes",
+            "en": "Scrimshaw, microengraving and contrast interpretation"
+          },
+          "body": {
+            "fr": "Le scrimshaw maritime comprend des décors incisés et des objets sculptés, notamment sur des sous-produits de la chasse à la baleine. Distinguer incision linéaire, ponctuation, relief et coloration des creux ; le motif n'est pas un indice suffisant d'authenticité ou de provenance. Étudier les traits sous éclairage rasant et documenter les altérations. Les exercices sur os domestique légal, bois dense ou polymère explicitement identifié ne nécessitent aucune matière protégée. Ne pas présenter une imitation comme ivoire authentique.",
+            "en": "Maritime scrimshaw includes incised decoration and carved objects, notably on whaling by-products. Distinguish line incision, stippling, relief and colour in recesses; motifs alone cannot establish authenticity or provenance. Examine marks under raking light and record deterioration. Exercises on lawful domestic bone, dense wood or explicitly identified polymer require no protected material. Do not present imitations as genuine ivory."
+          },
+          "sources": [
+            {
+              "title": "CCI — Care of ivory, bone, horn and antler",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html"
+            },
+            {
+              "title": "CITES — Species checklist",
+              "url": "https://checklist.cites.org/"
+            },
+            {
+              "title": "CITES — The CITES species",
+              "url": "https://cites.org/eng/disc/species.php"
+            },
+            {
+              "title": "New Bedford Whaling Museum — Art and Literature",
+              "url": "https://www.whalingmuseum.org/research/research-resources/whaling-history/art-and-literature/"
+            },
+            {
+              "title": "Smithsonian — Passing the Time at Sea",
+              "url": "https://americanhistory.si.edu/explore/exhibitions/on-the-water/online/fishing-living/commercial-fishers/whaling/passing-time"
+            },
+            {
+              "title": "New Bedford Whaling Museum — The Wider World & Scrimshaw",
+              "url": "https://www.whalingmuseum.org/exhibitions/wider-world-and-scrimshaw-content/"
+            },
+            {
+              "title": "Mariners' Museum — Fitting Out",
+              "url": "https://catalogs.marinersmuseum.org/object/CL9027"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-organic-composites",
+          "title": {
+            "fr": "Composites végétaux, biomatériaux et architectures de substitution",
+            "en": "Plant composites, biomaterials and substitute architectures"
+          },
+          "body": {
+            "fr": "Distinguer bois massif, panneaux de fibres, stratifiés, composites bois-polymère et matériaux biosourcés. La fraction biologique ne garantit ni biodégradabilité ni aptitude au contact cutané. Déclarer matrice, renfort, fraction, orientation, interfaces, humidité et procédé. Les principes de nacre et d'os inspirent des architectures multicouches et poreuses, mais une ressemblance géométrique ne prouve pas une performance équivalente. Comparer éprouvettes, critères et conditions identiques ; aucun prototype certifié.",
+            "en": "Distinguish solid wood, fibreboard, laminates, wood-polymer composites and bio-based materials. Biological content guarantees neither biodegradability nor suitability for skin contact. Declare matrix, reinforcement, fraction, orientation, interfaces, moisture and process. Nacre and bone inspire layered and porous architectures, but geometric resemblance does not prove equivalent performance. Compare specimens under matched criteria and conditions; no certified prototype."
+          },
+          "sources": [
+            {
+              "title": "USFS — Wood-based composite materials",
+              "url": "https://research.fs.usda.gov/treesearch/62258"
+            },
+            {
+              "title": "USFS — Mechanical properties of wood-based composites",
+              "url": "https://research.fs.usda.gov/treesearch/62260"
+            },
+            {
+              "title": "Rho, Kuhn-Spearing & Zioupos (1998) — Hierarchical structure of bone",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9679227/"
+            },
+            {
+              "title": "The toughening mechanism of nacre and structural materials inspired by nacre",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090675/"
+            },
+            {
+              "title": "Bioinspired structural materials",
+              "url": "https://www.nature.com/articles/nmat4089"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-organic-conservation",
+          "title": {
+            "fr": "Conservation, traçabilité et prévention des risques",
+            "en": "Conservation, traceability and risk prevention"
+          },
+          "body": {
+            "fr": "Enregistrer taxon ou identification incertaine, provenance, date, traitements, documents et conditions de conservation. Vérifier les annexes CITES, annotations et législation nationale selon espèce, origine, date et transaction ; un certificat de provenance ne remplace pas un permis exigible. Les bois et tissus animaux peuvent se fissurer, se déformer ou subir attaques biologiques ; inspecter sans intervention irréversible. Réduire les poussières à la source, prévoir aspiration adaptée et protection complémentaire. Les notices patrimoniales ne sont ni des autorisations de commerce ni des offres d'achat.",
+            "en": "Record taxon or uncertain identification, provenance, date, treatments, documents and conservation conditions. Check CITES appendices, annotations and national law for species, origin, date and transaction; provenance certificates do not replace required permits. Wood and animal tissues may crack, distort or suffer biological attack; inspect without irreversible intervention. Reduce dust at source, use suitable extraction and supplementary protection. Heritage records are neither trade authorisations nor purchase offers."
+          },
+          "sources": [
+            {
+              "title": "CCI — Care of ivory, bone, horn and antler",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html"
+            },
+            {
+              "title": "CCI — Caring for keratinous materials",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/feathers-quills-horn-keratinous-materials.html"
+            },
+            {
+              "title": "CCI — Basic care of wooden objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/furniture-wooden-objects-basketry/basic-care-furniture-objects-wood.html"
+            },
+            {
+              "title": "CITES — Species checklist",
+              "url": "https://checklist.cites.org/"
+            },
+            {
+              "title": "CITES — The CITES species",
+              "url": "https://cites.org/eng/disc/species.php"
+            },
+            {
+              "title": "INRS — Poussières de bois",
+              "url": "https://www.inrs.fr/risques/poussieres-bois/ce-qu-il-faut-retenir.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-biosphera-organic",
+          "title": {
+            "fr": "Passerelle Biosphera : croissance, anisotropie et fabrication biomimétique",
+            "en": "Biosphera bridge: growth, anisotropy and biomimetic fabrication"
+          },
+          "body": {
+            "fr": "Construire une description multi-échelle : morphologie globale, architecture tissulaire, orientation, interfaces et propriétés mesurées. Pour le bois, suivre les directions de croissance ; pour l'os, distinguer porosité et matrice ; pour la nacre, représenter plaquettes et interfaces. Associer à chaque niveau une hypothèse réfutable et un protocole de comparaison. Un modèle numérique doit déclarer hypothèses, paramètres et écarts expérimentaux. La connexion à Biosphera est documentaire, sans intégration logicielle ou validation matérielle revendiquée.",
+            "en": "Build a multiscale description: global morphology, tissue architecture, orientation, interfaces and measured properties. For wood track growth directions; for bone distinguish porosity and matrix; for nacre represent platelets and interfaces. Associate each level with a falsifiable hypothesis and comparison protocol. Digital models must declare assumptions, parameters and experimental deviations. The Biosphera connection is documentary; no software integration or material validation is claimed."
+          },
+          "sources": [
+            {
+              "title": "Alméras & Clair (2016) — Maturation stresses in trees",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27605169/"
+            },
+            {
+              "title": "Rho, Kuhn-Spearing & Zioupos (1998) — Hierarchical structure of bone",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9679227/"
+            },
+            {
+              "title": "Microstructure and mechanical properties of different keratinous horns",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030630/"
+            },
+            {
+              "title": "Hierarchical structure and mechanical properties of nacre: a review",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2012/ra/c2ra20218b"
+            },
+            {
+              "title": "The toughening mechanism of nacre and structural materials inspired by nacre",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090675/"
+            },
+            {
+              "title": "Bioinspired structural materials",
+              "url": "https://www.nature.com/articles/nmat4089"
             }
           ]
         }
@@ -21906,6 +22655,461 @@
           "description": {
             "fr": "Témoin matériel des procédés lapidaires.",
             "en": "Material evidence of lapidary processes."
+          }
+        },
+        {
+          "id": "sculpture-organic-1",
+          "title": "USFS — Wood Handbook (2021), overview",
+          "url": "https://research.fs.usda.gov/fpl/wood-handbook",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Index des chapitres de science et ingénierie du bois.",
+            "en": "Index of wood science and engineering chapters."
+          }
+        },
+        {
+          "id": "sculpture-organic-2",
+          "title": "InsideWood — Database details",
+          "url": "https://insidewood.lib.ncsu.edu/databasedetails",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Caractères anatomiques IAWA et limites d'identification.",
+            "en": "IAWA anatomical features and identification limits."
+          }
+        },
+        {
+          "id": "sculpture-organic-3",
+          "title": "InsideWood — Identification key",
+          "url": "https://insidewood.lib.ncsu.edu/search",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Clé multicritère et photomicrographies.",
+            "en": "Multiple-entry key and photomicrographs."
+          }
+        },
+        {
+          "id": "sculpture-organic-4",
+          "title": "USFS — Moisture relations and physical properties of wood",
+          "url": "https://research.fs.usda.gov/treesearch/62243",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Humidité et propriétés physiques directionnelles.",
+            "en": "Moisture and directional physical properties."
+          }
+        },
+        {
+          "id": "sculpture-organic-7",
+          "title": "Alméras & Clair (2016) — Maturation stresses in trees",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27605169/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Revue des contraintes de maturation et du bois de réaction.",
+            "en": "Review of maturation stresses and reaction wood."
+          }
+        },
+        {
+          "id": "sculpture-organic-9",
+          "title": "BioResources — Review of wood machining literature",
+          "url": "https://doi.org/10.15376/biores.8.2.3122-3135",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Mécanique de coupe et orientation des fibres.",
+            "en": "Cutting mechanics and fibre orientation."
+          }
+        },
+        {
+          "id": "sculpture-organic-10",
+          "title": "Thibaut et al. — Wood machining: French research over 50 years",
+          "url": "https://doi.org/10.1007/s13595-015-0460-2",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Synthèse des mécanismes de coupe et d'usinage.",
+            "en": "Review of cutting and machining mechanisms."
+          }
+        },
+        {
+          "id": "sculpture-organic-11",
+          "title": "USFS — Wood adhesives: bond formation and performance",
+          "url": "https://research.fs.usda.gov/treesearch/62250",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Interfaces collées, adhésion et performances.",
+            "en": "Bonded interfaces, adhesion and performance."
+          }
+        },
+        {
+          "id": "sculpture-organic-12",
+          "title": "USFS — Finishing wood",
+          "url": "https://research.fs.usda.gov/treesearch/62269",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Finitions, vieillissement et humidité.",
+            "en": "Finishes, weathering and moisture."
+          }
+        },
+        {
+          "id": "sculpture-organic-13",
+          "title": "USFS — Wood-based composite materials",
+          "url": "https://research.fs.usda.gov/treesearch/62258",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Classification des panneaux et composites.",
+            "en": "Classification of panels and composites."
+          }
+        },
+        {
+          "id": "sculpture-organic-14",
+          "title": "USFS — Mechanical properties of wood-based composites",
+          "url": "https://research.fs.usda.gov/treesearch/62260",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Propriétés selon architecture et composition.",
+            "en": "Properties according to architecture and composition."
+          }
+        },
+        {
+          "id": "sculpture-organic-15",
+          "title": "Met — Woodcut",
+          "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Principe de l'impression en relief.",
+            "en": "Principle of relief printing."
+          }
+        },
+        {
+          "id": "sculpture-organic-16",
+          "title": "Met — The Printed Image in the West: Woodcut",
+          "url": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Histoire des matrices de bois et du clair-obscur.",
+            "en": "History of woodblocks and chiaroscuro."
+          }
+        },
+        {
+          "id": "sculpture-organic-17",
+          "title": "Rho, Kuhn-Spearing & Zioupos (1998) — Hierarchical structure of bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9679227/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Relations entre structure hiérarchique et mécanique osseuse.",
+            "en": "Relationships between bone hierarchy and mechanics."
+          }
+        },
+        {
+          "id": "sculpture-organic-18",
+          "title": "Organic and mechanical properties of Cervidae antlers: a review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27618827/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Comparaison os du squelette et bois de cervidés.",
+            "en": "Comparison of skeletal and antler bone."
+          }
+        },
+        {
+          "id": "sculpture-organic-19",
+          "title": "Tubular frameworks guiding bone formation in red deer antler",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21704707/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Formation des ostéons et organisation des fibres.",
+            "en": "Osteon formation and fibre organisation."
+          }
+        },
+        {
+          "id": "sculpture-organic-20",
+          "title": "Experimental study of cattle horn sheaths",
+          "url": "https://doi.org/10.1242/jeb.035428",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Hydratation et structure lamellaire de la corne bovine.",
+            "en": "Hydration and lamellar structure of cattle horn."
+          }
+        },
+        {
+          "id": "sculpture-organic-21",
+          "title": "Microstructure and mechanical properties of different keratinous horns",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030630/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Variabilité directionnelle et interspécifique de la kératine.",
+            "en": "Directional and interspecies variation of keratin."
+          }
+        },
+        {
+          "id": "sculpture-organic-22",
+          "title": "Hierarchical structure and mechanical properties of nacre: a review",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2012/ra/c2ra20218b",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Hiérarchie de la nacre et dissipation d'énergie.",
+            "en": "Nacre hierarchy and energy dissipation."
+          }
+        },
+        {
+          "id": "sculpture-organic-23",
+          "title": "Barthelat et al. — On the mechanics of mother-of-pearl",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022509606001268",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Mécanique des interfaces dans la nacre.",
+            "en": "Mechanics of nacre interfaces."
+          }
+        },
+        {
+          "id": "sculpture-organic-24",
+          "title": "The toughening mechanism of nacre and structural materials inspired by nacre",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090675/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Mécanismes de ténacification et analogues artificiels.",
+            "en": "Toughening mechanisms and artificial analogues."
+          }
+        },
+        {
+          "id": "sculpture-organic-25",
+          "title": "Bioinspired structural materials",
+          "url": "https://www.nature.com/articles/nmat4089",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Synthèse sur les architectures biomimétiques.",
+            "en": "Review of bioinspired architectures."
+          }
+        },
+        {
+          "id": "sculpture-organic-26",
+          "title": "CCI — Care of ivory, bone, horn and antler",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Identification et conservation des matières animales.",
+            "en": "Identification and conservation of animal materials."
+          }
+        },
+        {
+          "id": "sculpture-organic-27",
+          "title": "CCI — Caring for keratinous materials",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/feathers-quills-horn-keratinous-materials.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Risques et conservation des matières kératinisées.",
+            "en": "Risks and conservation of keratinous materials."
+          }
+        },
+        {
+          "id": "sculpture-organic-28",
+          "title": "CCI — Basic care of wooden objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/furniture-wooden-objects-basketry/basic-care-furniture-objects-wood.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Variations hygrométriques et manipulation.",
+            "en": "Humidity variations and handling."
+          }
+        },
+        {
+          "id": "sculpture-organic-29",
+          "title": "CITES — Species checklist",
+          "url": "https://checklist.cites.org/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Statut des taxons et annexes ; contrôle selon la transaction.",
+            "en": "Taxon and appendix status; transaction-specific checks."
+          }
+        },
+        {
+          "id": "sculpture-organic-30",
+          "title": "CITES — The CITES species",
+          "url": "https://cites.org/eng/disc/species.php",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Champ de la convention et accès aux listes.",
+            "en": "Scope of the convention and access to listings."
+          }
+        },
+        {
+          "id": "sculpture-organic-31",
+          "title": "INRS — Poussières de bois",
+          "url": "https://www.inrs.fr/risques/poussieres-bois/ce-qu-il-faut-retenir.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Prévention professionnelle des poussières.",
+            "en": "Occupational dust prevention."
+          }
+        },
+        {
+          "id": "sculpture-organic-33",
+          "title": "Met — Late Medieval German Sculpture: Polychromy and Monochromy",
+          "url": "https://www.metmuseum.org/de/essays/late-medieval-german-sculpture-polychromy-and-monochromy",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Répartition des tâches et couches de finition.",
+            "en": "Division of labour and finishing layers."
+          }
+        },
+        {
+          "id": "sculpture-organic-34",
+          "title": "Met — Netsuke: From Fashion Fobs to Coveted Collectibles",
+          "url": "https://www.metmuseum.org/it/essays/netsuke-from-fashion-fobs-to-coveted-collectibles",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Usages, matériaux et transformation du marché.",
+            "en": "Uses, materials and changing markets."
+          }
+        },
+        {
+          "id": "sculpture-organic-35",
+          "title": "Met — Netsuke of Ox with Bokudo",
+          "url": "https://www.metmuseum.org/art/collection/search/60152",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Objet composite en bois et ivoire, notice patrimoniale.",
+            "en": "Composite wood and ivory object, heritage record."
+          }
+        },
+        {
+          "id": "sculpture-organic-36",
+          "title": "New Bedford Whaling Museum — Art and Literature",
+          "url": "https://www.whalingmuseum.org/research/research-resources/whaling-history/art-and-literature/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Contexte maritime et histoire du scrimshaw.",
+            "en": "Maritime context and history of scrimshaw."
+          }
+        },
+        {
+          "id": "sculpture-organic-37",
+          "title": "Smithsonian — Passing the Time at Sea",
+          "url": "https://americanhistory.si.edu/explore/exhibitions/on-the-water/online/fishing-living/commercial-fishers/whaling/passing-time",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Fonctions et iconographie du scrimshaw.",
+            "en": "Functions and imagery of scrimshaw."
+          }
+        },
+        {
+          "id": "sculpture-organic-38",
+          "title": "New Bedford Whaling Museum — The Wider World & Scrimshaw",
+          "url": "https://www.whalingmuseum.org/exhibitions/wider-world-and-scrimshaw-content/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Circulations culturelles et regards autochtones.",
+            "en": "Cultural circulation and Indigenous perspectives."
+          }
+        },
+        {
+          "id": "sculpture-organic-39",
+          "title": "Mariners' Museum — Fitting Out",
+          "url": "https://catalogs.marinersmuseum.org/object/CL9027",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice d'une dent gravée, archive historique uniquement.",
+            "en": "Engraved tooth record, historical archive only."
           }
         }
       ]
