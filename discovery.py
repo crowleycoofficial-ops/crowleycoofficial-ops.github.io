@@ -1019,6 +1019,585 @@ def render_physical(l,data,local,d):
         records.append(f'<article class="discovery-record"><h3><a href="{href}">{label(w["id"])}</a></h3><dl>{dl}</dl><p>{h(w["conditions"][l])}</p><p class="muted">{"Disponibilité inconnue · aucune mesure ni qualification" if fr else "Availability unknown · no measurements or qualification"}</p></article>')
     return f'<section class="section"><h2>{"Graphe physique" if fr else "Physical graph"} · {len(graph["nodes"])} {"nœuds" if fr else "nodes"} / {len(graph["edges"])} {"relations" if fr else "relations"}</h2><p>{h(graph["policy"][l])}</p>{"".join(records)}</section>'
 
+
+# Campaign III: candidate production planning, no executable fabrication recipe.
+PRODUCTION_RESOURCES=[
+  [
+    "stock",
+    "material",
+    "Demi-produit métallique identifié",
+    "Identified metal stock",
+    "kg"
+  ],
+  [
+    "fixture",
+    "component",
+    "Montage de contrôle dimensionnel",
+    "Dimensional inspection fixture",
+    "1"
+  ],
+  [
+    "sensor",
+    "component",
+    "Module de capteur documenté",
+    "Documented sensor module",
+    "1"
+  ],
+  [
+    "controller",
+    "component",
+    "Contrôleur basse tension documenté",
+    "Documented low-voltage controller",
+    "1"
+  ],
+  [
+    "housing",
+    "component",
+    "Enveloppe de protection adaptée",
+    "Suitable protective enclosure",
+    "1"
+  ],
+  [
+    "station",
+    "component",
+    "Station instrumentée d'atelier",
+    "Instrumented workshop station",
+    "1"
+  ],
+  [
+    "ceramic-feed",
+    "material",
+    "Matière céramique identifiée",
+    "Identified ceramic feedstock",
+    "kg"
+  ],
+  [
+    "green-sample",
+    "component",
+    "Éprouvette céramique crue",
+    "Green ceramic specimen",
+    "1"
+  ],
+  [
+    "fired-sample",
+    "component",
+    "Éprouvette céramique cuite",
+    "Fired ceramic specimen",
+    "1"
+  ],
+  [
+    "metal-scrap",
+    "residue",
+    "Résidus métalliques triés",
+    "Sorted metal residues",
+    "kg"
+  ],
+  [
+    "ceramic-residue",
+    "residue",
+    "Résidus céramiques à caractériser",
+    "Ceramic residues for characterization",
+    "kg"
+  ],
+  [
+    "recoverable-parts",
+    "residue",
+    "Composants déposés à évaluer",
+    "Removed components for assessment",
+    "1"
+  ]
+]
+PRODUCTION_STEPS=[
+  [
+    "stock-accept",
+    "metalwork",
+    "civil-steel-supply",
+    "Réception et identification du demi-produit",
+    "Stock reception and identification",
+    [
+      "stock"
+    ],
+    [],
+    [],
+    [
+      "process:identify-metal"
+    ],
+    [
+      "material-characterisation"
+    ],
+    "Vérifier identité, lot et état; données fournisseur à confronter à la réception.",
+    "Verify identity, batch and condition; compare supplier data with incoming inspection."
+  ],
+  [
+    "fixture-design",
+    "precision-machining",
+    "precision-machining-tolerance-stack",
+    "Définition fonctionnelle du montage de contrôle",
+    "Functional definition of inspection fixture",
+    [],
+    [],
+    [],
+    [],
+    [
+      "tolerance"
+    ],
+    "Définir références, fonction et tolérances avant choix de fabrication.",
+    "Define references, function and tolerances before selecting manufacturing."
+  ],
+  [
+    "fixture-make",
+    "precision-machining",
+    "precision-machining-workholding",
+    "Fabrication candidate du montage de contrôle",
+    "Candidate inspection fixture manufacture",
+    [
+      "stock"
+    ],
+    [
+      "fixture"
+    ],
+    [
+      "metal-scrap"
+    ],
+    [],
+    [
+      "dimensional-measurement"
+    ],
+    "Procédé et équipement à sélectionner selon géométrie, matière, accès et exigences; aucune gamme chiffrée.",
+    "Select process and equipment for geometry, material, access and requirements; no parameterized manufacturing instructions."
+  ],
+  [
+    "fixture-check",
+    "precision-machining",
+    "precision-machining-dimensional-metrology",
+    "Contrôle du montage et décision de conformité",
+    "Fixture inspection and conformity decision",
+    [
+      "fixture"
+    ],
+    [],
+    [],
+    [
+      "process:inspect-dimension"
+    ],
+    [
+      "dimensional-measurement"
+    ],
+    "Critères, référence et incertitude à établir; conformité non acquise.",
+    "Establish criteria, reference and uncertainty; conformity not established."
+  ],
+  [
+    "station-spec",
+    "electrical-electronics",
+    "electrical-electronics-viii-demonstrator",
+    "Spécification de la station instrumentée",
+    "Instrumented station specification",
+    [],
+    [],
+    [],
+    [],
+    [
+      "sensors",
+      "test-bench"
+    ],
+    "Fixer fonction, interfaces, environnement, réparabilité et critères d'acceptation.",
+    "Define function, interfaces, environment, repairability and acceptance criteria."
+  ],
+  [
+    "station-components",
+    "electrical-electronics",
+    "electrical-electronics-viii-replacement",
+    "Sélection documentaire des composants",
+    "Documentary component selection",
+    [
+      "sensor",
+      "controller",
+      "housing"
+    ],
+    [],
+    [],
+    [],
+    [
+      "sensors",
+      "electronics-maintenance"
+    ],
+    "Vérifier fiches techniques, interfaces et disponibilité; substitution à qualifier.",
+    "Verify datasheets, interfaces and availability; substitutions require qualification."
+  ],
+  [
+    "station-assemble",
+    "electrical-electronics",
+    "electrical-electronics-viii-assembly",
+    "Intégration candidate de la station",
+    "Candidate station integration",
+    [
+      "sensor",
+      "controller",
+      "housing"
+    ],
+    [
+      "station"
+    ],
+    [],
+    [],
+    [
+      "sensors"
+    ],
+    "Conception et assemblage à définir dans un dossier de configuration; aucun montage réalisé.",
+    "Design and assembly must be defined in a configuration record; no assembly performed."
+  ],
+  [
+    "station-check",
+    "electrical-electronics",
+    "electrical-electronics-viii-test",
+    "Qualification fonctionnelle de la station",
+    "Functional qualification of the station",
+    [
+      "station",
+      "fixture"
+    ],
+    [],
+    [],
+    [
+      "process:acquire-sensor"
+    ],
+    [
+      "test-bench",
+      "measurement-units"
+    ],
+    "Préparer des essais et des références indépendantes; le montage de contrôle ne suffit pas à lui seul.",
+    "Prepare tests and independent references; an inspection fixture alone is insufficient."
+  ],
+  [
+    "station-service",
+    "electrical-electronics",
+    "electrical-electronics-viii-repair",
+    "Maintenance et diagnostic en service",
+    "In-service maintenance and diagnosis",
+    [
+      "station"
+    ],
+    [],
+    [
+      "recoverable-parts"
+    ],
+    [],
+    [
+      "electronics-maintenance"
+    ],
+    "Distinguer démontage, diagnostic, remplacement et contrôle après intervention.",
+    "Distinguish disassembly, diagnosis, replacement and post-service verification."
+  ],
+  [
+    "ceramic-spec",
+    "glass-ceramics",
+    "glass-ceramics-ceramic-metrology",
+    "Définition de l'éprouvette et du plan de mesure",
+    "Specimen definition and measurement plan",
+    [
+      "ceramic-feed"
+    ],
+    [],
+    [],
+    [],
+    [
+      "ceramic-classification"
+    ],
+    "Définir géométrie, matière, propriétés recherchées et méthodes de contrôle.",
+    "Define geometry, material, target properties and inspection methods."
+  ],
+  [
+    "ceramic-form",
+    "glass-ceramics",
+    "glass-ceramics-ceramic-forming",
+    "Mise en forme candidate de l'éprouvette",
+    "Candidate specimen forming",
+    [
+      "ceramic-feed"
+    ],
+    [
+      "green-sample"
+    ],
+    [
+      "ceramic-residue"
+    ],
+    [
+      "process:form-ceramic"
+    ],
+    [
+      "ceramic-classification"
+    ],
+    "Prévoir retrait, identification et traçabilité; conditions à établir.",
+    "Account for shrinkage, identification and traceability; establish conditions."
+  ],
+  [
+    "ceramic-fire",
+    "glass-ceramics",
+    "glass-ceramics-sintering",
+    "Transformation thermique candidate",
+    "Candidate thermal transformation",
+    [
+      "green-sample"
+    ],
+    [
+      "fired-sample"
+    ],
+    [],
+    [],
+    [
+      "thermal-transfer"
+    ],
+    "Cycle à déterminer et qualifier selon la matière et le four; aucune consigne universelle.",
+    "Determine and qualify the cycle for the material and kiln; no universal settings."
+  ],
+  [
+    "ceramic-check",
+    "glass-ceramics",
+    "glass-ceramics-ceramic-metrology",
+    "Caractérisation de l'éprouvette transformée",
+    "Characterization of transformed specimen",
+    [
+      "fired-sample"
+    ],
+    [],
+    [],
+    [],
+    [
+      "ceramic-classification",
+      "dimensional-measurement"
+    ],
+    "Choisir mesures, références et critères selon l'usage; résultat inconnu.",
+    "Select measurements, references and criteria for intended use; result unknown."
+  ]
+]
+PRODUCTION_PRECEDENCE=[
+  [
+    "stock-accept",
+    "fixture-make"
+  ],
+  [
+    "fixture-design",
+    "fixture-make"
+  ],
+  [
+    "fixture-make",
+    "fixture-check"
+  ],
+  [
+    "station-spec",
+    "station-components"
+  ],
+  [
+    "station-components",
+    "station-assemble"
+  ],
+  [
+    "station-spec",
+    "station-assemble"
+  ],
+  [
+    "station-assemble",
+    "station-check"
+  ],
+  [
+    "fixture-check",
+    "station-check"
+  ],
+  [
+    "station-check",
+    "station-service"
+  ],
+  [
+    "ceramic-spec",
+    "ceramic-form"
+  ],
+  [
+    "ceramic-form",
+    "ceramic-fire"
+  ],
+  [
+    "ceramic-fire",
+    "ceramic-check"
+  ]
+]
+PRODUCTION_PROGRAMS=[
+  [
+    "fixture-program",
+    "Montage de métrologie réutilisable",
+    "Reusable metrology fixture",
+    [
+      "stock-accept",
+      "fixture-design",
+      "fixture-make",
+      "fixture-check"
+    ],
+    [
+      "stock"
+    ],
+    [
+      "fixture"
+    ]
+  ],
+  [
+    "station-program",
+    "Station instrumentée et réparable",
+    "Repairable instrumented station",
+    [
+      "station-spec",
+      "station-components",
+      "station-assemble",
+      "station-check",
+      "station-service"
+    ],
+    [
+      "sensor",
+      "controller",
+      "housing",
+      "fixture"
+    ],
+    [
+      "station"
+    ]
+  ],
+  [
+    "ceramic-program",
+    "Éprouvette céramique instrumentable",
+    "Instrumentable ceramic specimen",
+    [
+      "ceramic-spec",
+      "ceramic-form",
+      "ceramic-fire",
+      "ceramic-check"
+    ],
+    [
+      "ceramic-feed"
+    ],
+    [
+      "fired-sample"
+    ]
+  ]
+]
+PRODUCTION_RECOVERY=[
+  [
+    "metal-loop",
+    "fixture-make",
+    "metal-scrap",
+    "stock-accept",
+    "stock",
+    "metalwork",
+    "circular-workshop",
+    "Recyclage externe ou réemploi seulement après tri, identification et nouvelle réception; aucune équivalence supposée.",
+    "External recycling or reuse only after sorting, identification and renewed acceptance; no equivalence assumed."
+  ],
+  [
+    "parts-loop",
+    "station-service",
+    "recoverable-parts",
+    "station-components",
+    "sensor",
+    "electrical-electronics",
+    "electrical-electronics-viii-circularity",
+    "Réemploi éventuel de modules identifiés après contrôle, compatibilité et qualification; aucun rendement supposé.",
+    "Possible reuse of identified modules after inspection, compatibility and qualification; no assumed yield."
+  ],
+  [
+    "ceramic-loop",
+    "ceramic-form",
+    "ceramic-residue",
+    "ceramic-spec",
+    "ceramic-feed",
+    "glass-ceramics",
+    "glass-ceramics-ceramic-forming",
+    "Réintégration éventuelle de résidus crus identifiés et compatibles; exclure toute assimilation automatique aux résidus cuits.",
+    "Possible reintegration of identified compatible unfired residues; do not automatically equate them with fired residues."
+  ]
+]
+
+def production_order(ids,precedence):
+    # Deterministic Kahn topological sort. Cycles in strict precedence are errors.
+    remaining=set(ids); incoming={x:set() for x in remaining}
+    for a,b in precedence:
+        assert a in remaining and b in remaining and a!=b
+        incoming[b].add(a)
+    out=[]
+    while remaining:
+        ready=sorted(x for x in remaining if not incoming[x])
+        if not ready:
+            raise ValueError('cyclic production precedence: '+', '.join(sorted(remaining)))
+        for x in ready:
+            out.append(x); remaining.remove(x)
+        for x in remaining:
+            incoming[x].difference_update(ready)
+    return out
+
+def production_graph(catalog,physical,competency):
+    def bilingual(fr,en):
+        assert fr.strip() and en.strip()
+        return dict(fr=fr,en=en)
+    def reference(t,d):
+        assert (t,d) in catalog and catalog[t,d].get('sources')
+        return dict(trade=t,dossier=d,route='craft/'+t,anchor='workshop-'+d)
+    resources={}; ops={}
+    for ident,kind,fr,en,unit in PRODUCTION_RESOURCES:
+        assert ident not in resources and kind in ('material','component','residue') and unit in ('kg','1')
+        resources[ident]=dict(id=ident,kind=kind,title=bilingual(fr,en),unit=unit,availability='unknown',qualified=None)
+    pids={n['id'] for n in physical['nodes'] if n['kind']=='process'}
+    cids={n['id'] for n in competency}
+    def items(ids):
+        assert len(set(ids))==len(ids)
+        return [dict(resource=x,quantity=None,unit=resources[x]['unit'],status='not_quantified') for x in ids]
+    for ident,t,d,fr,en,ins,outs,waste,phys,comp,cf,ce in PRODUCTION_STEPS:
+        assert ident not in ops and set(phys)<=pids and set(comp)<=cids
+        assert all(x in resources for x in ins+outs+waste)
+        assert all(resources[x]['kind']=='residue' for x in waste)
+        ops[ident]=dict(id=ident,title=bilingual(fr,en),reference=reference(t,d),physical_processes=phys,competency_nodes=comp,inputs=items(ins),outputs=items(outs),residues=items(waste),conditions=bilingual(cf,ce),duration_s=None,energy_J=None,acceptance_criteria=None,qualification='not_validated',mass_balance=dict(unit='kg',input=None,product=None,recovered=None,discarded=None,unaccounted=None,status='not_measured'))
+    pairs=[tuple(p) for p in PRODUCTION_PRECEDENCE]
+    assert len(set(pairs))==len(pairs)
+    order=production_order(ops,pairs)
+    # Exercise cycle rejection without treating recovery as strict precedence.
+    try:
+        production_order(['a','b'],[('a','b'),('b','a')])
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('cycle detector failed')
+    programs=[]; seen=set()
+    for ident,fr,en,step_ids,bom,outputs in PRODUCTION_PROGRAMS:
+        assert ident not in seen and len(set(step_ids))==len(step_ids) and set(step_ids)<=set(ops)
+        seen.add(ident)
+        selected=set(step_ids)
+        ext=sorted({a for a,b in pairs if b in selected and a not in selected})
+        programs.append(dict(id=ident,title=bilingual(fr,en),steps=[x for x in order if x in selected],external_predecessors=ext,bom=items(bom),target_outputs=items(outputs),status='planned_not_executed'))
+    recovery=[]; seen=set()
+    for ident,a,residue,b,target,t,d,fr,en in PRODUCTION_RECOVERY:
+        assert ident not in seen and a in ops and b in ops and resources[residue]['kind']=='residue'
+        assert residue in {x['resource'] for x in ops[a]['residues']} and target in {x['resource'] for x in ops[b]['inputs']}
+        seen.add(ident)
+        recovery.append(dict(id=ident,source=a,residue=residue,target=b,candidate_substitute_for=target,reference=reference(t,d),conditions=bilingual(fr,en),yield_fraction=None,status='conditional_not_qualified'))
+    return dict(version='0.1.0',resources=list(resources.values()),operations=list(ops.values()),precedence=[dict(source=a,target=b,relation='must_precede') for a,b in pairs],topological_order=order,programs=programs,recovery=recovery,policy=bilingual('Les précédences décrivent un scénario candidat, pas une gamme qualifiée. Les nomenclatures sont fonctionnelles, non chiffrées. Les boucles de réemploi sont conditionnelles et exclues de l’ordonnancement strict. Les bilans de masse exigent un périmètre et des mesures cohérents.','Precedence describes a candidate scenario, not a qualified routing. Bills of materials are functional and unquantified. Reuse loops are conditional and excluded from strict scheduling. Mass balances require consistent boundaries and measurements.'))
+
+def render_production(l,data,local,d):
+    fr=l=='fr'; g=data['production_graph']; ops={x['id']:x for x in g['operations']}; resources={x['id']:x for x in g['resources']}
+    def label(o):
+        return h(o['title'][l])
+    def ref_link(ref):
+        return h(local(d,l+'/'+ref['route'])+'#'+ref['anchor'])
+    def bom(items):
+        return ' · '.join(label(resources[x['resource']])+' ['+h(x['unit'])+']' for x in items)
+    programs=[]
+    for p in g['programs']:
+        steps=''.join(f'<li><a href="#production-{h(x)}">{label(ops[x])}</a></li>' for x in p['steps'])
+        external=' · '.join(f'<a href="#production-{h(x)}">{label(ops[x])}</a>' for x in p['external_predecessors'])
+        programs.append(f'<article class="card"><h3>{label(p)}</h3><p>{"Nomenclature fonctionnelle" if fr else "Functional BOM"}: {bom(p["bom"])}</p><p>{"Quantités inconnues" if fr else "Quantities unknown"}</p><ol>{steps}</ol><p>{"Prérequis externes" if fr else "External prerequisites"}: {external or ("Aucun déclaré" if fr else "None declared")}</p></article>')
+    rows=[]
+    for ident in g['topological_order']:
+        o=ops[ident]
+        parents=[e['source'] for e in g['precedence'] if e['target']==ident]
+        previous=' · '.join(f'<a href="#production-{h(x)}">{label(ops[x])}</a>' for x in parents)
+        rows.append(f'<article class="discovery-record" id="production-{h(ident)}"><h3><a href="{ref_link(o["reference"])}">{label(o)}</a></h3><p>{"Entrées" if fr else "Inputs"}: {bom(o["inputs"]) or "—"}</p><p>{"Sorties attendues" if fr else "Expected outputs"}: {bom(o["outputs"]) or "—"}</p><p>{"Résidus candidats" if fr else "Candidate residues"}: {bom(o["residues"]) or "—"}</p><p>{"Précédences" if fr else "Precedence"}: {previous or "—"}</p><p>{h(o["conditions"][l])}</p><p class="muted">{"Masse, énergie, durée et qualification non établies" if fr else "Mass, energy, duration and qualification not established"}</p></article>')
+    loops=''.join(f'<p>{label(ops[x["source"]])} → {label(resources[x["residue"]])} → {label(ops[x["target"]])} · {h(x["conditions"][l])} <a href="{ref_link(x["reference"])}">{"Dossier" if fr else "Dossier"}</a></p>' for x in g['recovery'])
+    return f'<section class="section"><h2>{"Dépendances productives" if fr else "Production dependencies"}</h2><p>{h(g["policy"][l])}</p><div class="grid">{"".join(programs)}</div>{"".join(rows)}<h3>{"Boucles de récupération conditionnelles" if fr else "Conditional recovery loops"}</h3>{loops}</section>'
+
 def convergence(craft):
     catalog={(t['slug'],p['id']):p for t in craft['trades'] for p in t.get('workshop',[])}
     kinds={k:dict(title={'fr':f,'en':e},definition={'fr':df,'en':de}) for k,f,e,df,de in CONVERGENCE_TYPES}
@@ -1036,7 +1615,8 @@ def convergence(craft):
         assert relation in ('informs','shares_method','evaluated_by') and fr.strip() and en.strip()
         seen.add((a,b,relation))
         edges.append(dict(source=a,target=b,relation=relation,rationale={'fr':fr,'en':en},status='editorial_hypothesis'))
-    return dict(version='0.2.0',corpus_version=craft['version'],physical_graph=physical_graph(catalog),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
+    physical=physical_graph(catalog)
+    return dict(version='0.3.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production_graph(catalog,physical,nodes),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
 
 def render_convergence(l,craft,idx,local,d):
     fr=l=='fr'; data=idx['convergence']; names={n['id']:n['title'][l] for n in data['nodes']}
@@ -1048,7 +1628,7 @@ def render_convergence(l,craft,idx,local,d):
         rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
     rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
     plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
-    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)
 
 def records(craft,history):
     result=[]
@@ -1074,7 +1654,7 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.10.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.11.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
