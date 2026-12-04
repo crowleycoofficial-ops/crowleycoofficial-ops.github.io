@@ -1,5 +1,5 @@
 {
-  "version": "0.2.31",
+  "version": "0.2.32",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -43923,6 +43923,491 @@
               "url": "https://www.opencompute.org/projects/data-center-facility/"
             }
           ]
+        },
+        {
+          "id": "electrical-electronics-vii-tmrc",
+          "title": {
+            "fr": "TMRC et origines de la culture hacker",
+            "en": "TMRC and origins of hacker culture"
+          },
+          "body": {
+            "fr": "Le club ferroviaire du MIT, fondé en 1946, documente une tradition d'ingéniosité, de logique câblée et d'expérimentation collective. Distinguer le sens historique de hack des qualifications juridiques d'une action particulière.",
+            "en": "MIT's model railroad club, founded in 1946, documents traditions of ingenuity, wired logic and collective experimentation. Distinguish the historical meaning of hack from legal classifications of particular acts."
+          },
+          "sources": [
+            {
+              "title": "MIT — TMRC history",
+              "url": "https://tmrc.mit.edu/old/history/index.html"
+            },
+            {
+              "title": "MIT — TMRC about hackers",
+              "url": "https://tmrc.mit.edu/old/hackers-ref.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-phreaking",
+          "title": {
+            "fr": "Phreaking et histoire des réseaux téléphoniques",
+            "en": "Phreaking and telephone network history"
+          },
+          "body": {
+            "fr": "Étudier la relation historique entre signalisation téléphonique, exploration technique et systèmes de facturation. La séparation progressive des plans de signalisation et de transmission a transformé les architectures. Les témoignages culturels doivent être recoupés; ne pas confondre histoire et autorisation d'accès.",
+            "en": "Study the historical relationship between telephone signaling, technical exploration and billing systems. Progressive separation of signaling and transmission changed architectures. Cross-check cultural accounts; do not confuse history with access authorization."
+          },
+          "sources": [
+            {
+              "title": "Hacker Culture — Living Museum",
+              "url": "https://www.hackerculture.org/en"
+            },
+            {
+              "title": "MIT — TMRC history",
+              "url": "https://tmrc.mit.edu/old/history/index.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-homebrew",
+          "title": {
+            "fr": "Homebrew Computer Club et transmission collective",
+            "en": "Homebrew Computer Club and collective knowledge sharing"
+          },
+          "body": {
+            "fr": "Les bulletins du Homebrew Computer Club, à partir de 1975, documentent le partage de schémas, d'expériences et de projets informatiques. Distinguer date du bulletin, présentation d'une machine et commercialisation. Le travail collectif constitue une infrastructure de savoir.",
+            "en": "Homebrew Computer Club newsletters from 1975 document sharing of schematics, experiments and computing projects. Distinguish newsletter dates, machine demonstrations and commercialization. Collective work forms a knowledge infrastructure."
+          },
+          "sources": [
+            {
+              "title": "CHM — Homebrew Computer Club",
+              "url": "https://www.computerhistory.org/revolution/story/312"
+            },
+            {
+              "title": "CHM — First issue of the Homebrew Computer Club newsletter",
+              "url": "https://www.computerhistory.org/revolution/artifact/312/1138"
+            },
+            {
+              "title": "CHM — Homebrew Computer Club 2013 Reunion",
+              "url": "https://computerhistory.org/blog/the-homebrew-computer-club-2013-reunion/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-demoscene",
+          "title": {
+            "fr": "Demoscene et optimisation sous contraintes",
+            "en": "Demoscene and constrained optimization"
+          },
+          "body": {
+            "fr": "Les productions audiovisuelles temps réel exploitent les contraintes de mémoire, de calcul et d'affichage. Étudier représentation compacte, synchronisation et compromis de qualité. Distinguer reconnaissance patrimoniale nationale et inscription internationale; documenter plateforme et conditions d'exécution.",
+            "en": "Real-time audiovisual productions exploit memory, computation and display constraints. Study compact representation, synchronization and quality tradeoffs. Distinguish national heritage recognition from international listing; document platform and execution conditions."
+          },
+          "sources": [
+            {
+              "title": "Demoscene — The Art of Coding",
+              "url": "https://demoscene-the-art-of-coding.net/"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-open",
+          "title": {
+            "fr": "Logiciel libre, matériel ouvert et documentation",
+            "en": "Free software, open hardware and documentation"
+          },
+          "body": {
+            "fr": "Distinguer code accessible, licence permettant modification et redistribution, fichiers de conception éditables et disponibilité des outils. Un schéma publié ne suffit pas à démontrer ouverture ou reproductibilité. Examiner séparément matériel, micrologiciel, logiciel et documentation.",
+            "en": "Distinguish accessible code, licenses permitting modification and redistribution, editable design files and tool availability. Published schematics alone do not prove openness or reproducibility. Examine hardware, firmware, software and documentation separately."
+          },
+          "sources": [
+            {
+              "title": "GNU — About the GNU Project",
+              "url": "https://www.gnu.org/gnu/thegnuproject.html"
+            },
+            {
+              "title": "OSHWA — Brief History of Open Source Hardware Organizations and Definitions",
+              "url": "https://oshwa.org/resources/brief-history-of-open-source-hardware-organizations-and-definitions/"
+            },
+            {
+              "title": "OSHWA — Open Source Hardware FAQ",
+              "url": "https://oshwa.org/resources/open-source-hardware-faq/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-crypto",
+          "title": {
+            "fr": "Cryptographie : histoire, fonctions et limites",
+            "en": "Cryptography: history, functions and limits"
+          },
+          "body": {
+            "fr": "Distinguer chiffrements historiques, cryptographie symétrique et asymétrique, hachage, signatures et authentification. Les fonctions ne sont pas interchangeables. Les normes contemporaines doivent être identifiées par version; l'usage de primitives éprouvées n'élimine pas les erreurs d'intégration et de gestion de clés.",
+            "en": "Distinguish historical ciphers, symmetric and asymmetric cryptography, hashes, signatures and authentication. These functions are not interchangeable. Identify contemporary standards by version; established primitives do not eliminate integration and key-management failures."
+          },
+          "sources": [
+            {
+              "title": "NIST — Cryptographic Standards and Guidelines",
+              "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines"
+            },
+            {
+              "title": "RFC 8446 — TLS 1.3",
+              "url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-pcb",
+          "title": {
+            "fr": "Rétro-ingénierie électronique et reconstruction de schémas",
+            "en": "Electronic reverse engineering and schematic reconstruction"
+          },
+          "body": {
+            "fr": "Sur une carte détenue ou autorisée, documenter révisions, photographies, références, connecteurs et réseaux observables. Distinguer continuité électrique mesurée, connexion déduite et hypothèse de fonction. Produire schéma annoté et nomenclature avec incertitudes; ne pas supposer que les couches internes sont visibles.",
+            "en": "On an owned or authorized board, document revisions, photographs, part markings, connectors and observable nets. Distinguish measured continuity, inferred connections and functional hypotheses. Produce annotated schematics and bills of materials with uncertainties; do not assume internal layers are visible."
+          },
+          "sources": [
+            {
+              "title": "KiCad — Documentation",
+              "url": "https://docs.kicad.org/"
+            },
+            {
+              "title": "Tektronix — ABCs of Probes",
+              "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+            },
+            {
+              "title": "CHM — Computer Restorations",
+              "url": "https://computerhistory.org/restorations/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-binary",
+          "title": {
+            "fr": "Désassemblage et décompilation",
+            "en": "Disassembly and decompilation"
+          },
+          "body": {
+            "fr": "Le désassemblage représente les instructions d'une ISA; la décompilation propose une représentation de niveau supérieur. Symboles, optimisations, types et conventions d'appel influencent les résultats. Comparer un binaire pédagogique compilé depuis des sources connues à ses représentations; une décompilation n'est pas le code source original.",
+            "en": "Disassembly represents ISA instructions; decompilation proposes a higher-level representation. Symbols, optimization, types and calling conventions affect results. Compare a teaching binary compiled from known source against its representations; decompilation is not original source code."
+          },
+          "sources": [
+            {
+              "title": "NSA — Ghidra software reverse engineering framework",
+              "url": "https://ghidra-sre.org/"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-firmware",
+          "title": {
+            "fr": "Analyse des micrologiciels et démarrage",
+            "en": "Firmware analysis and boot"
+          },
+          "body": {
+            "fr": "Distinguer image distribuée, chargeur, configuration, tables et système embarqué. Vérifier version, provenance, empreinte et compatibilité; analyser des images publiques ou autorisées. Les mécanismes de démarrage vérifié et de récupération contribuent à la résilience, sans garantir l'absence de défaut.",
+            "en": "Distinguish distributed images, loaders, configuration, tables and embedded systems. Verify version, provenance, digest and compatibility; analyze public or authorized images. Verified boot and recovery mechanisms contribute to resilience without guaranteeing absence of defects."
+          },
+          "sources": [
+            {
+              "title": "NIST SP 800-193 — Platform Firmware Resiliency Guidelines",
+              "url": "https://csrc.nist.gov/pubs/sp/800/193/final"
+            },
+            {
+              "title": "UEFI Forum — Specifications",
+              "url": "https://uefi.org/specifications"
+            },
+            {
+              "title": "coreboot — Documentation",
+              "url": "https://doc.coreboot.org/"
+            },
+            {
+              "title": "NSA — Ghidra software reverse engineering framework",
+              "url": "https://ghidra-sre.org/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-debug",
+          "title": {
+            "fr": "UART, JTAG et SWD",
+            "en": "UART, JTAG and SWD"
+          },
+          "body": {
+            "fr": "UART transporte des données série asynchrones; JTAG et SWD fournissent des interfaces distinctes de test ou de débogage selon composant. Distinguer niveaux électriques, brochage documenté et fonctions accessibles. Étudier les interfaces sur cartes de développement avec documentation et autorisation; respecter les protections et l'état du matériel.",
+            "en": "UART carries asynchronous serial data; JTAG and SWD provide distinct test or debug interfaces depending on the device. Distinguish voltage levels, documented pinout and available functions. Study interfaces on documented, authorized development boards; respect protections and device state."
+          },
+          "sources": [
+            {
+              "title": "OpenOCD — Documentation",
+              "url": "https://openocd.org/pages/documentation.html"
+            },
+            {
+              "title": "Arduino — UNO R3",
+              "url": "https://docs.arduino.cc/hardware/uno-rev3/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-logic",
+          "title": {
+            "fr": "Analyseurs logiques et instrumentation",
+            "en": "Logic analyzers and instrumentation"
+          },
+          "body": {
+            "fr": "Un analyseur logique échantillonne des états numériques; l'oscilloscope mesure des grandeurs analogiques avec ses sondes. Définir seuils, fréquence d'échantillonnage, résolution, déclenchement et charge de la sonde. PulseView permet l'affichage et le décodage, dont les résultats dépendent du modèle et de la capture.",
+            "en": "A logic analyzer samples digital states; an oscilloscope measures analog quantities with its probes. Define thresholds, sample rate, resolution, triggering and probe loading. PulseView supports display and decoding, whose results depend on model and capture."
+          },
+          "sources": [
+            {
+              "title": "sigrok — PulseView",
+              "url": "https://sigrok.org/wiki/PulseView"
+            },
+            {
+              "title": "Tektronix — ABCs of Probes",
+              "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+            },
+            {
+              "title": "Tektronix — Evaluating Oscilloscopes",
+              "url": "https://www.tek.com/en/documents/primer/evaluating-oscilloscopes"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-serial",
+          "title": {
+            "fr": "Diagnostic des bus série et périphériques",
+            "en": "Serial bus and peripheral diagnostics"
+          },
+          "body": {
+            "fr": "Comparer UART asynchrone, SPI synchrone et I2C à lignes partagées. Vérifier documentation, niveaux, cadence, erreurs et forme d'onde sur systèmes de test. Une trame décodée ne prouve pas l'intégrité de toute la liaison; consigner les réglages de l'instrument.",
+            "en": "Compare asynchronous UART, synchronous SPI and shared-line I2C. Verify documentation, levels, clocking, errors and waveforms on test systems. A decoded frame does not prove integrity of the entire link; record instrument settings."
+          },
+          "sources": [
+            {
+              "title": "sigrok — PulseView",
+              "url": "https://sigrok.org/wiki/PulseView"
+            },
+            {
+              "title": "Arduino — UNO R3",
+              "url": "https://docs.arduino.cc/hardware/uno-rev3/"
+            },
+            {
+              "title": "Tektronix — ABCs of Probes",
+              "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-lab",
+          "title": {
+            "fr": "Virtualisation, émulation et bancs expérimentaux",
+            "en": "Virtualization, emulation and experimental testbeds"
+          },
+          "body": {
+            "fr": "Distinguer machine virtuelle, émulation d'une architecture différente et simulation de réseau. Construire des environnements de test isolés, avec données synthétiques, versions et états reproductibles. Les performances ou comportements observés ne se généralisent pas automatiquement au matériel réel.",
+            "en": "Distinguish virtual machines, emulation of different architectures and network simulation. Build isolated test environments with synthetic data, versions and reproducible states. Observed performance or behavior does not automatically generalize to real hardware."
+          },
+          "sources": [
+            {
+              "title": "QEMU — System Emulation",
+              "url": "https://www.qemu.org/docs/master/system/"
+            },
+            {
+              "title": "ns-3 — Documentation",
+              "url": "https://www2.nsnam.org/documentation/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-network",
+          "title": {
+            "fr": "Diagnostic des communications et analyse de paquets",
+            "en": "Communications diagnosis and packet analysis"
+          },
+          "body": {
+            "fr": "Comparer observation des trames, paquets et flux sur une liaison de test ou administrée. Définir périmètre, horodatage, pertes de capture et confidentialité. Les champs observés permettent des hypothèses de panne mais pas une attribution certaine d'un acteur.",
+            "en": "Compare observation of frames, packets and flows on a test or administered link. Define scope, timestamps, capture loss and confidentiality. Observed fields support fault hypotheses but not certain actor attribution."
+          },
+          "sources": [
+            {
+              "title": "Wireshark — Documentation",
+              "url": "https://www.wireshark.org/docs/"
+            },
+            {
+              "title": "IEEE 802.3 Ethernet Working Group",
+              "url": "https://ieee802.org/3/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-security",
+          "title": {
+            "fr": "Sécurité des systèmes et des réseaux",
+            "en": "System and network security"
+          },
+          "body": {
+            "fr": "Définir actifs, frontières de confiance, risques, contrôle d'accès, mises à jour et sauvegardes. Évaluer confidentialité, intégrité, disponibilité et récupération. Vérifier les propriétés sur systèmes de laboratoire ou sous responsabilité explicite; ne pas assimiler absence d'alerte à absence de défaut.",
+            "en": "Define assets, trust boundaries, risks, access control, updates and backups. Assess confidentiality, integrity, availability and recovery. Verify properties on lab systems or systems under explicit responsibility; absence of alerts does not prove absence of defects."
+          },
+          "sources": [
+            {
+              "title": "NIST SP 800-218 — Secure Software Development Framework v1.1",
+              "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+            },
+            {
+              "title": "NIST SP 800-193 — Platform Firmware Resiliency Guidelines",
+              "url": "https://csrc.nist.gov/pubs/sp/800/193/final"
+            },
+            {
+              "title": "Wireshark — Documentation",
+              "url": "https://www.wireshark.org/docs/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-forensics",
+          "title": {
+            "fr": "Forensique numérique et intégrité des preuves",
+            "en": "Digital forensics and evidence integrity"
+          },
+          "body": {
+            "fr": "Séparer acquisition, préservation, examen, analyse et rapport. Consigner provenance, horodatage, empreintes et transformations, travailler sur copies lorsque approprié. Les empreintes démontrent une correspondance de données, pas à elles seules authenticité ou attribution. La référence NIST de 2006 est historique et non exhaustive.",
+            "en": "Separate acquisition, preservation, examination, analysis and reporting. Record provenance, timestamps, hashes and transformations; work on copies where appropriate. Hashes demonstrate data correspondence, not authenticity or attribution by themselves. The 2006 NIST reference is historical and not exhaustive."
+          },
+          "sources": [
+            {
+              "title": "NIST SP 800-86 — Guide to Integrating Forensic Techniques into Incident Response",
+              "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
+            },
+            {
+              "title": "Eurojust — Budapest Convention and Cross-Border Access to Electronic Evidence",
+              "url": "https://www.eurojust.europa.eu/publication/budapest-convention-cybercrime-and-cross-border-access-electronic-evidence"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-supply",
+          "title": {
+            "fr": "Intégrité matérielle et chaîne d'approvisionnement",
+            "en": "Hardware integrity and supply chain"
+          },
+          "body": {
+            "fr": "Documenter provenance, nomenclature, révisions et changements de fournisseur. Comparer marquages, propriétés mesurées et dossiers de fabrication; les contrefaçons ou substitutions exigent preuves indépendantes. Évaluer risques de développement, intégration et maintenance sur le cycle de vie.",
+            "en": "Document provenance, bills of materials, revisions and supplier changes. Compare markings, measured properties and manufacturing records; counterfeit or substituted items require independent evidence. Assess development, integration and maintenance risks across the lifecycle."
+          },
+          "sources": [
+            {
+              "title": "NIST SP 800-161 Rev.1 — Cybersecurity Supply Chain Risk Management",
+              "url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+            },
+            {
+              "title": "NIST SP 800-218 — Secure Software Development Framework v1.1",
+              "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+            },
+            {
+              "title": "NIST SP 800-193 — Platform Firmware Resiliency Guidelines",
+              "url": "https://csrc.nist.gov/pubs/sp/800/193/final"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-repair",
+          "title": {
+            "fr": "Réparation, modification et prolongation de durée de vie",
+            "en": "Repair, modification and life extension"
+          },
+          "body": {
+            "fr": "Établir diagnostic initial, disponibilité des pièces, compatibilité électrique et mécanique et risques thermiques. Préserver schémas, journal de modifications et critères de remise en service. Distinguer restauration à l'identique, amélioration documentée et modification expérimentale.",
+            "en": "Establish baseline diagnosis, parts availability, electrical and mechanical compatibility and thermal risks. Preserve schematics, modification logs and return-to-service criteria. Distinguish original restoration, documented improvement and experimental modification."
+          },
+          "sources": [
+            {
+              "title": "CHM — Computer Restorations",
+              "url": "https://computerhistory.org/restorations/"
+            },
+            {
+              "title": "KiCad — Documentation",
+              "url": "https://docs.kicad.org/"
+            },
+            {
+              "title": "OSHWA — Open Source Hardware FAQ",
+              "url": "https://oshwa.org/resources/open-source-hardware-faq/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-attribution",
+          "title": {
+            "fr": "Attribution, renseignement et opérations cyber étatiques",
+            "en": "Attribution, intelligence and state cyber operations"
+          },
+          "body": {
+            "fr": "Distinguer traces techniques, opérateur, commanditaire, objectif et degré de confiance. Une infrastructure intermédiaire n'identifie pas automatiquement son utilisateur. L'acte d'accusation américain de février 2021 attribue des opérations à des membres du renseignement militaire nord-coréen; il expose des allégations et non un jugement définitif.",
+            "en": "Distinguish technical traces, operator, sponsor, objective and confidence level. Intermediate infrastructure does not automatically identify its user. The February 2021 US indictment attributes operations to members of North Korean military intelligence; it sets out allegations rather than a final judgment."
+          },
+          "sources": [
+            {
+              "title": "US Department of Justice — Three North Korean Military Hackers Indicted, 17 February 2021",
+              "url": "https://www.justice.gov/archives/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and"
+            },
+            {
+              "title": "NIST SP 800-86 — Guide to Integrating Forensic Techniques into Incident Response",
+              "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-jurisdiction",
+          "title": {
+            "fr": "Juridictions, opérations transfrontalières et responsabilités",
+            "en": "Jurisdiction, cross-border operations and responsibility"
+          },
+          "body": {
+            "fr": "Séparer qualification pénale locale, compétence juridictionnelle, accès aux preuves, coopération et capacité effective d'exécution. L'éloignement territorial ou l'emploi étatique n'efface pas automatiquement une infraction alléguée; les questions d'immunité et de responsabilité étatique dépendent des faits et du droit applicable. La Convention de Budapest fournit un cadre de coopération entre parties.",
+            "en": "Separate domestic criminal classification, jurisdiction, evidence access, cooperation and effective enforcement. Geographic distance or state employment does not automatically erase an alleged offense; immunity and state responsibility depend on facts and applicable law. The Budapest Convention provides a cooperation framework among parties."
+          },
+          "sources": [
+            {
+              "title": "Council of Europe — Convention on Cybercrime",
+              "url": "https://www.coe.int/en/web/cybercrime/convention-on-cybercrime"
+            },
+            {
+              "title": "Eurojust — Budapest Convention and Cross-Border Access to Electronic Evidence",
+              "url": "https://www.eurojust.europa.eu/publication/budapest-convention-cybercrime-and-cross-border-access-electronic-evidence"
+            },
+            {
+              "title": "US Department of Justice — Three North Korean Military Hackers Indicted, 17 February 2021",
+              "url": "https://www.justice.gov/archives/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vii-disclosure",
+          "title": {
+            "fr": "Recherche de sécurité et signalement coordonné",
+            "en": "Security research and coordinated disclosure"
+          },
+          "body": {
+            "fr": "Définir périmètre d'autorisation, conditions de test et preuves minimales reproductibles. Distinguer découverte, confirmation, correction et divulgation. Les canaux de coordination facilitent les échanges avec mainteneurs; le signalement ne constitue pas à lui seul une autorisation rétroactive.",
+            "en": "Define authorized scope, test conditions and minimum reproducible evidence. Distinguish discovery, confirmation, correction and disclosure. Coordination channels facilitate exchanges with maintainers; reporting alone is not retroactive authorization."
+          },
+          "sources": [
+            {
+              "title": "CISA — VINCE-NT vulnerability reporting",
+              "url": "https://vulnerabilities.cisa.gov/cvdp/report/"
+            },
+            {
+              "title": "NIST SP 800-218 — Secure Software Development Framework v1.1",
+              "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+            }
+          ]
         }
       ],
       "resources": [
@@ -46173,6 +46658,292 @@
           "description": {
             "fr": "Inventaire 1999-35",
             "en": "Record 1999-35"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-homebrew",
+          "title": "CHM — Homebrew Computer Club",
+          "url": "https://www.computerhistory.org/revolution/story/312",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Archives du club",
+            "en": "Club archives"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-newsletter",
+          "title": "CHM — First issue of the Homebrew Computer Club newsletter",
+          "url": "https://www.computerhistory.org/revolution/artifact/312/1138",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Document de 1975",
+            "en": "1975 document"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-reunion",
+          "title": "CHM — Homebrew Computer Club 2013 Reunion",
+          "url": "https://computerhistory.org/blog/the-homebrew-computer-club-2013-reunion/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Témoignages et mémoire collective",
+            "en": "Accounts and collective memory"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-demo",
+          "title": "Demoscene — The Art of Coding",
+          "url": "https://demoscene-the-art-of-coding.net/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Culture numérique et patrimoine",
+            "en": "Digital culture and heritage"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-gnu",
+          "title": "GNU — About the GNU Project",
+          "url": "https://www.gnu.org/gnu/thegnuproject.html",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Histoire du logiciel libre",
+            "en": "Free software history"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-oshwa",
+          "title": "OSHWA — Brief History of Open Source Hardware Organizations and Definitions",
+          "url": "https://oshwa.org/resources/brief-history-of-open-source-hardware-organizations-and-definitions/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Histoire du matériel ouvert",
+            "en": "Open hardware history"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-oshfaq",
+          "title": "OSHWA — Open Source Hardware FAQ",
+          "url": "https://oshwa.org/resources/open-source-hardware-faq/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Fichiers modifiables et licences",
+            "en": "Editable files and licenses"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-crypto",
+          "title": "NIST — Cryptographic Standards and Guidelines",
+          "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Primitives et normes cryptographiques",
+            "en": "Cryptographic primitives and standards"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-ghidra",
+          "title": "NSA — Ghidra software reverse engineering framework",
+          "url": "https://ghidra-sre.org/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Analyse statique des binaires",
+            "en": "Static binary analysis"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-ocd",
+          "title": "OpenOCD — Documentation",
+          "url": "https://openocd.org/pages/documentation.html",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Interfaces de débogage",
+            "en": "Debug interfaces"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-sigrok",
+          "title": "sigrok — PulseView",
+          "url": "https://sigrok.org/wiki/PulseView",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Acquisition et décodage de signaux",
+            "en": "Signal acquisition and decoding"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-qemu",
+          "title": "QEMU — System Emulation",
+          "url": "https://www.qemu.org/docs/master/system/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Émulation de machines",
+            "en": "Machine emulation"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-wireshark",
+          "title": "Wireshark — Documentation",
+          "url": "https://www.wireshark.org/docs/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Analyse de protocoles",
+            "en": "Protocol analysis"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-firmware",
+          "title": "NIST SP 800-193 — Platform Firmware Resiliency Guidelines",
+          "url": "https://csrc.nist.gov/pubs/sp/800/193/final",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Protection, détection et récupération",
+            "en": "Protection, detection and recovery"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-forensic",
+          "title": "NIST SP 800-86 — Guide to Integrating Forensic Techniques into Incident Response",
+          "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Référence historique de forensique",
+            "en": "Historical forensic reference"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-ssdf",
+          "title": "NIST SP 800-218 — Secure Software Development Framework v1.1",
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Développement sécurisé",
+            "en": "Secure development"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-supply",
+          "title": "NIST SP 800-161 Rev.1 — Cybersecurity Supply Chain Risk Management",
+          "url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Intégrité de la chaîne d'approvisionnement",
+            "en": "Supply chain integrity"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-cvd",
+          "title": "CISA — VINCE-NT vulnerability reporting",
+          "url": "https://vulnerabilities.cisa.gov/cvdp/report/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Coordination des signalements",
+            "en": "Vulnerability report coordination"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-budapest",
+          "title": "Council of Europe — Convention on Cybercrime",
+          "url": "https://www.coe.int/en/web/cybercrime/convention-on-cybercrime",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Cadre de coopération et qualifications",
+            "en": "Cooperation framework and legal classification"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-eurojust",
+          "title": "Eurojust — Budapest Convention and Cross-Border Access to Electronic Evidence",
+          "url": "https://www.eurojust.europa.eu/publication/budapest-convention-cybercrime-and-cross-border-access-electronic-evidence",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Preuves et coopération transfrontalière",
+            "en": "Cross-border evidence and cooperation"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-dprk",
+          "title": "US Department of Justice — Three North Korean Military Hackers Indicted, 17 February 2021",
+          "url": "https://www.justice.gov/archives/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Acte d'accusation et allégations attribuées",
+            "en": "Indictment and attributed allegations"
+          }
+        },
+        {
+          "id": "electrical-electronics-vii-ref-culture",
+          "title": "Hacker Culture — Living Museum",
+          "url": "https://www.hackerculture.org/en",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Chronologie culturelle secondaire à recouper",
+            "en": "Secondary cultural chronology requiring cross-checks"
           }
         }
       ]
