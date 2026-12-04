@@ -1,5 +1,5 @@
 {
-  "version": "0.3.13",
+  "version": "0.3.14",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4121,6 +4121,94 @@
         {
           "title": "Institut canadien de conservation — Caring for outdoor objects",
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html"
+        },
+        {
+          "title": "Getty — Working with Sculpture",
+          "url": "https://www.getty.edu/education/teachers/classroom_resources/curricula/sculpture/background2.html"
+        },
+        {
+          "title": "V&A — Sculpture techniques",
+          "url": "https://www.vam.ac.uk/articles/sculpture-techniques"
+        },
+        {
+          "title": "Getty AAT — sculpting",
+          "url": "https://www.getty.edu/vow/AATFullDisplay?find=tow&logic=AND&note=&subjectid=300264383"
+        },
+        {
+          "title": "Getty AAT — carving",
+          "url": "https://www.getty.edu/vow/AATFullDisplay?find=clay&logic=null&note=&subjectid=300053149"
+        },
+        {
+          "title": "Musée Rodin — Modelage",
+          "url": "https://www.musee-rodin.fr/ressources/techniques/modelage"
+        },
+        {
+          "title": "Musée Rodin — Taille du marbre",
+          "url": "https://www.musee-rodin.fr/ressources/techniques/taille-du-marbre"
+        },
+        {
+          "title": "Musée Rodin — Moulage",
+          "url": "https://www.musee-rodin.fr/ressources/techniques/moulage"
+        },
+        {
+          "title": "Musée Rodin — Multiples, fragments, assemblages",
+          "url": "https://www.musee-rodin.fr/ressources/processus-de-creation/multiples-fragments-assemblages"
+        },
+        {
+          "title": "Met — Late Medieval German Sculpture: Materials and Techniques",
+          "url": "https://www.metmuseum.org/essays/late-medieval-german-sculpture-materials-and-techniques"
+        },
+        {
+          "title": "Met — Bernini: Sculpting in Clay",
+          "url": "https://www.metmuseum.org/met-publications/bernini-sculpting-in-clay"
+        },
+        {
+          "title": "Met — Bernini exhibition",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2012/bernini?vid=9020c05e-42f6-4621-9c98-c550c6f07678"
+        },
+        {
+          "title": "Met — Francesco Carradori, Istruzione elementare per gli studiosi della scultura",
+          "url": "https://www.metmuseum.org/art/collection/search/724625"
+        },
+        {
+          "title": "Getty — Elementary Instructions for Students of Sculpture",
+          "url": "https://shop.getty.edu/products/elementary-instructions-for-students-of-sculpture-978-0892366880"
+        },
+        {
+          "title": "V&A — Auguste Rodin: production techniques",
+          "url": "https://www.vam.ac.uk/articles/rodin-production-techniques"
+        },
+        {
+          "title": "US Forest Service — Wood Handbook (2021)",
+          "url": "https://research.fs.usda.gov/treesearch/62200"
+        },
+        {
+          "title": "US Forest Service — Structure and function of wood",
+          "url": "https://research.fs.usda.gov/treesearch/62242"
+        },
+        {
+          "title": "US Forest Service — Mechanical properties of wood",
+          "url": "https://research.fs.usda.gov/treesearch/62244"
+        },
+        {
+          "title": "US Forest Service — Drying and control of moisture content and dimensional changes",
+          "url": "https://research.fs.usda.gov/treesearch/62261"
+        },
+        {
+          "title": "OpenStax — Conditions for Static Equilibrium",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+        },
+        {
+          "title": "OpenStax — Examples of Static Equilibrium",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+        },
+        {
+          "title": "Canadian Conservation Institute — Stone and plaster",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/stone-plaster.html"
+        },
+        {
+          "title": "Getty — Materials/Techniques, CDWA",
+          "url": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/7/"
         }
       ],
       "sections": [
@@ -4260,6 +4348,51 @@
           "refs": [
             17,
             18
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Bernini : l'argile comme instrument de conception",
+            "en": "XI. Bernini: clay as a design instrument"
+          },
+          "body": {
+            "fr": "Les études en terre cuite de Bernini, réunies dans l'exposition du Met de 2012, éclairent le passage de la conception à la commande monumentale. Les modèles peuvent servir à explorer des variantes, présenter une proposition ou guider une traduction en pierre. Leur fonction doit être établie objet par objet; une terre cuite n'est pas automatiquement une réduction d'une statue achevée. Le catalogue scientifique constitue une référence à lire intégralement dans un approfondissement.",
+            "en": "Bernini's terracotta studies gathered in the Met's 2012 exhibition illuminate the transition from design to monumental commission. Models may explore variants, present proposals or guide translation into stone. Their function must be established individually; terracotta is not automatically a reduction of a finished statue. The scholarly catalogue remains a reference for full reading in further research."
+          },
+          "refs": [
+            28,
+            29
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. Carradori : formaliser les savoirs d'atelier en 1802",
+            "en": "XII. Carradori: formalising workshop knowledge in 1802"
+          },
+          "body": {
+            "fr": "Francesco Carradori publie en 1802 son Istruzione elementare per gli studiosi della scultura, traité illustré destiné à l'enseignement. Les notices du Met et du Getty attestent la diversité des techniques représentées, notamment modelage, taille, moulage et agrandissement. Le document montre l'intérêt de transmettre non seulement des œuvres mais les opérations qui permettent de les produire. La présente notice ne remplace pas une analyse intégrale du texte historique.",
+            "en": "Francesco Carradori published his illustrated Istruzione elementare per gli studiosi della scultura in 1802 for teaching. Met and Getty records attest diverse techniques including modelling, carving, casting and enlargement. The document illustrates the importance of transmitting not only artworks but operations producing them. This entry does not replace a full analysis of the historical text."
+          },
+          "refs": [
+            30,
+            31
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. Rodin : mise aux points, praticiens et changements d'échelle",
+            "en": "XIII. Rodin: pointing, practitioners and scale changes"
+          },
+          "body": {
+            "fr": "Le musée Rodin documente l'usage des machines d'agrandissement dérivées de l'invention de Collas de 1830 et le travail d'Henri Lebossé à partir de 1894. Le changement d'échelle devient un outil de composition, distinct d'une simple copie mécanique. Les modèles, moules et fragments relient plusieurs métiers et plusieurs générations d'objets. L'attribution artistique ne dispense pas de documenter les praticiens et les transformations matérielles.",
+            "en": "Musée Rodin documents enlargement machines derived from Collas's 1830 invention and Henri Lebossé's work from 1894. Scaling becomes a compositional tool distinct from mechanical copying. Models, moulds and fragments link several crafts and generations of objects. Artistic attribution does not dispense with documenting practitioners and material transformations."
+          },
+          "refs": [
+            23,
+            24,
+            25,
+            26,
+            32
           ]
         }
       ]
