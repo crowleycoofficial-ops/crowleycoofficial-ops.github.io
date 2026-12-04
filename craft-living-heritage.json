@@ -680,6 +680,435 @@
       "status": "editorial-synthesis",
       "version": "1.0",
       "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-011",
+      "slug": "archeologie-cognitive-intelligence-materielle",
+      "title": {
+        "fr": "Archéologie cognitive et intelligence matérielle",
+        "en": "Cognitive archaeology and material intelligence"
+      },
+      "summary": {
+        "fr": "Étudier les inférences entre vestiges matériels, comportements et cognition.",
+        "en": "Studying inferences between material remains, behavior and cognition."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Vestiges et inférences",
+            "en": "Remains and inference"
+          },
+          "text": {
+            "fr": "Les artefacts constituent des traces matérielles d'activités passées. Stout propose de renforcer les liens inférentiels entre traces archéologiques, comportements et mécanismes cognitifs ou culturels. Une forme conservée ne révèle pas directement les intentions de son auteur.",
+            "en": "Artifacts preserve material traces of past activity. Stout advocates stronger inferential links between archaeological traces, behavior and cognitive or cultural mechanisms. A surviving form does not directly reveal its maker's intentions."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Comparaisons contemporaines",
+            "en": "Contemporary comparisons"
+          },
+          "text": {
+            "fr": "Les recherches de Stout et Chaminade rapprochent certaines dimensions de l'action orientée vers un but, de l'usage des outils et du langage. Ces rapprochements reposent sur des études contemporaines et des hypothèses évolutives, non sur une observation directe du cerveau des populations préhistoriques.",
+            "en": "Stout and Chaminade relate aspects of goal-directed action, tool use and language. These comparisons rely on contemporary studies and evolutionary hypotheses, not direct observations of prehistoric brains."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Niveaux de preuve",
+            "en": "Evidence levels"
+          },
+          "text": {
+            "fr": "Distinguer ce qui est matériellement observé, les comportements compatibles avec les vestiges et les interprétations cognitives. Une hypothèse doit rendre compte des alternatives et de la conservation différentielle des matériaux. Aucun examen original d'artefact ni étude cérébrale n'est présenté ici.",
+            "en": "Distinguish material observations, behaviors compatible with the remains and cognitive interpretations. A hypothesis should account for alternatives and differential material preservation. No original artifact examination or brain study is presented here."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stout (2011) — Stone toolmaking and the evolution of human culture and cognition",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3049103/"
+        },
+        {
+          "title": "Stout & Chaminade (2012) — Stone tools, language and the brain in human evolution",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3223784/"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "craft/living-heritage/connaissances-tacites-memoire",
+        "research/methodology"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-012",
+      "slug": "evolution-outils-chronologie",
+      "title": {
+        "fr": "Évolution historique des outils : chronologies et discontinuités",
+        "en": "Historical evolution of tools: chronology and discontinuities"
+      },
+      "summary": {
+        "fr": "Relire les jalons archéologiques sans imposer une évolution linéaire.",
+        "en": "Revisiting archaeological milestones without imposing linear evolution."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Repères anciens",
+            "en": "Early milestones"
+          },
+          "text": {
+            "fr": "Les artefacts de Lomekwi 3 au Kenya, décrits en 2015, sont datés d'environ 3,3 millions d'années. Cette découverte repousse la chronologie documentée des outils lithiques. L'identité biologique précise de leurs producteurs ne découle pas de leur ancienneté seule.",
+            "en": "Artifacts from Lomekwi 3 in Kenya, reported in 2015, date to approximately 3.3 million years ago. This discovery extends the documented chronology of lithic tools. Their age alone does not establish the precise biological identity of their makers."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Diversité des trajectoires",
+            "en": "Diverse trajectories"
+          },
+          "text": {
+            "fr": "Les études du Lomekwien et de l'Oldowayen examinent les variations entre assemblages, contextes et périodes. Une catégorie archéologique n'est ni une mesure universelle d'intelligence ni une étape obligatoire suivie par toutes les populations.",
+            "en": "Studies of the Lomekwian and Oldowan examine variation across assemblages, contexts and periods. An archaeological category is neither a universal measure of intelligence nor a compulsory stage followed by every population."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Limites des archives",
+            "en": "Archive limitations"
+          },
+          "text": {
+            "fr": "La pierre se conserve généralement mieux que nombre de matières organiques. La chronologie des vestiges conservés ne constitue donc pas une histoire exhaustive des techniques. Distinguer datation du contexte, attribution culturelle et interprétation fonctionnelle.",
+            "en": "Stone generally survives better than many organic materials. The chronology of preserved remains is therefore not a complete history of technology. Distinguish context dating, cultural attribution and functional interpretation."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Harmand et al. (2015) — 3.3-million-year-old stone tools from Lomekwi 3",
+          "url": "https://www.nature.com/articles/nature14464"
+        },
+        {
+          "title": "The First Million Years of Technology: The Lomekwian and the Early Oldowan",
+          "url": "https://doi.org/10.1146/annurev-anthro-071923-112250"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "craft/living-heritage/archeologie-experimentale"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-013",
+      "slug": "anthropologie-chaines-operatoires",
+      "title": {
+        "fr": "Anthropologie des techniques et chaînes opératoires",
+        "en": "Anthropology of technology and chaînes opératoires"
+      },
+      "summary": {
+        "fr": "Représenter les trajectoires matérielles et sociales des objets.",
+        "en": "Representing material and social trajectories of objects."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Concept documentaire",
+            "en": "Documentary concept"
+          },
+          "text": {
+            "fr": "La chaîne opératoire est une approche analytique des transformations techniques et des décisions qui les accompagnent. Elle peut porter sur le cycle de vie d'un objet, depuis les matières jusqu'à l'usage, la réparation et l'abandon. L'ordre reconstruit dépend des preuves disponibles.",
+            "en": "The chaîne opératoire is an analytical approach to technical transformations and associated decisions. It can address an object's life cycle from materials through use, repair and discard. Reconstructed order depends on available evidence."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple patrimonial",
+            "en": "Heritage example"
+          },
+          "text": {
+            "fr": "Pour une céramique décorative de musée, une notice peut distinguer matière identifiée, traces visibles, contexte de découverte et interventions de conservation documentées. Les phases non attestées restent inconnues ; une chaîne descriptive ne constitue pas un manuel de fabrication.",
+            "en": "For a decorative museum ceramic, a record can distinguish identified material, visible traces, discovery context and documented conservation interventions. Unattested stages remain unknown; a descriptive chain is not a manufacturing manual."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Pluralité des acteurs",
+            "en": "Multiple participants"
+          },
+          "text": {
+            "fr": "Les transformations d'un objet peuvent engager plusieurs personnes et organisations. Documenter séparément les rôles attestés, les relations d'approvisionnement connues et les hypothèses permet de ne pas attribuer toute l'histoire d'un objet à un seul producteur.",
+            "en": "Object transformations may involve several people and organizations. Separately recording attested roles, known supply relationships and hypotheses avoids attributing an object's entire history to one maker."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chaîne opératoire in lithic analysis: definition, concept, and applications (2009)",
+          "url": "https://www.anthropol.ac.cn/EN/Y2009/V28/I02/201"
+        },
+        {
+          "title": "UNESCO — Traditional craftsmanship",
+          "url": "https://ich.unesco.org/en/traditional-craftsmanship-00057"
+        }
+      ],
+      "related": [
+        "craft/glass-ceramics",
+        "craft/works",
+        "craft/living-heritage/patrimoine-vivant"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-014",
+      "slug": "transmission-culturelle-cumulative",
+      "title": {
+        "fr": "Transmission culturelle cumulative : critères et limites",
+        "en": "Cumulative cultural transmission: criteria and limits"
+      },
+      "summary": {
+        "fr": "Distinguer conservation, variation, transmission et amélioration.",
+        "en": "Distinguishing preservation, variation, transmission and improvement."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Critères de cumul",
+            "en": "Cumulative criteria"
+          },
+          "text": {
+            "fr": "Mesoudi et Thornton proposent des critères centraux distinguant évolution cumulative et simple diffusion culturelle : modification, transmission sociale, amélioration selon un critère et répétition du processus. Les critères étendus font l'objet de débats distincts.",
+            "en": "Mesoudi and Thornton propose core criteria distinguishing cumulative evolution from mere cultural diffusion: modification, social transmission, improvement by a criterion and repetition of the process. Extended criteria remain subject to separate debate."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Évaluer le changement",
+            "en": "Assessing change"
+          },
+          "text": {
+            "fr": "Une modification peut améliorer un résultat selon un critère et le dégrader selon un autre. Une préférence esthétique ou une variation historique n'est donc pas automatiquement un progrès technique. Le critère de comparaison doit être précisé.",
+            "en": "A modification may improve an outcome by one criterion and worsen it by another. An aesthetic preference or historical variation is therefore not automatically technical progress. The comparison criterion must be specified."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Continuité et perte",
+            "en": "Continuity and loss"
+          },
+          "text": {
+            "fr": "La conservation des savoir-faire dépend également des communautés qui les transmettent. Une archive écrite ne garantit pas la persistance d'une compétence pratique. La disparition d'une pratique peut résulter de ruptures de transmission ou de changements de contexte.",
+            "en": "Skill preservation also depends on the communities that transmit it. A written archive does not guarantee persistence of practical competence. Practice may disappear through breaks in transmission or changing contexts."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mesoudi & Thornton (2018) — What is cumulative cultural evolution?",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015846/"
+        },
+        {
+          "title": "UNESCO — Traditional craftsmanship",
+          "url": "https://ich.unesco.org/en/traditional-craftsmanship-00057"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/pedagogie-metiers",
+        "craft/living-heritage/connaissances-tacites-memoire"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-015",
+      "slug": "reconstruction-connaissances-perdues",
+      "title": {
+        "fr": "Archéologie expérimentale et reconstruction des connaissances perdues",
+        "en": "Experimental archaeology and reconstruction of lost knowledge"
+      },
+      "summary": {
+        "fr": "Distinguer faisabilité expérimentale, reconstruction et attribution historique.",
+        "en": "Distinguishing experimental feasibility, reconstruction and historical attribution."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Catégories de recherche",
+            "en": "Research categories"
+          },
+          "text": {
+            "fr": "La littérature EXARC discute la distinction entre expérience, simulation et reconstruction. Une reconstruction peut matérialiser une hypothèse ; une expérience cherche à examiner une question avec des conditions et critères explicites. Les objectifs doivent être précisés avant l'interprétation.",
+            "en": "EXARC literature discusses distinctions among experiment, simulation and reconstruction. A reconstruction can embody a hypothesis; an experiment examines a question under explicit conditions and criteria. Objectives must be stated before interpretation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple civil de documentation",
+            "en": "Civilian documentary example"
+          },
+          "text": {
+            "fr": "Une étude de reproduction visuelle d'un motif décoratif de céramique peut comparer des images autorisées à un modèle numérique. Les lacunes, interventions modernes et interprétations doivent être séparées des éléments attestés. Ce cas illustre la documentation, sans affirmer une restitution historique authentique.",
+            "en": "A visual reproduction study of a decorative ceramic motif may compare authorized images with a digital model. Gaps, modern interventions and interpretations must be separated from attested features. This example illustrates documentation without claiming authentic historical restoration."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Réfutabilité",
+            "en": "Falsifiability"
+          },
+          "text": {
+            "fr": "Une reconstruction plausible ne suffit pas à montrer qu'une technique particulière a effectivement été employée. Les alternatives compatibles et les limites des sources doivent être conservées. Aucun résultat expérimental original n'est rapporté dans ce dossier.",
+            "en": "A plausible reconstruction does not establish that a particular technique was actually used. Compatible alternatives and source limitations should be retained. No original experimental result is reported in this dossier."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "EXARC (2026) — Thoughts on the Concepts and Methods of Experimental Archaeology",
+          "url": "https://exarc.net/issue-2026-1/rev/thoughts-concepts-and-methods-experimental-archaeology"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/archeologie-experimentale",
+        "craft/works",
+        "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-016",
+      "slug": "coevolution-cognition-matiere-technologie",
+      "title": {
+        "fr": "Coévolution entre cognition, matière et technologie",
+        "en": "Coevolution of cognition, matter and technology"
+      },
+      "summary": {
+        "fr": "Comparer les théories de cognition située et les observations archéologiques.",
+        "en": "Comparing situated cognition theories and archaeological observations."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Engagement matériel",
+            "en": "Material engagement"
+          },
+          "text": {
+            "fr": "La théorie de l'engagement matériel de Malafouris propose de comprendre la cognition dans ses relations avec les objets et les pratiques. Elle traite les artefacts comme des composantes pertinentes de l'étude de l'activité cognitive, plutôt que comme de simples produits passifs.",
+            "en": "Malafouris's material engagement theory proposes understanding cognition through relationships with objects and practices. It treats artifacts as relevant components of cognitive activity rather than merely passive products."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Temps et transformation",
+            "en": "Time and transformation"
+          },
+          "text": {
+            "fr": "Malafouris et Gosden proposent une lecture relationnelle des transformations conjointes des pratiques et des environnements matériels. Cette approche constitue un cadre théorique, non une démonstration que les artefacts possèdent une cognition autonome.",
+            "en": "Malafouris and Gosden propose a relational account of transformations in practices and material environments. This approach is a theoretical framework, not evidence that artifacts possess autonomous cognition."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Convergence et distinction",
+            "en": "Convergence and distinction"
+          },
+          "text": {
+            "fr": "Les recherches sur les vestiges, la culture cumulative et l'engagement matériel peuvent être rapprochées sans fusionner leurs unités d'analyse. Les données archéologiques, observations comportementales et propositions théoriques doivent conserver leurs statuts respectifs. Le dossier ne valide aucun modèle cognitif de Lux Ferox.",
+            "en": "Research on remains, cumulative culture and material engagement can be compared without merging their units of analysis. Archaeological data, behavioral observations and theoretical propositions must retain their respective statuses. This dossier validates no Lux Ferox cognitive model."
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Malafouris — How Things Shape the Mind",
+          "url": "https://doi.org/10.7551/mitpress/9476.001.0001"
+        },
+        {
+          "title": "Malafouris & Gosden — Mind, time, and material engagement",
+          "url": "https://www.arch.ox.ac.uk/publication/2288812/scopus"
+        },
+        {
+          "title": "Mesoudi & Thornton (2018) — What is cumulative cultural evolution?",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015846/"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/archeologie-cognitive-intelligence-materielle",
+        "craft/living-heritage/transmission-culturelle-cumulative",
+        "craft/living-heritage/apprentissage-humain-robotique"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
     }
   ]
 }
