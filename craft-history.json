@@ -2662,6 +2662,42 @@
         {
           "title": "Collagen orientation and leather strength for selected mammals (2013)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/23298142/"
+        },
+        {
+          "title": "Fitzwilliam Museum — Shagreen, terminology record",
+          "url": "https://data.fitzmuseum.cam.ac.uk/id/terminology/term-34729"
+        },
+        {
+          "title": "Metropolitan Museum — Case, 38.145.233",
+          "url": "https://www.metmuseum.org/art/collection/search/198261"
+        },
+        {
+          "title": "Louvre — Étui à cacheter et son étui de galuchat, RFML.OA.2023.17.4",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010521923"
+        },
+        {
+          "title": "National Trust — Leather panel NT 453483.1.1",
+          "url": "https://www.nationaltrustcollections.org.uk/object/453483.1.1"
+        },
+        {
+          "title": "Centre de recherche sur la conservation — Leather and Parchment",
+          "url": "https://crc.mnhn.fr/en/leather-and-parchment-9365"
+        },
+        {
+          "title": "Generalitat de Catalunya — Leather Museum of Igualada",
+          "url": "https://patrimoni.gencat.cat/en/collection/leather-museum-igualada-and-county-anoia"
+        },
+        {
+          "title": "Deutsches Ledermuseum",
+          "url": "https://www.ledermuseum.de/"
+        },
+        {
+          "title": "Zünd — Simac Tanning Tech 2026: Digital Leather Workflows",
+          "url": "https://www.zund.com/en/news/zund-simac26"
+        },
+        {
+          "title": "Lectra — Versalis Furniture",
+          "url": "https://www.lectra.com/en/furniture/products/versalis-furniture"
         }
       ],
       "sections": [
@@ -2981,6 +3017,39 @@
             37,
             38,
             39
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. Galuchat et cuirs dorés : la peau comme surface décorative",
+            "en": "XXIV. Shagreen and gilt leather: skin as decorative surface"
+          },
+          "body": {
+            "fr": "La notice du Fitzwilliam Museum rappelle la pluralité des matières historiquement qualifiées de shagreen. Un étui français du XVIIIe siècle au Metropolitan Museum associe galuchat et velours. Le Louvre conserve un ensemble parisien daté de 1780–1782 qui combine or et galuchat vert, documentant le croisement de la maroquinerie et de l'orfèvrerie. À une autre échelle, les panneaux de cuir doré gaufré conservés à Dyrham Park illustrent l'intégration du cuir au décor architectural. Le centre de recherche sur la conservation étudie les techniques et la dégradation de ces matériaux. Ces objets documentent des usages précis, non la fréquence universelle des procédés.",
+            "en": "The Fitzwilliam Museum record recalls the variety of materials historically described as shagreen. An eighteenth-century French case at the Metropolitan Museum combines shagreen and velvet. The Louvre preserves a Parisian set dated 1780–1782 combining gold and green shagreen, documenting overlap between leatherworking and goldsmithing. At another scale, embossed gilt leather panels at Dyrham Park illustrate leather's integration into architectural decoration. The conservation research centre investigates techniques and deterioration. These objects document particular uses, not the universal prevalence of processes."
+          },
+          "refs": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. Igualada et Offenbach : de la tannerie au patrimoine industriel",
+            "en": "XXV. Igualada and Offenbach: from tanning to industrial heritage"
+          },
+          "body": {
+            "fr": "Le musée d'Igualada présente la succession des fosses de tannage et des équipements motorisés, en reliant les objets à un quartier de production. Le Deutsches Ledermuseum d'Offenbach rassemble des témoins de cultures matérielles du cuir. La mécanisation ne supprime pas les différences entre peaux ; elle introduit de nouveaux moyens de les observer et de les traiter. Les documentations industrielles de 2026 illustrent la numérisation des contours, l'analyse des défauts et la découpe assistée, sans établir l'adoption uniforme de ces systèmes par tous les ateliers. Le musée, les archives et la documentation de constructeur renseignent trois niveaux distincts d'histoire technique.",
+            "en": "Igualada's museum presents the succession of tanning pits and powered equipment, linking objects to a manufacturing district. Offenbach's Deutsches Ledermuseum brings together evidence of leather material cultures. Mechanization does not remove variation between hides; it introduces new means of observing and processing them. Industrial documentation from 2026 illustrates contour digitization, defect analysis and assisted cutting without establishing universal adoption by workshops. Museums, archives and manufacturer documentation inform three distinct levels of technical history."
+          },
+          "refs": [
+            45,
+            46,
+            47,
+            48
           ]
         }
       ]

@@ -10177,6 +10177,36 @@
           "url": "https://www.metmuseum.org/art/collection/search/40468",
           "rights": "Public Domain / The Met Open Access",
           "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/40468/1607561/main-image"
+        },
+        {
+          "title": "Case",
+          "creator": "French, maker unidentified",
+          "date": "18th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "38.145.233",
+          "url": "https://www.metmuseum.org/art/collection/search/198261",
+          "rights": "Public Domain / institutional record only",
+          "image": ""
+        },
+        {
+          "title": "Étui à cacheter et son étui de galuchat",
+          "creator": "Paris, maker not specified",
+          "date": "1780–1782",
+          "institution": "Musée du Louvre",
+          "inventory": "RFML.OA.2023.17.4",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010521923",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Leather panel",
+          "creator": "Maker unknown",
+          "date": "",
+          "institution": "National Trust, Dyrham Park",
+          "inventory": "NT 453483.1.1",
+          "url": "https://www.nationaltrustcollections.org.uk/object/453483.1.1",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -10357,6 +10387,186 @@
             "en": "Homo Faber profile: practice and teaching of moulded leather."
           },
           "url": "https://www.homofaber.com/it/artisans/sofia-haccoun-zakabloukowa-shazak-tp1ska",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Rui Daniel",
+          "country": {
+            "fr": "Portugal",
+            "en": "Portugal"
+          },
+          "specialty": {
+            "fr": "Maroquinerie et cartables",
+            "en": "Leather goods and satchels"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son atelier et son enseignement à Sardoal.",
+            "en": "Homo Faber documents his workshop and teaching in Sardoal."
+          },
+          "url": "https://www.homofaber.com/en/artisans/homofaber-gjkimd",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Stefano Conticelli",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Maroquinerie et objets décoratifs",
+            "en": "Leatherwork and decorative objects"
+          },
+          "evidence": {
+            "fr": "Profil individuel Homo Faber, Castel Giorgio.",
+            "en": "Individual Homo Faber profile, Castel Giorgio."
+          },
+          "url": "https://www.homofaber.com/en/artisans/stefano-conticelli-leatherworking-italy",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Shanti Ganesha",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Maroquinerie, couture sellier",
+            "en": "Leather goods, saddle stitching"
+          },
+          "evidence": {
+            "fr": "Homo Faber décrit ses assemblages cousus et son atelier vénitien.",
+            "en": "Homo Faber describes stitched objects and her Venetian workshop."
+          },
+          "url": "https://www.homofaber.com/en/artisans/shanti-ganesha-aleozv",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Francisco López González",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Sellerie et maroquinerie",
+            "en": "Saddlery and leather goods"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber de l'atelier familial de Séville.",
+            "en": "Homo Faber profile of the family workshop in Seville."
+          },
+          "url": "https://www.homofaber.com/it/artisans/francisco-lpez-gonzlez-leatherworking-spain",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Sofie Kleppe",
+          "country": {
+            "fr": "Norvège",
+            "en": "Norway"
+          },
+          "specialty": {
+            "fr": "Travail du cuir",
+            "en": "Leatherworking"
+          },
+          "evidence": {
+            "fr": "Profil individuel Homo Faber, Vågå ; activité d'enseignement documentée.",
+            "en": "Individual Homo Faber profile, Vågå; teaching documented."
+          },
+          "url": "https://www.homofaber.com/en/artisans/sofie_kleppe-leatherworking-v%C3%A5g%C3%A5",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Marie Barthès",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Travail artistique du cuir",
+            "en": "Artistic leatherworking"
+          },
+          "evidence": {
+            "fr": "Notice Homo Faber à Montreuil ; parcours initial en sculpture.",
+            "en": "Homo Faber record in Montreuil; earlier sculpture practice."
+          },
+          "url": "https://2022.homofaber.com/en/discover/artisans-marie-barthes",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Kyoko Morita",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Sacs cousus main",
+            "en": "Hand-stitched bags"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : formation à Florence et géométries de sacs.",
+            "en": "Homo Faber profile: Florence training and bag geometries."
+          },
+          "url": "https://www.homofaber.com/en/artisans/kyoko_morita-bag_making-florence",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Kathrin Heubeck",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Sacs et accessoires",
+            "en": "Bags and accessories"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Munich, spécialisé dans la maroquinerie.",
+            "en": "Homo Faber profile in Munich, specializing in leather goods."
+          },
+          "url": "https://www.homofaber.com/en/artisans/heubeck-kathrin-fd5coz",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Hasmik Soghomonyan & Mikayel Torosyan",
+          "country": {
+            "fr": "Arménie",
+            "en": "Armenia"
+          },
+          "specialty": {
+            "fr": "Cuir et métal, maroquinerie",
+            "en": "Leather and metal, leather goods"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber de l'atelier de Dilijan, proposant aussi des cours.",
+            "en": "Homo Faber collective profile of the Dilijan workshop, also offering classes."
+          },
+          "url": "https://www.homofaber.com/en/artisans/hasmik-soghomonyan--torosyan-mikayel-ow1rmv",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Carol Mkhatshwa",
+          "country": {
+            "fr": "Eswatini",
+            "en": "Eswatini"
+          },
+          "specialty": {
+            "fr": "Maroquinerie",
+            "en": "Leather goods"
+          },
+          "evidence": {
+            "fr": "Notice d'objet Homo Faber : sac de type cartable ; localisation Manzini. Profil individuel non examiné.",
+            "en": "Homo Faber object record: satchel; location Manzini. Individual profile not examined."
+          },
+          "url": "https://www.homofaber.com/en/objects/a1VTG000000kX102AE",
           "status": "contemporary",
           "checked": "2026-12-04"
         }
@@ -10579,6 +10789,275 @@
             {
               "title": "CTC — Physical tests and analyses for leather",
               "url": "https://www.ctcgroupe.com/en/our-expertises/raw-hide-tannery/analysis-and-testing/physical-tests-and-analyses-for-leather-586-1.html"
+            }
+          ]
+        },
+        {
+          "id": "world-leather-types",
+          "title": {
+            "fr": "Typologie mondiale des cuirs et peaux",
+            "en": "Global typology of leather and skins"
+          },
+          "body": {
+            "fr": "Une typologie exploitable sépare espèce, région anatomique, structure (fleur ou croûte), tannage et finition. Bovin et veau, chèvre, mouton, porc et équidé constituent des familles biologiques distinctes, mais les termes commerciaux comme pleine fleur, nubuck ou cuir velours décrivent surtout le traitement et la surface. Les matériaux de même espèce peuvent présenter des propriétés très différentes. Le parchemin est une peau préparée, séchée sous tension, généralement non tannée ; il n'est pas assimilable à du cuir végétal. En atelier, comparer une fiche matière indiquant origine, épaisseur, orientation, souplesse, état de surface, résistance à la déchirure et compatibilité avec les finitions. L'identification visuelle seule ne garantit ni l'espèce ni le procédé.",
+            "en": "A usable typology separates species, anatomical region, structure (grain or split), tannage and finish. Cattle and calf, goat, sheep, pig and equine skins form distinct biological families, but commercial terms such as full grain, nubuck and suede primarily describe processing and surface. Materials from the same species can have very different properties. Parchment is prepared skin dried under tension, generally untanned; it is not vegetable-tanned leather. In workshops, compare material records specifying provenance, thickness, direction, flexibility, surface, tear resistance and finish compatibility. Visual identification alone establishes neither species nor process."
+          },
+          "sources": [
+            {
+              "title": "Centre de recherche sur la conservation — Leather and Parchment",
+              "url": "https://crc.mnhn.fr/en/leather-and-parchment-9365"
+            },
+            {
+              "title": "University of Hamburg CSMC — Leather and Parchment",
+              "url": "https://www.csmc.uni-hamburg.de/profiling-guide/materials/writing-surfaces/leather-parchment.html"
+            },
+            {
+              "title": "Horween — Leather",
+              "url": "https://www.horween.com/leather"
+            }
+          ]
+        },
+        {
+          "id": "specialty-leathers",
+          "title": {
+            "fr": "Cuirs spécialisés : cordovan, galuchat et peaux de poisson",
+            "en": "Specialty leathers: cordovan, shagreen and fish skins"
+          },
+          "body": {
+            "fr": "Le shell cordovan moderne correspond à une zone fibreuse particulière de la croupe équine, et non à toute peau de cheval ou à une simple couleur. Le terme galuchat a désigné différents matériaux historiques ; les collections identifient notamment des peaux de raie, sans que toute notice établisse l'espèce. Le galuchat présente une topographie particulière qui affecte coupe, raccord et finition. Les recherches sur le tambaqui et le mérou montrent que les propriétés des cuirs de poisson dépendent de la morphologie, du sens et du procédé étudiés. La valorisation de coproduits est une hypothèse à vérifier à l'échelle de la filière. Pour les peaux de faune sauvage, identifier l'espèce scientifique et vérifier provenance, documents, restrictions applicables et CITES selon le territoire ; le nom commercial ne suffit pas. Les notices historiques ne constituent pas des sources d'approvisionnement.",
+            "en": "Modern shell cordovan derives from a specific fibrous region of an equine rump, not an entire horsehide or simply a colour. Shagreen has denoted different historical materials; collections identify ray skins among them without every record establishing the species. Its distinctive surface affects cutting, joining and finishing. Research on tambaqui and grouper shows that fish leather properties depend on morphology, direction and process. By-product valorization is a hypothesis requiring supply-chain assessment. For wildlife skins, identify the scientific species and verify provenance, documentation, applicable restrictions and CITES according to jurisdiction; trade names are insufficient. Historical records are not sourcing references."
+          },
+          "sources": [
+            {
+              "title": "Horween — Leather",
+              "url": "https://www.horween.com/leather"
+            },
+            {
+              "title": "Fitzwilliam Museum — Shagreen, terminology record",
+              "url": "https://data.fitzmuseum.cam.ac.uk/id/terminology/term-34729"
+            },
+            {
+              "title": "Metropolitan Museum — Case, 38.145.233",
+              "url": "https://www.metmuseum.org/art/collection/search/198261"
+            },
+            {
+              "title": "Louvre — Étui à cacheter et son étui de galuchat, RFML.OA.2023.17.4",
+              "url": "https://collections.louvre.fr/ark:/53355/cl010521923"
+            },
+            {
+              "title": "Tambaqui Leather Tanning: A Study on the Influence of Skin Morphology on the Physical-Mechanical Properties of Leather (2024)",
+              "url": "https://journals.uc.edu/index.php/JALCA/article/view/8326"
+            },
+            {
+              "title": "Increasing Functionality of Fish Leather by Chemical Surface Modifications (2023)",
+              "url": "https://www.mdpi.com/2073-4360/15/19/3904"
+            },
+            {
+              "title": "Sustainable valorization of tomato grouper skin waste into chrome free leather (2026)",
+              "url": "https://link.springer.com/article/10.1007/s44509-026-00042-y"
+            },
+            {
+              "title": "CITES — Checklist of CITES Species",
+              "url": "https://checklist.cites.org/"
+            }
+          ]
+        },
+        {
+          "id": "tanning-historical-industrial",
+          "title": {
+            "fr": "Tannage historique et procédés industriels modernes",
+            "en": "Historical tanning and modern industrial processes"
+          },
+          "body": {
+            "fr": "Les fosses à tannins, les traitements à l'huile, les traitements à l'alun et les foulons industriels correspondent à des traditions et procédés différents ; les traitements à l'alun ne sont pas équivalents à tous les tannages stables à l'eau. Igualada documente la transition de la fosse aux machines motorisées. L'industrie distingue préparation, tannage, retannage et finition, avec des flux de matières et d'énergie différents. Les alternatives au chrome doivent être comparées sur la stabilité hydrothermique, la teignabilité, les propriétés physiques, l'effluent, le coût et la durée de vie ; une appellation sans chrome ne suffit pas à démontrer un bénéfice environnemental global. Les revues et études citées éclairent ces compromis, sans constituer des fiches de fabrication ni établir des performances universelles.",
+            "en": "Tannin pits, oil treatments, alum tawing and industrial drums represent distinct traditions and processes; alum tawing is not equivalent to every water-stable tannage. Igualada documents the transition from pits to powered machinery. Industry separates preparation, tanning, retanning and finishing, with different material and energy flows. Chromium alternatives must be compared for hydrothermal stability, dyeability, physical properties, effluent, cost and service life; a chromium-free label alone does not demonstrate overall environmental benefit. The cited studies and reviews illuminate trade-offs without constituting manufacturing specifications or universal performance claims."
+          },
+          "sources": [
+            {
+              "title": "Generalitat de Catalunya — Leather Museum of Igualada",
+              "url": "https://patrimoni.gencat.cat/en/collection/leather-museum-igualada-and-county-anoia"
+            },
+            {
+              "title": "A review of the green chemistry approaches to leather tanning in imparting sustainable leather manufacturing (2023)",
+              "url": "https://doi.org/10.1039/D3GC02948D"
+            },
+            {
+              "title": "Studies on conglomeration of post tanning chemicals and process float effect on leather characteristics (2026)",
+              "url": "https://link.springer.com/article/10.1007/s44371-026-01108-3"
+            },
+            {
+              "title": "Centre de recherche sur la conservation — Leather and Parchment",
+              "url": "https://crc.mnhn.fr/en/leather-and-parchment-9365"
+            }
+          ]
+        },
+        {
+          "id": "leather-colour-finishes",
+          "title": {
+            "fr": "Chimie des teintures, pigments et finitions",
+            "en": "Chemistry of dyes, pigments and finishes"
+          },
+          "body": {
+            "fr": "Les colorants se répartissent dans le matériau selon leur affinité chimique et les conditions du bain ; les pigments sont des particules généralement incorporées à une couche de finition avec liant. Les finitions combinent, selon formulation, couches de base, pigments, résines, cires et couches protectrices. Distinguer pénétration, uniformité, tenue à la lumière, transfert sous frottement ou transpiration et adhérence du film. Pour une caractérisation instrumentale, spécifier illuminant, observateur, géométrie et état de surface ; la différence CIELAB ΔE*ab = √(ΔL*² + Δa*² + Δb*²) ne résume pas à elle seule texture, brillant ou métamérisme. Exemple fictif : écarts 2, 1 et 2 donnent ΔE*ab = 3. Ce nombre n'est ni une mesure ni une tolérance d'acceptation. Les méthodes historiques de teinture des peaux de poisson sont documentées séparément des procédés industriels.",
+            "en": "Dyes distribute within the material according to chemical affinity and bath conditions; pigments are particles generally incorporated into a binder-based finish. Depending on formulation, finishing combines base layers, pigments, resins, waxes and protective coats. Distinguish penetration, uniformity, light fastness, rubbing or perspiration transfer and film adhesion. For instrumental characterization specify illuminant, observer, geometry and surface condition; CIELAB difference ΔE*ab = √(ΔL*² + Δa*² + Δb*²) does not capture texture, gloss or metamerism alone. Fictitious example: differences of 2, 1 and 2 give ΔE*ab = 3. This is neither a measurement nor an acceptance tolerance. Historical fish-skin dyeing methods are documented separately from industrial processes."
+          },
+          "sources": [
+            {
+              "title": "Royal Society of Chemistry — Dyeing",
+              "url": "https://books.rsc.org/books/monograph/773/chapter-abstract/505057/Dyeing"
+            },
+            {
+              "title": "Traditional Fish Leather Dyeing Methods with Indigenous Arctic Plants (2024)",
+              "url": "https://www.mdpi.com/2571-9408/7/7/173"
+            },
+            {
+              "title": "CTC — Adhesion of finishing",
+              "url": "https://www.ctcgroupe.com/en/laboratory-analysis-test/90/adhesion-of-finishing.html"
+            },
+            {
+              "title": "CTC — Color fastness to perspiration",
+              "url": "https://www.ctcgroupe.com/en/laboratory-analysis-testing.html?action=rechercheAvancee&rechercheNorme=28"
+            },
+            {
+              "title": "Studies on conglomeration of post tanning chemicals and process float effect on leather characteristics (2026)",
+              "url": "https://link.springer.com/article/10.1007/s44371-026-01108-3"
+            }
+          ]
+        },
+        {
+          "id": "leather-adhesives",
+          "title": {
+            "fr": "Colles et assemblages multi-matériaux",
+            "en": "Adhesives and multi-material joints"
+          },
+          "body": {
+            "fr": "Les familles employées dans les industries du cuir comprennent notamment des colles de contact, dispersions aqueuses, polyuréthanes et thermofusibles. La résistance dépend des substrats, de la mouillabilité, de la porosité, des traitements de surface, du séchage et des conditions d'usage. Distinguer rupture adhésive à l'interface et rupture cohésive dans la colle ou le substrat. Le pelage et le cisaillement sollicitent différemment un joint ; τ = F/A est seulement une contrainte moyenne nominale de cisaillement, qui ignore les concentrations aux bords. Une étude de collage de semelles ne valide pas directement une poignée de sac ou un harnais. Les dispersions aqueuses ne sont pas automatiquement dépourvues de dangers ; consulter les fiches techniques et de sécurité. Les formulations de recherche à base de déchets de cuir sont des résultats expérimentaux à évaluer, non des produits disponibles présumés.",
+            "en": "Adhesive families used in leather industries include contact adhesives, aqueous dispersions, polyurethanes and hot melts. Strength depends on substrates, wettability, porosity, surface preparation, drying and use conditions. Distinguish adhesive failure at the interface from cohesive failure in the adhesive or substrate. Peel and shear load a joint differently; τ = F/A is only nominal mean shear stress and ignores edge concentrations. Shoe-sole bonding research does not directly validate a bag handle or harness. Waterborne dispersions are not automatically hazard-free; consult technical and safety data sheets. Research formulations using leather waste are experimental findings to assess, not presumed available products."
+          },
+          "sources": [
+            {
+              "title": "Adhesives in the Footwear Industry: A Critical Review (2022)",
+              "url": "https://raajournal.com/menuscript/index.php/raajournal/article/view/168"
+            },
+            {
+              "title": "Effect of the surface treatment in polyurethane and natural leather for the footwear industry",
+              "url": "https://doi.org/10.1002/mawe.201400277"
+            },
+            {
+              "title": "Harnessing Leather Waste in Low-Temperature-Curing Waterborne Adhesives for Leather With Thermal Energy Storage Properties (2026)",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1002/app.71682"
+            }
+          ]
+        },
+        {
+          "id": "leather-hardware",
+          "title": {
+            "fr": "Bouclerie, riveterie et accessoires métalliques",
+            "en": "Buckles, rivets and metal fittings"
+          },
+          "body": {
+            "fr": "Les accessoires comprennent boucles, anneaux, fermoirs, rivets, vis de maroquinerie et pièces de fermeture. Distinguer quincaillerie décorative et pièce porteuse. Laiton, acier, inox et alliages de zinc offrent des compromis de masse, résistance, corrosion, aptitude au formage et finition. Une interface cuir-métal doit être évaluée pour abrasion, corrosion, jeu, déformation et vieillissement sous humidité. Les perforations et arêtes créent des concentrations de contrainte dans le cuir. Un essai de fixation d'une boucle mesure un assemblage précis ; il ne valide pas un équipement équestre complet. Prévoir inspection des zones de contact, remplacement des accessoires lorsque possible et documentation de la nuance et du revêtement ; distinguer une finition visuellement dorée du métal massif.",
+            "en": "Fittings include buckles, rings, clasps, rivets, leathercraft screws and closures. Distinguish decorative from load-bearing hardware. Brass, steel, stainless steel and zinc alloys trade off mass, strength, corrosion, formability and finish. Evaluate leather-metal interfaces for abrasion, corrosion, play, deformation and moisture ageing. Holes and edges create stress concentrations in leather. A buckle attachment test assesses a specific assembly, not complete riding equipment. Provide inspection of contact areas, replacement where feasible, and alloy and coating documentation; distinguish a gold-coloured finish from solid metal."
+          },
+          "sources": [
+            {
+              "title": "CTC — Laboratory analysis and testing: leather goods",
+              "url": "https://www.ctcgroupe.com/en/laboratory-analysis-testing.html?action=rechercheAvancee&rechercheProduit=5"
+            },
+            {
+              "title": "CTC — Adhesion of finishing",
+              "url": "https://www.ctcgroupe.com/en/laboratory-analysis-test/90/adhesion-of-finishing.html"
+            },
+            {
+              "title": "CTC — Color fastness to perspiration",
+              "url": "https://www.ctcgroupe.com/en/laboratory-analysis-testing.html?action=rechercheAvancee&rechercheNorme=28"
+            }
+          ]
+        },
+        {
+          "id": "decorative-leather",
+          "title": {
+            "fr": "Repoussage, ciselure, gaufrage, moulage et tressage",
+            "en": "Tooling, carving, embossing, moulding and braiding"
+          },
+          "body": {
+            "fr": "Le repoussage modifie le relief local ; la ciselure ou gravure trace des motifs par action d'outils ; le gaufrage transfère un motif par pression d'une matrice ; le moulage forme un volume avec retour élastique possible. Le tressage organise des brins suivant une topologie de croisement ; ici il est traité pour poignées, bordures et décoration. Les cuirs dorés historiques combinent relief, couches métalliques et finitions, dont l'identification exige une étude de matériaux. Le National Trust conserve à Dyrham un ensemble de panneaux gaufrés. Le choix du procédé dépend du tannage, de l'épaisseur, de l'humidité, de la profondeur des motifs et de la stabilité dimensionnelle. Tester la restitution, la fissuration, la tenue après séchage et la compatibilité avec les couches de finition. Ne pas traiter une peau historique comme un matériau neuf.",
+            "en": "Tooling changes local relief; carving or incision traces patterns with tools; embossing transfers a pattern through die pressure; moulding shapes a volume with possible springback. Braiding arranges strands by crossing topology; here it is discussed for handles, edging and decoration. Historical gilt leather combines relief, metallic layers and finishes whose identification requires material analysis. The National Trust preserves embossed panels at Dyrham. Process choice depends on tannage, thickness, moisture, relief depth and dimensional stability. Test reproduction, cracking, retention after drying and finish compatibility. Do not treat historical skins as new materials."
+          },
+          "sources": [
+            {
+              "title": "Canadian Society for Creative Leathercraft — Techniques and Projects",
+              "url": "https://canadianleathercraft.org/craft/techniques/index.html"
+            },
+            {
+              "title": "National Trust — Leather panel NT 453483.1.1",
+              "url": "https://www.nationaltrustcollections.org.uk/object/453483.1.1"
+            },
+            {
+              "title": "Gilt Leather Society — Gilt Leather Hangings & Collections Worldwide",
+              "url": "https://giltleathersociety.org/gilt-leather/gilt-leather-hangings-collections-worldwide/"
+            },
+            {
+              "title": "Centre de recherche sur la conservation — Leather and Parchment",
+              "url": "https://crc.mnhn.fr/en/leather-and-parchment-9365"
+            }
+          ]
+        },
+        {
+          "id": "industrial-leather-automation",
+          "title": {
+            "fr": "Machines industrielles et automatisation de la maroquinerie",
+            "en": "Industrial machinery and leather goods automation"
+          },
+          "body": {
+            "fr": "Les postes de refente, parage, coupe, presse, couture, finition et inspection peuvent être mécanisés séparément. Les systèmes numériques de coupe associent relevé de contour, cartographie des défauts, classement des zones, placement de patrons et découpe. Un problème de nesting cherche à augmenter la surface utile sous contraintes de direction, qualité, raccord, espacement et quantité ; le rendement surfacique R = A_pièces/A_peau doit préciser ce qui est compté comme surface disponible. Exemple théorique : 1,4 m² de pièces acceptées sur 2 m² de peau donne 70 %. Comparer aussi pièces rejetées, débit, répétabilité, temps de réglage, maintenance et consommation énergétique. Lectra, Zünd, Morgan Tecnica et Teseo documentent des solutions industrielles ; les performances annoncées ne sont pas des mesures indépendantes. La reconnaissance automatisée des défauts demande une validation sur des peaux et défauts représentatifs ; un opérateur doit pouvoir examiner les erreurs.",
+            "en": "Splitting, skiving, cutting, pressing, stitching, finishing and inspection can be mechanized separately. Digital cutting systems combine contour capture, defect mapping, zone grading, pattern nesting and cutting. Nesting aims to increase usable area subject to direction, quality, matching, spacing and quantity constraints; area yield R = A_parts/A_hide must define what counts as available area. Theoretical example: 1.4 m² of accepted parts from 2 m² of hide yields 70%. Also compare rejected parts, throughput, repeatability, setup, maintenance and energy use. Lectra, Zünd, Morgan Tecnica and Teseo document industrial solutions; advertised performance is not independently measured. Automated defect recognition requires validation on representative hides and defects; operators must be able to inspect errors."
+          },
+          "sources": [
+            {
+              "title": "Lectra — Versalis Furniture",
+              "url": "https://www.lectra.com/en/furniture/products/versalis-furniture"
+            },
+            {
+              "title": "Zünd — Simac Tanning Tech 2026: Digital Leather Workflows",
+              "url": "https://www.zund.com/en/news/zund-simac26"
+            },
+            {
+              "title": "Morgan Tecnica — IN LINE solution",
+              "url": "https://www.morgantecnica.com/en/products/machinery/leather-cutting/in-line-solution/"
+            },
+            {
+              "title": "Teseo — Cutting Systems",
+              "url": "https://teseo.com/en/products/?cat=leathergoods"
+            }
+          ]
+        },
+        {
+          "id": "leather-supply-chain",
+          "title": {
+            "fr": "Filières, fournisseurs et traçabilité documentaire",
+            "en": "Supply chains, suppliers and documentary traceability"
+          },
+          "body": {
+            "fr": "Une chaîne de valeur peut séparer élevage ou collecte, abattage ou préparation, négoce, tannage, finition, distribution et fabrication. Les annuaires UNIC et Leather Working Group permettent d'identifier des opérateurs de la filière générale ; l'inscription à un annuaire ne prouve ni disponibilité, ni qualité, ni conformité d'un lot. Distinguer fabricant, négociant et sous-traitant. Une fiche d'achat documente espèce, origine déclarée, traitement, épaisseur, surface utile, teinte, lot, résultats d'essai et conditions commerciales. Vérifier la validité et le périmètre des certificats ; ne pas assimiler un audit de site à une analyse de cycle de vie ou une traçabilité individuelle de chaque peau. Les musées d'Igualada et d'Offenbach documentent l'histoire industrielle et matérielle, non une recommandation commerciale.",
+            "en": "A value chain may separate farming or collection, slaughter or preparation, trade, tanning, finishing, distribution and manufacturing. UNIC and Leather Working Group directories identify general-sector operators; a directory listing establishes neither availability, quality nor batch compliance. Distinguish manufacturers, traders and subcontractors. Purchasing records specify species, declared origin, treatment, thickness, usable area, colour, batch, test results and commercial terms. Verify certificate validity and scope; a site audit is not a life-cycle assessment or individual traceability of every hide. Igualada and Offenbach museums document industrial and material history, not commercial endorsements."
+          },
+          "sources": [
+            {
+              "title": "Leather Working Group — Certified Suppliers",
+              "url": "https://directory.leatherworkinggroup.com/"
+            },
+            {
+              "title": "UNIC — Aziende associate",
+              "url": "https://unic.it/aziende-associate/"
+            },
+            {
+              "title": "Deutsches Ledermuseum",
+              "url": "https://www.ledermuseum.de/"
+            },
+            {
+              "title": "Generalitat de Catalunya — Leather Museum of Igualada",
+              "url": "https://patrimoni.gencat.cat/en/collection/leather-museum-igualada-and-county-anoia"
             }
           ]
         }
@@ -10907,6 +11386,409 @@
           "description": {
             "fr": "Notice de norme relative au prélèvement et à la préparation.",
             "en": "Standard record on sampling and preparation."
+          }
+        },
+        {
+          "id": "crc-leather",
+          "title": "Centre de recherche sur la conservation — Leather and Parchment",
+          "url": "https://crc.mnhn.fr/en/leather-and-parchment-9365",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Identification des espèces, tannage et dégradation du collagène.",
+            "en": "Species identification, tanning and collagen deterioration."
+          }
+        },
+        {
+          "id": "hamburg-parchment",
+          "title": "University of Hamburg CSMC — Leather and Parchment",
+          "url": "https://www.csmc.uni-hamburg.de/profiling-guide/materials/writing-surfaces/leather-parchment.html",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Support d'écriture, préparation et terminologie.",
+            "en": "Writing surfaces, preparation and terminology."
+          }
+        },
+        {
+          "id": "horween-materials",
+          "title": "Horween — Leather",
+          "url": "https://www.horween.com/leather",
+          "kind": {
+            "fr": "Documentation de fabricant",
+            "en": "Manufacturer documentation"
+          },
+          "description": {
+            "fr": "Documentation fabricant sur le shell cordovan et différentes familles de cuir.",
+            "en": "Manufacturer documentation on shell cordovan and leather families."
+          }
+        },
+        {
+          "id": "fish-tambaqui",
+          "title": "Tambaqui Leather Tanning: A Study on the Influence of Skin Morphology on the Physical-Mechanical Properties of Leather (2024)",
+          "url": "https://journals.uc.edu/index.php/JALCA/article/view/8326",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Comparaison expérimentale de directions de prélèvement.",
+            "en": "Experimental comparison of specimen directions."
+          }
+        },
+        {
+          "id": "fish-surface",
+          "title": "Increasing Functionality of Fish Leather by Chemical Surface Modifications (2023)",
+          "url": "https://www.mdpi.com/2073-4360/15/19/3904",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude expérimentale de modification de surface.",
+            "en": "Experimental surface modification study."
+          }
+        },
+        {
+          "id": "grouper-leather",
+          "title": "Sustainable valorization of tomato grouper skin waste into chrome free leather (2026)",
+          "url": "https://link.springer.com/article/10.1007/s44509-026-00042-y",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de valorisation d'une espèce de poisson ; résultats spécifiques au procédé.",
+            "en": "Fish-skin valorization study; process-specific findings."
+          }
+        },
+        {
+          "id": "shagreen-definition",
+          "title": "Fitzwilliam Museum — Shagreen, terminology record",
+          "url": "https://data.fitzmuseum.cam.ac.uk/id/terminology/term-34729",
+          "kind": {
+            "fr": "Collections et musées",
+            "en": "Collections and museums"
+          },
+          "description": {
+            "fr": "Sens historique du terme galuchat et variantes.",
+            "en": "Historical meanings of shagreen and variants."
+          }
+        },
+        {
+          "id": "shagreen-met",
+          "title": "Metropolitan Museum — Case, 38.145.233",
+          "url": "https://www.metmuseum.org/art/collection/search/198261",
+          "kind": {
+            "fr": "Collections et musées",
+            "en": "Collections and museums"
+          },
+          "description": {
+            "fr": "Étui français en galuchat et velours, XVIIIe siècle.",
+            "en": "French shagreen and velvet case, eighteenth century."
+          }
+        },
+        {
+          "id": "shagreen-louvre",
+          "title": "Louvre — Étui à cacheter et son étui de galuchat, RFML.OA.2023.17.4",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010521923",
+          "kind": {
+            "fr": "Collections et musées",
+            "en": "Collections and museums"
+          },
+          "description": {
+            "fr": "Paris, 1780–1782 : or et galuchat vert.",
+            "en": "Paris, 1780–1782: gold and green shagreen."
+          }
+        },
+        {
+          "id": "cites-checklist",
+          "title": "CITES — Checklist of CITES Species",
+          "url": "https://checklist.cites.org/",
+          "kind": {
+            "fr": "Institution et réseau professionnel",
+            "en": "Institution and professional network"
+          },
+          "description": {
+            "fr": "Identification taxonomique et vérification des inscriptions ; pas une autorisation de commerce.",
+            "en": "Taxonomic identification and listing checks; not a trade authorization."
+          }
+        },
+        {
+          "id": "green-tanning",
+          "title": "A review of the green chemistry approaches to leather tanning in imparting sustainable leather manufacturing (2023)",
+          "url": "https://doi.org/10.1039/D3GC02948D",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des alternatives et compromis de propriétés, coût et procédés.",
+            "en": "Review of alternatives and trade-offs in properties, cost and processing."
+          }
+        },
+        {
+          "id": "post-tanning",
+          "title": "Studies on conglomeration of post tanning chemicals and process float effect on leather characteristics (2026)",
+          "url": "https://link.springer.com/article/10.1007/s44371-026-01108-3",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude des opérations après tannage ; résultats spécifiques aux conditions étudiées.",
+            "en": "Study of post-tanning operations; findings specific to tested conditions."
+          }
+        },
+        {
+          "id": "rsc-dyeing",
+          "title": "Royal Society of Chemistry — Dyeing",
+          "url": "https://books.rsc.org/books/monograph/773/chapter-abstract/505057/Dyeing",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Chapitre de chimie des colorants du cuir ; notice et résumé consultés.",
+            "en": "Leather dye chemistry chapter; record and abstract consulted."
+          }
+        },
+        {
+          "id": "fish-dye-heritage",
+          "title": "Traditional Fish Leather Dyeing Methods with Indigenous Arctic Plants (2024)",
+          "url": "https://www.mdpi.com/2571-9408/7/7/173",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude des pratiques de teinture et patrimoine des peaux de poisson.",
+            "en": "Study of dyeing practices and fish-skin heritage."
+          }
+        },
+        {
+          "id": "finish-adhesion",
+          "title": "CTC — Adhesion of finishing",
+          "url": "https://www.ctcgroupe.com/en/laboratory-analysis-test/90/adhesion-of-finishing.html",
+          "kind": {
+            "fr": "Institution et réseau professionnel",
+            "en": "Institution and professional network"
+          },
+          "description": {
+            "fr": "Essai de décollement de finition.",
+            "en": "Finish adhesion test."
+          }
+        },
+        {
+          "id": "colour-perspiration",
+          "title": "CTC — Color fastness to perspiration",
+          "url": "https://www.ctcgroupe.com/en/laboratory-analysis-testing.html?action=rechercheAvancee&rechercheNorme=28",
+          "kind": {
+            "fr": "Institution et réseau professionnel",
+            "en": "Institution and professional network"
+          },
+          "description": {
+            "fr": "Essai de transfert coloré sous transpiration.",
+            "en": "Colour transfer under perspiration testing."
+          }
+        },
+        {
+          "id": "footwear-adhesives",
+          "title": "Adhesives in the Footwear Industry: A Critical Review (2022)",
+          "url": "https://raajournal.com/menuscript/index.php/raajournal/article/view/168",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des familles de colles et préparation des interfaces.",
+            "en": "Review of adhesive families and interface preparation."
+          }
+        },
+        {
+          "id": "pu-bonding",
+          "title": "Effect of the surface treatment in polyurethane and natural leather for the footwear industry",
+          "url": "https://doi.org/10.1002/mawe.201400277",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude des interfaces cuir/polyuréthane.",
+            "en": "Study of leather/polyurethane interfaces."
+          }
+        },
+        {
+          "id": "waterborne-adhesives",
+          "title": "Harnessing Leather Waste in Low-Temperature-Curing Waterborne Adhesives for Leather With Thermal Energy Storage Properties (2026)",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/app.71682",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Recherche sur une formulation expérimentale ; pas un produit commercial validé.",
+            "en": "Experimental adhesive research; not a validated commercial product."
+          }
+        },
+        {
+          "id": "hardware-testing",
+          "title": "CTC — Laboratory analysis and testing: leather goods",
+          "url": "https://www.ctcgroupe.com/en/laboratory-analysis-testing.html?action=rechercheAvancee&rechercheProduit=5",
+          "kind": {
+            "fr": "Institution et réseau professionnel",
+            "en": "Institution and professional network"
+          },
+          "description": {
+            "fr": "Fixation des boucles et corrosion en présence de cuir.",
+            "en": "Buckle attachment and corrosion in contact with leather."
+          }
+        },
+        {
+          "id": "leather-craft-archive",
+          "title": "Canadian Society for Creative Leathercraft — Techniques and Projects",
+          "url": "https://canadianleathercraft.org/craft/techniques/index.html",
+          "kind": {
+            "fr": "Patrimoine et archives",
+            "en": "Heritage and archives"
+          },
+          "description": {
+            "fr": "Archives de techniques décoratives, repoussage et tressage.",
+            "en": "Archives of decorative tooling, embossing and braiding."
+          }
+        },
+        {
+          "id": "gilt-panel",
+          "title": "National Trust — Leather panel NT 453483.1.1",
+          "url": "https://www.nationaltrustcollections.org.uk/object/453483.1.1",
+          "kind": {
+            "fr": "Collections et musées",
+            "en": "Collections and museums"
+          },
+          "description": {
+            "fr": "Cuir doré gaufré de Dyrham Park ; date non établie.",
+            "en": "Embossed gilt leather at Dyrham Park; date unknown."
+          }
+        },
+        {
+          "id": "gilt-collections",
+          "title": "Gilt Leather Society — Gilt Leather Hangings & Collections Worldwide",
+          "url": "https://giltleathersociety.org/gilt-leather/gilt-leather-hangings-collections-worldwide/",
+          "kind": {
+            "fr": "Patrimoine et archives",
+            "en": "Heritage and archives"
+          },
+          "description": {
+            "fr": "Répertoire de collections de cuir doré.",
+            "en": "Directory of gilt leather collections."
+          }
+        },
+        {
+          "id": "lectra-cutting",
+          "title": "Lectra — Versalis Furniture",
+          "url": "https://www.lectra.com/en/furniture/products/versalis-furniture",
+          "kind": {
+            "fr": "Documentation de fabricant",
+            "en": "Manufacturer documentation"
+          },
+          "description": {
+            "fr": "Numérisation, placement et découpe ; documentation constructeur.",
+            "en": "Digitization, nesting and cutting; manufacturer documentation."
+          }
+        },
+        {
+          "id": "zund-simac",
+          "title": "Zünd — Simac Tanning Tech 2026: Digital Leather Workflows",
+          "url": "https://www.zund.com/en/news/zund-simac26",
+          "kind": {
+            "fr": "Documentation de fabricant",
+            "en": "Manufacturer documentation"
+          },
+          "description": {
+            "fr": "Chaîne intégrée d'inspection, logiciel et découpe ; annonce constructeur.",
+            "en": "Integrated inspection, software and cutting; manufacturer announcement."
+          }
+        },
+        {
+          "id": "morgan-cutting",
+          "title": "Morgan Tecnica — IN LINE solution",
+          "url": "https://www.morgantecnica.com/en/products/machinery/leather-cutting/in-line-solution/",
+          "kind": {
+            "fr": "Documentation de fabricant",
+            "en": "Manufacturer documentation"
+          },
+          "description": {
+            "fr": "Placement sur peau et découpe industrielle ; documentation constructeur.",
+            "en": "Hide nesting and industrial cutting; manufacturer documentation."
+          }
+        },
+        {
+          "id": "teseo-cutting",
+          "title": "Teseo — Cutting Systems",
+          "url": "https://teseo.com/en/products/?cat=leathergoods",
+          "kind": {
+            "fr": "Documentation de fabricant",
+            "en": "Manufacturer documentation"
+          },
+          "description": {
+            "fr": "Catalogue de systèmes pour prototypage et fabrication.",
+            "en": "Catalogue of prototyping and manufacturing systems."
+          }
+        },
+        {
+          "id": "igualada-museum",
+          "title": "Generalitat de Catalunya — Leather Museum of Igualada",
+          "url": "https://patrimoni.gencat.cat/en/collection/leather-museum-igualada-and-county-anoia",
+          "kind": {
+            "fr": "Collections et musées",
+            "en": "Collections and museums"
+          },
+          "description": {
+            "fr": "Histoire des ateliers et passage des fosses aux foulons.",
+            "en": "Workshop history and transition from pits to drums."
+          }
+        },
+        {
+          "id": "offenbach-museum",
+          "title": "Deutsches Ledermuseum",
+          "url": "https://www.ledermuseum.de/",
+          "kind": {
+            "fr": "Collections et musées",
+            "en": "Collections and museums"
+          },
+          "description": {
+            "fr": "Musée spécialisé dans les cultures matérielles du cuir.",
+            "en": "Museum specializing in leather material cultures."
+          }
+        },
+        {
+          "id": "lwg-directory",
+          "title": "Leather Working Group — Certified Suppliers",
+          "url": "https://directory.leatherworkinggroup.com/",
+          "kind": {
+            "fr": "Institution et réseau professionnel",
+            "en": "Institution and professional network"
+          },
+          "description": {
+            "fr": "Annuaire des opérateurs ; vérifier périmètre et validité des audits.",
+            "en": "Operator directory; verify audit scope and validity."
+          }
+        },
+        {
+          "id": "unic-directory",
+          "title": "UNIC — Aziende associate",
+          "url": "https://unic.it/aziende-associate/",
+          "kind": {
+            "fr": "Institution et réseau professionnel",
+            "en": "Institution and professional network"
+          },
+          "description": {
+            "fr": "Annuaire des entreprises associées de la filière italienne.",
+            "en": "Directory of Italian tanning industry members."
           }
         }
       ]
