@@ -90,7 +90,7 @@ def render_gallery_index(l,data,d,local):
         cards.append(f'<article class="card"><a href="{target}">{image}<h2>{h(name)}</h2></a><p>{h(count)}</p><a class="button ghost" href="{target}">{"Voir la galerie" if fr else "View gallery"} ↗</a></article>')
     if not cards:
         return '<p>'+('Aucune photographie publiée.' if fr else 'No photographs published.')+'</p>'
-    return '<section class="section"><div class="grid">'+''.join(cards)+'</div></section>'
+    return f'<p><a class="button ghost" href="{h(local(d,l+"/craft/works"))}">{"Fiches patrimoniales" if fr else "Heritage records"} ↗</a></p><section class="section"><div class="grid">'+''.join(cards)+'</div></section>'
 
 def render_portfolio(l,data,root,out,d,local,trade=None):
     return ''.join(craft_seo.portfolio(l,t,d,local) for t in portfolio_packs.gallery_categories(data) if trade is None or t['slug']==trade)

@@ -1,6 +1,7 @@
 import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
 import craft_pages
 import craft_seo
+import craft_heritage
 import book_pages
 import note_pages
 import lab_cases
@@ -19,6 +20,7 @@ data['notes']=notes['notes']
 identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','sameAs':[x['url'] for x in author['links'] if x.get('sameAs')]}
 craft=craft_pages.load(root)
 craft_seo.prepare(root,out,craft)
+heritage=craft_heritage.prepare(out,craft)
 history=craft_pages.load_history(root,craft)
 research=research_pages.load(root)
 config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
@@ -27,7 +29,7 @@ def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),'craft/profile','craft/contact',*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),'craft/profile','craft/contact',*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
@@ -75,13 +77,20 @@ for l in langs:
   elif s=='technology':body+=research_pages.hub(l,s,research,local,d)
   elif s=='about':body+=f'<section class="section"><h2>{h(author["name"])}</h2><p>{h(author["bio"][l])}</p></section>'+external_section(l,{'research','craft','technology','archive'},'Sites et profils' if fr else 'Websites and profiles')+external_section(l,{'media'},'Médias externes' if fr else 'External media')+f'<section class="section"><h2>{"Ouvrages de l’auteur" if fr else "Author’s books"}</h2>{cards(l,[dict(b,slug="books/"+b["slug"]) for b in data["books"]],d)}</section>'
   elif s=='archives':body+=f'<section class="section"><a class="button" href="{local(d,"catalogue.json")}">Catalogue JSON ↗</a> <a class="button ghost" href="{h(author["profiles"][0])}">Substack ↗</a></section>'+external_section(l,{'archive'},'Ancien site' if fr else 'Former website')
-  elif s=='craft':body+=f'<section class="section"><a class="button" href="{local(d,l+"/craft/gallery")}">{"Réalisations" if fr else "Portfolio"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/profile")}">{"Parcours" if fr else "Background"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/contact")}">Contact ↗</a></section>'+craft_pages.render_home(l,craft,local,d)+discovery.hub(l,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
+  elif s=='craft':body+=f'<section class="section"><a class="button" href="{local(d,l+"/craft/gallery")}">{"Réalisations" if fr else "Portfolio"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/works")}">{"Fiches patrimoniales" if fr else "Heritage records"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/profile")}">{"Parcours" if fr else "Background"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/contact")}">Contact ↗</a></section>'+craft_pages.render_home(l,craft,local,d)+discovery.hub(l,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
   page(l,s,x['title'][l],x['description'][l],body,[person])
  for t in craft['trades']:
   s='craft/'+t['slug']; d=out/l/s; title,desc=craft_seo.metadata(l,t)
   portfolio=t.get('portfolio',[])
   share=portfolio[0]['_seo']['path'] if portfolio else None
   page(l,s,title,desc,intro(l,title,desc)+craft_seo.trade_intro(l,t,d,local)+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+craft_pages.render_dossier(l,t['slug'],history)+(f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><p>{"François Mathieu, Du sang au spectacle : Le fouet, de la domination à l’artisanat (2026)." if fr else "François Mathieu, From Blood to Spectacle: The Whip, from Domination to Craft (2026)."}</p><a class="button ghost" href="{local(d,l+"/books/blood-to-spectacle")}">{"Consulter la fiche de l’ouvrage" if fr else "View the book record"} ↗</a></section>' if t['slug']=='whipmaking' else '')+craft_pages.render_trade(l,t,craft),[person,{'@type':'CollectionPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'about':{'@id':identity}}],share)
+ s=craft_heritage.INDEX; d=out/l/s
+ title='Fiches patrimoniales des réalisations' if fr else 'Portfolio heritage records'
+ desc='Notices photographiques bilingues, légendes originales et provenance numérique.' if fr else 'Bilingual photographic records, original captions and digital provenance.'
+ page(l,s,title,desc,intro(l,title,desc)+craft_heritage.render_index(l,heritage,craft,d,local),[person,{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ for r in heritage['records']:
+  s=r['route']; d=out/l/s; title=craft_heritage.title(l,r); desc=r['description'][l]
+  page(l,s,title,desc,intro(l,title,desc)+craft_heritage.render(l,r,d,local),craft_heritage.schema(l,r,base,person),r['photos'][0]['path'])
  s='craft/profile'; d=out/l/s
  title='L’atelier et le parcours' if fr else 'Workshop and background'
  desc='Parcours artisanal de François Mathieu, réalisations et démarche documentaire.' if fr else 'François Mathieu’s craft background, portfolio and documentary approach.'
@@ -138,8 +147,9 @@ for l in langs:
 (out/'404.html').write_text(f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>404 | Lux Ferox</title><link rel="stylesheet" href="{base}style.css"></head><body><main class="gateway"><h1>404 — Page introuvable / Page not found</h1><p><a class="button" href="{url("fr","books")}">Catalogue des livres</a> <a class="button" href="{url("en","books")}">Book catalogue</a></p><p><a href="{base}">Accueil / Home</a></p></main></body></html>',encoding='utf-8')
 (out/'index.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox</title><link rel="canonical" href="{base}"><link rel="alternate" hreflang="fr" href="{url('fr')}"><link rel="alternate" hreflang="en" href="{url('en')}"><link rel="alternate" hreflang="x-default" href="{base}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway"><span class="kicker">INDEPENDENT WORKSHOP / 001</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la">{h(motto['la'])}</p><div class="actions"><a class="button" href="fr/">Français ↗</a><a class="button ghost" href="en/" lang="en">English ↗</a></div></main></body></html>''',encoding='utf-8')
 for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json','notes.json']:(out/f).write_bytes((root/f).read_bytes())
-(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Digital laboratory results]('+base+'lab-results.json)\n- [Digital laboratory source]('+base+'lab-cases.py)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
+(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Digital laboratory results]('+base+'lab-results.json)\n- [Digital laboratory source]('+base+'lab-cases.py)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Portfolio heritage records]('+base+'craft-portfolio.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
+craft_heritage.audit(out,heritage,urls,base)
 research_pages.manifest(out,idx['version'])
 library_pages.validate(out,library_index)
 for p in assistant_corpus['passages']:
