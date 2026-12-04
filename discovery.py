@@ -34,7 +34,8 @@ LANDMARKS=[
  ('sculpture','Gandhara',5,'5–6 de n.è.','5–6 CE','Gandhara','Pakistan / Afghanistan','Asia',34.1,71.5),
  ('sculpture','Bénin : la corporation des fondeurs',2021,'2021 : restitution','2021: restitution','Benin City','Nigeria','Africa',6.34,5.62),
  ('sculpture','Madagascar :',2008,'2008 : inscription UNESCO','2008: UNESCO inscription','Hautes terres / Highlands','Madagascar','Africa',-20.5,47.3),
- ('sculpture','Camille Claudel',1884,'Vers 1884','Circa 1884','Paris','France','Europe',48.86,2.35)
+ ('sculpture','Camille Claudel',1884,'Vers 1884','Circa 1884','Paris','France','Europe',48.86,2.35),
+ ('precision-machining','Londres : Maudslay',1800,'Vers 1800','Circa 1800','London','Royaume-Uni / United Kingdom','Europe',51.51,-0.13)
 ]
 RELATIONS=[
  ('metalwork','jewellery','Métaux et histoire des ateliers','Metals and workshop history'),
@@ -51,7 +52,12 @@ RELATIONS=[
  ('glass-ceramics','sculpture','Verre sculpté et transformations céramiques','Glass sculpture and ceramic transformations'),
  ('glass-ceramics','jewellery','Émaux, verre et interfaces','Enamels, glass and interfaces'),
  ('glass-ceramics','automata-robotics','Réfractaires et protection thermique','Refractories and thermal protection'),
- ('glass-ceramics','metalwork','Fours, réfractaires et fonderie','Kilns, refractories and casting')
+ ('glass-ceramics','metalwork','Fours, réfractaires et fonderie','Kilns, refractories and casting'),
+ ('precision-machining','metalwork','Métallurgie, outils et usinabilité','Metallurgy, tools and machinability'),
+ ('precision-machining','automata-robotics','Transmissions, guidages et commande','Transmissions, guides and control'),
+ ('precision-machining','jewellery','Micromécanique et métrologie','Micromechanics and metrology'),
+ ('precision-machining','glass-ceramics','Rectification et composants techniques','Grinding and technical components'),
+ ('precision-machining','engraving','Géométrie, outils et surfaces','Geometry, tooling and surfaces')
 ]
 def records(craft,history):
     result=[]
@@ -92,7 +98,7 @@ def graph(l,names,link,relations):
     for a,b,f,e in relations:
         x,y=pos[a]; xx,yy=pos[b]
         lines.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{xx:.1f}" y2="{yy:.1f}"><title>{h(f if fr else e)}</title></line>')
-    short={'metalwork':('Forge','Metalwork'),'whipmaking':('Whipmaking','Whipmaking'),'jewellery':('Joaillerie','Jewellery'),'leatherwork':('Métiers du cuir','Leather crafts'),'engraving':('Gravure','Engraving'),'sculpture':('Sculpture','Sculpture'),'automata-robotics':('Automates','Automata'),'glass-ceramics':('Verre/céramique','Glass/ceramics')}
+    short={'metalwork':('Forge','Metalwork'),'whipmaking':('Whipmaking','Whipmaking'),'jewellery':('Joaillerie','Jewellery'),'leatherwork':('Métiers du cuir','Leather crafts'),'engraving':('Gravure','Engraving'),'sculpture':('Sculpture','Sculpture'),'automata-robotics':('Automates','Automata'),'glass-ceramics':('Verre/céramique','Glass/ceramics'),'precision-machining':('Mécanique','Precision engineering')}
     nodes=[]
     for k,(x,y) in pos.items():
         nodes.append(f'<a href="{link(k)}" aria-label="{h(names[k])}"><title>{h(names[k])}</title><rect x="{x-82:.1f}" y="{y-22:.1f}" width="164" height="44" rx="3"/><text x="{x:.1f}" y="{y+5:.1f}">{h(short[k][0 if fr else 1])}</text></a>')

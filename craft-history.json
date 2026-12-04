@@ -1,5 +1,5 @@
 {
-  "version": "0.3.25",
+  "version": "0.3.26",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -8436,6 +8436,203 @@
             193,
             196,
             197
+          ]
+        }
+      ]
+    },
+    "precision-machining": {
+      "sources": [
+        {
+          "title": "MIT — Fundamentals of Precision Product Design",
+          "url": "https://web.mit.edu/2.70/"
+        },
+        {
+          "title": "MIT — FUNdaMentals of Design",
+          "url": "https://meddevdesign.mit.edu/fundamentals-of-design/"
+        },
+        {
+          "title": "MIT Edgerton Center — Training",
+          "url": "https://edgerton.mit.edu/for-MIT-students/student-shops/edgerton-6c-student-shop/training"
+        },
+        {
+          "title": "Sandvik Coromant — Metal Cutting Technology e-learning",
+          "url": "https://videos.sandvik.coromant.com/metal-cutting-technology-e-learning"
+        },
+        {
+          "title": "Sandvik Coromant — How to improve tool life in turning",
+          "url": "https://www.sandvik.coromant.com/en-us/knowledge/general-turning/how-to-improve-tool-life-in-turning"
+        },
+        {
+          "title": "Sandvik Coromant — Dry milling or with cutting fluid",
+          "url": "https://www.sandvik.coromant.com/en-us/knowledge/milling/dry-milling-or-with-cutting-fluid"
+        },
+        {
+          "title": "Sandvik Coromant — Drilling tool maintenance and safety precautions",
+          "url": "https://www.sandvik.coromant.com/en-us/knowledge/drilling/safety-precautions-and-tool-maintenance"
+        },
+        {
+          "title": "UNITED GRINDING — Surface & Profile Grinding Solutions",
+          "url": "https://www.grinding.com/en/products-and-services/surface-profile-grinding/"
+        },
+        {
+          "title": "UNITED GRINDING — Setting up and optimizing your grinding process",
+          "url": "https://www.grinding.com/en/news-media/motion-blog/article/news/setting-up-and-optimizing-your-grinding-process-a-step-by-step-guide/"
+        },
+        {
+          "title": "THK — Ball Screw",
+          "url": "https://www.thk.com/eu/en/products/ball_screw/"
+        },
+        {
+          "title": "THK — LM Guide",
+          "url": "https://www.thk.com/us/en/products/lm_guide/"
+        },
+        {
+          "title": "SKF — Cylindrical roller bearings",
+          "url": "https://www.skf.com/us/products/super-precision-bearings/cylindrical-roller-bearings"
+        },
+        {
+          "title": "SKF — Super-precision angular contact ball bearings",
+          "url": "https://www.skf.com/group/industries/machine-tools/products-and-solutions/super-precision-angular-contact-ball-bearings-optimized-for-confined-spaces"
+        },
+        {
+          "title": "KHK — The first step of mechanism design using gears",
+          "url": "https://khkgears.net/new/gear_knowledge/the-first-step-of-mechanism-design-using-gears/"
+        },
+        {
+          "title": "KHK — Gear Design Procedure in Practical Design",
+          "url": "https://khkgears.net/new/gear_knowledge/gear-design-procedure-in-practical-design/"
+        },
+        {
+          "title": "NIST — Machine tool calibration: measurement, modeling and compensation",
+          "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+        },
+        {
+          "title": "NIST — Thermal Issues in Machine Tools",
+          "url": "https://www.nist.gov/publications/thermal-issues-machine-tools"
+        },
+        {
+          "title": "NIST — The Gage Block Handbook",
+          "url": "https://www.nist.gov/publications/gage-block-handbook"
+        },
+        {
+          "title": "NIST — Uncertainty and Dimensional Calibrations",
+          "url": "https://www.nist.gov/publications/uncertainty-and-dimensional-calibrations"
+        },
+        {
+          "title": "Renishaw — Machine calibration and optimisation",
+          "url": "https://www.renishaw.com/en/machine-calibration-and-optimisation--6330"
+        },
+        {
+          "title": "Haas — Mill control display",
+          "url": "https://haascnc.com/service/online-operator-s-manuals/mill-operator-s-manual/mill---control-display.html"
+        },
+        {
+          "title": "OSHA — Machine guarding: general requirements",
+          "url": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+        },
+        {
+          "title": "INRS — Usinage des métaux",
+          "url": "https://www.inrs.fr/media.html?refINRS=FAR+1"
+        },
+        {
+          "title": "INRS — Démarche de conception des machines",
+          "url": "https://www.inrs.fr/risques/conception-machines/demarche-conception.html"
+        },
+        {
+          "title": "Science Museum Group — Maudslay's screw-cutting lathe",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/"
+        },
+        {
+          "title": "Science Museum Group — Machine-Screw thread making tool",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46546/"
+        },
+        {
+          "title": "Science Museum Group — Whitworth Measuring Machine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8405991/whitworth-measuring-machine"
+        },
+        {
+          "title": "Science Museum Group — Horizontal boring machine with adjustable head",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8430958"
+        },
+        {
+          "title": "American Precision Museum — Frederick Howe's horizontal milling machine",
+          "url": "https://americanprecision.org/learning-resources/machine-of-the-month-frederick-howes-horizontal-milling-machine/"
+        },
+        {
+          "title": "NIST — In-process optical measurement and compensation of machine tool thermal deformations",
+          "url": "https://www.nist.gov/publications/process-optical-measurement-and-compensation-machine-tool-thermal-deformations"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "I. Londres : Maudslay et la vis de référence",
+            "en": "I. London: Maudslay and the reference screw"
+          },
+          "body": {
+            "fr": "Le tour conservé par le Science Museum Group, daté vers 1800, et l'outil d'origine des filetages illustrent la relation entre génération de surfaces et reproduction du mouvement. Ces objets documentent des contributions historiques, non l'invention unique du tour.",
+            "en": "The Science Museum Group lathe dated c.1800 and screw-thread origination tool illustrate the relationship between surface generation and motion reproduction. These objects document historical contributions, not a single invention of the lathe."
+          },
+          "refs": [
+            25,
+            26
+          ]
+        },
+        {
+          "title": {
+            "fr": "II. La fraiseuse horizontale et l'atelier mécanisé",
+            "en": "II. The horizontal mill and mechanised workshop"
+          },
+          "body": {
+            "fr": "Les archives de l'American Precision Museum sur la fraiseuse de Frederick Howe documentent l'évolution de la production mécanique et des architectures de machines au XIXe siècle. Les pièces et les machines conservées permettent de distinguer histoire matérielle et revendications de priorité.",
+            "en": "American Precision Museum records on Frederick Howe's milling machine document nineteenth-century mechanical production and machine architectures. Surviving parts and machines help distinguish material history from priority claims."
+          },
+          "refs": [
+            29
+          ]
+        },
+        {
+          "title": {
+            "fr": "III. Whitworth et la mesure d'atelier",
+            "en": "III. Whitworth and workshop measurement"
+          },
+          "body": {
+            "fr": "Le micromètre d'établi de 1889 conservé par le Science Museum Group illustre la mesure par contact et l'importance de la reproductibilité dimensionnelle. La métrologie contemporaine prolonge ce principe avec des étalons et des budgets d'incertitude.",
+            "en": "The 1889 bench micrometer held by the Science Museum Group illustrates contact measurement and dimensional reproducibility. Modern metrology extends this principle using standards and uncertainty budgets."
+          },
+          "refs": [
+            27,
+            18,
+            19
+          ]
+        },
+        {
+          "title": {
+            "fr": "IV. De l'aléseuse à la commande numérique",
+            "en": "IV. From boring machines to numerical control"
+          },
+          "body": {
+            "fr": "L'aléseuse Kearns conservée par le Science Museum Group possède un dispositif de commande numérique à cartes perforées. Elle illustre la transition du geste manuel vers des coordonnées codées, sans supprimer les contraintes géométriques et mécaniques de la machine.",
+            "en": "The Kearns boring machine held by the Science Museum Group has a punched-card numerical control system. It illustrates the transition from manual operation to coded coordinates without removing the machine's geometric and mechanical constraints."
+          },
+          "refs": [
+            28,
+            21
+          ]
+        },
+        {
+          "title": {
+            "fr": "V. Calibration et précision mesurée",
+            "en": "V. Calibration and measured precision"
+          },
+          "body": {
+            "fr": "Les publications du NIST sur les erreurs des machines-outils et la compensation thermique montrent que la précision moderne est une propriété vérifiée du système. La modélisation, la mesure et la compensation doivent rester distinctes.",
+            "en": "NIST publications on machine-tool errors and thermal compensation show that modern precision is a verified system property. Modelling, measurement and compensation must remain distinct."
+          },
+          "refs": [
+            16,
+            17,
+            30
           ]
         }
       ]
