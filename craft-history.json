@@ -2762,6 +2762,38 @@
         {
           "title": "ISO 23247-6:2026 — Digital twin composition",
           "url": "https://www.iso.org/standard/87426.html"
+        },
+        {
+          "title": "Rome et al. — Generating electricity while walking with loads (2005)",
+          "url": "https://doi.org/10.1126/science.1118058"
+        },
+        {
+          "title": "Large-area display textiles integrated with functional systems (2021)",
+          "url": "https://www.nature.com/articles/s41586-021-03295-8"
+        },
+        {
+          "title": "MIT News — Engineers create a programmable fiber (2021)",
+          "url": "https://news.mit.edu/2021/programmable-fiber-0603"
+        },
+        {
+          "title": "MIT News — Fiber computer allows apparel to run apps and “understand” the wearer (2025)",
+          "url": "https://news.mit.edu/2025/fiber-computer-allows-apparel-to-run-apps-and-understand-wearer-0226"
+        },
+        {
+          "title": "Influence of Functional Rider and Horse Asymmetries on Saddle Force Distribution During Stance and in Sitting Trot (2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31203980/"
+        },
+        {
+          "title": "Quantification of the Effect of Saddle Fitting on Rider–Horse Biomechanics Using Inertial Measurement Units (2025)",
+          "url": "https://doi.org/10.3390/s25154712"
+        },
+        {
+          "title": "High performance strain sensor based on leather activated by micro-cracking conductive layer (2023)",
+          "url": "https://doi.org/10.1186/s42825-023-00134-6"
+        },
+        {
+          "title": "A Flexible Leather-Based Sensor via the Dual In Situ Growth of Conductive Materials for Human Motion Detection (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40202454/"
         }
       ],
       "sections": [
@@ -3178,6 +3210,38 @@
             62,
             63,
             64
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXX. De la charge transportée à la fibre informatique",
+            "en": "XXX. From carried loads to computing fibres"
+          },
+          "body": {
+            "fr": "En 2005, Rome et ses collègues publient un démonstrateur de sac à charge suspendue récupérant une partie de l'énergie du mouvement. En 2021, les recherches sur les textiles électroluminescents et l'annonce du MIT d'une fibre programmable documentent deux autres directions : restitution visuelle et calcul distribué. En 2025, le MIT présente un ordinateur extensible intégré dans une fibre. Ces travaux illustrent le passage de l'objet porté comme contenant à l'objet porté comme support énergétique et informatique. Ils ne constituent pas une chronologie d'adoption uniforme dans les ateliers ni une preuve que les démonstrateurs utilisent du cuir animal.",
+            "en": "In 2005 Rome and colleagues published a suspended-load backpack demonstrator harvesting part of the energy of movement. In 2021 research on electroluminescent textiles and MIT's announcement of a programmable fibre documented two other directions: visual output and distributed computing. In 2025 MIT presented a stretchable computer integrated into a fibre. These works illustrate a transition from carried objects as containers to worn objects as energy and computing platforms. They are not a timeline of universal workshop adoption or evidence that the demonstrators use animal leather."
+          },
+          "refs": [
+            65,
+            66,
+            67,
+            68
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXI. Instrumenter la matière et l'interface équestre",
+            "en": "XXXI. Instrumenting materials and the equestrian interface"
+          },
+          "body": {
+            "fr": "Les études de pressions sous la selle puis les travaux de 2019 associant mesures de forces et cinématique montrent l'intérêt et les limites de l'instrumentation du couple cheval-cavalier. L'étude de 2025 sur les centrales inertielles ajoute une voie de mesure des modifications de selle. Parallèlement, les travaux publiés en 2023 et 2025 sur des couches conductrices et des réseaux collagéniques fonctionnalisés explorent la possibilité de transformer le cuir animal lui-même en support de détection. Ces voies sont distinctes : instrumenter une selle ne suppose pas de rendre son cuir conducteur, et un capteur sur cuir ne valide pas un équipement équestre. Les dates renvoient à des publications scientifiques, non à une diffusion industrielle établie.",
+            "en": "Studies of pressure beneath saddles and the 2019 research combining force measurements with kinematics show both the value and limitations of instrumenting horse-rider interaction. The 2025 inertial measurement study adds another route for measuring saddle modifications. In parallel, research published in 2023 and 2025 on conductive layers and functionalized collagen networks explores using animal leather itself as a sensing substrate. These paths are distinct: instrumenting a saddle does not require making its leather conductive, and a leather-based sensor does not validate equestrian equipment. Dates refer to scientific publications, not established industrial adoption."
+          },
+          "refs": [
+            69,
+            70,
+            71,
+            72
           ]
         }
       ]

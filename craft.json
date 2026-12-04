@@ -11541,6 +11541,250 @@
               "url": "https://www.iso.org/standard/87426.html"
             }
           ]
+        },
+        {
+          "id": "smart-textile-electronics",
+          "title": {
+            "fr": "Textiles intelligents et électronique souple",
+            "en": "Smart textiles and flexible electronics"
+          },
+          "body": {
+            "fr": "Les textiles électroniques intègrent conducteurs, isolants, capteurs et parfois calcul au niveau fibre, fil, trame ou module rapporté. Distinguer conduction électronique et ionique, circuits imprimés souples et composants rigides sur substrat déformable. La fibre programmable annoncée par le MIT en 2021 et son ordinateur extensible en fibre présenté en 2025 sont des démonstrateurs de recherche, distincts des produits de série. Les textiles électroluminescents offrent une autre voie de restitution. Dans un sac, une doublure textile peut porter des circuits amovibles sans modifier la nature du cuir extérieur. Évaluer résistance des connexions, rayons de pliage, humidité, nettoyage, abrasion, réparabilité et consommation. Une matière conductrice ne constitue pas un calculateur autonome ; les fonctions nécessitent une architecture d'acquisition, traitement, alimentation et communication. Les textiles ne sont jamais désignés comme cuir.",
+            "en": "Electronic textiles integrate conductors, insulators, sensors and sometimes computation at fibre, yarn, fabric or attached-module level. Distinguish electronic and ionic conduction, flexible printed circuits and rigid components on deformable substrates. MIT's programmable fibre announced in 2021 and stretchable fibre computer presented in 2025 are research demonstrators, distinct from mass-produced products. Electroluminescent textiles offer another output modality. In a bag, a textile lining may carry removable circuits without changing the nature of the exterior leather. Evaluate connection resistance, bend radius, moisture, cleaning, abrasion, repairability and energy use. A conductive material is not an autonomous computer; functions require acquisition, processing, power and communication architecture. Textiles are never designated leather."
+          },
+          "sources": [
+            {
+              "title": "From stretchable materials and functional fibers to intelligent textile sensing systems (2026)",
+              "url": "https://www.nature.com/articles/s43246-026-01333-4"
+            },
+            {
+              "title": "Sensor-embedded and electronics textiles: A review on advanced materials, manufacturing, and applications (2025)",
+              "url": "https://doi.org/10.1177/00405175251338152"
+            },
+            {
+              "title": "Sensory interactive fibers and textiles (2025)",
+              "url": "https://www.nature.com/articles/s41528-025-00398-4"
+            },
+            {
+              "title": "Ionic Conductive Textiles for Wearable Technology (2025)",
+              "url": "https://doi.org/10.1002/adma.202502140"
+            },
+            {
+              "title": "MIT News — Engineers create a programmable fiber (2021)",
+              "url": "https://news.mit.edu/2021/programmable-fiber-0603"
+            },
+            {
+              "title": "MIT News — Fiber computer allows apparel to run apps and “understand” the wearer (2025)",
+              "url": "https://news.mit.edu/2025/fiber-computer-allows-apparel-to-run-apps-and-understand-wearer-0226"
+            },
+            {
+              "title": "Large-area display textiles integrated with functional systems (2021)",
+              "url": "https://www.nature.com/articles/s41586-021-03295-8"
+            }
+          ]
+        },
+        {
+          "id": "functionalized-animal-leather",
+          "title": {
+            "fr": "Cuir animal fonctionnalisé et matériaux conducteurs",
+            "en": "Functionalized animal leather and conductive materials"
+          },
+          "body": {
+            "fr": "Le réseau collagénique d'une peau animale peut servir de support à un réseau conducteur ajouté. Les travaux de 2023 à 2026 documentent notamment une couche microfissurée sensible à la déformation, des hybrides graphène-collagène, des réseaux polypyrrole-argent et un afficheur électroluminescent intégré à un support de cuir animal. Distinguer cuir fonctionnalisé et composite multicouche : préciser support, couche active, électrodes et encapsulation. La résistance R dépend de la géométrie, des contacts et de la continuité du réseau ; l'humidité, la température et les cycles de flexion peuvent modifier le signal. Mesurer résistance initiale, variation sous déformation, dérive, transfert de substances, abrasion et stabilité après vieillissement. Les qualificatifs de biocompatibilité dans les titres scientifiques ne valent pas certification de contact cutané prolongé. Aucun traitement chimique n'a été exécuté par Lux Ferox.",
+            "en": "The collagen network of animal skin can support an added conductive network. Research from 2023 to 2026 documents microcracked strain-sensitive layers, graphene-collagen hybrids, polypyrrole-silver networks and an electroluminescent display integrated with animal leather. Distinguish functionalized leather from a multilayer composite: specify substrate, active layer, electrodes and encapsulation. Resistance R depends on geometry, contacts and network continuity; moisture, temperature and bending cycles may affect the signal. Measure initial resistance, strain response, drift, substance transfer, abrasion and ageing stability. Biocompatibility wording in scientific titles is not certification for prolonged skin contact. Lux Ferox performed no chemical treatment."
+          },
+          "sources": [
+            {
+              "title": "A Flexible Leather-Based Sensor via the Dual In Situ Growth of Conductive Materials for Human Motion Detection (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40202454/"
+            },
+            {
+              "title": "Biocompatible and Biodegradable 3D Graphene/Collagen Fiber Hybrids for High-Performance Conductive Networks and Sensors (2024)",
+              "url": "https://doi.org/10.1021/acsami.4c07412"
+            },
+            {
+              "title": "High performance strain sensor based on leather activated by micro-cracking conductive layer (2023)",
+              "url": "https://doi.org/10.1186/s42825-023-00134-6"
+            },
+            {
+              "title": "Natural leather enabled skin-friendly, multifunctional and durable flexible display with integrated electroluminescent displaying and electromagnetic interference shielding performances (2026)",
+              "url": "https://doi.org/10.1186/s42825-026-00262-9"
+            }
+          ]
+        },
+        {
+          "id": "wearable-multimodal-sensors",
+          "title": {
+            "fr": "Capteurs de pression, déformation et température",
+            "en": "Pressure, strain and temperature sensors"
+          },
+          "body": {
+            "fr": "Un capteur piézorésistif mesure une variation de résistance ; un capteur capacitif peut répondre à la distance entre électrodes, leur surface ou la permittivité ; un capteur thermique mesure une grandeur dépendant de la température. Dans un modèle plan idéal, C = ε₀ εr A/d, sous hypothèses de champ uniforme et sans effets de bord. Pour une jauge résistive, GF = (ΔR/R₀)/ε. Exemple fictif : GF = 2 à 1 % de déformation donne ΔR/R₀ = 2 %, sans prédire le comportement du cuir. Les matériaux souples peuvent présenter non-linéarité, hystérésis, dérive et sensibilité croisée à l'humidité et à la température. Calibrer chaque voie avec références indépendantes, vérifier l'incertitude et le couplage des signaux, puis tester répétabilité et réponse dynamique. Une température locale de surface ne constitue pas une température corporelle centrale. Aucun capteur Lux Ferox n'a été caractérisé.",
+            "en": "A piezoresistive sensor measures resistance change; a capacitive sensor may respond to electrode separation, area or permittivity; a thermal sensor measures a temperature-dependent quantity. In an ideal parallel-plate model, C = ε₀ εr A/d, assuming a uniform field and no edge effects. For a resistive gauge, GF = (ΔR/R₀)/ε. Fictitious example: GF = 2 at 1% strain gives ΔR/R₀ = 2%, not a prediction of leather behaviour. Flexible materials may exhibit nonlinearity, hysteresis, drift and cross-sensitivity to moisture and temperature. Calibrate each channel against independent references, assess uncertainty and signal coupling, and test repeatability and dynamic response. Local surface temperature is not core body temperature. No Lux Ferox sensor has been characterized."
+          },
+          "sources": [
+            {
+              "title": "Flexible Resistive Sensors for Wearable and Ergonomics Applications: A Systematic Review (2026)",
+              "url": "https://doi.org/10.3390/s26082563"
+            },
+            {
+              "title": "Design, Fabrication, and Application of Large-Area Flexible Pressure and Strain Sensor Arrays: A Review (2025)",
+              "url": "https://doi.org/10.3390/mi16030330"
+            },
+            {
+              "title": "A review of recent progress in flexible capacitance pressure sensors: materials design, printing methods, and applications (2025)",
+              "url": "https://doi.org/10.1007/s42114-025-01304-2"
+            },
+            {
+              "title": "Signal crosstalk in flexible dual-modal temperature–pressure sensors: Sensing mechanisms, materials design, multiscale decoupling strategies, and applications (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1385894726092880"
+            }
+          ]
+        },
+        {
+          "id": "instrumented-equestrian-saddlery",
+          "title": {
+            "fr": "Sellerie équestre instrumentée et télémétrie",
+            "en": "Instrumented equestrian saddlery and telemetry"
+          },
+          "body": {
+            "fr": "Les tapis de pression et centrales inertielles (IMU) permettent de documenter l'interaction dynamique cheval-cavalier-selle. Pour des cellules d'aire Ai et pression normale pi, la somme Σ pi Ai estime une force normale sur une surface plane idéale ; sur surface courbe elle ne représente pas automatiquement la résultante vectorielle, et ne mesure pas les efforts tangentiels. Le centre de pression projeté est Σ pi Ai ri / Σ pi Ai lorsque le dénominateur est non nul. Calibrer les capteurs, synchroniser horodatages, vérifier placement, saturation, dérive, pertes radio et fréquence d'échantillonnage selon le mouvement étudié. Une asymétrie peut provenir du cheval, du cavalier, de la selle ou de la mesure. L'étude IMU de 2025 porte sur des modifications définies et le trot ; aucune validation générale de l'ajustement n'en découle. Concevoir un instrument amovible sans point dur ni modification de la fonction porteuse ; l'évaluation professionnelle de la selle et le bien-être animal restent nécessaires. Aucun essai sur animal n'a été réalisé.",
+            "en": "Pressure mats and inertial measurement units (IMUs) can document dynamic horse-rider-saddle interaction. For cells of area Ai and normal pressure pi, Σ pi Ai estimates normal force on an ideal planar surface; on a curved surface it does not automatically represent the vector resultant and does not measure shear. Projected centre of pressure is Σ pi Ai ri / Σ pi Ai when the denominator is nonzero. Calibrate sensors, synchronize timestamps and check placement, saturation, drift, radio losses and sampling frequency for the motion studied. Asymmetry may originate in the horse, rider, saddle or measurement. The 2025 IMU study concerns predefined modifications and trotting; it does not establish universal fit validation. Design removable instrumentation without hard pressure points or changes to load-bearing function; professional saddle assessment and animal welfare remain necessary. No animal testing was performed."
+          },
+          "sources": [
+            {
+              "title": "Quantification of the Effect of Saddle Fitting on Rider–Horse Biomechanics Using Inertial Measurement Units (2025)",
+              "url": "https://doi.org/10.3390/s25154712"
+            },
+            {
+              "title": "Influence of Functional Rider and Horse Asymmetries on Saddle Force Distribution During Stance and in Sitting Trot (2019)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31203980/"
+            },
+            {
+              "title": "Evaluation of pressure distribution under an English saddle at walk, trot and canter",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/15656510/"
+            },
+            {
+              "title": "Effects of Large Saddle Panels on the Biomechanics of the Equine Back During Rising Trot: Preliminary Results",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0737080616300740"
+            }
+          ]
+        },
+        {
+          "id": "connected-leather-goods",
+          "title": {
+            "fr": "Maroquinerie connectée et électronique embarquée",
+            "en": "Connected leather goods and embedded electronics"
+          },
+          "body": {
+            "fr": "Une architecture de sac connecté peut séparer identité passive NFC, acquisition de capteurs, calcul local, communication Bluetooth Low Energy et stockage énergétique. Une étiquette passive NFC ne possède pas nécessairement de batterie et ne constitue pas un dispositif de localisation permanente. La recharge NFC utilise un apport d'énergie externe ; distinguer spécification de communication, transfert de puissance et conformité effective du produit. Concevoir modules amovibles, accès aux connecteurs, cheminement des pistes, isolation des parties métalliques et entretien sans endommager les composants. Les fonctions conceptuelles incluent inventaire volontaire, indication de charge, retour tactile et identification de produit. Les données d'un propriétaire ne doivent pas être exposées dans une étiquette lisible publiquement ; la présence d'une radio ne garantit ni confidentialité ni authentification. Mesurer autonomie, pertes de communication, résistance mécanique et durée de maintenance. Aucun appareil connecté n'a été fabriqué.",
+            "en": "A connected bag architecture may separate passive NFC identity, sensor acquisition, local computation, Bluetooth Low Energy communication and energy storage. A passive NFC tag does not necessarily have a battery and is not a continuous location device. NFC charging uses externally supplied energy; distinguish communication specifications, power transfer and actual product conformity. Design removable modules, connector access, trace routing, insulation from metal parts and maintenance without component damage. Conceptual functions include voluntary inventory, charge indication, tactile feedback and product identification. Owner data should not be exposed in a publicly readable tag; radio presence guarantees neither confidentiality nor authentication. Measure battery endurance, communication losses, mechanical resistance and maintenance time. No connected device was manufactured."
+          },
+          "sources": [
+            {
+              "title": "NFC Forum — Specifications",
+              "url": "https://nfc-forum.org/build/specifications/"
+            },
+            {
+              "title": "NFC Forum — Wireless Charging",
+              "url": "https://nfc-forum.org/build/specifications/wireless-charging/"
+            },
+            {
+              "title": "NFC Forum — Two NFC Forum Specifications Adopted as IEC Standards (2026)",
+              "url": "https://nfc-forum.org/news/2026-03-two-nfc-forum-specifications-adopted-as-iec-standards/"
+            },
+            {
+              "title": "MIT News — Fiber computer allows apparel to run apps and “understand” the wearer (2025)",
+              "url": "https://news.mit.edu/2025/fiber-computer-allows-apparel-to-run-apps-and-understand-wearer-0226"
+            },
+            {
+              "title": "Sensory interactive fibers and textiles (2025)",
+              "url": "https://www.nature.com/articles/s41528-025-00398-4"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-shape-memory",
+          "title": {
+            "fr": "Matériaux à mémoire de forme et structures adaptatives",
+            "en": "Shape-memory materials and adaptive structures"
+          },
+          "body": {
+            "fr": "Les alliages à mémoire de forme, polymères à mémoire de forme et architectures textiles programmées répondent selon des mécanismes distincts. Un alliage à transformation martensitique et un polymère à transition thermique n'ont ni les mêmes contraintes de commande ni le même comportement cyclique. Les tissus adaptatifs associent géométrie, matériau actif et structure passive. Une application conceptuelle en maroquinerie serait un compartiment reconfigurable ou un volet non porteur, non une sangle de sécurité à tension automatique. Mesurer course, force, temps de réponse et de refroidissement, température de contact, consommation, hystérésis et fatigue. Éviter les zones de pincement ou de contact chaud et prévoir un état passif sûr en cas de perte d'énergie. Ne pas extrapoler à un dispositif équestre porté sans validation spécifique. Aucun actionneur n'a été réalisé.",
+            "en": "Shape-memory alloys, shape-memory polymers and programmed textile architectures respond through distinct mechanisms. An alloy undergoing martensitic transformation and a thermally transitioning polymer have different control requirements and cyclic behaviour. Adaptive textiles combine geometry, active material and passive structure. A conceptual leather-goods application would be a reconfigurable compartment or non-load-bearing flap, not an automatically tensioning safety strap. Measure stroke, force, response and cooling time, contact temperature, consumption, hysteresis and fatigue. Avoid pinch or hot contact areas and provide a safe passive state on power loss. Do not extrapolate to wearable equestrian equipment without specific validation. No actuator was built."
+          },
+          "sources": [
+            {
+              "title": "Thermal responsive shape memory textiles for self-adaptive applications: A review (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0924424725007411"
+            },
+            {
+              "title": "Advances in shape memory alloy textiles for wearable applications: A critical review (2025)",
+              "url": "https://doi.org/10.1177/15280837251324899"
+            },
+            {
+              "title": "Shape memory alloy actuators for haptic wearables: A review (2023)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0264127523006792"
+            }
+          ]
+        },
+        {
+          "id": "soft-robotics-haptics",
+          "title": {
+            "fr": "Robotique souple et interfaces haptiques",
+            "en": "Soft robotics and haptic interfaces"
+          },
+          "body": {
+            "fr": "La robotique souple exploite la compliance des structures, notamment actionneurs pneumatiques textiles, élastomères actifs et systèmes mécaniques bistables. Les interfaces haptiques restituent une information par vibration, déplacement ou pression localisée. Les revues de 2025–2026 distinguent les compromis de volume, puissance, latence, fatigue et intégration ; la bistabilité peut réduire la consommation de maintien mais non nécessairement l'énergie de transition. Des poignées ou bretelles non porteuses instrumentées peuvent servir à étudier des notifications tactiles volontaires. Les fonctions de commande et restitution doivent rester désactivables, sans compression dangereuse ni action automatique sur un animal. Évaluer seuil de perception, discrimination, latence, faux signaux et confort avec essais adaptés. Une interface haptique n'est pas une lecture directe de l'intention. Aucun exosuit ni dispositif haptique Lux Ferox n'a été déployé.",
+            "en": "Soft robotics exploits structural compliance, including pneumatic textile actuators, active elastomers and bistable mechanical systems. Haptic interfaces convey information through vibration, displacement or localized pressure. Reviews from 2025–2026 distinguish volume, power, latency, fatigue and integration trade-offs; bistability may reduce holding power but not necessarily switching energy. Instrumented non-load-bearing handles or straps may be used to study voluntary tactile notifications. Control and output functions should be disableable without dangerous compression or automatic action on an animal. Evaluate perception threshold, discrimination, latency, false signals and comfort with appropriate tests. Haptic interfaces do not directly read intention. No Lux Ferox exosuit or haptic device was deployed."
+          },
+          "sources": [
+            {
+              "title": "Soft robotics for personalized and sustainable wearables (2025)",
+              "url": "https://www.nature.com/articles/s44222-025-00359-6"
+            },
+            {
+              "title": "Programmable Fabric-Based Soft Pneumatic Actuators for Wearables: A Review (2026)",
+              "url": "https://doi.org/10.1002/sstr.202500907"
+            },
+            {
+              "title": "Soft actuation technologies for skin-integrated haptic interfaces (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2666998626000621"
+            },
+            {
+              "title": "Bistable haptic textiles for immersive somatosensory augmentation and sensory substitution (2026)",
+              "url": "https://www.nature.com/articles/s44460-026-00120-5"
+            }
+          ]
+        },
+        {
+          "id": "wearable-harvesting-autonomy",
+          "title": {
+            "fr": "Récupération énergétique et autonomie des équipements portables",
+            "en": "Energy harvesting and wearable equipment autonomy"
+          },
+          "body": {
+            "fr": "La lumière, les gradients thermiques et le mouvement sont des sources possibles ; une architecture complète exige transduction, gestion de puissance, stockage et charge utile. Les travaux de Rome et collègues en 2005 documentent un sac à charge suspendue générateur, dans des conditions de masse et de marche particulières ; ils ne démontrent pas un rendement universel de tout sac. La récupération mécanique prélève de l'énergie à un mouvement : mesurer aussi masse, gêne et coût métabolique. Pour un bilan idéal, E = P moyenne × durée. Exemple illustratif : une récupération de 10 mW pendant 3 h fournit 30 mWh avant pertes ; à rendement net de 60 %, 18 mWh, soit 0,75 mW en moyenne sur 24 h. Une autonomie exige de comparer énergie utile, pointe de courant, veille, pertes, jours défavorables et durée de vie. Les batteries et convertisseurs doivent rester protégés, amovibles et entretenables. La récupération d'énergie ne constitue pas une source illimitée. Aucun générateur ni essai d'autonomie n'a été effectué.",
+            "en": "Light, thermal gradients and movement are possible sources; a complete architecture requires transduction, power management, storage and load. Rome and colleagues' 2005 work documents a suspended-load generating backpack under specific mass and walking conditions; it establishes no universal yield for every bag. Mechanical harvesting draws energy from movement: also measure mass, discomfort and metabolic cost. For an ideal balance, E = average power × duration. Illustrative example: harvesting 10 mW for 3 h supplies 30 mWh before losses; at 60% net efficiency, 18 mWh, or 0.75 mW averaged over 24 h. Autonomy requires comparing useful energy, peak current, standby, losses, unfavourable days and service life. Batteries and converters should remain protected, removable and serviceable. Harvesting is not an unlimited energy source. No generator or endurance test was performed."
+          },
+          "sources": [
+            {
+              "title": "Ambient energy harvesters in wearable electronics: fundamentals, methodologies, and applications (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39164735/"
+            },
+            {
+              "title": "Structure-Driven Smart Textiles for Self-Powered Wearable Systems (2026)",
+              "url": "https://doi.org/10.1002/sstr.202500910"
+            },
+            {
+              "title": "Rome et al. — Generating electricity while walking with loads (2005)",
+              "url": "https://doi.org/10.1126/science.1118058"
+            },
+            {
+              "title": "Generating electricity while walking with a medial-lateral oscillating load carriage device (2019)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31417695/"
+            }
+          ]
         }
       ],
       "resources": [
@@ -13050,6 +13294,435 @@
           "description": {
             "fr": "Notice de norme sur la composition de jumeaux ; texte intégral non consulté.",
             "en": "Standard record on twin composition; full text not consulted."
+          }
+        },
+        {
+          "id": "intelligent-textile-systems",
+          "title": "From stretchable materials and functional fibers to intelligent textile sensing systems (2026)",
+          "url": "https://www.nature.com/articles/s43246-026-01333-4",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des architectures fibre-fil-textile et intégration des capteurs.",
+            "en": "Review of fibre-yarn-textile architectures and sensor integration."
+          }
+        },
+        {
+          "id": "sensor-embedded-textiles",
+          "title": "Sensor-embedded and electronics textiles: A review on advanced materials, manufacturing, and applications (2025)",
+          "url": "https://doi.org/10.1177/00405175251338152",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Intégration des capteurs, fabrication et communications.",
+            "en": "Sensor integration, manufacturing and communications."
+          }
+        },
+        {
+          "id": "interactive-fibres",
+          "title": "Sensory interactive fibers and textiles (2025)",
+          "url": "https://www.nature.com/articles/s41528-025-00398-4",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Fibres sensorielles et interfaces interactives.",
+            "en": "Sensory fibres and interactive interfaces."
+          }
+        },
+        {
+          "id": "ionic-textiles",
+          "title": "Ionic Conductive Textiles for Wearable Technology (2025)",
+          "url": "https://doi.org/10.1002/adma.202502140",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des conducteurs ioniques et textiles.",
+            "en": "Review of ionic conductors and textiles."
+          }
+        },
+        {
+          "id": "mit-programmable-fibre",
+          "title": "MIT News — Engineers create a programmable fiber (2021)",
+          "url": "https://news.mit.edu/2021/programmable-fiber-0603",
+          "kind": {
+            "fr": "Communication institutionnelle de recherche",
+            "en": "Institutional research communication"
+          },
+          "description": {
+            "fr": "Annonce institutionnelle d'une fibre numérique programmable.",
+            "en": "Institutional report of a programmable digital fibre."
+          }
+        },
+        {
+          "id": "mit-fibre-computer",
+          "title": "MIT News — Fiber computer allows apparel to run apps and “understand” the wearer (2025)",
+          "url": "https://news.mit.edu/2025/fiber-computer-allows-apparel-to-run-apps-and-understand-wearer-0226",
+          "kind": {
+            "fr": "Communication institutionnelle de recherche",
+            "en": "Institutional research communication"
+          },
+          "description": {
+            "fr": "Démonstrateur de calcul embarqué en fibre extensible.",
+            "en": "Stretchable fibre computing demonstrator."
+          }
+        },
+        {
+          "id": "display-textile",
+          "title": "Large-area display textiles integrated with functional systems (2021)",
+          "url": "https://www.nature.com/articles/s41586-021-03295-8",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de textile électroluminescent.",
+            "en": "Electroluminescent textile demonstrator."
+          }
+        },
+        {
+          "id": "leather-conductive-pp",
+          "title": "A Flexible Leather-Based Sensor via the Dual In Situ Growth of Conductive Materials for Human Motion Detection (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40202454/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Capteur sur réseau collagénique avec polypyrrole et argent ; résultats expérimentaux.",
+            "en": "Collagen-network sensor with polypyrrole and silver; experimental findings."
+          }
+        },
+        {
+          "id": "graphene-collagen",
+          "title": "Biocompatible and Biodegradable 3D Graphene/Collagen Fiber Hybrids for High-Performance Conductive Networks and Sensors (2024)",
+          "url": "https://doi.org/10.1021/acsami.4c07412",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Réseau conducteur graphène-collagène sur cuir animal.",
+            "en": "Conductive graphene-collagen network on animal leather."
+          }
+        },
+        {
+          "id": "leather-microcrack",
+          "title": "High performance strain sensor based on leather activated by micro-cracking conductive layer (2023)",
+          "url": "https://doi.org/10.1186/s42825-023-00134-6",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Couche conductrice microfissurée et réponse à la déformation.",
+            "en": "Microcracked conductive layer and strain response."
+          }
+        },
+        {
+          "id": "leather-flex-display",
+          "title": "Natural leather enabled skin-friendly, multifunctional and durable flexible display with integrated electroluminescent displaying and electromagnetic interference shielding performances (2026)",
+          "url": "https://doi.org/10.1186/s42825-026-00262-9",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur électroluminescent sur cuir animal ; titre original, pas une certification.",
+            "en": "Animal-leather electroluminescent demonstrator; original title, not certification."
+          }
+        },
+        {
+          "id": "resistive-sensor-review",
+          "title": "Flexible Resistive Sensors for Wearable and Ergonomics Applications: A Systematic Review (2026)",
+          "url": "https://doi.org/10.3390/s26082563",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Sensibilité, répétabilité, déformation, pression, température.",
+            "en": "Sensitivity, repeatability, strain, pressure and temperature."
+          }
+        },
+        {
+          "id": "pressure-strain-array",
+          "title": "Design, Fabrication, and Application of Large-Area Flexible Pressure and Strain Sensor Arrays: A Review (2025)",
+          "url": "https://doi.org/10.3390/mi16030330",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Réseaux de capteurs et acquisition distribuée.",
+            "en": "Sensor arrays and distributed acquisition."
+          }
+        },
+        {
+          "id": "capacitive-pressure-review",
+          "title": "A review of recent progress in flexible capacitance pressure sensors: materials design, printing methods, and applications (2025)",
+          "url": "https://doi.org/10.1007/s42114-025-01304-2",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Transduction capacitive, matériaux et fabrication.",
+            "en": "Capacitive transduction, materials and manufacturing."
+          }
+        },
+        {
+          "id": "temperature-pressure-cross-talk",
+          "title": "Signal crosstalk in flexible dual-modal temperature–pressure sensors: Sensing mechanisms, materials design, multiscale decoupling strategies, and applications (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1385894726092880",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Interférences entre mesures thermiques et mécaniques.",
+            "en": "Cross-sensitivity between thermal and mechanical measurements."
+          }
+        },
+        {
+          "id": "saddle-imu-study",
+          "title": "Quantification of the Effect of Saddle Fitting on Rider–Horse Biomechanics Using Inertial Measurement Units (2025)",
+          "url": "https://doi.org/10.3390/s25154712",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude instrumentée de modifications de selle au trot.",
+            "en": "Instrumented study of saddle modifications at trot."
+          }
+        },
+        {
+          "id": "saddle-asymmetry",
+          "title": "Influence of Functional Rider and Horse Asymmetries on Saddle Force Distribution During Stance and in Sitting Trot (2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31203980/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Mesures conjointes de pression et cinématique ; facteurs cheval et cavalier.",
+            "en": "Combined pressure and kinematic measurements; horse and rider factors."
+          }
+        },
+        {
+          "id": "saddle-gaits",
+          "title": "Evaluation of pressure distribution under an English saddle at walk, trot and canter",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15656510/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de distribution de pression à trois allures.",
+            "en": "Pressure distribution study across three gaits."
+          }
+        },
+        {
+          "id": "saddle-panel-kinematics",
+          "title": "Effects of Large Saddle Panels on the Biomechanics of the Equine Back During Rising Trot: Preliminary Results",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0737080616300740",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Résultats préliminaires sur panneaux, pressions et cinématique.",
+            "en": "Preliminary findings on panels, pressure and kinematics."
+          }
+        },
+        {
+          "id": "nfc-specifications",
+          "title": "NFC Forum — Specifications",
+          "url": "https://nfc-forum.org/build/specifications/",
+          "kind": {
+            "fr": "Documentation institutionnelle et normative",
+            "en": "Institutional and standards documentation"
+          },
+          "description": {
+            "fr": "Spécifications de communication et modes NFC.",
+            "en": "NFC communications specifications and modes."
+          }
+        },
+        {
+          "id": "nfc-wireless-charging",
+          "title": "NFC Forum — Wireless Charging",
+          "url": "https://nfc-forum.org/build/specifications/wireless-charging/",
+          "kind": {
+            "fr": "Documentation institutionnelle et normative",
+            "en": "Institutional and standards documentation"
+          },
+          "description": {
+            "fr": "Recharge par couplage depuis une source externe.",
+            "en": "Coupled charging from an external source."
+          }
+        },
+        {
+          "id": "nfc-iec",
+          "title": "NFC Forum — Two NFC Forum Specifications Adopted as IEC Standards (2026)",
+          "url": "https://nfc-forum.org/news/2026-03-two-nfc-forum-specifications-adopted-as-iec-standards/",
+          "kind": {
+            "fr": "Documentation institutionnelle et normative",
+            "en": "Institutional and standards documentation"
+          },
+          "description": {
+            "fr": "Annonce institutionnelle ; textes normatifs complets non examinés.",
+            "en": "Institutional announcement; full normative texts not examined."
+          }
+        },
+        {
+          "id": "thermal-memory-textiles",
+          "title": "Thermal responsive shape memory textiles for self-adaptive applications: A review (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0924424725007411",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Structures adaptatives à réponse thermique.",
+            "en": "Thermally responsive adaptive structures."
+          }
+        },
+        {
+          "id": "memory-alloy-textiles",
+          "title": "Advances in shape memory alloy textiles for wearable applications: A critical review (2025)",
+          "url": "https://doi.org/10.1177/15280837251324899",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Actionnement textile par alliages à mémoire de forme.",
+            "en": "Textile actuation with shape-memory alloys."
+          }
+        },
+        {
+          "id": "memory-haptics",
+          "title": "Shape memory alloy actuators for haptic wearables: A review (2023)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0264127523006792",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Actionneurs haptiques et compromis thermomécaniques.",
+            "en": "Haptic actuators and thermomechanical trade-offs."
+          }
+        },
+        {
+          "id": "soft-wearable-robotics",
+          "title": "Soft robotics for personalized and sustainable wearables (2025)",
+          "url": "https://www.nature.com/articles/s44222-025-00359-6",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des dispositifs souples d'assistance et de retour sensoriel.",
+            "en": "Review of soft assistive and sensory feedback devices."
+          }
+        },
+        {
+          "id": "pneumatic-textile-actuation",
+          "title": "Programmable Fabric-Based Soft Pneumatic Actuators for Wearables: A Review (2026)",
+          "url": "https://doi.org/10.1002/sstr.202500907",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des actionneurs pneumatiques textiles et leur commande.",
+            "en": "Review of textile pneumatic actuators and control."
+          }
+        },
+        {
+          "id": "soft-haptic-actuation",
+          "title": "Soft actuation technologies for skin-integrated haptic interfaces (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666998626000621",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Comparaison de modalités et limites de vitesse/énergie.",
+            "en": "Comparison of modalities and speed/energy limitations."
+          }
+        },
+        {
+          "id": "bistable-haptic-textiles",
+          "title": "Bistable haptic textiles for immersive somatosensory augmentation and sensory substitution (2026)",
+          "url": "https://www.nature.com/articles/s44460-026-00120-5",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de textiles haptiques bistables.",
+            "en": "Bistable haptic textile demonstrator."
+          }
+        },
+        {
+          "id": "ambient-wearable-energy",
+          "title": "Ambient energy harvesters in wearable electronics: fundamentals, methodologies, and applications (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39164735/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des mécanismes de récupération et stockage.",
+            "en": "Review of harvesting and storage mechanisms."
+          }
+        },
+        {
+          "id": "self-powered-textile-structure",
+          "title": "Structure-Driven Smart Textiles for Self-Powered Wearable Systems (2026)",
+          "url": "https://doi.org/10.1002/sstr.202500910",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Intégration de sources et stockage au niveau textile.",
+            "en": "Integration of sources and storage at textile level."
+          }
+        },
+        {
+          "id": "rome-backpack",
+          "title": "Rome et al. — Generating electricity while walking with loads (2005)",
+          "url": "https://doi.org/10.1126/science.1118058",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de sac à charge suspendue ; conditions expérimentales spécifiques.",
+            "en": "Suspended-load backpack demonstrator; specific experimental conditions."
+          }
+        },
+        {
+          "id": "oscillating-load",
+          "title": "Generating electricity while walking with a medial-lateral oscillating load carriage device (2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31417695/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de récupération sur charge oscillante et coût métabolique.",
+            "en": "Study of oscillating-load harvesting and metabolic cost."
           }
         }
       ]
