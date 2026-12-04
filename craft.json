@@ -1,5 +1,5 @@
 {
-  "version": "0.2.19",
+  "version": "0.2.20",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -33545,6 +33545,464 @@
               "url": "https://www.automate.org/robotics/industry-insights/taking-the-heat-robotics-in-foundries"
             }
           ]
+        },
+        {
+          "id": "glass-ceramics-self-healing",
+          "title": {
+            "fr": "Céramiques autoréparatrices",
+            "en": "Self-healing ceramics"
+          },
+          "body": {
+            "fr": "La fermeture d'une fissure par réaction ou transport de matière ne garantit pas la récupération de résistance ou de ténacité. Mesurer défaut initial, propriété récupérée et durabilité après plusieurs cycles ; distinguer réparation intrinsèque et apport d'une phase. Les mécanismes dépendent de l'environnement et de la température.",
+            "en": "Crack closure through reaction or material transport does not guarantee recovery of strength or toughness. Measure initial flaw, recovered property and durability after repeated cycles; distinguish intrinsic healing from an added phase. Mechanisms depend on environment and temperature."
+          },
+          "sources": [
+            {
+              "title": "Self-crack healing in ceramics — review",
+              "url": "https://ceramics.onlinelibrary.wiley.com/doi/10.1002/ces2.10071"
+            },
+            {
+              "title": "Oxidation-induced self-healing ceramic composites — review",
+              "url": "https://ceramics.onlinelibrary.wiley.com/doi/10.1111/ijac.15165"
+            },
+            {
+              "title": "Generic principles of crack-healing ceramics",
+              "url": "https://link.springer.com/article/10.1007/s40145-012-0020-2"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-functional-gradients",
+          "title": {
+            "fr": "Matériaux à gradient fonctionnel (FGM)",
+            "en": "Functionally graded materials (FGMs)"
+          },
+          "body": {
+            "fr": "La composition ou la porosité peut varier spatialement pour distribuer les fonctions. Contrôler retrait différentiel, interfaces, contraintes résiduelles et profil réel ; comparer aux matériaux homogènes. Un gradient n'élimine pas automatiquement les fissures.",
+            "en": "Composition or porosity can vary spatially to distribute functions. Check differential shrinkage, interfaces, residual stress and actual profiles; compare with homogeneous materials. A gradient does not automatically eliminate cracks."
+          },
+          "sources": [
+            {
+              "title": "Functional gradient piezoceramic — review",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322143/"
+            },
+            {
+              "title": "Extrusion-based additive manufacturing of functionally graded ceramics",
+              "url": "https://doi.org/10.1016/j.jeurceramsoc.2020.10.029"
+            },
+            {
+              "title": "FGM design and additive manufacturing — review",
+              "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/admt.201900981"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-nacre",
+          "title": {
+            "fr": "Nacre et architectures lamellaires",
+            "en": "Nacre and lamellar architectures"
+          },
+          "body": {
+            "fr": "La nacre inspire les structures à phases rigides et interfaces capables de dévier les fissures. Le freeze casting permet d'obtenir des architectures poreuses orientées, mais la mise à l'échelle et l'anisotropie restent critiques. Évaluer séparément rigidité, ténacité et travail de rupture.",
+            "en": "Nacre inspires structures with rigid phases and interfaces capable of deflecting cracks. Freeze casting can produce oriented porous architectures, but scaling and anisotropy remain critical. Assess stiffness, toughness and work of fracture separately."
+          },
+          "sources": [
+            {
+              "title": "Bioinspired structural materials",
+              "url": "https://www.nature.com/articles/nmat4089"
+            },
+            {
+              "title": "Freeze casting for assembling bioinspired structural materials",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28833681/"
+            },
+            {
+              "title": "Nacre and nacre-inspired materials",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938370/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-bone",
+          "title": {
+            "fr": "Os, hiérarchie et porosité fonctionnelle",
+            "en": "Bone, hierarchy and functional porosity"
+          },
+          "body": {
+            "fr": "Distinguer os cortical et trabéculaire, orientations et niveaux de structure. L'os vivant se remodèle par activité cellulaire : une céramique poreuse inerte ne possède pas cette fonction. Transférer les principes géométriques aux supports et composants d'atelier, avec validation mécanique distincte.",
+            "en": "Distinguish cortical and trabecular bone, orientations and structural scales. Living bone remodels through cellular activity; an inert porous ceramic lacks that function. Transfer geometric principles to workshop supports and components with separate mechanical validation."
+          },
+          "sources": [
+            {
+              "title": "Bioinspired structural materials",
+              "url": "https://www.nature.com/articles/nmat4089"
+            },
+            {
+              "title": "Freeze casting for assembling bioinspired structural materials",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28833681/"
+            },
+            {
+              "title": "Architectural design and additive manufacturing of mechanical metamaterials",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2095809922003654"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-mechanical-metamaterials",
+          "title": {
+            "fr": "Métamatériaux mécaniques et réseaux cellulaires",
+            "en": "Mechanical metamaterials and cellular lattices"
+          },
+          "body": {
+            "fr": "Les propriétés effectives dépendent de la topologie, de la matière constitutive et des défauts de fabrication. Comparer masse, rigidité et rupture aux références homogènes ; vérifier l'effet de taille et les conditions aux limites. Une géométrie calculée ne constitue pas un résultat expérimental.",
+            "en": "Effective properties depend on topology, constituent material and manufacturing flaws. Compare mass, stiffness and fracture with homogeneous references; check size effects and boundary conditions. A computed geometry is not an experimental result."
+          },
+          "sources": [
+            {
+              "title": "Architectural design and additive manufacturing of mechanical metamaterials",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2095809922003654"
+            },
+            {
+              "title": "Progress in auxetic mechanical metamaterials",
+              "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adem.202000312"
+            },
+            {
+              "title": "3D printing of auxetic structures — review",
+              "url": "https://link.springer.com/article/10.1186/s40712-026-00465-2"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-auxetics",
+          "title": {
+            "fr": "Structures auxétiques",
+            "en": "Auxetic structures"
+          },
+          "body": {
+            "fr": "Le coefficient de Poisson effectif est défini par moins la déformation transverse divisée par la déformation axiale en régime approprié. Une valeur négative n'implique ni ductilité du matériau ni supériorité pour toutes les charges. Vérifier direction, amplitude, réversibilité et défauts.",
+            "en": "Effective Poisson ratio is minus transverse strain divided by axial strain in an appropriate regime. A negative value implies neither constituent ductility nor superiority under every load. Check direction, amplitude, reversibility and defects."
+          },
+          "sources": [
+            {
+              "title": "Architectural design and additive manufacturing of mechanical metamaterials",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2095809922003654"
+            },
+            {
+              "title": "Progress in auxetic mechanical metamaterials",
+              "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adem.202000312"
+            },
+            {
+              "title": "3D printing of auxetic structures — review",
+              "url": "https://link.springer.com/article/10.1186/s40712-026-00465-2"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-thermal-metamaterials",
+          "title": {
+            "fr": "Métamatériaux thermiques et transport anisotrope",
+            "en": "Thermal metamaterials and anisotropic transport"
+          },
+          "body": {
+            "fr": "La géométrie et les propriétés locales peuvent modifier le transport thermique effectif. Distinguer conduction, convection et rayonnement, régime stationnaire et transitoire, réponse passive et actionnement. Respecter le bilan énergétique et vérifier la robustesse aux conditions réelles.",
+            "en": "Geometry and local properties can change effective thermal transport. Distinguish conduction, convection and radiation, steady and transient conditions, passive response and actuation. Respect energy balance and check robustness under real conditions."
+          },
+          "sources": [
+            {
+              "title": "Transforming heat transfer with thermal metamaterials and devices",
+              "url": "https://www.nature.com/articles/s41578-021-00283-2"
+            },
+            {
+              "title": "Thermal metamaterials — static to dynamic heat manipulation",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0370157324001583"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-robocasting",
+          "title": {
+            "fr": "Fabrication additive par extrusion : robocasting et DIW",
+            "en": "Extrusion additive manufacturing: robocasting and DIW"
+          },
+          "body": {
+            "fr": "Le dépôt d'une pâte céramique est suivi d'étapes de séchage et de consolidation propres au système. Distinguer géométrie imprimée et finale ; contrôler retrait, cohésion inter-couches et défauts. La rhéologie, la stabilité de forme et la métrologie sont des paramètres couplés.",
+            "en": "Ceramic paste deposition is followed by system-specific drying and consolidation. Distinguish printed and final geometry; check shrinkage, interlayer bonding and flaws. Rheology, shape stability and metrology are coupled parameters."
+          },
+          "sources": [
+            {
+              "title": "Robocasting of advanced ceramics — review",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9508426/"
+            },
+            {
+              "title": "Ceramic AM via photopolymerization and extrusion — review",
+              "url": "https://www.mdpi.com/2673-6497/7/6/55"
+            },
+            {
+              "title": "Fraunhofer IKTS — Additive manufacturing",
+              "url": "https://www.ikts.fraunhofer.de/en/industrial_solutions/additive_manufacturing.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-ceramic-vpp",
+          "title": {
+            "fr": "Photopolymérisation céramique : SLA, DLP et LCM",
+            "en": "Ceramic photopolymerisation: SLA, DLP and LCM"
+          },
+          "body": {
+            "fr": "La lumière structure un précurseur chargé de poudre ; les étapes ultérieures déterminent densité et dimensions finales. Distinguer résolution d'exposition et précision de la pièce frittée. Comparer données de contrôle, retrait, surface et accessibilité des cavités.",
+            "en": "Light structures a powder-loaded precursor; subsequent stages determine final density and dimensions. Distinguish exposure resolution from sintered-part accuracy. Compare inspection data, shrinkage, surface and cavity accessibility."
+          },
+          "sources": [
+            {
+              "title": "Ceramic AM via photopolymerization and extrusion — review",
+              "url": "https://www.mdpi.com/2673-6497/7/6/55"
+            },
+            {
+              "title": "Fraunhofer IKTS — Ceramic vat photopolymerisation",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components/additive_hybrid_manufacturing/vat_photopolymerisation_ceram_vpp.html"
+            },
+            {
+              "title": "Lithoz — LCM technology",
+              "url": "https://www.lithoz.com/en/technology/lcm-technology/"
+            },
+            {
+              "title": "Fraunhofer HTL — Stereolithographic process",
+              "url": "https://www.htl.fraunhofer.de/en/ResearchAreas/additive-manufacturing/stereolithography-process.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-multi-material-4d",
+          "title": {
+            "fr": "Impression multimatière et céramiques 4D",
+            "en": "Multi-material printing and 4D ceramics"
+          },
+          "body": {
+            "fr": "Les démonstrateurs peuvent programmer une transformation géométrique du précurseur ou pendant consolidation. Ne pas confondre déformation irréversible de fabrication et mouvement cyclique en service. Évaluer fidélité géométrique, interfaces et stabilité après transformation.",
+            "en": "Demonstrators may programme geometric transformation of a precursor or during consolidation. Do not confuse irreversible manufacturing deformation with cyclic motion in service. Assess geometric fidelity, interfaces and post-transformation stability."
+          },
+          "sources": [
+            {
+              "title": "Origami and 4D printing of elastomer-derived ceramic structures",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30128354/"
+            },
+            {
+              "title": "4D printing of ceramic structures",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860423000246"
+            },
+            {
+              "title": "Programmable ceramic 4D printing via multi-material vat photopolymerization",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860424002811"
+            },
+            {
+              "title": "Direct 4D printing of ceramics driven by hydrogel dehydration",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38272972/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-electroactive-ionic",
+          "title": {
+            "fr": "Céramiques électroactives et conductrices ioniques",
+            "en": "Electroactive and ion-conducting ceramics"
+          },
+          "body": {
+            "fr": "Distinguer réponse piézoélectrique, polarisation ferroélectrique et transport ionique. Dans certains oxydes, les défauts cristallins permettent le transport d'ions ; la conductivité dépend de la température et de la microstructure. Vérifier fuite électronique, stabilité et interfaces avant toute intégration.",
+            "en": "Distinguish piezoelectric response, ferroelectric polarisation and ion transport. In some oxides, crystal defects enable ion transport; conductivity depends on temperature and microstructure. Check electronic leakage, stability and interfaces before integration."
+          },
+          "sources": [
+            {
+              "title": "Functional gradient piezoceramic — review",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322143/"
+            },
+            {
+              "title": "Solid oxide electrolytes — materials review",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2025/ma/d4ma00690a"
+            },
+            {
+              "title": "Solid oxide fuel cells — critical review",
+              "url": "https://link.springer.com/article/10.1557/s43579-023-00371-0"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-phase-change",
+          "title": {
+            "fr": "Matériaux à changement de phase (PCM)",
+            "en": "Phase-change materials (PCMs)"
+          },
+          "body": {
+            "fr": "Le stockage latent absorbe temporairement de l'énergie lors d'un changement de phase. Pour une transition complète idéale, Q = mL ; la chaleur sensible et les pertes doivent être ajoutées au bilan réel. Vérifier encapsulation, cyclage, régénération et saturation : un PCM ne remplace pas un dissipateur en régime permanent.",
+            "en": "Latent storage temporarily absorbs energy during a phase change. For an ideal complete transition, Q = mL; sensible heat and losses must enter the actual balance. Check encapsulation, cycling, regeneration and saturation: a PCM does not replace a steady-state heat sink."
+          },
+          "sources": [
+            {
+              "title": "Phase-change materials for thermal management",
+              "url": "https://www.nature.com/articles/s41578-026-00959-7"
+            },
+            {
+              "title": "Transforming heat transfer with thermal metamaterials and devices",
+              "url": "https://www.nature.com/articles/s41578-021-00283-2"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-microfluidics",
+          "title": {
+            "fr": "Refroidissement microfluidique et échangeurs",
+            "en": "Microfluidic cooling and heat exchangers"
+          },
+          "body": {
+            "fr": "Le transport de chaleur par fluide dépend du débit, des propriétés du fluide et des résistances thermiques. Évaluer perte de charge, consommation de pompage, étanchéité, colmatage et maintenance. Une performance locale ne garantit pas la capacité du circuit complet à rejeter la chaleur.",
+            "en": "Fluid heat transport depends on flow rate, fluid properties and thermal resistances. Assess pressure drop, pumping power, sealing, clogging and maintenance. Local performance does not guarantee the whole circuit can reject heat."
+          },
+          "sources": [
+            {
+              "title": "Microchannel heat sinks for electronics cooling — review",
+              "url": "https://www.ijemnet.com/article/doi/10.1088/2631-7990/ad12d4"
+            },
+            {
+              "title": "Passive enhanced heat transfer and hotspot management — review",
+              "url": "https://doi.org/10.1016/J.IJHEATFLUIDFLOW.2024.109368"
+            },
+            {
+              "title": "Fraunhofer IKTS — Ceramic vat photopolymerisation",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components/additive_hybrid_manufacturing/vat_photopolymerisation_ceram_vpp.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-biomimetic-thermoregulation",
+          "title": {
+            "fr": "Thermorégulation biomimétique",
+            "en": "Biomimetic thermoregulation"
+          },
+          "body": {
+            "fr": "La circulation et l'évaporation biologiques inspirent des concepts de gestion thermique. Les actionneurs hydrogel transpirants étudiés à Cornell sont des démonstrateurs en robotique souple, non des composants céramiques de forge. L'évaporation consomme du fluide et dépend de l'ambiance ; distinguer les domaines d'utilisation.",
+            "en": "Biological circulation and evaporation inspire thermal-management concepts. Cornell sweating hydrogel actuators are soft-robotics demonstrators, not ceramic forge components. Evaporation consumes fluid and depends on ambient conditions; distinguish application domains."
+          },
+          "sources": [
+            {
+              "title": "Cornell — Sweating robot muscle",
+              "url": "https://news.cornell.edu/stories/2020/01/researchers-create-3d-printed-sweating-robot-muscle"
+            },
+            {
+              "title": "Autonomic perspiration in 3D-printed hydrogel actuators",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33022596/"
+            },
+            {
+              "title": "Phase-change materials for thermal management",
+              "url": "https://www.nature.com/articles/s41578-026-00959-7"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-distributed-sensing",
+          "title": {
+            "fr": "Capteurs distribués et fatigue structurelle",
+            "en": "Distributed sensors and structural fatigue"
+          },
+          "body": {
+            "fr": "Distinguer capteurs ponctuels, réseaux de Bragg multiplexés et mesure distribuée le long d'une fibre. La température et la déformation peuvent produire des signaux croisés. Documenter étalonnage, résolution, dérive, couplage et survivabilité des capteurs ; ne pas assimiler absence d'alarme à absence de dommage.",
+            "en": "Distinguish point sensors, multiplexed Bragg gratings and distributed sensing along a fibre. Temperature and strain can produce cross-sensitive signals. Document calibration, resolution, drift, coupling and sensor survivability; absence of alarms is not absence of damage."
+          },
+          "sources": [
+            {
+              "title": "Multiparameter fiber-optic distributed sensing — review",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694259/"
+            },
+            {
+              "title": "Techniques for monitoring damage in ceramic matrix composites",
+              "url": "https://doi.org/10.1177/1045389X13510221"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-structural-health",
+          "title": {
+            "fr": "Surveillance de l'intégrité mécanique (SHM)",
+            "en": "Structural health monitoring (SHM)"
+          },
+          "body": {
+            "fr": "L'émission acoustique observe des événements transitoires liés à des mécanismes possibles de dommage. Bruit, propagation et montage affectent l'interprétation. Croiser avec contrôles non destructifs et mesures de référence ; documenter faux positifs, faux négatifs et domaine de validation.",
+            "en": "Acoustic emission observes transient events associated with possible damage mechanisms. Noise, propagation and mounting affect interpretation. Cross-check with nondestructive testing and baseline measurements; document false positives, false negatives and validation domain."
+          },
+          "sources": [
+            {
+              "title": "Techniques for monitoring damage in ceramic matrix composites",
+              "url": "https://doi.org/10.1177/1045389X13510221"
+            },
+            {
+              "title": "Damage progression of C/SiC composite by acoustic emission analysis",
+              "url": "https://ceramics.onlinelibrary.wiley.com/doi/full/10.1111/ijac.70186"
+            },
+            {
+              "title": "NIST — Monitoring, diagnostics and prognostics for manufacturing operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-predictive-maintenance",
+          "title": {
+            "fr": "Maintenance prédictive et remplacement modulaire",
+            "en": "Predictive maintenance and modular replacement"
+          },
+          "body": {
+            "fr": "Distinguer détection, diagnostic, pronostic et décision de maintenance. Utiliser des données de référence, un historique d'exposition et des incertitudes pour estimer l'état. Un remplacement exige identification du module, contrôle après intervention et validation de la fonction ; prévoir l'arrêt sûr en cas d'incertitude critique.",
+            "en": "Distinguish detection, diagnosis, prognosis and maintenance decisions. Use baseline data, exposure history and uncertainty to estimate condition. Replacement requires module identification, post-intervention checks and functional validation; provide safe shutdown under critical uncertainty."
+          },
+          "sources": [
+            {
+              "title": "NIST — Monitoring, diagnostics and prognostics for manufacturing operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            },
+            {
+              "title": "NIST — Degradation modeling of a robot arm",
+              "url": "https://www.nist.gov/publications/degradation-modeling-robot-arm-support-prognostics-and-health-management"
+            },
+            {
+              "title": "ISO 17359:2018 — Condition monitoring",
+              "url": "https://www.iso.org/standard/71194.html"
+            },
+            {
+              "title": "ISO 13381-1:2025 — Prognostics",
+              "url": "https://www.iso.org/standard/88029.html?browse=ics"
+            },
+            {
+              "title": "NIST — Industrial robot accuracy degradation monitoring",
+              "url": "https://www.nist.gov/publications/industrial-robot-accuracy-degradation-monitoring-and-quick-health-assessment"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-digital-twin",
+          "title": {
+            "fr": "Jumeau numérique et qualification de l'adaptation",
+            "en": "Digital twin and adaptation qualification"
+          },
+          "body": {
+            "fr": "Relier modèles thermiques et mécaniques aux mesures et à la configuration réellement installée. Séparer simulation, coupon, composant et système. Conserver paramètres, version, écarts et critères d'acceptation ; un jumeau numérique ne remplace pas une campagne d'essais ni une inspection.",
+            "en": "Connect thermal and mechanical models to measurements and the actual installed configuration. Separate simulation, coupon, component and system. Retain parameters, version, discrepancies and acceptance criteria; a digital twin does not replace testing or inspection."
+          },
+          "sources": [
+            {
+              "title": "NIST — Degradation modeling of a robot arm",
+              "url": "https://www.nist.gov/publications/degradation-modeling-robot-arm-support-prognostics-and-health-management"
+            },
+            {
+              "title": "NIST — Digital twin of a robot workcell",
+              "url": "https://www.nist.gov/publications/towards-digital-twin-robot-workcell-support-prognostics-and-health-management"
+            },
+            {
+              "title": "ISO 17359:2018 — Condition monitoring",
+              "url": "https://www.iso.org/standard/71194.html"
+            },
+            {
+              "title": "NIST — Industrial robot accuracy degradation monitoring",
+              "url": "https://www.nist.gov/publications/industrial-robot-accuracy-degradation-monitoring-and-quick-health-assessment"
+            }
+          ]
         }
       ],
       "resources": [
@@ -34781,6 +35239,526 @@
           "description": {
             "fr": "Substrats électroniques",
             "en": "Electronic substrates"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-1",
+          "title": "Self-crack healing in ceramics — review",
+          "url": "https://ceramics.onlinelibrary.wiley.com/doi/10.1002/ces2.10071",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Mécanismes de réparation",
+            "en": "Healing mechanisms"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-2",
+          "title": "Oxidation-induced self-healing ceramic composites — review",
+          "url": "https://ceramics.onlinelibrary.wiley.com/doi/10.1111/ijac.15165",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Essais et conditions de service",
+            "en": "Tests and service conditions"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-3",
+          "title": "Generic principles of crack-healing ceramics",
+          "url": "https://link.springer.com/article/10.1007/s40145-012-0020-2",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Principes de cicatrisation",
+            "en": "Healing principles"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-4",
+          "title": "Functional gradient piezoceramic — review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322143/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Gradients de composition et porosité",
+            "en": "Composition and porosity gradients"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-5",
+          "title": "Extrusion-based additive manufacturing of functionally graded ceramics",
+          "url": "https://doi.org/10.1016/j.jeurceramsoc.2020.10.029",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Démonstrateur alumine-zircone",
+            "en": "Alumina-zirconia demonstrator"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-6",
+          "title": "FGM design and additive manufacturing — review",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/admt.201900981",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Conception multi-échelle",
+            "en": "Multiscale design"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-7",
+          "title": "Bioinspired structural materials",
+          "url": "https://www.nature.com/articles/nmat4089",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Nacre et os, mécanismes de ténacification",
+            "en": "Nacre and bone, toughening mechanisms"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-8",
+          "title": "Freeze casting for assembling bioinspired structural materials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28833681/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Structures lamellaires et mise à l'échelle",
+            "en": "Lamellar structures and scaling"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-9",
+          "title": "Nacre and nacre-inspired materials",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938370/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Histoire et limites des analogues",
+            "en": "History and limits of analogues"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-10",
+          "title": "Architectural design and additive manufacturing of mechanical metamaterials",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2095809922003654",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Topologies et propriétés effectives",
+            "en": "Topologies and effective properties"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-11",
+          "title": "Progress in auxetic mechanical metamaterials",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adem.202000312",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Coefficient de Poisson négatif",
+            "en": "Negative Poisson ratio"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-12",
+          "title": "3D printing of auxetic structures — review",
+          "url": "https://link.springer.com/article/10.1186/s40712-026-00465-2",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Procédés et limites",
+            "en": "Processes and limitations"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-13",
+          "title": "Transforming heat transfer with thermal metamaterials and devices",
+          "url": "https://www.nature.com/articles/s41578-021-00283-2",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Contrôle des transferts thermiques",
+            "en": "Heat transfer control"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-14",
+          "title": "Thermal metamaterials — static to dynamic heat manipulation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0370157324001583",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Régulation statique et dynamique",
+            "en": "Static and dynamic regulation"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-15",
+          "title": "Robocasting of advanced ceramics — review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9508426/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Rhéologie et chaîne de fabrication",
+            "en": "Rheology and process chain"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-16",
+          "title": "Ceramic AM via photopolymerization and extrusion — review",
+          "url": "https://www.mdpi.com/2673-6497/7/6/55",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Comparaison des procédés",
+            "en": "Process comparison"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-17",
+          "title": "Fraunhofer IKTS — Ceramic vat photopolymerisation",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components/additive_hybrid_manufacturing/vat_photopolymerisation_ceram_vpp.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Plateforme de fabrication",
+            "en": "Manufacturing platform"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-18",
+          "title": "Fraunhofer IKTS — Additive manufacturing",
+          "url": "https://www.ikts.fraunhofer.de/en/industrial_solutions/additive_manufacturing.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Procédés, fonctionnalisation et contrôle",
+            "en": "Processes, functionalisation and inspection"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-19",
+          "title": "Lithoz — LCM technology",
+          "url": "https://www.lithoz.com/en/technology/lcm-technology/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Documentation fabricant",
+            "en": "Manufacturer documentation"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-20",
+          "title": "Origami and 4D printing of elastomer-derived ceramic structures",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30128354/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Démonstrateur de 2018",
+            "en": "2018 demonstrator"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-21",
+          "title": "4D printing of ceramic structures",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214860423000246",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Transformation pendant le frittage",
+            "en": "Transformation during sintering"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-22",
+          "title": "Programmable ceramic 4D printing via multi-material vat photopolymerization",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214860424002811",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Photopolymérisation multimatière",
+            "en": "Multi-material photopolymerisation"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-23",
+          "title": "Direct 4D printing of ceramics driven by hydrogel dehydration",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38272972/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Déformation des précurseurs",
+            "en": "Precursor deformation"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-24",
+          "title": "Solid oxide electrolytes — materials review",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/ma/d4ma00690a",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Conduction ionique et stabilité",
+            "en": "Ionic conductivity and stability"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-25",
+          "title": "Solid oxide fuel cells — critical review",
+          "url": "https://link.springer.com/article/10.1557/s43579-023-00371-0",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Transport ionique dans les oxydes",
+            "en": "Ion transport in oxides"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-26",
+          "title": "Phase-change materials for thermal management",
+          "url": "https://www.nature.com/articles/s41578-026-00959-7",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Stockage latent et intégration",
+            "en": "Latent storage and integration"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-27",
+          "title": "Microchannel heat sinks for electronics cooling — review",
+          "url": "https://www.ijemnet.com/article/doi/10.1088/2631-7990/ad12d4",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Échange thermique et hydraulique",
+            "en": "Heat exchange and hydraulics"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-28",
+          "title": "Passive enhanced heat transfer and hotspot management — review",
+          "url": "https://doi.org/10.1016/J.IJHEATFLUIDFLOW.2024.109368",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Compromis thermique et perte de charge",
+            "en": "Thermal and pressure-drop tradeoffs"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-29",
+          "title": "Cornell — Sweating robot muscle",
+          "url": "https://news.cornell.edu/stories/2020/01/researchers-create-3d-printed-sweating-robot-muscle",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Démonstrateur hydrogel de 2020",
+            "en": "2020 hydrogel demonstrator"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-30",
+          "title": "Autonomic perspiration in 3D-printed hydrogel actuators",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33022596/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Publication expérimentale",
+            "en": "Experimental publication"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-31",
+          "title": "Multiparameter fiber-optic distributed sensing — review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694259/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Séparation température et déformation",
+            "en": "Temperature and strain discrimination"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-32",
+          "title": "Techniques for monitoring damage in ceramic matrix composites",
+          "url": "https://doi.org/10.1177/1045389X13510221",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Contrôles non destructifs des CMC",
+            "en": "CMC nondestructive testing"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-33",
+          "title": "Damage progression of C/SiC composite by acoustic emission analysis",
+          "url": "https://ceramics.onlinelibrary.wiley.com/doi/full/10.1111/ijac.70186",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Étude de suivi de dommages",
+            "en": "Damage monitoring study"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-34",
+          "title": "NIST — Monitoring, diagnostics and prognostics for manufacturing operations",
+          "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Métrologie de maintenance",
+            "en": "Maintenance metrology"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-35",
+          "title": "NIST — Degradation modeling of a robot arm",
+          "url": "https://www.nist.gov/publications/degradation-modeling-robot-arm-support-prognostics-and-health-management",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Modélisation de dégradation",
+            "en": "Degradation modelling"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-36",
+          "title": "NIST — Digital twin of a robot workcell",
+          "url": "https://www.nist.gov/publications/towards-digital-twin-robot-workcell-support-prognostics-and-health-management",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Jumeau numérique pour PHM",
+            "en": "Digital twin for PHM"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-37",
+          "title": "ISO 17359:2018 — Condition monitoring",
+          "url": "https://www.iso.org/standard/71194.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice normative de surveillance",
+            "en": "Condition monitoring standard record"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-38",
+          "title": "ISO 13381-1:2025 — Prognostics",
+          "url": "https://www.iso.org/standard/88029.html?browse=ics",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice normative de pronostic",
+            "en": "Prognostics standard record"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-39",
+          "title": "Fraunhofer HTL — Stereolithographic process",
+          "url": "https://www.htl.fraunhofer.de/en/ResearchAreas/additive-manufacturing/stereolithography-process.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Prototypage et petites séries",
+            "en": "Prototyping and small series"
+          }
+        },
+        {
+          "id": "glass-ceramics-adaptive-40",
+          "title": "NIST — Industrial robot accuracy degradation monitoring",
+          "url": "https://www.nist.gov/publications/industrial-robot-accuracy-degradation-monitoring-and-quick-health-assessment",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Dérive de précision",
+            "en": "Accuracy degradation"
           }
         }
       ]

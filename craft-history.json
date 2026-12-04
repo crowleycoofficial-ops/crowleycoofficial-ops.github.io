@@ -1,5 +1,5 @@
 {
-  "version": "0.3.22",
+  "version": "0.3.23",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -7542,6 +7542,166 @@
         {
           "title": "CeramTec — Electronic substrates",
           "url": "https://www.ceramtec-group.com/en/ceramtec-us/substrates"
+        },
+        {
+          "title": "Self-crack healing in ceramics — review",
+          "url": "https://ceramics.onlinelibrary.wiley.com/doi/10.1002/ces2.10071"
+        },
+        {
+          "title": "Oxidation-induced self-healing ceramic composites — review",
+          "url": "https://ceramics.onlinelibrary.wiley.com/doi/10.1111/ijac.15165"
+        },
+        {
+          "title": "Generic principles of crack-healing ceramics",
+          "url": "https://link.springer.com/article/10.1007/s40145-012-0020-2"
+        },
+        {
+          "title": "Functional gradient piezoceramic — review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322143/"
+        },
+        {
+          "title": "Extrusion-based additive manufacturing of functionally graded ceramics",
+          "url": "https://doi.org/10.1016/j.jeurceramsoc.2020.10.029"
+        },
+        {
+          "title": "FGM design and additive manufacturing — review",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/admt.201900981"
+        },
+        {
+          "title": "Bioinspired structural materials",
+          "url": "https://www.nature.com/articles/nmat4089"
+        },
+        {
+          "title": "Freeze casting for assembling bioinspired structural materials",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28833681/"
+        },
+        {
+          "title": "Nacre and nacre-inspired materials",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938370/"
+        },
+        {
+          "title": "Architectural design and additive manufacturing of mechanical metamaterials",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2095809922003654"
+        },
+        {
+          "title": "Progress in auxetic mechanical metamaterials",
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adem.202000312"
+        },
+        {
+          "title": "3D printing of auxetic structures — review",
+          "url": "https://link.springer.com/article/10.1186/s40712-026-00465-2"
+        },
+        {
+          "title": "Transforming heat transfer with thermal metamaterials and devices",
+          "url": "https://www.nature.com/articles/s41578-021-00283-2"
+        },
+        {
+          "title": "Thermal metamaterials — static to dynamic heat manipulation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0370157324001583"
+        },
+        {
+          "title": "Robocasting of advanced ceramics — review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9508426/"
+        },
+        {
+          "title": "Ceramic AM via photopolymerization and extrusion — review",
+          "url": "https://www.mdpi.com/2673-6497/7/6/55"
+        },
+        {
+          "title": "Fraunhofer IKTS — Ceramic vat photopolymerisation",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components/additive_hybrid_manufacturing/vat_photopolymerisation_ceram_vpp.html"
+        },
+        {
+          "title": "Fraunhofer IKTS — Additive manufacturing",
+          "url": "https://www.ikts.fraunhofer.de/en/industrial_solutions/additive_manufacturing.html"
+        },
+        {
+          "title": "Lithoz — LCM technology",
+          "url": "https://www.lithoz.com/en/technology/lcm-technology/"
+        },
+        {
+          "title": "Origami and 4D printing of elastomer-derived ceramic structures",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30128354/"
+        },
+        {
+          "title": "4D printing of ceramic structures",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214860423000246"
+        },
+        {
+          "title": "Programmable ceramic 4D printing via multi-material vat photopolymerization",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214860424002811"
+        },
+        {
+          "title": "Direct 4D printing of ceramics driven by hydrogel dehydration",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38272972/"
+        },
+        {
+          "title": "Solid oxide electrolytes — materials review",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/ma/d4ma00690a"
+        },
+        {
+          "title": "Solid oxide fuel cells — critical review",
+          "url": "https://link.springer.com/article/10.1557/s43579-023-00371-0"
+        },
+        {
+          "title": "Phase-change materials for thermal management",
+          "url": "https://www.nature.com/articles/s41578-026-00959-7"
+        },
+        {
+          "title": "Microchannel heat sinks for electronics cooling — review",
+          "url": "https://www.ijemnet.com/article/doi/10.1088/2631-7990/ad12d4"
+        },
+        {
+          "title": "Passive enhanced heat transfer and hotspot management — review",
+          "url": "https://doi.org/10.1016/J.IJHEATFLUIDFLOW.2024.109368"
+        },
+        {
+          "title": "Cornell — Sweating robot muscle",
+          "url": "https://news.cornell.edu/stories/2020/01/researchers-create-3d-printed-sweating-robot-muscle"
+        },
+        {
+          "title": "Autonomic perspiration in 3D-printed hydrogel actuators",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33022596/"
+        },
+        {
+          "title": "Multiparameter fiber-optic distributed sensing — review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694259/"
+        },
+        {
+          "title": "Techniques for monitoring damage in ceramic matrix composites",
+          "url": "https://doi.org/10.1177/1045389X13510221"
+        },
+        {
+          "title": "Damage progression of C/SiC composite by acoustic emission analysis",
+          "url": "https://ceramics.onlinelibrary.wiley.com/doi/full/10.1111/ijac.70186"
+        },
+        {
+          "title": "NIST — Monitoring, diagnostics and prognostics for manufacturing operations",
+          "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+        },
+        {
+          "title": "NIST — Degradation modeling of a robot arm",
+          "url": "https://www.nist.gov/publications/degradation-modeling-robot-arm-support-prognostics-and-health-management"
+        },
+        {
+          "title": "NIST — Digital twin of a robot workcell",
+          "url": "https://www.nist.gov/publications/towards-digital-twin-robot-workcell-support-prognostics-and-health-management"
+        },
+        {
+          "title": "ISO 17359:2018 — Condition monitoring",
+          "url": "https://www.iso.org/standard/71194.html"
+        },
+        {
+          "title": "ISO 13381-1:2025 — Prognostics",
+          "url": "https://www.iso.org/standard/88029.html?browse=ics"
+        },
+        {
+          "title": "Fraunhofer HTL — Stereolithographic process",
+          "url": "https://www.htl.fraunhofer.de/en/ResearchAreas/additive-manufacturing/stereolithography-process.html"
+        },
+        {
+          "title": "NIST — Industrial robot accuracy degradation monitoring",
+          "url": "https://www.nist.gov/publications/industrial-robot-accuracy-degradation-monitoring-and-quick-health-assessment"
         }
       ],
       "sections": [
@@ -7779,6 +7939,83 @@
             88,
             89,
             94
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Des matériaux naturels aux architectures biomimétiques",
+            "en": "XVII. From natural materials to biomimetic architectures"
+          },
+          "body": {
+            "fr": "Les études de la nacre et de l'os ont contribué à distinguer propriétés de la matière et organisation hiérarchique. Les synthèses de 2014 et 2017 montrent la convergence de la mécanique de la rupture et du freeze casting.",
+            "en": "Studies of nacre and bone helped distinguish material properties from hierarchical organisation. The 2014 and 2017 reviews show the convergence of fracture mechanics and freeze casting."
+          },
+          "refs": [
+            102,
+            103,
+            104
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Les gradients fonctionnels et les métamatériaux",
+            "en": "XVIII. Functional gradients and metamaterials"
+          },
+          "body": {
+            "fr": "Les recherches sur les gradients thermiques métal-céramique ont précédé de nombreuses applications de fabrication additive. Les métamatériaux étendent la conception aux propriétés collectives de la géométrie.",
+            "en": "Research on metal-ceramic thermal gradients preceded many additive manufacturing applications. Metamaterials extend design to collective geometric properties."
+          },
+          "refs": [
+            101,
+            105,
+            108
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Du façonnage numérique à la transformation programmée",
+            "en": "XIX. From digital shaping to programmed transformation"
+          },
+          "body": {
+            "fr": "Fraunhofer IKTS documente ses travaux additifs depuis les années 1990. En 2018, une publication démontre des structures céramiques issues de précurseurs élastomères transformables ; les études ultérieures étendent ce champ à d'autres méthodes.",
+            "en": "Fraunhofer IKTS documents additive work since the 1990s. In 2018, a publication demonstrated ceramic structures derived from transformable elastomer precursors; subsequent studies extended the field to other methods."
+          },
+          "refs": [
+            113,
+            115,
+            117,
+            118
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Thermorégulation inspirée du vivant",
+            "en": "XX. Bioinspired thermal regulation"
+          },
+          "body": {
+            "fr": "En 2020, Cornell publie un actionneur hydrogel capable de refroidissement par perspiration. Ce résultat de robotique souple illustre une transposition fonctionnelle du vivant, dont le domaine d'utilisation diffère de celui des céramiques de structure.",
+            "en": "In 2020 Cornell published a hydrogel actuator capable of perspiration cooling. This soft-robotics result illustrates functional transfer from biology, with an application domain distinct from structural ceramics."
+          },
+          "refs": [
+            124,
+            125
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. De l'inspection à la maintenance fondée sur l'état",
+            "en": "XXI. From inspection to condition-based maintenance"
+          },
+          "body": {
+            "fr": "Les travaux sur le contrôle non destructif des composites et les recherches NIST en robotique industrielle illustrent le passage du constat ponctuel au suivi de dégradation. Les normes ISO distinguent la surveillance et le pronostic ; leur application nécessite une qualification spécifique.",
+            "en": "Composite nondestructive testing and NIST industrial robotics research illustrate the transition from spot inspection to degradation tracking. ISO standards distinguish condition monitoring and prognosis; their application requires specific qualification."
+          },
+          "refs": [
+            127,
+            129,
+            131,
+            132,
+            133
           ]
         }
       ]
