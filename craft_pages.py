@@ -70,13 +70,20 @@ def render_trade(l,t,data):
 def render_history(l,data):
     return '<section class="section museum-grid">'+''.join(museum(l,a) for t in data['trades'] for a in t['heritage'])+'</section>'
 
+def gallery_title(l,t):
+    names={
+        'whipmaking': {'fr':'Fabrication de fouets','en':'Whipmaking'},
+        'metalwork': {'fr':'Coutellerie, forge et taillanderie','en':'Knifemaking, forging and toolmaking'},
+    }
+    return names.get(t['slug'],t['title'])[l]
+
 def render_gallery_index(l,data,d,local):
     fr=l=='fr'; cards=[]
     for t in data['trades']:
         items=t.get('portfolio',[])
         if not items: continue
         target=h(local(d,l+'/craft/gallery/'+t['slug']))
-        name='Fabrication de fouets' if fr and t['slug']=='whipmaking' else t['title'][l]
+        name=gallery_title(l,t)
         count=f'{len(items)} '+('photographies' if fr else 'photographs')
         image=h(local(d,'assets/portfolio/'+items[0]['file']))
         cards.append(f'<article class="card"><a href="{target}"><img src="{image}" alt="" loading="lazy" decoding="async" style="width:100%;height:220px;object-fit:contain"><h2>{h(name)}</h2></a><p>{h(count)}</p><a class="button ghost" href="{target}">{"Voir la galerie" if fr else "View gallery"} ↗</a></article>')
