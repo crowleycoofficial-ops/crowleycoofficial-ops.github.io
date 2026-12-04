@@ -15236,6 +15236,168 @@
           "url": "https://www.homofaber.com/en/artisans/rta-petronyte-jewellery-making-lithuania",
           "status": "contemporary",
           "checked": "2026-12-04"
+        },
+        {
+          "name": "Katie Watson",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Ciselure et repoussé d'argent",
+            "en": "Silver chasing and repoussé"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Duns : reliefs inspirés des paysages écossais.",
+            "en": "Homo Faber profile, Duns: reliefs inspired by Scottish landscapes."
+          },
+          "url": "https://www.homofaber.com/en/artisans/katie_watson-silversmithing-duns",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Jessica Jue",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie sculpturale, ciselure et repoussé",
+            "en": "Sculptural silverwork, chasing and repoussé"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Londres ; démonstration de ciselure et repoussé au programme 2026.",
+            "en": "Homo Faber profile, London; chasing and repoussé demonstration in the 2026 programme."
+          },
+          "url": "https://www.homofaber.com/en/artisans/jessica-jue-lknzdx",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Aidan Breen",
+          "country": {
+            "fr": "Irlande",
+            "en": "Ireland"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie et relief ciselé",
+            "en": "Silverwork and chased relief"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Swords ; œuvre The Ulysses Tower documentant ciselure et repoussé.",
+            "en": "Homo Faber profile, Swords; The Ulysses Tower documents chasing and repoussé."
+          },
+          "url": "https://www.homofaber.com/en/artisans/aidan-breen-silversmithing-ireland",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Ciro Fernandes",
+          "country": {
+            "fr": "Brésil",
+            "en": "Brazil"
+          },
+          "specialty": {
+            "fr": "Xylographie et estampe",
+            "en": "Woodcut and printmaking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Rio de Janeiro ; gravure sur bois et illustration.",
+            "en": "Homo Faber profile, Rio de Janeiro; woodcut and illustration."
+          },
+          "url": "https://www.homofaber.com/en/artisans/homofaber-nb26l3",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Richard Maier",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Gravure artistique et scrimshaw",
+            "en": "Artistic engraving and scrimshaw"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Bondorf ; style de gravure et scrimshaw déclaré, aucune filière de matières référencée.",
+            "en": "Homo Faber profile, Bondorf; stated engraving and scrimshaw style, no material supply chain referenced."
+          },
+          "url": "https://www.homofaber.com/en/artisans/maier-richard-m2z1o4",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Corrado & Gianluca Albicocco",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Impression en taille-douce",
+            "en": "Intaglio printmaking"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber, Udine ; plaques de zinc et de cuivre.",
+            "en": "Homo Faber collective profile, Udine; zinc and copper plates."
+          },
+          "url": "https://www.homofaber.com/en/artisans/corrado--gianluca-albicocco-ndsjau",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Daniela Nancy Granata",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Gravure et taille-douce",
+            "en": "Engraving and intaglio printing"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Palerme ; atelier établi en 2016.",
+            "en": "Homo Faber profile, Palermo; workshop established in 2016."
+          },
+          "url": "https://www.homofaber.com/en/artisans/daniela-nancy-granata-printmaking-italy",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Vanessa Milan",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Gravure sur cuivre et estampe",
+            "en": "Copperplate engraving and printmaking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Venise ; pratique expérimentale de la gravure sur cuivre.",
+            "en": "Homo Faber profile, Venice; experimental copperplate engraving practice."
+          },
+          "url": "https://www.homofaber.com/it/artisans/vanessa-milan-3he56t",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Annie Bocel",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Gravure et estampe",
+            "en": "Engraving and printmaking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Beaussais-sur-Mer ; pratique et transmission documentées.",
+            "en": "Homo Faber profile, Beaussais-sur-Mer; documented practice and teaching."
+          },
+          "url": "https://www.homofaber.com/en/artisans/annie-bocel-printmaking-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
         }
       ],
       "workshop": [
@@ -16460,6 +16622,262 @@
             {
               "title": "Smithsonian National Museum of American History — scanning tunneling microscope",
               "url": "https://americanhistory.si.edu/collections/object/nmah_2059355"
+            }
+          ]
+        },
+        {
+          "id": "two-photon-microfabrication",
+          "title": {
+            "fr": "Lithographie tridimensionnelle et polymérisation à deux photons",
+            "en": "Three-dimensional lithography and two-photon polymerization"
+          },
+          "body": {
+            "fr": "La polymérisation à deux photons (2PP) exploite une absorption non linéaire et une réponse photochimique localisée dans un matériau photosensible. Dans le régime non saturé et à propriétés constantes, le taux d'absorption à deux photons varie approximativement comme le carré de l'intensité locale ; cela ne suffit pas à prédire la géométrie polymérisée. Maruo, Nakamura et Kawata publient une démonstration de microfabrication 3D en 1997. Les revues de 2021 à 2025 distinguent photoinitiateurs, réseaux polymériques, résolution, conversion, retrait et propriétés finales. Un voxel écrit n'est pas nécessairement isotrope et sa dimension ne se confond pas avec l'exactitude de l'objet. La 2PP est un procédé additif, distinct de l'ablation et de la gravure en creux. Applications documentaires : micro-optique, structures décoratives et gabarits de recherche. Comparer géométrie cible, topographie mesurée, retrait et stabilité après traitement. Aucun dispositif ni résine n'a été testé.",
+            "en": "Two-photon polymerization (2PP) exploits nonlinear absorption and localized photochemical response in a photosensitive material. In the unsaturated regime and at constant material properties, the two-photon absorption rate varies approximately with the square of local intensity; this alone does not predict polymerized geometry. Maruo, Nakamura and Kawata published a 3D microfabrication demonstration in 1997. Reviews from 2021 to 2025 distinguish photoinitiators, polymer networks, resolution, conversion, shrinkage and final properties. A written voxel is not necessarily isotropic, and its size is not object accuracy. 2PP is additive, distinct from ablation and intaglio engraving. Documentary applications include micro-optics, decorative structures and research templates. Compare target geometry, measured topography, shrinkage and postprocessing stability. No device or resin was tested."
+          },
+          "sources": [
+            {
+              "title": "Maruo, Nakamura & Kawata — Three-dimensional microfabrication with two-photon-absorbed photopolymerization (1997)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18183126/"
+            },
+            {
+              "title": "Two-photon lithography for three-dimensional fabrication in micro/nanoscale regime: A comprehensive review (2021)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0030399221002681"
+            },
+            {
+              "title": "Two-Photon Polymerization: Fundamentals, Materials, and Chemical Modification Strategies (2023)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982557/"
+            },
+            {
+              "title": "Two decades of two-photon lithography: Materials science perspective for additive manufacturing of 2D/3D nano-microstructures (2023)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121806/"
+            },
+            {
+              "title": "Two-photon polymerization-assisted 3D laser nanoprinting: from fundamentals to modern applications (2025)",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2025/tc/d5tc02037a"
+            }
+          ]
+        },
+        {
+          "id": "volumetric-architected-fabrication",
+          "title": {
+            "fr": "Fabrication volumétrique et structures microarchitecturées",
+            "en": "Volumetric fabrication and microarchitected structures"
+          },
+          "body": {
+            "fr": "La fabrication additive volumétrique définit des régions transformées à l'intérieur d'un volume de matière, sans nécessairement construire par couches. La lithographie axiale calculée de Kelly et collègues (2019) transpose des idées de reconstruction tomographique vers une distribution de dose lumineuse. Elle est distincte de l'écriture ponctuelle 3D par 2PP. Transparence, diffusion, seuil de réaction, retrait et stabilité limitent la fidélité ; les revues de 2024 à 2026 décrivent des familles variées, non une résolution universelle. Les réseaux architecturés associent propriétés de matière, topologie, densité relative et taille des éléments. Pour un modèle idéal, densité relative = masse volumique apparente / masse volumique du solide constituant ; cette grandeur ne prédit pas seule la résistance mécanique. Évaluer dimensions, défauts, propriétés effectives et reproductibilité par comparaison à un témoin. Une architecture calculée n'est pas un matériau qualifié.",
+            "en": "Volumetric additive manufacturing defines transformed regions within a material volume without necessarily building in layers. Kelly and colleagues' computed axial lithography (2019) translates tomographic reconstruction ideas into light-dose distribution. It differs from pointwise 3D writing by 2PP. Transparency, scattering, reaction threshold, shrinkage and stability limit fidelity; reviews from 2024 to 2026 describe varied families, not universal resolution. Architected lattices combine material properties, topology, relative density and feature size. For an ideal model, relative density = apparent density / constituent-solid density; this quantity alone does not predict mechanical strength. Evaluate dimensions, defects, effective properties and reproducibility against a control. A computed architecture is not a qualified material."
+          },
+          "sources": [
+            {
+              "title": "Kelly et al. — Volumetric additive manufacturing via tomographic reconstruction (2019)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30705152/"
+            },
+            {
+              "title": "Volumetric additive manufacturing: A new frontier in layer-less 3D printing (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2214860424001404"
+            },
+            {
+              "title": "The road ahead in materials and technologies for volumetric 3D printing (2025)",
+              "url": "https://www.nature.com/articles/s41578-025-00785-3"
+            },
+            {
+              "title": "Technological progress and challenges of volumetric additive manufacturing technology (2026)",
+              "url": "https://doi.org/10.1080/17452759.2026.2617762"
+            },
+            {
+              "title": "Three-dimensional architected materials and structures: Design, fabrication, and mechanical behavior (2019)",
+              "url": "https://www.cambridge.org/core/journals/mrs-bulletin/article/threedimensional-architected-materials-and-structures-design-fabrication-and-mechanical-behavior/32E1E45EEFC890795EA1B301F7407A44"
+            },
+            {
+              "title": "Nanolattices: An Emerging Class of Mechanical Metamaterials (2017)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/28873250/"
+            }
+          ]
+        },
+        {
+          "id": "microtexture-tribological-engineering",
+          "title": {
+            "fr": "Ingénierie tribologique des microtextures",
+            "en": "Tribological engineering of microtextures"
+          },
+          "body": {
+            "fr": "Une texture modifie l'aire réelle de contact, les voies de circulation d'un fluide et la répartition des sollicitations. Les microcavités peuvent agir comme réservoirs ou pièges à débris selon le régime, mais peuvent aussi détériorer le contact ou concentrer les contraintes. Etsion (2005) et les revues récentes distinguent conditions sèches, lubrifiées et mixtes. Le coefficient de frottement apparent μ = Ft/Fn est un rapport de forces mesurées, non une constante intrinsèque du motif. Pour des surfaces décoratives ou interfaces d'atelier, comparer témoins non texturés et texturés à même matériau et conditions ; documenter orientation, rugosité, charge, vitesse, durée et évolution de l'usure. Les études de tribologie industrielle ne démontrent pas automatiquement une amélioration de durée de vie d'un bijou ou d'un outil. Aucun tribomètre ni échantillon n'a été utilisé.",
+            "en": "Texture changes real contact area, fluid pathways and load distribution. Microcavities may act as reservoirs or debris traps depending on regime, but may also impair contact or concentrate stress. Etsion (2005) and recent reviews distinguish dry, lubricated and mixed conditions. Apparent friction coefficient μ = Ft/Fn is a measured force ratio, not an intrinsic motif constant. For decorative surfaces or workshop interfaces, compare untextured and textured controls with identical materials and conditions; record orientation, roughness, load, velocity, duration and wear evolution. Industrial tribology studies do not automatically demonstrate longer jewellery or tool service life. No tribometer or sample was used."
+          },
+          "sources": [
+            {
+              "title": "Etsion — State of the art in laser surface texturing (2005)",
+              "url": "https://cris.technion.ac.il/en/publications/state-of-the-art-in-laser-surface-texturing-2/"
+            },
+            {
+              "title": "Research status of laser surface texturing on tribological and wetting properties of materials: A review (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0030402623010793"
+            },
+            {
+              "title": "Laser Surface Texturing for Tribological Applications: Mechanisms, Surface Engineering Strategies, and Application-Oriented Design (2026)",
+              "url": "https://www.mdpi.com/2075-4442/14/6/239"
+            }
+          ]
+        },
+        {
+          "id": "functional-biomimetic-surfaces",
+          "title": {
+            "fr": "Surfaces fonctionnelles, mouillabilité et biomimétisme",
+            "en": "Functional surfaces, wettability and biomimetics"
+          },
+          "body": {
+            "fr": "Les surfaces naturelles associent chimie et architecture : feuille de lotus, structures optiques d'insectes ou textures cutanées présentent des fonctions distinctes. Le modèle de Wenzel idéal relie cos θ* à r cos θY, où r est le rapport aire réelle/aire projetée, lorsque le liquide remplit le relief. Le modèle Cassie–Baxter idéal pour interface solide-air relie cos θ* à f_s(cos θY+1)−1. Ces modèles ne garantissent pas la stabilité d'un état ni son accessibilité expérimentale. Un angle statique élevé ne suffit pas à établir l'autonettoyage ; hystérésis, mobilité de goutte, abrasion, contamination et vieillissement doivent être examinés. La gravure peut produire une topographie fonctionnelle mais ne contrôle pas seule la chimie de surface. Les publications distinguent les fonctions tribologiques, optiques et de mouillage. Aucun traitement ou essai de contact liquide n'a été exécuté.",
+            "en": "Natural surfaces combine chemistry and architecture: lotus leaves, insect optical structures and skin textures exhibit distinct functions. The ideal Wenzel model relates cos θ* to r cos θY, where r is actual/projected area ratio, when liquid fills relief. The ideal Cassie–Baxter model for a solid-air interface relates cos θ* to f_s(cos θY+1)−1. These models guarantee neither state stability nor experimental accessibility. A high static angle alone does not establish self-cleaning; hysteresis, droplet mobility, abrasion, contamination and ageing must be examined. Engraving may produce functional topography but cannot alone control surface chemistry. Publications distinguish tribological, optical and wetting functions. No treatment or liquid-contact experiment was executed."
+          },
+          "sources": [
+            {
+              "title": "Bio-Inspired Functional Surfaces Based on Laser-Induced Periodic Surface Structures (2016)",
+              "url": "https://www.mdpi.com/1996-1944/9/6/476"
+            },
+            {
+              "title": "Metal surface wettability modification by nanosecond laser surface texturing: A review (2022)",
+              "url": "https://doi.org/10.1049/bsb2.12039"
+            },
+            {
+              "title": "Wetting Effect on Patterned Substrates (2023)",
+              "url": "https://doi.org/10.1002/adma.202210745"
+            },
+            {
+              "title": "Review of Contact Angle: From Advanced Surface Characterization to Liquid Assays (2026)",
+              "url": "https://doi.org/10.3390/surfaces9030079"
+            },
+            {
+              "title": "Research status of laser surface texturing on tribological and wetting properties of materials: A review (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0030402623010793"
+            }
+          ]
+        },
+        {
+          "id": "robotic-engraving-craft-learning",
+          "title": {
+            "fr": "Gravure robotisée et acquisition du geste artisanal",
+            "en": "Robotic engraving and capture of craft gestures"
+          },
+          "body": {
+            "fr": "Dans le prolongement de la campagne III bis, représenter le geste comme une boucle d'observation et d'action sur un état matériel partiellement observable. Une acquisition de recherche peut associer position, orientation, effort, chronologie et topographie avant/après ; une trajectoire seule ne décrit pas l'état du matériau ni les décisions correctives. Les revues sur l'apprentissage par démonstration distinguent imitation de trajectoire, politique état-action et acquisition de compétence. L'étude de 2019 traite des compétences dépendantes de la force ; celle de 2022 démontre une sculpture robotisée interactive sur argile, non une gravure au burin ou une ciselure métallique. Distinguer méthodes démontrées et hypothèse Lux Ferox de transfert. Comparer sur motifs décoratifs originaux et échantillons indépendants : erreur 3D, état de surface, répétabilité, interventions et limites de généralisation. Les données de démonstration requièrent accord des artisans, métadonnées et contrôle des droits. Aucun enregistrement de geste ou robot n'a été réalisé.",
+            "en": "Following campaign III bis, represent craft action as an observation-action loop acting on a partially observable material state. Research acquisition may combine position, orientation, force, timing and before/after topography; trajectory alone does not describe material state or corrective decisions. Learning-from-demonstration reviews distinguish trajectory imitation, state-action policy and skill acquisition. The 2019 study concerns force-relevant skills; the 2022 work demonstrates interactive robotic clay carving, not burin engraving or metal chasing. Distinguish demonstrated methods from Lux Ferox's transfer hypothesis. Compare original decorative motifs and independent samples: 3D error, surface state, repeatability, interventions and generalization limits. Demonstration data require artisan consent, metadata and rights control. No gesture recording or robot was implemented."
+          },
+          "sources": [
+            {
+              "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772"
+            },
+            {
+              "title": "Learning Force-Relevant Skills from Human Demonstration (2019)",
+              "url": "https://doi.org/10.1155/2019/5262859"
+            },
+            {
+              "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+              "url": "https://doi.org/10.1146/ANNUREV-CONTROL-100819-063206"
+            },
+            {
+              "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+              "url": "https://doi.org/10.1145/3559400.3562003"
+            }
+          ]
+        },
+        {
+          "id": "inverse-generative-surface-design",
+          "title": {
+            "fr": "Conception inverse et optimisation générative des surfaces",
+            "en": "Inverse design and generative surface optimization"
+          },
+          "body": {
+            "fr": "La conception directe prédit une réponse à partir d'une géométrie ; la conception inverse recherche des géométries satisfaisant une fonction visée. Le problème peut être non unique et dépendre du modèle, des contraintes et des incertitudes. Les méthodes comprennent optimisation paramétrique, topologique, évolutionnaire et modèles génératifs. Les publications de Molesky et collègues (2018), puis les travaux sur contraintes de fonderie et intégrité mécanique, montrent l'importance de la fabricabilité. Une fonction objectif conceptuelle peut combiner erreur optique, masse, défauts géométriques et coût, avec contraintes explicites de matière, tenue et procédé. Les approches de 2026 explorent l'industrialisation et les espaces génératifs compatibles avec des règles de fabrication. Pour des motifs optiques décoratifs originaux, comparer conception simple, calcul optimisé et mesures indépendantes sous plusieurs conditions. Une géométrie produite par IA ne prouve ni optimalité globale ni performance réelle. Aucun modèle génératif ou solveur n'a été exécuté.",
+            "en": "Forward design predicts response from geometry; inverse design searches for geometries meeting a target function. The problem may be nonunique and dependent on model, constraints and uncertainties. Methods include parametric, topology and evolutionary optimization and generative models. Molesky and colleagues (2018), followed by work on foundry constraints and structural integrity, demonstrate the importance of manufacturability. A conceptual objective may combine optical error, mass, geometric defects and cost with explicit material, integrity and process constraints. Approaches from 2026 explore industrialization and generative spaces compatible with manufacturing rules. For original decorative optical motifs, compare simple design, optimized calculation and independent measurements under multiple conditions. AI-produced geometry establishes neither global optimality nor actual performance. No generative model or solver was executed."
+          },
+          "sources": [
+            {
+              "title": "Molesky et al. — Inverse design in nanophotonics (2018)",
+              "url": "https://www.nature.com/articles/s41566-018-0246-9"
+            },
+            {
+              "title": "Photonic topology optimization with semiconductor-foundry design-rule constraints (2021)",
+              "url": "https://doi.org/10.1364/OE.431188"
+            },
+            {
+              "title": "Inverse Design of Nanophotonic Devices with Structural Integrity (2020)",
+              "url": "https://doi.org/10.1021/acsphotonics.0c00699"
+            },
+            {
+              "title": "Inverse design for scalable photonic systems (2026)",
+              "url": "https://doi.org/10.1038/s41578-026-00915-5"
+            },
+            {
+              "title": "Intrinsically Design-Rule-Compliant Nanophotonic Inverse Design via Learned Generative Manifolds (2026)",
+              "url": "https://doi.org/10.1002/lpor.71486"
+            }
+          ]
+        },
+        {
+          "id": "engraving-multiphysics-digital-twin",
+          "title": {
+            "fr": "Simulation multiphysique et jumeaux numériques de procédés",
+            "en": "Multiphysics simulation and process digital twins"
+          },
+          "body": {
+            "fr": "La ciselure peut nécessiter un modèle de contact et de plasticité ; l'ablation une représentation des transferts énergétiques et transformations ; la photopolymérisation un modèle optique et réactionnel. Il n'existe pas de solveur unique validé pour toutes les échelles. Sélectionner les phénomènes selon le problème, documenter données d'entrée, unités, hypothèses et conditions aux limites. Une simulation hors ligne ne devient pas un jumeau numérique par son apparence : le jumeau relie un objet ou procédé identifié à des observations actualisées avec fréquence et incertitude explicites. Le fil numérique relie CAO, révision, lot, opérations et métrologie. Les programmes du NIST et leur rapport 2026 insistent sur interopérabilité, vérification, validation et quantification des incertitudes. Un banc d'essai conceptuel Lux Ferox doit confronter calcul et mesures indépendantes, distinguer calibration et validation, enregistrer échecs et limites. Aucun jumeau connecté, calcul multiphysique ni certification n'est revendiqué.",
+            "en": "Chasing may require contact and plasticity modelling; ablation a representation of energy transfer and transformations; photopolymerization optical and reaction modelling. No single solver is validated across all scales. Select phenomena for the problem and record inputs, units, assumptions and boundary conditions. An offline simulation does not become a digital twin through appearance: a twin links an identified object or process to updated observations with explicit frequency and uncertainty. The digital thread connects CAD, revisions, batches, operations and metrology. NIST programmes and their 2026 report emphasize interoperability, verification, validation and uncertainty quantification. A conceptual Lux Ferox testbed must confront calculations with independent measurements, distinguish calibration from validation, and record failures and limitations. No connected twin, multiphysics computation or certification is claimed."
+          },
+          "sources": [
+            {
+              "title": "NIST — Digital Twins for Advanced Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing"
+            },
+            {
+              "title": "NIST — Credibility consideration for digital twins in manufacturing (2022)",
+              "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing"
+            },
+            {
+              "title": "NIST — Digital Twins Workshops Summary Report (2026)",
+              "url": "https://www.nist.gov/publications/digital-twins-workshops-summary-report"
+            },
+            {
+              "title": "NIST — Systems Integration for Additive Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/systems-integration-additive-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "engraving-research-networks",
+          "title": {
+            "fr": "Réseaux professionnels et consolidation scientifique de la gravure",
+            "en": "Professional networks and scientific consolidation of engraving"
+          },
+          "body": {
+            "fr": "Le corpus relie désormais gravure manuelle, estampe, scrimshaw, ciselure, micro-usinage, lithographie et surfaces fonctionnelles, sans assimiler leurs mécanismes. Distinguer annuaire de praticiens, équipement de laboratoire, publication expérimentale, revue, documentation commerciale et proposition de recherche. Les plateformes EPFL et Cornell documentent des moyens de microfabrication ; Nanoscribe fournit des informations de fabricant, non une comparaison indépendante. Les annuaires Homo Faber complètent les métiers manuels et leur transmission. Pour toute recherche dérivée, conserver provenance documentaire, géométrie source, méthode, témoins, mesures et incertitudes ; contrôler conditions d'accès et disponibilité directement auprès des organismes. Les pratiques de scrimshaw sur matières protégées ne sont pas assimilées à une autorisation de commerce : les profils décrivent un métier sans référencer de filière d'approvisionnement protégée. La clôture de la campagne est éditoriale ; elle n'établit ni validation exhaustive des sources ni qualification de procédés.",
+            "en": "The corpus now connects hand engraving, printmaking, scrimshaw, chasing, micromachining, lithography and functional surfaces without conflating mechanisms. Distinguish practitioner directories, laboratory equipment, experimental papers, reviews, commercial documentation and research proposals. EPFL and Cornell facilities document microfabrication equipment; Nanoscribe supplies manufacturer information, not an independent comparison. Homo Faber directories complement manual craft and teaching. For derived research, preserve documentary provenance, source geometry, method, controls, measurements and uncertainty; confirm access and availability directly with organizations. Scrimshaw practice involving protected material is not treated as trade authorization: profiles describe craft without referencing protected-material supply chains. Campaign closure is editorial and establishes neither exhaustive source validation nor process qualification."
+          },
+          "sources": [
+            {
+              "title": "EPFL CMi — Nanoscribe Photonic Professional GT+",
+              "url": "https://www.epfl.ch/research/facilities/cmi/equipment/photolithography/nanoscribe-photonic-professional-gt/"
+            },
+            {
+              "title": "Nanoscribe — High-precision additive microfabrication technologies",
+              "url": "https://www.nanoscribe.com/en/microfabrication-technologies/"
+            },
+            {
+              "title": "Cornell NanoScale Facility — Nanoscribe GT2",
+              "url": "https://www.cnfusers.cornell.edu/node/459"
+            },
+            {
+              "title": "Homo Faber — Printmaking artisans",
+              "url": "https://www.homofaber.com/en/artisans?craft=Printmaking"
+            },
+            {
+              "title": "Homo Faber — Silversmithing artisans",
+              "url": "https://www.homofaber.com/en/artisans?craft=Silversmithing"
+            },
+            {
+              "title": "NIST — Credibility consideration for digital twins in manufacturing (2022)",
+              "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing"
             }
           ]
         }
@@ -18387,6 +18805,474 @@
           "description": {
             "fr": "Notice patrimoniale d'un instrument de recherche.",
             "en": "Heritage record for a research instrument."
+          }
+        },
+        {
+          "id": "tpp-maruo",
+          "title": "Maruo, Nakamura & Kawata — Three-dimensional microfabrication with two-photon-absorbed photopolymerization (1997)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18183126/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Publication fondatrice ; notice et résumé.",
+            "en": "Foundational publication; record and abstract."
+          }
+        },
+        {
+          "id": "tpp-review",
+          "title": "Two-photon lithography for three-dimensional fabrication in micro/nanoscale regime: A comprehensive review (2021)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0030399221002681",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de la fabrication tridimensionnelle et de ses limites.",
+            "en": "Review of three-dimensional fabrication and its limits."
+          }
+        },
+        {
+          "id": "tpp-chemistry",
+          "title": "Two-Photon Polymerization: Fundamentals, Materials, and Chemical Modification Strategies (2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982557/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Physicochimie de la polymérisation et matériaux.",
+            "en": "Polymerization physical chemistry and materials."
+          }
+        },
+        {
+          "id": "tpp-materials",
+          "title": "Two decades of two-photon lithography: Materials science perspective for additive manufacturing of 2D/3D nano-microstructures (2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121806/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Relations matériau-procédé et caractérisation.",
+            "en": "Material–process relations and characterization."
+          }
+        },
+        {
+          "id": "tpp-recent",
+          "title": "Two-photon polymerization-assisted 3D laser nanoprinting: from fundamentals to modern applications (2025)",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/tc/d5tc02037a",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des applications en optique et microfabrication.",
+            "en": "Review of optical and microfabrication applications."
+          }
+        },
+        {
+          "id": "volumetric-kelly",
+          "title": "Kelly et al. — Volumetric additive manufacturing via tomographic reconstruction (2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30705152/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstration de lithographie axiale calculée.",
+            "en": "Demonstration of computed axial lithography."
+          }
+        },
+        {
+          "id": "volumetric-review",
+          "title": "Volumetric additive manufacturing: A new frontier in layer-less 3D printing (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214860424001404",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Classification des procédés volumétriques.",
+            "en": "Classification of volumetric processes."
+          }
+        },
+        {
+          "id": "volumetric-roadmap",
+          "title": "The road ahead in materials and technologies for volumetric 3D printing (2025)",
+          "url": "https://www.nature.com/articles/s41578-025-00785-3",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Perspectives matériaux, résolution et industrialisation.",
+            "en": "Materials, resolution and industrialization perspectives."
+          }
+        },
+        {
+          "id": "volumetric-2026",
+          "title": "Technological progress and challenges of volumetric additive manufacturing technology (2026)",
+          "url": "https://doi.org/10.1080/17452759.2026.2617762",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue récente et distinction des procédés.",
+            "en": "Recent review and process distinctions."
+          }
+        },
+        {
+          "id": "architected-greer",
+          "title": "Three-dimensional architected materials and structures: Design, fabrication, and mechanical behavior (2019)",
+          "url": "https://www.cambridge.org/core/journals/mrs-bulletin/article/threedimensional-architected-materials-and-structures-design-fabrication-and-mechanical-behavior/32E1E45EEFC890795EA1B301F7407A44",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Couplage entre composition, géométrie et mécanique.",
+            "en": "Coupling of composition, geometry and mechanics."
+          }
+        },
+        {
+          "id": "nanolattices-review",
+          "title": "Nanolattices: An Emerging Class of Mechanical Metamaterials (2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28873250/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Effets d'échelle et hiérarchie des nanoréseaux.",
+            "en": "Size effects and nanolattice hierarchy."
+          }
+        },
+        {
+          "id": "tribology-etsion",
+          "title": "Etsion — State of the art in laser surface texturing (2005)",
+          "url": "https://cris.technion.ac.il/en/publications/state-of-the-art-in-laser-surface-texturing-2/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue historique des microtextures tribologiques.",
+            "en": "Historical review of tribological microtextures."
+          }
+        },
+        {
+          "id": "tribology-wetting",
+          "title": "Research status of laser surface texturing on tribological and wetting properties of materials: A review (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0030402623010793",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Interactions texture, frottement et mouillabilité.",
+            "en": "Interactions among texture, friction and wettability."
+          }
+        },
+        {
+          "id": "tribology-2026",
+          "title": "Laser Surface Texturing for Tribological Applications: Mechanisms, Surface Engineering Strategies, and Application-Oriented Design (2026)",
+          "url": "https://www.mdpi.com/2075-4442/14/6/239",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de mécanismes et performances dépendantes du régime.",
+            "en": "Review of mechanisms and regime-dependent performance."
+          }
+        },
+        {
+          "id": "bioinspired-lipss",
+          "title": "Bio-Inspired Functional Surfaces Based on Laser-Induced Periodic Surface Structures (2016)",
+          "url": "https://www.mdpi.com/1996-1944/9/6/476",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Surfaces naturelles et fonctions optiques, tribologiques, hydriques.",
+            "en": "Natural surfaces and optical, tribological and wetting functions."
+          }
+        },
+        {
+          "id": "wetting-metal",
+          "title": "Metal surface wettability modification by nanosecond laser surface texturing: A review (2022)",
+          "url": "https://doi.org/10.1049/bsb2.12039",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Influence conjointe de chimie et topographie.",
+            "en": "Combined influence of chemistry and topography."
+          }
+        },
+        {
+          "id": "wetting-patterns",
+          "title": "Wetting Effect on Patterned Substrates (2023)",
+          "url": "https://doi.org/10.1002/adma.202210745",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Modèles de mouillage des surfaces structurées.",
+            "en": "Wetting models for patterned surfaces."
+          }
+        },
+        {
+          "id": "wetting-contact-angle",
+          "title": "Review of Contact Angle: From Advanced Surface Characterization to Liquid Assays (2026)",
+          "url": "https://doi.org/10.3390/surfaces9030079",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Mesure et interprétation des angles de contact.",
+            "en": "Contact-angle measurement and interpretation."
+          }
+        },
+        {
+          "id": "robot-demonstration",
+          "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Taxonomie de l'apprentissage par démonstration.",
+            "en": "Taxonomy of learning from demonstration."
+          }
+        },
+        {
+          "id": "robot-force-learning",
+          "title": "Learning Force-Relevant Skills from Human Demonstration (2019)",
+          "url": "https://doi.org/10.1155/2019/5262859",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Apprentissage de relations entre effort et mouvement.",
+            "en": "Learning relationships between force and motion."
+          }
+        },
+        {
+          "id": "robot-demonstration-recent",
+          "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+          "url": "https://doi.org/10.1146/ANNUREV-CONTROL-100819-063206",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de transfert des compétences et limites de généralisation.",
+            "en": "Review of skill transfer and generalization limits."
+          }
+        },
+        {
+          "id": "robot-craft-clay",
+          "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+          "url": "https://doi.org/10.1145/3559400.3562003",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de sculpture d'argile avec retour d'effort, non ciselure métallique.",
+            "en": "Clay carving demonstrator with force feedback, not metal chasing."
+          }
+        },
+        {
+          "id": "inverse-nanophotonics",
+          "title": "Molesky et al. — Inverse design in nanophotonics (2018)",
+          "url": "https://www.nature.com/articles/s41566-018-0246-9",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Principes de conception inverse optique.",
+            "en": "Principles of optical inverse design."
+          }
+        },
+        {
+          "id": "inverse-foundry",
+          "title": "Photonic topology optimization with semiconductor-foundry design-rule constraints (2021)",
+          "url": "https://doi.org/10.1364/OE.431188",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Optimisation robuste et contraintes de fabrication.",
+            "en": "Robust optimization and fabrication constraints."
+          }
+        },
+        {
+          "id": "inverse-integrity",
+          "title": "Inverse Design of Nanophotonic Devices with Structural Integrity (2020)",
+          "url": "https://doi.org/10.1021/acsphotonics.0c00699",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Conception optique intégrant la tenue mécanique.",
+            "en": "Optical design incorporating structural integrity."
+          }
+        },
+        {
+          "id": "inverse-scalable",
+          "title": "Inverse design for scalable photonic systems (2026)",
+          "url": "https://doi.org/10.1038/s41578-026-00915-5",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de la transposition vers la fabrication à grande échelle.",
+            "en": "Review of translation to scalable fabrication."
+          }
+        },
+        {
+          "id": "inverse-generative",
+          "title": "Intrinsically Design-Rule-Compliant Nanophotonic Inverse Design via Learned Generative Manifolds (2026)",
+          "url": "https://doi.org/10.1002/lpor.71486",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de conception générative avec contraintes.",
+            "en": "Generative design demonstrator with constraints."
+          }
+        },
+        {
+          "id": "engraving-twin-nist",
+          "title": "NIST — Digital Twins for Advanced Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Programme de recherche et bancs d'essai.",
+            "en": "Research programme and testbeds."
+          }
+        },
+        {
+          "id": "engraving-twin-credibility",
+          "title": "NIST — Credibility consideration for digital twins in manufacturing (2022)",
+          "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Vérification, validation et incertitudes.",
+            "en": "Verification, validation and uncertainty."
+          }
+        },
+        {
+          "id": "engraving-twin-workshops",
+          "title": "NIST — Digital Twins Workshops Summary Report (2026)",
+          "url": "https://www.nist.gov/publications/digital-twins-workshops-summary-report",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Interopérabilité, traçabilité et besoins de recherche.",
+            "en": "Interoperability, traceability and research needs."
+          }
+        },
+        {
+          "id": "engraving-digital-thread",
+          "title": "NIST — Systems Integration for Additive Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/systems-integration-additive-manufacturing",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Intégration des données de procédé et vérification.",
+            "en": "Process data integration and verification."
+          }
+        },
+        {
+          "id": "tpp-epfl-equipment",
+          "title": "EPFL CMi — Nanoscribe Photonic Professional GT+",
+          "url": "https://www.epfl.ch/research/facilities/cmi/equipment/photolithography/nanoscribe-photonic-professional-gt/",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Notice d'infrastructure ; performances spécifiques à l'équipement.",
+            "en": "Facility record; equipment-specific performance."
+          }
+        },
+        {
+          "id": "tpp-nanoscribe",
+          "title": "Nanoscribe — High-precision additive microfabrication technologies",
+          "url": "https://www.nanoscribe.com/en/microfabrication-technologies/",
+          "kind": {
+            "fr": "Documentation commerciale",
+            "en": "Commercial documentation"
+          },
+          "description": {
+            "fr": "Familles de systèmes commerciaux ; pas de comparaison indépendante.",
+            "en": "Commercial system families; not independent comparison."
+          }
+        },
+        {
+          "id": "tpp-cornell",
+          "title": "Cornell NanoScale Facility — Nanoscribe GT2",
+          "url": "https://www.cnfusers.cornell.edu/node/459",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Notice de plateforme universitaire.",
+            "en": "University facility record."
+          }
+        },
+        {
+          "id": "printmakers-directory",
+          "title": "Homo Faber — Printmaking artisans",
+          "url": "https://www.homofaber.com/en/artisans?craft=Printmaking",
+          "kind": {
+            "fr": "Annuaire professionnel",
+            "en": "Professional directory"
+          },
+          "description": {
+            "fr": "Annuaire institutionnel d'artisans de l'estampe.",
+            "en": "Institutional printmaker directory."
+          }
+        },
+        {
+          "id": "silversmith-directory",
+          "title": "Homo Faber — Silversmithing artisans",
+          "url": "https://www.homofaber.com/en/artisans?craft=Silversmithing",
+          "kind": {
+            "fr": "Annuaire professionnel",
+            "en": "Professional directory"
+          },
+          "description": {
+            "fr": "Annuaire institutionnel d'orfèvres.",
+            "en": "Institutional silversmith directory."
           }
         }
       ]

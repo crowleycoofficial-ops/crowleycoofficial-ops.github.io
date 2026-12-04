@@ -3563,6 +3563,54 @@
         {
           "title": "Kanarik et al. — Atomic Layer Etching: Rethinking the Art of Etch (2018)",
           "url": "https://doi.org/10.1021/acs.jpclett.8b00997"
+        },
+        {
+          "title": "Maruo, Nakamura & Kawata — Three-dimensional microfabrication with two-photon-absorbed photopolymerization (1997)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18183126/"
+        },
+        {
+          "title": "Kelly et al. — Volumetric additive manufacturing via tomographic reconstruction (2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30705152/"
+        },
+        {
+          "title": "Two decades of two-photon lithography: Materials science perspective for additive manufacturing of 2D/3D nano-microstructures (2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121806/"
+        },
+        {
+          "title": "The road ahead in materials and technologies for volumetric 3D printing (2025)",
+          "url": "https://www.nature.com/articles/s41578-025-00785-3"
+        },
+        {
+          "title": "Etsion — State of the art in laser surface texturing (2005)",
+          "url": "https://cris.technion.ac.il/en/publications/state-of-the-art-in-laser-surface-texturing-2/"
+        },
+        {
+          "title": "Bio-Inspired Functional Surfaces Based on Laser-Induced Periodic Surface Structures (2016)",
+          "url": "https://www.mdpi.com/1996-1944/9/6/476"
+        },
+        {
+          "title": "Molesky et al. — Inverse design in nanophotonics (2018)",
+          "url": "https://www.nature.com/articles/s41566-018-0246-9"
+        },
+        {
+          "title": "Inverse design for scalable photonic systems (2026)",
+          "url": "https://doi.org/10.1038/s41578-026-00915-5"
+        },
+        {
+          "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772"
+        },
+        {
+          "title": "Learning Force-Relevant Skills from Human Demonstration (2019)",
+          "url": "https://doi.org/10.1155/2019/5262859"
+        },
+        {
+          "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+          "url": "https://doi.org/10.1145/3559400.3562003"
+        },
+        {
+          "title": "NIST — Digital Twins Workshops Summary Report (2026)",
+          "url": "https://www.nist.gov/publications/digital-twins-workshops-summary-report"
         }
       ],
       "sections": [
@@ -3906,6 +3954,54 @@
             61,
             62,
             63
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. Du motif de surface à la fabrication dans un volume",
+            "en": "XXIV. From surface patterns to fabrication within a volume"
+          },
+          "body": {
+            "fr": "La publication de Maruo, Nakamura et Kawata en 1997 documente une voie de microfabrication tridimensionnelle par absorption à deux photons. En 2019, Kelly et ses collègues présentent une approche volumétrique fondée sur une reconstruction tomographique. Les revues de 2023 et 2025 éclairent des trajectoires distinctes de fabrication additive : localisation de réaction et distribution volumique de dose. Ces procédés ne sont pas des descendants directs démontrés du burin ou du repoussé ; ils permettent une comparaison des problèmes de représentation spatiale et de contrôle de la matière. Les dates correspondent aux publications et non à une diffusion industrielle universelle.",
+            "en": "Maruo, Nakamura and Kawata's 1997 publication documents a route to three-dimensional microfabrication through two-photon absorption. In 2019 Kelly and colleagues presented a volumetric approach based on tomographic reconstruction. Reviews from 2023 and 2025 illuminate distinct additive fabrication trajectories: localized reaction and volumetric dose distribution. These processes are not demonstrated direct descendants of burin engraving or repoussé; they permit comparison of spatial representation and material control. Dates refer to publications, not universal industrial adoption."
+          },
+          "refs": [
+            64,
+            65,
+            66,
+            67
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. Surfaces fonctionnelles et conception inverse",
+            "en": "XXV. Functional surfaces and inverse design"
+          },
+          "body": {
+            "fr": "La revue d'Etsion de 2005 documente l'intérêt croissant de la texturation laser pour les contacts tribologiques. En 2016, une synthèse sur les structures périodiques induites par laser rapproche les fonctions de surfaces naturelles et artificielles. Les travaux de 2018 sur la conception inverse nanophotonique et la revue de 2026 sur les systèmes photoniques fabricables élargissent la question : il ne s'agit plus seulement de reproduire une forme, mais de rechercher une architecture pour une fonction. Les contraintes de procédé et les mesures expérimentales restent déterminantes. Cette évolution est documentée par les publications ; elle ne suppose pas que tous les ateliers emploient ces méthodes.",
+            "en": "Etsion's 2005 review documents increasing interest in laser texturing for tribological contacts. A 2016 review of laser-induced periodic structures compares natural and artificial surface functions. The 2018 work on nanophotonic inverse design and 2026 review on scalable photonic systems broaden the question: rather than merely reproducing a shape, one seeks architecture for a function. Process constraints and experimental measurement remain decisive. Publications document this evolution; they do not imply that all workshops use these methods."
+          },
+          "refs": [
+            68,
+            69,
+            70,
+            71
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. De la transmission du geste aux données de fabrication",
+            "en": "XXVI. From transmitting gestures to manufacturing data"
+          },
+          "body": {
+            "fr": "La revue d'Argall et collègues de 2009 systématise l'apprentissage robotique par démonstration. Les recherches de 2019 sur les compétences liées à l'effort et le démonstrateur de sculpture robotisée interactive sur argile de 2022 illustrent le rôle de la rétroaction physique. Les travaux du NIST sur les jumeaux numériques et leur rapport 2026 documentent le besoin de relier modèles, mesures et données de procédé. Le rapprochement avec la ciselure proposé dans la campagne III bis demeure une hypothèse de transfert : enregistrer un geste ne suffit pas à reproduire une compétence. La transmission du métier conserve une dimension matérielle, perceptive et culturelle que les représentations numériques doivent documenter plutôt que présumer résolue.",
+            "en": "Argall and colleagues' 2009 review systematizes robot learning from demonstration. Research in 2019 on force-relevant skills and the 2022 interactive robotic clay-carving demonstrator illustrate the role of physical feedback. NIST digital-twin research and its 2026 report document the need to connect models, measurements and process data. The analogy with chasing proposed in campaign III bis remains a transfer hypothesis: recording a gesture does not establish skill reproduction. Craft transmission retains material, perceptual and cultural dimensions that digital representations should document rather than presume solved."
+          },
+          "refs": [
+            72,
+            73,
+            74,
+            75
           ]
         }
       ]
