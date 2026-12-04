@@ -1163,7 +1163,7 @@
       "sources": [
         {
           "title": "UNESCO — Safeguarding without freezing",
-          "url": "https://ich.unesco.org/en/safeguarding-00012"
+          "url": "https://ich.unesco.org/en/music-00012"
         }
       ],
       "related": [
@@ -1172,7 +1172,7 @@
         "craft/history"
       ],
       "status": "editorial-synthesis",
-      "version": "1.0",
+      "version": "1.1",
       "updated": "2026-12-04"
     },
     {
@@ -1445,7 +1445,7 @@
       "sources": [
         {
           "title": "UNESCO — Safeguarding without freezing",
-          "url": "https://ich.unesco.org/en/safeguarding-00012"
+          "url": "https://ich.unesco.org/en/music-00012"
         }
       ],
       "related": [
@@ -1454,7 +1454,7 @@
         "craft/living-heritage/connaissances-tacites-memoire"
       ],
       "status": "editorial-synthesis",
-      "version": "1.0",
+      "version": "1.1",
       "updated": "2026-12-04"
     },
     {
@@ -1515,7 +1515,7 @@
         },
         {
           "title": "UNESCO — Safeguarding without freezing",
-          "url": "https://ich.unesco.org/en/safeguarding-00012"
+          "url": "https://ich.unesco.org/en/music-00012"
         }
       ],
       "related": [
@@ -1524,7 +1524,7 @@
         "craft/history"
       ],
       "status": "editorial-synthesis",
-      "version": "1.0",
+      "version": "1.1",
       "updated": "2026-12-04"
     },
     {
@@ -1592,7 +1592,7 @@
         },
         {
           "title": "UNESCO — Safeguarding without freezing",
-          "url": "https://ich.unesco.org/en/safeguarding-00012"
+          "url": "https://ich.unesco.org/en/music-00012"
         }
       ],
       "related": [
@@ -1601,7 +1601,7 @@
         "notes/lab"
       ],
       "status": "editorial-synthesis",
-      "version": "1.0",
+      "version": "1.1",
       "updated": "2026-12-04"
     },
     {
@@ -2100,6 +2100,488 @@
         "craft/profile",
         "craft/living-heritage/apprentissage-humain-robotique",
         "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-031",
+      "slug": "synthese-sciences-geste",
+      "title": {
+        "fr": "Synthèse des sciences du geste artisanal",
+        "en": "Synthesis of craft movement sciences"
+      },
+      "summary": {
+        "fr": "Relier perception, action, apprentissage et contexte professionnel.",
+        "en": "Connecting perception, action, learning and professional context."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Articulation des disciplines",
+            "en": "Connecting disciplines"
+          },
+          "text": {
+            "fr": "Les études de l'apprentissage moteur examinent les mécanismes d'adaptation et d'acquisition des compétences. La documentation artisanale examine en parallèle les objets, les témoignages et les conditions de pratique. Ces deux approches n'ont pas les mêmes unités d'analyse.",
+            "en": "Motor-learning studies examine mechanisms of adaptation and skill acquisition. Craft documentation examines objects, accounts and practice conditions in parallel. These approaches do not share identical units of analysis."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Une compétence située",
+            "en": "Situated skill"
+          },
+          "text": {
+            "fr": "L'expérience déclarée dans un CV renseigne sur un parcours ; elle ne fournit pas une mesure de performance sensorimotrice. Les fiches photographiques documentent des réalisations mais ne permettent pas de reconstituer intégralement les gestes qui les ont produites.",
+            "en": "Experience reported in a CV describes a career; it does not measure sensorimotor performance. Photographic records document works but cannot fully reconstruct the movements that produced them."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Synthèse",
+            "en": "Synthesis"
+          },
+          "text": {
+            "fr": "La recherche sur la transmission peut articuler observations, récits et étude des conditions d'apprentissage. Cette synthèse n'établit aucune nouvelle mesure du geste et ne propose pas de protocole de transfert vers une machine.",
+            "en": "Research on transmission can connect observations, accounts and learning conditions. This synthesis establishes no new movement measurements and proposes no machine-transfer protocol."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wolpert, Diedrichsen & Flanagan (2011) — Principles of sensorimotor learning",
+          "url": "https://doi.org/10.1038/nrn3112"
+        },
+        {
+          "title": "UNESCO — Transmission",
+          "url": "https://ich.unesco.org/en/transmission-00078"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/coordination-sensorimotrice-toucher",
+        "craft/living-heritage/ergonomie-intelligence-gestuelle",
+        "craft/profile"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-032",
+      "slug": "intelligence-materielle-cognition-situee",
+      "title": {
+        "fr": "Intelligence matérielle et cognition située",
+        "en": "Material intelligence and situated cognition"
+      },
+      "summary": {
+        "fr": "Distinguer cadre théorique, vestiges et observations de la pratique.",
+        "en": "Distinguishing theoretical frameworks, remains and observations of practice."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Engagement matériel",
+            "en": "Material engagement"
+          },
+          "text": {
+            "fr": "Les recherches de Lambros Malafouris examinent les relations entre culture matérielle et cognition. L'intelligence matérielle désigne ici une perspective de recherche sur ces relations, non une grandeur mesurée ni une propriété attribuée indistinctement aux objets.",
+            "en": "Lambros Malafouris's research examines relationships between material culture and cognition. Material intelligence here denotes a research perspective on these relationships, not a measured quantity or a property assigned indiscriminately to objects."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Sources et interprétation",
+            "en": "Sources and interpretation"
+          },
+          "text": {
+            "fr": "Un objet conservé constitue un indice de pratiques passées. Une observation contemporaine apporte d'autres informations, qui restent dépendantes de leur contexte. Les analogies entre ces sources demandent des hypothèses explicites.",
+            "en": "A preserved object provides evidence of past practices. Contemporary observation supplies different information that remains context-dependent. Analogies between sources require explicit assumptions."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Limites",
+            "en": "Limits"
+          },
+          "text": {
+            "fr": "La convergence de plusieurs disciplines ne démontre pas à elle seule une théorie unifiée de la cognition. Les modèles et leurs données doivent rester identifiables séparément.",
+            "en": "Convergence across disciplines does not alone demonstrate a unified theory of cognition. Models and their data must remain separately identifiable."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Oxford — Lambros Malafouris: material engagement theory",
+          "url": "https://www.arch.ox.ac.uk/people/malafouris-lambros"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/coevolution-cognition-matiere-technologie",
+        "craft/living-heritage/archeologie-cognitive-intelligence-materielle"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-033",
+      "slug": "memoires-humaine-numerique",
+      "title": {
+        "fr": "Mémoire humaine et mémoire numérique",
+        "en": "Human and digital memory"
+      },
+      "summary": {
+        "fr": "Comparer les fonctions et limites de deux formes de conservation.",
+        "en": "Comparing functions and limitations of two forms of preservation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Différences de nature",
+            "en": "Differences in kind"
+          },
+          "text": {
+            "fr": "La mémoire humaine est liée à l'expérience et à la pratique. Un enregistrement numérique conserve une représentation et nécessite des conditions de lecture. La sauvegarde des octets ne constitue pas un apprentissage.",
+            "en": "Human memory is linked to experience and practice. A digital record preserves a representation and requires reading conditions. Preserving bytes does not constitute learning."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Contexte durable",
+            "en": "Durable context"
+          },
+          "text": {
+            "fr": "Les recommandations de conservation numérique distinguent notamment stockage, intégrité, métadonnées et formats. Une archive de patrimoine doit également préserver les conditions de production et de diffusion des documents.",
+            "en": "Digital preservation guidance distinguishes storage, fixity, metadata and formats, among other dimensions. A heritage archive must also preserve the circumstances of record production and distribution."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Complémentarité",
+            "en": "Complementarity"
+          },
+          "text": {
+            "fr": "Une archive peut soutenir une transmission humaine sans garantir que celle-ci a lieu. Le portail conserve des notices et des références ; il ne revendique pas une mémoire humaine transférée à une IA.",
+            "en": "An archive can support human transmission without guaranteeing that transmission occurs. The portal preserves records and references; it claims no transfer of human memory to AI."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Transmission",
+          "url": "https://ich.unesco.org/en/transmission-00078"
+        },
+        {
+          "title": "Digital Preservation Coalition — Getting started",
+          "url": "https://www.dpconline.org/handbook/getting-started"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/archives-techniques-formats-provenance",
+        "craft/living-heritage/obsolescence-formats-lecture",
+        "craft/living-heritage/documentation-audiovisuelle-gestes"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-034",
+      "slug": "explicite-tacite-complementarite",
+      "title": {
+        "fr": "Connaissances explicites et tacites : complémentarité",
+        "en": "Explicit and tacit knowledge: complementarity"
+      },
+      "summary": {
+        "fr": "Préserver les distinctions entre description, expérience et compétence.",
+        "en": "Preserving distinctions among description, experience and skill."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Ce qui est formulé",
+            "en": "What is articulated"
+          },
+          "text": {
+            "fr": "Les descriptions et les classifications rendent certaines connaissances consultables. Elles n'épuisent pas les informations dont dispose un praticien expérimenté. Les compétences observées ne doivent pas être inférées d'une simple liste de termes.",
+            "en": "Descriptions and classifications make some knowledge accessible. They do not exhaust the information available to an experienced practitioner. Observed skills must not be inferred from a mere list of terms."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Transmission",
+            "en": "Transmission"
+          },
+          "text": {
+            "fr": "Les pratiques patrimoniales dépendent de la transmission effective des savoirs et compétences. La convention de l'UNESCO reconnaît notamment le rôle de l'éducation formelle et non formelle dans leur sauvegarde.",
+            "en": "Heritage practices depend on actual transmission of knowledge and skills. UNESCO's convention recognizes formal and non-formal education as part of safeguarding."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Documentation honnête",
+            "en": "Honest documentation"
+          },
+          "text": {
+            "fr": "Distinguer l'information rapportée, les observations disponibles et les informations manquantes. Une synthèse assistée par IA doit rester identifiable comme telle, sans être attribuée à une expérience personnelle non documentée.",
+            "en": "Distinguish reported information, available observations and missing information. AI-assisted synthesis must remain identifiable as such, rather than attributed to undocumented personal experience."
+          },
+          "refs": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Convention for the Safeguarding of the Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/convention"
+        },
+        {
+          "title": "UNESCO — Transmission",
+          "url": "https://ich.unesco.org/en/transmission-00078"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/formalisation-connaissances-implicites",
+        "craft/living-heritage/perennite-competences-artisanales"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-035",
+      "slug": "conservation-patrimoine-scientifique",
+      "title": {
+        "fr": "Conservation du patrimoine scientifique et technique",
+        "en": "Preservation of scientific and technical heritage"
+      },
+      "summary": {
+        "fr": "Articuler provenance, accès et pérennité des documents.",
+        "en": "Connecting provenance, access and record longevity."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Accès durable",
+            "en": "Durable access"
+          },
+          "text": {
+            "fr": "Les principes FAIR abordent la possibilité de trouver, consulter, échanger et réutiliser les données. Ils n'exigent pas que toutes les données soient publiques sans restriction. Les droits, les conditions d'accès et les métadonnées restent importants.",
+            "en": "FAIR principles address findability, access, interoperability and reuse. They do not require all data to be unrestricted public data. Rights, access conditions and metadata remain important."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Intégrité et lecture",
+            "en": "Fixity and readability"
+          },
+          "text": {
+            "fr": "Une empreinte cryptographique vérifie la correspondance des octets à une référence. Elle ne garantit ni la lisibilité à long terme ni la vérité scientifique du contenu. La conservation numérique exige également de traiter les formats et les métadonnées.",
+            "en": "A cryptographic digest checks bytes against a reference. It guarantees neither long-term readability nor scientific truth of the content. Digital preservation also requires attention to formats and metadata."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Portée du registre",
+            "en": "Registry scope"
+          },
+          "text": {
+            "fr": "Les registres publics de Lux Ferox facilitent la consultation et les contrôles d'intégrité. Ils ne constituent pas une certification FAIR ou une garantie de conservation à long terme.",
+            "en": "Lux Ferox public registries facilitate consultation and integrity checks. They do not constitute FAIR certification or a long-term preservation guarantee."
+          },
+          "refs": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wilkinson et al. (2016) — FAIR Guiding Principles",
+          "url": "https://doi.org/10.1038/sdata.2016.18"
+        },
+        {
+          "title": "Digital Preservation Coalition — Getting started",
+          "url": "https://www.dpconline.org/handbook/getting-started"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/archives-techniques-formats-provenance",
+        "notes/conservation-integrite-numerique",
+        "library"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-036",
+      "slug": "audit-documentaire-bibliographique",
+      "title": {
+        "fr": "Audit documentaire et bibliographique",
+        "en": "Documentary and bibliographic audit"
+      },
+      "summary": {
+        "fr": "Distinguer cohérence interne, disponibilité des sources et validation des affirmations.",
+        "en": "Distinguishing internal consistency, source availability and claim validation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Contrôles structurels",
+            "en": "Structural checks"
+          },
+          "text": {
+            "fr": "L'audit du corpus examine les identifiants, les textes bilingues, les relations internes et les références numérotées. Il vérifie que les pages et les ancrages attendus sont générés. Les résultats sont consignés dans un rapport public calculé au build.",
+            "en": "The corpus audit checks identifiers, bilingual texts, internal relationships and numbered references. It checks that expected pages and anchors are generated. Results are recorded in a public report computed at build time."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Contrôles distincts",
+            "en": "Distinct checks"
+          },
+          "text": {
+            "fr": "Une référence correctement formée peut être inaccessible ou ne pas étayer une affirmation. L'audit automatique ne remplace donc pas la lecture critique de chaque publication. La reproductibilité d'un calcul ne constitue pas non plus une réplication scientifique.",
+            "en": "A well-formed reference may be unavailable or fail to support a claim. Automated audit therefore does not replace critical reading of each publication. Computational reproducibility is not scientific replication either."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Rapport",
+            "en": "Report"
+          },
+          "text": {
+            "fr": "Le rapport distingue les contrôles internes exécutés et les vérifications externes non effectuées. Une erreur structurelle bloque le build ; aucune certification scientifique n'est attribuée aux dossiers.",
+            "en": "The report distinguishes executed internal checks from external checks not performed. Structural errors block the build; dossiers receive no scientific certification."
+          },
+          "refs": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "National Academies (2019) — Reproducibility and Replicability in Science",
+          "url": "https://nap.nationalacademies.org/skim.php?chap=1-4&record_id=25303"
+        }
+      ],
+      "related": [
+        "notes/lab",
+        "research/methodology",
+        "craft/living-heritage/conservation-patrimoine-scientifique"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-037",
+      "slug": "synthese-patrimoine-atelier-laboratoire",
+      "title": {
+        "fr": "Patrimoine vivant, atelier et laboratoire numérique",
+        "en": "Living heritage, workshop and digital laboratory"
+      },
+      "summary": {
+        "fr": "Présenter la continuité documentaire entre parcours, réalisations, recherches et contrôles.",
+        "en": "Presenting documentary continuity between career, portfolio, research and checks."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Quatre ensembles",
+            "en": "Four collections"
+          },
+          "text": {
+            "fr": "Le parcours professionnel présente des expériences déclarées. Les notices patrimoniales documentent des photographies et leur provenance numérique. Les dossiers scientifiques proposent des synthèses sourcées. Le laboratoire numérique exécute des calculs de référence.",
+            "en": "The professional background describes self-reported experience. Heritage records document photographs and digital provenance. Scientific dossiers offer sourced syntheses. The digital laboratory executes reference calculations."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Des preuves différentes",
+            "en": "Different evidence"
+          },
+          "text": {
+            "fr": "Une mesure physique doit identifier sa grandeur et ses conditions. Une vérification computationnelle répond à une autre question. Les principes métrologiques et les définitions de reproductibilité aident à maintenir cette distinction.",
+            "en": "Physical measurement must identify its quantity and conditions. Computational checking answers a different question. Metrological principles and reproducibility definitions help retain this distinction."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Clôture éditoriale",
+            "en": "Editorial closure"
+          },
+          "text": {
+            "fr": "Cette campagne clôt le cycle documentaire sur le patrimoine vivant sans figer les connaissances. Les corrections ultérieures doivent rester versionnées. La présence d'un dossier ne prouve pas une compétence opérationnelle ni une expérience physique.",
+            "en": "This campaign closes the living heritage editorial cycle without freezing knowledge. Future corrections should remain versioned. The presence of a dossier does not prove operational competence or physical experience."
+          },
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "BIPM — JCGM publications",
+          "url": "https://www.bipm.org/en/committees/jc/jcgm/publications"
+        },
+        {
+          "title": "National Academies (2019) — Reproducibility and Replicability in Science",
+          "url": "https://nap.nationalacademies.org/skim.php?chap=1-4&record_id=25303"
+        },
+        {
+          "title": "UNESCO — Convention for the Safeguarding of the Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/convention"
+        }
+      ],
+      "related": [
+        "craft/profile",
+        "craft/works",
+        "craft/gallery",
+        "notes/lab",
+        "notes",
+        "craft/living-heritage/audit-documentaire-bibliographique"
       ],
       "status": "editorial-synthesis",
       "version": "1.0",
