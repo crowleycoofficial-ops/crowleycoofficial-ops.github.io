@@ -3435,6 +3435,38 @@
         {
           "title": "Royal Mint Museum — Great Exhibition plaster model",
           "url": "https://www.royalmintmuseum.org.uk/collection/artwork/great-exhibition-plaster-model/"
+        },
+        {
+          "title": "Weyrich et al. — Digital Bas-Relief from 3D Scenes (2007)",
+          "url": "https://gfx.cs.princeton.edu/pubs/Weyrich_2007_DBF/index.php"
+        },
+        {
+          "title": "Bas-relief generation using adaptive histogram equalization (2009)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19423888/"
+        },
+        {
+          "title": "Smithsonian Museum Conservation Institute — Reflectance Transformation Imaging",
+          "url": "https://mci.si.edu/reflectance-transformation-imaging"
+        },
+        {
+          "title": "Smithsonian Museum Conservation Institute — 3D Technologies",
+          "url": "https://mci.si.edu/3d-technologies"
+        },
+        {
+          "title": "Ultrafast lasers—reliable tools for advanced materials processing (2014)",
+          "url": "https://www.nature.com/articles/lsa201430"
+        },
+        {
+          "title": "Ultrafast laser processing of materials: from science to industry (2016)",
+          "url": "https://www.nature.com/articles/lsa2016133"
+        },
+        {
+          "title": "Maxwell Meets Marangoni—A Review of Theories on Laser-Induced Periodic Surface Structures (2020)",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/lpor.202000215"
+        },
+        {
+          "title": "High-speed laser writing of structural colors for full-color inkless printing (2023)",
+          "url": "https://www.nature.com/articles/s41467-023-36275-9"
         }
       ],
       "sections": [
@@ -3650,6 +3682,38 @@
             29,
             30,
             31
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Du relief sculpté au champ de hauteur numérique",
+            "en": "XVI. From carved relief to digital height field"
+          },
+          "body": {
+            "fr": "En 2007, Weyrich et ses collègues présentent à SIGGRAPH un procédé de génération de bas-relief à partir d'une scène 3D, illustré par une sculpture en calcaire réalisée à l'aide d'une machine commandée par ordinateur. En 2009, une publication sur l'égalisation adaptative des histogrammes étudie une autre voie de compression des hauteurs. Ces travaux formalisent des choix de représentation sans abolir le jugement artistique. La documentation du Smithsonian sur la numérisation patrimoniale et la RTI montre une autre fonction de l'informatique : examiner et diffuser les traces d'un geste ancien sans reproduire nécessairement l'objet. La conception d'une œuvre nouvelle et la documentation d'un original sont deux opérations distinctes.",
+            "en": "In 2007, Weyrich and colleagues presented a method for generating bas-relief from a 3D scene at SIGGRAPH, illustrated by a limestone sculpture produced using a computer-controlled machine. In 2009, a publication on adaptive histogram equalization investigated another route for height compression. These works formalize representational choices without abolishing artistic judgment. Smithsonian documentation on heritage digitization and RTI demonstrates another computational function: examining and disseminating traces of historical craft without necessarily reproducing the object. Designing a new work and documenting an original are distinct operations."
+          },
+          "refs": [
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. De l'incision à la fonction optique des microstructures",
+            "en": "XVII. From incision to optical function of microstructures"
+          },
+          "body": {
+            "fr": "Les revues de 2014 et 2016 sur les lasers ultrarapides documentent la diversification des procédés de modification des surfaces. En 2020, Bonse et Gräf synthétisent plusieurs familles de théories sur les structures périodiques induites par laser. Le démonstrateur de coloration sans encre conventionnelle publié en 2023 illustre un usage où l'organisation physique de la surface participe à l'image. Il ne s'agit pas d'une filiation directe démontrée depuis le guillochage historique, mais d'une analogie de fonction : l'architecture de surface peut influencer la lumière. Ces dates concernent les publications, non les premières inventions ou l'adoption générale par les ateliers.",
+            "en": "Reviews from 2014 and 2016 on ultrafast lasers document the diversification of surface modification processes. In 2020, Bonse and Gräf synthesized families of theories on laser-induced periodic structures. The inkless colour demonstrator published in 2023 illustrates a use in which the physical organization of a surface contributes to an image. This is not a demonstrated direct lineage from historic engine turning, but a functional analogy: surface architecture can influence light. These dates concern publications, not first inventions or widespread workshop adoption."
+          },
+          "refs": [
+            36,
+            37,
+            38,
+            39
           ]
         }
       ]

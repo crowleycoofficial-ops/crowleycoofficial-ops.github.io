@@ -15480,6 +15480,250 @@
               "url": "https://en.nicolas-salagnac.com/workshop/"
             }
           ]
+        },
+        {
+          "id": "engraving-cnc-micromilling",
+          "title": {
+            "fr": "Gravure CNC et micro-usinage mécanique",
+            "en": "CNC engraving and mechanical micromachining"
+          },
+          "body": {
+            "fr": "La gravure CNC distingue géométrie CAO, représentation de fabrication, trajectoire FAO et mouvement réel de la machine. À petite échelle, le rayon d'arête et l'épaisseur de copeau deviennent comparables : la déformation plastique et les bavures ne se déduisent pas simplement des règles du fraisage conventionnel. La microstructure du matériau, le faux-rond, les vibrations et l'usure influencent la qualité du motif. Les revues de 2012 à 2026 documentent ces effets et les méthodes de surveillance. Pour une plaque décorative originale, définir les critères d'évaluation : écart au contour, profondeur, continuité, état de surface et temps de cycle. Distinguer résolution de commande, répétabilité et exactitude mesurée ; un déplacement numérique ne prouve pas une précision physique équivalente. FreeCAD documente la FAO, mais aucun programme machine ni essai de coupe n'a été exécuté ici.",
+            "en": "CNC engraving distinguishes CAD geometry, manufacturing representation, CAM toolpath and actual machine motion. At small scales, edge radius and chip thickness become comparable: plastic deformation and burrs cannot be inferred directly from conventional milling rules. Material microstructure, runout, vibration and wear influence motif quality. Reviews from 2012 to 2026 document these effects and monitoring methods. For an original decorative plaque, define evaluation criteria: contour deviation, depth, continuity, surface condition and cycle time. Distinguish command resolution, repeatability and measured accuracy; a digital displacement does not establish equivalent physical precision. FreeCAD documents CAM, but no machine program or cutting experiment was executed here."
+          },
+          "sources": [
+            {
+              "title": "State of the Art on Micromilling of Materials, a Review (2012)",
+              "url": "https://www.jmst.org/EN/Y2012/V28/I8/673"
+            },
+            {
+              "title": "Size effect and minimum chip thickness in micromilling (2015)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0890695514400130"
+            },
+            {
+              "title": "Precision micro-milling process: state of the art (2020)",
+              "url": "https://link.springer.com/article/10.1007/s40436-020-00323-0"
+            },
+            {
+              "title": "A review on micro-milling: recent advances and future trends (2021)",
+              "url": "https://link.springer.com/article/10.1007/s00170-020-06445-w"
+            },
+            {
+              "title": "Advances in micromilling: physical effects, sustainability, hybrid processes, and digital intelligence (2026)",
+              "url": "https://link.springer.com/article/10.1007/s40430-026-06871-z"
+            },
+            {
+              "title": "FreeCAD — CAM Workbench",
+              "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Workbench.md"
+            }
+          ]
+        },
+        {
+          "id": "engraving-laser-families",
+          "title": {
+            "fr": "Lasers CO₂, fibrés, UV et ultrarapides",
+            "en": "CO₂, fibre, UV and ultrafast lasers"
+          },
+          "body": {
+            "fr": "La classification par milieu amplificateur, longueur d'onde et durée d'impulsion ne décrit pas le même axe : un laser fibré peut être ultrarapide et un laser UV peut être obtenu par conversion de fréquence. Les sources CO₂ et les sources proche infrarouge ou UV présentent des interactions différentes selon absorption, réflectance et structure du matériau. Les documentations KEYENCE et Trotec illustrent des familles commerciales, non des performances indépendamment vérifiées. Distinguer marquage par modification de couleur ou de surface, enlèvement de matière et modification volumique. Le choix dépend du support, du motif, de la qualité optique et des contraintes de conservation. Les risques oculaires et cutanés, les fumées et l'incendie imposent une évaluation spécifique, des dispositifs fermés adaptés et l'application des consignes du fabricant et de l'INRS. Aucun appareil laser n'a été configuré.",
+            "en": "Classification by gain medium, wavelength and pulse duration describes different axes: a fibre laser may be ultrafast, and UV light may be obtained by frequency conversion. CO₂, near-infrared and UV sources interact differently depending on material absorption, reflectance and structure. KEYENCE and Trotec documents illustrate commercial families, not independently verified performance. Distinguish marking by colour or surface modification, material removal and volumetric modification. Selection depends on substrate, motif, optical quality and conservation constraints. Eye and skin hazards, fumes and fire require specific assessment, appropriate enclosed equipment and adherence to manufacturer and INRS guidance. No laser was configured."
+          },
+          "sources": [
+            {
+              "title": "KEYENCE — Fiber vs. CO2 vs. UV: Which Laser Marker Should I Choose?",
+              "url": "https://www.keyence.com/products/marker/laser-marker/resources/laser-marking-resources/fiber-vs-co2-vs-uv-which-laser-marker-should-i-choose.jsp"
+            },
+            {
+              "title": "Trotec — What materials can a laser process?",
+              "url": "https://www.troteclaser.com/en/resources/faqs/what-materials-laser"
+            },
+            {
+              "title": "INRS — Rayonnements optiques : rayonnement laser",
+              "url": "https://www.inrs.fr/risques/rayonnements-optiques/rayonnement-laser"
+            },
+            {
+              "title": "A review of laser materials processing paradigms (2025)",
+              "url": "https://link.springer.com/article/10.1557/s43577-025-01021-7"
+            },
+            {
+              "title": "Ultrafast lasers—reliable tools for advanced materials processing (2014)",
+              "url": "https://www.nature.com/articles/lsa201430"
+            }
+          ]
+        },
+        {
+          "id": "laser-ablation-physics",
+          "title": {
+            "fr": "Ablation laser et interactions lumière-matière",
+            "en": "Laser ablation and light–matter interactions"
+          },
+          "body": {
+            "fr": "L'énergie lumineuse absorbée peut provoquer excitation électronique, transfert thermique, transformations de phase, éjection de matière ou modification chimique. Les impulsions ultracourtes permettent de dissocier partiellement certains temps caractéristiques de dépôt et de redistribution énergétique, sans supprimer tout échauffement ni toute zone affectée. Les mécanismes diffèrent entre métaux, diélectriques et matériaux composites ; dans un diélectrique transparent, les interactions non linéaires peuvent intervenir. Les revues de 2016 et 2024 décrivent ces phénomènes et leurs limites. La caractérisation d'une surface décorative distingue matière enlevée, redéposition, oxydation, microfissures et altérations sous-jacentes. Comparer profilométrie, microscopie et analyses de composition plutôt que déduire le mécanisme de la seule couleur. Aucune condition opératoire ni mesure d'ablation Lux Ferox n'est revendiquée.",
+            "en": "Absorbed optical energy may cause electronic excitation, thermal transfer, phase changes, material ejection or chemical modification. Ultrashort pulses can partly separate characteristic energy deposition and redistribution times without eliminating all heating or affected zones. Mechanisms differ between metals, dielectrics and composites; nonlinear interactions may occur in transparent dielectrics. Reviews from 2016 and 2024 describe these phenomena and limitations. Characterization of decorative surfaces distinguishes removed material, redeposition, oxidation, microcracks and subsurface alteration. Compare profilometry, microscopy and composition analysis rather than inferring mechanisms from colour alone. No Lux Ferox ablation operating conditions or measurements are claimed."
+          },
+          "sources": [
+            {
+              "title": "Ultrafast laser processing of materials: from science to industry (2016)",
+              "url": "https://www.nature.com/articles/lsa2016133"
+            },
+            {
+              "title": "Fundamentals of ultrafast laser–material interaction (2016)",
+              "url": "https://www.cambridge.org/core/journals/mrs-bulletin/article/fundamentals-of-ultrafast-lasermaterial-interaction/3531E1E15FD75A2BC189A21B911431E0"
+            },
+            {
+              "title": "Metal Material Processing Using Femtosecond Lasers: Theories, Principles, and Applications (2024)",
+              "url": "https://www.mdpi.com/1996-1944/17/14/3386"
+            },
+            {
+              "title": "A Review of an Investigation of the Ultrafast Laser Processing of Brittle and Hard Materials (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11312807/"
+            }
+          ]
+        },
+        {
+          "id": "digital-bas-reliefs",
+          "title": {
+            "fr": "Gravure tridimensionnelle et bas-reliefs numériques",
+            "en": "Three-dimensional engraving and digital bas-reliefs"
+          },
+          "body": {
+            "fr": "Un champ de hauteur z(x,y) représente une surface sans surplombs selon un axe donné ; un maillage tridimensionnel représente une géométrie plus générale. La conversion d'un modèle en bas-relief doit conserver des indices visuels utiles malgré une réduction de profondeur. Une compression uniforme réduit aussi les détails ; les recherches de Weyrich et al. (2007) et sur l'égalisation adaptative (2009) explorent des traitements non uniformes. Le travail sur images de normales ajoute une approche de contrôle stylistique. Pour une sculpture originale, évaluer la silhouette, la lisibilité sous éclairages différents, la continuité des gradients et la fidélité des détails. La représentation visuelle doit être séparée des limites physiques de fabrication. Archiver le modèle initial, les paramètres de transformation et le dérivé ; une image en niveaux de gris n'est pas nécessairement une carte de profondeur étalonnée. Aucun relief n'a été calculé ou usiné ici.",
+            "en": "A height field z(x,y) represents a surface without overhangs along a chosen axis; a three-dimensional mesh represents more general geometry. Conversion of a model to bas-relief must preserve useful visual cues despite reduced depth. Uniform compression also reduces details; research by Weyrich et al. (2007) and on adaptive equalization (2009) explores nonuniform treatments. Work on normal images adds a style-control approach. For an original sculpture, evaluate silhouette, legibility under different lighting, gradient continuity and detail fidelity. Visual representation must be distinguished from physical manufacturing limits. Archive the initial model, transformation parameters and derivative; a grayscale image is not necessarily a calibrated depth map. No relief was computed or machined here."
+          },
+          "sources": [
+            {
+              "title": "Weyrich et al. — Digital Bas-Relief from 3D Scenes (2007)",
+              "url": "https://gfx.cs.princeton.edu/pubs/Weyrich_2007_DBF/index.php"
+            },
+            {
+              "title": "Bas-relief generation using adaptive histogram equalization (2009)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/19423888/"
+            },
+            {
+              "title": "Bas-Relief Modeling from Normal Images with Intuitive Styles",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/26357291/"
+            }
+          ]
+        },
+        {
+          "id": "engraving-edm",
+          "title": {
+            "fr": "Électroérosion et micro-électroérosion",
+            "en": "Electrical discharge machining and micro-EDM"
+          },
+          "body": {
+            "fr": "L'électroérosion enlève de la matière par décharges électriques localisées entre outil et pièce dans un milieu diélectrique. Elle diffère de la dissolution anodique de l'usinage électrochimique. Les variantes par enfonçage, fil et micro-électroérosion répondent à des problèmes géométriques différents. Le matériau doit présenter une conductivité adaptée au procédé considéré. L'empreinte d'une décharge et le recouvrement des cratères contribuent à la topographie ; fusion, resolidification et contraintes thermiques peuvent altérer l'intégrité de surface. Les revues récentes distinguent modélisation, surveillance et résultats mesurés. Pour l'art décoratif, la comparaison porte sur textures, reliefs et états de surface d'échantillons originaux, avec contrôle des couches modifiées. Les résultats d'une configuration industrielle ne sont pas transférables sans essais. Aucun réglage d'électroérosion ni équipement n'a été testé.",
+            "en": "Electrical discharge machining removes material through localized electrical discharges between tool and workpiece in a dielectric medium. It differs from anodic dissolution in electrochemical machining. Die-sinking, wire and micro-EDM variants address distinct geometric problems. The material must have conductivity appropriate to the process considered. Individual discharge imprints and crater overlap contribute to topography; melting, resolidification and thermal stresses may alter surface integrity. Recent reviews distinguish modelling, monitoring and measured results. For decorative art, comparison concerns textures, reliefs and surface states of original samples, including altered-layer inspection. Results from one industrial configuration cannot transfer without testing. No EDM settings or equipment were tested."
+          },
+          "sources": [
+            {
+              "title": "Reviewing Performance Measures of the Die-Sinking Electrical Discharge Machining Process: Challenges and Future Scopes (2022)",
+              "url": "https://www.mdpi.com/2079-4991/12/3/384"
+            },
+            {
+              "title": "Advancements in process monitoring and quality control for electrical discharge machining: A comprehensive review",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0924013625003711"
+            },
+            {
+              "title": "Advancements and challenges in modelling and simulations of micro-electrical discharge machining (micro-EDM): a review (2026)",
+              "url": "https://link.springer.com/article/10.1007/s00170-026-18398-7"
+            },
+            {
+              "title": "Micro-Electrical Discharge Machining for the Fabrication of Functional Surface Texture (2026)",
+              "url": "https://link.springer.com/article/10.1007/s41871-026-00301-3"
+            }
+          ]
+        },
+        {
+          "id": "engraving-ultrasonic-abrasive",
+          "title": {
+            "fr": "Gravure ultrasonore et procédés abrasifs",
+            "en": "Ultrasonic engraving and abrasive processes"
+          },
+          "body": {
+            "fr": "L'usinage ultrasonore abrasif transmet des sollicitations mécaniques répétées par des grains abrasifs ; les variantes rotatives ou assistées par vibrations ne présentent pas nécessairement le même mécanisme dominant. Les matériaux fragiles tels que verre, quartz et céramiques peuvent subir microfractures et dommages sous-jacents, parfois invisibles dans l'image de surface. Les travaux sur verre et matériaux fragiles documentent ces limites. Distinguer enlèvement de matière, polissage et texturation, puis examiner géométrie, rugosité, écaillages, fissures et état des arêtes. Les résultats obtenus sur une céramique technique ne valident pas directement une pierre fine ou un verre ancien. Pour les objets patrimoniaux, privilégier la documentation non destructive. La gestion des poussières et des boues abrasives dépend des matières ; aucun procédé ultrasonore n'a été expérimenté.",
+            "en": "Ultrasonic abrasive machining transmits repeated mechanical loading through abrasive grains; rotary or vibration-assisted variants do not necessarily share the same dominant mechanism. Brittle materials such as glass, quartz and ceramics may undergo microfractures and subsurface damage, sometimes invisible in surface images. Studies on glass and brittle materials document these limitations. Distinguish removal, polishing and texturing, then examine geometry, roughness, chipping, cracks and edge condition. Results on an engineering ceramic do not directly validate a gemstone or historical glass. For heritage objects, prioritize nondestructive documentation. Dust and abrasive-slurry management depends on materials; no ultrasonic process was experimentally performed."
+          },
+          "sources": [
+            {
+              "title": "Review on ultrasonic machining",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0890695597000369"
+            },
+            {
+              "title": "On the mechanism and mechanics of material removal in ultrasonic machining",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0890695515300444"
+            },
+            {
+              "title": "Ultrasonic, chemical-assisted ultrasonic and rotary ultrasonic machining of glass: a review paper (2018)",
+              "url": "https://doi.org/10.1108/WJE-04-2018-0114"
+            },
+            {
+              "title": "Surface and subsurface damage suppression in ultrasonic vibration assisted machining of hard and brittle materials: a review (2026)",
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S1369800126002246"
+            }
+          ]
+        },
+        {
+          "id": "laser-structural-colours",
+          "title": {
+            "fr": "Texturation laser et couleurs structurelles",
+            "en": "Laser texturing and structural colours"
+          },
+          "body": {
+            "fr": "Les structures périodiques induites par laser (LIPSS) modifient les interactions optiques de certaines surfaces. Les mécanismes de coloration peuvent associer diffraction, interférences de films, résonances et absorption ; l'oxydation modifie aussi la composition et les propriétés optiques. L'étude sur acier 301LN distingue contributions structurelles et compositionnelles. Les théories recensées par Bonse et Gräf associent notamment phénomènes électromagnétiques et dynamiques de matière. La couleur perçue dépend du spectre, de l'éclairage, de la direction d'observation et parfois de la polarisation. Documenter spectres de réflexion, géométrie de mesure, coordonnées colorimétriques, régularité des textures et stabilité après usure. Un démonstrateur sans encre conventionnelle n'établit pas une palette universelle pour tous les métaux. Aucun échantillon de couleur structurelle n'a été réalisé.",
+            "en": "Laser-induced periodic surface structures (LIPSS) modify optical interactions of certain surfaces. Colour mechanisms may combine diffraction, film interference, resonances and absorption; oxidation also changes composition and optical properties. The study on 301LN steel distinguishes structural and compositional contributions. Theories reviewed by Bonse and Gräf include electromagnetic phenomena and material dynamics. Perceived colour depends on spectrum, illumination, viewing direction and sometimes polarization. Record reflectance spectra, measurement geometry, colorimetric coordinates, texture uniformity and stability after wear. A demonstrator without conventional ink does not establish a universal palette for all metals. No structural-colour sample was produced."
+          },
+          "sources": [
+            {
+              "title": "Maxwell Meets Marangoni—A Review of Theories on Laser-Induced Periodic Surface Structures (2020)",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/lpor.202000215"
+            },
+            {
+              "title": "Laser surface texturing of materials for surface functionalization: A holistic review (2025)",
+              "url": "https://doi.org/10.1016/j.surfcoat.2025.131818"
+            },
+            {
+              "title": "Quantitative assessment of structural and compositional colors induced by femtosecond laser: A case study on 301LN stainless steel surface",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0169433219311390"
+            },
+            {
+              "title": "High-speed laser writing of structural colors for full-color inkless printing (2023)",
+              "url": "https://www.nature.com/articles/s41467-023-36275-9"
+            },
+            {
+              "title": "Advances in Structural Colors-Mechanisms, Quantitative Evaluation, and Applications: A Review (2026)",
+              "url": "https://www.mdpi.com/2079-4991/16/16/1031"
+            }
+          ]
+        },
+        {
+          "id": "engraving-digital-heritage",
+          "title": {
+            "fr": "Numérisation des œuvres, CAO et reconstruction des surfaces",
+            "en": "Artwork digitization, CAD and surface reconstruction"
+          },
+          "body": {
+            "fr": "L'imagerie en lumière rasante et la Reflectance Transformation Imaging (RTI) mettent en évidence des variations de réponse de surface sous différentes directions d'éclairage. La RTI permet une relumière interactive, mais n'est pas nécessairement une mesure de hauteur métrique. Photogrammétrie et scanners 3D visent la géométrie ; leur exactitude dépend de l'échelle, de la calibration, de la texture et de l'accessibilité. Le Smithsonian et la National Gallery of Art documentent des méthodes complémentaires pour les objets patrimoniaux. Séparer acquisition source, traitement, modèle métrique, reconstruction interprétative et dérivé de consultation ; conserver unités, incertitudes, identifiant d'objet et droits. Les surfaces réfléchissantes et les sillons fins peuvent nécessiter des méthodes complémentaires. Pour une restauration virtuelle, marquer les parties reconstruites et ne pas assimiler une hypothèse à une mesure. Aucun objet n'a été numérisé ni restauré.",
+            "en": "Raking-light imaging and Reflectance Transformation Imaging (RTI) highlight variations in surface response under different lighting directions. RTI enables interactive relighting but is not necessarily metric height measurement. Photogrammetry and 3D scanners target geometry; accuracy depends on scale, calibration, texture and accessibility. The Smithsonian and National Gallery of Art document complementary heritage-object methods. Separate source acquisition, processing, metric model, interpretative reconstruction and viewing derivative; preserve units, uncertainties, object identifier and rights. Reflective surfaces and fine grooves may require complementary methods. For virtual restoration, identify reconstructed areas rather than treating hypotheses as measurements. No object was digitized or restored."
+          },
+          "sources": [
+            {
+              "title": "Smithsonian Museum Conservation Institute — Reflectance Transformation Imaging",
+              "url": "https://mci.si.edu/reflectance-transformation-imaging"
+            },
+            {
+              "title": "Smithsonian Museum Conservation Institute — 3D Technologies",
+              "url": "https://mci.si.edu/3d-technologies"
+            },
+            {
+              "title": "National Gallery of Art — Evaluation of Reflectance Transformation Imaging vs. Photogrammetry for Characterizing Painting Surfaces",
+              "url": "https://www.nga.gov/research/publications/facture-vol-7-change/evaluation-reflectance-transformation-imaging-vs-photogrammetry-characterizing-painting-surfaces"
+            },
+            {
+              "title": "Smithsonian — From Massive 3D Models to Fast Web Content: The Smithsonian’s Automated 3D Workflow (2026)",
+              "url": "https://dpo.si.edu/blog/massive-3d-models-fast-web-content-smithsonians-automated-3d-workflow"
+            }
+          ]
         }
       ],
       "resources": [
@@ -16170,6 +16414,461 @@
           "description": {
             "fr": "Revue de procédés chimiques et enjeux environnementaux.",
             "en": "Review of chemical processes and environmental issues."
+          }
+        },
+        {
+          "id": "micromilling-review",
+          "title": "State of the Art on Micromilling of Materials, a Review (2012)",
+          "url": "https://www.jmst.org/EN/Y2012/V28/I8/673",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Effets d'échelle, formation des copeaux et bavures.",
+            "en": "Size effects, chip and burr formation."
+          }
+        },
+        {
+          "id": "micromilling-chip",
+          "title": "Size effect and minimum chip thickness in micromilling (2015)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0890695514400130",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude des mécanismes de coupe à petite échelle.",
+            "en": "Study of small-scale cutting mechanisms."
+          }
+        },
+        {
+          "id": "micromilling-precision",
+          "title": "Precision micro-milling process: state of the art (2020)",
+          "url": "https://link.springer.com/article/10.1007/s40436-020-00323-0",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de la précision et de l'intégrité de surface.",
+            "en": "Review of precision and surface integrity."
+          }
+        },
+        {
+          "id": "micromilling-future",
+          "title": "A review on micro-milling: recent advances and future trends (2021)",
+          "url": "https://link.springer.com/article/10.1007/s00170-020-06445-w",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Dynamique, usure et contrôle du procédé.",
+            "en": "Dynamics, wear and process monitoring."
+          }
+        },
+        {
+          "id": "micromilling-digital",
+          "title": "Advances in micromilling: physical effects, sustainability, hybrid processes, and digital intelligence (2026)",
+          "url": "https://link.springer.com/article/10.1007/s40430-026-06871-z",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue récente des procédés hybrides et numériques.",
+            "en": "Recent review of hybrid and digital processes."
+          }
+        },
+        {
+          "id": "freecad-cam",
+          "title": "FreeCAD — CAM Workbench",
+          "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Workbench.md",
+          "kind": {
+            "fr": "Documentation logicielle",
+            "en": "Software documentation"
+          },
+          "description": {
+            "fr": "Documentation logicielle publique, sans validation de machine.",
+            "en": "Public software documentation, not machine validation."
+          }
+        },
+        {
+          "id": "laser-marker-families",
+          "title": "KEYENCE — Fiber vs. CO2 vs. UV: Which Laser Marker Should I Choose?",
+          "url": "https://www.keyence.com/products/marker/laser-marker/resources/laser-marking-resources/fiber-vs-co2-vs-uv-which-laser-marker-should-i-choose.jsp",
+          "kind": {
+            "fr": "Documentation de fabricant",
+            "en": "Manufacturer documentation"
+          },
+          "description": {
+            "fr": "Comparaison commerciale des familles de sources.",
+            "en": "Commercial comparison of source families."
+          }
+        },
+        {
+          "id": "laser-materials-trotec",
+          "title": "Trotec — What materials can a laser process?",
+          "url": "https://www.troteclaser.com/en/resources/faqs/what-materials-laser",
+          "kind": {
+            "fr": "Documentation de fabricant",
+            "en": "Manufacturer documentation"
+          },
+          "description": {
+            "fr": "Documentation fabricant de compatibilité matière.",
+            "en": "Manufacturer material-compatibility documentation."
+          }
+        },
+        {
+          "id": "laser-inrs",
+          "title": "INRS — Rayonnements optiques : rayonnement laser",
+          "url": "https://www.inrs.fr/risques/rayonnements-optiques/rayonnement-laser",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Prévention des risques professionnels.",
+            "en": "Occupational risk prevention."
+          }
+        },
+        {
+          "id": "laser-paradigms",
+          "title": "A review of laser materials processing paradigms (2025)",
+          "url": "https://link.springer.com/article/10.1557/s43577-025-01021-7",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Panorama des procédés laser et de leurs mécanismes.",
+            "en": "Overview of laser processes and mechanisms."
+          }
+        },
+        {
+          "id": "ultrafast-reliable",
+          "title": "Ultrafast lasers—reliable tools for advanced materials processing (2014)",
+          "url": "https://www.nature.com/articles/lsa201430",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des impulsions ultracourtes et de la microstructuration.",
+            "en": "Review of ultrashort pulses and microstructuring."
+          }
+        },
+        {
+          "id": "ultrafast-industry",
+          "title": "Ultrafast laser processing of materials: from science to industry (2016)",
+          "url": "https://www.nature.com/articles/lsa2016133",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Interactions non linéaires et fabrication tridimensionnelle.",
+            "en": "Nonlinear interactions and three-dimensional fabrication."
+          }
+        },
+        {
+          "id": "laser-interaction-fundamentals",
+          "title": "Fundamentals of ultrafast laser–material interaction (2016)",
+          "url": "https://www.cambridge.org/core/journals/mrs-bulletin/article/fundamentals-of-ultrafast-lasermaterial-interaction/3531E1E15FD75A2BC189A21B911431E0",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Excitation électronique, redistribution énergétique et transformations.",
+            "en": "Electronic excitation, energy redistribution and transformations."
+          }
+        },
+        {
+          "id": "femtosecond-metals",
+          "title": "Metal Material Processing Using Femtosecond Lasers: Theories, Principles, and Applications (2024)",
+          "url": "https://www.mdpi.com/1996-1944/17/14/3386",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des interactions ultrarapides avec les métaux.",
+            "en": "Review of ultrafast interactions with metals."
+          }
+        },
+        {
+          "id": "femtosecond-brittle",
+          "title": "A Review of an Investigation of the Ultrafast Laser Processing of Brittle and Hard Materials (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11312807/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Microstructures, modifications d'indice et matériaux fragiles.",
+            "en": "Microstructures, index changes and brittle materials."
+          }
+        },
+        {
+          "id": "digital-bas-relief",
+          "title": "Weyrich et al. — Digital Bas-Relief from 3D Scenes (2007)",
+          "url": "https://gfx.cs.princeton.edu/pubs/Weyrich_2007_DBF/index.php",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Génération de reliefs numériques et démonstrateur sculpté.",
+            "en": "Digital relief generation and carved demonstrator."
+          }
+        },
+        {
+          "id": "relief-histogram",
+          "title": "Bas-relief generation using adaptive histogram equalization (2009)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19423888/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Compression de champs de hauteur ; résumé indexé.",
+            "en": "Height-field compression; indexed abstract."
+          }
+        },
+        {
+          "id": "relief-normal-images",
+          "title": "Bas-Relief Modeling from Normal Images with Intuitive Styles",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26357291/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Modélisation du relief et contrôle stylistique ; résumé indexé.",
+            "en": "Relief modelling and style control; indexed abstract."
+          }
+        },
+        {
+          "id": "edm-performance",
+          "title": "Reviewing Performance Measures of the Die-Sinking Electrical Discharge Machining Process: Challenges and Future Scopes (2022)",
+          "url": "https://www.mdpi.com/2079-4991/12/3/384",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Usure, intégrité de surface et couches resolidifiées.",
+            "en": "Wear, surface integrity and recast layers."
+          }
+        },
+        {
+          "id": "edm-monitoring",
+          "title": "Advancements in process monitoring and quality control for electrical discharge machining: A comprehensive review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0924013625003711",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Surveillance de procédé et contrôle qualité.",
+            "en": "Process monitoring and quality control."
+          }
+        },
+        {
+          "id": "microedm-models",
+          "title": "Advancements and challenges in modelling and simulations of micro-electrical discharge machining (micro-EDM): a review (2026)",
+          "url": "https://link.springer.com/article/10.1007/s00170-026-18398-7",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Modèles de cratères et limites des hypothèses.",
+            "en": "Crater models and limitations of assumptions."
+          }
+        },
+        {
+          "id": "microedm-texture",
+          "title": "Micro-Electrical Discharge Machining for the Fabrication of Functional Surface Texture (2026)",
+          "url": "https://link.springer.com/article/10.1007/s41871-026-00301-3",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de microtextures fonctionnelles.",
+            "en": "Review of functional microtextures."
+          }
+        },
+        {
+          "id": "ultrasonic-review",
+          "title": "Review on ultrasonic machining",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0890695597000369",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue fondatrice des procédés abrasifs ultrasonores.",
+            "en": "Foundational review of ultrasonic abrasive processes."
+          }
+        },
+        {
+          "id": "ultrasonic-mechanics",
+          "title": "On the mechanism and mechanics of material removal in ultrasonic machining",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0890695515300444",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Mécanismes de microfracture dans les matériaux fragiles.",
+            "en": "Microfracture mechanisms in brittle materials."
+          }
+        },
+        {
+          "id": "ultrasonic-glass",
+          "title": "Ultrasonic, chemical-assisted ultrasonic and rotary ultrasonic machining of glass: a review paper (2018)",
+          "url": "https://doi.org/10.1108/WJE-04-2018-0114",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Comparaison des familles de procédés sur verre.",
+            "en": "Comparison of process families for glass."
+          }
+        },
+        {
+          "id": "ultrasonic-damage",
+          "title": "Surface and subsurface damage suppression in ultrasonic vibration assisted machining of hard and brittle materials: a review (2026)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1369800126002246",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Intégrité de surface et dommages sous-jacents.",
+            "en": "Surface integrity and subsurface damage."
+          }
+        },
+        {
+          "id": "lipss-theory",
+          "title": "Maxwell Meets Marangoni—A Review of Theories on Laser-Induced Periodic Surface Structures (2020)",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/lpor.202000215",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Théories électromagnétiques et hydrodynamiques des LIPSS.",
+            "en": "Electromagnetic and hydrodynamic theories of LIPSS."
+          }
+        },
+        {
+          "id": "laser-texturing-review",
+          "title": "Laser surface texturing of materials for surface functionalization: A holistic review (2025)",
+          "url": "https://doi.org/10.1016/j.surfcoat.2025.131818",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Texturation et fonctions de surface.",
+            "en": "Texturing and surface functions."
+          }
+        },
+        {
+          "id": "laser-colour-quantification",
+          "title": "Quantitative assessment of structural and compositional colors induced by femtosecond laser: A case study on 301LN stainless steel surface",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0169433219311390",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Distinction contributions structurelles et chimiques.",
+            "en": "Distinction between structural and chemical contributions."
+          }
+        },
+        {
+          "id": "laser-colour-print",
+          "title": "High-speed laser writing of structural colors for full-color inkless printing (2023)",
+          "url": "https://www.nature.com/articles/s41467-023-36275-9",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de coloration sans encre conventionnelle.",
+            "en": "Demonstrator of colour without conventional ink."
+          }
+        },
+        {
+          "id": "structural-colour-metrics",
+          "title": "Advances in Structural Colors-Mechanisms, Quantitative Evaluation, and Applications: A Review (2026)",
+          "url": "https://www.mdpi.com/2079-4991/16/16/1031",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Évaluation spectrale, colorimétrique et angulaire.",
+            "en": "Spectral, colorimetric and angular evaluation."
+          }
+        },
+        {
+          "id": "smithsonian-rti",
+          "title": "Smithsonian Museum Conservation Institute — Reflectance Transformation Imaging",
+          "url": "https://mci.si.edu/reflectance-transformation-imaging",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Relumière numérique et documentation d'inscriptions.",
+            "en": "Digital relighting and inscription documentation."
+          }
+        },
+        {
+          "id": "smithsonian-3d",
+          "title": "Smithsonian Museum Conservation Institute — 3D Technologies",
+          "url": "https://mci.si.edu/3d-technologies",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Photogrammétrie, numérisation et conservation.",
+            "en": "Photogrammetry, digitization and conservation."
+          }
+        },
+        {
+          "id": "nga-rti-comparison",
+          "title": "National Gallery of Art — Evaluation of Reflectance Transformation Imaging vs. Photogrammetry for Characterizing Painting Surfaces",
+          "url": "https://www.nga.gov/research/publications/facture-vol-7-change/evaluation-reflectance-transformation-imaging-vs-photogrammetry-characterizing-painting-surfaces",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Comparaison de méthodes sur surfaces patrimoniales.",
+            "en": "Comparison of heritage-surface methods."
+          }
+        },
+        {
+          "id": "smithsonian-workflow",
+          "title": "Smithsonian — From Massive 3D Models to Fast Web Content: The Smithsonian’s Automated 3D Workflow (2026)",
+          "url": "https://dpo.si.edu/blog/massive-3d-models-fast-web-content-smithsonians-automated-3d-workflow",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Distinction modèles sources et dérivés pour diffusion.",
+            "en": "Distinction between source models and dissemination derivatives."
           }
         }
       ]
