@@ -346,6 +346,20 @@
             "fr": "Artefacts logiciels et résultats reproductibles",
             "en": "Software artifacts and reproducible results"
           }
+        },
+        {
+          "route": "notes/profilage-comptage-operations",
+          "title": {
+            "fr": "Profilage logiciel et comptage des opérations",
+            "en": "Software profiling and operation counts"
+          }
+        },
+        {
+          "route": "notes/validation-arithmetique-exacte",
+          "title": {
+            "fr": "Complexité empirique et validation arithmétique",
+            "en": "Empirical complexity and arithmetic validation"
+          }
         }
       ],
       "related": [
@@ -634,6 +648,20 @@
             "fr": "Scientométrie : identifiants, doublons et couverture",
             "en": "Scientometrics: identifiers, duplicates and coverage"
           }
+        },
+        {
+          "route": "notes/series-temporelles-publications",
+          "title": {
+            "fr": "Séries temporelles des publications",
+            "en": "Publication time series"
+          }
+        },
+        {
+          "route": "notes/flux-citations-documentaires",
+          "title": {
+            "fr": "Visualisation des relations de citation",
+            "en": "Visualization of citation relationships"
+          }
         }
       ]
     },
@@ -828,6 +856,20 @@
             "fr": "Résidus et comparaison de modèles scientifiques",
             "en": "Residuals and scientific model comparison"
           }
+        },
+        {
+          "route": "notes/spectre-discret-son-synthetique",
+          "title": {
+            "fr": "Analyse spectrale d'un signal sonore synthétique",
+            "en": "Spectral analysis of a synthetic audio signal"
+          }
+        },
+        {
+          "route": "notes/parseval-validation-spectrale",
+          "title": {
+            "fr": "Identité de Parseval et cohérence numérique",
+            "en": "Parseval identity and numerical consistency"
+          }
         }
       ]
     },
@@ -979,6 +1021,20 @@
           "title": {
             "fr": "Jumeaux numériques de conservation et comparaison temporelle",
             "en": "Conservation digital twins and temporal comparison"
+          }
+        },
+        {
+          "route": "notes/calibration-virtuelle-mire",
+          "title": {
+            "fr": "Calibration virtuelle d'une mire patrimoniale",
+            "en": "Virtual calibration of a heritage reference chart"
+          }
+        },
+        {
+          "route": "notes/serie-climatique-conservation",
+          "title": {
+            "fr": "Séries climatiques et conservation préventive",
+            "en": "Climate series and preventive conservation"
           }
         }
       ],

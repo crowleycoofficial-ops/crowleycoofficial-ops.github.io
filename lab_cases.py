@@ -1,5 +1,7 @@
 """Lux Ferox: deterministic educational tests; Python standard library only."""
 import hashlib
+import cmath
+import math
 import json
 import statistics
 import sys
@@ -26,7 +28,51 @@ def run():
     check(7,{'reference_mm':50,'reference_pixels':250,'segment_pixels':125},[str(scale),str(125*scale)],['1/5','25'])
     before=[10,20,30]; after=[10,21,29]; delta=[b-a for a,b in zip(before,after)]
     check(8,{'before_mm':before,'after_mm':after},[delta,max(map(abs,delta))],[[0,1,-1],1])
-    report={'schema_version':'1.0','suite_version':'1.0','scope':'Educational deterministic calculations, synthetic inputs except standard hash vector; not physical measurements.','python_version':sys.version.split()[0],'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['status']=='PASS' for c in cases),'total':len(cases),'cases':cases}
+    # Campaign VII: observed results computed independently of reference constants.
+    sizes=[4,8,16]; sums=[]; counts=[]
+    for n in sizes:
+        total=0; count=0
+        for i in range(1,n+1):
+            total+=i; count+=1
+        sums.append(total); counts.append(count)
+    check(9,sizes,{'additions':counts,'sums':sums},{'additions':[4,8,16],'sums':[10,36,136]})
+    sizes=[3,6,12]; visits=[]
+    for n in sizes:
+        count=0
+        for _ in range(n):
+            for _ in range(n):
+                count+=1
+        visits.append(count)
+    check(10,sizes,visits,[9,36,144])
+    years=[2020,2021,2021,2023,2023,None]
+    check(11,years,{'years':list(range(2020,2024)),'counts':[years.count(y) for y in range(2020,2024)],'missing':years.count(None)},{'years':[2020,2021,2022,2023],'counts':[1,2,0,2],'missing':1})
+    nodes=['A','B','C']; edges=[('A','B'),('A','C'),('B','C')]
+    matrix=[[int((a,b) in edges) for b in nodes] for a in nodes]
+    check(12,{'nodes':nodes,'edges':edges},{'matrix':matrix,'in':[sum(col) for col in zip(*matrix)],'out':[sum(row) for row in matrix]},{'matrix':[[0,1,1],[0,0,1],[0,0,0]],'in':[0,1,2],'out':[2,1,0]})
+    def dft(samples):
+        n=len(samples)
+        return [sum(x*cmath.exp(-2j*math.pi*k*i/n) for i,x in enumerate(samples)) for k in range(n)]
+    samples=[1,0,-1,0,1,0,-1,0]
+    magnitudes=[abs(x) for x in dft(samples)]
+    reference=[0,0,4,0,0,0,4,0]
+    check(13,samples,[round(x,9) for x in magnitudes],reference)
+    cases[-1]['raw_magnitudes']=magnitudes
+    cases[-1]['absolute_tolerance']=1e-9
+    cases[-1]['status']='PASS' if all(abs(a-b)<=1e-9 for a,b in zip(magnitudes,reference)) else 'FAIL'
+    samples=[1,2,3,4]
+    energy_time=sum(x*x for x in samples); energy_spectrum=sum(abs(x)**2 for x in dft(samples))/len(samples)
+    check(14,samples,[energy_time,round(energy_spectrum,9)],[30,30])
+    cases[-1]['raw_spectral_sum_normalized']=energy_spectrum
+    cases[-1]['absolute_tolerance']=1e-9
+    cases[-1]['status']='PASS' if energy_time==30 and abs(energy_spectrum-30)<=1e-9 else 'FAIL'
+    x=list(map(Q,[0,1,2,3,4])); y=list(map(Q,[2,5,8,11,14]))
+    xm=sum(x)/len(x); ym=sum(y)/len(y)
+    slope=sum((a-xm)*(b-ym) for a,b in zip(x,y))/sum((a-xm)**2 for a in x)
+    intercept=ym-slope*xm
+    check(15,{'x':[int(a) for a in x],'y':[int(b) for b in y]},[str(slope),str(intercept),[str(b-slope*a-intercept) for a,b in zip(x,y)]],['3','2',['0']*5])
+    rh=[45,50,None,55,50]; valid=[v for v in rh if v is not None]
+    check(16,rh,{'available':len(valid),'missing':rh.count(None),'mean':statistics.mean(valid),'range_pp':max(valid)-min(valid)},{'available':4,'missing':1,'mean':50,'range_pp':10})
+    report={'schema_version':'1.0','suite_version':'1.1','scope':'Educational deterministic calculations, synthetic inputs except standard hash vector; not physical measurements.','python_version':sys.version.split()[0],'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['status']=='PASS' for c in cases),'total':len(cases),'cases':cases}
     return report
 
 def publish(out):
@@ -48,6 +94,9 @@ def render(l,report,notes,d,local):
         body+=f'<article class="card"><span class="kicker">{h(c["id"])} · {h(c["status"])}</span><h2><a href="{h(local(d,l+"/notes/"+n["slug"]))}">{h(n["title"][l])}</a></h2>'
         for key,frlabel,enlabel in [('inputs','Entrées','Inputs'),('expected','Attendu','Expected'),('observed','Observé','Observed')]:
             body+=f'<h3>{frlabel if fr else enlabel}</h3><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{h(json.dumps(c[key],ensure_ascii=False))}</pre>'
+        if 'raw_magnitudes' in c or 'raw_spectral_sum_normalized' in c:
+            raw={k:v for k,v in c.items() if k.startswith('raw_') or k=='absolute_tolerance'}
+            body+=f'<h3>{"Valeurs brutes et tolérance" if fr else "Raw values and tolerance"}</h3><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{h(json.dumps(raw,ensure_ascii=False))}</pre>'
         body+='</article>'
     return body
 
