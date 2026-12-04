@@ -1,0 +1,204 @@
+"""WhipsFromChaos editorial pages with distinct search intents."""
+from html import escape as h
+PAGES=[
+  {
+    "slug": "craft/whipmaking/training",
+    "title": {
+      "fr": "Formation au métier de whipmaker : transmission du savoir-faire",
+      "en": "Whipmaking education: transmitting craft knowledge"
+    },
+    "description": {
+      "fr": "François Mathieu, artisan whipmaker et formateur : culture des matériaux, patrimoine du cuir et transmission des connaissances.",
+      "en": "François Mathieu, whipmaker and educator: material culture, leather heritage and knowledge transmission."
+    },
+    "sections": [
+      {
+        "title": {
+          "fr": "Le métier et sa transmission",
+          "en": "The craft and its transmission"
+        },
+        "text": {
+          "fr": "Sous le nom WhipsFromChaos, François Mathieu présente son activité de whipmaker et de formateur au métier. Son parcours de direction de projets artisanaux et de formation d’apprentis nourrit cette démarche.",
+          "en": "Under the WhipsFromChaos name, François Mathieu presents his work as a whipmaker and craft educator. His experience directing craft projects and training apprentices informs this approach."
+        }
+      },
+      {
+        "title": {
+          "fr": "Ressources pédagogiques",
+          "en": "Educational resources"
+        },
+        "text": {
+          "fr": "Les dossiers sur les cuirs, la conservation, la terminologie des objets et le patrimoine vivant constituent des ressources de culture technique. Du sang au spectacle fournit un contexte historique et artisanal complémentaire.",
+          "en": "Dossiers on leather, conservation, object terminology and living heritage provide resources for technical literacy. From Blood to Spectacle supplies complementary historical and craft context."
+        }
+      },
+      {
+        "title": {
+          "fr": "Cadre professionnel",
+          "en": "Professional context"
+        },
+        "text": {
+          "fr": "L’activité de transmission est déclarée par l’auteur. Durée, tarifs, prérequis, dates et lieux ne sont pas publiés à ce stade. Aucun accueil du public au domicile ni certification professionnelle n’est annoncé.",
+          "en": "The teaching activity is self-reported by the author. Duration, fees, prerequisites, dates and venues are not published at this stage. No public home access or professional accreditation is advertised."
+        }
+      }
+    ],
+    "related": [
+      "craft/whipmaking",
+      "craft/profile",
+      "craft/living-heritage/pedagogie-metiers",
+      "craft/leatherwork",
+      "books/blood-to-spectacle"
+    ]
+  },
+  {
+    "slug": "craft/whipmaking/practice",
+    "title": {
+      "fr": "Maniement du fouet : spectacle, arts martiaux historiques et patrimoine",
+      "en": "Whip practice: performance, historical martial arts and heritage"
+    },
+    "description": {
+      "fr": "Parcours déclaré de François Mathieu comme instructeur de combat au fouet, contexte historique et scénique de la discipline.",
+      "en": "François Mathieu’s self-reported background as a whip combat instructor, historical and performance contexts."
+    },
+    "sections": [
+      {
+        "title": {
+          "fr": "Une pratique et ses contextes",
+          "en": "Practice and its contexts"
+        },
+        "text": {
+          "fr": "François Mathieu indique exercer comme instructeur de combat au fouet. Les arts martiaux historiques, les démonstrations patrimoniales et le spectacle constituent des contextes distincts.",
+          "en": "François Mathieu reports working as a whip combat instructor. Historical martial arts, heritage demonstrations and performance are distinct contexts."
+        }
+      },
+      {
+        "title": {
+          "fr": "Histoire, geste et culture matérielle",
+          "en": "History, movement and material culture"
+        },
+        "text": {
+          "fr": "L’étude documentaire du fouet mobilise l’histoire des objets, l’iconographie et les sciences du geste. Le corpus du patrimoine vivant aborde l’apprentissage sensorimoteur à un niveau conceptuel.",
+          "en": "Documentary study of the whip draws on object history, iconography and movement science. The living heritage corpus considers sensorimotor learning at a conceptual level."
+        }
+      },
+      {
+        "title": {
+          "fr": "Cadre de pratique",
+          "en": "Practice context"
+        },
+        "text": {
+          "fr": "Les activités présentant un risque de blessure exigent un encadrement adapté et le respect des personnes et des règles applicables. Cette notice ne présente ni programme de combat ni calendrier de stages.",
+          "en": "Activities involving injury risk require appropriate supervision, respect for others and applicable rules. This record presents neither a combat curriculum nor a course schedule."
+        }
+      }
+    ],
+    "related": [
+      "craft/whipmaking",
+      "craft/profile",
+      "books/blood-to-spectacle",
+      "craft/living-heritage/synthese-sciences-geste"
+    ]
+  },
+  {
+    "slug": "craft/whipmaking/contemporary-contexts",
+    "title": {
+      "fr": "Le fouet dans les cultures contemporaines : usages et représentations",
+      "en": "The whip in contemporary cultures: uses and representations"
+    },
+    "description": {
+      "fr": "Notice culturelle sur les contextes contemporains du fouet, notamment les communautés adultes BDSM et les arts du spectacle.",
+      "en": "Cultural record of contemporary whip contexts, including adult BDSM communities and performance arts."
+    },
+    "sections": [
+      {
+        "title": {
+          "fr": "Des contextes distincts",
+          "en": "Distinct contexts"
+        },
+        "text": {
+          "fr": "Le fouet apparaît dans les traditions artisanales, les arts du spectacle et les communautés adultes BDSM. François Mathieu indique avoir des liens professionnels et communautaires avec ce dernier milieu sous l’identité WhipsFromChaos.",
+          "en": "The whip appears in craft traditions, performance arts and adult BDSM communities. François Mathieu reports professional and community connections with the latter milieu under the WhipsFromChaos identity."
+        }
+      },
+      {
+        "title": {
+          "fr": "Culture matérielle",
+          "en": "Material culture"
+        },
+        "text": {
+          "fr": "Une lecture documentaire distingue la description de l’objet, son contexte social et ses représentations. Le portail ne prétend pas documenter des pratiques privées ni établir l’identité de participants.",
+          "en": "A documentary reading distinguishes an object’s description, social context and representations. The portal does not claim to document private practices or identify participants."
+        }
+      },
+      {
+        "title": {
+          "fr": "Respect et confidentialité",
+          "en": "Respect and privacy"
+        },
+        "text": {
+          "fr": "Les contextes adultes sont abordés de manière non explicite. Consentement, respect des limites et confidentialité constituent des principes essentiels. Cette notice n’est ni un catalogue de produits ni un guide de pratiques sexuelles.",
+          "en": "Adult contexts are addressed non-explicitly. Consent, respect for boundaries and privacy are essential principles. This record is neither a product catalogue nor a guide to sexual practices."
+        }
+      }
+    ],
+    "related": [
+      "craft/whipmaking",
+      "books/blood-to-spectacle",
+      "notes/documentation-fouets-patrimoine"
+    ]
+  }
+]
+LABELS={
+  "craft/whipmaking": {
+    "fr": "WhipsFromChaos : métier et patrimoine",
+    "en": "WhipsFromChaos: craft and heritage"
+  },
+  "craft/profile": {
+    "fr": "Parcours professionnel",
+    "en": "Professional background"
+  },
+  "craft/living-heritage/pedagogie-metiers": {
+    "fr": "Pédagogie des métiers",
+    "en": "Craft education"
+  },
+  "craft/leatherwork": {
+    "fr": "Sellerie et maroquinerie",
+    "en": "Saddlery and leather goods"
+  },
+  "books/blood-to-spectacle": {
+    "fr": "Du sang au spectacle : le fouet",
+    "en": "From Blood to Spectacle: The Whip"
+  },
+  "craft/living-heritage/synthese-sciences-geste": {
+    "fr": "Sciences du geste artisanal",
+    "en": "Craft movement sciences"
+  },
+  "notes/documentation-fouets-patrimoine": {
+    "fr": "Documentation et provenance du fouet",
+    "en": "Whip documentation and provenance"
+  }
+}
+
+def routes():
+    return [x['slug'] for x in PAGES]
+
+def topic_links(l,d,local):
+    cards=''.join(f'<article class="card"><h3><a href="{h(local(d,l+"/"+x["slug"]))}">{h(x["title"][l])}</a></h3><p>{h(x["description"][l])}</p></article>' for x in PAGES)
+    return f'<section class="section"><h2>{"WhipsFromChaos : domaines documentaires" if l=="fr" else "WhipsFromChaos: documentary topics"}</h2><div class="grid">{cards}</div></section>'
+
+def render(l,x,d,local):
+    fr=l=='fr'
+    body=''.join(f'<section class="section"><h2>{h(s["title"][l])}</h2><p>{h(s["text"][l])}</p></section>' for s in x['sections'])
+    links=''.join(f'<li><a href="{h(local(d,l+"/"+r))}">{h(LABELS[r][l])}</a></li>' for r in x['related'])
+    return body+f'<section class="section"><h2>{"Ressources connexes" if fr else "Related resources"}</h2><ul>{links}</ul></section>'
+
+def audit(out,urls,base):
+    for x in PAGES:
+        for l in ('fr','en'):
+            route=x['slug']
+            assert base+l+'/'+route+'/' in urls
+            assert (out/l/route/'index.html').is_file()
+            for r in x['related']:
+                assert base+l+'/'+r+'/' in urls,(route,r)
+    print('PASS: WhipsFromChaos bilingual editorial routes and cross-links')
