@@ -3,6 +3,7 @@ from html import escape as h
 import json
 from urllib.parse import urlsplit
 ROUTES={
+ 'convergence':('Convergence technologique','Technological convergence','Ontologie des compétences et liens documentaires.','Competency ontology and documentary links.'),
  'search':('Recherche documentaire','Document search','Rechercher dans les dossiers publics.','Search public dossiers.'),
  'bibliography':('Bibliographie','Bibliography','Sources et renvois aux articles.','Sources and article references.'),
  'collections':('Collections muséales','Museum collections','Notices patrimoniales et droits.','Heritage records and rights.'),
@@ -63,8 +64,408 @@ RELATIONS=[
  ('electrical-electronics','automata-robotics','Capteurs, commande et calcul embarqué','Sensors, control and embedded computing'),
  ('electrical-electronics','glass-ceramics','Diélectriques, substrats et isolation','Dielectrics, substrates and insulation'),
  ('electrical-electronics','metalwork','Conducteurs, noyaux et matériaux magnétiques','Conductors, cores and magnetic materials'),
- ('electrical-electronics','jewellery','Microassemblage et contacts','Microassembly and contacts')
+ ('electrical-electronics','jewellery','Microassemblage et contacts','Microassembly and contacts'),
+ ('electrical-electronics','leatherwork','Enveloppes, ergonomie et supports souples','Covers, ergonomics and flexible substrates'),
+ ('electrical-electronics','engraving','Marquage, motifs et microfabrication','Marking, patterns and microfabrication'),
+ ('electrical-electronics','sculpture','Volumes, enveloppes et intégration des interfaces','Volumes, enclosures and interface integration'),
+ ('electrical-electronics','whipmaking','Patrimoine des structures tressées et comparaison des matériaux souples','Heritage of braided structures and comparison of flexible materials')
 ]
+
+# Convergence campaign I: editorial links, not verified compatibility or qualification.
+CONVERGENCE_TYPES=[
+  [
+    "material",
+    "Matière",
+    "Material",
+    "Composition, état et provenance.",
+    "Composition, condition and provenance."
+  ],
+  [
+    "process",
+    "Procédé",
+    "Process",
+    "Transformation et résultat attendu.",
+    "Transformation and expected outcome."
+  ],
+  [
+    "measurement",
+    "Mesure",
+    "Measurement",
+    "Grandeur, méthode, unité et incertitude.",
+    "Quantity, method, unit and uncertainty."
+  ],
+  [
+    "model",
+    "Modèle",
+    "Model",
+    "Représentation avec hypothèses et domaine de validité.",
+    "Representation with assumptions and validity domain."
+  ],
+  [
+    "knowledge",
+    "Connaissance",
+    "Knowledge",
+    "Définition, classification ou principe documenté.",
+    "Documented definition, classification or principle."
+  ],
+  [
+    "component",
+    "Composant",
+    "Component",
+    "Fonction et interfaces documentées.",
+    "Documented function and interfaces."
+  ],
+  [
+    "maintenance",
+    "Maintenance",
+    "Maintenance",
+    "Diagnostic, conservation, réparation et vérification.",
+    "Diagnosis, conservation, repair and verification."
+  ],
+  [
+    "validation",
+    "Validation",
+    "Validation",
+    "Méthode et critères d'acceptation explicites.",
+    "Explicit method and acceptance criteria."
+  ]
+]
+CONVERGENCE_NODES=[
+  [
+    "material-characterisation",
+    "metalwork",
+    "materials",
+    "material",
+    "Caractérisation des métaux",
+    "Metal characterization"
+  ],
+  [
+    "textile-provenance",
+    "whipmaking",
+    "material-traceability",
+    "material",
+    "Traçabilité des matières souples",
+    "Flexible material traceability"
+  ],
+  [
+    "surface-finish",
+    "jewellery",
+    "tribology-finishing",
+    "process",
+    "Tribologie et finition",
+    "Tribology and finishing"
+  ],
+  [
+    "casting-measurement",
+    "jewellery",
+    "casting-metrology",
+    "measurement",
+    "Métrologie de fonderie",
+    "Casting metrology"
+  ],
+  [
+    "material-naming",
+    "leatherwork",
+    "material-nomenclature",
+    "knowledge",
+    "Nomenclature des matériaux",
+    "Material nomenclature"
+  ],
+  [
+    "repair-leather",
+    "leatherwork",
+    "leather-aging-repair",
+    "maintenance",
+    "Vieillissement et conservation",
+    "Ageing and conservation"
+  ],
+  [
+    "process-classification",
+    "engraving",
+    "engraving-process-taxonomy",
+    "knowledge",
+    "Classification des procédés de gravure",
+    "Engraving process classification"
+  ],
+  [
+    "surface-metrology",
+    "engraving",
+    "engraving-metrology",
+    "measurement",
+    "Métrologie des surfaces",
+    "Surface metrology"
+  ],
+  [
+    "shape-taxonomy",
+    "sculpture",
+    "sculpture-process-taxonomy",
+    "process",
+    "Transformations volumétriques",
+    "Three-dimensional transformations"
+  ],
+  [
+    "shape-model",
+    "sculpture",
+    "sculpture-mesh-geometry",
+    "model",
+    "Géométrie numérique",
+    "Digital geometry"
+  ],
+  [
+    "robot-calibration",
+    "automata-robotics",
+    "adaptive-calibration",
+    "measurement",
+    "Étalonnage adaptatif",
+    "Adaptive calibration"
+  ],
+  [
+    "robot-maintenance",
+    "automata-robotics",
+    "soft-repair",
+    "maintenance",
+    "Réparation des structures souples",
+    "Flexible structure repair"
+  ],
+  [
+    "ceramic-classification",
+    "glass-ceramics",
+    "glass-ceramics-taxonomy",
+    "material",
+    "Classification des verres et céramiques",
+    "Glass and ceramic classification"
+  ],
+  [
+    "thermal-transfer",
+    "glass-ceramics",
+    "glass-ceramics-thermal-transfer",
+    "model",
+    "Transfert thermique",
+    "Heat transfer"
+  ],
+  [
+    "dimensional-measurement",
+    "precision-machining",
+    "precision-machining-dimensional-metrology",
+    "measurement",
+    "Métrologie dimensionnelle",
+    "Dimensional metrology"
+  ],
+  [
+    "tolerance",
+    "precision-machining",
+    "precision-machining-tolerance-stack",
+    "model",
+    "Chaînes de tolérances",
+    "Tolerance stacks"
+  ],
+  [
+    "measurement-units",
+    "electrical-electronics",
+    "electrical-electronics-units",
+    "knowledge",
+    "Grandeurs et unités électriques",
+    "Electrical quantities and units"
+  ],
+  [
+    "sensors",
+    "electrical-electronics",
+    "electrical-electronics-viii-sensors",
+    "component",
+    "Capteurs et acquisition",
+    "Sensors and acquisition"
+  ],
+  [
+    "test-bench",
+    "electrical-electronics",
+    "electrical-electronics-viii-test",
+    "validation",
+    "Bancs de validation",
+    "Validation benches"
+  ],
+  [
+    "electronics-maintenance",
+    "electrical-electronics",
+    "electrical-electronics-viii-repair",
+    "maintenance",
+    "Maintenance électronique",
+    "Electronic maintenance"
+  ]
+]
+CONVERGENCE_EDGES=[
+  [
+    "material-characterisation",
+    "surface-finish",
+    "informs",
+    "Les propriétés du substrat orientent le choix des finitions.",
+    "Substrate properties inform finishing choices."
+  ],
+  [
+    "material-naming",
+    "textile-provenance",
+    "informs",
+    "La désignation exacte facilite la traçabilité documentaire.",
+    "Accurate naming supports documentary traceability."
+  ],
+  [
+    "textile-provenance",
+    "repair-leather",
+    "informs",
+    "L'origine et la composition éclairent les choix de conservation.",
+    "Origin and composition inform conservation choices."
+  ],
+  [
+    "casting-measurement",
+    "dimensional-measurement",
+    "shares_method",
+    "Les deux domaines utilisent des mesures dimensionnelles traçables.",
+    "Both domains use traceable dimensional measurements."
+  ],
+  [
+    "surface-finish",
+    "surface-metrology",
+    "evaluated_by",
+    "Les états de surface exigent des critères mesurables.",
+    "Surface finishes require measurable criteria."
+  ],
+  [
+    "process-classification",
+    "shape-taxonomy",
+    "shares_method",
+    "Les classifications séparent transformation, support et résultat.",
+    "Both taxonomies separate transformation, substrate and result."
+  ],
+  [
+    "shape-model",
+    "dimensional-measurement",
+    "evaluated_by",
+    "La géométrie numérique peut être comparée aux mesures physiques.",
+    "Digital geometry can be compared with physical measurements."
+  ],
+  [
+    "tolerance",
+    "dimensional-measurement",
+    "evaluated_by",
+    "La conformité dimensionnelle nécessite une méthode de mesure.",
+    "Dimensional conformity requires a measurement method."
+  ],
+  [
+    "ceramic-classification",
+    "thermal-transfer",
+    "informs",
+    "Les propriétés thermiques dépendent de la matière et de sa structure.",
+    "Thermal properties depend on material and structure."
+  ],
+  [
+    "sensors",
+    "measurement-units",
+    "informs",
+    "Les mesures doivent préciser grandeur, unité et conditions.",
+    "Measurements must specify quantity, unit and conditions."
+  ],
+  [
+    "robot-calibration",
+    "sensors",
+    "shares_method",
+    "Les deux domaines mobilisent l'acquisition de mesures et leur interprétation.",
+    "Both domains involve acquisition and interpretation of measurements."
+  ],
+  [
+    "sensors",
+    "test-bench",
+    "evaluated_by",
+    "Les performances d'acquisition peuvent être évaluées sur banc.",
+    "Acquisition performance can be evaluated on a test bench."
+  ],
+  [
+    "electronics-maintenance",
+    "test-bench",
+    "evaluated_by",
+    "Une réparation demande une vérification fonctionnelle documentée.",
+    "Repair requires documented functional verification."
+  ],
+  [
+    "robot-maintenance",
+    "repair-leather",
+    "shares_method",
+    "Les deux domaines distinguent diagnostic, conservation et réparation.",
+    "Both domains distinguish diagnosis, conservation and repair."
+  ]
+]
+CONVERGENCE_ROADMAP=[
+  [
+    "I",
+    "Ontologie commune des compétences",
+    "Common competency ontology"
+  ],
+  [
+    "II",
+    "Graphe des matières, procédés et équipements",
+    "Materials, processes and equipment graph"
+  ],
+  [
+    "III",
+    "Dépendances et chaînes de fabrication",
+    "Dependencies and manufacturing chains"
+  ],
+  [
+    "IV",
+    "Composants réutilisables et interfaces",
+    "Reusable components and interfaces"
+  ],
+  [
+    "V",
+    "Simulation et validation expérimentale",
+    "Simulation and experimental validation"
+  ],
+  [
+    "VI",
+    "Conception générative multidisciplinaire",
+    "Multidisciplinary generative design"
+  ],
+  [
+    "VII",
+    "Automatisation et industrialisation",
+    "Automation and industrialization"
+  ],
+  [
+    "VIII",
+    "Démonstrateurs intégrés",
+    "Integrated demonstrators"
+  ]
+]
+
+def convergence(craft):
+    catalog={(t['slug'],p['id']):p for t in craft['trades'] for p in t.get('workshop',[])}
+    kinds={k:dict(title={'fr':f,'en':e},definition={'fr':df,'en':de}) for k,f,e,df,de in CONVERGENCE_TYPES}
+    nodes=[]
+    ids=set()
+    for ident,trade,dossier,kind,fr,en in CONVERGENCE_NODES:
+        assert ident not in ids and kind in kinds and (trade,dossier) in catalog,(ident,trade,dossier)
+        assert fr.strip() and en.strip()
+        ids.add(ident)
+        nodes.append(dict(id=ident,kind=kind,title={'fr':fr,'en':en},status='documented',reference=dict(trade=trade,dossier=dossier,route='craft/'+trade,anchor='workshop-'+dossier),source_count=len(catalog[trade,dossier].get('sources',[]))))
+    assert {n['reference']['trade'] for n in nodes}=={t['slug'] for t in craft['trades']}
+    edges=[]; seen=set()
+    for a,b,relation,fr,en in CONVERGENCE_EDGES:
+        assert a in ids and b in ids and a!=b and (a,b,relation) not in seen
+        assert relation in ('informs','shares_method','evaluated_by') and fr.strip() and en.strip()
+        seen.add((a,b,relation))
+        edges.append(dict(source=a,target=b,relation=relation,rationale={'fr':fr,'en':en},status='editorial_hypothesis'))
+    return dict(version='0.1.0',corpus_version=craft['version'],types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i=='I' else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
+
+def render_convergence(l,craft,idx,local,d):
+    fr=l=='fr'; data=idx['convergence']; names={n['id']:n['title'][l] for n in data['nodes']}
+    kinds=data['types']; trades={t['slug']:t['title'][l] for t in craft['trades']}
+    types=''.join(f'<article class="card"><h3>{h(v["title"][l])}</h3><p>{h(v["definition"][l])}</p></article>' for v in kinds.values())
+    rows=[]
+    for n in data['nodes']:
+        ref=n['reference']; href=h(local(d,l+'/'+ref['route'])+'#'+ref['anchor'])
+        rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
+    rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
+    plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'
+
 def records(craft,history):
     result=[]
     for t in craft['trades']:
@@ -89,7 +490,7 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.8.0',corpus_version=history['version'],records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.9.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
@@ -111,6 +512,7 @@ def graph(l,names,link,relations):
     return f'<svg class="knowledge-graph" viewBox="0 0 800 420" role="group" aria-label="{"Relations entre les métiers" if fr else "Relationships among crafts"}"><g class="graph-edges">{"".join(lines)}</g><text class="graph-center" x="400" y="215">LUX FEROX</text><g class="graph-nodes">{"".join(nodes)}</g></svg>'
 
 def render(l,slug,craft,idx,local,d):
+    if slug=='convergence':return render_convergence(l,craft,idx,local,d)
     fr=l=='fr'; names={t['slug']:t['title'][l] for t in craft['trades']}
     def link(t,anchor=''):
         return h(local(d,l+'/craft/'+t)+('#'+anchor if anchor else ''))
