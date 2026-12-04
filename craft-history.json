@@ -1,5 +1,5 @@
 {
-  "version": "0.3.19",
+  "version": "0.3.20",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -7157,6 +7157,216 @@
             254,
             262,
             265
+          ]
+        }
+      ]
+    },
+    "glass-ceramics": {
+      "sources": [
+        {
+          "title": "ACerS — What Are Ceramics?",
+          "url": "https://ceramics.org/about/what-are-ceramics/"
+        },
+        {
+          "title": "ACerS — Branches of Ceramics",
+          "url": "https://ceramics.org/about/what-are-ceramics/branches-of-ceramics/"
+        },
+        {
+          "title": "ACerS — Structure and Properties",
+          "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+        },
+        {
+          "title": "Corning Museum — Glassworking Processes and Properties",
+          "url": "https://info.cmog.org/publication/glassworking-processes-and-properties"
+        },
+        {
+          "title": "Corning Museum — Glass Dictionary",
+          "url": "https://allaboutglass.cmog.org/glass-dictionary"
+        },
+        {
+          "title": "Corning Museum — Glass composition",
+          "url": "https://libanswers.cmog.org/faq/144163"
+        },
+        {
+          "title": "Corning Museum — Annealing",
+          "url": "https://allaboutglass.cmog.org/definition/annealing"
+        },
+        {
+          "title": "V&A — An A–Z of Ceramics",
+          "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+        },
+        {
+          "title": "ACerS — Ceramics processing: sintering and creep models",
+          "url": "https://ceramics.org/ceramic-tech-today/ceramics-processing-are-we-using-the-correct-sintering-and-creep-models/"
+        },
+        {
+          "title": "ACerS — Porosity and strength in bioceramics",
+          "url": "https://ceramics.org/ceramic-tech-today/sintering-effects-on-bioceramic-porosity-and-strength/"
+        },
+        {
+          "title": "NIST — Additive Manufacturing of Ceramics",
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+        },
+        {
+          "title": "NIST — Ceramic Additive Manufacturing",
+          "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing"
+        },
+        {
+          "title": "ACerS — Industry",
+          "url": "https://ceramics.org/about/what-are-ceramics/industry/"
+        },
+        {
+          "title": "NASA — Special Projects Laboratory",
+          "url": "https://www.nasa.gov/special-projects-laboratory-materials-research/"
+        },
+        {
+          "title": "NASA — Ceramic Composites Revolutionize Engine Efficiency",
+          "url": "https://www.nasa.gov/aeronautics/ceramic-composites-revolutionize-engine-efficiency/"
+        },
+        {
+          "title": "NASA — Environmental Effects and Coatings",
+          "url": "https://www.nasa.gov/glenn/research/environmental-effects-coatings/"
+        },
+        {
+          "title": "NASA — Environmental Barrier Coatings for CMCs",
+          "url": "https://technology.nasa.gov/patent/lew-tops-136"
+        },
+        {
+          "title": "INRS — Fibres inorganiques",
+          "url": "https://www.inrs.fr/risques/fibres-hors-amiante/fibres-inorganiques.html"
+        },
+        {
+          "title": "INRS — Silice cristalline, FT 232",
+          "url": "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_232&section=caracteristiques"
+        },
+        {
+          "title": "Corning Museum — Origins of Glassmaking",
+          "url": "https://whatson.cmog.org/exhibitions-galleries/origins-glassmaking"
+        },
+        {
+          "title": "Corning Museum — Glass of the Romans",
+          "url": "https://whatson.cmog.org/exhibitions-galleries/glass-romans"
+        },
+        {
+          "title": "Corning Museum — Glass in the Islamic World",
+          "url": "https://whatson.cmog.org/exhibitions-galleries/glass-islamic-world"
+        },
+        {
+          "title": "Met — How to Read Chinese Ceramics",
+          "url": "https://www.metmuseum.org/met-publications/how-to-read-chinese-ceramics"
+        },
+        {
+          "title": "Met — Edo-Period Japanese Porcelain",
+          "url": "https://www.metmuseum.org/essays/edo-period-japanese-porcelain"
+        },
+        {
+          "title": "Met — Art of the Korean Renaissance",
+          "url": "https://www.metmuseum.org/essays/art-of-the-korean-renaissance-1400-1600"
+        },
+        {
+          "title": "Met — Glass flask 81.10.74",
+          "url": "https://www.metmuseum.org/art/collection/search/245231"
+        },
+        {
+          "title": "Met — Vase 79.2.953",
+          "url": "https://www.metmuseum.org/art/collection/search/51161"
+        },
+        {
+          "title": "Met — Vase 29.100.292",
+          "url": "https://www.metmuseum.org/art/collection/search/47407"
+        },
+        {
+          "title": "Corning Museum — FAQ",
+          "url": "https://info.cmog.org/frequently-asked-questions"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "I. Origines plurielles des matières cuites et vitreuses",
+            "en": "I. Plural origins of fired and glassy materials"
+          },
+          "body": {
+            "fr": "Les céramiques anciennes et le verre témoignent de traditions de transformation thermique distinctes. Le Corning Museum documente notamment le moulage et le façonnage du verre sur noyau. La proximité de certains procédés ne suffit pas à prouver un inventeur unique ni une filiation linéaire entre les ateliers. L'étude des objets et de leur composition doit précéder les généralisations.",
+            "en": "Ancient ceramics and glass document distinct thermal transformation traditions. Corning Museum documents early casting and core forming. Similar processes alone establish neither a single inventor nor linear workshop transmission. Object and composition studies must precede generalisation."
+          },
+          "refs": [
+            8,
+            20,
+            23
+          ]
+        },
+        {
+          "title": {
+            "fr": "II. Rome : soufflage, parois minces et verre camée",
+            "en": "II. Rome: blowing, thin walls and cameo glass"
+          },
+          "body": {
+            "fr": "Le musée de Corning décrit l'expansion du travail du verre dans le monde romain et les décors camées. Le flacon 81.10.74 du Met, daté des IIIe–IVe siècles, conserve des traces de soufflage, des bulles et des altérations. Ces indices documentent fabrication et vieillissement, sans permettre une reconstruction complète de l'atelier.",
+            "en": "Corning Museum describes expansion of glassworking in the Roman world and cameo decoration. Met flask 81.10.74, dated third–fourth century, preserves blowing traces, bubbles and weathering. These features document manufacture and ageing without enabling complete workshop reconstruction."
+          },
+          "refs": [
+            21,
+            26
+          ]
+        },
+        {
+          "title": {
+            "fr": "III. Verrerie du monde islamique : circulation des procédés",
+            "en": "III. Glass in the Islamic world: circulation of processes"
+          },
+          "body": {
+            "fr": "Le Corning Museum documente le développement des décors verriers dans les sociétés islamiques et leur circulation vers l'Europe. Les échanges d'objets et de connaissances ne se réduisent pas à une transmission unidirectionnelle. Distinguer attribution géographique, datation, technologie et provenance ; les notices de synthèse ouvrent la recherche sans l'épuiser.",
+            "en": "Corning Museum documents development of glass decoration in Islamic societies and its circulation toward Europe. Exchange of objects and knowledge is not reducible to one-way transmission. Distinguish geographic attribution, date, technology and provenance; overview records open rather than exhaust research."
+          },
+          "refs": [
+            22
+          ]
+        },
+        {
+          "title": {
+            "fr": "IV. Chine : porcelaine et chimie des glaçures",
+            "en": "IV. China: porcelain and glaze chemistry"
+          },
+          "body": {
+            "fr": "Les collections du Met retracent la diversité de la céramique chinoise et sa circulation internationale. Les vases 79.2.953 et 29.100.292, de la dynastie Qing, illustrent deux traitements distincts de glaçure sur porcelaine de Jingdezhen. La couleur et les craquelures ne permettent pas à elles seules de déterminer composition et cycle thermique. Les notices fournissent des objets de comparaison, non des recettes.",
+            "en": "Met collections trace Chinese ceramic diversity and international circulation. Qing vases 79.2.953 and 29.100.292 illustrate distinct glaze treatments on Jingdezhen porcelain. Colour and crazing alone do not determine composition or thermal cycle. Records provide comparative objects, not recipes."
+          },
+          "refs": [
+            23,
+            27,
+            28
+          ]
+        },
+        {
+          "title": {
+            "fr": "V. Corée et Japon : fours, ateliers et réseaux de commerce",
+            "en": "V. Korea and Japan: kilns, workshops and trade networks"
+          },
+          "body": {
+            "fr": "Le Met documente la production coréenne de porcelaine de cour et l'importance des artisans coréens, des modèles chinois et du commerce dans le développement de la porcelaine japonaise de l'époque Edo. Ce réseau comprend des échanges et des déplacements contraints de personnes ; éviter d'en faire un simple récit d'innovation nationale. Les chronologies doivent être rattachées à des ateliers et objets identifiés.",
+            "en": "The Met documents Korean court porcelain and the roles of Korean potters, Chinese models and trade in Edo Japanese porcelain. This network includes exchange and coerced movement of people; avoid reducing it to national innovation. Chronologies should be linked to identified workshops and objects."
+          },
+          "refs": [
+            24,
+            25
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Des fours artisanaux aux céramiques techniques",
+            "en": "VI. From craft kilns to technical ceramics"
+          },
+          "body": {
+            "fr": "Les catégories de l'American Ceramic Society situent les réfractaires dans plusieurs secteurs industriels. Les programmes NASA et NIST illustrent des prolongements contemporains vers composites haute température, protection environnementale et fabrication additive. Ces comparaisons ne démontrent ni une continuité technique directe ni une qualification pour les robots Lux Ferox. La recherche doit séparer propriétés mesurées et hypothèses de transfert.",
+            "en": "American Ceramic Society categories place refractories across industrial sectors. NASA and NIST programmes illustrate contemporary extensions toward high-temperature composites, environmental protection and additive manufacturing. These comparisons establish neither direct technical continuity nor qualification for Lux Ferox robots. Research must separate measured properties and transfer hypotheses."
+          },
+          "refs": [
+            11,
+            13,
+            14,
+            15,
+            16
           ]
         }
       ]

@@ -47,7 +47,11 @@ RELATIONS=[
  ('automata-robotics','metalwork','Mécanique et communautés artisanales','Mechanics and craft communities'),
  ('automata-robotics','engraving','Précision et acquisition du geste','Precision and skill acquisition'),
  ('automata-robotics','sculpture','Figures articulées et mouvement artificiel','Articulated figures and artificial motion'),
- ('automata-robotics','jewellery','Micromécanique et horlogerie','Micromechanics and horology')
+ ('automata-robotics','jewellery','Micromécanique et horlogerie','Micromechanics and horology'),
+ ('glass-ceramics','sculpture','Verre sculpté et transformations céramiques','Glass sculpture and ceramic transformations'),
+ ('glass-ceramics','jewellery','Émaux, verre et interfaces','Enamels, glass and interfaces'),
+ ('glass-ceramics','automata-robotics','Réfractaires et protection thermique','Refractories and thermal protection'),
+ ('glass-ceramics','metalwork','Fours, réfractaires et fonderie','Kilns, refractories and casting')
 ]
 def records(craft,history):
     result=[]
@@ -88,7 +92,7 @@ def graph(l,names,link,relations):
     for a,b,f,e in relations:
         x,y=pos[a]; xx,yy=pos[b]
         lines.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{xx:.1f}" y2="{yy:.1f}"><title>{h(f if fr else e)}</title></line>')
-    short={'metalwork':('Forge','Metalwork'),'whipmaking':('Whipmaking','Whipmaking'),'jewellery':('Joaillerie','Jewellery'),'leatherwork':('Métiers du cuir','Leather crafts'),'engraving':('Gravure','Engraving'),'sculpture':('Sculpture','Sculpture'),'automata-robotics':('Automates','Automata')}
+    short={'metalwork':('Forge','Metalwork'),'whipmaking':('Whipmaking','Whipmaking'),'jewellery':('Joaillerie','Jewellery'),'leatherwork':('Métiers du cuir','Leather crafts'),'engraving':('Gravure','Engraving'),'sculpture':('Sculpture','Sculpture'),'automata-robotics':('Automates','Automata'),'glass-ceramics':('Verre/céramique','Glass/ceramics')}
     nodes=[]
     for k,(x,y) in pos.items():
         nodes.append(f'<a href="{link(k)}" aria-label="{h(names[k])}"><title>{h(names[k])}</title><rect x="{x-82:.1f}" y="{y-22:.1f}" width="164" height="44" rx="3"/><text x="{x:.1f}" y="{y+5:.1f}">{h(short[k][0 if fr else 1])}</text></a>')
