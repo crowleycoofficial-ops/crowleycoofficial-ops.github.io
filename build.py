@@ -2,6 +2,7 @@ import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
 import craft_pages
 import book_pages
 import note_pages
+import lab_cases
 import discovery
 import research_pages
 import assistant_pages
@@ -24,7 +25,8 @@ def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes)]:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
+lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
 assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data)
@@ -63,7 +65,7 @@ for l in langs:
   if s=='books':
    body+=book_pages.render_catalogue(l,data['books'],d,local)
    body+=f'<p><a class="button ghost" href="{h(local(d,l+"/notes"))}">{"Notes scientifiques et éditoriales" if fr else "Scientific and editorial notes"} ↗</a></p>'
-  elif s=='notes':body+=note_pages.render_index(l,notes,data['books'],d,local)
+  elif s=='notes':body+=f'<p><a class="button" href="{h(local(d,l+"/notes/lab"))}">{"Laboratoire numérique" if fr else "Digital lab"} ↗</a></p>'+note_pages.render_index(l,notes,data['books'],d,local)
   elif s=='library':body+=technical_library.render(l,local,d)+library_pages.render(l,library_index,craft,local,d)
   elif s=='ai':
    body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('Assistant documentaire extractif disponible. MCP et modèle génératif non connectés. Aucun envoi de question.' if fr else 'Extractive documentary assistant available. MCP and generative model not connected. Questions are not transmitted.')+'</p></section>'
@@ -103,6 +105,10 @@ for l in langs:
   else:
    p=next(p for p in research['projects'] if s.endswith('/'+p['id'])); title=p['name']; desc=p['description'][l]
   page(l,s,title,desc,intro(l,title,desc)+research_pages.render(l,s,research,public_index,local,d),[person])
+ s='notes/lab'; d=out/l/s
+ title='Laboratoire numérique' if fr else 'Digital laboratory'
+ desc='Bancs de calcul reproductibles, entrées et résultats de référence.' if fr else 'Reproducible computational checks, inputs and reference results.'
+ page(l,s,title,desc,intro(l,title,desc)+lab_cases.render(l,lab_report,notes,d,local),[person])
  for n in notes['notes']:
   s='notes/'+n['slug']; d=out/l/s
   b=next(b for b in data['books'] if b['slug']==n['book'])
@@ -119,7 +125,7 @@ for l in langs:
 (out/'404.html').write_text(f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>404 | Lux Ferox</title><link rel="stylesheet" href="{base}style.css"></head><body><main class="gateway"><h1>404 — Page introuvable / Page not found</h1><p><a class="button" href="{url("fr","books")}">Catalogue des livres</a> <a class="button" href="{url("en","books")}">Book catalogue</a></p><p><a href="{base}">Accueil / Home</a></p></main></body></html>',encoding='utf-8')
 (out/'index.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox</title><link rel="canonical" href="{base}"><link rel="alternate" hreflang="fr" href="{url('fr')}"><link rel="alternate" hreflang="en" href="{url('en')}"><link rel="alternate" hreflang="x-default" href="{base}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway"><span class="kicker">INDEPENDENT WORKSHOP / 001</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la">{h(motto['la'])}</p><div class="actions"><a class="button" href="fr/">Français ↗</a><a class="button ghost" href="en/" lang="en">English ↗</a></div></main></body></html>''',encoding='utf-8')
 for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json','notes.json']:(out/f).write_bytes((root/f).read_bytes())
-(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
+(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Digital laboratory results]('+base+'lab-results.json)\n- [Digital laboratory source]('+base+'lab-cases.py)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
 research_pages.manifest(out,idx['version'])
 library_pages.validate(out,library_index)
 for p in assistant_corpus['passages']:
