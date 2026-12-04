@@ -1,5 +1,5 @@
 {
-  "version": "0.3.26",
+  "version": "0.3.27",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -8561,6 +8561,142 @@
         {
           "title": "NIST — In-process optical measurement and compensation of machine tool thermal deformations",
           "url": "https://www.nist.gov/publications/process-optical-measurement-and-compensation-machine-tool-thermal-deformations"
+        },
+        {
+          "title": "MIT — Kinematic couplings: a review",
+          "url": "https://dspace.mit.edu/entities/publication/50f1cd71-7871-47b1-88a9-414dae9989d1"
+        },
+        {
+          "title": "ASPE — Fundamentals of precision design tutorial",
+          "url": "https://aspe.net/programs/38th-annual-meeting/2023-tutorials/5a-b/"
+        },
+        {
+          "title": "ISO 286-1:2010 — Tolerances, deviations and fits",
+          "url": "https://www.iso.org/standard/45975.html"
+        },
+        {
+          "title": "ISO 1101:2017 — Geometrical tolerancing",
+          "url": "https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/06/67/66777.html?browse=tc"
+        },
+        {
+          "title": "ISO/TC 213 — GPS catalogue",
+          "url": "https://www.iso.org/committee/54924/x/catalogue/"
+        },
+        {
+          "title": "Macroanalysis of Hand Scraping",
+          "url": "https://www.mdpi.com/2504-4494/4/3/90"
+        },
+        {
+          "title": "A scraping curve design method of guideway mounting surfaces",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1526612525011181"
+        },
+        {
+          "title": "Schaber Kemal — Hand scraping",
+          "url": "https://schaberkemal.de/en"
+        },
+        {
+          "title": "Busch Precision — Scrape to the Point",
+          "url": "https://www.buschprecision.com/Busch-Precision/News--Events/Scrape-to-the-Point.html"
+        },
+        {
+          "title": "Stähli — Lapping",
+          "url": "https://www.stahli.com/en/Bearbeitung/lapping"
+        },
+        {
+          "title": "Stähli — Polishing",
+          "url": "https://www.stahli.com/en/Bearbeitung/polishing"
+        },
+        {
+          "title": "Stähli — Mechanical engineering",
+          "url": "https://www.stahli.com/en/mechanical-engineering/lapping"
+        },
+        {
+          "title": "New Way — Air bearing design basics",
+          "url": "https://www.newwayairbearings.com/technology/design-basics/"
+        },
+        {
+          "title": "New Way — Technical resources",
+          "url": "https://www.newwayairbearings.com/technology/technical-resources/"
+        },
+        {
+          "title": "New Way — Air bearings history",
+          "url": "https://www.newwayairbearings.com/technology/design-basics/air-bearing-history/"
+        },
+        {
+          "title": "Harmonic Drive — Strain wave gear technology",
+          "url": "https://www.harmonicdrive.net/technology/harmonicdrive"
+        },
+        {
+          "title": "Nabtesco — Cycloidal gear technology",
+          "url": "https://www.nabtescoprecision.com/engineering/"
+        },
+        {
+          "title": "Nabtesco — Cycloidal or strain wave gears",
+          "url": "https://www.nabtesco.de/en/the-company/news-detail/cycloidal-gears-or-strain-wave-gears-when-is-which-the-better-choice"
+        },
+        {
+          "title": "Makino — Wire EDM",
+          "url": "https://www.makino.com/en-us/machine-technology/machines/wire-edm/u6-h-e-a-t-extreme"
+        },
+        {
+          "title": "EMAG — Electrochemical machining",
+          "url": "https://www.emag.com/industries-solutions/technologies/ecm-technologies/ecm-electro-chemical-machining/"
+        },
+        {
+          "title": "EMAG — Precision electrochemical machining",
+          "url": "https://www.emag.com/industries-solutions/technologies/ecm-technologies/pecm/"
+        },
+        {
+          "title": "DMG MORI — Ultrasonic machining tools",
+          "url": "https://en.dmgmori.com/products/machines/ultrasonic"
+        },
+        {
+          "title": "DMG MORI — Ultrasonic precision series",
+          "url": "https://en.dmgmori.com/products/machines/ultrasonic/ultrasonic-precision"
+        },
+        {
+          "title": "Aerotech — Motors",
+          "url": "https://www.aerotech.com/motion-and-positioning/motors/"
+        },
+        {
+          "title": "Aerotech — Motion and positioning",
+          "url": "https://www.aerotech.com/motion-and-positioning/"
+        },
+        {
+          "title": "Precitech — Ultra-precision machines",
+          "url": "https://www.precitech.com/"
+        },
+        {
+          "title": "Moore Tool — Timeline",
+          "url": "https://mooretool.com/about-us/timeline/"
+        },
+        {
+          "title": "Moore Tool — M600 jig grinder",
+          "url": "https://mooretool.com/moore-nanotechnology-partnership/m600-ultra-precision-jig-grinder/"
+        },
+        {
+          "title": "NIST — Measurement uncertainty for CMMs",
+          "url": "https://www.nist.gov/publications/measurement-uncertainty-considerations-coordinate-measuring-machines"
+        },
+        {
+          "title": "NIST — Traceability and CMM calibration",
+          "url": "https://www.nist.gov/publications/traceability-calibration-measurement-uncertainty-issues-regarding-coordinate-measuring"
+        },
+        {
+          "title": "NIST — CMM software geometry uncertainties",
+          "url": "https://www.nist.gov/publications/evaluating-coordinate-measuring-machine-software-geometry-uncertainties-using-national"
+        },
+        {
+          "title": "NIST — Validation of upgrades to the M48 vision measurement system",
+          "url": "https://www.nist.gov/publications/validation-upgrades-nist-m48-vision-measurement-system"
+        },
+        {
+          "title": "Review of chatter vibration research in milling",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1000936119300147"
+        },
+        {
+          "title": "Chatter detection in milling processes — review",
+          "url": "https://link.springer.com/article/10.1007/s00170-023-10969-2"
         }
       ],
       "sections": [
@@ -8632,6 +8768,84 @@
           "refs": [
             16,
             17,
+            30
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Le grattage et la géométrie des glissières",
+            "en": "VI. Scraping and guideway geometry"
+          },
+          "body": {
+            "fr": "Le grattage demeure une pratique de fabrication et de remise en état des machines. Les études contemporaines examinent sa géométrie et sa tribologie, tandis que des ateliers spécialisés documentent sa transmission pratique.",
+            "en": "Scraping remains a practice in machine manufacture and rebuilding. Contemporary studies examine its geometry and tribology, while specialist workshops document practical transmission."
+          },
+          "refs": [
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Du contact solide aux paliers fluides",
+            "en": "VII. From solid contact to fluid bearings"
+          },
+          "body": {
+            "fr": "Les paliers à film de fluide illustrent la diversification des guidages de précision. La chronologie du fabricant New Way constitue un témoignage industriel sur les paliers à air, et non une histoire exhaustive de leur invention.",
+            "en": "Fluid-film bearings illustrate diversification of precision guides. New Way's manufacturer timeline is an industrial account of air bearings, not an exhaustive invention history."
+          },
+          "refs": [
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. La transmission à déformation et les réducteurs cycloïdaux",
+            "en": "VIII. Strain-wave and cycloidal transmissions"
+          },
+          "body": {
+            "fr": "Les deux familles illustrent la recherche de compacité et de précision par des architectures cinématiques différentes. Les documentations Harmonic Drive et Nabtesco présentent des solutions industrialisées dont les performances restent propres aux modèles.",
+            "en": "The two families illustrate pursuit of compactness and accuracy through distinct kinematic architectures. Harmonic Drive and Nabtesco documentation presents industrialised solutions with model-specific performance."
+          },
+          "refs": [
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "title": {
+            "fr": "IX. Diversification des procédés d'enlèvement de matière",
+            "en": "IX. Diversification of material removal processes"
+          },
+          "body": {
+            "fr": "L'électroérosion, l'usinage électrochimique et l'assistance ultrasonore élargissent les procédés au-delà de la coupe conventionnelle. Les catalogues industriels documentent leurs usages contemporains, sans établir de chronologie exhaustive des inventions.",
+            "en": "EDM, electrochemical and ultrasonic-assisted machining expand processes beyond conventional cutting. Industrial catalogues document contemporary uses without establishing an exhaustive chronology of inventions."
+          },
+          "refs": [
+            49,
+            50,
+            52
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. De la précision nominale à la validation tridimensionnelle",
+            "en": "X. From nominal precision to three-dimensional validation"
+          },
+          "body": {
+            "fr": "Les travaux NIST sur l'incertitude des MMT et la compensation des machines-outils illustrent l'évolution vers une précision démontrée par la mesure et la traçabilité. Les systèmes optiques et algorithmiques nécessitent eux aussi une validation.",
+            "en": "NIST work on CMM uncertainty and machine-tool compensation illustrates the shift towards accuracy demonstrated by measurement and traceability. Optical and algorithmic systems also require validation."
+          },
+          "refs": [
+            59,
+            61,
+            62,
+            16,
             30
           ]
         }

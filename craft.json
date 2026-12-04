@@ -1,5 +1,5 @@
 {
-  "version": "0.2.23",
+  "version": "0.2.24",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -38062,6 +38062,435 @@
               "url": "https://www.inrs.fr/risques/conception-machines/demarche-conception.html"
             }
           ]
+        },
+        {
+          "id": "precision-machining-exact-constraint",
+          "title": {
+            "fr": "Isostatisme, hyperstatisme et liaisons cinématiques",
+            "en": "Exact constraint, overconstraint and kinematic couplings"
+          },
+          "body": {
+            "fr": "Un solide rigide possède six degrés de liberté relatifs. Une liaison déterministe impose les contraintes indépendantes nécessaires à sa fonction ; les contraintes redondantes peuvent créer des efforts internes. Le moyennage élastique intentionnel constitue une approche distincte. Vérifier la stabilité, la compliance et la répétabilité de l'assemblage.",
+            "en": "A rigid body has six relative degrees of freedom. A deterministic coupling imposes the independent constraints required for its function; redundant constraints may create internal loads. Intentional elastic averaging is a distinct approach. Verify assembly stability, compliance and repeatability."
+          },
+          "sources": [
+            {
+              "title": "MIT — Kinematic couplings: a review",
+              "url": "https://dspace.mit.edu/entities/publication/50f1cd71-7871-47b1-88a9-414dae9989d1"
+            },
+            {
+              "title": "ASPE — Fundamentals of precision design tutorial",
+              "url": "https://aspe.net/programs/38th-annual-meeting/2023-tutorials/5a-b/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-tolerance-stack",
+          "title": {
+            "fr": "Chaînes de cotes et propagation des variations",
+            "en": "Tolerance stacks and variation propagation"
+          },
+          "body": {
+            "fr": "Distinguer chaîne nominale, bornes au pire cas et modèle statistique. La combinaison quadratique suppose un modèle et des hypothèses sur les distributions et corrélations ; elle n'est pas une garantie d'interchangeabilité. Vérifier les références fonctionnelles et conserver les hypothèses du calcul.",
+            "en": "Distinguish nominal stack, worst-case bounds and statistical model. Quadrature requires a model and assumptions about distributions and correlations; it does not guarantee interchangeability. Verify functional datums and retain calculation assumptions."
+          },
+          "sources": [
+            {
+              "title": "MIT — Kinematic couplings: a review",
+              "url": "https://dspace.mit.edu/entities/publication/50f1cd71-7871-47b1-88a9-414dae9989d1"
+            },
+            {
+              "title": "ISO 286-1:2010 — Tolerances, deviations and fits",
+              "url": "https://www.iso.org/standard/45975.html"
+            },
+            {
+              "title": "ISO/TC 213 — GPS catalogue",
+              "url": "https://www.iso.org/committee/54924/x/catalogue/"
+            },
+            {
+              "title": "NIST — Traceability and CMM calibration",
+              "url": "https://www.nist.gov/publications/traceability-calibration-measurement-uncertainty-issues-regarding-coordinate-measuring"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-gps",
+          "title": {
+            "fr": "Ajustements et tolérancement géométrique GPS",
+            "en": "Fits and GPS geometrical tolerancing"
+          },
+          "body": {
+            "fr": "Une tolérance dimensionnelle ne définit pas automatiquement forme, orientation ou position. ISO 286 et ISO 1101 documentent des aspects distincts. Identifier l'édition applicable, les références et la règle de décision ; les notices de catalogue ne remplacent pas le texte normatif.",
+            "en": "A dimensional tolerance does not automatically define form, orientation or location. ISO 286 and ISO 1101 document distinct aspects. Identify applicable edition, datums and decision rule; catalogue records do not replace the normative text."
+          },
+          "sources": [
+            {
+              "title": "ISO 286-1:2010 — Tolerances, deviations and fits",
+              "url": "https://www.iso.org/standard/45975.html"
+            },
+            {
+              "title": "ISO 1101:2017 — Geometrical tolerancing",
+              "url": "https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/06/67/66777.html?browse=tc"
+            },
+            {
+              "title": "ISO/TC 213 — GPS catalogue",
+              "url": "https://www.iso.org/committee/54924/x/catalogue/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-scraping",
+          "title": {
+            "fr": "Grattage mécanique et géométrie des glissières",
+            "en": "Hand scraping and guideway geometry"
+          },
+          "body": {
+            "fr": "Le grattage est une opération de finition et d'ajustage localisée, distincte du polissage. Répartition des contacts, planéité, rectitude, parallélisme et comportement tribologique sont des critères distincts. Comparer les relevés avant et après intervention et vérifier la géométrie de l'ensemble monté.",
+            "en": "Scraping is a localised finishing and fitting operation distinct from polishing. Contact distribution, flatness, straightness, parallelism and tribological behaviour are separate criteria. Compare before and after measurements and verify assembled geometry."
+          },
+          "sources": [
+            {
+              "title": "Macroanalysis of Hand Scraping",
+              "url": "https://www.mdpi.com/2504-4494/4/3/90"
+            },
+            {
+              "title": "A scraping curve design method of guideway mounting surfaces",
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S1526612525011181"
+            },
+            {
+              "title": "Schaber Kemal — Hand scraping",
+              "url": "https://schaberkemal.de/en"
+            },
+            {
+              "title": "Busch Precision — Scrape to the Point",
+              "url": "https://www.buschprecision.com/Busch-Precision/News--Events/Scrape-to-the-Point.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-lapping-superfinishing",
+          "title": {
+            "fr": "Rodage, superfinition et polissage mécanique",
+            "en": "Lapping, superfinishing and mechanical polishing"
+          },
+          "body": {
+            "fr": "Séparer correction géométrique, réduction de rugosité et intégrité de surface. Les familles de procédés diffèrent par le mode de contact et le mouvement abrasif. Contrôler forme, texture, contamination et dommages sous-jacents ; un aspect miroir n'établit pas une tolérance géométrique.",
+            "en": "Separate geometry correction, roughness reduction and surface integrity. Process families differ in abrasive contact and motion. Check form, texture, contamination and subsurface damage; a mirror appearance does not establish geometric tolerance."
+          },
+          "sources": [
+            {
+              "title": "Stähli — Lapping",
+              "url": "https://www.stahli.com/en/Bearbeitung/lapping"
+            },
+            {
+              "title": "Stähli — Polishing",
+              "url": "https://www.stahli.com/en/Bearbeitung/polishing"
+            },
+            {
+              "title": "Stähli — Mechanical engineering",
+              "url": "https://www.stahli.com/en/mechanical-engineering/lapping"
+            },
+            {
+              "title": "Moore Tool — M600 jig grinder",
+              "url": "https://mooretool.com/moore-nanotechnology-partnership/m600-ultra-precision-jig-grinder/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-fluid-bearings",
+          "title": {
+            "fr": "Paliers hydrostatiques et aérostatiques",
+            "en": "Hydrostatic and aerostatic bearings"
+          },
+          "body": {
+            "fr": "Un fluide sous pression externe peut séparer des surfaces et supporter une charge. Distinguer liquide et gaz, rigidité, amortissement, propreté du fluide et dépendance aux auxiliaires. Vérifier le domaine de fonctionnement et le comportement en cas de perte d'alimentation ; faible frottement ne signifie pas absence de pertes.",
+            "en": "An externally pressurised fluid can separate surfaces and support a load. Distinguish liquid and gas, stiffness, damping, fluid cleanliness and auxiliary dependence. Verify operating range and loss-of-supply behaviour; low friction does not imply zero losses."
+          },
+          "sources": [
+            {
+              "title": "MIT — Kinematic couplings: a review",
+              "url": "https://dspace.mit.edu/entities/publication/50f1cd71-7871-47b1-88a9-414dae9989d1"
+            },
+            {
+              "title": "ASPE — Fundamentals of precision design tutorial",
+              "url": "https://aspe.net/programs/38th-annual-meeting/2023-tutorials/5a-b/"
+            },
+            {
+              "title": "New Way — Air bearing design basics",
+              "url": "https://www.newwayairbearings.com/technology/design-basics/"
+            },
+            {
+              "title": "New Way — Technical resources",
+              "url": "https://www.newwayairbearings.com/technology/technical-resources/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-strain-wave",
+          "title": {
+            "fr": "Réducteurs harmoniques et déformation élastique",
+            "en": "Strain-wave reducers and elastic deformation"
+          },
+          "body": {
+            "fr": "Le principe repose sur la déformation contrôlée d'un élément denté. Comparer jeu, hystérésis, rigidité torsionnelle, rendement et durée de service sous conditions déclarées. Une spécification de jeu nul ne supprime pas la compliance.",
+            "en": "The principle relies on controlled deformation of a toothed element. Compare backlash, hysteresis, torsional stiffness, efficiency and lifetime under declared conditions. A zero-backlash specification does not eliminate compliance."
+          },
+          "sources": [
+            {
+              "title": "Harmonic Drive — Strain wave gear technology",
+              "url": "https://www.harmonicdrive.net/technology/harmonicdrive"
+            },
+            {
+              "title": "Nabtesco — Cycloidal or strain wave gears",
+              "url": "https://www.nabtesco.de/en/the-company/news-detail/cycloidal-gears-or-strain-wave-gears-when-is-which-the-better-choice"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-cycloidal",
+          "title": {
+            "fr": "Réducteurs cycloïdaux et comparaison des transmissions",
+            "en": "Cycloidal reducers and transmission comparison"
+          },
+          "body": {
+            "fr": "Les réducteurs cycloïdaux utilisent une cinématique différente des engrenages à déformation. Comparer encombrement, masse, inertie, précision et maintenance au niveau de l'ensemble. Les chiffres commerciaux ne sont comparables que pour des conditions de mesure compatibles.",
+            "en": "Cycloidal reducers use kinematics distinct from strain-wave gears. Compare envelope, mass, inertia, accuracy and maintenance at assembly level. Commercial figures are comparable only under compatible measurement conditions."
+          },
+          "sources": [
+            {
+              "title": "Nabtesco — Cycloidal gear technology",
+              "url": "https://www.nabtescoprecision.com/engineering/"
+            },
+            {
+              "title": "Nabtesco — Cycloidal or strain wave gears",
+              "url": "https://www.nabtesco.de/en/the-company/news-detail/cycloidal-gears-or-strain-wave-gears-when-is-which-the-better-choice"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-edm",
+          "title": {
+            "fr": "Électroérosion EDM et WEDM",
+            "en": "Electrical discharge machining and wire EDM"
+          },
+          "body": {
+            "fr": "L'électroérosion enlève de la matière conductrice par des décharges localisées ; le procédé à fil et l'enfonçage répondent à des géométries différentes. Comparer intégrité superficielle, précision et déchets pour des applications civiles telles que moules et outillages généraux. L'état métallurgique de surface doit être contrôlé.",
+            "en": "Electrical discharge machining removes conductive material by local discharges; wire and sinker methods address different geometries. Compare surface integrity, accuracy and waste for civilian applications such as general moulds and tooling. Surface metallurgical condition requires inspection."
+          },
+          "sources": [
+            {
+              "title": "Makino — Wire EDM",
+              "url": "https://www.makino.com/en-us/machine-technology/machines/wire-edm/u6-h-e-a-t-extreme"
+            },
+            {
+              "title": "NIST — Machine tool calibration",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-ecm",
+          "title": {
+            "fr": "Usinage électrochimique ECM et PECM",
+            "en": "Electrochemical machining ECM and PECM"
+          },
+          "body": {
+            "fr": "L'ECM repose sur la dissolution anodique ; il diffère de l'enlèvement thermique et de la coupe mécanique. Évaluer compatibilité des matériaux, géométrie obtenue, consommation et traitement des effluents. Les documentations industrielles décrivent des systèmes spécialisés, pas une aptitude universelle.",
+            "en": "ECM relies on anodic dissolution, distinct from thermal removal and mechanical cutting. Assess material compatibility, achieved geometry, consumption and effluent treatment. Industrial documentation describes specialised systems, not universal suitability."
+          },
+          "sources": [
+            {
+              "title": "EMAG — Electrochemical machining",
+              "url": "https://www.emag.com/industries-solutions/technologies/ecm-technologies/ecm-electro-chemical-machining/"
+            },
+            {
+              "title": "EMAG — Precision electrochemical machining",
+              "url": "https://www.emag.com/industries-solutions/technologies/ecm-technologies/pecm/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-ultrasonic",
+          "title": {
+            "fr": "Usinage assisté par ultrasons",
+            "en": "Ultrasonic-assisted machining"
+          },
+          "body": {
+            "fr": "Distinguer procédés abrasifs ultrasonores et assistance vibratoire d'un procédé conventionnel. Les exemples industriels sur verre et céramique prolongent le corpus précédent. Comparer défauts, précision et qualité finale pour chaque matière et procédé.",
+            "en": "Distinguish ultrasonic abrasive processes from vibration assistance to conventional machining. Industrial glass and ceramic examples extend the previous corpus. Compare flaws, accuracy and final quality for each material and process."
+          },
+          "sources": [
+            {
+              "title": "DMG MORI — Ultrasonic machining tools",
+              "url": "https://en.dmgmori.com/products/machines/ultrasonic"
+            },
+            {
+              "title": "DMG MORI — Ultrasonic precision series",
+              "url": "https://en.dmgmori.com/products/machines/ultrasonic/ultrasonic-precision"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-direct-drive",
+          "title": {
+            "fr": "Moteurs linéaires et entraînements directs",
+            "en": "Linear motors and direct drives"
+          },
+          "body": {
+            "fr": "Un entraînement direct supprime certains éléments de transmission mais pas les erreurs de guidage, de mesure ou de structure. Examiner échauffement, ondulations d'effort, dynamique de commande et exigences de maintenance. Distinguer position commandée et position mesurée.",
+            "en": "Direct drive eliminates some transmission elements but not guide, measurement or structural errors. Examine heating, force ripple, control dynamics and maintenance requirements. Distinguish commanded from measured position."
+          },
+          "sources": [
+            {
+              "title": "Aerotech — Motors",
+              "url": "https://www.aerotech.com/motion-and-positioning/motors/"
+            },
+            {
+              "title": "Aerotech — Motion and positioning",
+              "url": "https://www.aerotech.com/motion-and-positioning/"
+            },
+            {
+              "title": "NIST — Machine tool calibration",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-ultraprecision",
+          "title": {
+            "fr": "Micro-usinage et ultraprécision",
+            "en": "Micromachining and ultra-precision machining"
+          },
+          "body": {
+            "fr": "La réduction d'échelle modifie l'importance relative des défauts, du rayon d'arête et de l'environnement. Les machines d'ultraprécision pour optiques illustrent la nécessité d'une boucle métrologique adaptée. Comparer erreurs de forme et rugosité, et non une seule résolution nominale.",
+            "en": "Scaling changes the relative significance of flaws, edge radius and environment. Ultra-precision optical machines illustrate the need for a suitable metrology loop. Compare form error and roughness rather than one nominal resolution."
+          },
+          "sources": [
+            {
+              "title": "Precitech — Ultra-precision machines",
+              "url": "https://www.precitech.com/"
+            },
+            {
+              "title": "Moore Tool — M600 jig grinder",
+              "url": "https://mooretool.com/moore-nanotechnology-partnership/m600-ultra-precision-jig-grinder/"
+            },
+            {
+              "title": "NIST — Validation of upgrades to the M48 vision measurement system",
+              "url": "https://www.nist.gov/publications/validation-upgrades-nist-m48-vision-measurement-system"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-cmm",
+          "title": {
+            "fr": "Métrologie tridimensionnelle et MMT",
+            "en": "Three-dimensional metrology and CMMs"
+          },
+          "body": {
+            "fr": "Une machine à mesurer tridimensionnelle combine acquisition de points, repères et algorithmes d'ajustement. Incertitude spécifique à la tâche, stratégie de mesure, température et logiciel influencent le résultat. La calibration de la machine ne suffit pas à définir l'incertitude d'une pièce quelconque.",
+            "en": "A coordinate measuring machine combines point acquisition, datums and fitting algorithms. Task-specific uncertainty, measurement strategy, temperature and software affect the result. Machine calibration alone does not establish uncertainty for an arbitrary part."
+          },
+          "sources": [
+            {
+              "title": "NIST — Measurement uncertainty for CMMs",
+              "url": "https://www.nist.gov/publications/measurement-uncertainty-considerations-coordinate-measuring-machines"
+            },
+            {
+              "title": "NIST — Traceability and CMM calibration",
+              "url": "https://www.nist.gov/publications/traceability-calibration-measurement-uncertainty-issues-regarding-coordinate-measuring"
+            },
+            {
+              "title": "NIST — CMM software geometry uncertainties",
+              "url": "https://www.nist.gov/publications/evaluating-coordinate-measuring-machine-software-geometry-uncertainties-using-national"
+            },
+            {
+              "title": "NIST — Validation of upgrades to the M48 vision measurement system",
+              "url": "https://www.nist.gov/publications/validation-upgrades-nist-m48-vision-measurement-system"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-chatter",
+          "title": {
+            "fr": "Vibrations, résonance et broutement",
+            "en": "Vibration, resonance and chatter"
+          },
+          "body": {
+            "fr": "Distinguer vibrations forcées, résonance et instabilités auto-entretenues. Le broutement régénératif implique l'interaction entre surface précédemment générée et dynamique de coupe. Croiser signaux et observations de surface ; un seuil unique ne convient pas à tous les montages.",
+            "en": "Distinguish forced vibration, resonance and self-excited instability. Regenerative chatter involves interaction between a previously generated surface and cutting dynamics. Cross-check signals and surface observations; a single threshold does not suit every setup."
+          },
+          "sources": [
+            {
+              "title": "Review of chatter vibration research in milling",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1000936119300147"
+            },
+            {
+              "title": "Chatter detection in milling processes — review",
+              "url": "https://link.springer.com/article/10.1007/s00170-023-10969-2"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-compensation",
+          "title": {
+            "fr": "Compensation thermique et géométrique",
+            "en": "Thermal and geometric compensation"
+          },
+          "body": {
+            "fr": "Distinguer mesure, modèle d'erreur et correction appliquée. Les erreurs dépendent de la configuration, des charges et de l'histoire thermique. Vérifier les résidus sur un essai indépendant et conserver l'incertitude ; éviter de compenser une dégradation mécanique non diagnostiquée.",
+            "en": "Distinguish measurement, error model and applied correction. Errors depend on configuration, loads and thermal history. Verify residuals with an independent test and retain uncertainty; avoid compensating for undiagnosed mechanical degradation."
+          },
+          "sources": [
+            {
+              "title": "NIST — Machine tool calibration",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            },
+            {
+              "title": "NIST — In-process optical measurement and compensation",
+              "url": "https://www.nist.gov/publications/process-optical-measurement-and-compensation-machine-tool-thermal-deformations"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-supplier-evaluation",
+          "title": {
+            "fr": "Constructeurs, fournisseurs et qualification industrielle",
+            "en": "Manufacturers, suppliers and industrial qualification"
+          },
+          "body": {
+            "fr": "Documenter provenance, modèle, conditions des données fabricant, disponibilité des pièces et assistance métrologique. Comparer fonctions et résultats mesurés plutôt que slogans. Les références commerciales de cette campagne forment un annuaire de ressources, pas un classement ni une homologation.",
+            "en": "Document provenance, model, manufacturer data conditions, spare availability and metrology support. Compare functions and measured results rather than slogans. Commercial references in this campaign form a resource directory, not a ranking or approval."
+          },
+          "sources": [
+            {
+              "title": "Schaber Kemal — Hand scraping",
+              "url": "https://schaberkemal.de/en"
+            },
+            {
+              "title": "Stähli — Mechanical engineering",
+              "url": "https://www.stahli.com/en/mechanical-engineering/lapping"
+            },
+            {
+              "title": "Nabtesco — Cycloidal or strain wave gears",
+              "url": "https://www.nabtesco.de/en/the-company/news-detail/cycloidal-gears-or-strain-wave-gears-when-is-which-the-better-choice"
+            },
+            {
+              "title": "DMG MORI — Ultrasonic precision series",
+              "url": "https://en.dmgmori.com/products/machines/ultrasonic/ultrasonic-precision"
+            },
+            {
+              "title": "Aerotech — Motion and positioning",
+              "url": "https://www.aerotech.com/motion-and-positioning/"
+            },
+            {
+              "title": "Moore Tool — Timeline",
+              "url": "https://mooretool.com/about-us/timeline/"
+            },
+            {
+              "title": "Moore Tool — M600 jig grinder",
+              "url": "https://mooretool.com/moore-nanotechnology-partnership/m600-ultra-precision-jig-grinder/"
+            }
+          ]
         }
       ],
       "resources": [
@@ -38453,6 +38882,448 @@
           "description": {
             "fr": "Recherche sur les erreurs thermiques en cours d'usinage.",
             "en": "Research on in-process thermal error measurement."
+          }
+        },
+        {
+          "id": "precision-machining-advanced-1",
+          "title": "MIT — Kinematic couplings: a review",
+          "url": "https://dspace.mit.edu/entities/publication/50f1cd71-7871-47b1-88a9-414dae9989d1",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Revue de conception déterministe",
+            "en": "Review of deterministic design"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-2",
+          "title": "ASPE — Fundamentals of precision design tutorial",
+          "url": "https://aspe.net/programs/38th-annual-meeting/2023-tutorials/5a-b/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Contraintes et moyennage élastique",
+            "en": "Constraints and elastic averaging"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-3",
+          "title": "ISO 286-1:2010 — Tolerances, deviations and fits",
+          "url": "https://www.iso.org/standard/45975.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice normative sur les ajustements",
+            "en": "Standard record on fits"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-4",
+          "title": "ISO 1101:2017 — Geometrical tolerancing",
+          "url": "https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/06/67/66777.html?browse=tc",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice normative sur forme, orientation et position",
+            "en": "Standard record on form, orientation and location"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-5",
+          "title": "ISO/TC 213 — GPS catalogue",
+          "url": "https://www.iso.org/committee/54924/x/catalogue/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Catalogue des normes GPS",
+            "en": "GPS standards catalogue"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-6",
+          "title": "Macroanalysis of Hand Scraping",
+          "url": "https://www.mdpi.com/2504-4494/4/3/90",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Étude expérimentale du grattage",
+            "en": "Experimental scraping study"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-7",
+          "title": "A scraping curve design method of guideway mounting surfaces",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1526612525011181",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Effets des erreurs d'assemblage",
+            "en": "Assembly error effects"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-8",
+          "title": "Schaber Kemal — Hand scraping",
+          "url": "https://schaberkemal.de/en",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Atelier de réparation et grattage",
+            "en": "Repair and scraping workshop"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-9",
+          "title": "Busch Precision — Scrape to the Point",
+          "url": "https://www.buschprecision.com/Busch-Precision/News--Events/Scrape-to-the-Point.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Retour de pratique du grattage",
+            "en": "Scraping practice account"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-10",
+          "title": "Stähli — Lapping",
+          "url": "https://www.stahli.com/en/Bearbeitung/lapping",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Rodage, documentation fabricant",
+            "en": "Lapping, manufacturer documentation"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-11",
+          "title": "Stähli — Polishing",
+          "url": "https://www.stahli.com/en/Bearbeitung/polishing",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Polissage et combinaison des procédés",
+            "en": "Polishing and combined processes"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-12",
+          "title": "Stähli — Mechanical engineering",
+          "url": "https://www.stahli.com/en/mechanical-engineering/lapping",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Machines de finition",
+            "en": "Finishing machines"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-13",
+          "title": "New Way — Air bearing design basics",
+          "url": "https://www.newwayairbearings.com/technology/design-basics/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Paliers aérostatiques",
+            "en": "Aerostatic bearings"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-14",
+          "title": "New Way — Technical resources",
+          "url": "https://www.newwayairbearings.com/technology/technical-resources/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Bibliothèque fabricant",
+            "en": "Manufacturer library"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-15",
+          "title": "New Way — Air bearings history",
+          "url": "https://www.newwayairbearings.com/technology/design-basics/air-bearing-history/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Chronologie industrielle déclarée",
+            "en": "Declared industrial timeline"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-16",
+          "title": "Harmonic Drive — Strain wave gear technology",
+          "url": "https://www.harmonicdrive.net/technology/harmonicdrive",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Principe des engrenages à déformation",
+            "en": "Strain-wave gearing principle"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-17",
+          "title": "Nabtesco — Cycloidal gear technology",
+          "url": "https://www.nabtescoprecision.com/engineering/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Documentation des réducteurs",
+            "en": "Reducer documentation"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-18",
+          "title": "Nabtesco — Cycloidal or strain wave gears",
+          "url": "https://www.nabtesco.de/en/the-company/news-detail/cycloidal-gears-or-strain-wave-gears-when-is-which-the-better-choice",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Comparaison fabricant",
+            "en": "Manufacturer comparison"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-19",
+          "title": "Makino — Wire EDM",
+          "url": "https://www.makino.com/en-us/machine-technology/machines/wire-edm/u6-h-e-a-t-extreme",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Exemple de machine commerciale",
+            "en": "Commercial machine example"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-20",
+          "title": "EMAG — Electrochemical machining",
+          "url": "https://www.emag.com/industries-solutions/technologies/ecm-technologies/ecm-electro-chemical-machining/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Principe industriel ECM",
+            "en": "Industrial ECM principle"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-21",
+          "title": "EMAG — Precision electrochemical machining",
+          "url": "https://www.emag.com/industries-solutions/technologies/ecm-technologies/pecm/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Famille PECM",
+            "en": "PECM family"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-22",
+          "title": "DMG MORI — Ultrasonic machining tools",
+          "url": "https://en.dmgmori.com/products/machines/ultrasonic",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Usinage assisté des matériaux fragiles",
+            "en": "Assisted machining of brittle materials"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-23",
+          "title": "DMG MORI — Ultrasonic precision series",
+          "url": "https://en.dmgmori.com/products/machines/ultrasonic/ultrasonic-precision",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Exemple industriel",
+            "en": "Industrial example"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-24",
+          "title": "Aerotech — Motors",
+          "url": "https://www.aerotech.com/motion-and-positioning/motors/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Entraînements directs et moteurs linéaires",
+            "en": "Direct drives and linear motors"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-25",
+          "title": "Aerotech — Motion and positioning",
+          "url": "https://www.aerotech.com/motion-and-positioning/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Plateformes de positionnement",
+            "en": "Positioning platforms"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-26",
+          "title": "Precitech — Ultra-precision machines",
+          "url": "https://www.precitech.com/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Machines optiques et ultraprécision",
+            "en": "Optical and ultra-precision machines"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-27",
+          "title": "Moore Tool — Timeline",
+          "url": "https://mooretool.com/about-us/timeline/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Chronologie d'un constructeur",
+            "en": "Manufacturer timeline"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-28",
+          "title": "Moore Tool — M600 jig grinder",
+          "url": "https://mooretool.com/moore-nanotechnology-partnership/m600-ultra-precision-jig-grinder/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Exemple industriel de rectification de précision",
+            "en": "Industrial precision grinding example"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-29",
+          "title": "NIST — Measurement uncertainty for CMMs",
+          "url": "https://www.nist.gov/publications/measurement-uncertainty-considerations-coordinate-measuring-machines",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Incertitude des MMT",
+            "en": "CMM uncertainty"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-30",
+          "title": "NIST — Traceability and CMM calibration",
+          "url": "https://www.nist.gov/publications/traceability-calibration-measurement-uncertainty-issues-regarding-coordinate-measuring",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Traçabilité des mesures",
+            "en": "Measurement traceability"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-31",
+          "title": "NIST — CMM software geometry uncertainties",
+          "url": "https://www.nist.gov/publications/evaluating-coordinate-measuring-machine-software-geometry-uncertainties-using-national",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Incertitudes algorithmiques",
+            "en": "Algorithmic uncertainties"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-32",
+          "title": "NIST — Validation of upgrades to the M48 vision measurement system",
+          "url": "https://www.nist.gov/publications/validation-upgrades-nist-m48-vision-measurement-system",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Mesure optique sur MMT",
+            "en": "Optical CMM measurement"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-33",
+          "title": "Review of chatter vibration research in milling",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1000936119300147",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Dynamique du broutement",
+            "en": "Chatter dynamics"
+          }
+        },
+        {
+          "id": "precision-machining-advanced-34",
+          "title": "Chatter detection in milling processes — review",
+          "url": "https://link.springer.com/article/10.1007/s00170-023-10969-2",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Détection et classification",
+            "en": "Detection and classification"
           }
         }
       ]
