@@ -2215,6 +2215,227 @@ def render_components(l,data,local,d):
         pairs.append(f'<article class="discovery-record"><h3><a href="#component-{h(a["id"])}">{label(a)}</a> ↔ <a href="#component-{h(b["id"])}">{label(b)}</a></h3><p>{checks}</p><p>{h(p["conditions"][l])}</p><p class="muted">{"Compatibilité non évaluée" if fr else "Compatibility not assessed"}</p></article>')
     return f'<section class="section"><h2>{"Bibliothèque de composants" if fr else "Component library"}</h2><p>{h(lib["policy"][l])}</p><h3>{"Contrats d’interface" if fr else "Interface contracts"}</h3><div class="grid">{"".join(schemas)}</div><h3>{"Familles de composants" if fr else "Component families"}</h3>{"".join(rows)}<h3>{"Associations candidates" if fr else "Candidate pairings"}</h3>{"".join(pairs)}</section>'
 
+
+# Campaign V: model registry and executable synthetic numerical verification.
+SIMULATION_MODELS=[
+  [
+    "solid",
+    "Mécanique des solides",
+    "Solid mechanics",
+    "leatherwork",
+    "leather-finite-elements",
+    [
+      "linear-guide",
+      "mount"
+    ],
+    "Équilibre, loi constitutive et conditions aux limites.",
+    "Equilibrium, constitutive law and boundary conditions.",
+    "Déplacements, déformations, réactions.",
+    "Displacements, strains, reactions.",
+    "Essais indépendants et convergence du maillage.",
+    "Independent tests and mesh convergence."
+  ],
+  [
+    "heat",
+    "Transfert thermique",
+    "Heat transfer",
+    "glass-ceramics",
+    "glass-ceramics-thermal-transfer",
+    [
+      "thermal-interface",
+      "ceramic-insulator"
+    ],
+    "Conduction, convection et rayonnement selon les hypothèses.",
+    "Conduction, convection and radiation subject to assumptions.",
+    "Température et flux thermique.",
+    "Temperature and heat flux.",
+    "Mesures de température et bilan énergétique.",
+    "Temperature measurements and energy balance."
+  ],
+  [
+    "fluid",
+    "Mécanique des fluides",
+    "Fluid mechanics",
+    "automata-robotics",
+    "fluid-dynamics",
+    [],
+    "Conservation de masse et de quantité de mouvement.",
+    "Mass and momentum conservation.",
+    "Pression, débit, vitesse.",
+    "Pressure, flow rate, velocity.",
+    "Mesures de débit et pression; régime et maillage.",
+    "Flow and pressure measurements; regime and mesh."
+  ],
+  [
+    "em",
+    "Électromagnétisme",
+    "Electromagnetism",
+    "electrical-electronics",
+    "electrical-electronics-fields",
+    [
+      "interface-board"
+    ],
+    "Équations de Maxwell et approximation adaptée au régime.",
+    "Maxwell equations and regime-appropriate approximation.",
+    "Champs et grandeurs électriques.",
+    "Fields and electrical quantities.",
+    "Conditions aux limites, conservation et mesures de référence.",
+    "Boundary conditions, conservation and reference measurements."
+  ],
+  [
+    "circuits",
+    "Circuits et signaux",
+    "Circuits and signals",
+    "electrical-electronics",
+    "electrical-electronics-viii-simulation",
+    [
+      "sensor",
+      "controller",
+      "interface-board"
+    ],
+    "Lois de Kirchhoff et modèles de composants.",
+    "Kirchhoff laws and component models.",
+    "Tension, courant et réponse temporelle.",
+    "Voltage, current and time response.",
+    "Comparaison à une solution analytique et au banc de mesure.",
+    "Compare analytical solution and measurement bench."
+  ],
+  [
+    "robot",
+    "Cinématique et dynamique robotique",
+    "Robot kinematics and dynamics",
+    "automata-robotics",
+    "kinematic-inverse",
+    [
+      "linear-guide",
+      "bearing"
+    ],
+    "Contraintes cinématiques, référentiels et dynamique selon le modèle.",
+    "Kinematic constraints, frames and model-dependent dynamics.",
+    "Position, trajectoire et erreur.",
+    "Position, trajectory and error.",
+    "Références indépendantes et mesures répétées.",
+    "Independent references and repeated measurements."
+  ],
+  [
+    "constitutive",
+    "Comportement des matériaux",
+    "Material constitutive behavior",
+    "glass-ceramics",
+    "glass-ceramics-thermal-fatigue",
+    [
+      "ceramic-insulator",
+      "surface-coupon"
+    ],
+    "Propriétés dépendantes de la matière, du temps et de la température.",
+    "Material-, time- and temperature-dependent properties.",
+    "Déformation et évolution des propriétés.",
+    "Strain and property evolution.",
+    "Éprouvettes, historique et domaine de validité.",
+    "Specimens, history and validity domain."
+  ],
+  [
+    "numerical",
+    "Convergence et incertitude numériques",
+    "Numerical convergence and uncertainty",
+    "sculpture",
+    "sculpture-simulation-validation",
+    [],
+    "Discrétisation, erreur et sensibilité aux hypothèses.",
+    "Discretization, error and assumption sensitivity.",
+    "Résidus, variation avec résolution et écarts.",
+    "Residuals, resolution variation and discrepancies.",
+    "Raffinement, solutions de référence et reproductibilité.",
+    "Refinement, reference solutions and reproducibility."
+  ],
+  [
+    "twin",
+    "Jumeau numérique instrumenté",
+    "Instrumented digital twin",
+    "electrical-electronics",
+    "electrical-electronics-viii-sensors",
+    [
+      "sensor",
+      "controller"
+    ],
+    "Association d'un modèle à des observations datées et identifiées.",
+    "Link a model to dated, identified observations.",
+    "Écart modèle-mesure et état estimé.",
+    "Model-observation discrepancy and estimated state.",
+    "Synchronisation, étalonnage et données indépendantes.",
+    "Synchronization, calibration and independent data."
+  ],
+  [
+    "validation",
+    "Validation expérimentale",
+    "Experimental validation",
+    "precision-machining",
+    "precision-machining-error-budget",
+    [
+      "fixture",
+      "reference-gauge"
+    ],
+    "Budget d'erreur, protocole, répétabilité et critères préalables.",
+    "Error budget, protocol, repeatability and prior criteria.",
+    "Écarts et incertitudes.",
+    "Discrepancies and uncertainties.",
+    "Préenregistrer critères et mesurer indépendamment.",
+    "Pre-register criteria and measure independently."
+  ]
+]
+
+def numerical_benchmarks():
+    import math
+    # Three dimensionless, synthetic decay problems with known exact solutions.
+    # No measured parameters, hardware settings or claims of physical validation.
+    specs=[
+        ('thermal-decay','heat',1.0,1.0),
+        ('rc-decay','circuits',2.0,1.0),
+        ('relaxation-decay','solid',0.5,1.0),
+    ]
+    results=[]
+    for ident,model,k,t in specs:
+        exact=math.exp(-k*t)
+        runs=[]
+        for n in (10,20,40,80):
+            dt=t/n; x=1.0
+            for _ in range(n):
+                x-=dt*k*x
+            runs.append(dict(steps=n,dt=dt,result=x,absolute_error=abs(x-exact)))
+        errors=[r['absolute_error'] for r in runs]
+        assert all(math.isfinite(e) and e>0 for e in errors)
+        assert all(a>b for a,b in zip(errors,errors[1:])),ident
+        orders=[math.log(a/b,2) for a,b in zip(errors,errors[1:])]
+        assert 0.9<orders[-1]<1.1 and errors[-1]<0.004,(ident,orders,errors)
+        results.append(dict(id=ident,model=model,method='forward_euler',equation='dx/dt=-k*x; x(0)=1',parameters=dict(k=k,t_end=t,unit='dimensionless'),reference=exact,runs=runs,observed_orders=orders,status='synthetic_verification_passed',physical_validation='not_performed'))
+    return results
+
+def simulation_registry(catalog,library):
+    components={p['id'] for p in library['components']}
+    models=[]; ids=set()
+    def bi(fr,en):
+        assert fr.strip() and en.strip()
+        return dict(fr=fr,en=en)
+    for ident,fr,en,t,d,parts,e_f,e_e,o_f,o_e,v_f,v_e in SIMULATION_MODELS:
+        assert ident not in ids and (t,d) in catalog and catalog[t,d].get('sources')
+        assert set(parts)<=components
+        ids.add(ident)
+        models.append(dict(id=ident,title=bi(fr,en),reference=dict(trade=t,dossier=d,route='craft/'+t,anchor='workshop-'+d),components=parts,governing_model=bi(e_f,e_e),observables=bi(o_f,o_e),validation_plan=bi(v_f,v_e),geometry=None,material_parameters=None,initial_conditions=None,boundary_conditions=None,solver=None,solver_version=None,discretization=None,measurement_dataset=None,uncertainty=None,acceptance_criteria=None,physical_validation='not_performed',status='documentary_model_plan'))
+    benchmarks=numerical_benchmarks()
+    assert all(b['model'] in ids for b in benchmarks)
+    return dict(version='0.1.0',models=models,benchmarks=benchmarks,policy=bi('Les modèles sont des plans documentaires. Les trois tests numériques sont des problèmes synthétiques sans dimension, résolus par le même schéma d’Euler explicite et comparés à une solution analytique. Ils ne constituent ni une simulation multiphysique couplée ni une validation physique.','Models are documentary plans. The three numerical tests are dimensionless synthetic problems using the same forward Euler scheme and an analytical reference. They are neither coupled multiphysics simulations nor physical validation.'))
+
+def render_simulation(l,data,local,d):
+    fr=l=='fr'; registry=data['simulation_registry']; rows=[]
+    for m in registry['models']:
+        ref=m['reference']; href=h(local(d,l+'/'+ref['route'])+'#'+ref['anchor'])
+        rows.append(f'<article class="discovery-record" id="model-{h(m["id"])}"><h3><a href="{href}">{h(m["title"][l])}</a></h3><p>{h(m["governing_model"][l])}</p><p><strong>{"Observables" if fr else "Observables"}:</strong> {h(m["observables"][l])}</p><p><strong>{"Validation prévue" if fr else "Planned validation"}:</strong> {h(m["validation_plan"][l])}</p><p class="muted">{"Modèle documentaire; paramètres et validation physique non fournis" if fr else "Documentary model; parameters and physical validation not supplied"}</p></article>')
+    cases=[]
+    for b in registry['benchmarks']:
+        r=b['runs'][-1]
+        cases.append(f'<article class="card"><h3>{h(b["id"])}</h3><p>Euler · {r["steps"]} {"pas" if fr else "steps"}</p><p>{"Erreur absolue" if fr else "Absolute error"}: {r["absolute_error"]:.6g}</p><p>{"Ordre observé" if fr else "Observed order"}: {b["observed_orders"][-1]:.4f}</p><p>{"Test synthétique réussi" if fr else "Synthetic test passed"}</p></article>')
+    return f'<section class="section"><h2>{"Simulation et validation" if fr else "Simulation and validation"}</h2><p>{h(registry["policy"][l])}</p>{"".join(rows)}<h3>{"Vérification numérique synthétique" if fr else "Synthetic numerical verification"}</h3><div class="grid">{"".join(cases)}</div></section>'
+
 def convergence(craft):
     catalog={(t['slug'],p['id']):p for t in craft['trades'] for p in t.get('workshop',[])}
     kinds={k:dict(title={'fr':f,'en':e},definition={'fr':df,'en':de}) for k,f,e,df,de in CONVERGENCE_TYPES}
@@ -2234,7 +2455,8 @@ def convergence(craft):
         edges.append(dict(source=a,target=b,relation=relation,rationale={'fr':fr,'en':en},status='editorial_hypothesis'))
     physical=physical_graph(catalog)
     production=production_graph(catalog,physical,nodes)
-    return dict(version='0.4.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=component_library(catalog,production),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
+    library=component_library(catalog,production)
+    return dict(version='0.5.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=library,simulation_registry=simulation_registry(catalog,library),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV','V') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
 
 def render_convergence(l,craft,idx,local,d):
     fr=l=='fr'; data=idx['convergence']; names={n['id']:n['title'][l] for n in data['nodes']}
@@ -2246,7 +2468,7 @@ def render_convergence(l,craft,idx,local,d):
         rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
     rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
     plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
-    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)
 
 def records(craft,history):
     result=[]
@@ -2272,7 +2494,7 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.12.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.13.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
