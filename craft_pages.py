@@ -25,7 +25,7 @@ def load(root):
     portfolio_packs.load_packs(root, data)
     return data
 def routes(data):
-    return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']
+    return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']+['craft/gallery/'+t['slug'] for t in data['trades'] if t.get('portfolio')]
 def render_home(l,data,local,d):
     fr=l=='fr'
     items=[(t['slug'],t['title'][l],t['description'][l]) for t in data['trades']]
@@ -69,6 +69,20 @@ def render_trade(l,t,data):
     return render_workshop(l,t)+f'<section class="section"><h2>{"Patrimoine et iconographie" if fr else "Heritage and imagery"}</h2>'+ (f'<div class="museum-grid">{heritage}</div>' if heritage else '<p>'+('Sélection de reproductions authentiques en cours.' if fr else 'Authentic reproductions pending.')+'</p>')+'</section>'+directory(l,t,data)
 def render_history(l,data):
     return '<section class="section museum-grid">'+''.join(museum(l,a) for t in data['trades'] for a in t['heritage'])+'</section>'
+
+def render_gallery_index(l,data,d,local):
+    fr=l=='fr'; cards=[]
+    for t in data['trades']:
+        items=t.get('portfolio',[])
+        if not items: continue
+        target=h(local(d,l+'/craft/gallery/'+t['slug']))
+        name='Fabrication de fouets' if fr and t['slug']=='whipmaking' else t['title'][l]
+        count=f'{len(items)} '+('photographies' if fr else 'photographs')
+        image=h(local(d,'assets/portfolio/'+items[0]['file']))
+        cards.append(f'<article class="card"><a href="{target}"><img src="{image}" alt="" loading="lazy" decoding="async" style="width:100%;height:220px;object-fit:contain"><h2>{h(name)}</h2></a><p>{h(count)}</p><a class="button ghost" href="{target}">{"Voir la galerie" if fr else "View gallery"} ↗</a></article>')
+    if not cards:
+        return '<p>'+('Aucune photographie publiée.' if fr else 'No photographs published.')+'</p>'
+    return '<section class="section"><div class="grid">'+''.join(cards)+'</div></section>'
 
 def render_portfolio(l,data,root,out,d,local,trade=None):
     fr=l=='fr'; figures=[]
