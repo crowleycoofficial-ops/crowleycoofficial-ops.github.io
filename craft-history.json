@@ -1,5 +1,5 @@
 {
-  "version": "0.3.18",
+  "version": "0.3.19",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4753,6 +4753,166 @@
         {
           "title": "Getty — Photography and Other Imaging Techniques",
           "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/2/"
+        },
+        {
+          "title": "Historic England — Geospatial survey techniques",
+          "url": "https://historicengland.org.uk/research/methods/terrestrial-remote-sensing/specialist-survey-techniques/"
+        },
+        {
+          "title": "Smithsonian — Open Access Highlights",
+          "url": "https://3d.si.edu/collections/openaccesshighlights"
+        },
+        {
+          "title": "OSGeo — PDAL",
+          "url": "https://www.osgeo.org/projects/pdal/"
+        },
+        {
+          "title": "Blender 4.5 LTS — Remeshing",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/retopology.html"
+        },
+        {
+          "title": "libigl — Geometry processing tutorial",
+          "url": "https://libigl.github.io/tutorial/"
+        },
+        {
+          "title": "Sigmund (2001) — A 99 line topology optimization code",
+          "url": "https://doi.org/10.1007/S001580050176"
+        },
+        {
+          "title": "DTU — TopOpt 99-line code",
+          "url": "https://www.topopt.mek.dtu.dk/apps-and-software/a-99-line-topology-optimization-code-written-in-matlab"
+        },
+        {
+          "title": "Andreassen et al. (2011) — Efficient topology optimization",
+          "url": "https://orbit.dtu.dk/en/publications/efficient-topology-optimization-in-matlab-using-88-lines-of-code/"
+        },
+        {
+          "title": "LinuxCNC — 5-axis kinematics",
+          "url": "https://linuxcnc.org/docs/html/motion/5-axis-kinematics.html"
+        },
+        {
+          "title": "ETH Zürich — RobotSculptor",
+          "url": "https://gramaziokohler.arch.ethz.ch/web/e/forschung/431.html"
+        },
+        {
+          "title": "ETH Zürich — Stylized robotic clay sculpting",
+          "url": "https://www.research-collection.ethz.ch/entities/publication/0648d11a-5395-4fbe-8a6f-bc154a8fc418"
+        },
+        {
+          "title": "Craft-Inspired Digital Fabrication (2022)",
+          "url": "https://doi.org/10.1145/3559400.3562003"
+        },
+        {
+          "title": "Modern Robotics — Control System Overview",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/"
+        },
+        {
+          "title": "Modern Robotics — Force Control",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-5-force-control/"
+        },
+        {
+          "title": "Modern Robotics — Hybrid Motion-Force Control",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-6-hybrid-motion-force-control/"
+        },
+        {
+          "title": "NIST — Measurement Science for Additive Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+        },
+        {
+          "title": "NIST — Advanced Machines, Monitoring and Control",
+          "url": "https://www.nist.gov/programs-projects/advanced-machines-monitoring-and-control-additive-manufacturing"
+        },
+        {
+          "title": "NIST — Additive Manufacturing Research Center",
+          "url": "https://www.nist.gov/laboratories/tools-instruments/additive-manufacturing-research-center-amrc"
+        },
+        {
+          "title": "NIST — Additive Manufacturing Part Qualification",
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification"
+        },
+        {
+          "title": "NIST — Additive Manufacturing of Ceramics",
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+        },
+        {
+          "title": "Tibbits (2014) — 4D Printing: Multi-Material Shape Change",
+          "url": "https://doi.org/10.1002/ad.1710"
+        },
+        {
+          "title": "MIT Self-Assembly Lab — Programmable Materials",
+          "url": "https://selfassemblylab.mit.edu/programmable-materials"
+        },
+        {
+          "title": "MIT Self-Assembly Lab — 4D Printing",
+          "url": "https://selfassemblylab.mit.edu/4d-printing"
+        },
+        {
+          "title": "Soft Robotics Toolkit — Actuators",
+          "url": "https://softroboticstoolkit.com/actuators"
+        },
+        {
+          "title": "NIST — Digital Thread for Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+        },
+        {
+          "title": "OSHA — Industrial robot systems safety",
+          "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+        },
+        {
+          "title": "V&A — An A–Z of Ceramics",
+          "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+        },
+        {
+          "title": "V&A — Ceramics: a risky business",
+          "url": "https://www.vam.ac.uk/articles/ceramics-a-risky-business"
+        },
+        {
+          "title": "Corning Museum of Glass — Process and Properties",
+          "url": "https://glassmaking.cmog.org/process-and-properties-video-clips"
+        },
+        {
+          "title": "Corning Museum of Glass — Kilnworking",
+          "url": "https://libguides.cmog.org/kilnworking"
+        },
+        {
+          "title": "Corning Museum of Glass — Through the Cone",
+          "url": "https://glasscollection.cmog.org/objects/57366/through-the-cone?ctx=26f6479ffd5eef9ff3d835d44cee1da349af9ee0&idx=5"
+        },
+        {
+          "title": "Tate Archive — Naum Gabo",
+          "url": "https://archive.tate.org.uk/Record.aspx?id=TG+4%2F2%2F363%2F5&src=calmview.catalog"
+        },
+        {
+          "title": "National Gallery of Art — Alexander Calder",
+          "url": "https://www.nga.gov/artists/2047-alexander-calder"
+        },
+        {
+          "title": "National Gallery of Art — The Constellation Mobile",
+          "url": "https://www.nga.gov/artworks/92731-untitled-constellation-mobile"
+        },
+        {
+          "title": "MIT — Arthur Ganson",
+          "url": "https://lemelson.mit.edu/resources/arthur-ganson"
+        },
+        {
+          "title": "Peabody Essex Museum — Strandbeest",
+          "url": "https://www.pem.org/exhibitions/strandbeest-the-dream-machines-of-theo-jansen"
+        },
+        {
+          "title": "Homo Faber — Anja Hessler",
+          "url": "https://www.homofaber.com/en/artisans/anja-hessler-zmotgq"
+        },
+        {
+          "title": "Homo Faber — Orbital #5",
+          "url": "https://www.homofaber.com/en/objects/a1VTG000000f2Pt2AI"
+        },
+        {
+          "title": "Homo Faber — 2026 exhibitors",
+          "url": "https://www.homofaber.com/en/an-island-of-light/e-catalogue/hf26-room-3/exhibitors"
+        },
+        {
+          "title": "Corning Museum of Glass — Casting Glass with Daniel Clayman",
+          "url": "https://info.cmog.org/publication/master-class-series-volume-9-casting-glass-daniel-clayman"
         }
       ],
       "sections": [
@@ -5217,6 +5377,83 @@
             158,
             18,
             175
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIII. Gabo et Calder : la forme mise en mouvement",
+            "en": "XXXIII. Gabo and Calder: form set in motion"
+          },
+          "body": {
+            "fr": "Les archives de la Tate conservent des projets de constructions cinétiques de Naum Gabo, dont un dessin daté de 1922. La National Gallery documente les mobiles de Calder, dont The Constellation Mobile de 1941. Ces sources montrent que le mouvement devient une composante de la forme, distincte du mouvement seulement suggéré par une sculpture immobile. Les systèmes d'entraînement et d'équilibre doivent être étudiés œuvre par œuvre.",
+            "en": "Tate archives preserve Naum Gabo kinetic construction designs, including a drawing dated 1922. The National Gallery documents Calder mobiles, including the 1941 Constellation Mobile. These sources show motion becoming a component of form rather than merely suggested by static sculpture. Drive and balance systems require work-specific study."
+          },
+          "refs": [
+            208,
+            209,
+            210
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIV. Libenský et Brychtová : le volume optique du verre",
+            "en": "XXXIV. Libenský and Brychtová: optical volume in glass"
+          },
+          "body": {
+            "fr": "La notice Through the Cone du Corning Museum of Glass documente le travail de Stanislav Libenský et Jaroslava Brychtová sur le verre moulé à l'échelle architecturale. La transmission et la réfraction produisent une profondeur visuelle dépendant de l'épaisseur et de l'éclairage. L'archive muséale permet de distinguer géométrie matérielle, procédé et perception, mais ne livre pas tous les paramètres de fabrication.",
+            "en": "The Corning Museum of Glass record of Through the Cone documents Stanislav Libenský and Jaroslava Brychtová's architectural-scale cast-glass work. Transmission and refraction produce visual depth dependent on thickness and lighting. The museum record distinguishes material geometry, process and perception but does not supply every manufacturing parameter."
+          },
+          "refs": [
+            205,
+            206,
+            207
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXV. Ganson et Jansen : mécanismes, énergie et sculpture",
+            "en": "XXXV. Ganson and Jansen: mechanisms, energy and sculpture"
+          },
+          "body": {
+            "fr": "Le MIT documente les sculptures cinétiques d'Arthur Ganson, à la jonction de l'art et de l'invention. Le Peabody Essex Museum présente les Strandbeests de Theo Jansen, systèmes locomoteurs utilisant l'énergie disponible du vent. La comparaison porte sur les mécanismes, les sources d'énergie et les relations entre forme et mouvement, non sur une identité avec les organismes vivants. Les notices ne suffisent pas à établir une chaîne de transmission entre ces artistes.",
+            "en": "MIT documents Arthur Ganson's kinetic sculptures at the intersection of art and invention. Peabody Essex Museum presents Theo Jansen's Strandbeests, locomoting systems using available wind energy. Comparison concerns mechanisms, energy sources and form-motion relationships, not identity with living organisms. Records do not establish direct transmission between these artists."
+          },
+          "refs": [
+            211,
+            212
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVI. Du modèle numérique à la sculpture robotisée",
+            "en": "XXXVI. From digital models to robotic sculpture"
+          },
+          "body": {
+            "fr": "Les publications RobotSculptor et Stylized robotic clay sculpting de l'ETH Zürich décrivent des systèmes interactifs qui traduisent des choix esthétiques en trajectoires pour la matière argileuse. L'étude de 2022 sur la sculpture robotisée avec retour d'effort élargit cette perspective vers l'interaction. Ce sont des démonstrations dans des conditions limitées, pas une équivalence générale avec l'expertise humaine. Les mesures de contact et les écarts entre modèle et objet deviennent des documents de fabrication.",
+            "en": "ETH Zürich's RobotSculptor and Stylized robotic clay sculpting publications describe interactive systems translating aesthetic choices into clay toolpaths. The 2022 force-feedback robotic carving study extends this perspective toward interaction. These are demonstrations under bounded conditions, not general equivalence to human expertise. Contact measurements and deviations between model and object become manufacturing records."
+          },
+          "refs": [
+            186,
+            187,
+            188
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVII. Matière programmable et clôture documentaire",
+            "en": "XXXVII. Programmable matter and documentary closure"
+          },
+          "body": {
+            "fr": "La publication de Tibbits de 2014 et les projets du Self-Assembly Lab documentent des matériaux et géométries dont la transformation est programmée. Les programmes du NIST rappellent l'importance de la mesure et de la qualification dans la fabrication additive. Le parcours historique de Lux Ferox rapproche ces travaux des métiers de la sculpture sans postuler une évolution linéaire ni l'obsolescence du geste manuel. La clôture est éditoriale ; les résultats expérimentaux demeurent ceux des sources citées, pas des essais de Lux Ferox.",
+            "en": "Tibbits' 2014 publication and Self-Assembly Lab projects document materials and geometries programmed to transform. NIST programmes highlight measurement and qualification in additive manufacturing. Lux Ferox's historical survey compares these works with sculpture crafts without positing linear progress or obsolescence of hand skills. Closure is editorial; experimental results belong to the cited sources, not Lux Ferox trials."
+          },
+          "refs": [
+            192,
+            195,
+            197,
+            198,
+            199,
+            201
           ]
         }
       ]
