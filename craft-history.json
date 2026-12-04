@@ -2698,6 +2698,38 @@
         {
           "title": "Lectra — Versalis Furniture",
           "url": "https://www.lectra.com/en/furniture/products/versalis-furniture"
+        },
+        {
+          "title": "Décret n° 2010-29 du 8 janvier 2010 — article 2",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021698113"
+        },
+        {
+          "title": "Arrêté du 8 février 2010 — annexe II",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021841515"
+        },
+        {
+          "title": "Comparison of the Technical Performance of Leather, Artificial Leather, and Trendy Alternatives (2021)",
+          "url": "https://doi.org/10.3390/coatings11020226"
+        },
+        {
+          "title": "Non-medical applications of tissue engineering: biofabrication of a leather-like material (2019)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2589234719300193"
+        },
+        {
+          "title": "From small to large-scale: a review of recombinant spider silk and collagen bioproduction (2022)",
+          "url": "https://link.springer.com/article/10.1007/s43939-022-00024-4"
+        },
+        {
+          "title": "Potential of bacterial cellulose for sustainable fashion and textile applications: A review (2024)",
+          "url": "https://link.springer.com/article/10.1007/S10853-024-09577-6"
+        },
+        {
+          "title": "Mycelium-based biomimetic composite structures as a sustainable leather alternative (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S235249282401081X"
+        },
+        {
+          "title": "Circular and scalable leather alternatives from fungal fruiting bodies (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2772397626000420"
         }
       ],
       "sections": [
@@ -3050,6 +3082,38 @@
             46,
             47,
             48
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. Distinguer les matières : nomenclature et caractérisation",
+            "en": "XXVI. Distinguishing materials: nomenclature and characterization"
+          },
+          "body": {
+            "fr": "En France, le décret du 8 janvier 2010 et son arrêté d'application du 8 février 2010 distinguent les catégories de matières pour les produits concernés. La comparaison FILK publiée en 2021 ajoute une perspective expérimentale : la microscopie, la composition et les essais physiques mettent en évidence des architectures différentes derrière des surfaces parfois similaires. La nomenclature et la caractérisation sont complémentaires ; l'apparence ne définit pas la nature du matériau. Les titres originaux des publications sont conservés sans adopter leurs appellations comme dénomination éditoriale.",
+            "en": "In France, the decree of 8 January 2010 and its implementing order of 8 February 2010 distinguish material categories for the products concerned. FILK's 2021 comparison adds an experimental perspective: microscopy, composition and physical tests reveal different architectures behind sometimes similar surfaces. Nomenclature and characterization are complementary; appearance does not define material identity. Original publication titles are retained without adopting their terminology as editorial designations."
+          },
+          "refs": [
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. Biofabrication et nouveaux réseaux fibreux",
+            "en": "XXVII. Biofabrication and new fibrous networks"
+          },
+          "body": {
+            "fr": "La publication de 2019 sur les usages non médicaux de l'ingénierie tissulaire illustre le transfert d'outils de recherche vers des matériaux protéiques. Les revues de 2022 et 2024 décrivent la bioproduction et la cellulose bactérienne. Les études sur les réseaux fongiques de 2024 et les feuilles de pulpe de 2026 montrent des voies distinctes de fabrication. Ces travaux documentent une évolution de l'ingénierie des matériaux souples et non une transformation de ces matières en cuir animal. Les dates correspondent aux publications, non à une adoption commerciale universelle.",
+            "en": "The 2019 paper on nonmedical uses of tissue engineering illustrates transfer of research tools to protein materials. Reviews from 2022 and 2024 describe bioproduction and bacterial cellulose. Studies of fungal networks in 2024 and pulp sheets in 2026 show distinct manufacturing routes. These works document developments in flexible materials engineering, not transformation of these materials into animal leather. Dates refer to publications, not universal commercial adoption."
+          },
+          "refs": [
+            52,
+            53,
+            54,
+            55,
+            56
           ]
         }
       ]

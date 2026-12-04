@@ -11060,6 +11060,259 @@
               "url": "https://patrimoni.gencat.cat/en/collection/leather-museum-igualada-and-county-anoia"
             }
           ]
+        },
+        {
+          "id": "material-nomenclature",
+          "title": {
+            "fr": "Nomenclature des matières : cuir animal et matériaux distincts",
+            "en": "Material nomenclature: animal leather and distinct materials"
+          },
+          "body": {
+            "fr": "Dans Lux Ferox, le cuir désigne exclusivement la matière obtenue de peau animale avec conservation de son architecture fibreuse naturelle. Le décret français de 2010 encadre cette dénomination pour les produits de son champ ; son arrêté distingue notamment cuir avec fleur, croûte ou refente, synderme (fibres de cuir agglomérées avec liant et au moins 50 % de fibres en masse anhydre), synthétique et textile. Un matériau végétal, mycélien, polymérique ou collagénique biofabriqué n'est pas nommé cuir dans notre rédaction. Le tannage végétal est un traitement de peau animale et reste distinct d'un composite végétal. Décrire la composition, le substrat, les liants et revêtements ; si inconnus, indiquer non documentés. Les titres bibliographiques restent exacts même lorsqu'ils utilisent une terminologie différente. La règle éditoriale FR/EN n'est pas une affirmation de droit universel.",
+            "en": "In Lux Ferox, leather designates only material obtained from animal skin retaining its natural fibrous architecture. The 2010 French decree regulates the designation for products within its scope; its implementing order distinguishes grain leather, split leather, bonded leather fibre material (agglomerated leather fibres with binder and at least 50% fibres by dry mass), synthetic material and textile. Plant, mycelial, polymeric and biofabricated collagen materials are not called leather in our editorial prose. Vegetable tanning treats animal skin and is distinct from a plant composite. State composition, substrate, binders and coatings; mark unknown composition as undocumented. Bibliographic titles remain exact even when using different terminology. The bilingual editorial rule is not a claim of universal law."
+          },
+          "sources": [
+            {
+              "title": "Décret n° 2010-29 du 8 janvier 2010 — article 2",
+              "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021698113"
+            },
+            {
+              "title": "Arrêté du 8 février 2010 — annexe II",
+              "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021841515"
+            },
+            {
+              "title": "DGCCRF — Le cuir",
+              "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/le-cuir"
+            }
+          ]
+        },
+        {
+          "id": "flexible-composites",
+          "title": {
+            "fr": "Composites souples et renforts du cuir animal",
+            "en": "Flexible composites and animal leather reinforcement"
+          },
+          "body": {
+            "fr": "Une peau animale peut être associée à un textile, une doublure, une mousse ou un film. Le composite final doit décrire ses couches au lieu d'attribuer toutes ses propriétés au cuir. Les fibres, la matrice et l'interface contrôlent traction, flexion, délaminage et fatigue. Dans un modèle idéalisé de traction parallèle, E = Σ Vi Ei pour des couches parfaitement liées à déformation identique ; cette approximation ignore viscoélasticité, anisotropie et glissement. Évaluer les éprouvettes dans plusieurs directions, à sec et après conditionnement humide. Une micrographie, une identification de composition et des essais mécaniques complémentaires permettent de distinguer structures monolithiques et laminées. La comparaison FILK de 2021 ne classe que les échantillons étudiés ; elle ne permet pas de généraliser à toutes les générations de matériaux.",
+            "en": "Animal skin material may be combined with textile, lining, foam or film. The final composite must describe its layers rather than attribute every property to leather. Fibres, matrix and interfaces govern tension, bending, delamination and fatigue. In an idealized parallel-tension model, E = Σ Vi Ei for perfectly bonded layers sharing strain; it neglects viscoelasticity, anisotropy and slip. Evaluate specimens in multiple directions, dry and after humid conditioning. Microscopy, composition identification and complementary mechanical tests distinguish monolithic and laminated structures. FILK's 2021 comparison ranks only tested samples, not all generations of materials."
+          },
+          "sources": [
+            {
+              "title": "Comparison of the Technical Performance of Leather, Artificial Leather, and Trendy Alternatives (2021)",
+              "url": "https://doi.org/10.3390/coatings11020226"
+            },
+            {
+              "title": "Preparation and characterization of eco-friendly polymer composites from leather wastes (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1026918525001210"
+            },
+            {
+              "title": "Mycelium-based biomimetic composite structures as a sustainable leather alternative (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S235249282401081X"
+            }
+          ]
+        },
+        {
+          "id": "polymer-textiles",
+          "title": {
+            "fr": "Microfibres, textiles enduits et matériaux polymériques",
+            "en": "Microfibres, coated textiles and polymeric materials"
+          },
+          "body": {
+            "fr": "Les non-tissés microfibres, textiles enduits de polyuréthane ou de PVC et films polymériques sont des architectures distinctes, non des peaux animales. Identifier le support, les couches compactes ou expansées, les charges et la finition. Les polyuréthanes peuvent différer par segments chimiques, stabilité hydrolytique et comportement thermique ; un nom générique ne prédit pas la durée de vie. Comparer abrasion, flexion, pelage, perméabilité à la vapeur, résistance à la déchirure et vieillissement. Une imitation de grain ne démontre ni architecture collagénique ni équivalence mécanique. Une allégation biosourcée exige des données de composition ; une fraction végétale ne rend pas automatiquement l'ensemble biodégradable. Les matériaux de substitution sont évalués pour leurs propriétés propres.",
+            "en": "Microfibre nonwovens, polyurethane- or PVC-coated textiles and polymer films are distinct architectures, not animal skins. Identify backing, compact or foamed layers, fillers and finish. Polyurethanes differ in chemical segments, hydrolytic stability and thermal behaviour; a generic name does not predict life span. Compare abrasion, bending, peel, vapour permeability, tear resistance and ageing. A grain imitation establishes neither collagen architecture nor mechanical equivalence. Bio-based claims require composition data; a plant fraction does not automatically make the whole biodegradable. Substitute materials are evaluated on their own properties."
+          },
+          "sources": [
+            {
+              "title": "Comparison of the Technical Performance of Leather, Artificial Leather, and Trendy Alternatives (2021)",
+              "url": "https://doi.org/10.3390/coatings11020226"
+            },
+            {
+              "title": "Bio-Based and Sustainable Alternatives to Conventional and Synthetic Leather (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41900689/"
+            },
+            {
+              "title": "Engineered, environmentally friendly leather-like bio-based materials (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39616086/"
+            }
+          ]
+        },
+        {
+          "id": "mycelial-materials",
+          "title": {
+            "fr": "Matériaux mycéliens et composites fongiques",
+            "en": "Mycelial materials and fungal composites"
+          },
+          "body": {
+            "fr": "Les hyphes fongiques forment un réseau comportant des polysaccharides et protéines, dont la composition dépend de l'espèce et des conditions de croissance. Distinguer feuilles issues de croissance directe, réseaux sur renfort textile et feuilles reconstituées à partir de pulpe fongique. Séchage, plastification et réticulation modifient souplesse, absorption d'eau et stabilité. Les études de 2024 comparent des formulations particulières ; une publication de septembre 2026 examine des feuilles de pulpe renforcées par fibres cellulosiques. La comparaison de la déchirure ne valide pas à elle seule une poignée, une selle ou une durée de vie. Documenter composition sèche, liant, humidité, variabilité de lots, fatigue et aptitude à la réparation. Ne pas employer le terme cuir pour ces matériaux.",
+            "en": "Fungal hyphae form networks containing polysaccharides and proteins, with composition dependent on species and growth conditions. Distinguish directly grown sheets, networks on textile reinforcement and reconstituted fungal pulp sheets. Drying, plasticization and crosslinking alter flexibility, water uptake and stability. Studies from 2024 compare specific formulations; a September 2026 publication examines pulp sheets reinforced with cellulose fibres. Tear comparison alone does not validate a handle, saddle or service life. Document dry composition, binder, moisture, batch variation, fatigue and repairability. These materials are not designated leather."
+          },
+          "sources": [
+            {
+              "title": "Mycelium-based biomimetic composite structures as a sustainable leather alternative (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S235249282401081X"
+            },
+            {
+              "title": "Cross-linking impacts the physical properties of mycelium leather alternatives by targeting hydroxyl groups of polysaccharides and amino groups of proteins (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11382184/"
+            },
+            {
+              "title": "Circular and scalable leather alternatives from fungal fruiting bodies (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2772397626000420"
+            },
+            {
+              "title": "Multiscale and programmable engineering of edible mushroom mycelium-based materials (2026)",
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167779926002428"
+            }
+          ]
+        },
+        {
+          "id": "biofabricated-collagen",
+          "title": {
+            "fr": "Collagène recombinant et matériaux collagéniques biofabriqués",
+            "en": "Recombinant collagen and biofabricated collagen materials"
+          },
+          "body": {
+            "fr": "Distinguer collagène extrait de tissus, protéines recombinantes exprimées par des organismes de production et matrices extracellulaires déposées par des cellules cultivées. La présence de collagène ne suffit pas à reproduire le réseau dermique naturel ni à qualifier la matière de cuir dans le corpus. Les travaux de 2019 en ingénierie tissulaire explorent une preuve de concept non médicale ; les revues de 2022 et 2024 décrivent les difficultés de production, maturation, assemblage moléculaire, purification et échelle industrielle. Le brevet CA2958015A1 est une revendication publiée, non une validation de ses performances. Comparer architecture fibrillaire, teneur sèche, propriétés en conditions humides, stabilité et coût réel. Distinguer matériau protéique et tissu cultivé ; aucune culture cellulaire ni production expérimentale n'a été effectuée par Lux Ferox.",
+            "en": "Distinguish collagen extracted from tissues, recombinant proteins expressed by production organisms, and extracellular matrices deposited by cultured cells. Collagen presence alone neither recreates natural dermal networks nor qualifies the material as leather in this corpus. The 2019 tissue engineering work explores a nonmedical proof of concept; 2022 and 2024 reviews describe production, maturation, molecular assembly, purification and industrial scaling challenges. Patent CA2958015A1 is a published claim, not validation of performance. Compare fibrillar architecture, dry content, wet properties, stability and actual cost. Distinguish protein material from cultured tissue; Lux Ferox has performed no cell culture or experimental production."
+          },
+          "sources": [
+            {
+              "title": "Molecular design of protein-based materials – state of the art, opportunities and challenges at the interface between materials engineering and synthetic biology (2024)",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2024/me/d4me00122b"
+            },
+            {
+              "title": "Non-medical applications of tissue engineering: biofabrication of a leather-like material (2019)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2589234719300193"
+            },
+            {
+              "title": "From small to large-scale: a review of recombinant spider silk and collagen bioproduction (2022)",
+              "url": "https://link.springer.com/article/10.1007/s43939-022-00024-4"
+            },
+            {
+              "title": "Biofabricated material containing collagen fibrils — CA2958015A1",
+              "url": "https://patents.google.com/patent/CA2958015A1"
+            }
+          ]
+        },
+        {
+          "id": "cellulosic-materials",
+          "title": {
+            "fr": "Nanocellulose, cellulose bactérienne et composites végétaux",
+            "en": "Nanocellulose, bacterial cellulose and plant composites"
+          },
+          "body": {
+            "fr": "Les nanocristaux et nanofibrilles de cellulose ont des morphologies distinctes ; la cellulose bactérienne forme des réseaux produits par des microorganismes. Les composites végétaux peuvent utiliser fibres, charges ou résidus agricoles associés à des liants. Indiquer chaque composant et sa fraction mesurée plutôt qu'un nom de plante seul. La cellulose est hydrophile ; humidité, gonflement et séchage modifient les liaisons interfibrillaires. Les publications de 2023 à 2026 documentent des solutions de film et de barrière, mais leurs résultats ne démontrent pas une résistance à la couture ou une durée de vie de maroquinerie. Mesurer absorption, stabilité dimensionnelle, déchirure, pliage et vieillissement. Ne pas nommer cuir une membrane ou un composite cellulosique.",
+            "en": "Cellulose nanocrystals and nanofibrils have distinct morphologies; bacterial cellulose forms networks produced by microorganisms. Plant composites may use fibres, fillers or agricultural residues combined with binders. Identify each component and measured fraction rather than a plant name alone. Cellulose is hydrophilic; moisture, swelling and drying modify interfibrillar bonding. Publications from 2023 to 2026 document film and barrier approaches, but do not establish sewing resistance or leather-goods service life. Measure absorption, dimensional stability, tearing, folding and ageing. Cellulosic membranes and composites are not designated leather."
+          },
+          "sources": [
+            {
+              "title": "Potential of bacterial cellulose for sustainable fashion and textile applications: A review (2024)",
+              "url": "https://link.springer.com/article/10.1007/S10853-024-09577-6"
+            },
+            {
+              "title": "Bacterial cellulose: A comprehensive review (2024)",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002%2Fapp.55163"
+            },
+            {
+              "title": "Understanding Nanocellulose–Water Interactions: Turning a Detriment into an Asset (2023)",
+              "url": "https://pubs.acs.org/chreay/article/123/5/1925/317178"
+            },
+            {
+              "title": "Lignocellulosic Films: Preparation, Properties, and Applications (2025)",
+              "url": "https://pubs.acs.org/doi/10.1021/acs.chemrev.5c00267"
+            },
+            {
+              "title": "Water-resistant, flexible and transparent cellulose nanofibril film for exceptional oxygen-barrier performance under high humidity (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41679866/"
+            },
+            {
+              "title": "Comparison of the Technical Performance of Leather, Artificial Leather, and Trendy Alternatives (2021)",
+              "url": "https://doi.org/10.3390/coatings11020226"
+            }
+          ]
+        },
+        {
+          "id": "functional-surface",
+          "title": {
+            "fr": "Nanotechnologies de surface et revêtements fonctionnels",
+            "en": "Surface nanotechnologies and functional coatings"
+          },
+          "body": {
+            "fr": "Sur cuir animal, les traitements plasma et dépôts hybrides peuvent modifier la mouillabilité et l'adhésion sans transformer l'origine de la matière. Les études de 2021, 2024 et 2026 documentent des systèmes particuliers. L'angle de contact apparent renseigne sur la mouillabilité initiale, non sur l'étanchéité de l'ensemble, la résistance à l'abrasion ou le maintien de la fonction après flexion. Mesurer état de surface, angle de contact et hystérésis, transfert, perméabilité et résistance après cycles. La caractérisation peut associer FTIR, XPS et microscopie. Documenter l'épaisseur des couches, les substances, l'usure et la possibilité de retrait ou réparation. Une finition nanométrique n'est pas par elle-même une preuve de performance durable ou d'innocuité.",
+            "en": "On animal leather, plasma treatments and hybrid coatings may modify wettability and adhesion without changing material origin. Studies from 2021, 2024 and 2026 document specific systems. Apparent contact angle indicates initial wettability, not overall waterproofing, abrasion resistance or function retention after bending. Measure surface condition, contact angle and hysteresis, transfer, permeability and resistance after cycling. Characterization may combine FTIR, XPS and microscopy. Document layer thickness, substances, wear and potential removal or repair. A nanoscale finish does not itself establish durable performance or safety."
+          },
+          "sources": [
+            {
+              "title": "Hydrophobic Leather Coating for Footwear Applications by a Low-Pressure Plasma Polymerisation Process (2021)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8541137/"
+            },
+            {
+              "title": "Boosted hydrophobic properties of leather surfaces by atmospheric pressure plasma brush reactor (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0042207X24000290"
+            },
+            {
+              "title": "Facile Fabrication of Superhydrophobic Coatings on Leather via Spray-Deposited Silica–Polymer Hybrids (2026)",
+              "url": "https://pubs.acs.org/doi/full/10.1021/acsaenm.6c00291"
+            }
+          ]
+        },
+        {
+          "id": "barrier-membranes",
+          "title": {
+            "fr": "Imperméabilité, respirabilité et membranes techniques",
+            "en": "Waterproofing, breathability and technical membranes"
+          },
+          "body": {
+            "fr": "Distinguer déperlance superficielle, résistance à la pénétration d'eau liquide, perméabilité à l'air et transfert de vapeur d'eau. Une membrane microporeuse repose sur sa structure de pores et sa mouillabilité ; une membrane hydrophile dense peut transférer l'eau par sorption et diffusion. La pression hydrostatique idéale p = ρgh donne environ 9,81 kPa pour 1 m d'eau ; ce calcul ne mesure aucune membrane. Pour les laminés, évaluer également joints, coutures, adhésifs et vieillissement. Les résultats de transmission de vapeur ne sont comparables que sous conditions et méthodes identiques. Les revues sur les membranes électrofilées soulignent les compromis entre barrière, transport, tenue et fabrication. Les membranes sont nommées selon leur composition, jamais cuir.",
+            "en": "Distinguish surface repellency, liquid-water penetration resistance, air permeability and water-vapour transfer. A microporous membrane relies on pore structure and wettability; a dense hydrophilic membrane can transfer water through sorption and diffusion. Ideal hydrostatic pressure p = ρgh is approximately 9.81 kPa for 1 m of water; this calculation measures no membrane. For laminates, also evaluate seams, adhesives and ageing. Vapour transmission results are comparable only under identical methods and conditions. Reviews of electrospun membranes highlight trade-offs between barrier, transport, durability and fabrication. Membranes are named by composition, never leather."
+          },
+          "sources": [
+            {
+              "title": "Review of Waterproof Breathable Membranes: Preparation, Performance and Applications in the Textile Field (2023)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37570043/"
+            },
+            {
+              "title": "Advancements in Electrospun Nanofibrous Membranes for Improved Waterproofing and Breathability (2023)",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002%2Fmame.202300312"
+            },
+            {
+              "title": "Environmentally friendly waterproof and breathable membranes via electrospinning",
+              "url": "https://www.tandfonline.com/doi/full/10.1080/00405000.2023.2201061"
+            }
+          ]
+        },
+        {
+          "id": "leather-waste-valorization",
+          "title": {
+            "fr": "Recyclage, régénération et valorisation des déchets du cuir",
+            "en": "Recycling, regeneration and valorization of leather waste"
+          },
+          "body": {
+            "fr": "Séparer chutes réutilisables, fibres de cuir, déchets de tannage et protéines récupérées. Réemploi de pièces, broyage, composites chargés et récupération du collagène ne produisent pas le même matériau. Une feuille de fibres agglomérées n'est pas une peau conservée ; employer synderme uniquement si les critères de l'arrêté français sont documentés, sinon composite à fibres de cuir. Les flux chromés demandent une gestion spécifique des contaminants et une caractérisation des produits et résidus ; éviter d'assimiler récupération de masse à innocuité. Un bilan de matière distingue entrée sèche, produit utile, coproduits et pertes ; une analyse environnementale compare des fonctions et durées de service équivalentes. Les revues et études citées démontrent des pistes de valorisation, non la viabilité de tous les procédés. Aucun traitement chimique de déchets n'a été exécuté.",
+            "en": "Separate reusable offcuts, leather fibres, tanning waste and recovered proteins. Part reuse, grinding, filled composites and collagen recovery produce different materials. An agglomerated fibre sheet is not preserved skin; use the French term synderme only when implementing-order criteria are documented, otherwise leather-fibre composite. Chromium-containing streams require specific contaminant management and characterization of products and residues; mass recovery does not establish safety. A mass balance distinguishes dry input, useful product, coproducts and losses; environmental analysis compares equivalent functions and service lives. The cited studies and reviews show valorization pathways, not universal viability. No chemical waste treatment was performed."
+          },
+          "sources": [
+            {
+              "title": "Recycling of Chrome-Tanned Leather and Its Utilization as Polymeric Materials and in Polymer-Based Composites: A Review (2021)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33572866/"
+            },
+            {
+              "title": "Preparation and characterization of eco-friendly polymer composites from leather wastes (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1026918525001210"
+            },
+            {
+              "title": "A systematic review of innovations in tannery solid waste treatment: A viable solution for the circular economy (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0048969724049970"
+            },
+            {
+              "title": "Valorisation of collagen and keratin from animal hides and skins for sustainable functional and smart leather applications: A review (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2949822826018319"
+            },
+            {
+              "title": "Arrêté du 8 février 2010 — annexe II",
+              "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021841515"
+            }
+          ]
         }
       ],
       "resources": [
@@ -11789,6 +12042,383 @@
           "description": {
             "fr": "Annuaire des entreprises associées de la filière italienne.",
             "en": "Directory of Italian tanning industry members."
+          }
+        },
+        {
+          "id": "decree-leather",
+          "title": "Décret n° 2010-29 du 8 janvier 2010 — article 2",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021698113",
+          "kind": {
+            "fr": "Terminologie et réglementation française",
+            "en": "Terminology and French regulation"
+          },
+          "description": {
+            "fr": "Dénomination réservée dans le champ du décret français.",
+            "en": "Reserved designation within the scope of French decree."
+          }
+        },
+        {
+          "id": "order-leather",
+          "title": "Arrêté du 8 février 2010 — annexe II",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021841515",
+          "kind": {
+            "fr": "Terminologie et réglementation française",
+            "en": "Terminology and French regulation"
+          },
+          "description": {
+            "fr": "Définitions distinctes : cuir, croûte, synderme, synthétique, textile.",
+            "en": "Distinct definitions: leather, split leather, bonded leather fibre material, synthetic and textile."
+          }
+        },
+        {
+          "id": "dgccrf-leather",
+          "title": "DGCCRF — Le cuir",
+          "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/le-cuir",
+          "kind": {
+            "fr": "Terminologie et réglementation française",
+            "en": "Terminology and French regulation"
+          },
+          "description": {
+            "fr": "Information sur la dénomination et l'étiquetage.",
+            "en": "Designation and labelling guidance."
+          }
+        },
+        {
+          "id": "filk-comparison",
+          "title": "Comparison of the Technical Performance of Leather, Artificial Leather, and Trendy Alternatives (2021)",
+          "url": "https://doi.org/10.3390/coatings11020226",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Comparaison de neuf matériaux de substitution et de témoins ; titre original conservé.",
+            "en": "Comparison of nine substitute materials and controls; original title retained."
+          }
+        },
+        {
+          "id": "bio-substitutes",
+          "title": "Bio-Based and Sustainable Alternatives to Conventional and Synthetic Leather (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41900689/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des matériaux végétaux, fongiques et microbiens ; titre original.",
+            "en": "Review of plant, fungal and microbial materials; original title."
+          }
+        },
+        {
+          "id": "bio-engineered",
+          "title": "Engineered, environmentally friendly leather-like bio-based materials (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39616086/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des matériaux protéiques, cellulosiques et mycéliens.",
+            "en": "Review of protein, cellulose and mycelium materials."
+          }
+        },
+        {
+          "id": "fungal-composites",
+          "title": "Mycelium-based biomimetic composite structures as a sustainable leather alternative (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S235249282401081X",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Composites fongiques avec renfort fibreux ; comparaison expérimentale.",
+            "en": "Fungal composites with fibre reinforcement; experimental comparison."
+          }
+        },
+        {
+          "id": "fungal-crosslinks",
+          "title": "Cross-linking impacts the physical properties of mycelium leather alternatives by targeting hydroxyl groups of polysaccharides and amino groups of proteins (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11382184/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Effets de la réticulation sur des matériaux mycéliens.",
+            "en": "Crosslinking effects on mycelium materials."
+          }
+        },
+        {
+          "id": "fungal-pulp",
+          "title": "Circular and scalable leather alternatives from fungal fruiting bodies (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2772397626000420",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Feuilles de pulpe fongique et fibres cellulosiques ; étude de septembre 2026.",
+            "en": "Fungal pulp and cellulose fibre sheets; September 2026 study."
+          }
+        },
+        {
+          "id": "fungal-multiscale",
+          "title": "Multiscale and programmable engineering of edible mushroom mycelium-based materials (2026)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167779926002428",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des architectures et limites de mise à l'échelle.",
+            "en": "Review of architectures and scale-up limits."
+          }
+        },
+        {
+          "id": "protein-design",
+          "title": "Molecular design of protein-based materials – state of the art, opportunities and challenges at the interface between materials engineering and synthetic biology (2024)",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2024/me/d4me00122b",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Conception de matériaux protéiques et expression biologique.",
+            "en": "Protein material design and biological expression."
+          }
+        },
+        {
+          "id": "collagen-tissue",
+          "title": "Non-medical applications of tissue engineering: biofabrication of a leather-like material (2019)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2589234719300193",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de biofabrication de matrice extracellulaire ; preuve de concept.",
+            "en": "Extracellular matrix biofabrication study; proof of concept."
+          }
+        },
+        {
+          "id": "collagen-production",
+          "title": "From small to large-scale: a review of recombinant spider silk and collagen bioproduction (2022)",
+          "url": "https://link.springer.com/article/10.1007/s43939-022-00024-4",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de la bioproduction et des contraintes de mise à l'échelle.",
+            "en": "Review of bioproduction and scaling constraints."
+          }
+        },
+        {
+          "id": "collagen-patent",
+          "title": "Biofabricated material containing collagen fibrils — CA2958015A1",
+          "url": "https://patents.google.com/patent/CA2958015A1",
+          "kind": {
+            "fr": "Brevet publié",
+            "en": "Published patent"
+          },
+          "description": {
+            "fr": "Publication de brevet, revendications distinctes de preuves indépendantes.",
+            "en": "Patent publication; claims distinct from independent evidence."
+          }
+        },
+        {
+          "id": "bacterial-textiles",
+          "title": "Potential of bacterial cellulose for sustainable fashion and textile applications: A review (2024)",
+          "url": "https://link.springer.com/article/10.1007/S10853-024-09577-6",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de la cellulose bactérienne appliquée aux textiles.",
+            "en": "Review of bacterial cellulose for textiles."
+          }
+        },
+        {
+          "id": "bacterial-review",
+          "title": "Bacterial cellulose: A comprehensive review (2024)",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002%2Fapp.55163",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Structure, propriétés, production et purification.",
+            "en": "Structure, properties, production and purification."
+          }
+        },
+        {
+          "id": "nanocellulose-water",
+          "title": "Understanding Nanocellulose–Water Interactions: Turning a Detriment into an Asset (2023)",
+          "url": "https://pubs.acs.org/chreay/article/123/5/1925/317178",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Interactions eau–nanocellulose et stabilité.",
+            "en": "Water–nanocellulose interactions and stability."
+          }
+        },
+        {
+          "id": "nanocellulose-films",
+          "title": "Lignocellulosic Films: Preparation, Properties, and Applications (2025)",
+          "url": "https://pubs.acs.org/doi/10.1021/acs.chemrev.5c00267",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des films lignocellulosiques et applications.",
+            "en": "Review of lignocellulosic films and applications."
+          }
+        },
+        {
+          "id": "nanocellulose-barrier",
+          "title": "Water-resistant, flexible and transparent cellulose nanofibril film for exceptional oxygen-barrier performance under high humidity (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41679866/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Film expérimental ; propriétés barrière distinctes de la durabilité d'un sac.",
+            "en": "Experimental film; barrier properties distinct from bag durability."
+          }
+        },
+        {
+          "id": "plasma-leather",
+          "title": "Hydrophobic Leather Coating for Footwear Applications by a Low-Pressure Plasma Polymerisation Process (2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8541137/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Caractérisation de dépôts hydrophobes sur cuir animal.",
+            "en": "Characterization of hydrophobic deposits on animal leather."
+          }
+        },
+        {
+          "id": "plasma-atmosphere",
+          "title": "Boosted hydrophobic properties of leather surfaces by atmospheric pressure plasma brush reactor (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0042207X24000290",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de modification de surface par plasma atmosphérique.",
+            "en": "Study of atmospheric plasma surface modification."
+          }
+        },
+        {
+          "id": "silica-coating",
+          "title": "Facile Fabrication of Superhydrophobic Coatings on Leather via Spray-Deposited Silica–Polymer Hybrids (2026)",
+          "url": "https://pubs.acs.org/doi/full/10.1021/acsaenm.6c00291",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revêtement hybride expérimental sur cuir animal.",
+            "en": "Experimental hybrid coating on animal leather."
+          }
+        },
+        {
+          "id": "waterproof-membranes",
+          "title": "Review of Waterproof Breathable Membranes: Preparation, Performance and Applications in the Textile Field (2023)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37570043/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des mécanismes de barrière liquide et transport de vapeur.",
+            "en": "Review of liquid barrier and vapour transport mechanisms."
+          }
+        },
+        {
+          "id": "electrospun-membranes",
+          "title": "Advancements in Electrospun Nanofibrous Membranes for Improved Waterproofing and Breathability (2023)",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002%2Fmame.202300312",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des membranes nanofibreuses.",
+            "en": "Review of nanofibrous membranes."
+          }
+        },
+        {
+          "id": "membrane-environment",
+          "title": "Environmentally friendly waterproof and breathable membranes via electrospinning",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/00405000.2023.2201061",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des solvants et traitements de surface.",
+            "en": "Review of solvents and surface treatments."
+          }
+        },
+        {
+          "id": "chrome-waste",
+          "title": "Recycling of Chrome-Tanned Leather and Its Utilization as Polymeric Materials and in Polymer-Based Composites: A Review (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33572866/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de valorisation des fibres et du collagène ; gestion du chrome.",
+            "en": "Review of fibre and collagen valorization; chromium management."
+          }
+        },
+        {
+          "id": "waste-composite",
+          "title": "Preparation and characterization of eco-friendly polymer composites from leather wastes (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1026918525001210",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de composites chargés en fibres issues de déchets.",
+            "en": "Study of composites filled with waste-derived fibres."
+          }
+        },
+        {
+          "id": "waste-review",
+          "title": "A systematic review of innovations in tannery solid waste treatment: A viable solution for the circular economy (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0048969724049970",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des voies de traitement des déchets solides.",
+            "en": "Review of solid waste treatment pathways."
+          }
+        },
+        {
+          "id": "protein-waste",
+          "title": "Valorisation of collagen and keratin from animal hides and skins for sustainable functional and smart leather applications: A review (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2949822826018319",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Valorisation des protéines ; perspectives et limites.",
+            "en": "Protein valorization; prospects and limitations."
           }
         }
       ]
