@@ -1603,6 +1603,507 @@
       "status": "editorial-synthesis",
       "version": "1.0",
       "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-024",
+      "slug": "connaissance-empirique-scientifique",
+      "title": {
+        "fr": "Connaissance empirique et connaissance scientifique",
+        "en": "Empirical and scientific knowledge"
+      },
+      "summary": {
+        "fr": "Distinguer expérience située, observation documentée et généralisation.",
+        "en": "Distinguishing situated experience, documented observation and generalization."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Une expérience située",
+            "en": "Situated experience"
+          },
+          "text": {
+            "fr": "Une observation artisanale peut constituer une donnée pertinente sans être immédiatement généralisable. Le contexte, les matériaux et les conditions d'observation doivent accompagner le témoignage. La pratique expérimentée n'est pas réductible à une opinion, mais son domaine de validité doit être précisé.",
+            "en": "A craft observation can provide relevant evidence without immediately being generalizable. Context, materials and observation conditions should accompany the account. Experienced practice is not reducible to opinion, but its domain of validity must be specified."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Contrôle intersubjectif",
+            "en": "Intersubjective checking"
+          },
+          "text": {
+            "fr": "Les National Academies distinguent la reproduction des résultats computationnels à partir des mêmes données et la réplication de résultats avec de nouvelles données. Un témoignage professionnel, un calcul reproductible et une étude indépendante apportent des éléments différents à l'évaluation d'une affirmation.",
+            "en": "The National Academies distinguish reproducing computational results from the same data and replicating results using new data. Professional testimony, a reproducible computation and an independent study contribute different evidence when evaluating a claim."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Statuts documentaires",
+            "en": "Documentary statuses"
+          },
+          "text": {
+            "fr": "Dans un dossier patrimonial, identifier séparément observation directe, information déclarée, estimation et hypothèse. Cette grille éditoriale facilite la lecture critique sans constituer une échelle universelle de preuve. Aucune nouvelle observation physique n'est rapportée ici.",
+            "en": "In a heritage dossier, identify direct observation, reported information, estimate and hypothesis separately. This editorial scheme supports critical reading without constituting a universal evidence scale. No new physical observation is reported here."
+          },
+          "refs": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "National Academies (2019) — Reproducibility and Replicability in Science, Chapter 3",
+          "url": "https://www.nationalacademies.org/read/25303/chapter/3"
+        },
+        {
+          "title": "National Academies (2019) — Definitions of Reproducibility and Replicability",
+          "url": "https://www.nationalacademies.org/read/25303/chapter/6"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/connaissances-tacites-memoire",
+        "research/methodology",
+        "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-025",
+      "slug": "theorie-experience-observation",
+      "title": {
+        "fr": "Théorie, expérience et observation",
+        "en": "Theory, experiment and observation"
+      },
+      "summary": {
+        "fr": "Comprendre les différences entre explication, prédiction et mesure.",
+        "en": "Understanding differences among explanation, prediction and measurement."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Prédictions conditionnelles",
+            "en": "Conditional predictions"
+          },
+          "text": {
+            "fr": "Un modèle relie des variables sous certaines hypothèses. Une observation compatible avec une prédiction ne démontre pas à elle seule que le mécanisme invoqué est unique. Des explications concurrentes peuvent produire des résultats similaires.",
+            "en": "A model relates variables under particular assumptions. An observation compatible with a prediction does not alone establish that the proposed mechanism is unique. Alternative explanations may yield similar results."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas numérique pédagogique",
+            "en": "Numerical teaching example"
+          },
+          "text": {
+            "fr": "Pour des mesures fictives de largeur d'un motif décoratif, 10, 12 et 14 mm, un modèle constant de 12 mm présente des écarts de −2, 0 et +2 mm. La moyenne des écarts vaut zéro, mais les écarts individuels ne sont pas nuls. Le calcul illustre pourquoi un indicateur agrégé peut masquer une structure dans les données.",
+            "en": "For fictional widths of a decorative motif, 10, 12 and 14 mm, a constant model of 12 mm yields residuals of −2, 0 and +2 mm. Mean residual is zero, but individual residuals are nonzero. The calculation illustrates why an aggregate indicator can conceal data structure."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Portée",
+            "en": "Scope"
+          },
+          "text": {
+            "fr": "Préciser le domaine étudié, les hypothèses, les conditions d'observation et les limites de l'interprétation. Les nombres de cet exemple sont synthétiques ; ils ne décrivent aucune pièce réelle.",
+            "en": "Specify the studied domain, assumptions, observation conditions and interpretation limits. The example numbers are synthetic and describe no real artifact."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NIST/SEMATECH — How can I tell if a model fits my data?",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+        },
+        {
+          "title": "National Academies (2019) — Reproducibility and Replicability in Science, Chapter 3",
+          "url": "https://www.nationalacademies.org/read/25303/chapter/3"
+        }
+      ],
+      "related": [
+        "notes/residus-comparaison-modeles",
+        "craft/living-heritage/archeologie-experimentale",
+        "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-026",
+      "slug": "formalisation-connaissances-implicites",
+      "title": {
+        "fr": "Formalisation des connaissances implicites",
+        "en": "Formalizing implicit knowledge"
+      },
+      "summary": {
+        "fr": "Décrire ce qui peut être transmis par un document et ce qui relève de la pratique.",
+        "en": "Describing what can be conveyed by documents and what belongs to practice."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Une représentation partielle",
+            "en": "A partial representation"
+          },
+          "text": {
+            "fr": "Un vocabulaire, une photographie ou un témoignage peuvent expliciter des aspects d'une compétence. Ils ne saisissent pas nécessairement les perceptions, décisions situées et ajustements propres à chaque praticien. Les recherches sensorimotrices offrent un cadre pour étudier certains de ces phénomènes.",
+            "en": "Vocabulary, photographs or accounts can make aspects of a skill explicit. They do not necessarily capture perceptions, situated decisions and adjustments specific to each practitioner. Sensorimotor research provides a framework for studying some of these phenomena."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mémoire documentaire",
+            "en": "Documentary memory"
+          },
+          "text": {
+            "fr": "Une notice de patrimoine peut distinguer descriptions de l'objet, déclarations du praticien et éléments non documentés. Les désaccords entre témoignages sont conservés avec leur provenance, plutôt que résolus artificiellement.",
+            "en": "A heritage record can distinguish object descriptions, practitioner accounts and undocumented elements. Differences between accounts are retained with their provenance rather than artificially resolved."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Transmission vivante",
+            "en": "Living transmission"
+          },
+          "text": {
+            "fr": "L'UNESCO souligne l'importance des modes de transmission propres aux communautés. Formaliser une connaissance ne signifie ni remplacer le praticien ni garantir l'acquisition d'une compétence par un lecteur ou un système informatique.",
+            "en": "UNESCO emphasizes community-specific modes of transmission. Formalizing knowledge neither replaces the practitioner nor guarantees skill acquisition by a reader or computer system."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wolpert, Diedrichsen & Flanagan (2011) — Principles of sensorimotor learning",
+          "url": "https://doi.org/10.1038/nrn3112"
+        },
+        {
+          "title": "UNESCO — Transmission",
+          "url": "https://ich.unesco.org/en/transmission-00078"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/connaissances-tacites-memoire",
+        "craft/living-heritage/documentation-audiovisuelle-gestes",
+        "craft/profile"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-027",
+      "slug": "erreur-experimentation-apprentissage",
+      "title": {
+        "fr": "Erreur, expérimentation et apprentissage",
+        "en": "Error, experimentation and learning"
+      },
+      "summary": {
+        "fr": "Distinguer anomalie de mesure, variation naturelle et insuffisance du modèle.",
+        "en": "Distinguishing measurement anomalies, natural variation and model inadequacy."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Interpréter les écarts",
+            "en": "Interpreting discrepancies"
+          },
+          "text": {
+            "fr": "Un écart entre résultat attendu et observé peut refléter une erreur de calcul, une variation de l'objet étudié ou une hypothèse insuffisante. Il ne faut pas attribuer automatiquement la divergence à l'opérateur. L'analyse des résidus aide à examiner les insuffisances d'un modèle.",
+            "en": "A discrepancy between expected and observed results may reflect a calculation error, variation in the studied object or inadequate assumptions. It should not automatically be attributed to the operator. Residual analysis helps examine model inadequacies."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Conserver les corrections",
+            "en": "Preserving corrections"
+          },
+          "text": {
+            "fr": "Une archive scientifique doit distinguer résultat initial, correction et justification. Un calcul erroné peut être conservé comme trace historique clairement signalée sans rester une référence valide. Les résultats négatifs ou ambigus ont eux aussi un intérêt documentaire.",
+            "en": "A scientific archive should distinguish initial result, correction and justification. An erroneous calculation may be retained as a clearly marked historical record without remaining a valid reference. Negative or ambiguous results also have documentary value."
+          },
+          "refs": [
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Limites de l'exemple",
+            "en": "Example limitations"
+          },
+          "text": {
+            "fr": "Le laboratoire numérique existant vérifie des calculs de référence sur des données synthétiques. La réussite de ces contrôles ne démontre pas une compétence physique ; elle établit seulement les propriétés testées dans ce périmètre.",
+            "en": "The existing digital laboratory checks reference calculations on synthetic data. Passing these checks does not demonstrate physical skill; it establishes only the tested properties within that scope."
+          },
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NIST/SEMATECH — How can I tell if a model fits my data?",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+        },
+        {
+          "title": "NIST/SEMATECH — If my current model does not fit the data well, how can I improve it?",
+          "url": "https://itl.nist.gov/div898/handbook/pmd/section4/pmd45.htm"
+        },
+        {
+          "title": "National Academies (2019) — Reproducibility and Replicability in Science, Chapter 3",
+          "url": "https://www.nationalacademies.org/read/25303/chapter/3"
+        }
+      ],
+      "related": [
+        "notes/lab",
+        "notes/validation-croisee-regression",
+        "craft/living-heritage/resilience-transmission-connaissances"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-028",
+      "slug": "metrologie-criteres-qualite",
+      "title": {
+        "fr": "Métrologie et critères de qualité",
+        "en": "Metrology and quality criteria"
+      },
+      "summary": {
+        "fr": "Associer une grandeur mesurée à une référence, une unité et une incertitude.",
+        "en": "Connecting a measured quantity to a reference, unit and uncertainty."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Définir la grandeur",
+            "en": "Defining the quantity"
+          },
+          "text": {
+            "fr": "Le VIM et le GUM fournissent un vocabulaire et un cadre pour exprimer les résultats de mesure et leur incertitude. Une dimension, une teinte perçue et une appréciation esthétique sont des critères distincts. La qualité d'un objet ne se réduit pas à une seule valeur.",
+            "en": "The VIM and GUM provide vocabulary and a framework for expressing measurement results and uncertainty. A dimension, perceived color and aesthetic assessment are distinct criteria. Object quality cannot be reduced to one value."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple synthétique",
+            "en": "Synthetic example"
+          },
+          "text": {
+            "fr": "Une largeur fictive de 25,0 mm avec une incertitude-type de 0,2 mm ne signifie pas que la valeur réelle est nécessairement comprise entre 24,8 et 25,2 mm. L'interprétation probabiliste dépend des informations disponibles et du modèle d'incertitude. Aucun étalonnage ni mesure réelle n'est effectué ici.",
+            "en": "A fictional width of 25.0 mm with standard uncertainty of 0.2 mm does not mean the true value necessarily lies between 24.8 and 25.2 mm. Probabilistic interpretation depends on available information and the uncertainty model. No real calibration or measurement is performed here."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Critères explicites",
+            "en": "Explicit criteria"
+          },
+          "text": {
+            "fr": "Pour un objet décoratif documenté, distinguer critères convenus, mesures effectivement disponibles et appréciations qualitatives. Ne pas attribuer de tolérance ou de résultat de contrôle à une pièce réelle sans preuve correspondante.",
+            "en": "For a documented decorative object, distinguish agreed criteria, available measurements and qualitative assessments. Do not assign a tolerance or inspection result to a real piece without corresponding evidence."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "BIPM — JCGM publications, GUM and VIM",
+          "url": "https://www.bipm.org/en/committees/jc/jcgm/publications"
+        },
+        {
+          "title": "NIST/SEMATECH — Measurement Process Characterization",
+          "url": "https://www.nist.gov/publications/nistsematech-engineering-statistics-handbook-chapter-2-measurement-process"
+        }
+      ],
+      "related": [
+        "notes/metrologie-incertitudes",
+        "notes/metrologie-patrimoniale-echelle",
+        "craft/works"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-029",
+      "slug": "limites-modeles-realite-materielle",
+      "title": {
+        "fr": "Limites des modèles numériques face à la réalité matérielle",
+        "en": "Limits of digital models against material reality"
+      },
+      "summary": {
+        "fr": "Distinguer cohérence computationnelle et validité physique.",
+        "en": "Distinguishing computational consistency from physical validity."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle et réalité",
+            "en": "Model and reality"
+          },
+          "text": {
+            "fr": "Un calcul peut être correctement exécuté tout en décrivant un phénomène de manière inadéquate. La vérification logicielle et l'évaluation empirique répondent à des questions distinctes. Les résultats ne doivent pas être extrapolés au-delà des conditions étudiées sans justification.",
+            "en": "A computation can be correctly executed while describing a phenomenon inadequately. Software checking and empirical evaluation answer distinct questions. Results should not be extrapolated beyond studied conditions without justification."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple patrimonial",
+            "en": "Heritage example"
+          },
+          "text": {
+            "fr": "Un modèle tridimensionnel d'un objet de musée peut conserver les formes visibles sans restituer sa composition interne, son histoire ou ses propriétés physiques. La résolution géométrique ne garantit pas la fidélité de toutes les autres caractéristiques.",
+            "en": "A three-dimensional model of a museum object may retain visible shapes without reproducing internal composition, history or physical properties. Geometric resolution does not guarantee fidelity of all other characteristics."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Validation indépendante",
+            "en": "Independent validation"
+          },
+          "text": {
+            "fr": "Les données de contrôle doivent être distinguées des données ayant servi à construire le modèle. La réplication de résultats sur de nouvelles données est une question distincte de la reproduction d'un calcul. Aucun modèle physique de Lux Ferox n'est validé par cette synthèse.",
+            "en": "Checking data should be distinguished from data used to construct the model. Replicating results on new data is distinct from reproducing a computation. This synthesis validates no Lux Ferox physical model."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "National Academies (2019) — Definitions of Reproducibility and Replicability",
+          "url": "https://www.nationalacademies.org/read/25303/chapter/6"
+        },
+        {
+          "title": "NIST/SEMATECH — How can I tell if a model fits my data?",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+        }
+      ],
+      "related": [
+        "notes/patrimoine-numerisation-3d",
+        "notes/donnees-synthetiques-validation",
+        "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-030",
+      "slug": "expertise-humaine-intelligence-artificielle",
+      "title": {
+        "fr": "Expertise humaine et intelligence artificielle : complémentarité et limites",
+        "en": "Human expertise and artificial intelligence: complementarity and limitations"
+      },
+      "summary": {
+        "fr": "Distinguer assistance documentaire, jugement professionnel et validation scientifique.",
+        "en": "Distinguishing documentary assistance, professional judgment and scientific validation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Rôles distincts",
+            "en": "Distinct roles"
+          },
+          "text": {
+            "fr": "Un outil d'intelligence artificielle peut assister la recherche documentaire, la reformulation et la comparaison de textes. La production d'une réponse plausible ne constitue pas une preuve d'exactitude. Le cadre NIST AI RMF met l'accent sur l'évaluation de la fiabilité et de la confiance dans un contexte d'usage.",
+            "en": "An AI tool may assist documentary research, reformulation and text comparison. Producing a plausible answer is not proof of accuracy. NIST's AI RMF emphasizes evaluation of reliability and trustworthiness in a use context."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Responsabilité éditoriale",
+            "en": "Editorial responsibility"
+          },
+          "text": {
+            "fr": "Les informations attribuées au praticien doivent rester distinctes des synthèses produites avec assistance IA. Une source citée doit effectivement étayer l'affirmation correspondante. Lorsque le matériau, le procédé ou le contexte est inconnu, la notice doit conserver cette inconnue.",
+            "en": "Information attributed to the practitioner must remain distinct from AI-assisted syntheses. A cited source should actually support the corresponding claim. When material, process or context is unknown, the record must retain that uncertainty."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Périmètre",
+            "en": "Scope"
+          },
+          "text": {
+            "fr": "Le présent corpus est un dispositif de documentation et de réflexion scientifique. Il ne démontre ni l'équivalence entre expertise humaine et artificielle, ni la capacité d'un agent à réaliser un travail physique. Les contrôles existants concernent les calculs et les données documentaires.",
+            "en": "This corpus is a documentary and scientific reflection resource. It demonstrates neither equivalence between human and artificial expertise nor an agent's ability to perform physical work. Existing checks concern calculations and documentary data."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NIST — AI Risk Management Framework",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+        },
+        {
+          "title": "National Academies (2019) — Reproducibility and Replicability in Science, Chapter 3",
+          "url": "https://www.nationalacademies.org/read/25303/chapter/3"
+        }
+      ],
+      "related": [
+        "craft/profile",
+        "craft/living-heritage/apprentissage-humain-robotique",
+        "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
     }
   ]
 }
