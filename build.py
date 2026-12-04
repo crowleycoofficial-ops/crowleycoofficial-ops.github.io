@@ -71,7 +71,7 @@ for l in langs:
   assert 'id="'+new_anchor+'"' in (out/l/'craft/leatherwork/index.html').read_text(),(old_anchor,new_anchor)
  for slug, title, desc, extra in [('history','Histoire des métiers' if fr else 'Craft history','Collections et archives' if fr else 'Collections and archives',craft_pages.render_history(l,craft)),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier.' if fr else 'Original workshop photography.',craft_pages.render_gallery_index(l,craft,out/l/'craft/gallery',local))]:
   page(l,'craft/'+slug,title,desc,intro(l,title,desc)+extra,[person])
- for t in craft['trades']:
+ for t in craft_pages.portfolio_packs.gallery_categories(craft):
   if not t.get('portfolio'): continue
   s='craft/gallery/'+t['slug']; d=out/l/s
   title=craft_pages.gallery_title(l,t)
