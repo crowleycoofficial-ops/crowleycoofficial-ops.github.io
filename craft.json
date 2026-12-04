@@ -1,5 +1,5 @@
 {
-  "version": "0.2.24",
+  "version": "0.2.25",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -38491,6 +38491,512 @@
               "url": "https://mooretool.com/moore-nanotechnology-partnership/m600-ultra-precision-jig-grinder/"
             }
           ]
+        },
+        {
+          "id": "precision-machining-cad-cam",
+          "title": {
+            "fr": "CAO, FAO et chaîne numérique",
+            "en": "CAD, CAM and digital thread"
+          },
+          "body": {
+            "fr": "Distinguer géométrie nominale, définition de fabrication, données de contrôle et configuration réelle. Les échanges nécessitent des unités, références et versions explicites. Le postprocesseur dépend du contrôleur ; aucune compatibilité ne doit être présumée. Conserver la traçabilité du modèle jusqu'au résultat mesuré.",
+            "en": "Distinguish nominal geometry, manufacturing definition, inspection data and actual configuration. Exchanges require explicit units, datums and versions. Postprocessing is controller-dependent; compatibility must not be assumed. Retain traceability from model to measured result."
+          },
+          "sources": [
+            {
+              "title": "FreeCAD — CAM Workbench",
+              "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Workbench.md"
+            },
+            {
+              "title": "FreeCAD — CAM Post",
+              "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Post.md"
+            },
+            {
+              "title": "NIST — Digital Thread for Smart Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-open-cnc",
+          "title": {
+            "fr": "Contrôleurs CNC et architectures ouvertes",
+            "en": "CNC controllers and open architectures"
+          },
+          "body": {
+            "fr": "Distinguer interface utilisateur, interprétation, planification de mouvement et interfaces d'équipement. Une licence libre n'implique ni compatibilité universelle ni qualification de sécurité. Documenter versions, dépendances, responsabilité d'intégration et possibilités de maintenance.",
+            "en": "Distinguish user interface, interpretation, motion planning and equipment interfaces. An open-source licence implies neither universal compatibility nor safety qualification. Document versions, dependencies, integration responsibility and maintenance options."
+          },
+          "sources": [
+            {
+              "title": "LinuxCNC — Stable documentation",
+              "url": "https://linuxcnc.org/docs/stable/html/"
+            },
+            {
+              "title": "LinuxCNC — User introduction",
+              "url": "https://www.linuxcnc.org/docs/stable/html/user/user-intro.html"
+            },
+            {
+              "title": "LinuxCNC — Integrator concepts",
+              "url": "https://www.linuxcnc.org/docs/html/config/integrator-concepts.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-linuxcnc",
+          "title": {
+            "fr": "LinuxCNC et abstraction matérielle",
+            "en": "LinuxCNC and hardware abstraction"
+          },
+          "body": {
+            "fr": "LinuxCNC documente une couche d'abstraction matérielle reliant fonctions logicielles et équipements. Étudier la séparation entre simulation, intégration et fonctionnement réel ; vérifier les dépendances matérielles et temporelles. Ne pas traiter la commande logicielle comme une fonction de sécurité certifiée.",
+            "en": "LinuxCNC documents a hardware abstraction layer linking software functions and equipment. Study separation of simulation, integration and actual operation; check hardware and timing dependencies. Do not treat software control as a certified safety function."
+          },
+          "sources": [
+            {
+              "title": "LinuxCNC — Stable documentation",
+              "url": "https://linuxcnc.org/docs/stable/html/"
+            },
+            {
+              "title": "LinuxCNC — User introduction",
+              "url": "https://www.linuxcnc.org/docs/stable/html/user/user-intro.html"
+            },
+            {
+              "title": "LinuxCNC — Integrator concepts",
+              "url": "https://www.linuxcnc.org/docs/html/config/integrator-concepts.html"
+            },
+            {
+              "title": "ISO 16090-1:2022 — Machine tools safety",
+              "url": "https://www.iso.org/standard/81558.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-servo-feedback",
+          "title": {
+            "fr": "Servomoteurs, encodeurs et asservissements",
+            "en": "Servomotors, encoders and feedback control"
+          },
+          "body": {
+            "fr": "Distinguer mesure de position, commande et état mécanique réel. Résolution, dérive, latence, rigidité et perturbations affectent les performances. Comparer les erreurs mesurées sous conditions déclarées ; la qualité d'un encodeur ne suffit pas à définir la précision de l'ensemble.",
+            "en": "Distinguish position measurement, command and actual mechanical state. Resolution, drift, latency, stiffness and disturbances affect performance. Compare measured errors under declared conditions; encoder quality alone does not establish system accuracy."
+          },
+          "sources": [
+            {
+              "title": "LinuxCNC — User introduction",
+              "url": "https://www.linuxcnc.org/docs/stable/html/user/user-intro.html"
+            },
+            {
+              "title": "LinuxCNC — Integrator concepts",
+              "url": "https://www.linuxcnc.org/docs/html/config/integrator-concepts.html"
+            },
+            {
+              "title": "ISO 10791-6:2014 — Accuracy of speeds and interpolations",
+              "url": "https://www.iso.org/standard/46440.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-plc",
+          "title": {
+            "fr": "Automates programmables et séquences industrielles",
+            "en": "Programmable controllers and industrial sequences"
+          },
+          "body": {
+            "fr": "Distinguer logique séquentielle, commande de mouvement, supervision et fonctions de sécurité. Documenter états, transitions, responsabilités et conditions de reprise. Les fonctions de sécurité exigent une évaluation indépendante de la logique de production.",
+            "en": "Distinguish sequential logic, motion control, supervision and safety functions. Document states, transitions, responsibilities and restart conditions. Safety functions require assessment independent of production logic."
+          },
+          "sources": [
+            {
+              "title": "PLCopen — Training certification",
+              "url": "https://www.plcopen.org/certification/training/"
+            },
+            {
+              "title": "OPC Foundation — OPC UA for Machinery",
+              "url": "https://opcfoundation.org/markets-collaboration/opc-ua-for-machinery/"
+            },
+            {
+              "title": "ISO 16090-1:2022 — Machine tools safety",
+              "url": "https://www.iso.org/standard/81558.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-interoperability",
+          "title": {
+            "fr": "Réseaux industriels et interopérabilité",
+            "en": "Industrial networks and interoperability"
+          },
+          "body": {
+            "fr": "MTConnect et OPC UA proposent des modèles d'échange de données industrielles. Distinguer télémétrie, gestion de tâches et commande temps réel ; l'échange de données ne garantit pas l'équivalence sémantique ou temporelle. Documenter unités, horodatage, état et droits d'accès.",
+            "en": "MTConnect and OPC UA provide models for industrial data exchange. Distinguish telemetry, job management and real-time control; data exchange does not guarantee semantic or timing equivalence. Document units, timestamps, state and access rights."
+          },
+          "sources": [
+            {
+              "title": "MTConnect Institute — Standard",
+              "url": "https://mtconnect.org/"
+            },
+            {
+              "title": "OPC Foundation — Machine Tools, Part 1",
+              "url": "https://reference.opcfoundation.org/specs/OPC-40501-1/full"
+            },
+            {
+              "title": "OPC Foundation — OPC UA for Machinery",
+              "url": "https://opcfoundation.org/markets-collaboration/opc-ua-for-machinery/"
+            },
+            {
+              "title": "umati — Machine tools",
+              "url": "https://umati.org/industries_machine-tools/"
+            },
+            {
+              "title": "NIST — Digital Thread for Smart Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-hybrid",
+          "title": {
+            "fr": "Fabrication hybride additive et soustractive",
+            "en": "Hybrid additive and subtractive manufacturing"
+          },
+          "body": {
+            "fr": "L'association dépôt et finition combine des exigences de matière, de géométrie et de contrôle distinctes. Les propriétés issues de la première étape peuvent influencer les suivantes. Comparer qualité, traçabilité, rendement et consommation pour des composants civils ordinaires ; ne pas assimiler démonstration et production qualifiée.",
+            "en": "Combining deposition and finishing brings distinct material, geometry and inspection requirements. Properties from the first stage can influence later stages. Compare quality, traceability, yield and consumption for ordinary civilian components; distinguish demonstration from qualified production."
+          },
+          "sources": [
+            {
+              "title": "NIST — Effect of the Additive Manufacturing Process on Cutting Forces in Hybrid Manufacturing",
+              "url": "https://www.nist.gov/publications/effect-additive-manufacturing-process-cutting-forces-hybrid-manufacturing"
+            },
+            {
+              "title": "IEEE — Hybrid Additive–Subtractive Manufacturing review",
+              "url": "https://ieeexplore.ieee.org/abstract/document/11642924"
+            },
+            {
+              "title": "NIST — Digital Thread for Smart Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-pallet-tool-management",
+          "title": {
+            "fr": "Palettisation et gestion automatique des outils",
+            "en": "Palletisation and automatic tool management"
+          },
+          "body": {
+            "fr": "Les systèmes de palettisation et magasins d'outils facilitent l'organisation des tâches. Identifier les dépendances aux interfaces, à l'identification des ressources et à la maintenance. Évaluer la répétabilité et les conditions d'arrêt sûr ; les exemples commerciaux ne valent pas qualification d'une cellule particulière.",
+            "en": "Pallet systems and tool magazines support task organisation. Identify dependencies on interfaces, resource identification and maintenance. Assess repeatability and safe shutdown conditions; commercial examples do not qualify a particular workcell."
+          },
+          "sources": [
+            {
+              "title": "Haas — Robotic Pallet Loaders",
+              "url": "https://www.haascnc.com/machines/automation-systems/automation-models/robotic-pallet-loaders.html"
+            },
+            {
+              "title": "Haas — Modular Robotic Pallet Loading System",
+              "url": "https://www.haascnc.com/Community/Events/IMTS_booth/pdps/umc-750_MRPL.html"
+            },
+            {
+              "title": "ISO 16090-1:2022 — Machine tools safety",
+              "url": "https://www.iso.org/standard/81558.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-robotic-cell",
+          "title": {
+            "fr": "Cellules robotisées de manutention et d'usinage",
+            "en": "Robotic handling and machining workcells"
+          },
+          "body": {
+            "fr": "Distinguer fonctions de manutention, transformation, mesure et supervision. Définir les interfaces et limites de responsabilité, les critères qualité et la prévention des risques. Les performances d'un équipement isolé ne suffisent pas à établir celles de la cellule assemblée.",
+            "en": "Distinguish handling, processing, measurement and supervisory functions. Define interfaces, responsibility boundaries, quality criteria and hazard prevention. Isolated equipment performance does not establish assembled workcell performance."
+          },
+          "sources": [
+            {
+              "title": "Haas — Robotic Pallet Loaders",
+              "url": "https://www.haascnc.com/machines/automation-systems/automation-models/robotic-pallet-loaders.html"
+            },
+            {
+              "title": "Haas — Modular Robotic Pallet Loading System",
+              "url": "https://www.haascnc.com/Community/Events/IMTS_booth/pdps/umc-750_MRPL.html"
+            },
+            {
+              "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            },
+            {
+              "title": "ISO 16090-1:2022 — Machine tools safety",
+              "url": "https://www.iso.org/standard/81558.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-on-machine-metrology",
+          "title": {
+            "fr": "Métrologie embarquée et contrôle indépendant",
+            "en": "On-machine metrology and independent inspection"
+          },
+          "body": {
+            "fr": "Le palpage sur machine partage certaines sources d'erreur avec la fabrication. Une mesure embarquée ne constitue donc pas automatiquement une référence indépendante. Distinguer répétabilité, incertitude spécifique à la tâche et contrôle externe ; conserver les résultats et la règle de décision.",
+            "en": "On-machine probing shares some error sources with manufacturing. An embedded measurement is therefore not automatically an independent reference. Distinguish repeatability, task-specific uncertainty and external inspection; retain results and decision rules."
+          },
+          "sources": [
+            {
+              "title": "NIST — Methods, Practices, and Standards for Evaluating On-Machine Touch Trigger Probing of Workpieces",
+              "url": "https://www.nist.gov/publications/methods-practices-and-standards-evaluating-machine-touch-trigger-probing-workpieces"
+            },
+            {
+              "title": "NIST — On-machine measurement use cases",
+              "url": "https://www.nist.gov/publications/machine-measurement-use-cases-and-information-machining-operations-0"
+            },
+            {
+              "title": "Renishaw — When do I probe?",
+              "url": "https://www.renishaw.com/en/when-do-i-probe--12477"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-condition-signals",
+          "title": {
+            "fr": "Surveillance acoustique et vibratoire",
+            "en": "Acoustic and vibration condition monitoring"
+          },
+          "body": {
+            "fr": "Les signaux acoustiques et vibratoires renseignent sur l'état mais sont influencés par les conditions de fonctionnement et le montage. Croiser les observations avec l'historique et les inspections. Distinguer corrélation, diagnostic et cause démontrée ; quantifier les erreurs de classification.",
+            "en": "Acoustic and vibration signals provide condition information but are influenced by operating conditions and mounting. Cross-check observations against history and inspections. Distinguish correlation, diagnosis and demonstrated cause; quantify classification errors."
+          },
+          "sources": [
+            {
+              "title": "NIST — A defect-driven diagnostic method for machine tool spindles",
+              "url": "https://www.nist.gov/publications/defect-driven-diagnostic-method-machine-tool-spindles"
+            },
+            {
+              "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            },
+            {
+              "title": "NIST — Prognostics, Health Management, and Control",
+              "url": "https://www.nist.gov/programs-projects/prognostics-health-management-and-control-phmc"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-predictive",
+          "title": {
+            "fr": "Maintenance prédictive et pronostic",
+            "en": "Predictive maintenance and prognostics"
+          },
+          "body": {
+            "fr": "Distinguer détection, diagnostic, pronostic et décision de maintenance. Évaluer les modèles sur données indépendantes et documenter les incertitudes, les dérives et les limites de généralisation. Préserver une possibilité d'inspection et de maintenance lorsque le modèle est indisponible.",
+            "en": "Distinguish detection, diagnosis, prognosis and maintenance decisions. Assess models on independent data and document uncertainty, drift and generalisation limits. Retain inspection and maintenance capability when the model is unavailable."
+          },
+          "sources": [
+            {
+              "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            },
+            {
+              "title": "NIST — Prognostics, Health Management, and Control",
+              "url": "https://www.nist.gov/programs-projects/prognostics-health-management-and-control-phmc"
+            },
+            {
+              "title": "NIST — Augmented Intelligence for Manufacturing Systems",
+              "url": "https://www.nist.gov/programs-projects/augmented-intelligence-manufacturing-systems-aims"
+            },
+            {
+              "title": "NIST — Review of diagnostic and prognostic capabilities",
+              "url": "https://www.nist.gov/publications/review-diagnostic-and-prognostic-capabilities-and-best-practices-manufacturing"
+            },
+            {
+              "title": "NIST — Use Case Development to Advance Monitoring, Diagnostics, and Prognostics",
+              "url": "https://www.nist.gov/publications/use-case-development-advance-monitoring-diagnostics-and-prognostics-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-retrofit",
+          "title": {
+            "fr": "Rétrofit, restauration et requalification",
+            "en": "Retrofit, restoration and requalification"
+          },
+          "body": {
+            "fr": "Séparer restauration géométrique, réparation mécanique et modernisation de commande. Une nouvelle électronique ne corrige pas automatiquement l'usure ou la déformation. Examiner documentation, disponibilité des pièces et obligations de sécurité ; requalifier le système après modification.",
+            "en": "Separate geometric restoration, mechanical repair and control modernisation. New electronics do not automatically correct wear or distortion. Examine documentation, spare availability and safety obligations; requalify the system after modifications."
+          },
+          "sources": [
+            {
+              "title": "Siemens — Retrofit for Machine Tools",
+              "url": "https://www.siemens.com/fr-fr/products/industrial-sustainability-services/retrofit-machine-tools/"
+            },
+            {
+              "title": "ISO 230-1:2012 — Geometric accuracy",
+              "url": "https://committee.iso.org/standard/46449.html?browse=ics"
+            },
+            {
+              "title": "ISO 10791-1:2015 — Horizontal spindle geometric tests",
+              "url": "https://www.iso.org/standard/54729.html"
+            },
+            {
+              "title": "ISO 16090-1:2022 — Machine tools safety",
+              "url": "https://www.iso.org/standard/81558.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-interchangeability",
+          "title": {
+            "fr": "Standardisation et interchangeabilité",
+            "en": "Standardisation and interchangeability"
+          },
+          "body": {
+            "fr": "L'interchangeabilité dépend des interfaces fonctionnelles, de la tolérance, de la compatibilité des matériaux et de la configuration. Les normes d'essai ne sont pas des certificats individuels de conformité. Documenter références, éditions applicables, résultats de mesure et règles de décision.",
+            "en": "Interchangeability depends on functional interfaces, tolerances, material compatibility and configuration. Test standards are not individual conformity certificates. Document references, applicable editions, measured results and decision rules."
+          },
+          "sources": [
+            {
+              "title": "NIST — Digital Thread for Smart Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing"
+            },
+            {
+              "title": "ISO 230-1:2012 — Geometric accuracy",
+              "url": "https://committee.iso.org/standard/46449.html?browse=ics"
+            },
+            {
+              "title": "ISO 10791-1:2015 — Horizontal spindle geometric tests",
+              "url": "https://www.iso.org/standard/54729.html"
+            },
+            {
+              "title": "ISO 10791-6:2014 — Accuracy of speeds and interpolations",
+              "url": "https://www.iso.org/standard/46440.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-modular-machine",
+          "title": {
+            "fr": "Architecture modulaire et maintenabilité",
+            "en": "Modular architecture and maintainability"
+          },
+          "body": {
+            "fr": "Classer sous-ensembles, interfaces, pièces d'usure et composants critiques. Évaluer accessibilité, diagnostic, disponibilité de documentation et conséquences d'une panne. Un module remplaçable doit rester vérifiable après intervention ; la modularité ne garantit pas automatiquement la compatibilité.",
+            "en": "Classify assemblies, interfaces, wear parts and critical components. Assess accessibility, diagnosis, documentation availability and consequences of failure. A replaceable module must remain verifiable after intervention; modularity does not automatically guarantee compatibility."
+          },
+          "sources": [
+            {
+              "title": "OPC Foundation — OPC UA for Machinery",
+              "url": "https://opcfoundation.org/markets-collaboration/opc-ua-for-machinery/"
+            },
+            {
+              "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            },
+            {
+              "title": "Siemens — Retrofit for Machine Tools",
+              "url": "https://www.siemens.com/fr-fr/products/industrial-sustainability-services/retrofit-machine-tools/"
+            },
+            {
+              "title": "NIST — Knowledge Extraction and Application",
+              "url": "https://www.nist.gov/programs-projects/knowledge-extraction-and-application"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-machine-component-dependencies",
+          "title": {
+            "fr": "Composants de machines-outils et dépendances industrielles",
+            "en": "Machine tool components and industrial dependencies"
+          },
+          "body": {
+            "fr": "Inventorier familles de composants, moyens d'inspection, compétences, fournisseurs et pièces de rechange. Distinguer réparation, disponibilité commerciale et production interne démontrée. La fabrication de composants civils exige des preuves de qualité spécifiques ; conserver les inconnues plutôt que supposer une autosuffisance.",
+            "en": "Inventory component families, inspection resources, skills, suppliers and spares. Distinguish repair, commercial availability and demonstrated in-house production. Civilian component manufacturing requires specific quality evidence; retain unknowns rather than assume self-sufficiency."
+          },
+          "sources": [
+            {
+              "title": "NIST — Digital Thread for Smart Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing"
+            },
+            {
+              "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            },
+            {
+              "title": "Siemens — Retrofit for Machine Tools",
+              "url": "https://www.siemens.com/fr-fr/products/industrial-sustainability-services/retrofit-machine-tools/"
+            },
+            {
+              "title": "NIST — Knowledge Extraction and Application",
+              "url": "https://www.nist.gov/programs-projects/knowledge-extraction-and-application"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-workshop-qualification",
+          "title": {
+            "fr": "Qualification des ateliers automatisés",
+            "en": "Qualification of automated workshops"
+          },
+          "body": {
+            "fr": "Distinguer géométrie quasi statique, performance cinématique, qualité des produits et sûreté d'exploitation. Définir critères d'acceptation, essais représentatifs, traçabilité et traitement des écarts. Mesurer interventions humaines, disponibilité et non-conformités ; une production automatisée n'implique pas une autonomie complète.",
+            "en": "Distinguish quasi-static geometry, kinematic performance, product quality and operational safety. Define acceptance criteria, representative tests, traceability and deviation handling. Measure human interventions, availability and nonconformities; automated production does not imply full autonomy."
+          },
+          "sources": [
+            {
+              "title": "ISO 230-1:2012 — Geometric accuracy",
+              "url": "https://committee.iso.org/standard/46449.html?browse=ics"
+            },
+            {
+              "title": "ISO 10791-1:2015 — Horizontal spindle geometric tests",
+              "url": "https://www.iso.org/standard/54729.html"
+            },
+            {
+              "title": "ISO 10791-6:2014 — Accuracy of speeds and interpolations",
+              "url": "https://www.iso.org/standard/46440.html"
+            },
+            {
+              "title": "ISO 16090-1:2022 — Machine tools safety",
+              "url": "https://www.iso.org/standard/81558.html"
+            },
+            {
+              "title": "NIST — Use Case Development to Advance Monitoring, Diagnostics, and Prognostics",
+              "url": "https://www.nist.gov/publications/use-case-development-advance-monitoring-diagnostics-and-prognostics-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-final-convergence",
+          "title": {
+            "fr": "Convergence des neuf corpus et audit final",
+            "en": "Convergence of nine corpora and final audit"
+          },
+          "body": {
+            "fr": "Relier métallurgie, fouet, joaillerie, sellerie-maroquinerie, gravure, sculpture, automates-robotique, verrerie-céramique et mécanique de précision. La chaîne relie matériaux, gestes, géométrie, mesure, systèmes et maintenance. Utiliser l'échelle documentaire E0–E5 introduite dans le corpus céramique, distincte de TRL/MRL ; aucune qualification physique de Lux Ferox n'est revendiquée.",
+            "en": "Connect metalwork, whipmaking, jewellery, leatherwork, engraving, sculpture, automata-robotics, glass-ceramics and precision engineering. The chain links materials, skill, geometry, measurement, systems and maintenance. Use the documentary E0–E5 scale introduced in the ceramics corpus, distinct from TRL/MRL; no physical Lux Ferox qualification is claimed."
+          },
+          "sources": [
+            {
+              "title": "NIST — Digital Thread for Smart Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing"
+            },
+            {
+              "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+              "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+            },
+            {
+              "title": "ISO 230-1:2012 — Geometric accuracy",
+              "url": "https://committee.iso.org/standard/46449.html?browse=ics"
+            },
+            {
+              "title": "ISO 16090-1:2022 — Machine tools safety",
+              "url": "https://www.iso.org/standard/81558.html"
+            },
+            {
+              "title": "NIST — Knowledge Extraction and Application",
+              "url": "https://www.nist.gov/programs-projects/knowledge-extraction-and-application"
+            }
+          ]
         }
       ],
       "resources": [
@@ -39324,6 +39830,396 @@
           "description": {
             "fr": "Détection et classification",
             "en": "Detection and classification"
+          }
+        },
+        {
+          "id": "precision-machining-integration-1",
+          "title": "FreeCAD — CAM Workbench",
+          "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Workbench.md",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Documentation de la chaîne CAO-FAO",
+            "en": "CAD-CAM chain documentation"
+          }
+        },
+        {
+          "id": "precision-machining-integration-2",
+          "title": "FreeCAD — CAM Post",
+          "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Post.md",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Postprocesseurs et dialectes",
+            "en": "Postprocessors and dialects"
+          }
+        },
+        {
+          "id": "precision-machining-integration-3",
+          "title": "LinuxCNC — Stable documentation",
+          "url": "https://linuxcnc.org/docs/stable/html/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Documentation du logiciel libre",
+            "en": "Open-source software documentation"
+          }
+        },
+        {
+          "id": "precision-machining-integration-4",
+          "title": "LinuxCNC — User introduction",
+          "url": "https://www.linuxcnc.org/docs/stable/html/user/user-intro.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Architecture et interfaces matérielles",
+            "en": "Architecture and hardware interfaces"
+          }
+        },
+        {
+          "id": "precision-machining-integration-5",
+          "title": "LinuxCNC — Integrator concepts",
+          "url": "https://www.linuxcnc.org/docs/html/config/integrator-concepts.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Concepts d'intégration et documentation",
+            "en": "Integration concepts and documentation"
+          }
+        },
+        {
+          "id": "precision-machining-integration-6",
+          "title": "PLCopen — Training certification",
+          "url": "https://www.plcopen.org/certification/training/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Référentiel de formation aux automates",
+            "en": "PLC training framework"
+          }
+        },
+        {
+          "id": "precision-machining-integration-7",
+          "title": "MTConnect Institute — Standard",
+          "url": "https://mtconnect.org/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Modèle de données des équipements",
+            "en": "Equipment data model"
+          }
+        },
+        {
+          "id": "precision-machining-integration-8",
+          "title": "OPC Foundation — Machine Tools, Part 1",
+          "url": "https://reference.opcfoundation.org/specs/OPC-40501-1/full",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Surveillance et gestion des tâches",
+            "en": "Monitoring and job management"
+          }
+        },
+        {
+          "id": "precision-machining-integration-9",
+          "title": "OPC Foundation — OPC UA for Machinery",
+          "url": "https://opcfoundation.org/markets-collaboration/opc-ua-for-machinery/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Modèle commun des équipements",
+            "en": "Common machinery model"
+          }
+        },
+        {
+          "id": "precision-machining-integration-10",
+          "title": "umati — Machine tools",
+          "url": "https://umati.org/industries_machine-tools/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Interopérabilité avec les logiciels industriels",
+            "en": "Industrial software interoperability"
+          }
+        },
+        {
+          "id": "precision-machining-integration-11",
+          "title": "NIST — Digital Thread for Smart Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "STEP, MTConnect et QIF",
+            "en": "STEP, MTConnect and QIF"
+          }
+        },
+        {
+          "id": "precision-machining-integration-12",
+          "title": "NIST — Effect of the Additive Manufacturing Process on Cutting Forces in Hybrid Manufacturing",
+          "url": "https://www.nist.gov/publications/effect-additive-manufacturing-process-cutting-forces-hybrid-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Interaction entre dépôt et finition",
+            "en": "Interaction of deposition and finishing"
+          }
+        },
+        {
+          "id": "precision-machining-integration-13",
+          "title": "IEEE — Hybrid Additive–Subtractive Manufacturing review",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11642924",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice de revue sur la fabrication hybride",
+            "en": "Hybrid manufacturing review record"
+          }
+        },
+        {
+          "id": "precision-machining-integration-14",
+          "title": "Haas — Robotic Pallet Loaders",
+          "url": "https://www.haascnc.com/machines/automation-systems/automation-models/robotic-pallet-loaders.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Exemples commerciaux de palettisation",
+            "en": "Commercial pallet-loading examples"
+          }
+        },
+        {
+          "id": "precision-machining-integration-15",
+          "title": "Haas — Modular Robotic Pallet Loading System",
+          "url": "https://www.haascnc.com/Community/Events/IMTS_booth/pdps/umc-750_MRPL.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Exemple de cellule robotisée",
+            "en": "Robotic workcell example"
+          }
+        },
+        {
+          "id": "precision-machining-integration-16",
+          "title": "NIST — Methods, Practices, and Standards for Evaluating On-Machine Touch Trigger Probing of Workpieces",
+          "url": "https://www.nist.gov/publications/methods-practices-and-standards-evaluating-machine-touch-trigger-probing-workpieces",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Évaluation des mesures sur machine",
+            "en": "On-machine measurement assessment"
+          }
+        },
+        {
+          "id": "precision-machining-integration-17",
+          "title": "NIST — On-machine measurement use cases",
+          "url": "https://www.nist.gov/publications/machine-measurement-use-cases-and-information-machining-operations-0",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Cas d'usage et information métrologique",
+            "en": "Use cases and metrology information"
+          }
+        },
+        {
+          "id": "precision-machining-integration-18",
+          "title": "Renishaw — When do I probe?",
+          "url": "https://www.renishaw.com/en/when-do-i-probe--12477",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Cadre de contrôle de procédé du fabricant",
+            "en": "Manufacturer process-control framework"
+          }
+        },
+        {
+          "id": "precision-machining-integration-19",
+          "title": "NIST — A defect-driven diagnostic method for machine tool spindles",
+          "url": "https://www.nist.gov/publications/defect-driven-diagnostic-method-machine-tool-spindles",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Limites des indicateurs vibratoires simples",
+            "en": "Limits of simple vibration metrics"
+          }
+        },
+        {
+          "id": "precision-machining-integration-20",
+          "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+          "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Recherche en maintenance et métrologie",
+            "en": "Maintenance and metrology research"
+          }
+        },
+        {
+          "id": "precision-machining-integration-21",
+          "title": "NIST — Prognostics, Health Management, and Control",
+          "url": "https://www.nist.gov/programs-projects/prognostics-health-management-and-control-phmc",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Diagnostic des axes et cellules",
+            "en": "Axis and workcell diagnostics"
+          }
+        },
+        {
+          "id": "precision-machining-integration-22",
+          "title": "NIST — Augmented Intelligence for Manufacturing Systems",
+          "url": "https://www.nist.gov/programs-projects/augmented-intelligence-manufacturing-systems-aims",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Validation des modèles et jumeaux numériques",
+            "en": "Model and digital twin validation"
+          }
+        },
+        {
+          "id": "precision-machining-integration-23",
+          "title": "Siemens — Retrofit for Machine Tools",
+          "url": "https://www.siemens.com/fr-fr/products/industrial-sustainability-services/retrofit-machine-tools/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Exemple industriel de modernisation",
+            "en": "Industrial retrofit example"
+          }
+        },
+        {
+          "id": "precision-machining-integration-24",
+          "title": "ISO 230-1:2012 — Geometric accuracy",
+          "url": "https://committee.iso.org/standard/46449.html?browse=ics",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice d'essais géométriques quasi statiques",
+            "en": "Record of quasi-static geometric tests"
+          }
+        },
+        {
+          "id": "precision-machining-integration-25",
+          "title": "ISO 10791-1:2015 — Horizontal spindle geometric tests",
+          "url": "https://www.iso.org/standard/54729.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice des essais géométriques",
+            "en": "Geometric test record"
+          }
+        },
+        {
+          "id": "precision-machining-integration-26",
+          "title": "ISO 10791-6:2014 — Accuracy of speeds and interpolations",
+          "url": "https://www.iso.org/standard/46440.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice des essais cinématiques",
+            "en": "Kinematic test record"
+          }
+        },
+        {
+          "id": "precision-machining-integration-27",
+          "title": "ISO 16090-1:2022 — Machine tools safety",
+          "url": "https://www.iso.org/standard/81558.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice des exigences de sécurité",
+            "en": "Safety requirements record"
+          }
+        },
+        {
+          "id": "precision-machining-integration-28",
+          "title": "NIST — Review of diagnostic and prognostic capabilities",
+          "url": "https://www.nist.gov/publications/review-diagnostic-and-prognostic-capabilities-and-best-practices-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Revue de la maintenance industrielle",
+            "en": "Industrial maintenance review"
+          }
+        },
+        {
+          "id": "precision-machining-integration-29",
+          "title": "NIST — Knowledge Extraction and Application",
+          "url": "https://www.nist.gov/programs-projects/knowledge-extraction-and-application",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Capitalisation des connaissances industrielles",
+            "en": "Industrial knowledge capture"
+          }
+        },
+        {
+          "id": "precision-machining-integration-30",
+          "title": "NIST — Use Case Development to Advance Monitoring, Diagnostics, and Prognostics",
+          "url": "https://www.nist.gov/publications/use-case-development-advance-monitoring-diagnostics-and-prognostics-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Cas d'usage en maintenance",
+            "en": "Maintenance use cases"
           }
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "version": "0.3.27",
+  "version": "0.3.28",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -8697,6 +8697,126 @@
         {
           "title": "Chatter detection in milling processes — review",
           "url": "https://link.springer.com/article/10.1007/s00170-023-10969-2"
+        },
+        {
+          "title": "FreeCAD — CAM Workbench",
+          "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Workbench.md"
+        },
+        {
+          "title": "FreeCAD — CAM Post",
+          "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/CAM_Post.md"
+        },
+        {
+          "title": "LinuxCNC — Stable documentation",
+          "url": "https://linuxcnc.org/docs/stable/html/"
+        },
+        {
+          "title": "LinuxCNC — User introduction",
+          "url": "https://www.linuxcnc.org/docs/stable/html/user/user-intro.html"
+        },
+        {
+          "title": "LinuxCNC — Integrator concepts",
+          "url": "https://www.linuxcnc.org/docs/html/config/integrator-concepts.html"
+        },
+        {
+          "title": "PLCopen — Training certification",
+          "url": "https://www.plcopen.org/certification/training/"
+        },
+        {
+          "title": "MTConnect Institute — Standard",
+          "url": "https://mtconnect.org/"
+        },
+        {
+          "title": "OPC Foundation — Machine Tools, Part 1",
+          "url": "https://reference.opcfoundation.org/specs/OPC-40501-1/full"
+        },
+        {
+          "title": "OPC Foundation — OPC UA for Machinery",
+          "url": "https://opcfoundation.org/markets-collaboration/opc-ua-for-machinery/"
+        },
+        {
+          "title": "umati — Machine tools",
+          "url": "https://umati.org/industries_machine-tools/"
+        },
+        {
+          "title": "NIST — Digital Thread for Smart Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing"
+        },
+        {
+          "title": "NIST — Effect of the Additive Manufacturing Process on Cutting Forces in Hybrid Manufacturing",
+          "url": "https://www.nist.gov/publications/effect-additive-manufacturing-process-cutting-forces-hybrid-manufacturing"
+        },
+        {
+          "title": "IEEE — Hybrid Additive–Subtractive Manufacturing review",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11642924"
+        },
+        {
+          "title": "Haas — Robotic Pallet Loaders",
+          "url": "https://www.haascnc.com/machines/automation-systems/automation-models/robotic-pallet-loaders.html"
+        },
+        {
+          "title": "Haas — Modular Robotic Pallet Loading System",
+          "url": "https://www.haascnc.com/Community/Events/IMTS_booth/pdps/umc-750_MRPL.html"
+        },
+        {
+          "title": "NIST — Methods, Practices, and Standards for Evaluating On-Machine Touch Trigger Probing of Workpieces",
+          "url": "https://www.nist.gov/publications/methods-practices-and-standards-evaluating-machine-touch-trigger-probing-workpieces"
+        },
+        {
+          "title": "NIST — On-machine measurement use cases",
+          "url": "https://www.nist.gov/publications/machine-measurement-use-cases-and-information-machining-operations-0"
+        },
+        {
+          "title": "Renishaw — When do I probe?",
+          "url": "https://www.renishaw.com/en/when-do-i-probe--12477"
+        },
+        {
+          "title": "NIST — A defect-driven diagnostic method for machine tool spindles",
+          "url": "https://www.nist.gov/publications/defect-driven-diagnostic-method-machine-tool-spindles"
+        },
+        {
+          "title": "NIST — Monitoring, Diagnostics and Prognostics for Manufacturing Operations",
+          "url": "https://www.nist.gov/programs-projects/monitoring-diagnostics-and-prognostics-manufacturing-operations"
+        },
+        {
+          "title": "NIST — Prognostics, Health Management, and Control",
+          "url": "https://www.nist.gov/programs-projects/prognostics-health-management-and-control-phmc"
+        },
+        {
+          "title": "NIST — Augmented Intelligence for Manufacturing Systems",
+          "url": "https://www.nist.gov/programs-projects/augmented-intelligence-manufacturing-systems-aims"
+        },
+        {
+          "title": "Siemens — Retrofit for Machine Tools",
+          "url": "https://www.siemens.com/fr-fr/products/industrial-sustainability-services/retrofit-machine-tools/"
+        },
+        {
+          "title": "ISO 230-1:2012 — Geometric accuracy",
+          "url": "https://committee.iso.org/standard/46449.html?browse=ics"
+        },
+        {
+          "title": "ISO 10791-1:2015 — Horizontal spindle geometric tests",
+          "url": "https://www.iso.org/standard/54729.html"
+        },
+        {
+          "title": "ISO 10791-6:2014 — Accuracy of speeds and interpolations",
+          "url": "https://www.iso.org/standard/46440.html"
+        },
+        {
+          "title": "ISO 16090-1:2022 — Machine tools safety",
+          "url": "https://www.iso.org/standard/81558.html"
+        },
+        {
+          "title": "NIST — Review of diagnostic and prognostic capabilities",
+          "url": "https://www.nist.gov/publications/review-diagnostic-and-prognostic-capabilities-and-best-practices-manufacturing"
+        },
+        {
+          "title": "NIST — Knowledge Extraction and Application",
+          "url": "https://www.nist.gov/programs-projects/knowledge-extraction-and-application"
+        },
+        {
+          "title": "NIST — Use Case Development to Advance Monitoring, Diagnostics, and Prognostics",
+          "url": "https://www.nist.gov/publications/use-case-development-advance-monitoring-diagnostics-and-prognostics-manufacturing"
         }
       ],
       "sections": [
@@ -8847,6 +8967,87 @@
             62,
             16,
             30
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. De la commande numérique aux architectures ouvertes",
+            "en": "XI. From numerical control to open architectures"
+          },
+          "body": {
+            "fr": "Les documents LinuxCNC et FreeCAD illustrent l'évolution vers des outils logiciels librement documentés et modifiables. L'intégration matérielle et la validation demeurent des fonctions distinctes de la disponibilité du code.",
+            "en": "LinuxCNC and FreeCAD documentation illustrates the evolution towards openly documented and modifiable software tools. Hardware integration and validation remain distinct from code availability."
+          },
+          "refs": [
+            65,
+            66,
+            67,
+            68
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. L'atelier et le langage commun des machines",
+            "en": "XII. The workshop and a common machine language"
+          },
+          "body": {
+            "fr": "MTConnect, OPC UA et les travaux du NIST sur le fil numérique illustrent la convergence des échanges de données de fabrication. Ces initiatives répondent à des besoins différents et ne constituent pas une commande universelle.",
+            "en": "MTConnect, OPC UA and NIST digital-thread work illustrate convergence in manufacturing data exchange. These initiatives address different needs and do not constitute a universal controller."
+          },
+          "refs": [
+            71,
+            72,
+            73,
+            75
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. La fabrication hybride et les cellules intégrées",
+            "en": "XIII. Hybrid manufacturing and integrated workcells"
+          },
+          "body": {
+            "fr": "Les recherches sur l'association de procédés additifs et soustractifs et les systèmes de manutention robotisée documentent l'intégration progressive des opérations. Leurs performances doivent être évaluées dans le contexte de la cellule complète.",
+            "en": "Research into combined additive and subtractive processes and robotic handling systems documents progressive integration of operations. Performance must be evaluated in the context of the whole workcell."
+          },
+          "refs": [
+            76,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. De l'inspection à la maintenance fondée sur l'état",
+            "en": "XIV. From inspection to condition-based maintenance"
+          },
+          "body": {
+            "fr": "Les publications du NIST sur le palpage, le diagnostic des broches et la maintenance prédictive documentent le passage de mesures ponctuelles à un suivi de l'état. Le rétrofit prolonge la vie des équipements lorsque la requalification est démontrée.",
+            "en": "NIST publications on probing, spindle diagnostics and predictive maintenance document the shift from spot measurements to condition tracking. Retrofit extends equipment life when requalification is demonstrated."
+          },
+          "refs": [
+            80,
+            83,
+            84,
+            87
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Synthèse : de la mécanique d'atelier à la production traçable",
+            "en": "XV. Synthesis: from workshop mechanics to traceable production"
+          },
+          "body": {
+            "fr": "Les trois campagnes relient les fondations mécaniques, les procédés de précision et les systèmes numériques. Les normes d'essai et les travaux de métrologie constituent des cadres de vérification, non une démonstration d'autonomie industrielle de Lux Ferox.",
+            "en": "The three campaigns link mechanical foundations, precision processes and digital systems. Test standards and metrology research provide verification frameworks, not a demonstration of Lux Ferox industrial autonomy."
+          },
+          "refs": [
+            75,
+            88,
+            90,
+            91,
+            93
           ]
         }
       ]
