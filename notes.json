@@ -599,6 +599,597 @@
       "date": "2026-12-04",
       "version": "1.0",
       "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-009",
+      "slug": "entropie-information",
+      "book": "daemon",
+      "title": {
+        "fr": "Entropie de Shannon et information des agents",
+        "en": "Shannon entropy and agent information"
+      },
+      "description": {
+        "fr": "Mesurer l’incertitude d’une distribution sans la confondre avec la connaissance.",
+        "en": "Measuring distributional uncertainty without conflating it with knowledge."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Définition",
+            "en": "Definition"
+          },
+          "text": {
+            "fr": "Pour une variable discrète X de probabilités pᵢ, H(X) = −Σ pᵢ log₂(pᵢ), avec 0 log₂ 0 = 0. L’unité est le bit. L’entropie atteint log₂(n) pour n issues équiprobables. Elle décrit une distribution et non la vérité des messages.",
+            "en": "For a discrete variable X with probabilities pᵢ, H(X) = −Σ pᵢ log₂(pᵢ), with 0 log₂ 0 = 0. The unit is the bit. Entropy reaches log₂(n) for n equiprobable outcomes. It describes a distribution, not message truth."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple calculé",
+            "en": "Worked example"
+          },
+          "text": {
+            "fr": "Une variable binaire équilibrée possède H = 1 bit. Pour p = (0,9 ; 0,1), H ≈ 0,469 bit. Une distribution concentrée est moins incertaine ; une prédiction très confiante peut néanmoins être erronée.",
+            "en": "A balanced binary variable has H = 1 bit. For p = (0.9, 0.1), H ≈ 0.469 bit. A concentrated distribution has lower uncertainty; a highly confident prediction may still be wrong."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Boucle de rétroaction",
+            "en": "Feedback loop"
+          },
+          "text": {
+            "fr": "Dans un modèle d’agent, les observations modifient une estimation et les actions modifient potentiellement les observations futures. Une boucle peut être décrite par x(t+1) = F(x(t),u(t),w(t)) et y(t) = G(x(t),v(t)), avec état x, action u, perturbations w et v et observation y. La stabilité dépend des fonctions et des hypothèses, pas seulement de l’entropie.",
+            "en": "In an agent model, observations update estimates and actions may change future observations. A loop can be expressed as x(t+1) = F(x(t),u(t),w(t)) and y(t) = G(x(t),v(t)), with state x, action u, disturbances w and v, and observation y. Stability depends on functions and assumptions, not entropy alone."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Exemples théoriques, sans mesure de conscience ni résultat expérimental DÆMON.",
+        "en": "Theoretical examples, without consciousness measurement or DÆMON experimental results."
+      },
+      "sources": [
+        {
+          "title": "Shannon, A Mathematical Theory of Communication (1948), part I",
+          "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-010",
+      "slug": "identite-federation",
+      "book": "daemon",
+      "title": {
+        "fr": "Identité numérique, authentification et fédération",
+        "en": "Digital identity, authentication and federation"
+      },
+      "description": {
+        "fr": "Distinguer preuve d’identité, authentification et autorisation dans une architecture distribuée.",
+        "en": "Separating identity proofing, authentication and authorization in a distributed architecture."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Trois dimensions",
+            "en": "Three dimensions"
+          },
+          "text": {
+            "fr": "Le NIST SP 800-63-4 distingue les niveaux d’assurance relatifs à la preuve d’identité (IAL), à l’authentification (AAL) et à la fédération (FAL). Ces dimensions répondent à des risques différents ; un niveau élevé dans l’une ne garantit pas les autres.",
+            "en": "NIST SP 800-63-4 distinguishes assurance levels for identity proofing (IAL), authentication (AAL) and federation (FAL). These address different risks; high assurance in one dimension does not guarantee the others."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Modèle logique",
+            "en": "Logical model"
+          },
+          "text": {
+            "fr": "Pour une requête abstraite r, une décision d’accès peut être représentée par Permit(r) = Authenticated(r) ∧ Authorized(r) ∧ ValidContext(r). Ce prédicat est un modèle pédagogique : chaque terme doit être défini par une politique, et un résultat positif ne démontre pas la justesse de l’action demandée.",
+            "en": "For an abstract request r, an access decision can be represented as Permit(r) = Authenticated(r) ∧ Authorized(r) ∧ ValidContext(r). This is a teaching model: each term requires a policy definition, and a positive result does not establish that the requested action is correct."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Portée d’une fédération",
+            "en": "Federation scope"
+          },
+          "text": {
+            "fr": "Une assertion transmise entre domaines possède un émetteur, un destinataire et des conditions de validité. La fédération facilite l’échange de preuves mais ne supprime pas la responsabilité de l’organisation qui prend la décision. Les identités d’agents logiciels ne sont pas automatiquement couvertes par un cadre destiné aux usagers humains.",
+            "en": "An assertion exchanged across domains has an issuer, recipient and validity conditions. Federation supports evidence exchange but does not remove responsibility from the organization making the decision. Software agent identities are not automatically covered by a framework intended for human users."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Modèle conceptuel ; aucune certification NIST ou conformité de DÆMON revendiquée.",
+        "en": "Conceptual model; no NIST certification or DÆMON compliance claimed."
+      },
+      "sources": [
+        {
+          "title": "NIST SP 800-63-4, Digital Identity Guidelines",
+          "url": "https://csrc.nist.gov/pubs/sp/800/63/4/final"
+        },
+        {
+          "title": "NIST SP 800-63C-4, Federation and Assertions",
+          "url": "https://csrc.nist.gov/pubs/sp/800/63/C/4/final"
+        }
+      ],
+      "related": [
+        "technology/daemon"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-011",
+      "slug": "calcul-guerre-froide",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Calcul électronique et institutions de la guerre froide",
+        "en": "Electronic computing and Cold War institutions"
+      },
+      "description": {
+        "fr": "Étudier la coévolution des calculateurs, organisations et réseaux de communication.",
+        "en": "Studying the coevolution of computers, organizations and communications networks."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Repères historiques",
+            "en": "Historical landmarks"
+          },
+          "text": {
+            "fr": "La chronologie du Computer History Museum permet de suivre le passage des machines électroniques de première génération aux ordinateurs transistorisés et aux grands systèmes en réseau. Les usages scientifiques, administratifs et militaires ont coexisté et influencé les investissements.",
+            "en": "The Computer History Museum timeline traces first-generation electronic machines through transistorized computers and large networked systems. Scientific, administrative and military uses coexisted and influenced investment."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "L’infrastructure et non la machine seule",
+            "en": "Infrastructure beyond the machine"
+          },
+          "text": {
+            "fr": "Le projet historique SAGE illustre le changement d’échelle des systèmes informatiques en réseau. Son intérêt historique tient à l’intégration organisationnelle, aux communications et à la coordination de ressources informatiques. Il ne faut pas attribuer toute innovation civile ultérieure à un seul programme.",
+            "en": "The historical SAGE project illustrates the changing scale of networked computing. Its historical interest lies in organizational integration, communications and coordination of computing resources. Subsequent civilian innovation cannot all be attributed to one program."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Critères de comparaison",
+            "en": "Comparison criteria"
+          },
+          "text": {
+            "fr": "Une comparaison historique distingue date de conception, mise en service, diffusion et retrait. Les métriques comme capacité mémoire, débit, fiabilité et coût ne sont comparables qu’avec leur unité et leur contexte. Les performances nominales ne représentent pas nécessairement les performances d’un système installé.",
+            "en": "Historical comparison distinguishes design, commissioning, adoption and retirement dates. Metrics such as memory, throughput, reliability and cost require units and context. Nominal performance does not necessarily describe installed systems."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Histoire des infrastructures ; aucune procédure opérationnelle de défense ou de renseignement.",
+        "en": "Infrastructure history; no operational defense or intelligence procedures."
+      },
+      "sources": [
+        {
+          "title": "Computer History Museum — Timeline of Computer History",
+          "url": "https://www.computerhistory.org/timeline/computers/"
+        },
+        {
+          "title": "NSA — Cryptologic History",
+          "url": "https://www.nsa.gov/history/cryptologic-history/"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "library"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-012",
+      "slug": "histoire-cryptologie-institutions",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Cryptologie et histoire institutionnelle du calcul",
+        "en": "Cryptology and the institutional history of computing"
+      },
+      "description": {
+        "fr": "Distinguer trajectoires techniques, fonds d’archives et récits institutionnels.",
+        "en": "Distinguishing technical trajectories, archival collections and institutional narratives."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Sources institutionnelles",
+            "en": "Institutional sources"
+          },
+          "text": {
+            "fr": "Les collections historiques de la NSA incluent des documents sur la cryptologie et les évolutions informatiques. Leur publication donne accès à des traces de l’histoire des institutions, mais leur sélection et leur commentaire doivent être considérés comme des éléments du contexte documentaire.",
+            "en": "NSA historical collections include records on cryptology and computing developments. Publication provides evidence of institutional history, but selection and commentary must be treated as part of the documentary context."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Chronologie à plusieurs dimensions",
+            "en": "Multidimensional chronology"
+          },
+          "text": {
+            "fr": "Une frise scientifique distingue la date d’invention, de brevet, de démonstration et d’adoption. L’existence d’une machine documentée ne démontre pas sa disponibilité générale. Les archives d’une institution et les collections de musées constituent des ensembles complémentaires, pas nécessairement indépendants.",
+            "en": "A scientific timeline distinguishes invention, patent, demonstration and adoption dates. A documented machine does not establish widespread availability. Institutional archives and museum collections provide complementary, not necessarily independent, evidence."
+          },
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Normalisation des comparaisons",
+            "en": "Normalizing comparisons"
+          },
+          "text": {
+            "fr": "Pour un corpus de N notices, une proportion de notices documentées par source primaire s’écrit n/N. À titre d’exemple, 15 notices sur 20 donnent 75 %. Ce taux décrit seulement la couverture du corpus sélectionné, pas la proportion réelle d’innovations d’une institution.",
+            "en": "For N records, the proportion supported by primary sources is n/N. For example, 15 of 20 records yield 75%. This measures coverage of the selected corpus, not the institution’s true share of innovations."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Exemple numérique fictif, sans inventaire historique exhaustif ni attribution causale.",
+        "en": "Illustrative numerical example, without exhaustive historical inventory or causal attribution."
+      },
+      "sources": [
+        {
+          "title": "NSA — Cryptologic History",
+          "url": "https://www.nsa.gov/history/cryptologic-history/"
+        },
+        {
+          "title": "NSA — Declassification and Transparency",
+          "url": "https://www.nsa.gov/serve-from-netstorage/news-features/declassified-documents/index.html"
+        },
+        {
+          "title": "Computer History Museum — Computers",
+          "url": "https://www.computerhistory.org/timeline/computers/"
+        }
+      ],
+      "related": [
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-013",
+      "slug": "metrologie-incertitudes",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Métrologie : budget d’incertitude et résultats instrumentaux",
+        "en": "Metrology: uncertainty budgets and instrument results"
+      },
+      "description": {
+        "fr": "Interpréter une mesure avec son modèle et ses incertitudes.",
+        "en": "Interpreting measurements with their model and uncertainties."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Mesurande et modèle",
+            "en": "Measurand and model"
+          },
+          "text": {
+            "fr": "Le GUM décrit l’expression de l’incertitude associée à un résultat de mesure. Pour y = f(x₁,…,xₙ), une approximation au premier ordre utilise les coefficients de sensibilité ∂f/∂xᵢ. Les évaluations de type A et B désignent des méthodes d’évaluation, non une opposition simple entre erreurs aléatoires et systématiques.",
+            "en": "The GUM describes expression of uncertainty associated with a measurement result. For y = f(x₁,…,xₙ), a first-order approximation uses sensitivity coefficients ∂f/∂xᵢ. Type A and B refer to evaluation methods, not a simple division between random and systematic errors."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple calculé",
+            "en": "Worked example"
+          },
+          "text": {
+            "fr": "Pour la différence de deux températures indépendantes avec incertitudes-types de 0,3 K et 0,4 K, l’incertitude-type composée est √(0,3² + 0,4²) = 0,5 K. Une incertitude élargie avec k = 2 vaut 1 K ; la couverture probabiliste dépend des hypothèses de distribution. Une covariance non nulle modifie le calcul.",
+            "en": "For the difference between two independent temperatures with standard uncertainties of 0.3 K and 0.4 K, the combined standard uncertainty is √(0.3² + 0.4²) = 0.5 K. Expanded uncertainty with k = 2 is 1 K; probabilistic coverage depends on distributional assumptions. Nonzero covariance changes the calculation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Traçabilité des résultats",
+            "en": "Result traceability"
+          },
+          "text": {
+            "fr": "Une mesure exploitable doit indiquer l’unité, le mesurande, les conditions, l’étalonnage disponible et la méthode d’évaluation de l’incertitude. Une valeur présentant plusieurs décimales n’est pas nécessairement précise. La publication d’un chiffre seul ne permet pas de reconstituer son budget d’incertitude.",
+            "en": "A usable measurement identifies units, measurand, conditions, available calibration and uncertainty evaluation method. A value with multiple decimal places is not necessarily precise. Publishing a number alone does not reconstruct its uncertainty budget."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Exemple pédagogique de thermométrie, sans estimation de performance ou de trajectoire d’un UAP réel.",
+        "en": "Teaching example in thermometry, without estimating performance or trajectories of a real UAP."
+      },
+      "sources": [
+        {
+          "title": "JCGM 100:2008 — Guide to the Expression of Uncertainty in Measurement",
+          "url": "https://doi.org/10.59161/JCGM100-2008E"
+        }
+      ],
+      "related": [
+        "technology/skywatch",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-014",
+      "slug": "echantillonnage-repliement",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Échantillonnage et repliement spectral",
+        "en": "Sampling and aliasing"
+      },
+      "description": {
+        "fr": "Comprendre les limites de la numérisation à partir d’un signal de laboratoire.",
+        "en": "Understanding digitization limits through a laboratory signal."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Le modèle idéal",
+            "en": "The ideal model"
+          },
+          "text": {
+            "fr": "L’échantillonnage uniforme d’un signal de bande de base limité à B hertz exige, pour une reconstruction idéale sans ambiguïté, une fréquence d’échantillonnage supérieure à 2B. Les signaux réels et les filtres non idéaux exigent une marge ; la fréquence de Nyquist est fₛ/2.",
+            "en": "Uniform sampling of a baseband signal limited to B hertz requires a sampling frequency above 2B for unambiguous ideal reconstruction. Real signals and nonideal filters require margin; the Nyquist frequency is fₛ/2."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple de laboratoire",
+            "en": "Laboratory example"
+          },
+          "text": {
+            "fr": "Un signal sinusoïdal de 7 Hz échantillonné à 10 Hz peut apparaître comme une oscillation de 3 Hz dans les échantillons, à une convention de phase près. Cet exemple synthétique illustre une ambiguïté de représentation et non un mouvement physique réel.",
+            "en": "A 7 Hz sinusoid sampled at 10 Hz can appear as a 3 Hz oscillation in the samples, up to phase convention. This synthetic example demonstrates representational ambiguity, not real physical motion."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Interprétation des enregistrements",
+            "en": "Interpreting recordings"
+          },
+          "text": {
+            "fr": "La fréquence d’acquisition, les transformations numériques et la durée d’enregistrement affectent le contenu spectral observable. L’analyse d’une séquence publiée sans métadonnées suffisantes ne permet pas nécessairement d’établir l’origine d’une fréquence apparente.",
+            "en": "Acquisition frequency, digital transformations and recording duration affect observable spectral content. Analysis of a published sequence without adequate metadata may not establish the origin of an apparent frequency."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Illustration de traitement du signal ; aucun diagnostic d’un enregistrement UAP particulier.",
+        "en": "Signal-processing illustration; no diagnosis of any particular UAP recording."
+      },
+      "sources": [
+        {
+          "title": "NIST — Properties of Signal Sources, section 10",
+          "url": "https://tf.nist.gov/phase/Properties/ten.htm"
+        }
+      ],
+      "related": [
+        "technology/skywatch"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-015",
+      "slug": "collagene-anisotropie",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Collagène, anisotropie et mécanique des cuirs",
+        "en": "Collagen, anisotropy and leather mechanics"
+      },
+      "description": {
+        "fr": "Relier structure fibreuse, mesures mécaniques et conservation des matériaux organiques.",
+        "en": "Connecting fibrous structure, mechanical measurements and organic-material conservation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Structure et orientation",
+            "en": "Structure and orientation"
+          },
+          "text": {
+            "fr": "Les études par diffusion des rayons X aux petits angles (SAXS) montrent que l’organisation des fibrilles de collagène est liée aux propriétés mécaniques des cuirs. Les observations sous traction révèlent des réorientations de fibrilles. Il n’existe donc pas un module universel applicable à tous les cuirs.",
+            "en": "Small-angle X-ray scattering (SAXS) studies show a relationship between collagen fibril organization and leather mechanical properties. Observations under tension reveal fibril reorientation. There is therefore no universal modulus applicable to all leather."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Grandeurs mécaniques",
+            "en": "Mechanical quantities"
+          },
+          "text": {
+            "fr": "La contrainte nominale en traction est σ = F/A₀ et la déformation nominale ε = ΔL/L₀. Dans un domaine linéaire idéal, E = σ/ε. Pour un matériau non linéaire et dépendant de l’humidité, un module apparent n’est interprétable qu’avec le domaine de mesure et les conditions.",
+            "en": "Nominal tensile stress is σ = F/A₀ and nominal strain ε = ΔL/L₀. In an ideal linear regime, E = σ/ε. For nonlinear, moisture-dependent materials, an apparent modulus is interpretable only with measurement range and conditions."
+          },
+          "refs": [
+            3,
+            4
+          ]
+        },
+        {
+          "title": {
+            "fr": "Conservation et interprétation",
+            "en": "Conservation and interpretation"
+          },
+          "text": {
+            "fr": "L’humidité modifie l’organisation et la rigidité des cuirs ; les résultats mécaniques doivent être associés aux conditions de conditionnement des échantillons. Les valeurs d’un article ne sont pas automatiquement transférables à un objet ancien ou à un autre traitement de peau.",
+            "en": "Humidity affects leather structure and stiffness; mechanical results must be associated with sample conditioning. Values from one study cannot automatically be transferred to an antique object or a different skin treatment."
+          },
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Science des matériaux et lecture critique ; aucune recommandation d’optimisation de fouet ni essai sur une pièce de collection.",
+        "en": "Materials science and critical reading; no whip optimization recommendation or testing on a collection object."
+      },
+      "sources": [
+        {
+          "title": "Collagen fibril alignment and deformation during tensile strain of leather",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22233427/"
+        },
+        {
+          "title": "Collagen orientation and leather strength for selected mammals",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23298142/"
+        },
+        {
+          "title": "Effect of collagen packing and moisture content on leather stiffness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30340070/"
+        },
+        {
+          "title": "OpenStax — Stress, Strain, and Elastic Modulus",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-016",
+      "slug": "tribologie-interfaces",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Tribologie : frottement, usure et interfaces organiques",
+        "en": "Tribology: friction, wear and organic interfaces"
+      },
+      "description": {
+        "fr": "Introduire la mécanique du contact dans l’étude du patrimoine artisanal.",
+        "en": "Introducing contact mechanics in the study of craft heritage."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle de frottement",
+            "en": "Friction model"
+          },
+          "text": {
+            "fr": "Dans le modèle élémentaire de Coulomb, le frottement statique est borné par μₛN et le frottement cinétique est approché par μₖN, où N désigne la force normale. Les coefficients sont des paramètres empiriques de la paire de surfaces et non des constantes universelles du matériau.",
+            "en": "In the elementary Coulomb model, static friction is bounded by μₛN and kinetic friction is approximated by μₖN, where N is normal force. Coefficients are empirical parameters of the surface pair, not universal material constants."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple sur un bloc inerte",
+            "en": "Example using an inert block"
+          },
+          "text": {
+            "fr": "Pour un bloc de laboratoire soumis à une force normale de 10 N avec μₖ = 0,2, le modèle donne un frottement cinétique de 2 N. Ce calcul fictif illustre la relation dimensionnelle ; il ne décrit pas le comportement complexe de matériaux souples et poreux.",
+            "en": "For a laboratory block under a normal force of 10 N with μₖ = 0.2, the model gives 2 N kinetic friction. This hypothetical calculation illustrates the dimensional relationship; it does not describe the complex behavior of flexible porous materials."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Usure et patrimoine",
+            "en": "Wear and heritage"
+          },
+          "text": {
+            "fr": "Le frottement et l’usure sont distincts : l’un concerne les forces tangentielles et l’autre la modification ou perte de matière. L’observation des surfaces d’un objet patrimonial peut documenter son état, mais une trace d’usure ne suffit pas à identifier son usage historique. L’humidité, le stockage et les traitements antérieurs peuvent intervenir.",
+            "en": "Friction and wear differ: one concerns tangential forces and the other material modification or loss. Surface observations on a heritage object can document its condition, but a wear mark alone does not identify historical use. Humidity, storage and earlier treatments may contribute."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Modèle de contact simplifié et conservation préventive ; aucune procédure de fabrication ou d’amélioration d’un fouet.",
+        "en": "Simplified contact model and preventive conservation; no whip manufacturing or optimization procedure."
+      },
+      "sources": [
+        {
+          "title": "OpenStax — University Physics, Friction",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+        },
+        {
+          "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
     }
   ]
 }
