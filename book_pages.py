@@ -88,7 +88,14 @@ def render_book(l,b,d,local,url,identity):
         body+=f'<h3>{"Thèmes" if fr else "Subjects"}</h3><ul>'+''.join(f'<li>{h(t)}</li>' for t in b['themes'][l])+'</ul>'
     if b.get('release'):
         body+=f'<p><strong>{h(b["release"]["format"][l])}</strong> · {h(display_date(l,b["release"]["date"]))}</p>'
+    if b.get('audience'):
+        body+=f'<h3>{"À qui s’adresse cet ouvrage ?" if fr else "Who is this book for?"}</h3><p>{h(b["audience"][l])}</p>'
     body+='</section>'
+    if b.get('editorial_notes'):
+        body+=f'<section class="section"><h2>{"Repères de lecture et contexte" if fr else "Reading context and background"}</h2><p class="muted">{"Présentation éditoriale originale du portail, non extraite du livre." if fr else "Original editorial background for the website, not a book excerpt."}</p>'
+        for note in b['editorial_notes']:
+            body+=f'<h3>{h(note["title"][l])}</h3><p>{h(note["text"][l])}</p>'
+        body+='</section>'
     body+=f'<section class="section"><h2>{"Éditions et liens de lecture" if fr else "Editions and reading links"}</h2><div class="grid">'
     eds=[]
     for el,e in edition_rows(b):
@@ -113,7 +120,8 @@ def render_book(l,b,d,local,url,identity):
             record['numberOfPages']=e['pages']
         links=[]
         if e.get('amazon'):
-            links.append(f'<a class="button" href="{h(e["amazon"])}">Amazon ↗</a>')
+            action=({'paperback':'Commander le broché sur Amazon','kindle':'Lire sur Kindle via Amazon'} if fr else {'paperback':'Order paperback on Amazon','kindle':'Read on Kindle via Amazon'}).get(fmt,'Voir sur Amazon' if fr else 'View on Amazon')
+            links.append(f'<a class="button" href="{h(e["amazon"])}">{h(action)} ({el.upper()}) ↗</a>')
             record['sameAs']=[e['amazon']]
         for i,g in enumerate(e.get('goodreads',[]),1):
             links.append(f'<a class="button ghost" href="{h(g)}">Goodreads{(" "+str(i)) if len(e["goodreads"])>1 else ""} ↗</a>')
@@ -160,4 +168,10 @@ def render_book(l,b,d,local,url,identity):
         body+='</ul></section>'
     body+=f'<p><a class="button ghost" href="{h(local(d,l+"/books"))}">{"Retour au catalogue" if fr else "Back to catalogue"}</a></p>'
     schema={'@type':'Book','@id':workid,'name':b['title']['fr'],'alternateName':b['title']['en'],'author':{'@id':identity},'description':b['description'][l],'workExample':eds}
+    schema['url']=url(l,s)
+    schema['name']=title
+    other='en' if fr else 'fr'
+    schema['alternateName']=b['title'][other]+(' — '+b['subtitle'][other] if b.get('subtitle') else '')
+    if b.get('release'):
+        schema['datePublished']=b['release']['date']
     return body,schema

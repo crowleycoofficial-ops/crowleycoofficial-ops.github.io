@@ -119,6 +119,17 @@
           "fr": "Dépôts et projets logiciels",
           "en": "Software repositories and projects"
         }
+      },
+      {
+        "id": "amazon-author",
+        "group": "research",
+        "label": "Amazon — François Mathieu",
+        "url": "https://www.amazon.com/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9",
+        "description": {
+          "fr": "Page auteur et publications Amazon",
+          "en": "Amazon author page and publications"
+        },
+        "sameAs": true
       }
     ]
   },
@@ -237,6 +248,20 @@
             "fr": "Technologies et intelligence artificielle",
             "en": "Technology and artificial intelligence"
           }
+        },
+        {
+          "route": "about",
+          "title": {
+            "fr": "Parcours et profils de l’auteur",
+            "en": "Author background and profiles"
+          }
+        },
+        {
+          "route": "research",
+          "title": {
+            "fr": "Publications et recherche indépendante",
+            "en": "Publications and independent research"
+          }
         }
       ],
       "related": [
@@ -275,7 +300,47 @@
           "width": 1570,
           "height": 2048
         }
-      }
+      },
+      "seo_description": {
+        "fr": "DÆMON, de François Mathieu : cryptographie autonome, signatures, identité numérique, architectures de confiance et sécurité post-quantique des agents logiciels.",
+        "en": "DÆMON by François Mathieu explores autonomous cryptography, digital signatures, identity, trust architectures and post-quantum security for software agents."
+      },
+      "audience": {
+        "fr": "Lecteurs intéressés par la cryptographie appliquée, les systèmes distribués, l’ingénierie logicielle et les agents autonomes.",
+        "en": "Readers interested in applied cryptography, distributed systems, software engineering and autonomous agents."
+      },
+      "editorial_notes": [
+        {
+          "title": {
+            "fr": "La confiance comme problème d’ingénierie",
+            "en": "Trust as an engineering problem"
+          },
+          "text": {
+            "fr": "Une signature numérique permet de contrôler l’intégrité et l’origine d’un message au regard d’une clé ; elle ne garantit pas la vérité de son contenu. Dans un système d’agents, l’authentification doit donc rester distincte de l’autorisation, de la vérification des actions et de la qualité des données.",
+            "en": "A digital signature checks integrity and origin relative to a key; it does not establish the truth of a message. Agent systems must therefore distinguish authentication from authorization, action verification and data quality."
+          }
+        },
+        {
+          "title": {
+            "fr": "De la théorie à la validation",
+            "en": "From theory to validation"
+          },
+          "text": {
+            "fr": "L’étude des protocoles exige des définitions précises, des hypothèses explicites, des tests reproductibles et une distinction entre spécification et preuve de fonctionnement. Les standards cryptographiques constituent des points de référence, non une garantie automatique de sécurité pour tout système qui les utilise.",
+            "en": "Protocol analysis requires precise definitions, explicit assumptions, reproducible tests and a distinction between specification and demonstrated operation. Cryptographic standards are reference points, not automatic guarantees of security for systems that use them."
+          }
+        },
+        {
+          "title": {
+            "fr": "Transition post-quantique",
+            "en": "Post-quantum transition"
+          },
+          "text": {
+            "fr": "Les évolutions de la cryptographie imposent de distinguer la sécurité d’une primitive de celle de son intégration : gestion des clés, négociation des algorithmes et interopérabilité demeurent des enjeux d’architecture.",
+            "en": "Cryptographic evolution requires separating primitive security from integration security. Key management, algorithm negotiation and interoperability remain architectural concerns."
+          }
+        }
+      ]
     },
     {
       "slug": "rocket-beast-complex",
@@ -356,7 +421,53 @@
       "cover_note": {
         "fr": "Illustration commune aux éditions française et anglaise, fournie par l’auteur.",
         "en": "Shared cover illustration for the French and English editions, supplied by the author."
-      }
+      },
+      "seo_description": {
+        "fr": "La Fusée, la Bête et le Complexe, de François Mathieu : histoire du renseignement, institutions, transformations technologiques et intelligence artificielle.",
+        "en": "The Rocket, the Beast, and the Complex by François Mathieu examines intelligence history, institutions, technological change and artificial intelligence."
+      },
+      "audience": {
+        "fr": "Lecteurs d’histoire contemporaine, de géopolitique, d’histoire des sciences et du renseignement.",
+        "en": "Readers of contemporary history, geopolitics, history of science and intelligence studies."
+      },
+      "editorial_notes": [
+        {
+          "title": {
+            "fr": "Institutions et technologies",
+            "en": "Institutions and technology"
+          },
+          "text": {
+            "fr": "L’histoire du renseignement ne se réduit pas aux biographies d’espions. Elle implique des organisations, des chaînes de décision, des instruments de collecte et des contraintes de traitement de l’information. La comparaison historique permet de situer les changements techniques dans leurs contextes institutionnels.",
+            "en": "Intelligence history extends beyond biographies of spies. It involves organizations, decision chains, collection instruments and information-processing constraints. Historical comparison situates technological changes within their institutional contexts."
+          }
+        },
+        {
+          "title": {
+            "fr": "L’information comme infrastructure",
+            "en": "Information as infrastructure"
+          },
+          "text": {
+            "fr": "La collecte, le stockage, l’analyse et la circulation de l’information constituent des fonctions différentes. L’automatisation et l’intelligence artificielle soulèvent la question de la fiabilité des données, de la responsabilité et de la continuité des institutions.",
+            "en": "Collection, storage, analysis and circulation are different functions. Automation and artificial intelligence raise questions about data reliability, accountability and institutional continuity."
+          }
+        }
+      ],
+      "internal": [
+        {
+          "route": "about",
+          "title": {
+            "fr": "Parcours et profils de l’auteur",
+            "en": "Author background and profiles"
+          }
+        },
+        {
+          "route": "research",
+          "title": {
+            "fr": "Publications et recherche indépendante",
+            "en": "Publications and independent research"
+          }
+        }
+      ]
     },
     {
       "slug": "agency-wars",
@@ -420,7 +531,53 @@
       "cover_note": {
         "fr": "Couvertures française et anglaise fournies par l’auteur.",
         "en": "French and English cover artwork supplied by the author."
-      }
+      },
+      "seo_description": {
+        "fr": "OVNI : La guerre des agences, de François Mathieu. Témoignages, preuves, secrets d’État et enquête documentaire sur les institutions chargées des UAP.",
+        "en": "UAPs: The Agency Wars by François Mathieu examines witnesses, evidence, state secrets and institutions through documentary research on aerospace phenomena."
+      },
+      "audience": {
+        "fr": "Lecteurs intéressés par les OVNI/UAP, les archives publiques, l’histoire du renseignement et l’évaluation critique des sources.",
+        "en": "Readers interested in UAPs, public archives, intelligence history and critical source evaluation."
+      },
+      "editorial_notes": [
+        {
+          "title": {
+            "fr": "De l’observation au dossier",
+            "en": "From observation to record"
+          },
+          "text": {
+            "fr": "Une observation, un témoignage, une mesure instrumentale et une conclusion institutionnelle ne constituent pas le même type de preuve. Leur provenance, leur indépendance et leurs limites doivent être examinées séparément.",
+            "en": "An observation, witness statement, instrument reading and institutional conclusion are different forms of evidence. Their provenance, independence and limitations require separate evaluation."
+          }
+        },
+        {
+          "title": {
+            "fr": "Le rôle des institutions",
+            "en": "The role of institutions"
+          },
+          "text": {
+            "fr": "La circulation des dossiers dépend des mandats des organismes, de leurs méthodes et des règles de confidentialité. Une étude documentaire peut comparer ces dispositifs sans confondre absence de divulgation et démonstration d’une hypothèse particulière.",
+            "en": "Records circulate according to organizational mandates, methods and confidentiality rules. Documentary analysis can compare these arrangements without treating nondisclosure as proof of a particular hypothesis."
+          }
+        }
+      ],
+      "internal": [
+        {
+          "route": "about",
+          "title": {
+            "fr": "Parcours et profils de l’auteur",
+            "en": "Author background and profiles"
+          }
+        },
+        {
+          "route": "research",
+          "title": {
+            "fr": "Publications et recherche indépendante",
+            "en": "Publications and independent research"
+          }
+        }
+      ]
     },
     {
       "slug": "blood-to-spectacle",
@@ -473,6 +630,20 @@
             "fr": "Galerie des réalisations de l’atelier",
             "en": "Workshop portfolio"
           }
+        },
+        {
+          "route": "about",
+          "title": {
+            "fr": "Parcours et profils de l’auteur",
+            "en": "Author background and profiles"
+          }
+        },
+        {
+          "route": "research",
+          "title": {
+            "fr": "Publications et recherche indépendante",
+            "en": "Publications and independent research"
+          }
         }
       ],
       "covers": {
@@ -487,7 +658,37 @@
       "cover_note": {
         "fr": "Couverture définitive de l’édition française à venir.",
         "en": "Final French-edition cover forthcoming."
-      }
+      },
+      "seo_description": {
+        "fr": "Du sang au spectacle, de François Mathieu : histoire du fouet, culture matérielle, traditions artisanales, patrimoine et évolution vers les arts du spectacle.",
+        "en": "From Blood to Spectacle by François Mathieu explores whip history, material culture, craft traditions, heritage and the evolution of performance arts."
+      },
+      "audience": {
+        "fr": "Artisans, historiens de la culture matérielle, conservateurs, artistes de spectacle et lecteurs intéressés par le patrimoine technique.",
+        "en": "Craftspeople, material-culture historians, curators, performers and readers interested in technical heritage."
+      },
+      "editorial_notes": [
+        {
+          "title": {
+            "fr": "L’objet et ses contextes",
+            "en": "Objects and their contexts"
+          },
+          "text": {
+            "fr": "L’histoire matérielle du fouet invite à distinguer la forme de l’objet, son contexte social et les fonctions qui lui ont été attribuées. Les objets conservés dans les collections, les archives et les réalisations contemporaines fournissent des perspectives complémentaires.",
+            "en": "The material history of the whip distinguishes object form, social context and the functions attributed to it. Museum collections, archives and contemporary work offer complementary perspectives."
+          }
+        },
+        {
+          "title": {
+            "fr": "Le métier comme patrimoine",
+            "en": "Craft as heritage"
+          },
+          "text": {
+            "fr": "La fabrication artisanale mobilise une connaissance des matériaux, de la géométrie et des gestes. La galerie de l’atelier documente des réalisations personnelles et complète le catalogue bibliographique sans prétendre remplacer les sources historiques de l’ouvrage.",
+            "en": "Craftsmanship draws on knowledge of materials, geometry and skilled gestures. The workshop gallery documents personal work and complements the bibliographic catalogue without replacing the book’s historical sources."
+          }
+        }
+      ]
     }
   ]
 }
