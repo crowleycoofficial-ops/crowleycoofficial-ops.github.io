@@ -1,5 +1,7 @@
 """Bilingual editorial catalogue; identifiers are never inferred from unknown editions."""
 import re
+import hashlib
+from zipfile import ZipFile
 from datetime import date
 from html import escape as h
 
@@ -17,6 +19,50 @@ def edition_rows(book):
         for extra in entry.get('additional_formats',[]):
             yield lang, extra
 
+def publish_covers(root,out,books):
+    for book in books:
+        spec=book.get('covers')
+        if not spec:
+            continue
+        pack=root/spec['pack']
+        if not pack.is_file():
+            continue
+        if pack.stat().st_size>10_000_000:
+            raise ValueError('Cover pack exceeds size limit')
+        expected={spec[lang]['file'] for lang in ('fr','en')}
+        with ZipFile(pack) as archive:
+            entries=archive.infolist()
+            if len(entries)!=len(expected) or {i.filename for i in entries}!=expected or sum(i.file_size for i in entries)>10_000_000:
+                raise ValueError('Unexpected cover pack inventory')
+            images={}
+            for lang in ('fr','en'):
+                item=spec[lang]; name=item['file']
+                if not re.fullmatch(r'[a-z0-9-]+[.]webp',name):
+                    raise ValueError('Invalid cover filename')
+                raw=archive.read(name)
+                if len(raw)<12 or raw[:4]!=b'RIFF' or raw[8:12]!=b'WEBP' or hashlib.sha256(raw).hexdigest()!=item['sha256']:
+                    raise ValueError('Cover integrity check failed: '+name)
+                images[lang]=raw
+        paths={}
+        for lang,raw in images.items():
+            path='assets/books/'+spec[lang]['file']
+            target=out/path
+            target.parent.mkdir(parents=True,exist_ok=True)
+            target.write_bytes(raw)
+            paths[lang]=path
+        book['_published_covers']=paths
+
+def cover_markup(l,book,lang,d,local):
+    path=book.get('_published_covers',{}).get(lang)
+    if not path:
+        return ''
+    src=h(local(d,path))
+    name=book['title'][lang]
+    if book.get('subtitle'):
+        name+=' — '+book['subtitle'][lang]
+    label=('Couverture Kindle : ' if l=='fr' else 'Kindle cover: ')+name
+    return f'<figure style="margin:0 0 1rem"><img src="{src}" alt="{h(label)}" width="1570" height="2048" loading="lazy" decoding="async" style="display:block;width:100%;max-width:320px;height:auto;margin-inline:auto;object-fit:contain"></figure>'
+
 def render_catalogue(l,books,d,local):
     fr=l=='fr'; cards=[]
     for b in books:
@@ -25,7 +71,8 @@ def render_catalogue(l,books,d,local):
         target=h(local(d,l+'/books/'+b['slug']))
         themes=' · '.join(b.get('themes',{}).get(l,[]))
         label=(('Publication · ' if fr else 'Published · ')+display_date(l,b['release']['date'])) if b.get('release') else 'FR / EN'
-        cards.append(f'<article class="card"><span class="kicker">{h(label)}</span><h2><a href="{target}">{h(name)}</a></h2><p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p><a class="button ghost" href="{target}">{"Découvrir le livre" if fr else "Explore the book"} ↗</a></article>')
+        cover=cover_markup(l,b,l,d,local)
+        cards.append(f'<article class="card">{cover}<span class="kicker">{h(label)}</span><h2><a href="{target}">{h(name)}</a></h2><p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p><a class="button ghost" href="{target}">{"Découvrir le livre" if fr else "Explore the book"} ↗</a></article>')
     return f'<section class="section"><h2>{"Catalogue éditorial" if fr else "Editorial catalogue"}</h2><p>{len(books)} {"ouvrages · éditions françaises et anglaises" if fr else "works · French and English editions"}</p><label for="filter">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="filter" type="search" placeholder="{"Titre ou thème" if fr else "Title or subject"}" data-filter><div class="grid">{"".join(cards)}</div></section>'
 
 def render_book(l,b,d,local,url,identity):
@@ -79,8 +126,14 @@ def render_book(l,b,d,local,url,identity):
         if e.get('file_size_mb'):
             size=str(e['file_size_mb']).replace('.',',') if fr else str(e['file_size_mb'])
             details+=f'<p>{size} {"Mo" if fr else "MB"} · {"Lecteur d’écran pris en charge" if fr else "Screen reader supported"}</p>'
+        cover=''
+        if fmt=='kindle':
+            cover=cover_markup(l,b,el,d,local)
+            path=b.get('_published_covers',{}).get(el)
+            if path:
+                record['image']=url('fr').removesuffix('fr/')+path
         eds.append(record)
-        body+=f'<article class="card"><span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3>{h(name)}</h3>{details}<div class="actions">{"".join(links)}</div></article>'
+        body+=f'<article class="card">{cover}<span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3>{h(name)}</h3>{details}<div class="actions">{"".join(links)}</div></article>'
     body+='</div>'
     if b.get('unassigned_amazon'):
         body+=f'<h3>{"Brochés : fiches Amazon confirmées par KDP" if fr else "Paperbacks: Amazon listings confirmed by KDP"}</h3><p class="muted">'+('Les deux liens sont confirmés ; leur correspondance avec les langues et les ISBN reste à vérifier. Les fiches Kindle ne sont pas encore référencées ici.' if fr else 'Both links are confirmed; their language and ISBN mapping remains to be verified. Kindle listing identifiers are not yet included.')+'</p><div class="actions">'
