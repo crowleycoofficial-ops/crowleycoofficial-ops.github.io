@@ -1,5 +1,5 @@
 {
-  "version": "0.2.26",
+  "version": "0.2.27",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -40264,6 +40264,26 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co31667/home-made-point-contact-transistor-1953",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
+        },
+        {
+          "title": "Early Gramme Dynamo, c. 1870",
+          "creator": "Zénobe Gramme (modifier)",
+          "date": "c. 1870",
+          "institution": "Science Museum Group",
+          "inventory": "1917-140",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36528/early-gramme-dynamo-c-1870",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Original Tesla induction motor, 1887-1888",
+          "creator": "Nikola Tesla (inventor)",
+          "date": "1887–1888",
+          "institution": "Science Museum Group",
+          "inventory": "1927-157",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36643",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -40765,6 +40785,489 @@
               "url": "https://www.computerhistory.org/siliconengine/timeline/"
             }
           ]
+        },
+        {
+          "id": "electrical-electronics-ii-synchronous",
+          "title": {
+            "fr": "Machines synchrones et aimants permanents",
+            "en": "Synchronous and permanent-magnet machines"
+          },
+          "body": {
+            "fr": "Le rotor suit le champ tournant en régime établi, avec n_s=120 f/p en tr/min pour p pôles. Comparer excitation bobinée et aimants permanents, couple, pertes, démagnétisation et contrôle de position. Les cartes de rendement doivent couvrir vitesse et couple.",
+            "en": "The rotor follows the rotating field at steady state, with n_s=120 f/p rpm for p poles. Compare wound excitation and permanent magnets, torque, losses, demagnetisation and position control. Efficiency maps should cover speed and torque."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "US DOE — Motor Systems",
+              "url": "https://www.energy.gov/cmei/ito/motor-systems"
+            },
+            {
+              "title": "TI Precision Labs — Brushless DC motors",
+              "url": "https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-brushless-dc-motors"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-induction",
+          "title": {
+            "fr": "Moteurs asynchrones et glissement",
+            "en": "Induction motors and slip"
+          },
+          "body": {
+            "fr": "Le glissement s=(n_s-n)/n_s permet l'induction de courants rotoriques. Distinguer cage et rotor bobiné, pertes Joule, saturation et ventilation. Le fonctionnement à basse vitesse peut réduire le refroidissement propre ; comparer les régimes nominaux et transitoires.",
+            "en": "Slip s=(n_s-n)/n_s enables rotor current induction. Distinguish squirrel-cage and wound rotors, Joule losses, saturation and ventilation. Low-speed operation can reduce self-cooling; compare rated and transient conditions."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "US DOE — Motor Systems",
+              "url": "https://www.energy.gov/cmei/ito/motor-systems"
+            },
+            {
+              "title": "Science Museum Group — Original Tesla induction motor",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36643"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-universal",
+          "title": {
+            "fr": "Moteurs universels et machines à collecteur",
+            "en": "Universal and commutator motors"
+          },
+          "body": {
+            "fr": "La commutation mécanique impose usure des balais, entretien du collecteur et maîtrise des étincelles. Le moteur universel à excitation série fonctionne en alternatif ou continu selon sa conception ; vitesse à vide et régime thermique doivent être maîtrisés. Examiner état des portées et vibrations.",
+            "en": "Mechanical commutation introduces brush wear, commutator maintenance and sparking. A series-wound universal motor runs on AC or DC according to its design; no-load speed and thermal duty must be controlled. Examine bearing surfaces and vibration."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "ANSI/EASA AR100-2025",
+              "url": "https://easa.com/resources/resource-library/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-bldc",
+          "title": {
+            "fr": "Moteurs BLDC et commutation électronique",
+            "en": "BLDC motors and electronic commutation"
+          },
+          "body": {
+            "fr": "La commutation électronique remplace le collecteur. Distinguer commande trapézoïdale, sinusoïdale et contrôle vectoriel ; capteurs Hall, codeurs et estimation sans capteur présentent des limites différentes à faible vitesse. Comparer couple ondulatoire, bruit et rendement.",
+            "en": "Electronic commutation replaces the commutator. Distinguish trapezoidal, sinusoidal and vector control; Hall sensors, encoders and sensorless estimation have different low-speed limitations. Compare torque ripple, noise and efficiency."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "TI Precision Labs — Brushless DC motors",
+              "url": "https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-brushless-dc-motors"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-stepper",
+          "title": {
+            "fr": "Moteurs pas à pas et positionnement",
+            "en": "Stepper motors and positioning"
+          },
+          "body": {
+            "fr": "Le mouvement discret dépend du champ statorique, de la charge et de la dynamique mécanique. Le micropas améliore la finesse de commande sans garantir une précision absolue correspondante. Évaluer couple de maintien, résonances, échauffement et pertes de pas ; vérifier avec un codeur si nécessaire.",
+            "en": "Discrete motion depends on the stator field, load and mechanical dynamics. Microstepping improves command resolution without guaranteeing equivalent absolute accuracy. Assess holding torque, resonances, heating and missed steps; verify with an encoder when needed."
+          },
+          "sources": [
+            {
+              "title": "TI Precision Labs — Stepper motors",
+              "url": "https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-stepper-motors"
+            },
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-generators",
+          "title": {
+            "fr": "Génératrices, dynamos et alternateurs",
+            "en": "Generators, dynamos and alternators"
+          },
+          "body": {
+            "fr": "La conversion inverse transforme un couple mécanique en énergie électrique. P_m=Tω ; la puissance électrique utile est inférieure en mode générateur réel. Distinguer collecteur continu, alternateur synchrone, excitation et redressement. Mesurer rendement et régulation sur plusieurs charges.",
+            "en": "Reverse conversion turns mechanical torque into electrical energy. P_m=Tω; useful electrical output is lower in real generating operation. Distinguish DC commutators, synchronous alternators, excitation and rectification. Measure efficiency and regulation across loads."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "Science Museum Group — Early Gramme Dynamo",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36528/early-gramme-dynamo-c-1870"
+            },
+            {
+              "title": "Science Museum Group — Original Tesla induction motor",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36643"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-rewinding",
+          "title": {
+            "fr": "Bobinage manuel, industriel et rebobinage",
+            "en": "Manual and industrial winding and rewinding"
+          },
+          "body": {
+            "fr": "Documenter plaque, schéma, pas de bobine, nombre de spires, sections conductrices, connexions et isolation avant démontage. Examiner tôles, encoches, roulements et causes de panne. Conserver les caractéristiques de conception sauf recalcul validé ; contrôler résistance par phase, isolation, équilibre, vibrations et rendement sur banc qualifié. Les études EASA/AEMT ne garantissent pas le résultat de toute réparation.",
+            "en": "Record nameplate, winding layout, coil pitch, turns, conductor sections, connections and insulation before dismantling. Inspect laminations, slots, bearings and root causes. Preserve design characteristics unless validated redesign is available; verify phase resistance, insulation, balance, vibration and efficiency on a qualified test bench. EASA/AEMT studies do not guarantee every repair outcome."
+          },
+          "sources": [
+            {
+              "title": "EASA — Good Practice Guide to Maintain Motor Efficiency",
+              "url": "https://easa.com/ansi/article/good-practice-guide-to-maintain-motor-efficiency"
+            },
+            {
+              "title": "AEMT — Effect of repair/rewinding on premium IE3 motor efficiency",
+              "url": "https://www.theaemt.com/resource/the-effect-of-repair-rewinding-on-premium-ie3-motor-efficiency.html"
+            },
+            {
+              "title": "ANSI/EASA AR100-2025",
+              "url": "https://easa.com/resources/resource-library/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-insulation",
+          "title": {
+            "fr": "Émaillage, imprégnation et isolation",
+            "en": "Enamel, impregnation and insulation"
+          },
+          "body": {
+            "fr": "Distinguer film du fil émaillé, isolants d'encoche, séparation de phases et système d'imprégnation. Compatibilité chimique, classe thermique du système complet, vieillissement, humidité et contraintes des impulsions de variateur déterminent la durée de vie. Une réparation doit documenter matériaux et conditions de polymérisation et vérifier l'isolation.",
+            "en": "Distinguish magnet-wire enamel, slot liners, phase separation and impregnation system. Chemical compatibility, complete-system thermal class, ageing, humidity and inverter pulse stresses affect service life. Repairs should document materials and curing conditions and verify insulation."
+          },
+          "sources": [
+            {
+              "title": "EASA — Good Practice Guide to Maintain Motor Efficiency",
+              "url": "https://easa.com/ansi/article/good-practice-guide-to-maintain-motor-efficiency"
+            },
+            {
+              "title": "ANSI/EASA AR100-2025",
+              "url": "https://easa.com/resources/resource-library/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-magnetic-soft",
+          "title": {
+            "fr": "Ferrites, tôles et matériaux magnétiques doux",
+            "en": "Ferrites, laminations and soft magnetic materials"
+          },
+          "body": {
+            "fr": "Comparer tôles Fe-Si, ferrites, poudres et matériaux amorphes selon fréquence, induction de saturation, perméabilité et pertes. Les tôles limitent les courants de Foucault ; les ferrites résistives sont utiles en haute fréquence mais fragiles. Sélectionner à partir des courbes de pertes et de température du matériau réel.",
+            "en": "Compare Fe-Si laminations, ferrites, powder cores and amorphous materials by frequency, saturation flux density, permeability and losses. Laminations reduce eddy currents; resistive ferrites are useful at high frequency but brittle. Select using actual material loss and temperature curves."
+          },
+          "sources": [
+            {
+              "title": "TDK — Ferrite materials",
+              "url": "https://www.tdk-electronics.tdk.com/en/529404/products/product-catalog/ferrites-and-accessories/ferrite-materials"
+            },
+            {
+              "title": "TDK — Electronic components for switching power supplies",
+              "url": "https://www.tdk.com/en/tech-mag/power/09"
+            },
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-transformer-design",
+          "title": {
+            "fr": "Transformateurs, inductances et composants bobinés",
+            "en": "Transformers, inductors and wound components"
+          },
+          "body": {
+            "fr": "Le rapport de spires idéal fixe le rapport de tension d'un transformateur, non les performances réelles. Inductance de fuite, capacité parasite, pertes cuivre et noyau, saturation, entrefer et isolation déterminent la conception. Comparer inductance de stockage et transformateur de transfert ; valider sur plage de fréquence et charge.",
+            "en": "Ideal turns ratio sets transformer voltage ratio, not real performance. Leakage inductance, stray capacitance, copper and core losses, saturation, gap and insulation determine design. Compare energy-storage inductors and transfer transformers; validate over frequency and load."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "TDK — Ferrite materials",
+              "url": "https://www.tdk-electronics.tdk.com/en/529404/products/product-catalog/ferrites-and-accessories/ferrite-materials"
+            },
+            {
+              "title": "TDK — Electronic components for switching power supplies",
+              "url": "https://www.tdk.com/en/tech-mag/power/09"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-conversion",
+          "title": {
+            "fr": "Redresseurs, onduleurs et convertisseurs DC-DC",
+            "en": "Rectifiers, inverters and DC-DC converters"
+          },
+          "body": {
+            "fr": "Distinguer redressement, inversion et conversion continue (buck, boost, buck-boost, isolée ou non). Les bilans d'énergie et formes d'onde réelles incluent pertes de conduction et commutation, ondulation et transitoires. La simulation ne valide ni isolation ni tenue thermique ; comparer à des mesures sur banc adapté.",
+            "en": "Distinguish rectification, inversion and DC conversion (buck, boost, buck-boost, isolated or non-isolated). Real energy balances and waveforms include conduction and switching losses, ripple and transients. Simulation validates neither insulation nor thermal endurance; compare with measurements on suitable benches."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "Texas Instruments — Power Supply Design Seminar library",
+              "url": "https://www.ti.com/en-us/about-ti/events/power-supply-design-seminar/psds-library"
+            },
+            {
+              "title": "TDK — Electronic components for switching power supplies",
+              "url": "https://www.tdk.com/en/tech-mag/power/09"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-switches",
+          "title": {
+            "fr": "MOSFET, IGBT, SiC et GaN",
+            "en": "MOSFETs, IGBTs, SiC and GaN"
+          },
+          "body": {
+            "fr": "MOSFET et IGBT désignent des familles de dispositifs ; SiC et GaN des matériaux semi-conducteurs. Comparer tension, courant, résistance à l'état passant ou chute de tension, énergie de commutation, charge de grille, robustesse et coût. Les fronts rapides imposent une conception attentive des parasites et de la CEM.",
+            "en": "MOSFET and IGBT describe device families; SiC and GaN describe semiconductor materials. Compare voltage, current, on-resistance or voltage drop, switching energy, gate charge, ruggedness and cost. Fast edges require careful parasitic and EMC design."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "Infineon — Wide-bandgap semiconductors",
+              "url": "https://www.infineon.com/technology/wide-bandgap-semiconductors-sic-gan"
+            },
+            {
+              "title": "Infineon — Gate driver requirements",
+              "url": "https://www.infineon.com/product-information/gate-driver-requirements-mosfet-igbt-sic-gan"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-supplies",
+          "title": {
+            "fr": "Alimentations linéaires et à découpage",
+            "en": "Linear and switching power supplies"
+          },
+          "body": {
+            "fr": "Un régulateur linéaire dissipe approximativement (V_in−V_out)I dans l'élément série ; un convertisseur à découpage déplace les compromis vers les pertes dynamiques, les magnétiques et les filtres. Comparer rendement, bruit, isolation, réponse aux transitoires et courant de veille en fonction de la charge.",
+            "en": "A linear regulator dissipates approximately (V_in−V_out)I in the series element; switching conversion shifts tradeoffs towards dynamic losses, magnetics and filters. Compare efficiency, noise, isolation, transient response and standby current over load."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "Texas Instruments — Power Supply Design Seminar library",
+              "url": "https://www.ti.com/en-us/about-ti/events/power-supply-design-seminar/psds-library"
+            },
+            {
+              "title": "TDK — Electronic components for switching power supplies",
+              "url": "https://www.tdk.com/en/tech-mag/power/09"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-vfd",
+          "title": {
+            "fr": "Variateurs de fréquence et commande vectorielle",
+            "en": "Variable-frequency drives and vector control"
+          },
+          "body": {
+            "fr": "Le variateur ajuste fréquence et tension ou courant pour commander la machine. Distinguer loi V/f, contrôle vectoriel et récupération d'énergie ; considérer cycle de charge, inertie, freinage, harmoniques et isolation du moteur. L'efficacité se juge sur l'ensemble variateur-machine-transmission-charge.",
+            "en": "A drive adjusts frequency and voltage or current to control a machine. Distinguish V/f, vector control and energy recovery; consider duty cycle, inertia, braking, harmonics and motor insulation. Assess efficiency across drive, machine, transmission and load."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "US DOE — Motor Systems",
+              "url": "https://www.energy.gov/cmei/ito/motor-systems"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-distribution",
+          "title": {
+            "fr": "Distribution monophasée et triphasée",
+            "en": "Single-phase and three-phase distribution"
+          },
+          "body": {
+            "fr": "Pour des charges sinusoïdales équilibrées, P=√3 U_LL I cosφ en triphasé. Ne pas appliquer cette expression sans adaptation aux déséquilibres et harmoniques. Distinguer neutre, conducteur de protection, chutes de tension, mise à la terre et coordination des protections. Les installations sont dimensionnées et vérifiées selon leur juridiction.",
+            "en": "For balanced sinusoidal loads, three-phase P=√3 V_LL I cosφ. Do not apply without adaptation to imbalance and harmonics. Distinguish neutral, protective conductor, voltage drops, earthing and protection coordination. Installations are designed and verified according to their jurisdiction."
+          },
+          "sources": [
+            {
+              "title": "All About Circuits — Alternating Current",
+              "url": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            },
+            {
+              "title": "Guide de l'installation électrique — Les canalisations",
+              "url": "https://fr.electrical-installation.org/frwiki/Les_canalisations"
+            },
+            {
+              "title": "Guide de l'installation électrique — Conducteurs de protection",
+              "url": "https://fr.electrical-installation.org/frwiki/Raccordement_et_choix_des_conducteurs_de_protection"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-bms",
+          "title": {
+            "fr": "Stockage électrique et BMS",
+            "en": "Electrical storage and battery management systems"
+          },
+          "body": {
+            "fr": "Comparer énergie Wh, puissance W, rendement, durée de vie et chimies. Un BMS associe mesures, estimation de SOC/SOH, équilibrage, protections et gestion thermique ; il ne rend pas une cellule endommagée sûre. La qualification du pack couvre conditions normales et défauts, et les interventions suivent les règles propres à sa chimie.",
+            "en": "Compare energy Wh, power W, efficiency, service life and chemistries. A BMS combines measurements, SOC/SOH estimation, balancing, protection and thermal management; it does not make a damaged cell safe. Pack qualification covers normal and fault conditions, and service follows chemistry-specific rules."
+          },
+          "sources": [
+            {
+              "title": "TI — Battery management ICs",
+              "url": "https://www.ti.com/en-us/product-category/battery-management-ics"
+            },
+            {
+              "title": "TI — Battery monitors and balancers",
+              "url": "https://www.ti.com/en-us/product-category/battery-management-ics/battery-monitors-balancers"
+            },
+            {
+              "title": "TI — Feature differences between protectors, monitors and gauges",
+              "url": "https://www.ti.com/document-viewer/lit/html/SSZT466/GUID-2E46145B-5576-4D71-BAB9-341375A4D9D9"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-protections",
+          "title": {
+            "fr": "Protections électriques et coordination",
+            "en": "Electrical protection and coordination"
+          },
+          "body": {
+            "fr": "Distinguer surcharge, court-circuit, défaut d'isolement, surtension et surchauffe. Fusibles, disjoncteurs, dispositifs différentiels et protections thermiques remplissent des fonctions distinctes ; vérifier pouvoir de coupure, sélectivité et schéma de liaison à la terre. La consignation tient compte des alimentations multiples et énergies résiduelles.",
+            "en": "Distinguish overload, short circuit, insulation fault, surge and overheating. Fuses, breakers, residual-current devices and thermal protection perform distinct functions; verify breaking capacity, selectivity and earthing scheme. Isolation accounts for multiple supplies and residual energy."
+          },
+          "sources": [
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            },
+            {
+              "title": "INRS — Habilitation électrique",
+              "url": "https://www.inrs.fr/risques/electriques/habilitation-electrique"
+            },
+            {
+              "title": "Guide de l'installation électrique — Protection des canalisations contre les surintensités",
+              "url": "https://fr.electrical-installation.org/frwiki/Protection_des_canalisations_contre_les_surintensit%C3%A9s"
+            },
+            {
+              "title": "Guide de l'installation électrique — Conducteurs de protection",
+              "url": "https://fr.electrical-installation.org/frwiki/Raccordement_et_choix_des_conducteurs_de_protection"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-thermal",
+          "title": {
+            "fr": "Gestion thermique des composants et machines",
+            "en": "Thermal management of components and machines"
+          },
+          "body": {
+            "fr": "Conduction, convection et rayonnement forment la chaîne thermique. Une approximation T_j=T_a+P RθJA dépend des conditions d'essai et ne remplace pas un modèle du système réel. Évaluer interfaces, dissipateurs, ventilation, pollution, cyclage et points chauds ; mesurer en régime établi et transitoire.",
+            "en": "Conduction, convection and radiation form the thermal path. An approximation T_j=T_a+P RθJA depends on test conditions and does not replace a real system model. Assess interfaces, heatsinks, airflow, contamination, cycling and hot spots; measure steady-state and transient behaviour."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "TI — Thermal design application brief",
+              "url": "https://www.ti.com/document-viewer/lit/html/SBAA835/GUID-ACB11529-B5E2-4B27-B233-5DFF951D8389"
+            },
+            {
+              "title": "US DOE — Motor Systems",
+              "url": "https://www.energy.gov/cmei/ito/motor-systems"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ii-repair",
+          "title": {
+            "fr": "Diagnostic, réparation et reconditionnement",
+            "en": "Diagnosis, repair and refurbishment"
+          },
+          "body": {
+            "fr": "Établir un état initial documenté et distinguer panne électrique, mécanique, thermique et commande. Contrôler historique, connectique, roulements, isolement et signatures de courant/vibration selon le matériel et hors énergie pour les inspections correspondantes. Produire un rapport avant/après, limites d'essai et critères de remise en service. Comparer coût total, rendement et durée de vie résiduelle.",
+            "en": "Establish a documented baseline and distinguish electrical, mechanical, thermal and control failures. Check history, connections, bearings, insulation and current/vibration signatures as appropriate, with power isolated for applicable inspections. Produce before/after reports, test limits and return-to-service criteria. Compare total cost, efficiency and remaining service life."
+          },
+          "sources": [
+            {
+              "title": "EASA — Good Practice Guide to Maintain Motor Efficiency",
+              "url": "https://easa.com/ansi/article/good-practice-guide-to-maintain-motor-efficiency"
+            },
+            {
+              "title": "AEMT — Effect of repair/rewinding on premium IE3 motor efficiency",
+              "url": "https://www.theaemt.com/resource/the-effect-of-repair-rewinding-on-premium-ie3-motor-efficiency.html"
+            },
+            {
+              "title": "ANSI/EASA AR100-2025",
+              "url": "https://easa.com/resources/resource-library/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+            },
+            {
+              "title": "US DOE — Motor Systems",
+              "url": "https://www.energy.gov/cmei/ito/motor-systems"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            }
+          ]
         }
       ],
       "resources": [
@@ -41130,6 +41633,253 @@
           "description": {
             "fr": "Usage historique du terme hacker.",
             "en": "Historical usage of hacker."
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-1",
+          "title": "EASA — Good Practice Guide to Maintain Motor Efficiency",
+          "url": "https://easa.com/ansi/article/good-practice-guide-to-maintain-motor-efficiency",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Bonnes pratiques de rebobinage",
+            "en": "Rewinding good practices"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-2",
+          "title": "AEMT — Effect of repair/rewinding on premium IE3 motor efficiency",
+          "url": "https://www.theaemt.com/resource/the-effect-of-repair-rewinding-on-premium-ie3-motor-efficiency.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Études de rendement après réparation",
+            "en": "Efficiency studies after repair"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-3",
+          "title": "ANSI/EASA AR100-2025",
+          "url": "https://easa.com/resources/resource-library/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Référence professionnelle de réparation",
+            "en": "Professional repair reference"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-4",
+          "title": "US DOE — Motor Systems",
+          "url": "https://www.energy.gov/cmei/ito/motor-systems",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Rendement du système entraîné",
+            "en": "Driven-system efficiency"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-5",
+          "title": "TI Precision Labs — Brushless DC motors",
+          "url": "https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-brushless-dc-motors",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Commande BLDC",
+            "en": "BLDC control"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-6",
+          "title": "TI Precision Labs — Stepper motors",
+          "url": "https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-stepper-motors",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Commande pas à pas",
+            "en": "Stepper control"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-7",
+          "title": "TDK — Ferrite materials",
+          "url": "https://www.tdk-electronics.tdk.com/en/529404/products/product-catalog/ferrites-and-accessories/ferrite-materials",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Matériaux magnétiques et pertes",
+            "en": "Magnetic materials and losses"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-8",
+          "title": "TDK — Electronic components for switching power supplies",
+          "url": "https://www.tdk.com/en/tech-mag/power/09",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Composants magnétiques de conversion",
+            "en": "Conversion magnetics"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-9",
+          "title": "Infineon — Wide-bandgap semiconductors",
+          "url": "https://www.infineon.com/technology/wide-bandgap-semiconductors-sic-gan",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "SiC et GaN",
+            "en": "SiC and GaN"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-10",
+          "title": "Infineon — Gate driver requirements",
+          "url": "https://www.infineon.com/product-information/gate-driver-requirements-mosfet-igbt-sic-gan",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Contraintes des commandes de grille",
+            "en": "Gate-drive constraints"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-11",
+          "title": "TI — Battery management ICs",
+          "url": "https://www.ti.com/en-us/product-category/battery-management-ics",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Charge, mesure et protection",
+            "en": "Charging, sensing and protection"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-12",
+          "title": "TI — Battery monitors and balancers",
+          "url": "https://www.ti.com/en-us/product-category/battery-management-ics/battery-monitors-balancers",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Surveillance des cellules",
+            "en": "Cell monitoring"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-13",
+          "title": "TI — Feature differences between protectors, monitors and gauges",
+          "url": "https://www.ti.com/document-viewer/lit/html/SSZT466/GUID-2E46145B-5576-4D71-BAB9-341375A4D9D9",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Distinction protection et estimation",
+            "en": "Protection versus estimation"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-14",
+          "title": "Guide de l'installation électrique — Les canalisations",
+          "url": "https://fr.electrical-installation.org/frwiki/Les_canalisations",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Distribution et conducteurs",
+            "en": "Distribution and conductors"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-15",
+          "title": "Guide de l'installation électrique — Protection des canalisations contre les surintensités",
+          "url": "https://fr.electrical-installation.org/frwiki/Protection_des_canalisations_contre_les_surintensit%C3%A9s",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Protection contre les surintensités",
+            "en": "Overcurrent protection"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-16",
+          "title": "Guide de l'installation électrique — Conducteurs de protection",
+          "url": "https://fr.electrical-installation.org/frwiki/Raccordement_et_choix_des_conducteurs_de_protection",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Liaisons équipotentielles",
+            "en": "Protective bonding"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-17",
+          "title": "TI — Thermal design application brief",
+          "url": "https://www.ti.com/document-viewer/lit/html/SBAA835/GUID-ACB11529-B5E2-4B27-B233-5DFF951D8389",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Limites des données thermiques",
+            "en": "Thermal data limits"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-18",
+          "title": "Science Museum Group — Early Gramme Dynamo",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36528/early-gramme-dynamo-c-1870",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice 1917-140",
+            "en": "Record 1917-140"
+          }
+        },
+        {
+          "id": "electrical-electronics-power-ii-19",
+          "title": "Science Museum Group — Original Tesla induction motor",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36643",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice 1927-157",
+            "en": "Record 1927-157"
           }
         }
       ]

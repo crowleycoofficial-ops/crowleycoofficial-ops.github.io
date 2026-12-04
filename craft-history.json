@@ -1,5 +1,5 @@
 {
-  "version": "0.3.29",
+  "version": "0.3.30",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9165,6 +9165,82 @@
         {
           "title": "MIT — TMRC about hackers",
           "url": "https://tmrc.mit.edu/old/hackers-ref.html"
+        },
+        {
+          "title": "EASA — Good Practice Guide to Maintain Motor Efficiency",
+          "url": "https://easa.com/ansi/article/good-practice-guide-to-maintain-motor-efficiency"
+        },
+        {
+          "title": "AEMT — Effect of repair/rewinding on premium IE3 motor efficiency",
+          "url": "https://www.theaemt.com/resource/the-effect-of-repair-rewinding-on-premium-ie3-motor-efficiency.html"
+        },
+        {
+          "title": "ANSI/EASA AR100-2025",
+          "url": "https://easa.com/resources/resource-library/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+        },
+        {
+          "title": "US DOE — Motor Systems",
+          "url": "https://www.energy.gov/cmei/ito/motor-systems"
+        },
+        {
+          "title": "TI Precision Labs — Brushless DC motors",
+          "url": "https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-brushless-dc-motors"
+        },
+        {
+          "title": "TI Precision Labs — Stepper motors",
+          "url": "https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-stepper-motors"
+        },
+        {
+          "title": "TDK — Ferrite materials",
+          "url": "https://www.tdk-electronics.tdk.com/en/529404/products/product-catalog/ferrites-and-accessories/ferrite-materials"
+        },
+        {
+          "title": "TDK — Electronic components for switching power supplies",
+          "url": "https://www.tdk.com/en/tech-mag/power/09"
+        },
+        {
+          "title": "Infineon — Wide-bandgap semiconductors",
+          "url": "https://www.infineon.com/technology/wide-bandgap-semiconductors-sic-gan"
+        },
+        {
+          "title": "Infineon — Gate driver requirements",
+          "url": "https://www.infineon.com/product-information/gate-driver-requirements-mosfet-igbt-sic-gan"
+        },
+        {
+          "title": "TI — Battery management ICs",
+          "url": "https://www.ti.com/en-us/product-category/battery-management-ics"
+        },
+        {
+          "title": "TI — Battery monitors and balancers",
+          "url": "https://www.ti.com/en-us/product-category/battery-management-ics/battery-monitors-balancers"
+        },
+        {
+          "title": "TI — Feature differences between protectors, monitors and gauges",
+          "url": "https://www.ti.com/document-viewer/lit/html/SSZT466/GUID-2E46145B-5576-4D71-BAB9-341375A4D9D9"
+        },
+        {
+          "title": "Guide de l'installation électrique — Les canalisations",
+          "url": "https://fr.electrical-installation.org/frwiki/Les_canalisations"
+        },
+        {
+          "title": "Guide de l'installation électrique — Protection des canalisations contre les surintensités",
+          "url": "https://fr.electrical-installation.org/frwiki/Protection_des_canalisations_contre_les_surintensit%C3%A9s"
+        },
+        {
+          "title": "Guide de l'installation électrique — Conducteurs de protection",
+          "url": "https://fr.electrical-installation.org/frwiki/Raccordement_et_choix_des_conducteurs_de_protection"
+        },
+        {
+          "title": "TI — Thermal design application brief",
+          "url": "https://www.ti.com/document-viewer/lit/html/SBAA835/GUID-ACB11529-B5E2-4B27-B233-5DFF951D8389"
+        },
+        {
+          "title": "Science Museum Group — Early Gramme Dynamo",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36528/early-gramme-dynamo-c-1870"
+        },
+        {
+          "title": "Science Museum Group — Original Tesla induction motor",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36643"
         }
       ],
       "sections": [
@@ -9241,6 +9317,65 @@
             20,
             23,
             28
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Gramme et la dynamo industrielle",
+            "en": "VI. Gramme and the industrial dynamo"
+          },
+          "body": {
+            "fr": "La dynamo Gramme conservée au Science Museum Group (vers 1870, 1917-140) matérialise la conversion mécanique-électrique et l'association de fonte, acier, laiton et bobinages. Elle permet de relier métallurgie, tournage et machines électriques sans attribuer toute l'histoire de la dynamo à un seul constructeur.",
+            "en": "The Gramme dynamo held by the Science Museum Group (c.1870, 1917-140) embodies mechanical-to-electrical conversion and the combination of cast iron, steel, brass and windings. It connects metallurgy, turning and electrical machines without attributing the entire history of the dynamo to one builder."
+          },
+          "refs": [
+            46,
+            8
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Le moteur à induction de Tesla",
+            "en": "VII. Tesla's induction motor"
+          },
+          "body": {
+            "fr": "Le modèle biphasé de 1887–1888 (1927-157) conservé au Science Museum Group illustre le champ tournant. Cette notice situe une réalisation historique particulière, non une revendication d'invention exclusive des machines alternatives.",
+            "en": "The 1887–1888 two-phase model (1927-157) held by the Science Museum Group illustrates the rotating field. This record identifies a particular historical implementation, not an exclusive invention claim for AC machines."
+          },
+          "refs": [
+            47,
+            8
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Du bobinage industriel au reconditionnement",
+            "en": "VIII. From industrial winding to refurbishment"
+          },
+          "body": {
+            "fr": "Les études EASA/AEMT de 2003 et 2019 documentent les effets de réparations contrôlées sur le rendement. Le rebobinage est un procédé industriel dont la qualité dépend du diagnostic, de la conservation des caractéristiques et de la vérification finale ; AR100-2025 fournit une référence de pratique professionnelle.",
+            "en": "The EASA/AEMT studies of 2003 and 2019 document the effects of controlled repairs on efficiency. Rewinding is an industrial process whose quality depends on diagnosis, preservation of design characteristics and final verification; AR100-2025 provides a professional practice reference."
+          },
+          "refs": [
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "title": {
+            "fr": "IX. Électronique de puissance et matériaux à large bande interdite",
+            "en": "IX. Power electronics and wide-bandgap materials"
+          },
+          "body": {
+            "fr": "Les architectures de conversion modernes associent dispositifs silicium, SiC et GaN à des composants magnétiques et à des circuits de commande. Les ressources industrielles documentent les compromis de commutation, de rendement et d'intégration thermique ; elles ne constituent pas une chronologie exhaustive.",
+            "en": "Modern conversion architectures combine silicon, SiC and GaN devices with magnetic components and control circuits. Industrial resources document switching, efficiency and thermal integration tradeoffs; they do not constitute an exhaustive chronology."
+          },
+          "refs": [
+            9,
+            35,
+            37,
+            38
           ]
         }
       ]
