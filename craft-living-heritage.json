@@ -1109,6 +1109,500 @@
       "status": "editorial-synthesis",
       "version": "1.0",
       "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-017",
+      "slug": "disparition-savoir-faire",
+      "title": {
+        "fr": "Disparition historique des savoir-faire",
+        "en": "Historical loss of craft knowledge"
+      },
+      "summary": {
+        "fr": "Distinguer disparition des traces, interruption de la pratique et transformation des métiers.",
+        "en": "Distinguishing loss of evidence, interruption of practice and transformation of crafts."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Continuité culturelle",
+            "en": "Cultural continuity"
+          },
+          "text": {
+            "fr": "La sauvegarde du patrimoine immatériel concerne la transmission des compétences et de leur signification. L'existence d'objets anciens ne suffit pas à démontrer la continuité d'un métier. Inversement, une pratique transformée n'est pas nécessairement une pratique disparue.",
+            "en": "Safeguarding intangible heritage concerns the transmission of skills and their meaning. Surviving objects do not establish continuous practice. Conversely, a transformed practice is not necessarily a lost one."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "États documentaires",
+            "en": "Documentary states"
+          },
+          "text": {
+            "fr": "Pour un métier patrimonial, distinguer pratique attestée, témoignage rétrospectif, interruption documentée et état inconnu. L'absence d'une notice dans un catalogue ne suffit pas à dater une disparition.",
+            "en": "For a heritage craft, distinguish documented practice, retrospective testimony, documented interruption and unknown status. Absence of a catalogue entry is insufficient to date a disappearance."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Transmission sans fossilisation",
+            "en": "Transmission without freezing"
+          },
+          "text": {
+            "fr": "Préserver les variantes et le contexte social des pratiques, avec le concours des communautés concernées. L'objectif n'est pas d'imposer une forme historique unique. Aucun inventaire exhaustif de métiers disparus n'est présenté.",
+            "en": "Preserve variations and social context with the participation of relevant communities. The goal is not to impose one historical form. No exhaustive inventory of lost crafts is presented."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Safeguarding without freezing",
+          "url": "https://ich.unesco.org/en/safeguarding-00012"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/patrimoine-vivant",
+        "craft/living-heritage/transmission-culturelle-cumulative",
+        "craft/history"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-018",
+      "slug": "infrastructures-ressources-patrimoine",
+      "title": {
+        "fr": "Infrastructures et ressources matérielles du patrimoine technique",
+        "en": "Infrastructure and material resources of technical heritage"
+      },
+      "summary": {
+        "fr": "Comprendre les dépendances matérielles à travers des exemples civils de conservation.",
+        "en": "Understanding material dependencies through civilian preservation examples."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Contexte matériel",
+            "en": "Material context"
+          },
+          "text": {
+            "fr": "La disponibilité d'une matière et la disponibilité d'un savoir-faire sont deux propriétés distinctes. Les débats européens sur les matières premières critiques illustrent les enjeux généraux de disponibilité, de recyclage et de diversification. Une source institutionnelle générale ne démontre pas la situation d'un atelier particulier.",
+            "en": "Material availability and skill availability are distinct properties. European discussions of critical raw materials illustrate general issues of availability, recycling and diversification. A general institutional source does not establish conditions at a specific workshop."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple de collection",
+            "en": "Collection example"
+          },
+          "text": {
+            "fr": "Pour une collection de céramiques décoratives, une notice de conservation peut distinguer les matériaux identifiés, les conditions de stockage, les instruments de documentation et les services de conservation disponibles. Les informations inconnues restent signalées comme telles.",
+            "en": "For a decorative ceramics collection, a preservation record can distinguish identified materials, storage conditions, documentation instruments and available conservation services. Unknown information remains marked as such."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Limites",
+            "en": "Limits"
+          },
+          "text": {
+            "fr": "La documentation des dépendances patrimoniales ne constitue pas un plan de production. Les pratiques de conservation doivent tenir compte des propriétés de la collection, des ressources disponibles et des compétences spécialisées. Aucun inventaire industriel opérationnel ni réseau d'approvisionnement n'est établi ici.",
+            "en": "Documentation of heritage dependencies is not a production plan. Preservation practice must account for collection properties, available resources and specialized expertise. No operational industrial inventory or supply network is established here."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "European Commission — Critical raw materials",
+          "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en"
+        }
+      ],
+      "related": [
+        "craft/glass-ceramics",
+        "craft/works",
+        "craft/living-heritage/matiere-science-innovation"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-019",
+      "slug": "obsolescence-formats-lecture",
+      "title": {
+        "fr": "Obsolescence technologique et lisibilité des archives",
+        "en": "Technological obsolescence and archive readability"
+      },
+      "summary": {
+        "fr": "Distinguer conservation des octets et accès intelligible à leur contenu.",
+        "en": "Distinguishing preservation of bytes from intelligible access to content."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Deux niveaux de conservation",
+            "en": "Two levels of preservation"
+          },
+          "text": {
+            "fr": "Un fichier intact peut devenir difficile à consulter si son format ou son logiciel de lecture n'est plus pris en charge. La Library of Congress examine notamment la documentation des formats, leur adoption et leurs dépendances externes.",
+            "en": "An intact file may become difficult to consult if its format or reading software is no longer supported. The Library of Congress considers format documentation, adoption and external dependencies, among other factors."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Migration et contrôle",
+            "en": "Migration and checking"
+          },
+          "text": {
+            "fr": "Lorsqu'un document est converti vers un autre format, conserver la source et documenter la conversion. La vérification des octets de la source est distincte de la vérification du contenu du dérivé. Certaines propriétés peuvent ne pas survivre à la migration.",
+            "en": "When converting a document to another format, retain the source and document the conversion. Checking source bytes is distinct from checking derivative content. Some properties may not survive migration."
+          },
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple documentaire",
+            "en": "Documentary example"
+          },
+          "text": {
+            "fr": "Un dessin ornemental peut être conservé dans son format d'origine avec une image d'accès et une description textuelle. Ces représentations n'ont pas nécessairement les mêmes fonctions. Le choix dépend du document et des usages patrimoniaux.",
+            "en": "An ornamental drawing may be preserved in its original format alongside an access image and a textual description. These representations do not necessarily serve identical purposes. Selection depends on the record and heritage uses."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Library of Congress — Recommended Formats Statement: introduction",
+          "url": "https://loc.gov/preservation/resources/rfs/introduction.html"
+        },
+        {
+          "title": "Digital Preservation Coalition — Digital Preservation Handbook, 2nd edition",
+          "url": "https://www.dpconline.org/handbook/"
+        },
+        {
+          "title": "Library of Congress — Recommended Formats Statement: datasets",
+          "url": "https://loc.gov/preservation/resources/rfs/data.html"
+        }
+      ],
+      "related": [
+        "craft/works",
+        "notes/archivage-scientifique-versions",
+        "notes/conservation-integrite-numerique"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-020",
+      "slug": "archives-techniques-formats-provenance",
+      "title": {
+        "fr": "Conservation des archives techniques : formats et provenance",
+        "en": "Technical archive preservation: formats and provenance"
+      },
+      "summary": {
+        "fr": "Associer documents, versions et contexte de lecture.",
+        "en": "Connecting records, versions and reading context."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Dossier d'archive",
+            "en": "Archive record"
+          },
+          "text": {
+            "fr": "Une archive technique patrimoniale peut contenir descriptions, photographies, dessins et métadonnées. Les recommandations de formats de la Library of Congress distinguent les catégories documentaires et les conditions de conservation à long terme.",
+            "en": "A heritage technical archive may contain descriptions, photographs, drawings and metadata. Library of Congress format recommendations distinguish documentary categories and conditions for long-term preservation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Relations documentaires",
+            "en": "Documentary relationships"
+          },
+          "text": {
+            "fr": "Les recherches du NIST sur le fil numérique soulignent l'intérêt des représentations sémantiques et de l'interopérabilité des informations. Dans une archive de musée, cette idée peut éclairer le lien entre une notice, son image et les versions de sa description, sans assimiler l'archive à un système de fabrication.",
+            "en": "NIST digital-thread research highlights semantic representations and information interoperability. In a museum archive, this idea can inform relationships among records, images and description versions without equating the archive with a manufacturing system."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Vérification",
+            "en": "Verification"
+          },
+          "text": {
+            "fr": "Une empreinte permet de comparer un fichier à une référence, non de prouver que le document est exact. Préserver la provenance, les restrictions de diffusion et les versions. Le registre de Lux Ferox illustre ces distinctions au niveau documentaire, sans certification archivistique.",
+            "en": "A digest permits comparison of a file against a reference, not proof of documentary accuracy. Preserve provenance, distribution restrictions and versions. The Lux Ferox register illustrates these distinctions at the documentary level, without archival certification."
+          },
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Library of Congress — Summary of digital format preferences",
+          "url": "https://loc.gov/preservation/resources/rfs/format-pref-summary.html"
+        },
+        {
+          "title": "NIST — Digital Thread for Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+        },
+        {
+          "title": "Digital Preservation Coalition — Digital Preservation Handbook, 2nd edition",
+          "url": "https://www.dpconline.org/handbook/"
+        }
+      ],
+      "related": [
+        "craft/works",
+        "library",
+        "notes/conservation-integrite-numerique"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-021",
+      "slug": "perennite-competences-artisanales",
+      "title": {
+        "fr": "Pérennité des compétences artisanales",
+        "en": "Continuity of craft skills"
+      },
+      "summary": {
+        "fr": "Examiner les conditions de transmission et de maintien des pratiques.",
+        "en": "Examining conditions for transmitting and maintaining practices."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Compétence vivante",
+            "en": "Living skill"
+          },
+          "text": {
+            "fr": "La sauvegarde du patrimoine immatériel suppose la participation des praticiens et des communautés. Un enregistrement constitue une ressource d'apprentissage mais ne se substitue pas à la pratique accompagnée.",
+            "en": "Safeguarding intangible heritage involves practitioners and communities. A recording is a learning resource but cannot substitute for guided practice."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Diversité des témoignages",
+            "en": "Diversity of testimony"
+          },
+          "text": {
+            "fr": "Des descriptions de métiers peuvent conserver plusieurs témoignages autorisés et les contextualiser. Les divergences entre récits doivent rester visibles plutôt que fusionnées en une version supposée universelle.",
+            "en": "Craft records can preserve multiple authorized accounts with context. Differences between accounts should remain visible rather than merged into a supposedly universal version."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Évaluation pédagogique",
+            "en": "Educational assessment"
+          },
+          "text": {
+            "fr": "Dans une activité décorative non dangereuse, distinguer participation, compréhension déclarée et résultat effectivement observé. Une attestation de présence ne suffit pas à démontrer la maîtrise. Aucun programme certifiant ni mesure d'apprentissage personnelle n'est revendiqué.",
+            "en": "In a nonhazardous decorative activity, distinguish participation, reported understanding and observed outcome. Attendance alone does not demonstrate mastery. No accredited program or personal learning measurement is claimed."
+          },
+          "refs": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Safeguarding without freezing",
+          "url": "https://ich.unesco.org/en/safeguarding-00012"
+        }
+      ],
+      "related": [
+        "craft/profile",
+        "craft/living-heritage/pedagogie-metiers",
+        "craft/living-heritage/connaissances-tacites-memoire"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-022",
+      "slug": "reconstruction-documentaire-technologies-anciennes",
+      "title": {
+        "fr": "Reconstruction documentaire des technologies anciennes",
+        "en": "Documentary reconstruction of historical technologies"
+      },
+      "summary": {
+        "fr": "Reconstituer l'histoire des connaissances sans combler artificiellement les lacunes.",
+        "en": "Reconstructing knowledge history without artificially filling gaps."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Inventaire des sources",
+            "en": "Source inventory"
+          },
+          "text": {
+            "fr": "Une étude historique peut rapprocher notices de musée, textes, dessins et témoignages. Chaque source doit conserver son auteur, sa date lorsqu'elle est connue et son contexte. Les divergences documentaires ne doivent pas être effacées.",
+            "en": "A historical study can compare museum records, texts, drawings and testimony. Each source should retain its author, date when known and context. Documentary discrepancies must not be erased."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Représentation et conjecture",
+            "en": "Representation and conjecture"
+          },
+          "text": {
+            "fr": "Dans le cas d'un motif décoratif ancien, distinguer la partie visible des interprétations de zones manquantes. Une reconstruction numérique hypothétique n'est pas un original ni une preuve de la technique employée.",
+            "en": "For a historical decorative motif, distinguish visible features from interpretations of missing areas. A hypothetical digital reconstruction is neither an original nor proof of the technique used."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Archivage des interprétations",
+            "en": "Archiving interpretations"
+          },
+          "text": {
+            "fr": "Conserver les versions successives d'une notice, les références mobilisées et les limites de chaque hypothèse. Documenter les droits et les conditions de consultation. Ce dossier ne prétend pas restituer un procédé perdu ni en fournir une méthode de fabrication.",
+            "en": "Preserve successive record versions, references and limitations of each hypothesis. Document rights and access conditions. This dossier does not claim to recover a lost process or provide a manufacturing method."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Digital Preservation Coalition — Digital Preservation Handbook, 2nd edition",
+          "url": "https://www.dpconline.org/handbook/"
+        },
+        {
+          "title": "UNESCO — Safeguarding without freezing",
+          "url": "https://ich.unesco.org/en/safeguarding-00012"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/reconstruction-connaissances-perdues",
+        "craft/works",
+        "craft/history"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-023",
+      "slug": "resilience-transmission-connaissances",
+      "title": {
+        "fr": "Résilience des systèmes de transmission des connaissances",
+        "en": "Resilience of knowledge transmission systems"
+      },
+      "summary": {
+        "fr": "Distinguer mémoire institutionnelle, archives et apprentissage collectif.",
+        "en": "Distinguishing institutional memory, archives and collective learning."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Mémoire organisationnelle",
+            "en": "Organizational memory"
+          },
+          "text": {
+            "fr": "Les ressources publiques de la NASA sur la gestion des connaissances mettent en avant le partage des enseignements tirés de l'expérience et leur contexte. Cette démarche illustre un enjeu commun à de nombreuses institutions, y compris les organisations patrimoniales.",
+            "en": "NASA public knowledge-management resources emphasize sharing lessons from experience and their context. This illustrates a concern shared by many institutions, including heritage organizations."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Conservation des enseignements",
+            "en": "Preserving lessons"
+          },
+          "text": {
+            "fr": "Pour une collection documentaire civile, distinguer observation initiale, interprétation, correction ultérieure et décision de conservation. Une leçon ancienne doit rester contextualisée et ne constitue pas une règle universelle applicable à un autre environnement.",
+            "en": "For a civilian documentary collection, distinguish initial observation, interpretation, later correction and preservation decision. An earlier lesson must retain its context and is not a universal rule applicable to another environment."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Continuité documentaire",
+            "en": "Documentary continuity"
+          },
+          "text": {
+            "fr": "L'accessibilité des archives, la diversité des sources et la possibilité de les relire contribuent à la continuité documentaire. La transmission de compétences demande aussi des personnes et des occasions d'apprentissage. Aucun indice de résilience industrielle ni capacité autonome de reconstruction n'est revendiqué.",
+            "en": "Archive accessibility, source diversity and the ability to reread records contribute to documentary continuity. Skill transmission also requires people and learning opportunities. No industrial resilience index or autonomous reconstruction capacity is claimed."
+          },
+          "refs": [
+            1,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NASA — Knowledge Management",
+          "url": "https://www.nasa.gov/learning-resources/for-professionals/appel-knowledge-management/"
+        },
+        {
+          "title": "NASA — Lessons Learned",
+          "url": "https://www.nasa.gov/nasa-lessons-learned/"
+        },
+        {
+          "title": "UNESCO — Safeguarding without freezing",
+          "url": "https://ich.unesco.org/en/safeguarding-00012"
+        }
+      ],
+      "related": [
+        "craft/living-heritage/perennite-competences-artisanales",
+        "craft/living-heritage/archives-techniques-formats-provenance",
+        "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
     }
   ]
 }
