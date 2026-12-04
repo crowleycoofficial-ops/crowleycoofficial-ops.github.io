@@ -69,8 +69,15 @@ for l in langs:
  (legacy/'index.html').write_text(f'<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{h(label)} | Lux Ferox</title><link rel="canonical" href="{url(l,"craft/leatherwork")}"><script>{script}</script></head><body><h1>{h(label)}</h1><p><a href="{target}">{h(label)}</a></p></body></html>',encoding='utf-8')
  for old_anchor,new_anchor in legacy_fragments.items():
   assert 'id="'+new_anchor+'"' in (out/l/'craft/leatherwork/index.html').read_text(),(old_anchor,new_anchor)
- for slug, title, desc, extra in [('history','Histoire des métiers' if fr else 'Craft history','Collections et archives' if fr else 'Collections and archives',craft_pages.render_history(l,craft)),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier.' if fr else 'Original workshop photography.',craft_pages.render_portfolio(l,craft,root,out,out/l/'craft/gallery',local))]:
+ for slug, title, desc, extra in [('history','Histoire des métiers' if fr else 'Craft history','Collections et archives' if fr else 'Collections and archives',craft_pages.render_history(l,craft)),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier.' if fr else 'Original workshop photography.',craft_pages.render_gallery_index(l,craft,out/l/'craft/gallery',local))]:
   page(l,'craft/'+slug,title,desc,intro(l,title,desc)+extra,[person])
+ for t in craft['trades']:
+  if not t.get('portfolio'): continue
+  s='craft/gallery/'+t['slug']; d=out/l/s
+  title='Fabrication de fouets' if fr and t['slug']=='whipmaking' else t['title'][l]
+  desc=f"{len(t['portfolio'])} "+('photographies de l’atelier' if fr else 'workshop photographs')
+  back=f'<p><a class="button ghost" href="{h(local(d,l+"/craft/gallery"))}">{"← Toutes les galeries" if fr else "← All galleries"}</a></p>'
+  page(l,s,title,desc,intro(l,title,desc)+back+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+back,[person])
  for slug, meta in discovery.ROUTES.items():
   s='craft/'+slug; d=out/l/s; title=meta[0 if fr else 1]; desc=meta[2 if fr else 3]
   page(l,s,title,desc,intro(l,title,desc)+discovery.render(l,slug,craft,idx,local,d),[person])
