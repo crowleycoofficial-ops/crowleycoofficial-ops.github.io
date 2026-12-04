@@ -1,5 +1,5 @@
 {
-  "version": "0.2.14",
+  "version": "0.2.15",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19913,6 +19913,258 @@
           "url": "https://www.homofaber.com/en/artisans/samyong-hwang-2dwwcw",
           "status": "contemporary",
           "checked": "2026-12-04"
+        },
+        {
+          "name": "Clotilde Ancarani",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Sculpture en bronze",
+            "en": "Bronze sculpture"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Bruxelles : préparation des modèles et fonte du bronze.",
+            "en": "Homo Faber profile in Brussels: model preparation and bronze casting."
+          },
+          "url": "https://www.homofaber.com/en/artisans/clotilde-ancarani-ecwwus",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Tanguy Tourain",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Fonderie de laiton et sculpture",
+            "en": "Brass casting and sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son atelier de fonderie et ses objets en laiton.",
+            "en": "Homo Faber documents his foundry workshop and brass objects."
+          },
+          "url": "https://www.homofaber.com/en/artisans/atelier-tourain-r7ejmo",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Pierre Salagnac",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Bronzier, tournage et sculpture",
+            "en": "Bronzesmithing, turning and sculpture"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : formation à l'École Boulle et pratique du tournage artistique.",
+            "en": "Homo Faber profile: École Boulle training and artistic turning."
+          },
+          "url": "https://www.homofaber.com/en/artisans/pierre-salagnac-bronzesmithing-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "David Constantino Salazar",
+          "country": {
+            "fr": "Canada",
+            "en": "Canada"
+          },
+          "specialty": {
+            "fr": "Modelage, bronze et enseignement",
+            "en": "Modelling, bronze and teaching"
+          },
+          "evidence": {
+            "fr": "Homo Faber décrit le modelage, les moules et l'enseignement de la fonderie.",
+            "en": "Homo Faber describes modelling, moulds and foundry teaching."
+          },
+          "url": "https://www.homofaber.com/en/artisans/david_constantino_salazar-bronze_sculpting-toronto",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Robyn Neild",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Cire perdue et sculpture",
+            "en": "Lost-wax casting and sculpture"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Folkestone consacré à la fonte artistique.",
+            "en": "Homo Faber profile in Folkestone covering art casting."
+          },
+          "url": "https://www.homofaber.com/en/artisans/robyn_neild-metal_casting-folkestone",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Bronze Age",
+          "country": {
+            "fr": "Afrique du Sud",
+            "en": "South Africa"
+          },
+          "specialty": {
+            "fr": "Fonderie, fabrication et design",
+            "en": "Foundry, fabrication and design"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente l'atelier du Cap et son réseau de spécialistes.",
+            "en": "Homo Faber documents the Cape Town studio and its specialist network."
+          },
+          "url": "https://www.homofaber.com/en/artisans/bronze_age-bronzesmithing-cape_town",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Tsuyoshi Ueda",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Sculpture métallique et moulage au sable",
+            "en": "Metal sculpture and sand casting"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa pratique à Takaoka et des pièces moulées au sable.",
+            "en": "Homo Faber documents his Takaoka practice and sand-cast works."
+          },
+          "url": "https://www.homofaber.com/en/artisans/tsuyoshi_ueda-metal_sculpting-takaoka",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Kiyoshi Akanuma",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Fonderie chūkin",
+            "en": "Chūkin metal casting"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son travail de fonte et son enseignement.",
+            "en": "Homo Faber presents his casting practice and teaching."
+          },
+          "url": "https://www.homofaber.com/en/artisans/kiyoshi-akanuma-igne9s",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Alessandro Rametta",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Forge artistique et sculpture",
+            "en": "Artistic forging and sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber décrit son atelier Fucina di Efesto et sa pratique du forgeage.",
+            "en": "Homo Faber describes his Fucina di Efesto workshop and forging practice."
+          },
+          "url": "https://www.homofaber.com/en/artisans/rametta-alessandro-y3lwan",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Djaffar Zizi",
+          "country": {
+            "fr": "Algérie",
+            "en": "Algeria"
+          },
+          "specialty": {
+            "fr": "Sculpture de tôle et assemblage",
+            "en": "Sheet-metal sculpture and assembly"
+          },
+          "evidence": {
+            "fr": "Homo Faber décrit le passage de maquettes papier à des tôles découpées et assemblées.",
+            "en": "Homo Faber describes transition from paper models to cut and assembled sheet metal."
+          },
+          "url": "https://www.homofaber.com/en/artisans/djaffar_zizi-metal_sculpting-algiers",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Kosei Fujikawa",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Martelage, forge et ciselure",
+            "en": "Hammering, forging and chasing"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente plusieurs traditions de mise en forme et décoration métallique.",
+            "en": "Homo Faber documents multiple metal forming and decoration traditions."
+          },
+          "url": "https://www.homofaber.com/en/artisans/kosei_fujikawa-metal_sculpting-kameoka",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Shota Suzuki",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Sculpture métallique biomorphique",
+            "en": "Biomorphic metal sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente des formes végétales réalisées avec des techniques traditionnelles et modernes.",
+            "en": "Homo Faber presents plant forms made with traditional and modern techniques."
+          },
+          "url": "https://www.homofaber.com/en/artisans/shota-suzuki-metal-sculpting-japan",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Fonderia Artistica Battaglia",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Fonderie d'art et transmission",
+            "en": "Art foundry and training"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente les activités de transmission et d'accompagnement de sculpteurs.",
+            "en": "Homo Faber documents training and support for sculptors."
+          },
+          "url": "https://2022.homofaber.com/en/discover/discover-fonderia-artistica-battaglia",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Phil Omodamwen",
+          "country": {
+            "fr": "Nigeria",
+            "en": "Nigeria"
+          },
+          "specialty": {
+            "fr": "Cire perdue et tradition Edo",
+            "en": "Lost-wax casting and Edo tradition"
+          },
+          "evidence": {
+            "fr": "Le Pitt Rivers Museum documente sa pratique et une commande contemporaine pour le musée.",
+            "en": "Pitt Rivers Museum documents his practice and a contemporary museum commission."
+          },
+          "url": "https://prm.web.ox.ac.uk/kingdom-benin",
+          "status": "contemporary",
+          "checked": "2026-12-04"
         }
       ],
       "workshop": [
@@ -21523,6 +21775,515 @@
               "url": "https://www.nature.com/articles/nmat4089"
             }
           ]
+        },
+        {
+          "id": "sculpture-foundry-taxonomy",
+          "title": {
+            "fr": "Fonderie d'art : cire perdue, sable, moules réfractaires",
+            "en": "Art casting: lost wax, sand and refractory moulds"
+          },
+          "body": {
+            "fr": "La cire perdue directe consomme le modèle original ; la variante indirecte permet de conserver un modèle de référence. Le moulage au sable utilise une empreinte et peut nécessiter plusieurs parties. Les enveloppes réfractaires et les noyaux imposent des exigences distinctes de stabilité thermique, perméabilité et compatibilité. Comparer fidélité, reprises, géométrie accessible et répétabilité ; documenter modèle, tirage et procédé sans inférer celui-ci d'une seule trace de surface.",
+            "en": "Direct lost-wax casting consumes the original model; indirect variants can retain a reference model. Sand casting uses an impression and may require multiple mould parts. Refractory investments and cores impose distinct thermal stability, permeability and compatibility requirements. Compare fidelity, reworking, accessible geometry and repeatability; document model, cast and process without inferring the latter from one surface mark."
+          },
+          "sources": [
+            {
+              "title": "Getty — Casting Processes",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/1/"
+            },
+            {
+              "title": "Getty — General Introduction",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/intro/"
+            },
+            {
+              "title": "Getty — Lost-wax casting",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vocabulary/lost-wax-casting/"
+            },
+            {
+              "title": "Musée Rodin — Bronze sand casting",
+              "url": "https://www.musee-rodin.fr/en/resources/techniques/bronze-sand-casting"
+            },
+            {
+              "title": "Musée Rodin — Lost-wax bronze casting",
+              "url": "https://www.musee-rodin.fr/en/resources/techniques/lost-wax-bronze-casting"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-shells",
+          "title": {
+            "fr": "Coques creuses, noyaux et segmentation des grandes sculptures",
+            "en": "Hollow shells, cores and segmentation of large sculptures"
+          },
+          "body": {
+            "fr": "Distinguer surface externe, épaisseur de paroi et noyau interne. Une sculpture creuse réduit souvent sa masse mais introduit contraintes de fabrication et d'assemblage ; les interfaces et sections variables doivent être documentées. Les grandes œuvres peuvent combiner plusieurs pièces et procédés. Comparer la géométrie nominale aux épaisseurs mesurées et localiser zones non inspectables. Un centre de masse estimé à partir du seul maillage externe reste incertain.",
+            "en": "Distinguish outer surface, wall thickness and internal core. Hollow sculpture often reduces mass but introduces fabrication and assembly constraints; interfaces and varying sections require documentation. Large works may combine parts and processes. Compare nominal geometry with measured thickness and identify inaccessible areas. A centre of mass estimated solely from the outer mesh remains uncertain."
+          },
+          "sources": [
+            {
+              "title": "Getty — Casting Processes",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/1/"
+            },
+            {
+              "title": "Getty — General Introduction",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/intro/"
+            },
+            {
+              "title": "Getty — Measurements of Dimension",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/4/"
+            },
+            {
+              "title": "Getty — Radiography and Tomography",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/3/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-alloys",
+          "title": {
+            "fr": "Bronzes, laitons, fontes, aciers et aluminium : choix des alliages",
+            "en": "Bronzes, brasses, cast irons, steels and aluminium: alloy selection"
+          },
+          "body": {
+            "fr": "Bronzes et laitons désignent des familles, non des compositions uniques ; le vocabulaire historique peut diverger des désignations normalisées. Les fontes, aciers moulés et alliages d'aluminium diffèrent en densité, températures de transformation, phases et corrosion. Distinguer matériau moulé et corroyé. Consigner désignation, analyse chimique, état métallurgique, provenance et compatibilité des assemblages ; une analyse XRF de surface ne certifie pas la composition volumique.",
+            "en": "Bronzes and brasses denote families, not unique compositions; historical vocabulary may diverge from standard designations. Cast irons, cast steels and aluminium alloys differ in density, transformation temperatures, phases and corrosion. Distinguish cast and wrought material. Record designation, chemistry, metallurgical condition, provenance and joint compatibility; surface XRF does not certify bulk composition."
+          },
+          "sources": [
+            {
+              "title": "Getty — Metals",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/2/"
+            },
+            {
+              "title": "Getty — Metal Analysis",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/5/"
+            },
+            {
+              "title": "MIT OpenCourseWare — Design and Manufacturing II",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/lecture-notes/"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for metal objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-flow",
+          "title": {
+            "fr": "Écoulement, rhéologie et remplissage des moules",
+            "en": "Flow, rheology and mould filling"
+          },
+          "body": {
+            "fr": "Distinguer viscosité du liquide et coulabilité mesurée : cette dernière dépend aussi des échanges thermiques, de la géométrie, des oxydes et de la solidification. Les nombres de Reynolds, Weber et Froude décrivent des rapports d'effets physiques sous hypothèses déclarées, sans constituer des critères universels de qualité. Étudier sur un modèle numérique ou un analogue froid la sensibilité à la viscosité, à la gravité et aux interfaces ; ne pas assimiler un analogue à une coulée métallique réelle.",
+            "en": "Distinguish liquid viscosity from measured castability: the latter also depends on thermal exchange, geometry, oxides and solidification. Reynolds, Weber and Froude numbers describe ratios of physical effects under stated assumptions, not universal quality criteria. Study sensitivity to viscosity, gravity and interfaces using numerical or cold analogue models; an analogue is not a real metal pour."
+          },
+          "sources": [
+            {
+              "title": "MIT OpenCourseWare — Solidification and Cooling: Casting",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/mit2_008_s25_lec21a_pdf/"
+            },
+            {
+              "title": "NIST — Solidification",
+              "url": "https://www.nist.gov/publications/solidification-0"
+            },
+            {
+              "title": "OpenFOAM — solidificationMeltingSource, 2506",
+              "url": "https://api.openfoam.com/2506/classFoam_1_1fv_1_1solidificationMeltingSource.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-solidification",
+          "title": {
+            "fr": "Solidification, nucléation, dendrites et module thermique",
+            "en": "Solidification, nucleation, dendrites and thermal modulus"
+          },
+          "body": {
+            "fr": "Le changement de phase libère de la chaleur latente et peut créer des gradients de composition. La règle empirique de Chvorinov s'écrit t=B(V/A)^n, avec aire d'échange A et constante B dépendant du système, souvent n proche de 2. À conditions identiques, le module V/A éclaire les différences de temps de solidification, mais ne décrit pas seul la microstructure ou les contacts complexes. Comparer géométries simples sur un modèle théorique, sans utiliser une constante générique pour réceptionner une pièce réelle.",
+            "en": "Phase change releases latent heat and may create composition gradients. Chvorinov's empirical rule is t=B(V/A)^n, with heat-transfer area A and system-dependent constant B, often n near 2. Under matched conditions, modulus V/A illuminates solidification-time differences but does not alone describe microstructure or complex contacts. Compare simple geometries in a theoretical model; do not use a generic constant to accept real castings."
+          },
+          "sources": [
+            {
+              "title": "MIT OpenCourseWare — Solidification and Cooling: Casting",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/mit2_008_s25_lec21a_pdf/"
+            },
+            {
+              "title": "NIST — Solidification",
+              "url": "https://www.nist.gov/publications/solidification-0"
+            },
+            {
+              "title": "Foundry Lexicon — Chvorinov’s rule",
+              "url": "https://www.giessereilexikon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/?cHash=2d0751fb7828d4549443fd324577ef4f"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-defects",
+          "title": {
+            "fr": "Retrait, retassures, porosités et défauts de coulée",
+            "en": "Shrinkage, shrinkage cavities, porosity and casting defects"
+          },
+          "body": {
+            "fr": "Distinguer retrait dimensionnel, cavités de retrait, porosité gazeuse, inclusions, manque de remplissage et fissuration à chaud. Plusieurs mécanismes peuvent coexister et une cavité ne permet pas toujours d'identifier son origine. La cartographie de défauts combine géométrie, examens et historique de fabrication. Classer séparément défaut d'aspect, défaut de matière et défaut affectant la résistance ; l'acceptation doit s'appuyer sur des critères définis avant contrôle.",
+            "en": "Distinguish dimensional shrinkage, shrinkage cavities, gas porosity, inclusions, incomplete filling and hot cracking. Multiple mechanisms can coexist and a cavity does not always identify its cause. Defect mapping combines geometry, inspection and fabrication history. Separately classify appearance, material and strength-related defects; acceptance relies on criteria defined before inspection."
+          },
+          "sources": [
+            {
+              "title": "Getty — Casting defects",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/3/"
+            },
+            {
+              "title": "MIT OpenCourseWare — Solidification and Cooling: Casting",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/mit2_008_s25_lec21a_pdf/"
+            },
+            {
+              "title": "Getty — Measurements of Dimension",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/4/"
+            },
+            {
+              "title": "Getty — Radiography and Tomography",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/3/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-forged",
+          "title": {
+            "fr": "Sculpture forgée : plasticité et trajectoires de déformation",
+            "en": "Forged sculpture: plasticity and deformation paths"
+          },
+          "body": {
+            "fr": "Le forgeage transforme la matière par déformation plastique ; l'écrouissage, la restauration et la recristallisation dépendent de la composition, de la température et de l'histoire de déformation. Pour une masse constante et une plasticité approximativement incompressible, la redistribution de volume constitue un premier bilan, hors oxydation et enlèvement. Comparer sections initiales et finales et distinguer déformation voulue et défaut. Le dossier Forge fournit les fondements de l'outillage ; ici la priorité est le volume sculptural et ses interfaces.",
+            "en": "Forging transforms matter through plastic deformation; work hardening, recovery and recrystallisation depend on composition, temperature and deformation history. For constant mass and approximately incompressible plasticity, volume redistribution is a first balance, excluding oxidation and removal. Compare initial and final sections and distinguish intended deformation from defects. The Forging corpus supplies tooling foundations; here sculptural volume and interfaces are the priority."
+          },
+          "sources": [
+            {
+              "title": "Getty — Metals",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/2/"
+            },
+            {
+              "title": "MIT OpenCourseWare — Design and Manufacturing II",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/lecture-notes/"
+            },
+            {
+              "title": "TWI — Distortion: Types and Causes",
+              "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-types-and-causes-033"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-sheet",
+          "title": {
+            "fr": "Dinanderie, rétreinte, allongement, repoussé et ciselage",
+            "en": "Raised sheet metal, raising, stretching, repoussé and chasing"
+          },
+          "body": {
+            "fr": "Une feuille peut être transformée en coque par redistribution des déformations, avec risque d'amincissement, plis ou instabilité. Distinguer rétreinte, allongement et simple flexion ; le repoussé forme le relief et la ciselure affine ou déplace localement la surface. Les dossiers Gravure détaillent ciselets, ciment, contact et commande du geste. Mesurer profils et épaisseurs de témoins et comparer les écarts ; ne pas supposer que la conservation globale du volume garantit une épaisseur uniforme.",
+            "en": "A sheet can become a shell through redistributed deformation, with thinning, wrinkling or instability possible. Distinguish raising, stretching and simple bending; repoussé forms relief and chasing locally refines or displaces the surface. The Engraving corpus details punches, pitch, contact and gesture control. Measure witness profiles and thicknesses and compare deviations; global volume conservation does not guarantee uniform thickness."
+          },
+          "sources": [
+            {
+              "title": "Getty — Tool Marks",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
+            },
+            {
+              "title": "Met — Glossary of Islamic art",
+              "url": "https://www.metmuseum.org/ja/learn/educators/curriculum-resources/art-of-the-islamic-world/resources/glossary"
+            },
+            {
+              "title": "MIT OpenCourseWare — Design and Manufacturing II",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/lecture-notes/"
+            },
+            {
+              "title": "Met — Ritual Bowl, Myōchin Munesuke",
+              "url": "https://www.metmuseum.org/art/collection/search/53631"
+            },
+            {
+              "title": "Met — Head of a king, Sasanian",
+              "url": "https://www.metmuseum.org/art/collection/search/325717"
+            },
+            {
+              "title": "Met — Virgin and Child, Goa",
+              "url": "https://www.metmuseum.org/art/collection/search/923382"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-finish",
+          "title": {
+            "fr": "Ébarbage, réparure et continuité de surface",
+            "en": "Fettling, chasing repairs and surface continuity"
+          },
+          "body": {
+            "fr": "Distinguer enlèvement des excédents de coulée, correction de défauts, raccord de textures et finition intentionnelle. Une réparure peut masquer une discontinuité visible sans rétablir les propriétés internes. Le Getty documente les traces et les réparations ; le dossier Gravure couvre le geste du ciseleur. Constituer un relevé avant/après des zones reprises, documenter ajouts et enlever seulement ce que le projet autorise. Le contrôle structurel reste indépendant du jugement visuel.",
+            "en": "Distinguish removal of casting excess, defect correction, texture blending and intentional finishing. Chasing repairs may conceal visible discontinuity without restoring internal properties. Getty documents marks and repairs; the Engraving dossier covers chasing gestures. Record repaired areas before and after, document additions and remove only what the project permits. Structural inspection remains independent of visual judgement."
+          },
+          "sources": [
+            {
+              "title": "Getty — Casting defects",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/3/"
+            },
+            {
+              "title": "Getty — Repairs",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/4/"
+            },
+            {
+              "title": "Getty — Tool Marks",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
+            },
+            {
+              "title": "Getty — Exquisite Objects, Prodigious Technique",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/case-studies/2/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-joining",
+          "title": {
+            "fr": "Soudage, brasage, fixations et contraintes résiduelles",
+            "en": "Welding, brazing, fastening and residual stress"
+          },
+          "body": {
+            "fr": "Le soudage par fusion, le brasage et l'assemblage mécanique n'impliquent pas les mêmes transformations. Les cycles thermiques locaux et les déformations préexistantes peuvent produire retrait, voilement et contraintes résiduelles. Documenter matériaux de base et d'apport, géométrie des joints, accessibilité et qualification applicable. Comparer relevés dimensionnels avant/après ; une soudure visuellement régulière ne garantit pas la résistance ou l'absence de fissures. Les assemblages porteurs nécessitent une conception et inspection qualifiées.",
+            "en": "Fusion welding, brazing and mechanical assembly involve different transformations. Local thermal cycles and pre-existing deformation can create shrinkage, warping and residual stress. Record base and filler materials, joint geometry, access and applicable qualification. Compare dimensional records before and after; a visually even weld does not guarantee strength or absence of cracks. Load-bearing assemblies require qualified design and inspection."
+          },
+          "sources": [
+            {
+              "title": "Getty — Repairs",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/4/"
+            },
+            {
+              "title": "Getty — Metal Analysis",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/5/"
+            },
+            {
+              "title": "MIT OpenCourseWare — Design and Manufacturing II",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/lecture-notes/"
+            },
+            {
+              "title": "TWI — Distortion: Types and Causes",
+              "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-types-and-causes-033"
+            },
+            {
+              "title": "TWI — Preventing and correcting weld material distortion",
+              "url": "https://www.twi-global.com/media-and-events/insights/preventing-and-correcting-weld-material-distortion"
+            },
+            {
+              "title": "TWI — Ultrasonic inspection of austenitic welds",
+              "url": "https://www.twi-global.com/media-and-events/insights/influencing-parameters-for-ultrasonic-inspection-of-austenitic-welds"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-electroforming",
+          "title": {
+            "fr": "Électroformage sculptural et interfaces multicouches",
+            "en": "Sculptural electroforming and multilayer interfaces"
+          },
+          "body": {
+            "fr": "Distinguer dépôt décoratif et coque autoportante ; une couche conductrice, un support temporaire et un dépôt métallique peuvent avoir des fonctions distinctes. La répartition du courant, le transport ionique et les contraintes propres au dépôt influencent l'épaisseur et la cohésion. Le corpus Joaillerie détaille électrodéposition et électroformage ; ici comparer épaisseurs, adhérence, géométrie et stabilité de grandes surfaces. Aucun bain, matériau ou montage n'est qualifié par cette synthèse.",
+            "en": "Distinguish decorative deposition from a self-supporting shell; a conductive layer, temporary support and metal deposit may serve different functions. Current distribution, ion transport and deposit stress influence thickness and cohesion. The Jewellery corpus details electrodeposition and electroforming; here compare thickness, adhesion, geometry and stability of large surfaces. No bath, material or setup is qualified by this overview."
+          },
+          "sources": [
+            {
+              "title": "Getty — Metal Analysis",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/5/"
+            },
+            {
+              "title": "Getty — Gilding and Plating",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/7/"
+            },
+            {
+              "title": "MIT OpenCourseWare — Design and Manufacturing II",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/lecture-notes/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-patina",
+          "title": {
+            "fr": "Patines chimiques et électrochimiques, corrosion et optique",
+            "en": "Chemical and electrochemical patinas, corrosion and optics"
+          },
+          "body": {
+            "fr": "Une patine peut être une transformation intentionnelle de surface, un dépôt ou une évolution naturelle. Les couches d'oxydes et autres composés modifient couleur et réflexion ; stabilité et aspect ne sont pas synonymes. Distinguer corrosion active, patine historique et traitement récent. Des métaux différents en contact électrique et exposés à un électrolyte peuvent former un couple galvanique. Documenter état initial, environnement, témoins chromatiques et traitements ; éviter les interventions irréversibles sur les œuvres patrimoniales sans diagnostic.",
+            "en": "A patina may be an intentional surface transformation, a deposit or natural change. Oxide and other compound layers alter colour and reflection; stability and appearance are not synonymous. Distinguish active corrosion, historic patina and recent treatment. Dissimilar metals in electrical contact and exposed to an electrolyte can form a galvanic couple. Record initial condition, environment, colour references and treatments; avoid irreversible heritage interventions without diagnosis."
+          },
+          "sources": [
+            {
+              "title": "Getty — Gilding and Plating",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/7/"
+            },
+            {
+              "title": "Getty — Patina",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/8/"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for metal objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for outdoor objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html"
+            },
+            {
+              "title": "Getty — Conservation of Henry Moore’s Outdoor Bronze Sculptures",
+              "url": "https://www.getty.edu/projects/henrymoore-conservation/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-simulation",
+          "title": {
+            "fr": "Simulation de fonderie : thermique, CFD et validation",
+            "en": "Casting simulation: thermal modelling, CFD and validation"
+          },
+          "body": {
+            "fr": "Un modèle de fonderie couple selon son périmètre écoulement, transfert thermique, chaleur latente et évolution de phase ; des modèles supplémentaires sont nécessaires pour prédire porosité ou contraintes. OpenFOAM documente une source de changement de phase, pas un simulateur de fonderie automatiquement validé. Déclarer propriétés, conditions aux limites, hypothèses, maillage et convergence ; comparer à des mesures indépendantes et quantifier incertitude. Aucun calcul CFD réel ni modèle prédictif validé n'est livré ici.",
+            "en": "A casting model couples flow, heat transfer, latent heat and phase evolution within its scope; additional models are needed for porosity or stress predictions. OpenFOAM documents a phase-change source, not an automatically validated foundry simulator. Declare properties, boundary conditions, assumptions, mesh and convergence; compare with independent measurements and quantify uncertainty. No actual CFD calculation or validated predictive model is delivered here."
+          },
+          "sources": [
+            {
+              "title": "MIT OpenCourseWare — Solidification and Cooling: Casting",
+              "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/mit2_008_s25_lec21a_pdf/"
+            },
+            {
+              "title": "NIST — Solidification",
+              "url": "https://www.nist.gov/publications/solidification-0"
+            },
+            {
+              "title": "OpenFOAM — solidificationMeltingSource, 2506",
+              "url": "https://api.openfoam.com/2506/classFoam_1_1fv_1_1solidificationMeltingSource.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-ndt",
+          "title": {
+            "fr": "Contrôles non destructifs : radiographie, ultrasons et examens de surface",
+            "en": "Non-destructive testing: radiography, ultrasound and surface examination"
+          },
+          "body": {
+            "fr": "Choisir une méthode selon matériau, épaisseur, orientation et type de défaut. Radiographie et tomographie révèlent des contrastes internes ; les ultrasons dépendent de la propagation, du couplage et de la texture ; l'examen visuel et les méthodes de surface ne couvrent pas tous les défauts volumiques. Documenter résolution, étalons, zones couvertes et critères de réception. La radiographie exige une installation autorisée ; l'absence d'indication n'est pas preuve d'absence de défaut.",
+            "en": "Choose a method by material, thickness, orientation and flaw type. Radiography and tomography reveal internal contrasts; ultrasound depends on propagation, coupling and texture; visual and surface methods do not cover all volumetric flaws. Record resolution, reference standards, coverage and acceptance criteria. Radiography requires an authorised facility; absence of indications is not proof of absence of flaws."
+          },
+          "sources": [
+            {
+              "title": "Getty — Measurements of Dimension",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/4/"
+            },
+            {
+              "title": "Getty — Metal Analysis",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/5/"
+            },
+            {
+              "title": "Getty — Radiography and Tomography",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/3/"
+            },
+            {
+              "title": "Getty — Examination and analytical techniques",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/tables/05/"
+            },
+            {
+              "title": "TWI — Ultrasonic inspection of austenitic welds",
+              "url": "https://www.twi-global.com/media-and-events/insights/influencing-parameters-for-ultrasonic-inspection-of-austenitic-welds"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-monumental",
+          "title": {
+            "fr": "Sculpture monumentale : stabilité, vent, fatigue et ancrages",
+            "en": "Monumental sculpture: stability, wind, fatigue and anchorage"
+          },
+          "body": {
+            "fr": "Une œuvre extérieure est une structure soumise à poids propre, vent, variations thermiques, accès du public et conditions locales. Distinguer enveloppe expressive, ossature, interfaces, ancrages et fondation ; considérer drainage, inspection, corrosion et fatigue. Les Eurocodes EN 1991 et EN 1993 donnent un cadre pour les actions et structures en acier, selon éditions et annexes nationales applicables ; ils ne couvrent pas automatiquement tout alliage ou toute sculpture. Un ingénieur compétent doit établir les hypothèses, vérifier les états limites et les interfaces avec le sol. Aucun dimensionnement de monument n'est certifié ici.",
+            "en": "Outdoor artwork is a structure subject to self-weight, wind, thermal change, public access and local conditions. Distinguish expressive shell, frame, interfaces, anchors and foundation; consider drainage, inspection, corrosion and fatigue. Eurocodes EN 1991 and EN 1993 provide a framework for actions and steel structures, subject to applicable editions and national annexes; they do not automatically cover every alloy or sculpture. A competent engineer must establish assumptions and check limit states and ground interfaces. No monument design is certified here."
+          },
+          "sources": [
+            {
+              "title": "Getty — Measurements of Dimension",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/4/"
+            },
+            {
+              "title": "TWI — Distortion: Types and Causes",
+              "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-types-and-causes-033"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for outdoor objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html"
+            },
+            {
+              "title": "JRC — Eurocode 1: Actions on structures",
+              "url": "https://eurocodes.jrc.ec.europa.eu/EN-Eurocodes/eurocode-1-actions-structures?field_event_not_associated_euroc_value=0&id=131&page=13"
+            },
+            {
+              "title": "JRC — Eurocode 3: Design of steel structures",
+              "url": "https://eurocodes.jrc.ec.europa.eu/EN-Eurocodes/eurocode-3-design-steel-structures?id=133"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-safety",
+          "title": {
+            "fr": "Organisation industrielle de la fonderie et sécurité",
+            "en": "Industrial foundry organisation and safety"
+          },
+          "body": {
+            "fr": "Séparer zones de préparation, métal liquide, manutention et finition ; évaluer risques de brûlure, projections, incendie, fumées et poussières. Le contact du métal liquide avec l'eau peut provoquer une explosion ; l'absence visible d'humidité n'est pas une validation. Prévoir équipements professionnels adaptés, formation, procédures de contrôle et gestion des situations d'urgence. La présente notice ne fournit aucun protocole de coulée ni certification d'atelier.",
+            "en": "Separate preparation, molten metal, handling and finishing areas; assess burns, splashes, fire, fumes and dust. Molten-metal contact with water may cause an explosion; absence of visible moisture is not validation. Provide appropriate professional equipment, training, control procedures and emergency management. This record supplies neither a pouring procedure nor workshop certification."
+          },
+          "sources": [
+            {
+              "title": "HSE — Safety hazards in molten metal industries",
+              "url": "https://www.hse.gov.uk/moltenmetals/safety-topics.htm"
+            },
+            {
+              "title": "HSE — Health risks in molten metal industries",
+              "url": "https://www.hse.gov.uk/moltenmetals/health-topics.htm"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-foundry-traceability",
+          "title": {
+            "fr": "Traçabilité des éditions, contrôle final et dossier de fabrication",
+            "en": "Edition traceability, final inspection and manufacturing dossier"
+          },
+          "body": {
+            "fr": "Conserver modèle et version, provenance des alliages, identification des tirages, zones d'assemblage et réparures, contrôles et état de surface. Distinguer auteur, praticiens, fonderie, édition autorisée et tirage postérieur. Le numéro et la marque de fonderie constituent des indices, non des preuves isolées d'authenticité. Définir critères d'acceptation visuels, dimensionnels et structurels indépendants ; enregistrer écarts et décisions. Relier les dossiers Joaillerie, Forge et Gravure plutôt que créer de nouvelles définitions concurrentes.",
+            "en": "Retain model and version, alloy provenance, cast identification, assembly and repair areas, inspections and surface condition. Distinguish author, practitioners, foundry, authorised edition and later cast. Number and foundry mark are evidence, not isolated proofs of authenticity. Define separate visual, dimensional and structural acceptance criteria; record deviations and decisions. Link Jewellery, Forging and Engraving dossiers rather than creating competing definitions."
+          },
+          "sources": [
+            {
+              "title": "Getty — General Introduction",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/intro/"
+            },
+            {
+              "title": "Musée Rodin — Lost-wax bronze casting",
+              "url": "https://www.musee-rodin.fr/en/resources/techniques/lost-wax-bronze-casting"
+            },
+            {
+              "title": "Getty — Measurements of Dimension",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/4/"
+            },
+            {
+              "title": "Getty — Repairs",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/4/"
+            },
+            {
+              "title": "Getty — Metal Analysis",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/5/"
+            },
+            {
+              "title": "Getty — Examination and analytical techniques",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/tables/05/"
+            },
+            {
+              "title": "Getty — Photography and Other Imaging Techniques",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/2/"
+            }
+          ]
         }
       ],
       "resources": [
@@ -23110,6 +23871,500 @@
           "description": {
             "fr": "Notice d'une dent gravée, archive historique uniquement.",
             "en": "Engraved tooth record, historical archive only."
+          }
+        },
+        {
+          "id": "sculpture-metal-1",
+          "title": "Getty — Casting Processes",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/1/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Typologie des procédés et indices matériels.",
+            "en": "Process taxonomy and material evidence."
+          }
+        },
+        {
+          "id": "sculpture-metal-2",
+          "title": "Getty — General Introduction",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/intro/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Cycle de vie et organisation des ateliers.",
+            "en": "Life cycle and workshop organisation."
+          }
+        },
+        {
+          "id": "sculpture-metal-3",
+          "title": "Getty — Lost-wax casting",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vocabulary/lost-wax-casting/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Distinction cire perdue directe et indirecte.",
+            "en": "Direct and indirect lost-wax distinction."
+          }
+        },
+        {
+          "id": "sculpture-metal-4",
+          "title": "Musée Rodin — Bronze sand casting",
+          "url": "https://www.musee-rodin.fr/en/resources/techniques/bronze-sand-casting",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Moulage au sable dans le contexte de Rodin.",
+            "en": "Sand casting in Rodin's context."
+          }
+        },
+        {
+          "id": "sculpture-metal-5",
+          "title": "Musée Rodin — Lost-wax bronze casting",
+          "url": "https://www.musee-rodin.fr/en/resources/techniques/lost-wax-bronze-casting",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Chaîne de fabrication et marques d'édition.",
+            "en": "Production chain and edition marks."
+          }
+        },
+        {
+          "id": "sculpture-metal-6",
+          "title": "Getty — Casting defects",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/3/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Diagnostic des défauts de coulée.",
+            "en": "Diagnosis of casting defects."
+          }
+        },
+        {
+          "id": "sculpture-metal-7",
+          "title": "Getty — Metals",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/2/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Alliages et identification des métaux.",
+            "en": "Alloys and metal identification."
+          }
+        },
+        {
+          "id": "sculpture-metal-8",
+          "title": "MIT OpenCourseWare — Solidification and Cooling: Casting",
+          "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/mit2_008_s25_lec21a_pdf/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Notice du cours sur solidification et refroidissement.",
+            "en": "Course record on solidification and cooling."
+          }
+        },
+        {
+          "id": "sculpture-metal-9",
+          "title": "NIST — Solidification",
+          "url": "https://www.nist.gov/publications/solidification-0",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Notice scientifique sur changement de phase et écoulement.",
+            "en": "Scientific record on phase change and flow."
+          }
+        },
+        {
+          "id": "sculpture-metal-10",
+          "title": "Foundry Lexicon — Chvorinov’s rule",
+          "url": "https://www.giessereilexikon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/?cHash=2d0751fb7828d4549443fd324577ef4f",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Relation empirique entre module et solidification.",
+            "en": "Empirical modulus-solidification relationship."
+          }
+        },
+        {
+          "id": "sculpture-metal-11",
+          "title": "Getty — Measurements of Dimension",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/4/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Mesures dimensionnelles et épaisseurs.",
+            "en": "Dimensional and thickness measurements."
+          }
+        },
+        {
+          "id": "sculpture-metal-12",
+          "title": "Getty — Repairs",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/4/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Réparures et distinction des interventions ultérieures.",
+            "en": "Repairs and distinction of later interventions."
+          }
+        },
+        {
+          "id": "sculpture-metal-13",
+          "title": "Getty — Tool Marks",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Traces de ciselure, ébarbage et finition.",
+            "en": "Chasing, fettling and finishing marks."
+          }
+        },
+        {
+          "id": "sculpture-metal-14",
+          "title": "Getty — Metal Analysis",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/5/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Analyse élémentaire et limites des mesures de surface.",
+            "en": "Elemental analysis and surface measurement limits."
+          }
+        },
+        {
+          "id": "sculpture-metal-15",
+          "title": "Met — Glossary of Islamic art",
+          "url": "https://www.metmuseum.org/ja/learn/educators/curriculum-resources/art-of-the-islamic-world/resources/glossary",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Terminologie du repoussé et de la ciselure.",
+            "en": "Repoussé and chasing terminology."
+          }
+        },
+        {
+          "id": "sculpture-metal-16",
+          "title": "MIT OpenCourseWare — Design and Manufacturing II",
+          "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/lecture-notes/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Index des cours de mise en forme et assemblage.",
+            "en": "Index of forming and joining lectures."
+          }
+        },
+        {
+          "id": "sculpture-metal-17",
+          "title": "TWI — Distortion: Types and Causes",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-types-and-causes-033",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Mécanismes de déformation au soudage.",
+            "en": "Welding distortion mechanisms."
+          }
+        },
+        {
+          "id": "sculpture-metal-18",
+          "title": "TWI — Preventing and correcting weld material distortion",
+          "url": "https://www.twi-global.com/media-and-events/insights/preventing-and-correcting-weld-material-distortion",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Influence de la conception et des contraintes initiales.",
+            "en": "Influence of design and initial stresses."
+          }
+        },
+        {
+          "id": "sculpture-metal-19",
+          "title": "Getty — Gilding and Plating",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/7/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Couches métalliques et distinction des procédés.",
+            "en": "Metal coatings and process distinction."
+          }
+        },
+        {
+          "id": "sculpture-metal-20",
+          "title": "Getty — Patina",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/8/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Distinction entre patine intentionnelle et évolution de surface.",
+            "en": "Distinction between intentional patina and surface change."
+          }
+        },
+        {
+          "id": "sculpture-metal-21",
+          "title": "Canadian Conservation Institute — Caring for metal objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Corrosion stable ou active, conservation.",
+            "en": "Stable or active corrosion and conservation."
+          }
+        },
+        {
+          "id": "sculpture-metal-23",
+          "title": "OpenFOAM — solidificationMeltingSource, 2506",
+          "url": "https://api.openfoam.com/2506/classFoam_1_1fv_1_1solidificationMeltingSource.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Documentation d'un modèle de changement de phase.",
+            "en": "Documentation of a phase-change model."
+          }
+        },
+        {
+          "id": "sculpture-metal-24",
+          "title": "Getty — Radiography and Tomography",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/3/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Visualisation des parois et de l'intérieur.",
+            "en": "Imaging walls and interiors."
+          }
+        },
+        {
+          "id": "sculpture-metal-25",
+          "title": "Getty — Examination and analytical techniques",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/tables/05/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Comparaison des méthodes de contrôle.",
+            "en": "Comparison of inspection methods."
+          }
+        },
+        {
+          "id": "sculpture-metal-26",
+          "title": "TWI — Ultrasonic inspection of austenitic welds",
+          "url": "https://www.twi-global.com/media-and-events/insights/influencing-parameters-for-ultrasonic-inspection-of-austenitic-welds",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Limites des ultrasons dans les matériaux anisotropes.",
+            "en": "Ultrasound limitations in anisotropic materials."
+          }
+        },
+        {
+          "id": "sculpture-metal-27",
+          "title": "JRC — Eurocode 1: Actions on structures",
+          "url": "https://eurocodes.jrc.ec.europa.eu/EN-Eurocodes/eurocode-1-actions-structures?field_event_not_associated_euroc_value=0&id=131&page=13",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Catalogue des actions, dont le vent ; texte normatif non reproduit.",
+            "en": "Catalogue of actions including wind; standard text not reproduced."
+          }
+        },
+        {
+          "id": "sculpture-metal-28",
+          "title": "JRC — Eurocode 3: Design of steel structures",
+          "url": "https://eurocodes.jrc.ec.europa.eu/EN-Eurocodes/eurocode-3-design-steel-structures?id=133",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Cadre de conception des structures en acier.",
+            "en": "Steel structural design framework."
+          }
+        },
+        {
+          "id": "sculpture-metal-29",
+          "title": "HSE — Safety hazards in molten metal industries",
+          "url": "https://www.hse.gov.uk/moltenmetals/safety-topics.htm",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Risques de brûlure, projection et contact eau-métal.",
+            "en": "Burn, splash and water-metal contact hazards."
+          }
+        },
+        {
+          "id": "sculpture-metal-30",
+          "title": "HSE — Health risks in molten metal industries",
+          "url": "https://www.hse.gov.uk/moltenmetals/health-topics.htm",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Fumées, poussières et manutention.",
+            "en": "Fumes, dust and handling."
+          }
+        },
+        {
+          "id": "sculpture-metal-31",
+          "title": "Met — Recovering the Brilliance of a Benin Bronze",
+          "url": "https://www.metmuseum.org/ko/essays/recovering-benin-bronze",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Étude de conservation d'un alliage cuivreux du Bénin.",
+            "en": "Conservation study of a Benin copper-alloy work."
+          }
+        },
+        {
+          "id": "sculpture-metal-32",
+          "title": "Met — Horn Player, Ìgùn Ẹ́rọ̀nwwọ̀n",
+          "url": "https://www.metmuseum.org/art/collection/search/310753",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Notice de la corporation de fondeurs Edo et provenance.",
+            "en": "Record of Edo casting guild and provenance."
+          }
+        },
+        {
+          "id": "sculpture-metal-33",
+          "title": "Pitt Rivers Museum — The Kingdom of Benin",
+          "url": "https://prm.web.ox.ac.uk/kingdom-benin",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Continuité de la pratique de Phil Omodamwen.",
+            "en": "Continuity of Phil Omodamwen's practice."
+          }
+        },
+        {
+          "id": "sculpture-metal-34",
+          "title": "Getty — Exquisite Objects, Prodigious Technique",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/case-studies/2/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Étude de cas de finition des bronzes.",
+            "en": "Case study of bronze finishing."
+          }
+        },
+        {
+          "id": "sculpture-metal-36",
+          "title": "Met — Ritual Bowl, Myōchin Munesuke",
+          "url": "https://www.metmuseum.org/art/collection/search/53631",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Objet de métal martelé et ciselé de l'époque Edo.",
+            "en": "Edo-period hammered and chased metal object."
+          }
+        },
+        {
+          "id": "sculpture-metal-37",
+          "title": "Met — Head of a king, Sasanian",
+          "url": "https://www.metmuseum.org/art/collection/search/325717",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Tête en argent mise en forme dans une feuille.",
+            "en": "Silver head raised from sheet."
+          }
+        },
+        {
+          "id": "sculpture-metal-38",
+          "title": "Met — Virgin and Child, Goa",
+          "url": "https://www.metmuseum.org/art/collection/search/923382",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Combinaison d'éléments fondus, repoussés et ciselés.",
+            "en": "Combination of cast, repoussé and chased elements."
+          }
+        },
+        {
+          "id": "sculpture-metal-39",
+          "title": "Getty — Conservation of Henry Moore’s Outdoor Bronze Sculptures",
+          "url": "https://www.getty.edu/projects/henrymoore-conservation/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Étude et maintenance des patines monumentales.",
+            "en": "Study and maintenance of monumental patinas."
+          }
+        },
+        {
+          "id": "sculpture-metal-40",
+          "title": "Getty — Photography and Other Imaging Techniques",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/2/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Documentation photographique et imagerie.",
+            "en": "Photographic documentation and imaging."
           }
         }
       ]

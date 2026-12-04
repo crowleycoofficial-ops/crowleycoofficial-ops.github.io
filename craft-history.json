@@ -1,5 +1,5 @@
 {
-  "version": "0.3.17",
+  "version": "0.3.18",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4601,6 +4601,158 @@
         {
           "title": "Mariners' Museum — Fitting Out",
           "url": "https://catalogs.marinersmuseum.org/object/CL9027"
+        },
+        {
+          "title": "Getty — Casting Processes",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/1/"
+        },
+        {
+          "title": "Getty — General Introduction",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/intro/"
+        },
+        {
+          "title": "Getty — Lost-wax casting",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vocabulary/lost-wax-casting/"
+        },
+        {
+          "title": "Musée Rodin — Bronze sand casting",
+          "url": "https://www.musee-rodin.fr/en/resources/techniques/bronze-sand-casting"
+        },
+        {
+          "title": "Musée Rodin — Lost-wax bronze casting",
+          "url": "https://www.musee-rodin.fr/en/resources/techniques/lost-wax-bronze-casting"
+        },
+        {
+          "title": "Getty — Casting defects",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/3/"
+        },
+        {
+          "title": "Getty — Metals",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/2/"
+        },
+        {
+          "title": "MIT OpenCourseWare — Solidification and Cooling: Casting",
+          "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/mit2_008_s25_lec21a_pdf/"
+        },
+        {
+          "title": "NIST — Solidification",
+          "url": "https://www.nist.gov/publications/solidification-0"
+        },
+        {
+          "title": "Foundry Lexicon — Chvorinov’s rule",
+          "url": "https://www.giessereilexikon.com/en/foundry-lexicon/Encyclopedia/show/chvorinovs-rule-4627/?cHash=2d0751fb7828d4549443fd324577ef4f"
+        },
+        {
+          "title": "Getty — Measurements of Dimension",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/4/"
+        },
+        {
+          "title": "Getty — Repairs",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/4/"
+        },
+        {
+          "title": "Getty — Tool Marks",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
+        },
+        {
+          "title": "Getty — Metal Analysis",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/5/"
+        },
+        {
+          "title": "Met — Glossary of Islamic art",
+          "url": "https://www.metmuseum.org/ja/learn/educators/curriculum-resources/art-of-the-islamic-world/resources/glossary"
+        },
+        {
+          "title": "MIT OpenCourseWare — Design and Manufacturing II",
+          "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/resources/lecture-notes/"
+        },
+        {
+          "title": "TWI — Distortion: Types and Causes",
+          "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-types-and-causes-033"
+        },
+        {
+          "title": "TWI — Preventing and correcting weld material distortion",
+          "url": "https://www.twi-global.com/media-and-events/insights/preventing-and-correcting-weld-material-distortion"
+        },
+        {
+          "title": "Getty — Gilding and Plating",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/7/"
+        },
+        {
+          "title": "Getty — Patina",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/8/"
+        },
+        {
+          "title": "Canadian Conservation Institute — Caring for metal objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
+        },
+        {
+          "title": "OpenFOAM — solidificationMeltingSource, 2506",
+          "url": "https://api.openfoam.com/2506/classFoam_1_1fv_1_1solidificationMeltingSource.html"
+        },
+        {
+          "title": "Getty — Radiography and Tomography",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/3/"
+        },
+        {
+          "title": "Getty — Examination and analytical techniques",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/tables/05/"
+        },
+        {
+          "title": "TWI — Ultrasonic inspection of austenitic welds",
+          "url": "https://www.twi-global.com/media-and-events/insights/influencing-parameters-for-ultrasonic-inspection-of-austenitic-welds"
+        },
+        {
+          "title": "JRC — Eurocode 1: Actions on structures",
+          "url": "https://eurocodes.jrc.ec.europa.eu/EN-Eurocodes/eurocode-1-actions-structures?field_event_not_associated_euroc_value=0&id=131&page=13"
+        },
+        {
+          "title": "JRC — Eurocode 3: Design of steel structures",
+          "url": "https://eurocodes.jrc.ec.europa.eu/EN-Eurocodes/eurocode-3-design-steel-structures?id=133"
+        },
+        {
+          "title": "HSE — Safety hazards in molten metal industries",
+          "url": "https://www.hse.gov.uk/moltenmetals/safety-topics.htm"
+        },
+        {
+          "title": "HSE — Health risks in molten metal industries",
+          "url": "https://www.hse.gov.uk/moltenmetals/health-topics.htm"
+        },
+        {
+          "title": "Met — Recovering the Brilliance of a Benin Bronze",
+          "url": "https://www.metmuseum.org/ko/essays/recovering-benin-bronze"
+        },
+        {
+          "title": "Met — Horn Player, Ìgùn Ẹ́rọ̀nwwọ̀n",
+          "url": "https://www.metmuseum.org/art/collection/search/310753"
+        },
+        {
+          "title": "Pitt Rivers Museum — The Kingdom of Benin",
+          "url": "https://prm.web.ox.ac.uk/kingdom-benin"
+        },
+        {
+          "title": "Getty — Exquisite Objects, Prodigious Technique",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/case-studies/2/"
+        },
+        {
+          "title": "Met — Ritual Bowl, Myōchin Munesuke",
+          "url": "https://www.metmuseum.org/art/collection/search/53631"
+        },
+        {
+          "title": "Met — Head of a king, Sasanian",
+          "url": "https://www.metmuseum.org/art/collection/search/325717"
+        },
+        {
+          "title": "Met — Virgin and Child, Goa",
+          "url": "https://www.metmuseum.org/art/collection/search/923382"
+        },
+        {
+          "title": "Getty — Conservation of Henry Moore’s Outdoor Bronze Sculptures",
+          "url": "https://www.getty.edu/projects/henrymoore-conservation/"
+        },
+        {
+          "title": "Getty — Photography and Other Imaging Techniques",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/2/"
         }
       ],
       "sections": [
@@ -4992,6 +5144,79 @@
             123,
             124,
             125
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. Bénin : corporation, métallurgie et continuité des ateliers",
+            "en": "XXVIII. Benin: guild, metallurgy and workshop continuity"
+          },
+          "body": {
+            "fr": "Les notices du Met documentent les alliages cuivreux coulés par les artisans Edo et les trajectoires des objets dispersés après 1897. Le récit oral d'une transmission depuis Ife doit être distingué des résultats matériels. Le Pitt Rivers Museum documente la pratique contemporaine de Phil Omodamwen, qui témoigne de la transmission familiale de la cire perdue. L'examen métallurgique ne remplace ni l'histoire des commanditaires ni celle de la provenance des collections.",
+            "en": "Met records document copper-alloy casting by Edo artisans and the trajectories of works dispersed after 1897. Oral accounts of transmission from Ife must be distinguished from material findings. Pitt Rivers Museum documents Phil Omodamwen's contemporary practice, evidence of family transmission of lost-wax casting. Metallurgical examination replaces neither patronage history nor collection provenance."
+          },
+          "refs": [
+            168,
+            169,
+            170
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. Antiquité sassanide : sculpture métallique en feuille",
+            "en": "XXIX. Sasanian antiquity: sculpture in metal sheet"
+          },
+          "body": {
+            "fr": "La tête royale en argent du Met est mise en forme à partir d'une feuille et comporte des détails repoussés et ciselés. Sa partie basse ayant été retirée, la notice ne permet pas de trancher entre élément d'un ensemble et buste autonome. Ce cas distingue la géométrie d'une coque formée de celle d'un volume fondu et rappelle que l'état conservé ne révèle pas nécessairement la construction originale complète.",
+            "en": "The Met's silver royal head was raised from sheet and features repoussé and chased detail. Its lower part was removed, so the record does not resolve whether it belonged to a larger work or an independent bust. This case distinguishes formed-shell geometry from cast volume and reminds us that the surviving state does not necessarily reveal the complete original construction."
+          },
+          "refs": [
+            153,
+            173
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXX. Japon Edo et Goa : coques, reliefs et assemblages",
+            "en": "XXX. Edo Japan and Goa: shells, reliefs and assemblies"
+          },
+          "body": {
+            "fr": "Le bol rituel de Myōchin Munesuke conservé au Met illustre la maîtrise du martelage et des reliefs ciselés. La Vierge à l'Enfant de Goa, dans la même collection, combine des parties d'argent fondues, repoussées et ciselées. Ces exemples montrent des solutions différentes à des problèmes de volume et de surface ; ils ne démontrent pas une filiation directe entre ateliers. Identifier chaque procédé à partir des objets, des archives et des traces disponibles.",
+            "en": "The Met ritual bowl by Myōchin Munesuke illustrates mastery of hammering and chased relief. The Goa Virgin and Child in the same collection combines cast, repoussé and chased silver components. These cases show different solutions to volume and surface problems; they do not prove direct workshop transmission. Identify each process from objects, archives and surviving marks."
+          },
+          "refs": [
+            172,
+            174
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXI. Rodin : modèles, fonderies et multiples",
+            "en": "XXXI. Rodin: models, foundries and multiples"
+          },
+          "body": {
+            "fr": "Le musée Rodin et le V&A distinguent moulage au sable et cire perdue dans la production des bronzes. Le V&A souligne le recours important au sable dans les multiples et le rôle de la cire perdue pour certaines œuvres. Modèle, fonderie, praticiens, état du tirage et autorisation d'édition forment des données différentes. Une identification fiable ne découle pas de la seule signature ou d'une préférence attribuée à l'artiste.",
+            "en": "Musée Rodin and V&A distinguish sand casting and lost wax in bronze production. V&A highlights the substantial use of sand for multiples and the role of lost wax in certain works. Model, foundry, practitioners, cast state and edition authorisation are distinct data. Reliable identification does not follow from a signature alone or an attributed artist preference."
+          },
+          "refs": [
+            142,
+            143,
+            32
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXII. Henry Moore : le monument comme système matériel évolutif",
+            "en": "XXXII. Henry Moore: the monument as an evolving material system"
+          },
+          "body": {
+            "fr": "Le programme du Getty consacré aux bronzes extérieurs de Henry Moore examine des patines différentes par leur couleur, texture et échelle. La maintenance doit tenir compte de l'évolution des couches protectrices, du milieu et de l'intention artistique documentée. La sculpture monumentale est un système qui évolue après installation ; la conservation de surface et la surveillance structurelle sont deux fonctions complémentaires et non interchangeables.",
+            "en": "Getty's programme on Henry Moore's outdoor bronzes examines patinas differing in colour, texture and scale. Maintenance must consider evolving protective layers, environment and documented artistic intent. Monumental sculpture evolves after installation; surface conservation and structural surveillance are complementary rather than interchangeable functions."
+          },
+          "refs": [
+            158,
+            18,
+            175
           ]
         }
       ]

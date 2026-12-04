@@ -32,7 +32,7 @@ LANDMARKS=[
  ('engraving','Dürer et Nuremberg',1504,'1504','1504','Nürnberg','Allemagne / Germany','Europe',49.45,11.08),
  ('engraving','Edo :',1765,'1765','1765','Edo / Tokyo','Japon / Japan','Asia',35.68,139.76),
  ('sculpture','Gandhara',5,'5–6 de n.è.','5–6 CE','Gandhara','Pakistan / Afghanistan','Asia',34.1,71.5),
- ('sculpture','Bénin :',2021,'2021 : restitution','2021: restitution','Benin City','Nigeria','Africa',6.34,5.62),
+ ('sculpture','Bénin : la corporation des fondeurs',2021,'2021 : restitution','2021: restitution','Benin City','Nigeria','Africa',6.34,5.62),
  ('sculpture','Madagascar :',2008,'2008 : inscription UNESCO','2008: UNESCO inscription','Hautes terres / Highlands','Madagascar','Africa',-20.5,47.3),
  ('sculpture','Camille Claudel',1884,'Vers 1884','Circa 1884','Paris','France','Europe',48.86,2.35)
 ]
