@@ -1,5 +1,5 @@
 {
-  "version": "0.2.10",
+  "version": "0.2.11",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19284,8 +19284,8 @@
         "en": "Sculpture"
       },
       "description": {
-        "fr": "Création sculpturale, volume, bois et autres matériaux.",
-        "en": "Sculptural creation, form, wood and other materials."
+        "fr": "Création sculpturale, géométrie volumétrique, modelage, taille directe et sciences des matériaux. Campagne I : fondements techniques.",
+        "en": "Sculptural creation, volumetric geometry, modelling, direct carving and materials science. Campaign I: technical foundations."
       },
       "heritage": [
         {
@@ -19307,6 +19307,16 @@
           "url": "https://www.metmuseum.org/art/collection/search/76084",
           "rights": "Public Domain / The Met Open Access",
           "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP-14364-001.jpg"
+        },
+        {
+          "title": "Istruzione elementare per gli studiosi della scultura",
+          "creator": "Francesco Carradori",
+          "date": "1802",
+          "institution": "Metropolitan Museum of Art",
+          "inventory": "Catalogue record 724625",
+          "url": "https://www.metmuseum.org/art/collection/search/724625",
+          "rights": "Institutional record only; no image reproduced",
+          "image": null
         }
       ],
       "artisans": [
@@ -19327,6 +19337,730 @@
           "url": "https://www.homofaber.com/en/artisans/naomi_mcintosh-wood_sculpting-crathie_aberdeenshire",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Julian Schwarz",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois",
+            "en": "Wood sculpture"
+          },
+          "evidence": {
+            "fr": "Formé à la Slade School of Fine Art, installé à Autun selon Homo Faber.",
+            "en": "Trained at the Slade School of Fine Art, based in Autun according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/julian-schwarz-wood-sculpting-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Antonin Martineau",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois",
+            "en": "Wood sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa pratique depuis 2010 et son enseignement depuis 2023.",
+            "en": "Homo Faber records practice since 2010 and teaching since 2023."
+          },
+          "url": "https://www.homofaber.com/en/artisans/martineau-antonin-fzjlvm",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Salomé Cousseau",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois",
+            "en": "Wood sculpture"
+          },
+          "evidence": {
+            "fr": "Créations sculpturales entre joaillerie et objets décoratifs selon Homo Faber.",
+            "en": "Sculptural objects between jewellery and decoration according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/salom-charly-cousseau-trshg3",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Thierry Courtadon",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture sur pierre volcanique",
+            "en": "Volcanic stone sculpture"
+          },
+          "evidence": {
+            "fr": "Travaille la lave de Volvic; profil Homo Faber.",
+            "en": "Works Volvic volcanic stone; Homo Faber profile."
+          },
+          "url": "https://www.homofaber.com/en/artisans/thierry_courtadon-stone_sculpting-volvic",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Christophe Nancey",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois",
+            "en": "Wood sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa pratique depuis 1984 et son enseignement depuis 1995.",
+            "en": "Homo Faber records practice since 1984 and teaching since 1995."
+          },
+          "url": "https://www.homofaber.com/en/artisans/christophe-nancey-wood-sculpting-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Maxime Bellaunay",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture multimatière",
+            "en": "Mixed media sculpture"
+          },
+          "evidence": {
+            "fr": "Travaille pierre, bois et métal selon Homo Faber.",
+            "en": "Works stone, wood and metal according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/maxime-bellaunay-vgpunz",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Denis Augé",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture sur pierre",
+            "en": "Stone sculpture"
+          },
+          "evidence": {
+            "fr": "Profil de sculpteur sur pierre à Fabrezan, Homo Faber.",
+            "en": "Stone sculptor profile in Fabrezan, Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/denis-aug-stone-working-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Marc Nucera",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sculpture sur bois",
+            "en": "Wood sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa pratique depuis 1993.",
+            "en": "Homo Faber records practice since 1993."
+          },
+          "url": "https://www.homofaber.com/en/artisans/marc-nucera-wood-sculpting-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "sculpture-process-taxonomy",
+          "title": {
+            "fr": "Typologie des transformations tridimensionnelles",
+            "en": "Taxonomy of three-dimensional transformations"
+          },
+          "body": {
+            "fr": "Distinguer modelage additif, taille soustractive, moulage (empreinte négative), tirage (positif), assemblage et déformation plastique. Une pièce peut relever de plusieurs procédés successifs; son matériau final ne suffit pas à identifier son processus. Le relief et la ronde-bosse décrivent des rapports à l'espace, non des familles de matériaux. Enregistrer séparément matériau, outil, transformation, support et résultat selon le vocabulaire Getty. La distinction avec gravure et ciselage repose sur la transformation effectivement réalisée, sans frontières artificiellement étanches.",
+            "en": "Distinguish additive modelling, subtractive carving, moulding (negative impression), casting (positive), assembly and plastic deformation. One work may involve several successive processes; final medium alone does not identify its process. Relief and sculpture in the round describe spatial relationships, not material families. Record medium, tool, transformation, support and result separately following Getty terminology. Distinction from engraving and chasing rests on actual transformation without imposing artificially rigid boundaries."
+          },
+          "sources": [
+            {
+              "title": "Getty — Working with Sculpture",
+              "url": "https://www.getty.edu/education/teachers/classroom_resources/curricula/sculpture/background2.html"
+            },
+            {
+              "title": "V&A — Sculpture techniques",
+              "url": "https://www.vam.ac.uk/articles/sculpture-techniques"
+            },
+            {
+              "title": "Getty AAT — sculpting",
+              "url": "https://www.getty.edu/vow/AATFullDisplay?find=tow&logic=AND&note=&subjectid=300264383"
+            },
+            {
+              "title": "Getty AAT — carving",
+              "url": "https://www.getty.edu/vow/AATFullDisplay?find=clay&logic=null&note=&subjectid=300053149"
+            },
+            {
+              "title": "Getty — Materials/Techniques, CDWA",
+              "url": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/7/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-volume",
+          "title": {
+            "fr": "Géométrie volumétrique, profils et espaces négatifs",
+            "en": "Volumetric geometry, profiles and negative spaces"
+          },
+          "body": {
+            "fr": "Une silhouette n'impose pas une forme tridimensionnelle unique. Examiner profils selon plusieurs directions, sections, volumes convexes et concaves, transitions de courbure et vides. Un relief dépend de son plan de référence; sa profondeur géométrique et sa profondeur perçue sont distinctes. Les sculpteurs peuvent adapter les proportions à un point de vue architectural. Pour comparer une maquette et un objet, documenter échelle, repères, orientation, éclairage et incertitude des mesures. L'analyse de profils exposée par le musée Rodin illustre une méthode de contrôle, pas une reconstruction unique par deux images.",
+            "en": "A silhouette does not determine a unique three-dimensional form. Examine profiles from multiple directions, sections, convex and concave volumes, curvature transitions and voids. Relief depends on a reference plane; geometric and perceived depth differ. Sculptors may adapt proportions to an architectural viewpoint. To compare a maquette and an object, record scale, frames, orientation, lighting and measurement uncertainty. Profile analysis described by Musée Rodin illustrates a checking method, not unique reconstruction from two images."
+          },
+          "sources": [
+            {
+              "title": "Musée Rodin — Modelage",
+              "url": "https://www.musee-rodin.fr/ressources/techniques/modelage"
+            },
+            {
+              "title": "Musée Rodin — Multiples, fragments, assemblages",
+              "url": "https://www.musee-rodin.fr/ressources/processus-de-creation/multiples-fragments-assemblages"
+            },
+            {
+              "title": "Met — Late Medieval German Sculpture: Materials and Techniques",
+              "url": "https://www.metmuseum.org/essays/late-medieval-german-sculpture-materials-and-techniques"
+            },
+            {
+              "title": "Getty — Materials/Techniques, CDWA",
+              "url": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/7/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-clay",
+          "title": {
+            "fr": "Modelage de l'argile et comportement des pâtes",
+            "en": "Clay modelling and paste behaviour"
+          },
+          "body": {
+            "fr": "Le modelage exploite la déformabilité d'une matière et permet des corrections successives. Distinguer plasticité, consistance, cohésion, retrait et fragilité après séchage; leur amplitude dépend de la composition et de l'état de la pâte. Un modèle préparatoire n'est pas nécessairement destiné à la cuisson. Pour une étude de retrait, définir une longueur de référence L0 et comparer à la longueur finale Lf sous conditions documentées: retrait linéaire relatif=(L0-Lf)/L0. Une valeur mesurée dans une direction ne garantit pas l'isotropie ni l'absence de fissures. Les terres cuites de Bernini attestent le rôle des études préparatoires. Aucun matériau testé.",
+            "en": "Modelling exploits deformability and allows successive corrections. Distinguish plasticity, consistency, cohesion, shrinkage and dry fragility; their magnitude depends on paste composition and state. A preparatory model is not necessarily intended for firing. For shrinkage studies define reference length L0 and compare with final length Lf under documented conditions: relative linear shrinkage=(L0-Lf)/L0. One directional measurement establishes neither isotropy nor absence of cracking. Bernini's terracottas attest preparatory studies. No material tested."
+          },
+          "sources": [
+            {
+              "title": "V&A — Sculpture techniques",
+              "url": "https://www.vam.ac.uk/articles/sculpture-techniques"
+            },
+            {
+              "title": "Musée Rodin — Modelage",
+              "url": "https://www.musee-rodin.fr/ressources/techniques/modelage"
+            },
+            {
+              "title": "Met — Bernini: Sculpting in Clay",
+              "url": "https://www.metmuseum.org/met-publications/bernini-sculpting-in-clay"
+            },
+            {
+              "title": "Met — Bernini exhibition",
+              "url": "https://www.metmuseum.org/exhibitions/listings/2012/bernini?vid=9020c05e-42f6-4621-9c98-c550c6f07678"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-stone",
+          "title": {
+            "fr": "Taille directe, mise aux points et comportement de la pierre",
+            "en": "Direct carving, pointing and stone behaviour"
+          },
+          "body": {
+            "fr": "La taille directe développe la forme dans le bloc sans transfert systématique d'un modèle; la taille avec mise aux points utilise des références géométriques. Le marbre, le calcaire et les roches silicatées ne constituent pas une classe mécanique homogène. Examiner texture, orientation, discontinuités, altération et rupture fragile. Les traces de pointes, gradines et ciseaux peuvent renseigner sur les étapes de travail, sans attribution certaine à partir d'une trace isolée. La poussière minérale et les projections exigent une prévention adaptée à la matière. Aucun essai de taille ni caractérisation pétrographique réalisé.",
+            "en": "Direct carving develops form in the block without systematic model transfer; pointing uses geometric references. Marble, limestone and silicate rocks are not one mechanical class. Examine texture, orientation, discontinuities, weathering and brittle fracture. Point, claw-chisel and chisel marks can inform production stages without certain attribution from a single trace. Mineral dust and flying particles require material-appropriate prevention. No carving trial or petrographic characterisation performed."
+          },
+          "sources": [
+            {
+              "title": "V&A — Sculpture techniques",
+              "url": "https://www.vam.ac.uk/articles/sculpture-techniques"
+            },
+            {
+              "title": "Musée Rodin — Taille du marbre",
+              "url": "https://www.musee-rodin.fr/ressources/techniques/taille-du-marbre"
+            },
+            {
+              "title": "Met — Late Medieval German Sculpture: Materials and Techniques",
+              "url": "https://www.metmuseum.org/essays/late-medieval-german-sculpture-materials-and-techniques"
+            },
+            {
+              "title": "Canadian Conservation Institute — Stone and plaster",
+              "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/stone-plaster.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-wood",
+          "title": {
+            "fr": "Sculpture sur bois : anisotropie, fibres et humidité",
+            "en": "Wood sculpture: anisotropy, fibres and moisture"
+          },
+          "body": {
+            "fr": "Le bois est un matériau biologique hiérarchisé dont les propriétés diffèrent suivant les directions longitudinale, radiale et tangentielle. Les cernes, le fil, les nœuds et défauts locaux peuvent modifier la réponse à une sollicitation. La teneur en eau sur base sèche s'exprime par (masse humide − masse sèche)/masse sèche. Les variations d'humidité peuvent produire des déformations différentielles et fissures; ne pas assimiler dureté, densité et ténacité. Identifier essence et provenance, observer orientation et état hygrométrique, documenter variations dimensionnelles. Le Wood Handbook 2021 est la référence de départ, non une table de performances mesurées pour chaque objet.",
+            "en": "Wood is a hierarchical biological material with differing longitudinal, radial and tangential properties. Growth rings, grain, knots and local defects may change loading response. Dry-basis moisture content is (wet mass − dry mass)/dry mass. Moisture variations can produce differential deformation and cracks; do not equate hardness, density and toughness. Identify species and provenance, observe orientation and moisture state, record dimensional changes. The 2021 Wood Handbook is a starting reference, not measured performance data for each object."
+          },
+          "sources": [
+            {
+              "title": "US Forest Service — Wood Handbook (2021)",
+              "url": "https://research.fs.usda.gov/treesearch/62200"
+            },
+            {
+              "title": "US Forest Service — Structure and function of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62242"
+            },
+            {
+              "title": "US Forest Service — Mechanical properties of wood",
+              "url": "https://research.fs.usda.gov/treesearch/62244"
+            },
+            {
+              "title": "US Forest Service — Drying and control of moisture content and dimensional changes",
+              "url": "https://research.fs.usda.gov/treesearch/62261"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-transfer",
+          "title": {
+            "fr": "Mise aux points, homothétie et agrandissement",
+            "en": "Pointing, scaling and enlargement"
+          },
+          "body": {
+            "fr": "Le transfert géométrique établit une correspondance entre points de référence sur modèle et œuvre. Une homothétie idéale de rapport k multiplie les longueurs par k, les surfaces par k² et les volumes par k³. L'agrandissement ne préserve donc pas automatiquement contraintes mécaniques, stabilité ni comportement optique. Les dispositifs de mise aux points et les machines d'agrandissement documentées par le musée Rodin illustrent des solutions historiques. Les opérations de réduction, reproduction et assemblage peuvent aussi modifier la composition. Mesurer les écarts entre modèle et résultat; distinguer adaptation expressive et erreur. Aucun appareil construit.",
+            "en": "Geometric transfer establishes correspondence between reference points on model and artwork. Ideal scaling by factor k multiplies lengths by k, areas by k² and volumes by k³. Enlargement therefore does not automatically preserve mechanical stresses, stability or optical behaviour. Pointing devices and enlargement machines documented by Musée Rodin illustrate historical solutions. Reduction, reproduction and assembly may also alter composition. Measure discrepancies between model and result; distinguish expressive adaptation from error. No apparatus constructed."
+          },
+          "sources": [
+            {
+              "title": "Musée Rodin — Taille du marbre",
+              "url": "https://www.musee-rodin.fr/ressources/techniques/taille-du-marbre"
+            },
+            {
+              "title": "Musée Rodin — Multiples, fragments, assemblages",
+              "url": "https://www.musee-rodin.fr/ressources/processus-de-creation/multiples-fragments-assemblages"
+            },
+            {
+              "title": "Met — Francesco Carradori, Istruzione elementare per gli studiosi della scultura",
+              "url": "https://www.metmuseum.org/art/collection/search/724625"
+            },
+            {
+              "title": "V&A — Auguste Rodin: production techniques",
+              "url": "https://www.vam.ac.uk/articles/rodin-production-techniques"
+            },
+            {
+              "title": "OpenStax — Conditions for Static Equilibrium",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-statics",
+          "title": {
+            "fr": "Statique, centre de masse et armatures",
+            "en": "Statics, centre of mass and armatures"
+          },
+          "body": {
+            "fr": "Une sculpture immobile en équilibre satisfait les conditions de somme des forces et des moments nulle. Pour un support horizontal rigide, la projection verticale du centre de masse dans la base de sustentation est un critère simplifié de stabilité gravitaire, sous hypothèses de contact et sans autres actions. Les armatures, ancrages, joints et matériaux rapportés modifient le système réel. Distinguer résistance, rigidité et stabilité; les ouvrages monumentaux ou suspendus exigent une étude qualifiée des charges et fixations. Les modèles et moulages en plâtre peuvent comporter des renforts internes. Aucun dimensionnement structurel fourni.",
+            "en": "A stationary sculpture in equilibrium satisfies zero sums of forces and moments. For a rigid horizontal support, vertical centre-of-mass projection inside the support base is a simplified gravitational stability criterion under contact assumptions and no other actions. Armatures, anchors, joints and added materials modify the real system. Distinguish strength, stiffness and stability; monumental or suspended works require qualified load and anchorage assessment. Plaster models and casts may contain internal reinforcement. No structural sizing provided."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — Conditions for Static Equilibrium",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+            },
+            {
+              "title": "OpenStax — Examples of Static Equilibrium",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+            },
+            {
+              "title": "Canadian Conservation Institute — Care of Objects Made of Plaster of Paris",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-plaster-paris.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-moulds",
+          "title": {
+            "fr": "Moulage, tirage, assemblage et réversibilité",
+            "en": "Moulding, casting, assembly and reversibility"
+          },
+          "body": {
+            "fr": "Un moule reçoit une géométrie négative destinée à produire un positif; les contre-dépouilles et les interfaces déterminent les possibilités de séparation. Distinguer moule rigide, souple et à pièces, original, épreuve, modèle intermédiaire et édition. Les transformations dimensionnelles et défauts de surface peuvent se transmettre ou apparaître à chaque génération. Dans le travail de Rodin, les fragments moulés permettent aussi des recompositions artistiques. Documenter l'ordre des générations, les raccords et les matériaux. Les techniques de fonderie seront développées séparément; aucun moule fabriqué ici.",
+            "en": "A mould receives negative geometry intended to produce a positive; undercuts and interfaces govern separation possibilities. Distinguish rigid, flexible and piece moulds, original, cast, intermediate model and edition. Dimensional changes and surface defects may propagate or arise at each generation. In Rodin's work, moulded fragments also enabled artistic recomposition. Record generation sequence, joins and materials. Foundry methods will be developed separately; no mould made here."
+          },
+          "sources": [
+            {
+              "title": "Getty — Working with Sculpture",
+              "url": "https://www.getty.edu/education/teachers/classroom_resources/curricula/sculpture/background2.html"
+            },
+            {
+              "title": "Musée Rodin — Moulage",
+              "url": "https://www.musee-rodin.fr/ressources/techniques/moulage"
+            },
+            {
+              "title": "Musée Rodin — Multiples, fragments, assemblages",
+              "url": "https://www.musee-rodin.fr/ressources/processus-de-creation/multiples-fragments-assemblages"
+            },
+            {
+              "title": "V&A — Auguste Rodin: production techniques",
+              "url": "https://www.vam.ac.uk/articles/rodin-production-techniques"
+            },
+            {
+              "title": "Canadian Conservation Institute — Care of Objects Made of Plaster of Paris",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-plaster-paris.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-quality",
+          "title": {
+            "fr": "État de surface, traces de fabrication et contrôle de réception",
+            "en": "Surface condition, manufacturing traces and acceptance inspection"
+          },
+          "body": {
+            "fr": "Le contrôle d'une sculpture distingue conformité volumétrique, surface, intégrité structurelle et intention artistique. Une trace de taille, une empreinte de modelage ou un joint visible peut être recherché plutôt que constituer un défaut. Définir critères et conditions d'observation avant comparaison: éclairage, distance, repères, état de surface et documentation de référence. Distinguer trace originale, intervention ultérieure et altération; ne pas effacer un indice patrimonial au nom d'une finition uniforme. La conformité numérique ne remplace pas l'inspection matérielle et le jugement du praticien. Aucun objet physique réceptionné dans cette campagne.",
+            "en": "Sculpture inspection distinguishes volumetric conformity, surface, structural integrity and artistic intention. A carving mark, modelling impression or visible join may be intentional rather than defective. Define criteria and observation conditions before comparison: lighting, distance, frames, surface state and reference documentation. Distinguish original trace, later intervention and deterioration; do not erase heritage evidence for uniform finish. Digital conformity does not replace physical inspection and practitioner judgement. No physical object accepted in this campaign."
+          },
+          "sources": [
+            {
+              "title": "Musée Rodin — Modelage",
+              "url": "https://www.musee-rodin.fr/ressources/techniques/modelage"
+            },
+            {
+              "title": "Met — Late Medieval German Sculpture: Materials and Techniques",
+              "url": "https://www.metmuseum.org/essays/late-medieval-german-sculpture-materials-and-techniques"
+            },
+            {
+              "title": "V&A — Auguste Rodin: production techniques",
+              "url": "https://www.vam.ac.uk/articles/rodin-production-techniques"
+            },
+            {
+              "title": "Canadian Conservation Institute — Stone and plaster",
+              "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/stone-plaster.html"
+            },
+            {
+              "title": "Canadian Conservation Institute — Care of Objects Made of Plaster of Paris",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-plaster-paris.html"
+            },
+            {
+              "title": "Getty — Materials/Techniques, CDWA",
+              "url": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/7/"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "sculpture-foundation-1",
+          "title": "Getty — Working with Sculpture",
+          "url": "https://www.getty.edu/education/teachers/classroom_resources/curricula/sculpture/background2.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Typologie des procédés de sculpture.",
+            "en": "Taxonomy of sculpture processes."
+          }
+        },
+        {
+          "id": "sculpture-foundation-2",
+          "title": "V&A — Sculpture techniques",
+          "url": "https://www.vam.ac.uk/articles/sculpture-techniques",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Comparaison historique de matières et procédés.",
+            "en": "Historical comparison of media and processes."
+          }
+        },
+        {
+          "id": "sculpture-foundation-3",
+          "title": "Getty AAT — sculpting",
+          "url": "https://www.getty.edu/vow/AATFullDisplay?find=tow&logic=AND&note=&subjectid=300264383",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Terminologie muséale de la sculpture.",
+            "en": "Museum terminology for sculpture."
+          }
+        },
+        {
+          "id": "sculpture-foundation-4",
+          "title": "Getty AAT — carving",
+          "url": "https://www.getty.edu/vow/AATFullDisplay?find=clay&logic=null&note=&subjectid=300053149",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Terminologie de la taille et de l'incision.",
+            "en": "Carving and incision terminology."
+          }
+        },
+        {
+          "id": "sculpture-foundation-5",
+          "title": "Musée Rodin — Modelage",
+          "url": "https://www.musee-rodin.fr/ressources/techniques/modelage",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Modelage, profils et traduction dans d'autres matières.",
+            "en": "Modelling, profiles and translation into other media."
+          }
+        },
+        {
+          "id": "sculpture-foundation-6",
+          "title": "Musée Rodin — Taille du marbre",
+          "url": "https://www.musee-rodin.fr/ressources/techniques/taille-du-marbre",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Mise aux points et travail du praticien.",
+            "en": "Pointing and practitioner work."
+          }
+        },
+        {
+          "id": "sculpture-foundation-7",
+          "title": "Musée Rodin — Moulage",
+          "url": "https://www.musee-rodin.fr/ressources/techniques/moulage",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Moulage, tirage et assemblage.",
+            "en": "Moulding, casting and assembly."
+          }
+        },
+        {
+          "id": "sculpture-foundation-8",
+          "title": "Musée Rodin — Multiples, fragments, assemblages",
+          "url": "https://www.musee-rodin.fr/ressources/processus-de-creation/multiples-fragments-assemblages",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Agrandissements, réductions et recompositions.",
+            "en": "Enlargements, reductions and recompositions."
+          }
+        },
+        {
+          "id": "sculpture-foundation-9",
+          "title": "Met — Late Medieval German Sculpture: Materials and Techniques",
+          "url": "https://www.metmuseum.org/essays/late-medieval-german-sculpture-materials-and-techniques",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Étude des supports, techniques et proportions perceptives.",
+            "en": "Study of supports, techniques and perceptual proportions."
+          }
+        },
+        {
+          "id": "sculpture-foundation-10",
+          "title": "Met — Bernini: Sculpting in Clay",
+          "url": "https://www.metmuseum.org/met-publications/bernini-sculpting-in-clay",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Catalogue scientifique sur les terres cuites; notice consultée, lecture complète à faire.",
+            "en": "Scholarly terracotta catalogue; record consulted, full reading pending."
+          }
+        },
+        {
+          "id": "sculpture-foundation-11",
+          "title": "Met — Bernini exhibition",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2012/bernini?vid=9020c05e-42f6-4621-9c98-c550c6f07678",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Contexte des modèles préparatoires.",
+            "en": "Context of preparatory models."
+          }
+        },
+        {
+          "id": "sculpture-foundation-12",
+          "title": "Met — Francesco Carradori, Istruzione elementare per gli studiosi della scultura",
+          "url": "https://www.metmuseum.org/art/collection/search/724625",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice du traité illustré de 1802.",
+            "en": "Record of the illustrated 1802 treatise."
+          }
+        },
+        {
+          "id": "sculpture-foundation-13",
+          "title": "Getty — Elementary Instructions for Students of Sculpture",
+          "url": "https://shop.getty.edu/products/elementary-instructions-for-students-of-sculpture-978-0892366880",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice éditoriale de la traduction; non lecture du traité intégral.",
+            "en": "Publisher record for translation; not full reading of treatise."
+          }
+        },
+        {
+          "id": "sculpture-foundation-14",
+          "title": "V&A — Auguste Rodin: production techniques",
+          "url": "https://www.vam.ac.uk/articles/rodin-production-techniques",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Organisation de l'atelier et procédés.",
+            "en": "Workshop organisation and processes."
+          }
+        },
+        {
+          "id": "sculpture-foundation-15",
+          "title": "US Forest Service — Wood Handbook (2021)",
+          "url": "https://research.fs.usda.gov/treesearch/62200",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Ouvrage de référence FPL-GTR-282, notice institutionnelle.",
+            "en": "FPL-GTR-282 reference handbook, institutional record."
+          }
+        },
+        {
+          "id": "sculpture-foundation-16",
+          "title": "US Forest Service — Structure and function of wood",
+          "url": "https://research.fs.usda.gov/treesearch/62242",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Structure biologique et organisation du bois.",
+            "en": "Biological structure and organisation of wood."
+          }
+        },
+        {
+          "id": "sculpture-foundation-17",
+          "title": "US Forest Service — Mechanical properties of wood",
+          "url": "https://research.fs.usda.gov/treesearch/62244",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Propriétés mécaniques directionnelles.",
+            "en": "Directional mechanical properties."
+          }
+        },
+        {
+          "id": "sculpture-foundation-18",
+          "title": "US Forest Service — Drying and control of moisture content and dimensional changes",
+          "url": "https://research.fs.usda.gov/treesearch/62261",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Humidité et variations dimensionnelles.",
+            "en": "Moisture and dimensional changes."
+          }
+        },
+        {
+          "id": "sculpture-foundation-19",
+          "title": "OpenStax — Conditions for Static Equilibrium",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Forces, moments et stabilité.",
+            "en": "Forces, moments and stability."
+          }
+        },
+        {
+          "id": "sculpture-foundation-20",
+          "title": "OpenStax — Examples of Static Equilibrium",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Exemples pédagogiques de statique.",
+            "en": "Educational statics examples."
+          }
+        },
+        {
+          "id": "sculpture-foundation-21",
+          "title": "Canadian Conservation Institute — Stone and plaster",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/stone-plaster.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Conservation de la pierre et du plâtre.",
+            "en": "Stone and plaster conservation."
+          }
+        },
+        {
+          "id": "sculpture-foundation-22",
+          "title": "Canadian Conservation Institute — Care of Objects Made of Plaster of Paris",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-plaster-paris.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Structures internes et fragilité du plâtre.",
+            "en": "Internal structures and plaster fragility."
+          }
+        },
+        {
+          "id": "sculpture-foundation-23",
+          "title": "Getty — Materials/Techniques, CDWA",
+          "url": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/7/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Description normalisée de la matière, des supports et procédés.",
+            "en": "Standardised description of media, supports and techniques."
+          }
         }
       ]
     },
