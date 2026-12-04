@@ -13,11 +13,11 @@ def load(root):
             assert a['url'].startswith('https://') and a['institution'] and a['inventory']
             if a['image']: assert a['image'].startswith('https://') and a['rights']!='Rights to confirm'
         for item in t.get('workshop', []):
-            assert re.fullmatch(r'[a-z-]+',item['id'])
+            assert re.fullmatch(r'[a-z0-9-]+',item['id'])
             assert all(item['title'][l] and item['body'][l] for l in ['fr','en'])
             assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources'])
         for item in t.get('resources', []):
-            assert re.fullmatch(r'[a-z-]+',item['id']) and item['url'].startswith('https://')
+            assert re.fullmatch(r'[a-z0-9-]+',item['id']) and item['url'].startswith('https://')
             assert item['title'] and all(item['kind'][l] and item['description'][l] for l in ['fr','en'])
         assert len({i['id'] for i in t.get('workshop',[])})==len(t.get('workshop',[]))
         assert len({i['id'] for i in t.get('resources',[])})==len(t.get('resources',[]))
