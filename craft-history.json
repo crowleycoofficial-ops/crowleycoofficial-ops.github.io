@@ -1,5 +1,5 @@
 {
-  "version": "0.3.14",
+  "version": "0.3.15",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4209,6 +4209,126 @@
         {
           "title": "Getty — Materials/Techniques, CDWA",
           "url": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/7/"
+        },
+        {
+          "title": "OpenStax — Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface"
+        },
+        {
+          "title": "OpenStax — Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        },
+        {
+          "title": "OpenStax — Divisions of the Skeletal System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system"
+        },
+        {
+          "title": "OpenStax — Joints",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-introduction"
+        },
+        {
+          "title": "OpenStax — Skeletal Muscle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+        },
+        {
+          "title": "ANSUR II — Defense Centers for Public Health",
+          "url": "https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx"
+        },
+        {
+          "title": "Penn State — ANSUR II",
+          "url": "https://www.openlab.psu.edu/datasets/ansur2/"
+        },
+        {
+          "title": "Biewener (1989) — Scaling body support in mammals",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2740914/"
+        },
+        {
+          "title": "Biewener (1990) — Biomechanics of mammalian terrestrial locomotion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2251499/"
+        },
+        {
+          "title": "Ní Annaidh et al. (2012) — Characterization of the anisotropic mechanical properties of excised human skin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22100088/"
+        },
+        {
+          "title": "Ní Annaidh et al. — Automated estimation of collagen fibre dispersion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22427196/"
+        },
+        {
+          "title": "Bartlett et al. — Classifying Facial Actions",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008166/"
+        },
+        {
+          "title": "Barrett et al. (2019) — Emotional Expressions Reconsidered",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31313636/"
+        },
+        {
+          "title": "Witmer (1995) — Extant Phylogenetic Bracket",
+          "url": "https://serc.carleton.edu/resources/18544.html"
+        },
+        {
+          "title": "MorphoSource — About Us",
+          "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/104137553/About%2BUs?atl_f=content-tree"
+        },
+        {
+          "title": "MorphoSource — Physical Objects",
+          "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/35423022/Specimens"
+        },
+        {
+          "title": "Systematic review on forensic craniofacial reconstruction (2023)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37531497/"
+        },
+        {
+          "title": "Facial soft tissue thicknesses — measurement errors",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31610333/"
+        },
+        {
+          "title": "Delp et al. (2007) — OpenSim",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+        },
+        {
+          "title": "Rajagopal et al. (2016) — Full-body musculoskeletal model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27392337/"
+        },
+        {
+          "title": "OpenSim — Rajagopal model documentation",
+          "url": "https://github.com/opensim-org/opensim-models/blob/master/Models/Rajagopal/README.txt"
+        },
+        {
+          "title": "Multibody dynamics-based musculoskeletal modeling for gait analysis (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11452939/"
+        },
+        {
+          "title": "MPI-IS — SMPL body model",
+          "url": "https://is.mpg.de/code/smpl"
+        },
+        {
+          "title": "Royal Collection Trust — Leonardo's Study of Anatomy",
+          "url": "https://www.rct.uk/articles/leonardos-study-of-anatomy"
+        },
+        {
+          "title": "Met — Anatomy in the Renaissance",
+          "url": "https://www.metmuseum.org/it/essays/anatomy-in-the-renaissance"
+        },
+        {
+          "title": "Vesalius — Digitised 1543 Fabrica",
+          "url": "https://www.vesaliusfabrica.com/en/original-fabrica/the-art-of-the-fabrica/newly-digitized-1543-edition.html"
+        },
+        {
+          "title": "Met — Jean Antoine Houdon",
+          "url": "https://www.metmuseum.org/ko/essays/jean-antoine-houdon-1741-1828"
+        },
+        {
+          "title": "Smithsonian — Muybridge animal locomotion archives",
+          "url": "https://www.aaa.si.edu/collections/university-pennsylvania-papers-relating-to-eadweard-muybridges-studies-animal-locomotion-10257"
+        },
+        {
+          "title": "Smithsonian — Photographic History Collection: Muybridge",
+          "url": "https://www.americanhistory.si.edu/collections/object/nmah_1344339"
+        },
+        {
+          "title": "Royal Collection Trust — Shoulder, arm and vertebral column",
+          "url": "https://www.rct.uk/collection/919007/the-surface-anatomy-of-the-shoulder-and-arm-recto-the-vertebral-column-verso"
         }
       ],
       "sections": [
@@ -4393,6 +4513,63 @@
             25,
             26,
             32
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. Léonard de Vinci : anatomie, plans et volumes",
+            "en": "XIV. Leonardo da Vinci: anatomy, planes and volumes"
+          },
+          "body": {
+            "fr": "Les dessins conservés par la Royal Collection témoignent d'une démarche associant observation, coupe et vues multiples. La feuille sur l'épaule et la colonne montre aussi les limites d'une représentation remarquable : la notice identifie une erreur de correspondance vertébrale. Ces documents éclairent l'étude sculpturale des couches et des volumes, sans faire de Léonard l'inventeur unique de l'anatomie ni considérer ses dessins comme un atlas contemporain.",
+            "en": "The Royal Collection drawings document an approach combining observation, sections and multiple views. The shoulder and spine sheet also shows the limits of an outstanding representation: the record identifies a vertebral correspondence error. These records illuminate sculptural studies of layers and volumes without making Leonardo the sole inventor of anatomy or treating his drawings as a modern atlas."
+          },
+          "refs": [
+            64,
+            65,
+            70
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Vésale : l'anatomie imprimée",
+            "en": "XV. Vesalius: printed anatomy"
+          },
+          "body": {
+            "fr": "La Fabrica publiée à Bâle en 1543 organise la connaissance anatomique dans un dispositif imprimé où texte et illustration se répondent. La diffusion des planches permet d'étudier les couches du corps en dehors du lieu de dissection. Les conventions graphiques et la sélection des spécimens demeurent des médiations ; l'ouvrage n'est pas un relevé de toute la diversité humaine. La notice de l'édition numérisée et la synthèse du Met constituent ici les points d'entrée, non une lecture exhaustive des sept livres.",
+            "en": "The Fabrica published in Basel in 1543 organises anatomical knowledge in a printed system linking text and illustration. Circulation of plates enables study of bodily layers outside the dissection room. Graphic conventions and specimen selection remain mediations; the work is not a survey of all human diversity. The digitised edition record and Met overview are entry points here, not an exhaustive reading of the seven books."
+          },
+          "refs": [
+            65,
+            66
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Houdon : l'écorché comme modèle d'atelier",
+            "en": "XVI. Houdon: the écorché as workshop model"
+          },
+          "body": {
+            "fr": "Le Met relie l'Écorché de Houdon à la préparation de son Saint Jean-Baptiste. L'objet rend accessibles les relations de relief entre masses musculaires et repères osseux par une représentation tridimensionnelle. Il relève à la fois de l'enseignement et de la construction artistique. Sa pose, ses choix de surface et ses reprises ne constituent pas une mesure physiologique universelle ; distinguer la version étudiée des tirages et copies ultérieurs.",
+            "en": "The Met connects Houdon's Écorché to preparation of his Saint John the Baptist. The object makes relief relationships between muscle masses and skeletal landmarks accessible in three dimensions. It belongs to both teaching and artistic construction. Its pose, surface choices and revisions are not universal physiological measurements; distinguish the version studied from later casts and copies."
+          },
+          "refs": [
+            65,
+            67
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Muybridge : du geste à la séquence",
+            "en": "XVII. Muybridge: from gesture to sequence"
+          },
+          "body": {
+            "fr": "Les archives de l'Université de Pennsylvanie documentent les recherches de Muybridge sur la locomotion animale. Les séquences photographiques rendent comparables des phases qu'une pose unique masque. Le Smithsonian rappelle que les planches publiées ont parfois été recomposées à partir des négatifs : leur ordre et leur temporalité doivent donc être examinés avant tout usage quantitatif. L'étude historique ouvre vers la cinématique moderne sans assimiler une planche éditée à un enregistrement instrumental brut.",
+            "en": "University of Pennsylvania archives document Muybridge's animal locomotion investigations. Photographic sequences make phases hidden by a single pose comparable. The Smithsonian notes that published plates were sometimes recomposed from negatives: order and timing must therefore be examined before quantitative use. This history opens toward modern kinematics without equating edited plates with raw instrumental recordings."
+          },
+          "refs": [
+            68,
+            69
           ]
         }
       ]
