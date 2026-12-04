@@ -25,7 +25,7 @@ def load(root):
     portfolio_packs.load_packs(root, data)
     return data
 def routes(data):
-    return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']+['craft/gallery/'+t['slug'] for t in data['trades'] if t.get('portfolio')]
+    return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']+['craft/gallery/'+t['slug'] for t in portfolio_packs.gallery_categories(data) if t.get('portfolio')]
 def render_home(l,data,local,d):
     fr=l=='fr'
     items=[(t['slug'],t['title'][l],t['description'][l]) for t in data['trades']]
@@ -79,7 +79,7 @@ def gallery_title(l,t):
 
 def render_gallery_index(l,data,d,local):
     fr=l=='fr'; cards=[]
-    for t in data['trades']:
+    for t in portfolio_packs.gallery_categories(data):
         items=t.get('portfolio',[])
         if not items: continue
         target=h(local(d,l+'/craft/gallery/'+t['slug']))
@@ -93,7 +93,7 @@ def render_gallery_index(l,data,d,local):
 
 def render_portfolio(l,data,root,out,d,local,trade=None):
     fr=l=='fr'; figures=[]
-    for t in data['trades']:
+    for t in portfolio_packs.gallery_categories(data):
         if trade and t['slug']!=trade: continue
         for a in t.get('portfolio',[]):
             assert re.fullmatch(r'[a-z0-9-]+\.(?:webp|jpg|png)',a['file'])
