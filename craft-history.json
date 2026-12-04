@@ -1,5 +1,5 @@
 {
-  "version": "0.3.6",
+  "version": "0.3.7",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4445,6 +4445,126 @@
         {
           "title": "Routes of Translation: Connected Book Histories and al-Jazari’s Robotic Wonders",
           "url": "https://doi.org/10.1080/02666030.2023.2287840"
+        },
+        {
+          "title": "NIST — A Revolution in Timekeeping",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution"
+        },
+        {
+          "title": "NIST — Second: The Past",
+          "url": "https://www.nist.gov/si-redefinition/second/second-past"
+        },
+        {
+          "title": "Met — European Clocks in the Seventeenth and Eighteenth Centuries",
+          "url": "https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century"
+        },
+        {
+          "title": "Met — Fromanteel, Hooded wall clock with calendar",
+          "url": "https://www.metmuseum.org/art/collection/search/205602?showOnly=openAccess"
+        },
+        {
+          "title": "Met — Jacques Goullons, Watch",
+          "url": "https://www.metmuseum.org/art/collection/search/194148"
+        },
+        {
+          "title": "Royal Museums Greenwich — H4",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142"
+        },
+        {
+          "title": "UNESCO — Craftsmanship of mechanical watchmaking and art mechanics",
+          "url": "https://ich.unesco.org/en/RL/craftsmanship-of-mechanical-watchmaking-and-art-mechanics-01560?RL=01560&lang=en"
+        },
+        {
+          "title": "UNESCO — Decision 15.COM 8.B.8",
+          "url": "https://ich.unesco.org/en/decisions/15.COM/8.B.8"
+        },
+        {
+          "title": "EPFL Instant-Lab — Research activities",
+          "url": "https://www.epfl.ch/labs/instantlab/research/"
+        },
+        {
+          "title": "On the dynamics of a high frequency oscillator for mechanical watches (2017)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0094114X17302112"
+        },
+        {
+          "title": "EPFL — Dynamic balancing of a flexure-based Watt's linkage horological oscillator",
+          "url": "https://graphsearch.epfl.ch/fr/publication/54d64cf6-03c9-4cf8-9839-c20097a16121"
+        },
+        {
+          "title": "EPFL — Optical measurement method for mechanical time base characterization",
+          "url": "https://graphsearch.epfl.ch/fr/publication/c2031377-a029-44ab-ac3a-cf59dec002ec"
+        },
+        {
+          "title": "NIST — Time and Frequency from A to Z, Q to Ra",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z/time-and-frequency-z-q-ra"
+        },
+        {
+          "title": "NIST — Handbook of Frequency Stability Analysis (2008)",
+          "url": "https://www.nist.gov/publications/handbook-frequency-stability-analysis"
+        },
+        {
+          "title": "COSC — Chronometer Certified",
+          "url": "https://www.cosc.swiss/certified-chronometer"
+        },
+        {
+          "title": "COSC — Excellence Chronometer certification, 2026",
+          "url": "https://www.cosc.swiss/news/cosc-unveils-its-cosc-excellence-chronometer-certification-at-the-ssc-study-day"
+        },
+        {
+          "title": "SKF — Selecting internal clearance or preload",
+          "url": "https://www.skf.com/vn/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process/bearing-execution/selecting-internal-clearance-or-preload"
+        },
+        {
+          "title": "SKF — Bearing basics",
+          "url": "https://www.skf.com/my/products/super-precision-bearings/principles/general-bearing-knowledge/bearing-basics"
+        },
+        {
+          "title": "ISO 1101:2017 — Geometrical tolerancing",
+          "url": "https://www.iso.org/standard/66777.html"
+        },
+        {
+          "title": "ISO 1:2022 — Standard reference temperature",
+          "url": "https://www.iso.org/standard/80702.html"
+        },
+        {
+          "title": "Bryan — The Abbé principle revisited (1979)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/0141635979900370"
+        },
+        {
+          "title": "NIST — The Gage Block Handbook (1995)",
+          "url": "https://www.nist.gov/publications/gage-block-handbook"
+        },
+        {
+          "title": "NIST — Stylus Profilometer",
+          "url": "https://www.nist.gov/laboratories/tools-instruments/stylus-profilometer"
+        },
+        {
+          "title": "JCGM — Guides in Metrology, GUM and VIM",
+          "url": "https://www.bipm.org/en/committees/jc/jcgm/publications/"
+        },
+        {
+          "title": "JCGM GUM-5:2026 — Examples",
+          "url": "https://doi.org/10.59161/YNLY8209"
+        },
+        {
+          "title": "NIST — Micro- and Nanoelectromechanical Systems",
+          "url": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems"
+        },
+        {
+          "title": "NIST — Shrinks When It's Colder",
+          "url": "https://www.nist.gov/publications/shrinks-when-its-colder"
+        },
+        {
+          "title": "BIPM — Resolution 4 (2026)",
+          "url": "https://www.bipm.org/en/cgpm-2026/resolution-4"
+        },
+        {
+          "title": "NIST — How Do We Know What Time It Is?",
+          "url": "https://www.nist.gov/atomic-clocks/how-do-we-know-what-time-it"
+        },
+        {
+          "title": "BIPM — FAQ on redefinition of the second",
+          "url": "https://www.bipm.org/en/faq-redefinition-second"
         }
       ],
       "sections": [
@@ -4667,6 +4787,57 @@
             24,
             25,
             26
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. La pendule et le balancier-spiral",
+            "en": "XVI. Pendulum and balance spring"
+          },
+          "body": {
+            "fr": "La pendule de Huygens (1656) et la publication de sa théorie en 1673 marquent une articulation de la mécanique mathématique et des ateliers horlogers. Le balancier-spiral des années 1670 améliore la régulation des montres. Les notices du Met montrent également que des mouvements furent remaniés après leur fabrication: la date d'un boîtier ne date pas nécessairement tous les organes. Les traditions de régulation hydraulique et de mesure astronomique étudiées précédemment restent distinctes de cette filiation européenne.",
+            "en": "Huygens' pendulum clock (1656) and publication of its theory in 1673 mark an intersection of mathematical mechanics and clockmaking workshops. The balance spring of the 1670s improved watch regulation. Met records also show movements modified after manufacture: case dates need not date every component. Hydraulic regulation and astronomical timekeeping traditions discussed earlier remain distinct from this European lineage."
+          },
+          "refs": [
+            46,
+            47,
+            48,
+            49,
+            50
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Chronométrie maritime et compensation des erreurs",
+            "en": "XVII. Marine chronometry and error compensation"
+          },
+          "body": {
+            "fr": "H4, terminé en 1759, conservé à Greenwich (ZAA0037), démontre la maturation d'un instrument de navigation fondé sur la mesure du temps. L'écart entre heure de référence et heure locale correspond à la longitude via 360° en 24 h dans le modèle de rotation uniforme; quatre secondes de temps correspondent à une minute d'arc de longitude. L'histoire comprend Harrison, Le Roy, Berthoud et les ateliers qui ont transformé des innovations en instruments reproductibles. Ne pas réduire cette histoire à un inventeur unique.",
+            "en": "H4, completed in 1759 and held at Greenwich (ZAA0037), demonstrates the maturation of a navigation instrument based on time measurement. Reference versus local time difference corresponds to longitude through 360° in 24 h under uniform rotation; four seconds of time correspond to one arcminute of longitude. History includes Harrison, Le Roy, Berthoud and workshops transforming innovations into reproducible instruments. Avoid reducing this history to a single inventor."
+          },
+          "refs": [
+            46,
+            48,
+            51
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Patrimoine horloger, silicium et fréquence optique",
+            "en": "XVIII. Horological heritage, silicon and optical frequency"
+          },
+          "body": {
+            "fr": "L'inscription franco-suisse de 2020 à l'UNESCO couvre la mécanique horlogère et la mécanique d'art, dont automates, androïdes mécaniques et sculptures animées. Cette reconnaissance patrimoniale coexiste avec les travaux sur résonateurs flexibles en silicium et métrologie MEMS/NEMS. Le quartz et les étalons atomiques constituent des changements physiques du principe de référence, non une simple miniaturisation de l'horloge à ressort. Les étalons optiques prolongent la recherche chronométrique; ils ne démontrent pas à eux seuls une capacité de fabrication autonome.",
+            "en": "The 2020 Franco-Swiss UNESCO inscription covers mechanical watchmaking and art mechanics, including automata, mechanical androids and animated sculptures. This heritage coexists with work on silicon flexure resonators and MEMS/NEMS metrology. Quartz and atomic standards change the physical reference principle, not merely the size of spring clocks. Optical standards extend chronometric research; they do not themselves establish autonomous manufacturing capability."
+          },
+          "refs": [
+            52,
+            53,
+            54,
+            55,
+            71,
+            73,
+            74
           ]
         }
       ]

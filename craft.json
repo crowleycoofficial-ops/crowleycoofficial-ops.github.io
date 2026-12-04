@@ -1,5 +1,5 @@
 {
-  "version": "0.2.3",
+  "version": "0.2.4",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–I: origines et cinématique.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–I: origins and kinematics."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–II: origines, cinématique et horlogerie.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–II: origins, kinematics and horology."
       },
       "heritage": [
         {
@@ -19369,6 +19369,36 @@
           "inventory": "F1942.10",
           "url": "https://www.si.edu/object/folio-kitab-fi-ma-arifat-al-hiyal-al-handisaya-book-knowledge-ingenious-mechanical-devices-automata%3Afsg_F1942.10",
           "rights": "Catalogue record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Hooded wall clock with calendar",
+          "creator": "Ahasuerus I Fromanteel",
+          "date": "ca. 1660–1665",
+          "institution": "Metropolitan Museum of Art",
+          "inventory": "1974.28.93",
+          "url": "https://www.metmuseum.org/art/collection/search/205602?showOnly=openAccess",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Watch",
+          "creator": "Jacques Goullons",
+          "date": "17th century; later modification",
+          "institution": "Metropolitan Museum of Art",
+          "inventory": "17.190.1557",
+          "url": "https://www.metmuseum.org/art/collection/search/194148",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "H4 marine timekeeper",
+          "creator": "John Harrison",
+          "date": "1759",
+          "institution": "Royal Museums Greenwich",
+          "inventory": "ZAA0037",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142",
+          "rights": "Institutional record only / no image reproduced",
           "image": ""
         }
       ],
@@ -19732,6 +19762,287 @@
             {
               "title": "MIT — Manipulation: Basic Pick and Place",
               "url": "https://manipulation.csail.mit.edu/pick.html"
+            }
+          ]
+        },
+        {
+          "id": "horology-oscillators",
+          "title": {
+            "fr": "Oscillateurs, pendules et balanciers-spiraux",
+            "en": "Oscillators, pendulums and balance springs"
+          },
+          "body": {
+            "fr": "Pour un pendule simple de faible amplitude, T=2π√(L/g); pour un balancier-spiral linéaire idéal, T=2π√(I/κ), où I est le moment d'inertie et κ la raideur torsionnelle. La période réelle dépend des non-linéarités, de la température, de la gravité et des perturbations de l'échappement. Pour L=0,994 m et g=9,81 m/s², T≈2,000 s dans le modèle idéal. Q=2π E/ΔE caractérise l'énergie perdue par cycle en régime faiblement amorti. Un Q élevé ne garantit ni exactitude absolue ni stabilité à long terme. Applications: horlogerie, résonateurs et capteurs.",
+            "en": "For a small-amplitude simple pendulum, T=2π√(L/g); for an ideal linear balance spring, T=2π√(I/κ), where I is inertia and κ torsional stiffness. Real periods depend on nonlinearities, temperature, gravity and escapement perturbations. At L=0.994 m and g=9.81 m/s², T≈2.000 s in the ideal model. Q=2π E/ΔE characterises energy lost per cycle in weak damping. High Q guarantees neither absolute accuracy nor long-term stability. Applications: horology, resonators and sensors."
+          },
+          "sources": [
+            {
+              "title": "NIST — A Revolution in Timekeeping",
+              "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution"
+            },
+            {
+              "title": "Met — European Clocks in the Seventeenth and Eighteenth Centuries",
+              "url": "https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century"
+            },
+            {
+              "title": "EPFL Instant-Lab — Research activities",
+              "url": "https://www.epfl.ch/labs/instantlab/research/"
+            },
+            {
+              "title": "NIST — Time and Frequency from A to Z, Q to Ra",
+              "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z/time-and-frequency-z-q-ra"
+            }
+          ]
+        },
+        {
+          "id": "horology-escapements",
+          "title": {
+            "fr": "Échappements et entretien de l'oscillation",
+            "en": "Escapements and maintenance of oscillation"
+          },
+          "body": {
+            "fr": "L'échappement libère le rouage par étapes et fournit l'impulsion qui compense les pertes de l'oscillateur. Comparer échappement à verge, ancre, détente et dispositifs flexibles selon la perturbation de phase, les frottements, le contact, la sensibilité aux chocs et la maintenance. Distinguer stockage d'énergie (poids, ressort), transmission, régulateur, échappement et affichage. Un modèle à couple constant ne décrit pas nécessairement la variation de couple d'un barillet. Le corpus ne revendique aucune réalisation de mouvement.",
+            "en": "An escapement releases the train in steps and provides impulses compensating oscillator losses. Compare verge, anchor, detent and flexure designs by phase disturbance, friction, contact, shock sensitivity and maintenance. Distinguish energy storage (weight, spring), transmission, regulator, escapement and display. A constant-torque model need not describe barrel torque variation. No movement construction is claimed."
+          },
+          "sources": [
+            {
+              "title": "NIST — A Revolution in Timekeeping",
+              "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution"
+            },
+            {
+              "title": "Met — European Clocks in the Seventeenth and Eighteenth Centuries",
+              "url": "https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century"
+            },
+            {
+              "title": "Royal Museums Greenwich — H4",
+              "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142"
+            },
+            {
+              "title": "EPFL Instant-Lab — Research activities",
+              "url": "https://www.epfl.ch/labs/instantlab/research/"
+            },
+            {
+              "title": "On the dynamics of a high frequency oscillator for mechanical watches (2017)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0094114X17302112"
+            }
+          ]
+        },
+        {
+          "id": "horology-chronometry",
+          "title": {
+            "fr": "Chronométrie, dérive et stabilité fréquentielle",
+            "en": "Chronometry, drift and frequency stability"
+          },
+          "body": {
+            "fr": "Définir l'écart de fréquence fractionnaire y=(f−f₀)/f₀. Une erreur constante de +10⁻⁵ entraîne approximativement une avance de 0,864 s/jour. Pour des moyennes adjacentes non chevauchantes de durée τ, σᵧ²(τ)=Σ(yᵢ₊₁−yᵢ)²/[2(N−1)] avec N moyennes; l'écart-type d'Allan est sa racine. Il décrit la stabilité selon τ, non le biais absolu. Documenter positions, température, amplitude, réserve de marche et référence de mesure. Le COSC illustre la certification, distincte de l'autodéclaration; sa nouvelle certification annoncée en 2026 ne doit pas être présentée comme une exigence universelle.",
+            "en": "Define fractional frequency offset y=(f−f₀)/f₀. A constant +10⁻⁵ offset produces about 0.864 s/day gain. For N adjacent non-overlapping averages of duration τ, σᵧ²(τ)=Σ(yᵢ₊₁−yᵢ)²/[2(N−1)]; Allan deviation is its square root. It describes stability versus τ, not absolute bias. Record positions, temperature, amplitude, power reserve and measurement reference. COSC illustrates independent certification; its new certification announced in 2026 is not a universal requirement."
+          },
+          "sources": [
+            {
+              "title": "NIST — Handbook of Frequency Stability Analysis (2008)",
+              "url": "https://www.nist.gov/publications/handbook-frequency-stability-analysis"
+            },
+            {
+              "title": "COSC — Chronometer Certified",
+              "url": "https://www.cosc.swiss/certified-chronometer"
+            },
+            {
+              "title": "COSC — Excellence Chronometer certification, 2026",
+              "url": "https://www.cosc.swiss/news/cosc-unveils-its-cosc-excellence-chronometer-certification-at-the-ssc-study-day"
+            },
+            {
+              "title": "EPFL — Optical measurement method for mechanical time base characterization",
+              "url": "https://graphsearch.epfl.ch/fr/publication/c2031377-a029-44ab-ac3a-cf59dec002ec"
+            }
+          ]
+        },
+        {
+          "id": "horology-bearings",
+          "title": {
+            "fr": "Pivots, pierres, roulements et tribologie",
+            "en": "Pivots, jewels, bearings and tribology"
+          },
+          "body": {
+            "fr": "Comparer pivots sur pierres, paliers lisses, roulements et guidages flexibles. Une pierre horlogère réduit certaines pertes et l'usure mais son effet dépend du contact, du polissage, de l'alignement et de la lubrification. Pour un modèle de frottement sec simple, F≈μN; ce modèle ne représente ni les régimes hydrodynamiques ni l'adhésion à petite échelle. La précharge peut accroître la rigidité tout en augmentant frottements et échauffement. Les recommandations industrielles de roulements ne se transposent pas directement aux pivots horlogers. Étudier état de surface, vieillissement des lubrifiants, contamination et critères de maintenance.",
+            "en": "Compare jewel pivots, plain bearings, rolling bearings and flexure guides. A horological jewel reduces some losses and wear, depending on contact, polish, alignment and lubrication. A simple dry friction model F≈μN does not represent hydrodynamic regimes or adhesion at small scales. Preload may increase stiffness while increasing friction and heat. Industrial bearing recommendations do not directly transfer to watch pivots. Study surface texture, lubricant ageing, contamination and maintenance criteria."
+          },
+          "sources": [
+            {
+              "title": "Royal Museums Greenwich — H4",
+              "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142"
+            },
+            {
+              "title": "EPFL Instant-Lab — Research activities",
+              "url": "https://www.epfl.ch/labs/instantlab/research/"
+            },
+            {
+              "title": "SKF — Selecting internal clearance or preload",
+              "url": "https://www.skf.com/vn/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process/bearing-execution/selecting-internal-clearance-or-preload"
+            },
+            {
+              "title": "SKF — Bearing basics",
+              "url": "https://www.skf.com/my/products/super-precision-bearings/principles/general-bearing-knowledge/bearing-basics"
+            },
+            {
+              "title": "NIST — Stylus Profilometer",
+              "url": "https://www.nist.gov/laboratories/tools-instruments/stylus-profilometer"
+            }
+          ]
+        },
+        {
+          "id": "horology-springs-flexures",
+          "title": {
+            "fr": "Ressorts, flexures et micromécanique monolithique",
+            "en": "Springs, flexures and monolithic micromechanics"
+          },
+          "body": {
+            "fr": "Dans le régime linéaire, E=½kx² ou ½κθ² pour une flexion équivalente ou une torsion. Les flexures suppriment certains contacts glissants mais introduisent contraintes de flexion, couplages et risque de fatigue. Les travaux EPFL documentent des oscillateurs de Watt et des mesures sur prototypes; un article de 2017 étudie un résonateur monolithique en silicium. Distinguer matériau élastique, géométrie du mécanisme, procédé de microfabrication et performance mesurée. À l'échelle MEMS/NEMS, dissipation et procédés deviennent déterminants; aucune extrapolation quantitative d'un prototype macroscopique sans validation.",
+            "en": "In the linear regime, E=½kx² or ½κθ² for equivalent flexure or torsion. Flexures remove some sliding contacts but introduce bending stresses, couplings and fatigue risks. EPFL studies document Watt-linkage oscillators and prototype measurements; a 2017 paper studies a monolithic silicon resonator. Distinguish elastic material, mechanism geometry, microfabrication process and measured performance. At MEMS/NEMS scales dissipation and fabrication become decisive; no quantitative extrapolation from macroscale prototypes without validation."
+          },
+          "sources": [
+            {
+              "title": "EPFL Instant-Lab — Research activities",
+              "url": "https://www.epfl.ch/labs/instantlab/research/"
+            },
+            {
+              "title": "On the dynamics of a high frequency oscillator for mechanical watches (2017)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0094114X17302112"
+            },
+            {
+              "title": "EPFL — Dynamic balancing of a flexure-based Watt's linkage horological oscillator",
+              "url": "https://graphsearch.epfl.ch/fr/publication/54d64cf6-03c9-4cf8-9839-c20097a16121"
+            },
+            {
+              "title": "EPFL — Optical measurement method for mechanical time base characterization",
+              "url": "https://graphsearch.epfl.ch/fr/publication/c2031377-a029-44ab-ac3a-cf59dec002ec"
+            },
+            {
+              "title": "NIST — Micro- and Nanoelectromechanical Systems",
+              "url": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems"
+            }
+          ]
+        },
+        {
+          "id": "precision-geometric",
+          "title": {
+            "fr": "Tolérancement géométrique et budget d'erreurs",
+            "en": "Geometric tolerancing and error budgeting"
+          },
+          "body": {
+            "fr": "La résolution est distincte de l'exactitude, de la répétabilité et de l'incertitude. ISO 1101 couvre le langage du tolérancement géométrique; seul le résumé public est utilisé ici. Pour deux dimensions indépendantes garanties à ±5 µm, une somme linéaire a une borne pessimiste de ±10 µm. Une combinaison quadratique est appropriée pour des incertitudes-types indépendantes, pas automatiquement pour des tolérances. Avec un déport d=20 mm et une erreur angulaire θ=50 µrad, l'erreur d'Abbe e≈dθ vaut 1 µm au premier ordre. Les erreurs corrélées et la géométrie de référence exigent une analyse explicite.",
+            "en": "Resolution differs from accuracy, repeatability and uncertainty. ISO 1101 covers geometric tolerancing language; only its public summary is used here. Two independently guaranteed dimensions of ±5 µm yield a worst-case sum of ±10 µm. Root-sum-square applies to independent standard uncertainties, not automatically to tolerances. With offset d=20 mm and angular error θ=50 µrad, first-order Abbe error e≈dθ is 1 µm. Correlated errors and datum geometry require explicit analysis."
+          },
+          "sources": [
+            {
+              "title": "ISO 1101:2017 — Geometrical tolerancing",
+              "url": "https://www.iso.org/standard/66777.html"
+            },
+            {
+              "title": "Bryan — The Abbé principle revisited (1979)",
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/0141635979900370"
+            },
+            {
+              "title": "JCGM — Guides in Metrology, GUM and VIM",
+              "url": "https://www.bipm.org/en/committees/jc/jcgm/publications/"
+            },
+            {
+              "title": "JCGM GUM-5:2026 — Examples",
+              "url": "https://doi.org/10.59161/YNLY8209"
+            }
+          ]
+        },
+        {
+          "id": "precision-thermal",
+          "title": {
+            "fr": "Dilatation, compensation et stabilité environnementale",
+            "en": "Thermal expansion, compensation and environmental stability"
+          },
+          "body": {
+            "fr": "Au premier ordre ΔL=αLΔT pour un matériau homogène et un changement de température uniforme. Exemple illustratif: α=11,5×10⁻⁶ K⁻¹, L=100 mm, ΔT=5 K donnent ΔL=5,75 µm. Le coefficient est une hypothèse illustrative et non une valeur universelle de l'acier. La référence dimensionnelle ISO 1 est 20 °C; les gradients, contraintes d'assemblage et différences de matériaux peuvent dominer le modèle simple. Pour un pendule idéal, ΔT_période/T_période≈½ΔL/L à g constant. Les chronomètres et les machines de précision partagent le problème de compensation, mais leurs solutions ne sont pas interchangeables.",
+            "en": "To first order ΔL=αLΔT for a homogeneous material and uniform temperature change. Illustrative α=11.5×10⁻⁶ K⁻¹, L=100 mm, ΔT=5 K yield ΔL=5.75 µm. The coefficient is illustrative, not universal for steel. ISO 1 dimensional reference is 20 °C; gradients, assembly constraints and dissimilar materials may dominate the simple model. For an ideal pendulum, fractional period change is about half the fractional length change at constant g. Chronometers and precision machines share the compensation problem, but solutions are not interchangeable."
+          },
+          "sources": [
+            {
+              "title": "NIST — A Revolution in Timekeeping",
+              "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution"
+            },
+            {
+              "title": "Royal Museums Greenwich — H4",
+              "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142"
+            },
+            {
+              "title": "ISO 1:2022 — Standard reference temperature",
+              "url": "https://www.iso.org/standard/80702.html"
+            },
+            {
+              "title": "NIST — Shrinks When It's Colder",
+              "url": "https://www.nist.gov/publications/shrinks-when-its-colder"
+            }
+          ]
+        },
+        {
+          "id": "precision-metrology",
+          "title": {
+            "fr": "Métrologie dimensionnelle et validation traçable",
+            "en": "Dimensional metrology and traceable validation"
+          },
+          "body": {
+            "fr": "Associer cales étalons, comparateurs, interférométrie, profilométrie et mesure optique aux grandeurs effectivement recherchées. Pour y=f(x), u_c²≈JΣJᵀ au premier ordre, avec J gradient et Σ matrice de covariance. Exemple indépendant: 1 µm et 2 µm d'incertitudes-types donnent √5≈2,24 µm, sans confondre incertitude-type et incertitude élargie. Documenter étalonnage, environnement, résolution, répétabilité, dérive, corrélations et modèle. La conformité dépend aussi de la règle de décision. Un protocole proposé de validation d'un micropositionneur compare mesures répétées et cible sous conditions spécifiées; aucun essai n'a été exécuté.",
+            "en": "Match gauge blocks, comparators, interferometry, profilometry and optical measurements to actual measurands. For y=f(x), u_c²≈JΣJᵀ to first order, with J gradient and Σ covariance matrix. Independent 1 µm and 2 µm standard uncertainties combine to √5≈2.24 µm, distinct from expanded uncertainty. Document calibration, environment, resolution, repeatability, drift, correlations and model. Conformity also depends on decision rules. A proposed micropositioner validation compares repeated measurements with targets under specified conditions; no experiment was performed."
+          },
+          "sources": [
+            {
+              "title": "EPFL — Optical measurement method for mechanical time base characterization",
+              "url": "https://graphsearch.epfl.ch/fr/publication/c2031377-a029-44ab-ac3a-cf59dec002ec"
+            },
+            {
+              "title": "NIST — The Gage Block Handbook (1995)",
+              "url": "https://www.nist.gov/publications/gage-block-handbook"
+            },
+            {
+              "title": "NIST — Stylus Profilometer",
+              "url": "https://www.nist.gov/laboratories/tools-instruments/stylus-profilometer"
+            },
+            {
+              "title": "JCGM — Guides in Metrology, GUM and VIM",
+              "url": "https://www.bipm.org/en/committees/jc/jcgm/publications/"
+            },
+            {
+              "title": "JCGM GUM-5:2026 — Examples",
+              "url": "https://doi.org/10.59161/YNLY8209"
+            }
+          ]
+        },
+        {
+          "id": "horology-frequency-standards",
+          "title": {
+            "fr": "Quartz, étalons atomiques et horloges optiques",
+            "en": "Quartz, atomic standards and optical clocks"
+          },
+          "body": {
+            "fr": "Le quartz utilise une résonance piézoélectrique; les horloges atomiques asservissent une fréquence à une transition atomique. La seconde du SI est définie par la fréquence hyperfine non perturbée du césium 133, fixée à 9 192 631 770 Hz. Les étalons optiques ouvrent une voie vers des incertitudes inférieures, mais la comparabilité, le transfert de temps et la robustesse restent nécessaires. La résolution CGPM de 2026 est étudiée comme étape institutionnelle, sans annoncer une redéfinition déjà réalisée. Distinguer oscillateur, référence, boucle d'asservissement, comptage et échelle de temps; le lien avec la robotique concerne synchronisation et traçabilité.",
+            "en": "Quartz uses piezoelectric resonance; atomic clocks lock a frequency to an atomic transition. The SI second is defined by the unperturbed caesium-133 hyperfine frequency fixed at 9,192,631,770 Hz. Optical standards offer lower uncertainty, but comparability, time transfer and robustness remain necessary. The 2026 CGPM resolution is treated as an institutional step, not an already completed redefinition. Distinguish oscillator, reference, feedback loop, counting and time scale; the robotics connection is synchronisation and traceability."
+          },
+          "sources": [
+            {
+              "title": "NIST — Second: The Past",
+              "url": "https://www.nist.gov/si-redefinition/second/second-past"
+            },
+            {
+              "title": "NIST — Time and Frequency from A to Z, Q to Ra",
+              "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z/time-and-frequency-z-q-ra"
+            },
+            {
+              "title": "BIPM — Resolution 4 (2026)",
+              "url": "https://www.bipm.org/en/cgpm-2026/resolution-4"
+            },
+            {
+              "title": "NIST — How Do We Know What Time It Is?",
+              "url": "https://www.nist.gov/atomic-clocks/how-do-we-know-what-time-it"
+            },
+            {
+              "title": "BIPM — FAQ on redefinition of the second",
+              "url": "https://www.bipm.org/en/faq-redefinition-second"
             }
           ]
         }
@@ -20320,6 +20631,396 @@
           "description": {
             "fr": "Étude des transformations et circulations des manuscrits.",
             "en": "Study of manuscript circulation and transformation."
+          }
+        },
+        {
+          "id": "horology-source-1",
+          "title": "NIST — A Revolution in Timekeeping",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Histoire des oscillateurs et de la chronométrie.",
+            "en": "History of oscillators and timekeeping."
+          }
+        },
+        {
+          "id": "horology-source-2",
+          "title": "NIST — Second: The Past",
+          "url": "https://www.nist.gov/si-redefinition/second/second-past",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Des clepsydres aux étalons atomiques.",
+            "en": "From water clocks to atomic standards."
+          }
+        },
+        {
+          "id": "horology-source-3",
+          "title": "Met — European Clocks in the Seventeenth and Eighteenth Centuries",
+          "url": "https://www.metmuseum.org/de/essays/european-clocks-in-the-seventeenth-and-eighteenth-century",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Synthèse curatoriale sur la pendule et le chronomètre.",
+            "en": "Curatorial survey of pendulum clocks and chronometers."
+          }
+        },
+        {
+          "id": "horology-source-4",
+          "title": "Met — Fromanteel, Hooded wall clock with calendar",
+          "url": "https://www.metmuseum.org/art/collection/search/205602?showOnly=openAccess",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Objet 1974.28.93.",
+            "en": "Object 1974.28.93."
+          }
+        },
+        {
+          "id": "horology-source-5",
+          "title": "Met — Jacques Goullons, Watch",
+          "url": "https://www.metmuseum.org/art/collection/search/194148",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Objet 17.190.1557, transformation historique du mouvement.",
+            "en": "Object 17.190.1557, historical movement modification."
+          }
+        },
+        {
+          "id": "horology-source-6",
+          "title": "Royal Museums Greenwich — H4",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Chronomètre de Harrison, ZAA0037, 1759.",
+            "en": "Harrison marine timekeeper, ZAA0037, 1759."
+          }
+        },
+        {
+          "id": "horology-source-7",
+          "title": "UNESCO — Craftsmanship of mechanical watchmaking and art mechanics",
+          "url": "https://ich.unesco.org/en/RL/craftsmanship-of-mechanical-watchmaking-and-art-mechanics-01560?RL=01560&lang=en",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Patrimoine immatériel franco-suisse, inscrit en 2020.",
+            "en": "Franco-Swiss intangible heritage inscribed in 2020."
+          }
+        },
+        {
+          "id": "horology-source-8",
+          "title": "UNESCO — Decision 15.COM 8.B.8",
+          "url": "https://ich.unesco.org/en/decisions/15.COM/8.B.8",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Décision d'inscription et contexte de transmission.",
+            "en": "Inscription decision and transmission context."
+          }
+        },
+        {
+          "id": "horology-source-9",
+          "title": "EPFL Instant-Lab — Research activities",
+          "url": "https://www.epfl.ch/labs/instantlab/research/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Oscillateurs flexibles, isochronisme et prototypes de recherche.",
+            "en": "Flexure oscillators, isochronism and research prototypes."
+          }
+        },
+        {
+          "id": "horology-source-10",
+          "title": "On the dynamics of a high frequency oscillator for mechanical watches (2017)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0094114X17302112",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Oscillateur monolithique en silicium et échappement.",
+            "en": "Monolithic silicon oscillator and escapement."
+          }
+        },
+        {
+          "id": "horology-source-11",
+          "title": "EPFL — Dynamic balancing of a flexure-based Watt's linkage horological oscillator",
+          "url": "https://graphsearch.epfl.ch/fr/publication/54d64cf6-03c9-4cf8-9839-c20097a16121",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Équilibrage et résultats sur prototypes publiés.",
+            "en": "Balancing and published prototype results."
+          }
+        },
+        {
+          "id": "horology-source-12",
+          "title": "EPFL — Optical measurement method for mechanical time base characterization",
+          "url": "https://graphsearch.epfl.ch/fr/publication/c2031377-a029-44ab-ac3a-cf59dec002ec",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Métrologie optique des oscillateurs mécaniques.",
+            "en": "Optical metrology of mechanical oscillators."
+          }
+        },
+        {
+          "id": "horology-source-13",
+          "title": "NIST — Time and Frequency from A to Z, Q to Ra",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z/time-and-frequency-z-q-ra",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Facteur de qualité et résonateurs.",
+            "en": "Quality factor and resonators."
+          }
+        },
+        {
+          "id": "horology-source-14",
+          "title": "NIST — Handbook of Frequency Stability Analysis (2008)",
+          "url": "https://www.nist.gov/publications/handbook-frequency-stability-analysis",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Analyse de stabilité et variance d'Allan.",
+            "en": "Stability analysis and Allan variance."
+          }
+        },
+        {
+          "id": "horology-source-15",
+          "title": "COSC — Chronometer Certified",
+          "url": "https://www.cosc.swiss/certified-chronometer",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Organisme de certification; critères ISO 3159, notice publique.",
+            "en": "Certification body; ISO 3159 criteria, public overview."
+          }
+        },
+        {
+          "id": "horology-source-16",
+          "title": "COSC — Excellence Chronometer certification, 2026",
+          "url": "https://www.cosc.swiss/news/cosc-unveils-its-cosc-excellence-chronometer-certification-at-the-ssc-study-day",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Annonce institutionnelle de tests supplémentaires; pas une norme universelle.",
+            "en": "Institutional announcement of additional tests; not a universal standard."
+          }
+        },
+        {
+          "id": "horology-source-17",
+          "title": "SKF — Selecting internal clearance or preload",
+          "url": "https://www.skf.com/vn/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process/bearing-execution/selecting-internal-clearance-or-preload",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Documentation fabricant sur jeu et précharge.",
+            "en": "Manufacturer documentation on clearance and preload."
+          }
+        },
+        {
+          "id": "horology-source-18",
+          "title": "SKF — Bearing basics",
+          "url": "https://www.skf.com/my/products/super-precision-bearings/principles/general-bearing-knowledge/bearing-basics",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Documentation fabricant sur roulements de précision.",
+            "en": "Manufacturer documentation on precision bearings."
+          }
+        },
+        {
+          "id": "horology-source-19",
+          "title": "ISO 1101:2017 — Geometrical tolerancing",
+          "url": "https://www.iso.org/standard/66777.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice normative publique, texte complet non consulté.",
+            "en": "Public standard record, full text not reviewed."
+          }
+        },
+        {
+          "id": "horology-source-20",
+          "title": "ISO 1:2022 — Standard reference temperature",
+          "url": "https://www.iso.org/standard/80702.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice normative publique, température de référence.",
+            "en": "Public standard record, reference temperature."
+          }
+        },
+        {
+          "id": "horology-source-21",
+          "title": "Bryan — The Abbé principle revisited (1979)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/0141635979900370",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Article de référence sur la géométrie des mesures.",
+            "en": "Reference paper on measurement geometry."
+          }
+        },
+        {
+          "id": "horology-source-22",
+          "title": "NIST — The Gage Block Handbook (1995)",
+          "url": "https://www.nist.gov/publications/gage-block-handbook",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Étalons de longueur, comparaison et interférométrie.",
+            "en": "Length standards, comparison and interferometry."
+          }
+        },
+        {
+          "id": "horology-source-23",
+          "title": "NIST — Stylus Profilometer",
+          "url": "https://www.nist.gov/laboratories/tools-instruments/stylus-profilometer",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Mesure et traçabilité de la texture de surface.",
+            "en": "Surface texture measurement and traceability."
+          }
+        },
+        {
+          "id": "horology-source-24",
+          "title": "JCGM — Guides in Metrology, GUM and VIM",
+          "url": "https://www.bipm.org/en/committees/jc/jcgm/publications/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Publications de référence en incertitude et vocabulaire.",
+            "en": "Reference publications on uncertainty and vocabulary."
+          }
+        },
+        {
+          "id": "horology-source-25",
+          "title": "JCGM GUM-5:2026 — Examples",
+          "url": "https://doi.org/10.59161/YNLY8209",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Exemples d'évaluation de l'incertitude; référence bibliographique 2026.",
+            "en": "Uncertainty evaluation examples; 2026 bibliographic record."
+          }
+        },
+        {
+          "id": "horology-source-26",
+          "title": "NIST — Micro- and Nanoelectromechanical Systems",
+          "url": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Métrologie MEMS/NEMS et limites de dissipation.",
+            "en": "MEMS/NEMS metrology and dissipation limits."
+          }
+        },
+        {
+          "id": "horology-source-27",
+          "title": "NIST — Shrinks When It's Colder",
+          "url": "https://www.nist.gov/publications/shrinks-when-its-colder",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Dilatation thermique et métrologie de longueur.",
+            "en": "Thermal expansion and length metrology."
+          }
+        },
+        {
+          "id": "horology-source-28",
+          "title": "BIPM — Resolution 4 (2026)",
+          "url": "https://www.bipm.org/en/cgpm-2026/resolution-4",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Évolution envisagée des étalons de fréquence optiques; ne pas confondre avec une redéfinition déjà effective.",
+            "en": "Prospective evolution of optical frequency standards; not an already effective redefinition."
+          }
+        },
+        {
+          "id": "horology-source-29",
+          "title": "NIST — How Do We Know What Time It Is?",
+          "url": "https://www.nist.gov/atomic-clocks/how-do-we-know-what-time-it",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Comparaison d'horloges et échelles de temps.",
+            "en": "Clock comparison and time scales."
+          }
+        },
+        {
+          "id": "horology-source-30",
+          "title": "BIPM — FAQ on redefinition of the second",
+          "url": "https://www.bipm.org/en/faq-redefinition-second",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Conditions métrologiques et institutionnelles de la transition optique.",
+            "en": "Metrological and institutional conditions for an optical transition."
           }
         }
       ]
