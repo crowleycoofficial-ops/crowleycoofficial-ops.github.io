@@ -190,6 +190,8 @@ def topic_links(l,d,local):
 def render(l,x,d,local):
     fr=l=='fr'
     body=''.join(f'<section class="section"><h2>{h(s["title"][l])}</h2><p>{h(s["text"][l])}</p></section>' for s in x['sections'])
+    if x['slug']=='craft/whipmaking/practice':
+        body+=f'<section class="section"><h2>La Fosse aux Lions — Lyon AMHE, Écully</h2><p>{"François Mathieu rapporte être intervenu comme instructeur lors de La Fosse aux Lions, événement organisé par Lyon AMHE à Écully. Le site de l’association documente la compétition et ses ateliers depuis 2023. L’édition et les documents audiovisuels correspondant à cette intervention restent à identifier ; la source institutionnelle confirme le contexte de l’événement, non la participation individuelle." if fr else "François Mathieu reports having participated as an instructor at La Fosse aux Lions, an event organized by Lyon AMHE in Écully. The association documents the competition and its workshops since 2023. The edition and audiovisual records corresponding to this participation remain to be identified; the institutional source confirms the event context, not individual participation."}</p><p><a href="https://www.lyonamhe.fr/">Lyon AMHE — {"site officiel" if fr else "official website"} ↗</a></p></section>'
     links=''.join(f'<li><a href="{h(local(d,l+"/"+r))}">{h(LABELS[r][l])}</a></li>' for r in x['related'])
     return body+f'<section class="section"><h2>{"Ressources connexes" if fr else "Related resources"}</h2><ul>{links}</ul></section>'
 
