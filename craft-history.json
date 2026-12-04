@@ -1,5 +1,5 @@
 {
-  "version": "0.3.7",
+  "version": "0.3.8",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4565,6 +4565,134 @@
         {
           "title": "BIPM — FAQ on redefinition of the second",
           "url": "https://www.bipm.org/en/faq-redefinition-second"
+        },
+        {
+          "title": "Angelakis et al. — Evolution of Water Lifting Devices (Pumps) over the Centuries Worldwide (2015)",
+          "url": "https://www.mdpi.com/2073-4441/7/9/5031"
+        },
+        {
+          "title": "Hero of Alexandria — Pneumatics, Woodcroft edition (1851)",
+          "url": "https://www.gutenberg.org/files/77400/77400-h/77400-h.htm"
+        },
+        {
+          "title": "Library of Congress — Pneumatics of Hero of Alexandria",
+          "url": "https://www.loc.gov/item/07041532/"
+        },
+        {
+          "title": "Max Planck Institute — Watermachines",
+          "url": "https://watermachines.mpiwg-berlin.mpg.de/machines"
+        },
+        {
+          "title": "Lugdunum — Priming the pump",
+          "url": "https://lugdunum.grandlyon.com/en/a-museum-of-sites/lugdunum-in-10-secrets/priming-the-pump"
+        },
+        {
+          "title": "Sürmelihindi et al. — Roman watermills of Barbegal (2018)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124920/"
+        },
+        {
+          "title": "Passchier et al. — Reconstructing the hydraulics of Barbegal (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578838/"
+        },
+        {
+          "title": "Operation and decline of the Barbegal mill complex (2024)",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/gea.22016"
+        },
+        {
+          "title": "Science Museum Group — Model of Double Piston Pump by al-Jazari",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co61844/model-of-double-piston-pump-by-al-jazari-c-1205"
+        },
+        {
+          "title": "National Museums Scotland — Newcomen engine",
+          "url": "https://www.nms.ac.uk/discover-catalogue/the-newcomen-engine-and-its-role-in-britains-industrial-revolution"
+        },
+        {
+          "title": "Science Museum Group — Watt’s second separate condenser, 1765",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765"
+        },
+        {
+          "title": "OpenStax — University Physics, fluid mechanics",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-key-equations"
+        },
+        {
+          "title": "OpenStax — Pascal’s Principle and Hydraulics",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+        },
+        {
+          "title": "OpenStax — Bernoulli’s Equation",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+        },
+        {
+          "title": "US DOE — Pumps",
+          "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/pumps"
+        },
+        {
+          "title": "US DOE — Compressed Air",
+          "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/compressed-air"
+        },
+        {
+          "title": "US DOE — Improving Compressed Air System Performance (2016)",
+          "url": "https://www.govinfo.gov/app/details/GOVPUB-E-PURL-gpo176573"
+        },
+        {
+          "title": "OpenStax — Kinetic Theory, key equations",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/2-key-equations"
+        },
+        {
+          "title": "OpenStax — First Law of Thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+        },
+        {
+          "title": "OpenStax — Second Law, key equations",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-key-equations"
+        },
+        {
+          "title": "OpenStax — The Carnot Cycle",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle"
+        },
+        {
+          "title": "Review of flywheel energy storage systems (2021)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2101255X"
+        },
+        {
+          "title": "Review of hydro-pneumatic and flywheel energy storage (2017)",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/14399776.2017.1386061"
+        },
+        {
+          "title": "Hydraulically Coupled Compressed-Air Energy Storage Systems (2026)",
+          "url": "https://www.mdpi.com/1996-1073/19/18/4402"
+        },
+        {
+          "title": "Squires and Quake — Microfluidics: Fluid physics at the nanoliter scale (2005)",
+          "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.977"
+        },
+        {
+          "title": "Whitesides — The origins and the future of microfluidics (2006)",
+          "url": "https://www.nature.com/articles/nature05058"
+        },
+        {
+          "title": "Chou and Hannaford — Measurement and modeling of McKibben pneumatic artificial muscles (1996)",
+          "url": "https://doi.org/10.1109/70.481753"
+        },
+        {
+          "title": "Rus and Tolley — Design, fabrication and control of soft robots (2015)",
+          "url": "https://www.nature.com/articles/nature14543"
+        },
+        {
+          "title": "Designing McKibben muscles: a critical review for practical implementation (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42055074/"
+        },
+        {
+          "title": "A review of soft wearable robots that provide active assistance",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11265391/"
+        },
+        {
+          "title": "Modelica Association — Modelica Standard Library",
+          "url": "https://github.com/modelica/ModelicaStandardLibrary"
+        },
+        {
+          "title": "Modelica.Fluid — Overview",
+          "url": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpWSM/Modelica/Modelica.Fluid.UsersGuide.Overview.html"
         }
       ],
       "sections": [
@@ -4838,6 +4966,55 @@
             71,
             73,
             74
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Des dispositifs de levage à l’hydraulique antique",
+            "en": "XIX. From water lifting to ancient hydraulics"
+          },
+          "body": {
+            "fr": "Les dispositifs de levage, roues et pompes ont des histoires distinctes selon les régions. Les Pneumatiques de Héron décrivent des effets combinant air, eau, chaleur et mouvement; l’édition de Woodcroft est une traduction de 1851, pas un manuscrit antique. Les pompes romaines conservées, dont l’exemplaire découvert à Lyon, permettent de confronter les textes aux objets. Le répertoire Watermachines apporte un cadre archéologique comparatif. Éviter les revendications de priorité absolue fondées sur le seul plus ancien texte conservé.",
+            "en": "Lifting devices, wheels and pumps have different regional histories. Hero’s Pneumatics describes effects combining air, water, heat and motion; Woodcroft’s 1851 edition is a translation, not an ancient manuscript. Surviving Roman pumps, including the example discovered in Lyon, allow texts to be compared with objects. Watermachines provides a comparative archaeological framework. Avoid absolute priority claims based solely on the earliest surviving text."
+          },
+          "refs": [
+            76,
+            77,
+            78,
+            79,
+            80
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Barbegal et les traditions hydrauliques médiévales",
+            "en": "XX. Barbegal and medieval hydraulic traditions"
+          },
+          "body": {
+            "fr": "À Barbegal, près d’Arles, seize roues hydrauliques ont été étudiées à travers les vestiges et les dépôts carbonatés conservant des empreintes des éléments en bois disparus. Les publications de 2018, 2020 et 2024 éclairent l’organisation, les reconstructions et les phases de fonctionnement. Les traditions médiévales comprennent les dispositifs décrits par Al-Jazari autour de 1206; la maquette 1976-482 du Science Museum est une reconstruction, non une pompe originale. La ressemblance fonctionnelle ne prouve pas une transmission directe entre ces installations.",
+            "en": "At Barbegal near Arles, sixteen waterwheels have been studied through remains and carbonate deposits preserving impressions of lost wooden elements. Publications from 2018, 2020 and 2024 address organisation, reconstruction and operating phases. Medieval traditions include devices described by al-Jazari around 1206; Science Museum model 1976-482 is a reconstruction, not an original pump. Functional similarity does not prove direct transmission between these installations."
+          },
+          "refs": [
+            81,
+            82,
+            83,
+            84
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. De Newcomen à Watt: la machine comme système thermique",
+            "en": "XXI. From Newcomen to Watt: the machine as a thermal system"
+          },
+          "body": {
+            "fr": "La machine atmosphérique de Newcomen a notamment servi au drainage minier. Les collections des National Museums Scotland et du Science Museum documentent son contexte industriel et le développement du condenseur séparé de Watt. Le modèle de 1765 conservé sous le numéro 1876-1267 témoigne d’un processus expérimental avec modifications, non d’une invention instantanément parfaite. La thermodynamique formalisée ultérieurement permet d’interpréter les pertes et les conversions, sans attribuer rétroactivement aux inventeurs les équations modernes.",
+            "en": "Newcomen’s atmospheric engine served notably in mine drainage. National Museums Scotland and Science Museum collections document its industrial context and development of Watt’s separate condenser. The 1765 model, inventory 1876-1267, documents experimentation and modifications rather than an instantly perfect invention. Later formal thermodynamics interprets losses and conversion without retrospectively attributing modern equations to the inventors."
+          },
+          "refs": [
+            85,
+            86,
+            94,
+            95
           ]
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "version": "0.2.4",
+  "version": "0.2.5",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–II: origines, cinématique et horlogerie.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–II: origins, kinematics and horology."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–III: origines, cinématique, horlogerie et énergie.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–III: origins, kinematics, horology and energy."
       },
       "heritage": [
         {
@@ -19398,6 +19398,36 @@
           "institution": "Royal Museums Greenwich",
           "inventory": "ZAA0037",
           "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79142",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Model of Double Piston Pump by al-Jazari",
+          "creator": "Al-Jazari (historical design); modern reconstruction",
+          "date": "Design c. 1205; reconstruction, 20th century",
+          "institution": "Science Museum Group",
+          "inventory": "1976-482",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co61844/model-of-double-piston-pump-by-al-jazari-c-1205",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Newcomen atmospheric steam engine",
+          "creator": "Newcomen engine tradition",
+          "date": "Historical atmospheric engine",
+          "institution": "National Museums Scotland",
+          "inventory": "T.1958.117",
+          "url": "https://www.nms.ac.uk/discover-catalogue/the-newcomen-engine-and-its-role-in-britains-industrial-revolution",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Watt’s second separate condenser",
+          "creator": "James Watt",
+          "date": "1765",
+          "institution": "Science Museum Group",
+          "inventory": "1876-1267",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
         }
@@ -20043,6 +20073,267 @@
             {
               "title": "BIPM — FAQ on redefinition of the second",
               "url": "https://www.bipm.org/en/faq-redefinition-second"
+            }
+          ]
+        },
+        {
+          "id": "fluid-hydraulics",
+          "title": {
+            "fr": "Hydrostatique, pression et hydraulique",
+            "en": "Hydrostatics, pressure and hydraulics"
+          },
+          "body": {
+            "fr": "Pour un liquide de masse volumique constante au repos, p=p₀+ρgh. La pression est une grandeur scalaire, distincte de la force et de l’énergie. Le principe de Pascal décrit la transmission d’une variation de pression dans un fluide confiné à l’équilibre. Dans une fontaine ou un dispositif hydraulique d’exposition, la hauteur, la densité et les pertes déterminent le comportement observé. Les modèles idéaux négligent compressibilité, fuites et frottements. Les limites de résistance des composants et les exigences de sécurité restent indépendantes du modèle cinématique.",
+            "en": "For a stationary liquid of constant density, p=p₀+ρgh. Pressure is scalar and distinct from force and energy. Pascal’s principle describes transmission of a pressure change in a confined fluid at equilibrium. In a fountain or exhibition device, height, density and losses determine observed behaviour. Ideal models neglect compressibility, leakage and friction. Component strength and safety requirements remain independent of the kinematic model."
+          },
+          "sources": [
+            {
+              "title": "Angelakis et al. — Evolution of Water Lifting Devices (Pumps) over the Centuries Worldwide (2015)",
+              "url": "https://www.mdpi.com/2073-4441/7/9/5031"
+            },
+            {
+              "title": "OpenStax — University Physics, fluid mechanics",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/14-key-equations"
+            },
+            {
+              "title": "OpenStax — Pascal’s Principle and Hydraulics",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+            }
+          ]
+        },
+        {
+          "id": "fluid-dynamics",
+          "title": {
+            "fr": "Écoulements, viscosité et pertes de charge",
+            "en": "Flow, viscosity and head losses"
+          },
+          "body": {
+            "fr": "Pour un écoulement permanent incompressible et non visqueux le long d’une ligne de courant, p+½ρv²+ρgz est constant en l’absence de travail externe. La conservation du débit volumique donne Q=Av en vitesse moyenne sur une section. Le nombre de Reynolds Re=ρvL/μ compare inertie et viscosité; sa valeur critique dépend de la géométrie et du régime. Une fontaine ou un circuit d’irrigation réel exige un bilan incluant pertes et éventuelle fourniture de travail. Ne pas appliquer Bernoulli idéal à tous les écoulements compressibles ou instationnaires.",
+            "en": "For steady incompressible inviscid flow along a streamline, p+½ρv²+ρgz is constant in the absence of external work. Volume flow conservation gives Q=Av for mean velocity across a section. Reynolds number Re=ρvL/μ compares inertia and viscosity; critical values depend on geometry and regime. A real fountain or irrigation circuit requires a balance including losses and any work input. Do not apply ideal Bernoulli to all compressible or unsteady flows."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — University Physics, fluid mechanics",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/14-key-equations"
+            },
+            {
+              "title": "OpenStax — Bernoulli’s Equation",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+            },
+            {
+              "title": "US DOE — Pumps",
+              "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/pumps"
+            },
+            {
+              "title": "Squires and Quake — Microfluidics: Fluid physics at the nanoliter scale (2005)",
+              "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.977"
+            }
+          ]
+        },
+        {
+          "id": "fluid-machines",
+          "title": {
+            "fr": "Pompes, roues hydrauliques et conversion énergétique",
+            "en": "Pumps, waterwheels and energy conversion"
+          },
+          "body": {
+            "fr": "Distinguer pompes volumétriques, rotodynamiques, dispositifs de levage et turbines selon le transfert de travail au fluide ou depuis celui-ci. Pour de l’eau, une roue hydraulique alimentée par une chute fournit au plus la puissance gravitaire ρgQH avant pertes; la mesure réelle doit inclure débits, hauteur nette et rendement. Le fonctionnement hors régime nominal peut dégrader la performance. Étudier cavitation, usure, contamination et entretien comme limites qualitatives, sans dimensionnement d’un appareil sous pression. Les moulins de Barbegal constituent un exemple archéologique de production distribuée par énergie hydraulique.",
+            "en": "Distinguish positive-displacement and rotodynamic pumps, lifting devices and turbines by work transfer to or from the fluid. A waterwheel fed by falling water has at most gravitational power ρgQH before losses; real measurement must include flow, net head and efficiency. Operation away from nominal conditions may degrade performance. Study cavitation, wear, contamination and maintenance as qualitative limits, without pressure-equipment sizing. Barbegal mills are an archaeological example of distributed water-powered production."
+          },
+          "sources": [
+            {
+              "title": "Angelakis et al. — Evolution of Water Lifting Devices (Pumps) over the Centuries Worldwide (2015)",
+              "url": "https://www.mdpi.com/2073-4441/7/9/5031"
+            },
+            {
+              "title": "Max Planck Institute — Watermachines",
+              "url": "https://watermachines.mpiwg-berlin.mpg.de/machines"
+            },
+            {
+              "title": "Sürmelihindi et al. — Roman watermills of Barbegal (2018)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124920/"
+            },
+            {
+              "title": "Passchier et al. — Reconstructing the hydraulics of Barbegal (2020)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578838/"
+            },
+            {
+              "title": "US DOE — Pumps",
+              "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/pumps"
+            }
+          ]
+        },
+        {
+          "id": "fluid-pneumatics",
+          "title": {
+            "fr": "Pneumatique, compressibilité et actionnement",
+            "en": "Pneumatics, compressibility and actuation"
+          },
+          "body": {
+            "fr": "L’air comprimé est un vecteur énergétique, pas une source primaire. Le modèle du gaz parfait pV=nRT utilise pression absolue et température en kelvins. Compression, détente, échanges thermiques, fuites et étranglements déterminent le bilan; une transformation réelle n’est ni automatiquement isotherme ni adiabatique. Comparer les actionneurs pneumatiques d’atelier, les soufflets et les systèmes souples selon conformité, répétabilité, bruit, maintenance et consommation totale. Les équipements pressurisés exigent composants qualifiés et procédures de sécurité; aucun plan de fabrication de réservoir ou d’appareil pressurisé n’est fourni.",
+            "en": "Compressed air is an energy carrier, not a primary source. The ideal gas model pV=nRT uses absolute pressure and kelvin temperature. Compression, expansion, heat exchange, leakage and throttling determine the balance; real processes are not automatically isothermal or adiabatic. Compare workshop pneumatic actuators, bellows and soft systems by compliance, repeatability, noise, maintenance and total consumption. Pressurised equipment requires qualified components and safety procedures; no pressure vessel or device fabrication plan is provided."
+          },
+          "sources": [
+            {
+              "title": "Hero of Alexandria — Pneumatics, Woodcroft edition (1851)",
+              "url": "https://www.gutenberg.org/files/77400/77400-h/77400-h.htm"
+            },
+            {
+              "title": "US DOE — Compressed Air",
+              "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/compressed-air"
+            },
+            {
+              "title": "US DOE — Improving Compressed Air System Performance (2016)",
+              "url": "https://www.govinfo.gov/app/details/GOVPUB-E-PURL-gpo176573"
+            },
+            {
+              "title": "OpenStax — Kinetic Theory, key equations",
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/2-key-equations"
+            }
+          ]
+        },
+        {
+          "id": "fluid-thermodynamics",
+          "title": {
+            "fr": "Thermodynamique des machines et irréversibilités",
+            "en": "Machine thermodynamics and irreversibility"
+          },
+          "body": {
+            "fr": "Pour un système fermé, ΔU=Q−W avec chaleur reçue et travail fourni positifs. Pour un moteur cyclique, le rendement est le rapport du travail net à la chaleur reçue; la borne de Carnot est η≤1−Tc/Th pour deux sources thermiques en kelvins. Exemple pédagogique: 300 K et 600 K impliquent un maximum réversible de 50 %, non une performance réelle. Les pertes, transferts thermiques et générations d’entropie limitent la conversion. Le condenseur séparé de Watt illustre une modification d’architecture réduisant le chauffage et refroidissement alternés du cylindre.",
+            "en": "For a closed system, ΔU=Q−W with heat received and work delivered positive. For a cyclic engine, efficiency is net work divided by heat received; the Carnot bound is η≤1−Tc/Th for two thermal reservoirs in kelvin. Teaching example: 300 K and 600 K imply a reversible maximum of 50%, not actual performance. Losses, heat transfer and entropy production limit conversion. Watt’s separate condenser illustrates an architectural change reducing alternating heating and cooling of the cylinder."
+          },
+          "sources": [
+            {
+              "title": "National Museums Scotland — Newcomen engine",
+              "url": "https://www.nms.ac.uk/discover-catalogue/the-newcomen-engine-and-its-role-in-britains-industrial-revolution"
+            },
+            {
+              "title": "Science Museum Group — Watt’s second separate condenser, 1765",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765"
+            },
+            {
+              "title": "OpenStax — First Law of Thermodynamics",
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+            },
+            {
+              "title": "OpenStax — Second Law, key equations",
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/4-key-equations"
+            },
+            {
+              "title": "OpenStax — The Carnot Cycle",
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle"
+            }
+          ]
+        },
+        {
+          "id": "fluid-storage",
+          "title": {
+            "fr": "Stockage mécanique, hydraulique et récupération",
+            "en": "Mechanical and hydraulic storage and recovery"
+          },
+          "body": {
+            "fr": "Comparer stockage gravitaire, élastique, inertiel et hydropneumatique à partir des frontières du système, de l’énergie utile, de la puissance, des pertes et des cycles. Pour une masse levée, E=mgh; pour un ressort linéaire idéal, E=½kx²; pour une rotation rigide, E=½Iω². Ces identités énergétiques ne constituent pas des prescriptions de construction de volants ou d’accumulateurs. La récupération de freinage ou de descente dépend des chemins de conversion et du profil d’usage. Comparer rendement aller-retour sur une même frontière et une même période, en incluant les auxiliaires. Les revues de 2017, 2021 et 2026 éclairent ces arbitrages.",
+            "en": "Compare gravitational, elastic, inertial and hydropneumatic storage using system boundaries, usable energy, power, losses and cycling. For a lifted mass E=mgh; for an ideal linear spring E=½kx²; for rigid rotation E=½Iω². These energy identities are not construction specifications for flywheels or accumulators. Recovery during braking or descent depends on conversion pathways and usage profiles. Compare round-trip efficiency over the same boundary and period, including auxiliaries. Reviews from 2017, 2021 and 2026 inform these trade-offs."
+          },
+          "sources": [
+            {
+              "title": "Review of flywheel energy storage systems (2021)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2101255X"
+            },
+            {
+              "title": "Review of hydro-pneumatic and flywheel energy storage (2017)",
+              "url": "https://www.tandfonline.com/doi/abs/10.1080/14399776.2017.1386061"
+            },
+            {
+              "title": "Hydraulically Coupled Compressed-Air Energy Storage Systems (2026)",
+              "url": "https://www.mdpi.com/1996-1073/19/18/4402"
+            }
+          ]
+        },
+        {
+          "id": "fluid-microfluidics",
+          "title": {
+            "fr": "Microfluidique, capillarité et changement d’échelle",
+            "en": "Microfluidics, capillarity and scaling"
+          },
+          "body": {
+            "fr": "À petite échelle, le rapport entre forces visqueuses, inertielles et interfaciales peut changer radicalement. Le nombre capillaire Ca=μv/γ compare viscosité et tension superficielle; un faible Re favorise souvent les écoulements laminaires, sans exclure tout mélange. Diffusion, mouillage, géométrie et matériaux doivent être considérés conjointement. Les travaux de Squires et Quake (2005) et Whitesides (2006) relient la microfluidique à la physique, à la chimie et aux biotechnologies. Applications civiles: laboratoires sur puce, analyses de fluides, dispositifs de dosage et métrologie. Les performances macroscopiques ne s’extrapolent pas directement aux microsystèmes.",
+            "en": "At small scales, the balance between viscous, inertial and interfacial forces can change radically. Capillary number Ca=μv/γ compares viscosity and surface tension; low Re often favours laminar flow without excluding mixing. Diffusion, wetting, geometry and materials must be considered together. Squires and Quake (2005) and Whitesides (2006) connect microfluidics to physics, chemistry and biotechnology. Civil applications: lab-on-chip, fluid analysis, dispensing devices and metrology. Macroscale performance cannot be directly extrapolated to microsystems."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — University Physics, fluid mechanics",
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/14-key-equations"
+            },
+            {
+              "title": "Squires and Quake — Microfluidics: Fluid physics at the nanoliter scale (2005)",
+              "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.977"
+            },
+            {
+              "title": "Whitesides — The origins and the future of microfluidics (2006)",
+              "url": "https://www.nature.com/articles/nature05058"
+            }
+          ]
+        },
+        {
+          "id": "fluid-soft-actuation",
+          "title": {
+            "fr": "Muscles artificiels et robotique fluidique souple",
+            "en": "Artificial muscles and soft fluidic robotics"
+          },
+          "body": {
+            "fr": "Les muscles pneumatiques de type McKibben convertissent la déformation d’une enveloppe en mouvement par couplage géométrique avec une structure textile. La réponse est généralement non linéaire et dépend de l’hystérésis, de la compliance, des pertes et du vieillissement. Chou et Hannaford (1996) constituent un repère de caractérisation; une revue de 2026 actualise les familles étudiées. Comparer ces actionneurs aux muscles biologiques sans supposer une équivalence physiologique. Applications: préhension d’objets fragiles, aides au mouvement, manipulation d’œuvres et sculptures cinétiques. Une validation doit considérer l’interaction avec l’utilisateur et les limites matérielles, sans extrapolation de puissance ni conception d’appareil pressurisé.",
+            "en": "McKibben-type pneumatic muscles convert deformation of an envelope into motion through geometric coupling with a textile structure. Response is generally nonlinear and depends on hysteresis, compliance, losses and ageing. Chou and Hannaford (1996) provide a characterisation milestone; a 2026 review updates the studied families. Compare these actuators with biological muscles without assuming physiological equivalence. Applications: handling fragile objects, motion assistance, artwork handling and kinetic sculpture. Validation must consider user interaction and material limits, without extrapolating power or designing pressurised equipment."
+          },
+          "sources": [
+            {
+              "title": "Chou and Hannaford — Measurement and modeling of McKibben pneumatic artificial muscles (1996)",
+              "url": "https://doi.org/10.1109/70.481753"
+            },
+            {
+              "title": "Rus and Tolley — Design, fabrication and control of soft robots (2015)",
+              "url": "https://www.nature.com/articles/nature14543"
+            },
+            {
+              "title": "Designing McKibben muscles: a critical review for practical implementation (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42055074/"
+            },
+            {
+              "title": "A review of soft wearable robots that provide active assistance",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11265391/"
+            }
+          ]
+        },
+        {
+          "id": "fluid-multiphysics",
+          "title": {
+            "fr": "Simulation multiphysique et bilan énergétique de l’atelier",
+            "en": "Multiphysics simulation and workshop energy balance"
+          },
+          "body": {
+            "fr": "Construire un modèle conceptuel comprenant alimentation, conversion, stockage, charge et dissipation; documenter les unités, conditions initiales, hypothèses et mesures disponibles. Modelica.Fluid permet de représenter des réseaux thermo-fluidiques unidimensionnels et de les relier aux domaines mécaniques et thermiques. Un scénario de recherche pour Lux Ferox consiste à comparer la consommation d’un cycle de manipulation répétitif, y compris auxiliaires, veille et énergie récupérée. Le bilan entrée-sortie et la convergence numérique sont des contrôles distincts de la confrontation aux mesures. Aucun modèle Modelica, solveur ni banc expérimental n’a été exécuté dans cette campagne.",
+            "en": "Construct a conceptual model including supply, conversion, storage, load and dissipation; document units, initial conditions, assumptions and available measurements. Modelica.Fluid represents one-dimensional thermo-fluid networks and couples them to mechanical and thermal domains. A Lux Ferox research scenario compares energy consumption of a repetitive handling cycle including auxiliaries, idle consumption and recovered energy. Input-output balance and numerical convergence are distinct from comparison with measurements. No Modelica model, solver or experimental bench was run in this campaign."
+          },
+          "sources": [
+            {
+              "title": "US DOE — Pumps",
+              "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/pumps"
+            },
+            {
+              "title": "US DOE — Compressed Air",
+              "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/compressed-air"
+            },
+            {
+              "title": "Hydraulically Coupled Compressed-Air Energy Storage Systems (2026)",
+              "url": "https://www.mdpi.com/1996-1073/19/18/4402"
+            },
+            {
+              "title": "Modelica Association — Modelica Standard Library",
+              "url": "https://github.com/modelica/ModelicaStandardLibrary"
+            },
+            {
+              "title": "Modelica.Fluid — Overview",
+              "url": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpWSM/Modelica/Modelica.Fluid.UsersGuide.Overview.html"
             }
           ]
         }
@@ -21021,6 +21312,422 @@
           "description": {
             "fr": "Conditions métrologiques et institutionnelles de la transition optique.",
             "en": "Metrological and institutional conditions for an optical transition."
+          }
+        },
+        {
+          "id": "fluid-source-1",
+          "title": "Angelakis et al. — Evolution of Water Lifting Devices (Pumps) over the Centuries Worldwide (2015)",
+          "url": "https://www.mdpi.com/2073-4441/7/9/5031",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Comparaison historique mondiale des techniques de levage de l’eau.",
+            "en": "Worldwide historical comparison of water-lifting technologies."
+          }
+        },
+        {
+          "id": "fluid-source-2",
+          "title": "Hero of Alexandria — Pneumatics, Woodcroft edition (1851)",
+          "url": "https://www.gutenberg.org/files/77400/77400-h/77400-h.htm",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Traduction historique accessible; distinguer texte antique et édition moderne.",
+            "en": "Accessible historical translation; distinguish ancient text from modern edition."
+          }
+        },
+        {
+          "id": "fluid-source-3",
+          "title": "Library of Congress — Pneumatics of Hero of Alexandria",
+          "url": "https://www.loc.gov/item/07041532/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice bibliographique institutionnelle de l’édition de 1851.",
+            "en": "Institutional record of the 1851 edition."
+          }
+        },
+        {
+          "id": "fluid-source-4",
+          "title": "Max Planck Institute — Watermachines",
+          "url": "https://watermachines.mpiwg-berlin.mpg.de/machines",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Inventaire archéologique des machines hydrauliques.",
+            "en": "Archaeological inventory of water machines."
+          }
+        },
+        {
+          "id": "fluid-source-5",
+          "title": "Lugdunum — Priming the pump",
+          "url": "https://lugdunum.grandlyon.com/en/a-museum-of-sites/lugdunum-in-10-secrets/priming-the-pump",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Pompe romaine à pistons découverte à Lyon.",
+            "en": "Roman force pump discovered in Lyon."
+          }
+        },
+        {
+          "id": "fluid-source-6",
+          "title": "Sürmelihindi et al. — Roman watermills of Barbegal (2018)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124920/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Dépôts carbonatés comme archives matérielles des moulins.",
+            "en": "Carbonate deposits as material records of mills."
+          }
+        },
+        {
+          "id": "fluid-source-7",
+          "title": "Passchier et al. — Reconstructing the hydraulics of Barbegal (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7578838/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Reconstruction des installations à partir des traces de boiseries.",
+            "en": "Reconstruction from traces of wooden structures."
+          }
+        },
+        {
+          "id": "fluid-source-8",
+          "title": "Operation and decline of the Barbegal mill complex (2024)",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/gea.22016",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Étude des dernières phases de fonctionnement.",
+            "en": "Study of final phases of operation."
+          }
+        },
+        {
+          "id": "fluid-source-9",
+          "title": "Science Museum Group — Model of Double Piston Pump by al-Jazari",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co61844/model-of-double-piston-pump-by-al-jazari-c-1205",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Maquette moderne, inventaire 1976-482; non un original médiéval.",
+            "en": "Modern reconstruction, inventory 1976-482; not a medieval original."
+          }
+        },
+        {
+          "id": "fluid-source-10",
+          "title": "National Museums Scotland — Newcomen engine",
+          "url": "https://www.nms.ac.uk/discover-catalogue/the-newcomen-engine-and-its-role-in-britains-industrial-revolution",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Moteur atmosphérique et drainage minier, T.1958.117.",
+            "en": "Atmospheric engine and mine drainage, T.1958.117."
+          }
+        },
+        {
+          "id": "fluid-source-11",
+          "title": "Science Museum Group — Watt’s second separate condenser, 1765",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Modèle expérimental, inventaire 1876-1267.",
+            "en": "Experimental model, inventory 1876-1267."
+          }
+        },
+        {
+          "id": "fluid-source-12",
+          "title": "OpenStax — University Physics, fluid mechanics",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-key-equations",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Équations élémentaires de l’hydrostatique et des écoulements.",
+            "en": "Elementary equations of hydrostatics and flow."
+          }
+        },
+        {
+          "id": "fluid-source-13",
+          "title": "OpenStax — Pascal’s Principle and Hydraulics",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Transmission de pression et hypothèses idéales.",
+            "en": "Pressure transmission and ideal assumptions."
+          }
+        },
+        {
+          "id": "fluid-source-14",
+          "title": "OpenStax — Bernoulli’s Equation",
+          "url": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Conservation de l’énergie mécanique des fluides.",
+            "en": "Conservation of mechanical energy in fluids."
+          }
+        },
+        {
+          "id": "fluid-source-15",
+          "title": "US DOE — Pumps",
+          "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/pumps",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Approche énergétique à l’échelle des installations de pompage.",
+            "en": "System-level energy approach for pumping."
+          }
+        },
+        {
+          "id": "fluid-source-16",
+          "title": "US DOE — Compressed Air",
+          "url": "https://betterbuildingssolutioncenter.energy.gov/better-plants/compressed-air",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Audit énergétique des systèmes d’air comprimé.",
+            "en": "Energy auditing of compressed-air systems."
+          }
+        },
+        {
+          "id": "fluid-source-17",
+          "title": "US DOE — Improving Compressed Air System Performance (2016)",
+          "url": "https://www.govinfo.gov/app/details/GOVPUB-E-PURL-gpo176573",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice du guide industriel; document intégral non dépouillé.",
+            "en": "Industrial guide record; full document not reviewed."
+          }
+        },
+        {
+          "id": "fluid-source-18",
+          "title": "OpenStax — Kinetic Theory, key equations",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/2-key-equations",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Gaz parfaits et variables thermodynamiques.",
+            "en": "Ideal gases and thermodynamic variables."
+          }
+        },
+        {
+          "id": "fluid-source-19",
+          "title": "OpenStax — First Law of Thermodynamics",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Bilans d’énergie et conventions de signe.",
+            "en": "Energy balances and sign conventions."
+          }
+        },
+        {
+          "id": "fluid-source-20",
+          "title": "OpenStax — Second Law, key equations",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-key-equations",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Rendement thermique et entropie.",
+            "en": "Thermal efficiency and entropy."
+          }
+        },
+        {
+          "id": "fluid-source-21",
+          "title": "OpenStax — The Carnot Cycle",
+          "url": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Borne réversible du rendement.",
+            "en": "Reversible efficiency bound."
+          }
+        },
+        {
+          "id": "fluid-source-22",
+          "title": "Review of flywheel energy storage systems (2021)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352152X2101255X",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Technologies, applications et limites des volants d’inertie.",
+            "en": "Flywheel technologies, applications and limitations."
+          }
+        },
+        {
+          "id": "fluid-source-23",
+          "title": "Review of hydro-pneumatic and flywheel energy storage (2017)",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/14399776.2017.1386061",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Comparaison des familles de stockage mécanique.",
+            "en": "Comparison of mechanical storage families."
+          }
+        },
+        {
+          "id": "fluid-source-24",
+          "title": "Hydraulically Coupled Compressed-Air Energy Storage Systems (2026)",
+          "url": "https://www.mdpi.com/1996-1073/19/18/4402",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Taxonomie et comparaison des conventions de rendement.",
+            "en": "Taxonomy and comparison of efficiency definitions."
+          }
+        },
+        {
+          "id": "fluid-source-25",
+          "title": "Squires and Quake — Microfluidics: Fluid physics at the nanoliter scale (2005)",
+          "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.977",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Physique des petits écoulements et régimes dominants.",
+            "en": "Physics of small-scale flows and dominant regimes."
+          }
+        },
+        {
+          "id": "fluid-source-26",
+          "title": "Whitesides — The origins and the future of microfluidics (2006)",
+          "url": "https://www.nature.com/articles/nature05058",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Perspective fondamentale sur la microfluidique.",
+            "en": "Foundational perspective on microfluidics."
+          }
+        },
+        {
+          "id": "fluid-source-27",
+          "title": "Chou and Hannaford — Measurement and modeling of McKibben pneumatic artificial muscles (1996)",
+          "url": "https://doi.org/10.1109/70.481753",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Article fondateur de caractérisation des muscles artificiels pneumatiques.",
+            "en": "Foundational characterisation of pneumatic artificial muscles."
+          }
+        },
+        {
+          "id": "fluid-source-28",
+          "title": "Rus and Tolley — Design, fabrication and control of soft robots (2015)",
+          "url": "https://www.nature.com/articles/nature14543",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Revue de la robotique souple.",
+            "en": "Review of soft robotics."
+          }
+        },
+        {
+          "id": "fluid-source-29",
+          "title": "Designing McKibben muscles: a critical review for practical implementation (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42055074/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Revue des architectures et limites opérationnelles.",
+            "en": "Review of architectures and operational limitations."
+          }
+        },
+        {
+          "id": "fluid-source-30",
+          "title": "A review of soft wearable robots that provide active assistance",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11265391/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Actionneurs souples et assistance au mouvement.",
+            "en": "Soft actuation and motion assistance."
+          }
+        },
+        {
+          "id": "fluid-source-31",
+          "title": "Modelica Association — Modelica Standard Library",
+          "url": "https://github.com/modelica/ModelicaStandardLibrary",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Bibliothèque libre de modèles multiphysiques; référence logicielle, non exécution.",
+            "en": "Open multiphysics model library; software reference, not execution."
+          }
+        },
+        {
+          "id": "fluid-source-32",
+          "title": "Modelica.Fluid — Overview",
+          "url": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpWSM/Modelica/Modelica.Fluid.UsersGuide.Overview.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Modélisation unidimensionnelle thermo-fluidique.",
+            "en": "One-dimensional thermo-fluid modelling."
           }
         }
       ]
