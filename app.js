@@ -30,3 +30,10 @@ for(const scope of document.querySelectorAll('[data-artisan-directory]')){
  count.textContent=n+(document.documentElement.lang==='fr'?' fiches':' records');};
  scope.addEventListener('input',update);scope.addEventListener('change',update);update();
 }
+
+for(const scope of document.querySelectorAll('[data-portfolio]')){
+ const input=scope.querySelector('[data-portfolio-query]'),count=scope.querySelector('[data-portfolio-count]');
+ const records=[...scope.querySelectorAll('[data-portfolio-record]')].map(e=>[e,normalize(e.textContent)]);
+ const update=()=>{let n=0;const words=normalize(input.value).split(/\s+/).filter(Boolean);for(const [e,t] of records){e.hidden=!words.every(w=>t.includes(w));if(!e.hidden)n++;}count.textContent=n+(document.documentElement.lang==='fr'?' photographies':' photographs');};
+ input.addEventListener('input',update);update();
+}
