@@ -1,5 +1,5 @@
 {
-  "version": "0.3.23",
+  "version": "0.3.24",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -7702,6 +7702,150 @@
         {
           "title": "NIST — Industrial robot accuracy degradation monitoring",
           "url": "https://www.nist.gov/publications/industrial-robot-accuracy-degradation-monitoring-and-quick-health-assessment"
+        },
+        {
+          "title": "Ceramics for MEMS applications — review",
+          "url": "https://www.mdpi.com/2072-666X/15/10/1244"
+        },
+        {
+          "title": "Fraunhofer — Microsystems, LTCC and HTCC",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC.html"
+        },
+        {
+          "title": "Fraunhofer — Multilayer technology",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Technology.html"
+        },
+        {
+          "title": "Fraunhofer — Microfluidics",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_microfluidics_and_reactor_systems.html"
+        },
+        {
+          "title": "Fraunhofer — Microfluidic reaction systems",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_microfluidics_and_reactor_systems/microfluidic_reaction_systems.html"
+        },
+        {
+          "title": "Fraunhofer — Flow sensors",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Application_Sensors/FlowSensors.html"
+        },
+        {
+          "title": "Fraunhofer — Heat flow sensors",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Application_Sensors/heat_flow_sensors.html"
+        },
+        {
+          "title": "Fraunhofer — 3D microsystems",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_3d_microsystems.html"
+        },
+        {
+          "title": "Fraunhofer — Electronics and microsystems expertise",
+          "url": "https://www.ikts.fraunhofer.de/en/business_division/electronics_microsystems/expertise.html"
+        },
+        {
+          "title": "Tactile sensing for robotics — review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963"
+        },
+        {
+          "title": "Electronic skin technologies — review",
+          "url": "https://doi.org/10.1016/j.snr.2025.100312"
+        },
+        {
+          "title": "Tactile sensors — review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S026322412401217X"
+        },
+        {
+          "title": "Multifunctional tactile sensors — review",
+          "url": "https://doi.org/10.1016/j.snr.2026.100459"
+        },
+        {
+          "title": "Soft actuators for real-world applications",
+          "url": "https://www.nature.com/articles/s41578-021-00389-7"
+        },
+        {
+          "title": "Fiber-type artificial muscles for robotic actuation",
+          "url": "https://www.nature.com/articles/s44182-025-00059-8"
+        },
+        {
+          "title": "Artificial muscles: electrostatic actuation and design tradeoffs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42345688/"
+        },
+        {
+          "title": "HASEL artificial muscles — review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33166000/"
+        },
+        {
+          "title": "Fraunhofer — Joining technology",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/joining_technology.html"
+        },
+        {
+          "title": "Fraunhofer — High-temperature joining",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/structural-ceramics-with-electrical-function/high_temperature_joining_by_soldering_or_adhesive_bonding.html"
+        },
+        {
+          "title": "Fraunhofer — Interconnect technologies",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/joining_technology/interconnect_technologies.html"
+        },
+        {
+          "title": "NIST — XCT fabricated artifacts literature review",
+          "url": "https://www.nist.gov/publications/literature-review-fabricated-artifacts-x-ray-computed-tomography"
+        },
+        {
+          "title": "NIST — Probability of detection by XCT",
+          "url": "https://www.nist.gov/publications/probability-detection-x-ray-computed-tomography-additive-manufacturing-defects"
+        },
+        {
+          "title": "Topology optimization with manufacturing constraints — review",
+          "url": "https://doi.org/10.1016/j.amf.2024.200143"
+        },
+        {
+          "title": "Hybrid additive-subtractive topology optimization — review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0010448523000635"
+        },
+        {
+          "title": "NIST — AM measurement science",
+          "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+        },
+        {
+          "title": "NIST — AM digital twin quality evaluation",
+          "url": "https://www.nist.gov/publications/overarching-quality-evaluation-framework-additive-manufacturing-digital-twin"
+        },
+        {
+          "title": "NIST — Robot workcell digital twin",
+          "url": "https://www.nist.gov/publications/towards-digital-twin-robot-workcell-standards-and-methods"
+        },
+        {
+          "title": "NIST — Manufacturing assembly robot performance",
+          "url": "https://www.nist.gov/publications/measuring-and-representing-performance-manufacturing-assembly-robots"
+        },
+        {
+          "title": "NIST — Robotic systems performance assessment",
+          "url": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+        },
+        {
+          "title": "Ceramic AM: advances, challenges and outlook",
+          "url": "https://doi.org/10.1016/j.jeurceramsoc.2023.07.033"
+        },
+        {
+          "title": "Ceramic 3D printing circularity",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666539526000088"
+        },
+        {
+          "title": "Sustainable ceramic material extrusion",
+          "url": "https://www.mdpi.com/2076-3417/16/2/1019"
+        },
+        {
+          "title": "Fraunhofer — Sustainable multilayer ceramics",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/publicly-funded-projects/sustainable-multilayer-ceramics-for-a-green-future.html"
+        },
+        {
+          "title": "NIST — Smart manufacturing",
+          "url": "https://www.nist.gov/smart-manufacturing"
+        },
+        {
+          "title": "NIST — 2026 ceramic AM metrology workshop",
+          "url": "https://www.nist.gov/news-events/events/2026/06/advanced-metrology-defect-management-ceramic-additive-manufacturing"
+        },
+        {
+          "title": "NIST — Super intelligence for AM",
+          "url": "https://www.nist.gov/programs-projects/super-intelligence-additive-manufacturing"
         }
       ],
       "sections": [
@@ -8016,6 +8160,83 @@
             131,
             132,
             133
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Des substrats aux microsystèmes céramiques",
+            "en": "XXII. From substrates to ceramic microsystems"
+          },
+          "body": {
+            "fr": "L'évolution des multicouches électroniques associe progressivement isolation, interconnexions et fonctions microfluidiques. La revue de 2024 sur les MEMS céramiques et les plateformes Fraunhofer documentent cet élargissement.",
+            "en": "The evolution of electronic multilayers progressively combines insulation, interconnects and microfluidic functions. The 2024 ceramic MEMS review and Fraunhofer platforms document this expansion."
+          },
+          "refs": [
+            136,
+            137,
+            143
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. De la mesure tactile à la peau électronique",
+            "en": "XXIII. From tactile measurement to electronic skin"
+          },
+          "body": {
+            "fr": "Les recherches sur les capteurs tactiles passent de la transduction locale à des réseaux instrumentés associés à des algorithmes. Les revues de 2025 et 2026 documentent les difficultés de calibration, de montage et de généralisation.",
+            "en": "Tactile sensing research moves from local transduction to instrumented arrays coupled to algorithms. The 2025 and 2026 reviews document calibration, mounting and generalisation challenges."
+          },
+          "refs": [
+            145,
+            146,
+            148
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. La diversification de l'actionnement artificiel",
+            "en": "XXIV. Diversification of artificial actuation"
+          },
+          "body": {
+            "fr": "Les travaux sur les actionneurs souples, fibres actives et systèmes électrohydrauliques étendent le répertoire de la mécatronique. Ils ne remplacent pas universellement les moteurs conventionnels et doivent être comparés selon les fonctions.",
+            "en": "Research on soft actuators, active fibres and electrohydraulic systems expands the mechatronics repertoire. They do not universally replace conventional motors and must be compared by function."
+          },
+          "refs": [
+            149,
+            150,
+            152
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. De la pièce imprimée à la pièce qualifiée",
+            "en": "XXV. From printed part to qualified part"
+          },
+          "body": {
+            "fr": "Les travaux de métrologie NIST et les études de fabrication additive documentent le besoin de mesurer les défauts et de valider les procédés. La tomographie et les études interlaboratoires contribuent au passage vers la production reproductible.",
+            "en": "NIST metrology research and additive manufacturing studies document the need to measure defects and validate processes. Tomography and interlaboratory studies contribute to reproducible production."
+          },
+          "refs": [
+            11,
+            12,
+            156,
+            165,
+            170
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. Vers les boucles industrielles de matière",
+            "en": "XXVI. Towards industrial material loops"
+          },
+          "body": {
+            "fr": "Les publications de 2026 sur la circularité de l'impression céramique explorent la réintroduction des rebuts et la réduction des pertes. Les projets multicouches durables illustrent des recherches en cours, non une circularité totale démontrée.",
+            "en": "The 2026 publications on ceramic printing circularity explore scrap reintroduction and loss reduction. Sustainable multilayer projects illustrate ongoing research, not demonstrated complete circularity."
+          },
+          "refs": [
+            166,
+            167,
+            168
           ]
         }
       ]

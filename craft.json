@@ -1,5 +1,5 @@
 {
-  "version": "0.2.20",
+  "version": "0.2.21",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -34003,6 +34003,471 @@
               "url": "https://www.nist.gov/publications/industrial-robot-accuracy-degradation-monitoring-and-quick-health-assessment"
             }
           ]
+        },
+        {
+          "id": "glass-ceramics-mems",
+          "title": {
+            "fr": "MEMS céramiques et micromécanique",
+            "en": "Ceramic MEMS and micromechanics"
+          },
+          "body": {
+            "fr": "Distinguer microstructure du matériau et micromécanisme fabriqué. Membranes, poutres et cavités permettent des fonctions de mesure ; les contraintes résiduelles et le boîtier influencent réponse et dérive. Vérifier sensibilité, bande passante, montage et domaine thermique du dispositif complet.",
+            "en": "Distinguish material microstructure from fabricated micromechanisms. Membranes, beams and cavities enable sensing; residual stresses and packaging affect response and drift. Verify sensitivity, bandwidth, mounting and thermal range of the complete device."
+          },
+          "sources": [
+            {
+              "title": "Ceramics for MEMS applications — review",
+              "url": "https://www.mdpi.com/2072-666X/15/10/1244"
+            },
+            {
+              "title": "Fraunhofer — Microsystems, LTCC and HTCC",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC.html"
+            },
+            {
+              "title": "Fraunhofer — 3D microsystems",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_3d_microsystems.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-integrated-microfluidics",
+          "title": {
+            "fr": "Microfluidique intégrée aux structures",
+            "en": "Integrated structural microfluidics"
+          },
+          "body": {
+            "fr": "Les multicouches permettent d'intégrer des canaux et éléments de mesure. Vérifier géométrie après consolidation, étanchéité, perte de charge, compatibilité du fluide et accès pour inspection. Un circuit interne difficile à nettoyer peut réduire la durée de service.",
+            "en": "Multilayers enable integration of channels and sensing elements. Verify post-consolidation geometry, sealing, pressure drop, fluid compatibility and inspection access. An internal circuit that is hard to clean may shorten service life."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Microfluidics",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_microfluidics_and_reactor_systems.html"
+            },
+            {
+              "title": "Fraunhofer — Microfluidic reaction systems",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_microfluidics_and_reactor_systems/microfluidic_reaction_systems.html"
+            },
+            {
+              "title": "Fraunhofer — Flow sensors",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Application_Sensors/FlowSensors.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-ltcc-htcc",
+          "title": {
+            "fr": "Technologies multicouches LTCC et HTCC",
+            "en": "LTCC and HTCC multilayer technologies"
+          },
+          "body": {
+            "fr": "La co-cuisson associe couches diélectriques et conducteurs compatibles. LTCC et HTCC diffèrent notamment par leurs systèmes de matériaux et conditions de consolidation. Le retrait, les vias et les interfaces doivent être contrôlés. Les températures de fabrication ne définissent pas les températures d'utilisation.",
+            "en": "Co-firing combines compatible dielectric layers and conductors. LTCC and HTCC differ in material systems and consolidation conditions. Shrinkage, vias and interfaces must be controlled. Manufacturing temperatures do not define service temperatures."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Microsystems, LTCC and HTCC",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC.html"
+            },
+            {
+              "title": "Fraunhofer — Multilayer technology",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Technology.html"
+            },
+            {
+              "title": "Fraunhofer — 3D microsystems",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_3d_microsystems.html"
+            },
+            {
+              "title": "Fraunhofer — Sustainable multilayer ceramics",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/publicly-funded-projects/sustainable-multilayer-ceramics-for-a-green-future.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-3d-electronics",
+          "title": {
+            "fr": "Substrats électroniques tridimensionnels",
+            "en": "Three-dimensional electronic substrates"
+          },
+          "body": {
+            "fr": "La distribution des pistes et vias peut intégrer plusieurs fonctions dans un volume réduit. Évaluer isolation électrique, résistances thermiques, dilatation différentielle, testabilité et remplacement des éléments actifs. Ne pas confondre intégration et disponibilité d'une électronique réfractaire.",
+            "en": "Tracks and vias can integrate several functions in a compact volume. Assess electrical insulation, thermal resistance, differential expansion, testability and replacement of active elements. Integration does not imply refractory electronics."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Microsystems, LTCC and HTCC",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC.html"
+            },
+            {
+              "title": "Fraunhofer — 3D microsystems",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_3d_microsystems.html"
+            },
+            {
+              "title": "Fraunhofer — Electronics and microsystems expertise",
+              "url": "https://www.ikts.fraunhofer.de/en/business_division/electronics_microsystems/expertise.html"
+            },
+            {
+              "title": "Fraunhofer — Interconnect technologies",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/joining_technology/interconnect_technologies.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-embedded-sensors",
+          "title": {
+            "fr": "Capteurs intégrés et instrumentation de flux",
+            "en": "Embedded sensors and flow instrumentation"
+          },
+          "body": {
+            "fr": "Les exemples de débitmètres et thermocouples multicouches illustrent la mesure directement intégrée au composant. Étalonner dans les conditions de montage ; séparer réponse du capteur et conduction parasite du support. Conserver données de référence et incertitude.",
+            "en": "Multilayer flowmeters and thermocouples illustrate sensing integrated into components. Calibrate in mounted conditions; separate sensor response from parasitic substrate conduction. Retain reference data and uncertainty."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Flow sensors",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Application_Sensors/FlowSensors.html"
+            },
+            {
+              "title": "Fraunhofer — Heat flow sensors",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Application_Sensors/heat_flow_sensors.html"
+            },
+            {
+              "title": "Fraunhofer — Electronics and microsystems expertise",
+              "url": "https://www.ikts.fraunhofer.de/en/business_division/electronics_microsystems/expertise.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-tactile-skin",
+          "title": {
+            "fr": "Capteurs tactiles et peaux électroniques",
+            "en": "Tactile sensors and electronic skins"
+          },
+          "body": {
+            "fr": "Comparer transduction capacitive, piézorésistive, piézoélectrique et optique. Sensibilité, résolution, dérive, hystérésis et tenue environnementale dépendent du montage. La peau souple doit rester distincte de l'enveloppe chaude si sa température admissible est plus faible.",
+            "en": "Compare capacitive, piezoresistive, piezoelectric and optical transduction. Sensitivity, resolution, drift, hysteresis and environmental durability depend on mounting. Soft skin must remain distinct from hot surfaces if its temperature rating is lower."
+          },
+          "sources": [
+            {
+              "title": "Tactile sensing for robotics — review",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963"
+            },
+            {
+              "title": "Electronic skin technologies — review",
+              "url": "https://doi.org/10.1016/j.snr.2025.100312"
+            },
+            {
+              "title": "Tactile sensors — review",
+              "url": "https://www.sciencedirect.com/science/article/pii/S026322412401217X"
+            },
+            {
+              "title": "Multifunctional tactile sensors — review",
+              "url": "https://doi.org/10.1016/j.snr.2026.100459"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-piezo-actuators",
+          "title": {
+            "fr": "Actionneurs piézoélectriques et positionnement",
+            "en": "Piezoelectric actuators and positioning"
+          },
+          "body": {
+            "fr": "La déformation électrique est utile au positionnement fin ; course, force, raideur et fréquence sont liées au montage. Hystérésis, fluage et dépolarisation imposent des limites. Comparer les résultats en boucle ouverte et fermée et les conditions du fabricant.",
+            "en": "Electric-field-induced strain is useful for fine positioning; stroke, force, stiffness and frequency depend on mounting. Hysteresis, creep and depolarisation impose limits. Compare open- and closed-loop results and manufacturer conditions."
+          },
+          "sources": [
+            {
+              "title": "Ceramics for MEMS applications — review",
+              "url": "https://www.mdpi.com/2072-666X/15/10/1244"
+            },
+            {
+              "title": "PI Ceramic — Ambient conditions",
+              "url": "https://www.piceramic.com/en/expertise/piezo-technology/properties-piezo-actuators/ambient-conditions"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-artificial-muscle",
+          "title": {
+            "fr": "Musculature artificielle et matériaux électroactifs",
+            "en": "Artificial muscles and electroactive materials"
+          },
+          "body": {
+            "fr": "Comparer actionneurs fibreux, pneumatiques, diélectriques et électrohydrauliques selon force, course, travail, rendement, fréquence, durée de vie et conditions d'essai. Les systèmes souples à polymères ne possèdent pas la tenue thermique des céramiques. Documenter les interfaces avec la structure et les limites électriques.",
+            "en": "Compare fibre, pneumatic, dielectric and electrohydraulic actuators by force, stroke, work, efficiency, frequency, lifetime and test conditions. Polymer-based soft systems do not possess ceramic thermal durability. Document structural interfaces and electrical limits."
+          },
+          "sources": [
+            {
+              "title": "Soft actuators for real-world applications",
+              "url": "https://www.nature.com/articles/s41578-021-00389-7"
+            },
+            {
+              "title": "Fiber-type artificial muscles for robotic actuation",
+              "url": "https://www.nature.com/articles/s44182-025-00059-8"
+            },
+            {
+              "title": "Artificial muscles: electrostatic actuation and design tradeoffs",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42345688/"
+            },
+            {
+              "title": "HASEL artificial muscles — review",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33166000/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-ceramic-metal-joints",
+          "title": {
+            "fr": "Interfaces céramique-métal",
+            "en": "Ceramic-metal interfaces"
+          },
+          "body": {
+            "fr": "Les brasures et autres techniques d'assemblage dépendent de la mouillabilité, de la chimie et des dilatations relatives. Les contraintes résiduelles et la fatigue des joints peuvent dominer la fiabilité. Comparer propriétés du joint réel à celles des matériaux séparés ; ne pas extrapoler une température de fusion à la tenue de l'assemblage.",
+            "en": "Brazing and other joining techniques depend on wettability, chemistry and relative expansion. Residual stress and joint fatigue may dominate reliability. Compare actual joint properties with those of the separate materials; do not infer assembly durability from melting temperature."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Joining technology",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/joining_technology.html"
+            },
+            {
+              "title": "Fraunhofer — High-temperature joining",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/structural-ceramics-with-electrical-function/high_temperature_joining_by_soldering_or_adhesive_bonding.html"
+            },
+            {
+              "title": "Fraunhofer — Interconnect technologies",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/joining_technology/interconnect_technologies.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-ceramic-polymer-joints",
+          "title": {
+            "fr": "Interfaces céramique-polymère",
+            "en": "Ceramic-polymer interfaces"
+          },
+          "body": {
+            "fr": "Adhésion, vieillissement, humidité et différences de dilatation déterminent la durabilité des assemblages hybrides. Le polymère peut fixer la limite thermique de l'ensemble. Documenter les propriétés après vieillissement et les conditions de remplacement ; ne pas supposer que la céramique protège automatiquement l'interface.",
+            "en": "Adhesion, ageing, humidity and expansion mismatch determine hybrid assembly durability. The polymer may set the assembly thermal limit. Document aged properties and replacement conditions; do not assume the ceramic automatically protects the interface."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Electronics and microsystems expertise",
+              "url": "https://www.ikts.fraunhofer.de/en/business_division/electronics_microsystems/expertise.html"
+            },
+            {
+              "title": "Fraunhofer — High-temperature joining",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/structural-ceramics-with-electrical-function/high_temperature_joining_by_soldering_or_adhesive_bonding.html"
+            },
+            {
+              "title": "Soft actuators for real-world applications",
+              "url": "https://www.nature.com/articles/s41578-021-00389-7"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-design-disassembly",
+          "title": {
+            "fr": "Assemblages démontables et réparabilité",
+            "en": "Disassemblable assemblies and repairability"
+          },
+          "body": {
+            "fr": "Distinguer composants permanents et modules d'usure accessibles. Prévoir identification, accès, contrôle des interfaces et vérification après remplacement. Évaluer temps de maintenance, pertes de matière et disponibilité des pièces ; ne pas déclarer la réparabilité sans essai représentatif.",
+            "en": "Distinguish permanent components from accessible wear modules. Provide identification, access, interface checks and post-replacement verification. Assess maintenance time, material loss and spare availability; do not claim repairability without representative testing."
+          },
+          "sources": [
+            {
+              "title": "NIST — Manufacturing assembly robot performance",
+              "url": "https://www.nist.gov/publications/measuring-and-representing-performance-manufacturing-assembly-robots"
+            },
+            {
+              "title": "NIST — Robotic systems performance assessment",
+              "url": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+            },
+            {
+              "title": "Sustainable ceramic material extrusion",
+              "url": "https://www.mdpi.com/2076-3417/16/2/1019"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-xct-metrology",
+          "title": {
+            "fr": "Tomographie et caractérisation volumétrique",
+            "en": "Tomography and volumetric characterisation"
+          },
+          "body": {
+            "fr": "La tomographie X reconstruit un volume à partir de projections. Résolution, contraste, artefacts et segmentation limitent la détection des défauts ; taille de voxel et résolution effective ne sont pas équivalentes. Employer des références et une probabilité de détection appropriée ; recouper les résultats avec d'autres méthodes.",
+            "en": "X-ray tomography reconstructs a volume from projections. Resolution, contrast, artifacts and segmentation limit flaw detection; voxel size and effective resolution are not equivalent. Use references and appropriate detection probability; cross-check with other methods."
+          },
+          "sources": [
+            {
+              "title": "NIST — Additive manufacturing of ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            },
+            {
+              "title": "NIST — Ceramic additive manufacturing",
+              "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing"
+            },
+            {
+              "title": "NIST — XCT fabricated artifacts literature review",
+              "url": "https://www.nist.gov/publications/literature-review-fabricated-artifacts-x-ray-computed-tomography"
+            },
+            {
+              "title": "NIST — Probability of detection by XCT",
+              "url": "https://www.nist.gov/publications/probability-detection-x-ray-computed-tomography-additive-manufacturing-defects"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-multiphysics",
+          "title": {
+            "fr": "Simulation thermomécanique multiphysique",
+            "en": "Multiphysics thermomechanical simulation"
+          },
+          "body": {
+            "fr": "Relier conduction, contraintes, dilatation et conditions aux limites ; utiliser propriétés dépendant de température et données de joints pertinentes. Vérifier convergence numérique et sensibilité aux hypothèses puis confronter aux mesures. Un jumeau numérique ne constitue pas un certificat d'essai.",
+            "en": "Connect conduction, stress, expansion and boundary conditions; use temperature-dependent properties and relevant joint data. Verify numerical convergence and sensitivity to assumptions, then compare with measurements. A digital twin is not a test certificate."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Microsystems, LTCC and HTCC",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC.html"
+            },
+            {
+              "title": "Fraunhofer — Microfluidic reaction systems",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_microfluidics_and_reactor_systems/microfluidic_reaction_systems.html"
+            },
+            {
+              "title": "NIST — AM digital twin quality evaluation",
+              "url": "https://www.nist.gov/publications/overarching-quality-evaluation-framework-additive-manufacturing-digital-twin"
+            },
+            {
+              "title": "NIST — Robot workcell digital twin",
+              "url": "https://www.nist.gov/publications/towards-digital-twin-robot-workcell-standards-and-methods"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-topology-manufacturing",
+          "title": {
+            "fr": "Optimisation topologique et conception générative",
+            "en": "Topology optimisation and generative design"
+          },
+          "body": {
+            "fr": "Une optimisation ne vaut que pour ses objectifs, charges et contraintes. Intégrer accessibilité, retrait, supports, épaisseurs admissibles et inspection ; comparer plusieurs solutions et une référence conventionnelle. Qualifier la pièce fabriquée plutôt que le seul modèle CAO.",
+            "en": "Optimisation is valid only for its objectives, loads and constraints. Include accessibility, shrinkage, supports, admissible thicknesses and inspection; compare alternatives and a conventional baseline. Qualify the manufactured part, not just its CAD model."
+          },
+          "sources": [
+            {
+              "title": "Topology optimization with manufacturing constraints — review",
+              "url": "https://doi.org/10.1016/j.amf.2024.200143"
+            },
+            {
+              "title": "Hybrid additive-subtractive topology optimization — review",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0010448523000635"
+            },
+            {
+              "title": "Ceramic AM: advances, challenges and outlook",
+              "url": "https://doi.org/10.1016/j.jeurceramsoc.2023.07.033"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-automated-quality",
+          "title": {
+            "fr": "Métrologie automatisée et contrôle qualité",
+            "en": "Automated metrology and quality control"
+          },
+          "body": {
+            "fr": "Associer caractérisation des lots, suivi de procédé et contrôle final ; documenter traçabilité, étalonnage et incertitude. Suivre rendement de première passe et défauts réellement détectables, distinguer mesure et prédiction. Prévoir traitement des non-conformités et requalification après changement de procédé.",
+            "en": "Combine batch characterisation, process monitoring and final inspection; document traceability, calibration and uncertainty. Track first-pass yield and detectable flaws, distinguish measurement from prediction. Provide nonconformity handling and requalification after process changes."
+          },
+          "sources": [
+            {
+              "title": "NIST — Additive manufacturing of ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            },
+            {
+              "title": "NIST — Ceramic additive manufacturing",
+              "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing"
+            },
+            {
+              "title": "NIST — AM measurement science",
+              "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+            },
+            {
+              "title": "NIST — 2026 ceramic AM metrology workshop",
+              "url": "https://www.nist.gov/news-events/events/2026/06/advanced-metrology-defect-management-ceramic-additive-manufacturing"
+            },
+            {
+              "title": "NIST — Super intelligence for AM",
+              "url": "https://www.nist.gov/programs-projects/super-intelligence-additive-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-circular-ceramics",
+          "title": {
+            "fr": "Recyclage, réemploi et bilan matière",
+            "en": "Ceramic recycling, reuse and material balance"
+          },
+          "body": {
+            "fr": "Séparer précurseurs non consolidés, rebuts frittés et assemblages contaminés. Le matériau cuit ne retrouve pas automatiquement les propriétés du précurseur ; contrôler composition, granulométrie et effets sur la consolidation. Mesurer masse récupérée, énergie, transport et qualité de sortie par filière.",
+            "en": "Separate unconsolidated feedstock, sintered scrap and contaminated assemblies. Fired material does not automatically recover precursor properties; check composition, particle size and consolidation effects. Measure recovered mass, energy, transport and output quality by route."
+          },
+          "sources": [
+            {
+              "title": "Ceramic 3D printing circularity",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2666539526000088"
+            },
+            {
+              "title": "Sustainable ceramic material extrusion",
+              "url": "https://www.mdpi.com/2076-3417/16/2/1019"
+            },
+            {
+              "title": "Fraunhofer — Sustainable multilayer ceramics",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/publicly-funded-projects/sustainable-multilayer-ceramics-for-a-green-future.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-robotic-industrialisation",
+          "title": {
+            "fr": "Industrialisation et fabrication robotisée",
+            "en": "Industrialisation and robotic manufacturing"
+          },
+          "body": {
+            "fr": "Relier exigences de pièce aux moyens de fabrication, contrôle et manutention. Évaluer répétabilité, temps de cycle, taux de rebut, énergie et coût complet sur une cellule représentative. Qualifier les transitions du prototype à la présérie puis à la série ; conserver une procédure de mise en sécurité.",
+            "en": "Connect part requirements with manufacturing, inspection and handling resources. Evaluate repeatability, cycle time, scrap, energy and total cost in a representative workcell. Qualify transitions from prototype to pilot and series production; retain a safe shutdown procedure."
+          },
+          "sources": [
+            {
+              "title": "NIST — AM measurement science",
+              "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+            },
+            {
+              "title": "NIST — Robot workcell digital twin",
+              "url": "https://www.nist.gov/publications/towards-digital-twin-robot-workcell-standards-and-methods"
+            },
+            {
+              "title": "NIST — Manufacturing assembly robot performance",
+              "url": "https://www.nist.gov/publications/measuring-and-representing-performance-manufacturing-assembly-robots"
+            },
+            {
+              "title": "NIST — Robotic systems performance assessment",
+              "url": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+            },
+            {
+              "title": "NIST — Smart manufacturing",
+              "url": "https://www.nist.gov/smart-manufacturing"
+            },
+            {
+              "title": "NIST — Super intelligence for AM",
+              "url": "https://www.nist.gov/programs-projects/super-intelligence-additive-manufacturing"
+            }
+          ]
         }
       ],
       "resources": [
@@ -35759,6 +36224,474 @@
           "description": {
             "fr": "Dérive de précision",
             "en": "Accuracy degradation"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-1",
+          "title": "Ceramics for MEMS applications — review",
+          "url": "https://www.mdpi.com/2072-666X/15/10/1244",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Microsystèmes céramiques",
+            "en": "Ceramic microsystems"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-2",
+          "title": "Fraunhofer — Microsystems, LTCC and HTCC",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Plateforme multicouche",
+            "en": "Multilayer platform"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-3",
+          "title": "Fraunhofer — Multilayer technology",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Technology.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Chaîne de fabrication",
+            "en": "Manufacturing chain"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-4",
+          "title": "Fraunhofer — Microfluidics",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_microfluidics_and_reactor_systems.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Canaux et dispositifs fluidiques",
+            "en": "Fluid channels and devices"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-5",
+          "title": "Fraunhofer — Microfluidic reaction systems",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_microfluidics_and_reactor_systems/microfluidic_reaction_systems.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Intégration thermique et capteurs",
+            "en": "Thermal and sensor integration"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-6",
+          "title": "Fraunhofer — Flow sensors",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Application_Sensors/FlowSensors.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Mesure de débit intégrée",
+            "en": "Integrated flow sensing"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-7",
+          "title": "Fraunhofer — Heat flow sensors",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/Application_Sensors/heat_flow_sensors.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Thermocouples intégrés",
+            "en": "Integrated thermocouples"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-8",
+          "title": "Fraunhofer — 3D microsystems",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/application_3d_microsystems.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Substrats et boîtiers",
+            "en": "Substrates and packaging"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-9",
+          "title": "Fraunhofer — Electronics and microsystems expertise",
+          "url": "https://www.ikts.fraunhofer.de/en/business_division/electronics_microsystems/expertise.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Intégration de fonctions",
+            "en": "Functional integration"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-10",
+          "title": "Tactile sensing for robotics — review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Transduction tactile",
+            "en": "Tactile transduction"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-11",
+          "title": "Electronic skin technologies — review",
+          "url": "https://doi.org/10.1016/j.snr.2025.100312",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Capteurs, électronique et commande",
+            "en": "Sensors, electronics and control"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-12",
+          "title": "Tactile sensors — review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S026322412401217X",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Compromis métrologiques",
+            "en": "Metrological tradeoffs"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-13",
+          "title": "Multifunctional tactile sensors — review",
+          "url": "https://doi.org/10.1016/j.snr.2026.100459",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Détection multimodale",
+            "en": "Multimodal sensing"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-15",
+          "title": "Soft actuators for real-world applications",
+          "url": "https://www.nature.com/articles/s41578-021-00389-7",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Actionnement souple",
+            "en": "Soft actuation"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-16",
+          "title": "Fiber-type artificial muscles for robotic actuation",
+          "url": "https://www.nature.com/articles/s44182-025-00059-8",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Actionneurs fibreux",
+            "en": "Fibre actuators"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-17",
+          "title": "Artificial muscles: electrostatic actuation and design tradeoffs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42345688/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Comparaison des performances",
+            "en": "Performance tradeoffs"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-18",
+          "title": "HASEL artificial muscles — review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33166000/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Actionnement électrohydraulique",
+            "en": "Electrohydraulic actuation"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-19",
+          "title": "Fraunhofer — Joining technology",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/joining_technology.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Assemblages et brasures",
+            "en": "Joining and brazing"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-20",
+          "title": "Fraunhofer — High-temperature joining",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/structural-ceramics-with-electrical-function/high_temperature_joining_by_soldering_or_adhesive_bonding.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Interfaces hétérogènes",
+            "en": "Heterogeneous interfaces"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-21",
+          "title": "Fraunhofer — Interconnect technologies",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/joining_technology/interconnect_technologies.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Interconnexions de capteurs",
+            "en": "Sensor interconnects"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-24",
+          "title": "NIST — XCT fabricated artifacts literature review",
+          "url": "https://www.nist.gov/publications/literature-review-fabricated-artifacts-x-ray-computed-tomography",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Étalons de tomographie",
+            "en": "Tomography reference artifacts"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-25",
+          "title": "NIST — Probability of detection by XCT",
+          "url": "https://www.nist.gov/publications/probability-detection-x-ray-computed-tomography-additive-manufacturing-defects",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Probabilité de détection",
+            "en": "Detection probability"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-26",
+          "title": "Topology optimization with manufacturing constraints — review",
+          "url": "https://doi.org/10.1016/j.amf.2024.200143",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Contraintes de fabrication",
+            "en": "Manufacturing constraints"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-27",
+          "title": "Hybrid additive-subtractive topology optimization — review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0010448523000635",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Accessibilité des outils",
+            "en": "Tool accessibility"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-28",
+          "title": "NIST — AM measurement science",
+          "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Qualification et contrôle",
+            "en": "Qualification and control"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-29",
+          "title": "NIST — AM digital twin quality evaluation",
+          "url": "https://www.nist.gov/publications/overarching-quality-evaluation-framework-additive-manufacturing-digital-twin",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Validation des modèles",
+            "en": "Model validation"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-30",
+          "title": "NIST — Robot workcell digital twin",
+          "url": "https://www.nist.gov/publications/towards-digital-twin-robot-workcell-standards-and-methods",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Intégration de cellule",
+            "en": "Workcell integration"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-31",
+          "title": "NIST — Manufacturing assembly robot performance",
+          "url": "https://www.nist.gov/publications/measuring-and-representing-performance-manufacturing-assembly-robots",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Mesures de performance",
+            "en": "Performance measures"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-32",
+          "title": "NIST — Robotic systems performance assessment",
+          "url": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Évaluation des systèmes",
+            "en": "System assessment"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-33",
+          "title": "Ceramic AM: advances, challenges and outlook",
+          "url": "https://doi.org/10.1016/j.jeurceramsoc.2023.07.033",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Panorama industriel",
+            "en": "Industrial overview"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-34",
+          "title": "Ceramic 3D printing circularity",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666539526000088",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Boucles de matière",
+            "en": "Material loops"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-35",
+          "title": "Sustainable ceramic material extrusion",
+          "url": "https://www.mdpi.com/2076-3417/16/2/1019",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Écoconception et réemploi",
+            "en": "Ecodesign and reuse"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-36",
+          "title": "Fraunhofer — Sustainable multilayer ceramics",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/electronics_microsystems_biomedicine/hybrid_micro_systems/Microsystems_LTCCHTCC/publicly-funded-projects/sustainable-multilayer-ceramics-for-a-green-future.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Projet de recherche sur multicouches",
+            "en": "Multilayer research project"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-37",
+          "title": "NIST — Smart manufacturing",
+          "url": "https://www.nist.gov/smart-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Industrialisation et qualité",
+            "en": "Industrialisation and quality"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-38",
+          "title": "NIST — 2026 ceramic AM metrology workshop",
+          "url": "https://www.nist.gov/news-events/events/2026/06/advanced-metrology-defect-management-ceramic-additive-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "État de la métrologie industrielle",
+            "en": "Industrial metrology status"
+          }
+        },
+        {
+          "id": "glass-ceramics-integration-39",
+          "title": "NIST — Super intelligence for AM",
+          "url": "https://www.nist.gov/programs-projects/super-intelligence-additive-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Données et modèles de fabrication",
+            "en": "Manufacturing data and models"
           }
         }
       ]
