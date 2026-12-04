@@ -10,6 +10,7 @@ p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoo
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
 data=json.loads((root/'catalogue.json').read_text()); author=data['author']; langs=['fr','en']; urls=[]
+book_pages.publish_covers(root,out,data['books'])
 identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','sameAs':[x['url'] for x in author['links'] if x.get('sameAs')]}
 craft=craft_pages.load(root)
 history=craft_pages.load_history(root,craft)
