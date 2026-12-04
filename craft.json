@@ -1,5 +1,5 @@
 {
-  "version": "0.2.28",
+  "version": "0.2.29",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -40314,6 +40314,56 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co411879/integrated-circuit",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
+        },
+        {
+          "title": "Replica of Pascal's calculator",
+          "creator": "E. Rognon (replica)",
+          "date": "Replica; original 1642",
+          "institution": "Science Museum Group",
+          "inventory": "1926-192",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Jacquard punched cards",
+          "creator": "Unknown",
+          "date": "1890–1910",
+          "institution": "Science Museum Group",
+          "inventory": "2002-432",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Babbage's Difference Engine No. 2",
+          "creator": "Charles Babbage (design); Science Museum (construction)",
+          "date": "1991–2002; design 1847–1849",
+          "institution": "Science Museum Group",
+          "inventory": "1992-556",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Hollerith printing and listing tabulating machine",
+          "creator": "Hollerith system",
+          "date": "c. 1925",
+          "institution": "Science Museum Group",
+          "inventory": "1932-334",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62326/hollerith-printing-and-listing-tabulating-machine-c-1925",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Meccano differential analyser",
+          "creator": "Douglas Hartree and Arthur Porter",
+          "date": "1934; reconstructed 1947",
+          "institution": "Science Museum Group",
+          "inventory": "1949-134",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -40386,6 +40436,78 @@
             "en": "MOS work with Mohamed Atalla documented by the Computer History Museum."
           },
           "url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Charles Babbage",
+          "country": {
+            "fr": "Royaume-Uni (activité)",
+            "en": "United Kingdom (work)"
+          },
+          "specialty": {
+            "fr": "Machines de calcul",
+            "en": "Computing engines"
+          },
+          "evidence": {
+            "fr": "Archives de conception et machine différentielle no 2.",
+            "en": "Design archive and Difference Engine No. 2."
+          },
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000003/the-babbage-papers",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Ada Lovelace",
+          "country": {
+            "fr": "Royaume-Uni (activité)",
+            "en": "United Kingdom (work)"
+          },
+          "specialty": {
+            "fr": "Formalisation des opérations",
+            "en": "Operation formalization"
+          },
+          "evidence": {
+            "fr": "Notes de 1843 sur la machine analytique.",
+            "en": "1843 notes on the Analytical Engine."
+          },
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Arthur Porter",
+          "country": {
+            "fr": "Royaume-Uni (activité)",
+            "en": "United Kingdom (work)"
+          },
+          "specialty": {
+            "fr": "Prototypage analogique mécanique",
+            "en": "Mechanical analog prototyping"
+          },
+          "evidence": {
+            "fr": "Modèle Meccano de 1934 avec Douglas Hartree.",
+            "en": "1934 Meccano model with Douglas Hartree."
+          },
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Douglas Hartree",
+          "country": {
+            "fr": "Royaume-Uni (activité)",
+            "en": "United Kingdom (work)"
+          },
+          "specialty": {
+            "fr": "Calcul analogique",
+            "en": "Analog computing"
+          },
+          "evidence": {
+            "fr": "Analyseur différentiel construit avec Porter puis reconstruit en 1947.",
+            "en": "Differential analyzer built with Porter and reconstructed in 1947."
+          },
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530",
           "status": "historical",
           "checked": "2026-12-04"
         }
@@ -41894,6 +42016,541 @@
               "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
             }
           ]
+        },
+        {
+          "id": "electrical-electronics-iv-abacus",
+          "title": {
+            "fr": "Bouliers, abaques et règles à calcul",
+            "en": "Abacuses, counting boards and slide rules"
+          },
+          "body": {
+            "fr": "Le boulier code les nombres par positions discrètes ; la règle logarithmique transforme multiplication et division en déplacements continus. Comparer base numérique, retenue, précision de lecture et rôle de l'opérateur. Un instrument de calcul n'est pas nécessairement autonome.",
+            "en": "An abacus encodes numbers in discrete positions; the logarithmic slide rule converts multiplication and division into continuous displacements. Compare number base, carrying, reading precision and operator role. A calculating instrument need not be autonomous."
+          },
+          "sources": [
+            {
+              "title": "CHM — Abacus",
+              "url": "https://www.computerhistory.org/revolution/calculators/1/1"
+            },
+            {
+              "title": "CHM — Slide rules",
+              "url": "https://www.computerhistory.org/revolution/calculators/1/44"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-antikythera",
+          "title": {
+            "fr": "Mécanisme d'Anticythère",
+            "en": "Antikythera mechanism"
+          },
+          "body": {
+            "fr": "Les fragments et inscriptions documentent un instrument astronomique à engrenages. Les rapports de transmission représentent des cycles ; les reconstructions de parties manquantes restent des hypothèses à distinguer des éléments observés. Comparer modèles, imagerie et contraintes géométriques.",
+            "en": "Fragments and inscriptions document a geared astronomical instrument. Gear ratios represent cycles; reconstructions of missing components remain hypotheses distinct from observed evidence. Compare models, imaging and geometric constraints."
+          },
+          "sources": [
+            {
+              "title": "Antikythera Mechanism Research Project — Data",
+              "url": "https://www.antikythera-mechanism.gr/data"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-pascal",
+          "title": {
+            "fr": "Pascaline, Leibniz et calculateurs à manivelle",
+            "en": "Pascaline, Leibniz and crank calculators"
+          },
+          "body": {
+            "fr": "La Pascaline de 1642 réalise des opérations par roues numérotées et retenues ; le cylindre à dents étagées de Leibniz élargit les possibilités arithmétiques. Examiner jeu, frottement, propagation des retenues et fiabilité mécanique. La Curta illustre la miniaturisation mécanique ultérieure.",
+            "en": "The 1642 Pascaline performs operations with numbered wheels and carries; Leibniz's stepped drum expands arithmetic capabilities. Examine backlash, friction, carry propagation and mechanical reliability. Curta illustrates later mechanical miniaturization."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Replica of Pascal's calculator",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator"
+            },
+            {
+              "title": "CHM — Stepped reckoner and Curta",
+              "url": "https://www.computerhistory.org/revolution/story/49"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-jacquard",
+          "title": {
+            "fr": "Jacquard et commande par cartes perforées",
+            "en": "Jacquard and punched-card control"
+          },
+          "body": {
+            "fr": "Un motif de perforations commande la sélection de fils ; une chaîne de cartes définit une séquence de motifs. Distinguer stockage d'instructions, lecture mécanique et actionnement. Un métier programmé ne constitue pas un ordinateur généraliste.",
+            "en": "A perforation pattern controls thread selection; a card chain defines a sequence of patterns. Distinguish instruction storage, mechanical reading and actuation. A programmed loom is not a general-purpose computer."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Jacquard punched cards",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910"
+            },
+            {
+              "title": "Science Museum Group — Babbage Papers",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000003/the-babbage-papers"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-babbage",
+          "title": {
+            "fr": "Machines différentielle et analytique de Babbage",
+            "en": "Babbage's Difference and Analytical Engines"
+          },
+          "body": {
+            "fr": "Les différences finies permettent de tabuler des polynômes par additions successives. La machine analytique envisage magasin, moulin et commande par cartes : un projet distinct, non achevé du vivant de Babbage. La reconstruction de la machine différentielle no 2 teste la faisabilité du dessin, non celle de toute la machine analytique.",
+            "en": "Finite differences tabulate polynomials by repeated additions. The Analytical Engine envisages store, mill and card control: a separate project unfinished in Babbage's lifetime. Reconstruction of Difference Engine No. 2 tests that design, not the feasibility of the entire Analytical Engine."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Difference Engine No. 2",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748"
+            },
+            {
+              "title": "Science Museum Group — Babbage Papers",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000003/the-babbage-papers"
+            },
+            {
+              "title": "Science Museum Group — Analytical Engine trial model",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine-mill"
+            },
+            {
+              "title": "Science Museum Group — Ada Lovelace",
+              "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-ada",
+          "title": {
+            "fr": "Ada Lovelace et formalisation des opérations",
+            "en": "Ada Lovelace and operation formalization"
+          },
+          "body": {
+            "fr": "Les notes publiées en 1843 explicitent les possibilités de la machine analytique, notamment un exemple concernant les nombres de Bernoulli. Séparer algorithme, représentation des données, séquence d'opérations et exécution physique ; l'exemple ne fut pas exécuté sur une machine analytique complète à l'époque.",
+            "en": "The 1843 notes explain possibilities of the Analytical Engine, including an example involving Bernoulli numbers. Separate algorithm, data representation, operation sequence and physical execution; the example was not run on a complete Analytical Engine at the time."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Ada Lovelace",
+              "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764"
+            },
+            {
+              "title": "Science Museum Group — Analytical Engine trial model",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine-mill"
+            },
+            {
+              "title": "Science Museum Group — Babbage Papers",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000003/the-babbage-papers"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-hollerith",
+          "title": {
+            "fr": "Hollerith et traitement mécanographique",
+            "en": "Hollerith and punched-card data processing"
+          },
+          "body": {
+            "fr": "Les cartes codent des données lues par une machine de comptage ou de tabulation ; tri et agrégation constituent des opérations distinctes. Le recensement américain de 1890 est un repère, tandis que la tabulatrice de 1925 documente un stade ultérieur. Ne pas confondre données perforées et programme.",
+            "en": "Cards encode data read by counting or tabulating machines; sorting and aggregation are distinct operations. The 1890 US census is a milestone, while the 1925 tabulator documents a later stage. Do not confuse punched data with a program."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Hollerith tabulating machine",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62326/hollerith-printing-and-listing-tabulating-machine-c-1925"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-differential",
+          "title": {
+            "fr": "Analyseurs différentiels mécaniques",
+            "en": "Mechanical differential analyzers"
+          },
+          "body": {
+            "fr": "Des intégrateurs roue-disque et transmissions matérialisent des relations différentielles. Étudier échelle, glissement, frottement et accumulation d'erreurs. Le modèle Meccano de Hartree et Porter montre que le prototypage mécanique peut précéder la machine de laboratoire complète.",
+            "en": "Wheel-and-disc integrators and transmissions embody differential relationships. Study scaling, slip, friction and error accumulation. Hartree and Porter's Meccano model shows that mechanical prototyping can precede a full laboratory machine."
+          },
+          "sources": [
+            {
+              "title": "CHM — Differential analyser",
+              "url": "https://www.computerhistory.org/revolution/story/143"
+            },
+            {
+              "title": "Science Museum Group — Meccano differential analyser",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-analog",
+          "title": {
+            "fr": "Calculateurs analogiques électriques",
+            "en": "Electrical analog computers"
+          },
+          "body": {
+            "fr": "Des tensions représentent des variables continues ; sommation, intégration et rétroaction modélisent des équations. Comparer échelle, saturation, dérive, bruit et bande passante. Vérifier les résultats contre une solution analytique ou numérique et distinguer calcul analogique de simulation numérique.",
+            "en": "Voltages represent continuous variables; summation, integration and feedback model equations. Compare scaling, saturation, drift, noise and bandwidth. Verify results against analytical or numerical solutions and distinguish analog computing from digital simulation."
+          },
+          "sources": [
+            {
+              "title": "CHM — Electronic analog computing",
+              "url": "https://www.computerhistory.org/revolution/analog-computers/3/147"
+            },
+            {
+              "title": "CHM — Differential analyser",
+              "url": "https://www.computerhistory.org/revolution/story/143"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-relay",
+          "title": {
+            "fr": "Relais, logique câblée et calculateurs électromécaniques",
+            "en": "Relays, wired logic and electromechanical computers"
+          },
+          "body": {
+            "fr": "Les contacts de relais réalisent des états logiques et des séquences. Temps de commutation, rebond, usure et consommation limitent les performances. Comparer logique combinatoire, mémoire et commande par support externe ; un relais n'est pas un transistor.",
+            "en": "Relay contacts implement logic states and sequences. Switching time, bounce, wear and consumption limit performance. Compare combinational logic, memory and externally stored control; a relay is not a transistor."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Deutsches Museum — Computers exhibition",
+              "url": "https://www.deutsches-museum.de/en/museumsinsel/ausstellung/computers"
+            },
+            {
+              "title": "Harvard University — Computers",
+              "url": "https://www.harvard.edu/in-focus/computers/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-zuse",
+          "title": {
+            "fr": "Zuse Z1, Z2, Z3 et Z4",
+            "en": "Zuse Z1, Z2, Z3 and Z4"
+          },
+          "body": {
+            "fr": "Z1 explore une réalisation mécanique binaire, Z2 une combinaison mécanique et relais, Z3 en 1941 une machine électromécanique programmable, Z4 une étape commerciale. Séparer original et reconstruction ; examiner représentation flottante, mémoire et séquence d'instructions.",
+            "en": "Z1 explores binary mechanical implementation, Z2 a mechanical-relay combination, Z3 in 1941 a programmable electromechanical machine, and Z4 a commercial stage. Separate originals from reconstructions; examine floating-point representation, memory and instruction sequence."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Deutsches Museum — Computers exhibition",
+              "url": "https://www.deutsches-museum.de/en/museumsinsel/ausstellung/computers"
+            },
+            {
+              "title": "Konrad Zuse Internet Archive — Reconstruction of the Z3",
+              "url": "https://zuse.zib.de/reconstructionZ3"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-mark",
+          "title": {
+            "fr": "Harvard Mark I et calcul séquentiel",
+            "en": "Harvard Mark I and sequential computation"
+          },
+          "body": {
+            "fr": "Le Harvard IBM Mark I de 1944 combine mécanismes et commande électrique. Les instructions et données utilisent des supports physiques ; distinguer séquencement, calcul arithmétique et impression. Examiner les contraintes de cadence et de synchronisation.",
+            "en": "The 1944 Harvard IBM Mark I combines mechanisms and electrical control. Instructions and data use physical media; distinguish sequencing, arithmetic and printing. Examine timing and synchronization constraints."
+          },
+          "sources": [
+            {
+              "title": "Harvard University — Computers",
+              "url": "https://www.harvard.edu/in-focus/computers/"
+            },
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-colossus",
+          "title": {
+            "fr": "Colossus et calcul électronique spécialisé",
+            "en": "Colossus and special-purpose electronic computation"
+          },
+          "body": {
+            "fr": "Les machines Colossus de 1943–1944 utilisent des tubes et une logique électronique spécialisée. Distinguer configuration, traitement de flux et calcul généraliste ; la reconstruction muséale permet d'étudier le patrimoine technique sans confondre fonction historique et architecture universelle.",
+            "en": "The 1943–1944 Colossus machines use vacuum tubes and special-purpose electronic logic. Distinguish configuration, stream processing and general-purpose computation; museum reconstruction supports technical heritage study without conflating historical function and universal architecture."
+          },
+          "sources": [
+            {
+              "title": "TNMOC — Colossus",
+              "url": "https://www.tnmoc.org/colossus"
+            },
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-eniac",
+          "title": {
+            "fr": "ENIAC, EDVAC et architecture à programme enregistré",
+            "en": "ENIAC, EDVAC and stored-program architecture"
+          },
+          "body": {
+            "fr": "ENIAC, présenté publiquement en 1946, utilise des accumulateurs décimaux et une configuration initialement câblée ; EDVAC illustre une architecture binaire à programme enregistré. Distinguer rapport de conception, mise en service et modifications ultérieures ; éviter les revendications absolues de priorité.",
+            "en": "ENIAC, publicly unveiled in 1946, uses decimal accumulators and initially wired configuration; EDVAC illustrates binary stored-program architecture. Distinguish design report, operational service and later modifications; avoid absolute priority claims."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "University of Manchester — History and heritage",
+              "url": "https://www.cs.manchester.ac.uk/about/history-and-heritage/"
+            },
+            {
+              "title": "TNMOC — EDSAC",
+              "url": "https://www.tnmoc.org/edsac"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-baby",
+          "title": {
+            "fr": "Manchester Baby, EDSAC et mémoires initiales",
+            "en": "Manchester Baby, EDSAC and early memories"
+          },
+          "body": {
+            "fr": "Le Baby exécute un programme enregistré en 1948 ; EDSAC fonctionne en 1949 avec mémoire à lignes à retard. Distinguer démonstrateur et outil de service scientifique, mémoire électronique et acoustique, capacité et accès.",
+            "en": "Baby executes a stored program in 1948; EDSAC operates in 1949 with delay-line memory. Distinguish demonstrator and scientific service tool, electronic and acoustic memory, capacity and access."
+          },
+          "sources": [
+            {
+              "title": "University of Manchester — History and heritage",
+              "url": "https://www.cs.manchester.ac.uk/about/history-and-heritage/"
+            },
+            {
+              "title": "TNMOC — EDSAC",
+              "url": "https://www.tnmoc.org/edsac"
+            },
+            {
+              "title": "CHM — Memory & Storage timeline",
+              "url": "https://www.computerhistory.org/timeline/memory-storage/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-commercial",
+          "title": {
+            "fr": "UNIVAC I et IBM 701",
+            "en": "UNIVAC I and IBM 701"
+          },
+          "body": {
+            "fr": "Les ordinateurs commerciaux électroniques des années 1950 associent unité de calcul, mémoire, entrées-sorties et exploitation. Comparer les usages administratifs et scientifiques, bandes, périphériques et coût d'exploitation ; ne pas assimiler commercialisation à ordinateur personnel.",
+            "en": "Commercial electronic computers of the 1950s combine arithmetic unit, memory, input/output and operation. Compare administrative and scientific uses, tapes, peripherals and operating cost; commercialization does not mean personal computing."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "IBM — 700 Series",
+              "url": "https://www.ibm.com/history/700"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-memory",
+          "title": {
+            "fr": "Lignes à retard, tubes Williams et tores magnétiques",
+            "en": "Delay lines, Williams tubes and magnetic core memory"
+          },
+          "body": {
+            "fr": "Comparer propagation acoustique séquentielle, stockage électrostatique et états d'aimantation de tores. Analyser latence, accès, rafraîchissement, lecture éventuellement destructive et fabrication. Les mémoires sont des dispositifs physiques, non une simple abstraction logicielle.",
+            "en": "Compare sequential acoustic propagation, electrostatic storage and core magnetization states. Analyze latency, access, refresh, potentially destructive reads and fabrication. Memory consists of physical devices, not merely a software abstraction."
+          },
+          "sources": [
+            {
+              "title": "CHM — Memory & Storage timeline",
+              "url": "https://www.computerhistory.org/timeline/memory-storage/"
+            },
+            {
+              "title": "CHM — Storage Engine timeline",
+              "url": "https://www.computerhistory.org/storageengine/timeline/"
+            },
+            {
+              "title": "University of Manchester — History and heritage",
+              "url": "https://www.cs.manchester.ac.uk/about/history-and-heritage/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-transistor",
+          "title": {
+            "fr": "TX-0, PDP-1 et IBM 1401",
+            "en": "TX-0, PDP-1 and IBM 1401"
+          },
+          "body": {
+            "fr": "Le passage aux transistors ne supprime pas les contraintes de câblage, d'alimentation et de maintenance. Comparer calcul interactif du TX-0 et PDP-1 et traitement de données du 1401. Les restaurations documentent cartes, périphériques et diagnostics.",
+            "en": "Transition to transistors does not eliminate wiring, power and maintenance constraints. Compare TX-0 and PDP-1 interactive computing with 1401 data processing. Restoration projects document boards, peripherals and diagnostics."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "CHM — IBM 1401 Restoration Project",
+              "url": "https://ibm1401.computerhistory.org/"
+            },
+            {
+              "title": "CHM — PDP-1 Restoration",
+              "url": "https://www.computerhistory.org/pdp-1/restoration/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-mini",
+          "title": {
+            "fr": "PDP-8, PDP-11 et VAX",
+            "en": "PDP-8, PDP-11 and VAX"
+          },
+          "body": {
+            "fr": "Comparer les architectures DEC de 12, 16 et 32 bits, en distinguant familles et modèles. Adressage, bus, périphériques, systèmes et coût favorisent des usages distincts. La compatibilité logicielle ne se déduit pas de la seule largeur de mot.",
+            "en": "Compare DEC 12-, 16- and 32-bit architectures, distinguishing families and models. Addressing, buses, peripherals, systems and cost support distinct uses. Software compatibility does not follow from word width alone."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "SimH Classic",
+              "url": "https://simh.trailing-edge.com/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-mainframe",
+          "title": {
+            "fr": "Mainframes et traitement centralisé",
+            "en": "Mainframes and centralized processing"
+          },
+          "body": {
+            "fr": "Distinguer traitement par lots, temps partagé, canaux d'entrée-sortie et familles d'architectures compatibles. Examiner disponibilité, maintenance, capacité des périphériques et coûts. Le mainframe ne se définit pas uniquement par ses dimensions.",
+            "en": "Distinguish batch processing, time sharing, I/O channels and compatible architecture families. Examine availability, maintenance, peripheral capacity and costs. A mainframe is not defined solely by its dimensions."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "IBM — 700 Series",
+              "url": "https://www.ibm.com/history/700"
+            },
+            {
+              "title": "CHM — IBM 1401 Restoration Project",
+              "url": "https://ibm1401.computerhistory.org/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-super",
+          "title": {
+            "fr": "CDC 6600, Cray-1 et supercalculateurs",
+            "en": "CDC 6600, Cray-1 and supercomputers"
+          },
+          "body": {
+            "fr": "Le CDC 6600 (1964) et Cray-1 (1976) illustrent différentes réponses aux contraintes de débit, parallélisme et transport des données. Distinguer unités fonctionnelles et traitement vectoriel ; comparer performances sur charge définie, refroidissement et énergie.",
+            "en": "CDC 6600 (1964) and Cray-1 (1976) illustrate different responses to throughput, parallelism and data movement constraints. Distinguish functional units and vector processing; compare workload-defined performance, cooling and energy."
+          },
+          "sources": [
+            {
+              "title": "CHM — 1964 timeline",
+              "url": "https://www.computerhistory.org/timeline/1964/"
+            },
+            {
+              "title": "CHM — Cray Research",
+              "url": "https://www.computerhistory.org/brochures/a-c/cray-research-inc/"
+            },
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-international",
+          "title": {
+            "fr": "Premiers ordinateurs hors des trajectoires anglo-américaines",
+            "en": "Early computers beyond Anglo-American trajectories"
+          },
+          "body": {
+            "fr": "Les archives japonaises documentent des calculateurs mécaniques, analogiques et numériques ainsi que des programmes industriels locaux. Croiser chronologies et terminologie ; ne pas extrapoler une histoire mondiale à partir d'une seule lignée de constructeurs.",
+            "en": "Japanese archives document mechanical, analog and digital computers and local industrial programs. Cross-check chronology and terminology; do not extrapolate global history from one lineage of builders."
+          },
+          "sources": [
+            {
+              "title": "IPSJ Computer Museum — Early Computers",
+              "url": "https://museum.ipsj.or.jp/en/computer/dawn/"
+            },
+            {
+              "title": "Deutsches Museum — Computers exhibition",
+              "url": "https://www.deutsches-museum.de/en/museumsinsel/ausstellung/computers"
+            },
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iv-restore",
+          "title": {
+            "fr": "Conservation, restauration et émulation",
+            "en": "Preservation, restoration and emulation"
+          },
+          "body": {
+            "fr": "Séparer conservation matérielle, restauration fonctionnelle, reconstruction et émulation. Inventorier pièces, schémas, états, logiciels et droits ; documenter chaque substitution. Comparer traces d'exécution sur émulateur et machine réelle lorsque disponibles. Les alimentations et composants anciens nécessitent une qualification avant remise sous tension.",
+            "en": "Separate material conservation, functional restoration, reconstruction and emulation. Inventory parts, schematics, states, software and rights; document each substitution. Compare execution traces on emulator and real hardware when available. Old supplies and components require qualification before power-up."
+          },
+          "sources": [
+            {
+              "title": "CHM — Computer Restorations",
+              "url": "https://computerhistory.org/restorations/"
+            },
+            {
+              "title": "CHM — PDP-1 Restoration",
+              "url": "https://www.computerhistory.org/pdp-1/restoration/"
+            },
+            {
+              "title": "CHM — IBM 1401 Restoration Project",
+              "url": "https://ibm1401.computerhistory.org/"
+            },
+            {
+              "title": "SimH Classic",
+              "url": "https://simh.trailing-edge.com/"
+            },
+            {
+              "title": "Konrad Zuse Internet Archive — Reconstruction of the Z3",
+              "url": "https://zuse.zib.de/reconstructionZ3"
+            }
+          ]
         }
       ],
       "resources": [
@@ -42909,6 +43566,396 @@
           "description": {
             "fr": "Notice 1996-303",
             "en": "Record 1996-303"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-abacus",
+          "title": "CHM — Abacus",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/1",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Boulier",
+            "en": "Abacus"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-slide",
+          "title": "CHM — Slide rules",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/44",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Règles à calcul",
+            "en": "Slide rules"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-leibniz",
+          "title": "CHM — Stepped reckoner and Curta",
+          "url": "https://www.computerhistory.org/revolution/story/49",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Calcul mécanique",
+            "en": "Mechanical computation"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-antikythera",
+          "title": "Antikythera Mechanism Research Project — Data",
+          "url": "https://www.antikythera-mechanism.gr/data",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Imagerie et inscriptions",
+            "en": "Imaging and inscriptions"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-pascal",
+          "title": "Science Museum Group — Replica of Pascal's calculator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice 1926-192",
+            "en": "Record 1926-192"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-jacquard",
+          "title": "Science Museum Group — Jacquard punched cards",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice 2002-432",
+            "en": "Record 2002-432"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-babbage",
+          "title": "Science Museum Group — Difference Engine No. 2",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice 1992-556",
+            "en": "Record 1992-556"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-papers",
+          "title": "Science Museum Group — Babbage Papers",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000003/the-babbage-papers",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Archives de conception",
+            "en": "Design archive"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-ada",
+          "title": "Science Museum Group — Ada Lovelace",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notes de 1843",
+            "en": "1843 notes"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-analytical",
+          "title": "Science Museum Group — Analytical Engine trial model",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine-mill",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Modèle d'essai",
+            "en": "Trial model"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-hollerith",
+          "title": "Science Museum Group — Hollerith tabulating machine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62326/hollerith-printing-and-listing-tabulating-machine-c-1925",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice 1932-334",
+            "en": "Record 1932-334"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-meccano",
+          "title": "Science Museum Group — Meccano differential analyser",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice 1949-134",
+            "en": "Record 1949-134"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-bush",
+          "title": "CHM — Differential analyser",
+          "url": "https://www.computerhistory.org/revolution/story/143",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Intégration mécanique",
+            "en": "Mechanical integration"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-analog",
+          "title": "CHM — Electronic analog computing",
+          "url": "https://www.computerhistory.org/revolution/analog-computers/3/147",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Calcul analogique électronique",
+            "en": "Electronic analog computing"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-zuse",
+          "title": "Deutsches Museum — Computers exhibition",
+          "url": "https://www.deutsches-museum.de/en/museumsinsel/ausstellung/computers",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Machines de Zuse",
+            "en": "Zuse machines"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-z3",
+          "title": "Konrad Zuse Internet Archive — Reconstruction of the Z3",
+          "url": "https://zuse.zib.de/reconstructionZ3",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Reconstruction documentée",
+            "en": "Documented reconstruction"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-mark",
+          "title": "Harvard University — Computers",
+          "url": "https://www.harvard.edu/in-focus/computers/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Harvard Mark I",
+            "en": "Harvard Mark I"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-colossus",
+          "title": "TNMOC — Colossus",
+          "url": "https://www.tnmoc.org/colossus",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Calcul spécialisé",
+            "en": "Special-purpose computing"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-baby",
+          "title": "University of Manchester — History and heritage",
+          "url": "https://www.cs.manchester.ac.uk/about/history-and-heritage/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Manchester Baby",
+            "en": "Manchester Baby"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-edsac",
+          "title": "TNMOC — EDSAC",
+          "url": "https://www.tnmoc.org/edsac",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Reconstruction du calculateur",
+            "en": "Computer reconstruction"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-memory",
+          "title": "CHM — Memory & Storage timeline",
+          "url": "https://www.computerhistory.org/timeline/memory-storage/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Mémoires historiques",
+            "en": "Historical memory"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-storage",
+          "title": "CHM — Storage Engine timeline",
+          "url": "https://www.computerhistory.org/storageengine/timeline/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Supports physiques",
+            "en": "Physical storage media"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-ibm",
+          "title": "IBM — 700 Series",
+          "url": "https://www.ibm.com/history/700",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Ordinateurs électroniques IBM",
+            "en": "IBM electronic computers"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-rest",
+          "title": "CHM — Computer Restorations",
+          "url": "https://computerhistory.org/restorations/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Conservation et restauration",
+            "en": "Preservation and restoration"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-1401",
+          "title": "CHM — IBM 1401 Restoration Project",
+          "url": "https://ibm1401.computerhistory.org/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Maintenance et documentation",
+            "en": "Maintenance and documentation"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-pdp",
+          "title": "CHM — PDP-1 Restoration",
+          "url": "https://www.computerhistory.org/pdp-1/restoration/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Restauration PDP-1",
+            "en": "PDP-1 restoration"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-cdc",
+          "title": "CHM — 1964 timeline",
+          "url": "https://www.computerhistory.org/timeline/1964/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "CDC 6600",
+            "en": "CDC 6600"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-cray",
+          "title": "CHM — Cray Research",
+          "url": "https://www.computerhistory.org/brochures/a-c/cray-research-inc/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Supercalculateurs Cray",
+            "en": "Cray supercomputers"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-simh",
+          "title": "SimH Classic",
+          "url": "https://simh.trailing-edge.com/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Simulation de machines historiques",
+            "en": "Historical machine simulation"
+          }
+        },
+        {
+          "id": "electrical-electronics-iv-ref-japan",
+          "title": "IPSJ Computer Museum — Early Computers",
+          "url": "https://museum.ipsj.or.jp/en/computer/dawn/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Histoire du calcul au Japon",
+            "en": "Japanese computing history"
           }
         }
       ]

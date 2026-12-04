@@ -1,5 +1,5 @@
 {
-  "version": "0.3.31",
+  "version": "0.3.32",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9365,6 +9365,126 @@
         {
           "title": "Science Museum Group — Integrated Circuit AD 538",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co411879/integrated-circuit"
+        },
+        {
+          "title": "CHM — Abacus",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/1"
+        },
+        {
+          "title": "CHM — Slide rules",
+          "url": "https://www.computerhistory.org/revolution/calculators/1/44"
+        },
+        {
+          "title": "CHM — Stepped reckoner and Curta",
+          "url": "https://www.computerhistory.org/revolution/story/49"
+        },
+        {
+          "title": "Antikythera Mechanism Research Project — Data",
+          "url": "https://www.antikythera-mechanism.gr/data"
+        },
+        {
+          "title": "Science Museum Group — Replica of Pascal's calculator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator"
+        },
+        {
+          "title": "Science Museum Group — Jacquard punched cards",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910"
+        },
+        {
+          "title": "Science Museum Group — Difference Engine No. 2",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748"
+        },
+        {
+          "title": "Science Museum Group — Babbage Papers",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000003/the-babbage-papers"
+        },
+        {
+          "title": "Science Museum Group — Ada Lovelace",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp38764"
+        },
+        {
+          "title": "Science Museum Group — Analytical Engine trial model",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62245/babbages-analytical-engine-1834-1871-trial-model-analytical-engine-mill"
+        },
+        {
+          "title": "Science Museum Group — Hollerith tabulating machine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62326/hollerith-printing-and-listing-tabulating-machine-c-1925"
+        },
+        {
+          "title": "Science Museum Group — Meccano differential analyser",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530"
+        },
+        {
+          "title": "CHM — Differential analyser",
+          "url": "https://www.computerhistory.org/revolution/story/143"
+        },
+        {
+          "title": "CHM — Electronic analog computing",
+          "url": "https://www.computerhistory.org/revolution/analog-computers/3/147"
+        },
+        {
+          "title": "Deutsches Museum — Computers exhibition",
+          "url": "https://www.deutsches-museum.de/en/museumsinsel/ausstellung/computers"
+        },
+        {
+          "title": "Konrad Zuse Internet Archive — Reconstruction of the Z3",
+          "url": "https://zuse.zib.de/reconstructionZ3"
+        },
+        {
+          "title": "Harvard University — Computers",
+          "url": "https://www.harvard.edu/in-focus/computers/"
+        },
+        {
+          "title": "TNMOC — Colossus",
+          "url": "https://www.tnmoc.org/colossus"
+        },
+        {
+          "title": "University of Manchester — History and heritage",
+          "url": "https://www.cs.manchester.ac.uk/about/history-and-heritage/"
+        },
+        {
+          "title": "TNMOC — EDSAC",
+          "url": "https://www.tnmoc.org/edsac"
+        },
+        {
+          "title": "CHM — Memory & Storage timeline",
+          "url": "https://www.computerhistory.org/timeline/memory-storage/"
+        },
+        {
+          "title": "CHM — Storage Engine timeline",
+          "url": "https://www.computerhistory.org/storageengine/timeline/"
+        },
+        {
+          "title": "IBM — 700 Series",
+          "url": "https://www.ibm.com/history/700"
+        },
+        {
+          "title": "CHM — Computer Restorations",
+          "url": "https://computerhistory.org/restorations/"
+        },
+        {
+          "title": "CHM — IBM 1401 Restoration Project",
+          "url": "https://ibm1401.computerhistory.org/"
+        },
+        {
+          "title": "CHM — PDP-1 Restoration",
+          "url": "https://www.computerhistory.org/pdp-1/restoration/"
+        },
+        {
+          "title": "CHM — 1964 timeline",
+          "url": "https://www.computerhistory.org/timeline/1964/"
+        },
+        {
+          "title": "CHM — Cray Research",
+          "url": "https://www.computerhistory.org/brochures/a-c/cray-research-inc/"
+        },
+        {
+          "title": "SimH Classic",
+          "url": "https://simh.trailing-edge.com/"
+        },
+        {
+          "title": "IPSJ Computer Museum — Early Computers",
+          "url": "https://museum.ipsj.or.jp/en/computer/dawn/"
         }
       ],
       "sections": [
@@ -9572,6 +9692,141 @@
             78,
             63,
             65
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Anticythère et les instruments de calcul anciens",
+            "en": "XV. Antikythera and ancient computing instruments"
+          },
+          "body": {
+            "fr": "L'imagerie des fragments et les inscriptions soutiennent l'étude des cycles astronomiques matérialisés par engrenages. Les instruments manuels répondent à d'autres fonctions : les comparer sans supposer une filiation directe.",
+            "en": "Imaging fragments and inscriptions supports study of astronomical cycles embodied in gears. Manual instruments serve different functions: compare without assuming direct lineage."
+          },
+          "refs": [
+            82,
+            79
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Paris : Pascal et la mécanique arithmétique",
+            "en": "XVI. Paris: Pascal and mechanical arithmetic"
+          },
+          "body": {
+            "fr": "La réplique de la machine de 1642, inventaire 1926-192, documente une solution de calcul par roues. Leibniz et les calculateurs ultérieurs illustrent d'autres solutions mécaniques.",
+            "en": "The replica of the 1642 machine, record 1926-192, documents a wheel-based calculating solution. Leibniz and later calculators illustrate other mechanical approaches."
+          },
+          "refs": [
+            83,
+            81
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVII. Cartes perforées et mécanographie",
+            "en": "XVII. Punched cards and data processing"
+          },
+          "body": {
+            "fr": "Les cartes Jacquard de 1890–1910 et la tabulatrice Hollerith de 1925 matérialisent deux usages distincts d'un support perforé : commande de motifs et enregistrement de données.",
+            "en": "Jacquard cards from 1890–1910 and the 1925 Hollerith tabulator embody two distinct uses of punched media: pattern control and data recording."
+          },
+          "refs": [
+            84,
+            89
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Londres : Babbage et Lovelace",
+            "en": "XVIII. London: Babbage and Lovelace"
+          },
+          "body": {
+            "fr": "La machine différentielle no 2 est conçue en 1847–1849 puis reconstruite en 1991–2002 ; les notes de Lovelace de 1843 concernent la machine analytique, différente. La confrontation des plans et de la reconstruction éclaire les limites du calcul mécanique.",
+            "en": "Difference Engine No. 2 was designed in 1847–1849 and built in 1991–2002; Lovelace's 1843 notes address the distinct Analytical Engine. Comparing plans and reconstruction illuminates mechanical computing limits."
+          },
+          "refs": [
+            85,
+            86,
+            88,
+            87
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Manchester : Hartree et Porter",
+            "en": "XIX. Manchester: Hartree and Porter"
+          },
+          "body": {
+            "fr": "Le modèle d'analyseur différentiel construit en Meccano en 1934 et reconstruit en 1947 (1949-134) illustre la validation d'un principe mathématique par un atelier mécanique.",
+            "en": "The differential analyzer model built from Meccano in 1934 and rebuilt in 1947 (1949-134) illustrates validation of a mathematical principle through mechanical workshop practice."
+          },
+          "refs": [
+            90,
+            91
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Des relais aux tubes : Zuse, Mark I, Colossus et ENIAC",
+            "en": "XX. From relays to tubes: Zuse, Mark I, Colossus and ENIAC"
+          },
+          "body": {
+            "fr": "Les machines des années 1940 diffèrent par représentation numérique, programmabilité et fonction. Une chronologie rigoureuse doit préciser le critère de comparaison plutôt que proclamer un premier ordinateur universel.",
+            "en": "Machines of the 1940s differ in numerical representation, programmability and function. A rigorous chronology specifies the comparison criterion instead of proclaiming a universal first computer."
+          },
+          "refs": [
+            93,
+            95,
+            96,
+            17
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. Manchester et Cambridge : programme enregistré",
+            "en": "XXI. Manchester and Cambridge: stored programs"
+          },
+          "body": {
+            "fr": "Le Baby de 1948 et EDSAC de 1949 documentent deux étapes du calcul à programme enregistré ; leurs supports mémoire illustrent des solutions physiques différentes.",
+            "en": "The 1948 Baby and 1949 EDSAC document two stages of stored-program computing; their memory media illustrate different physical solutions."
+          },
+          "refs": [
+            97,
+            98,
+            99
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Du transistor au supercalculateur",
+            "en": "XXII. From transistors to supercomputers"
+          },
+          "body": {
+            "fr": "Les machines commerciales et interactives des années 1950–1970 illustrent des évolutions distinctes ; CDC 6600 et Cray-1 documentent la recherche de débit de calcul. Les archives japonaises enrichissent une histoire souvent limitée aux États-Unis et au Royaume-Uni.",
+            "en": "Commercial and interactive machines of the 1950s–1970s illustrate distinct developments; CDC 6600 and Cray-1 document the pursuit of computing throughput. Japanese archives enrich a history often limited to the US and UK."
+          },
+          "refs": [
+            17,
+            105,
+            106,
+            108
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. La restauration comme recherche expérimentale",
+            "en": "XXIII. Restoration as experimental research"
+          },
+          "body": {
+            "fr": "Les projets de restauration PDP-1 et IBM 1401 documentent la maintenance de systèmes complets ; SimH permet une comparaison logicielle, sans reproduire automatiquement le vieillissement et les propriétés électriques.",
+            "en": "PDP-1 and IBM 1401 restoration projects document maintenance of complete systems; SimH permits software comparison without automatically reproducing ageing and electrical properties."
+          },
+          "refs": [
+            102,
+            104,
+            103,
+            107
           ]
         }
       ]
