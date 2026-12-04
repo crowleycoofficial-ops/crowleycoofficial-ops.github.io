@@ -304,6 +304,20 @@
             "fr": "Vérification formelle des systèmes distribués",
             "en": "Formal verification of distributed systems"
           }
+        },
+        {
+          "route": "notes/thermodynamique-information-landauer",
+          "title": {
+            "fr": "Thermodynamique de l’information et limite de Landauer",
+            "en": "Information thermodynamics and the Landauer bound"
+          }
+        },
+        {
+          "route": "notes/complexite-energie-calcul",
+          "title": {
+            "fr": "Complexité algorithmique et bilan énergétique du calcul",
+            "en": "Algorithmic complexity and computational energy budgets"
+          }
         }
       ],
       "related": [
@@ -550,6 +564,20 @@
             "fr": "Chronologies technologiques et graphes institutionnels",
             "en": "Technology timelines and institutional graphs"
           }
+        },
+        {
+          "route": "notes/infrastructures-transfert-technologique",
+          "title": {
+            "fr": "Infrastructures scientifiques et transferts technologiques",
+            "en": "Scientific infrastructure and technology transfer"
+          }
+        },
+        {
+          "route": "notes/economie-recherche-industrie",
+          "title": {
+            "fr": "Économie de la recherche et histoire industrielle",
+            "en": "Research economics and industrial history"
+          }
         }
       ]
     },
@@ -702,6 +730,20 @@
             "fr": "Statistiques, hypothèses concurrentes et réfutabilité",
             "en": "Statistics, competing hypotheses and falsifiability"
           }
+        },
+        {
+          "route": "notes/atmosphere-propagation-electromagnetique",
+          "title": {
+            "fr": "Atmosphère et propagation électromagnétique",
+            "en": "Atmosphere and electromagnetic propagation"
+          }
+        },
+        {
+          "route": "notes/optique-atmospherique-classification",
+          "title": {
+            "fr": "Phénomènes optiques atmosphériques et classification scientifique",
+            "en": "Atmospheric optical phenomena and scientific classification"
+          }
         }
       ]
     },
@@ -811,6 +853,20 @@
           "title": {
             "fr": "Viscoélasticité et vieillissement des matériaux organiques",
             "en": "Viscoelasticity and aging of organic materials"
+          }
+        },
+        {
+          "route": "notes/collagene-physicochimie-tannage",
+          "title": {
+            "fr": "Physicochimie du collagène et chimie du tannage",
+            "en": "Collagen physicochemistry and tanning chemistry"
+          }
+        },
+        {
+          "route": "notes/spectroscopie-archeometrie-cuirs",
+          "title": {
+            "fr": "Spectroscopie et archéométrie des cuirs",
+            "en": "Spectroscopy and archaeometry of leather"
           }
         }
       ],
