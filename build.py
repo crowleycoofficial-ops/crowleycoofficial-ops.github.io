@@ -1,6 +1,7 @@
 import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
 import craft_pages
 import craft_seo
+import whip_editorial
 import craft_profile
 import living_heritage
 import craft_heritage
@@ -33,7 +34,7 @@ def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),'craft/profile','craft/contact',*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact',*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
@@ -88,7 +89,7 @@ for l in langs:
   s='craft/'+t['slug']; d=out/l/s; title,desc=craft_seo.metadata(l,t)
   portfolio=t.get('portfolio',[])
   share=portfolio[0]['_seo']['path'] if portfolio else None
-  page(l,s,title,desc,intro(l,title,desc)+craft_seo.trade_intro(l,t,d,local)+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+craft_pages.render_dossier(l,t['slug'],history)+(f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><p>{"François Mathieu, Du sang au spectacle : Le fouet, de la domination à l’artisanat (2026)." if fr else "François Mathieu, From Blood to Spectacle: The Whip, from Domination to Craft (2026)."}</p><a class="button ghost" href="{local(d,l+"/books/blood-to-spectacle")}">{"Consulter la fiche de l’ouvrage" if fr else "View the book record"} ↗</a></section>' if t['slug']=='whipmaking' else '')+craft_pages.render_trade(l,t,craft),[person,{'@type':'CollectionPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'about':{'@id':identity}}],share)
+  page(l,s,title,desc,intro(l,title,desc)+craft_seo.trade_intro(l,t,d,local)+(whip_editorial.topic_links(l,d,local) if t['slug']=='whipmaking' else '')+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+craft_pages.render_dossier(l,t['slug'],history)+(f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><p>{"François Mathieu, Du sang au spectacle : Le fouet, de la domination à l’artisanat (2026)." if fr else "François Mathieu, From Blood to Spectacle: The Whip, from Domination to Craft (2026)."}</p><a class="button ghost" href="{local(d,l+"/books/blood-to-spectacle")}">{"Consulter la fiche de l’ouvrage" if fr else "View the book record"} ↗</a></section>' if t['slug']=='whipmaking' else '')+craft_pages.render_trade(l,t,craft),[person,{'@type':'CollectionPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'about':{'@id':identity}}],share)
  s=craft_heritage.INDEX; d=out/l/s
  title='Fiches patrimoniales des réalisations' if fr else 'Portfolio heritage records'
  desc='Notices photographiques bilingues, légendes originales et provenance numérique.' if fr else 'Bilingual photographic records, original captions and digital provenance.'
@@ -96,6 +97,9 @@ for l in langs:
  for r in heritage['records']:
   s=r['route']; d=out/l/s; title=craft_heritage.title(l,r); desc=r['description'][l]
   page(l,s,title,desc,intro(l,title,desc)+craft_heritage.render(l,r,d,local),craft_heritage.schema(l,r,base,person),r['photos'][0]['path'])
+ for x in whip_editorial.PAGES:
+  s=x['slug']; d=out/l/s; title=x['title'][l]; desc=x['description'][l]
+  page(l,s,title,desc,intro(l,title,desc)+whip_editorial.render(l,x,d,local),[person,{'@type':'WebPage','name':title,'description':desc,'url':url(l,s),'inLanguage':l,'about':{'@id':identity}}])
  s=living_heritage.INDEX; d=out/l/s
  title='Patrimoine vivant et transmission' if fr else 'Living heritage and transmission'
  desc=living['scope'][l]
@@ -160,7 +164,7 @@ for l in langs:
 (out/'404.html').write_text(f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>404 | Lux Ferox</title><link rel="stylesheet" href="{base}style.css"></head><body><main class="gateway"><h1>404 — Page introuvable / Page not found</h1><p><a class="button" href="{url("fr","books")}">Catalogue des livres</a> <a class="button" href="{url("en","books")}">Book catalogue</a></p><p><a href="{base}">Accueil / Home</a></p></main></body></html>',encoding='utf-8')
 (out/'index.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox</title><link rel="canonical" href="{base}"><link rel="alternate" hreflang="fr" href="{url('fr')}"><link rel="alternate" hreflang="en" href="{url('en')}"><link rel="alternate" hreflang="x-default" href="{base}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway"><span class="kicker">INDEPENDENT WORKSHOP / 001</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la">{h(motto['la'])}</p><div class="actions"><a class="button" href="fr/">Français ↗</a><a class="button ghost" href="en/" lang="en">English ↗</a></div></main></body></html>''',encoding='utf-8')
 for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json','notes.json']:(out/f).write_bytes((root/f).read_bytes())
-(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Digital laboratory results]('+base+'lab-results.json)\n- [Digital laboratory source]('+base+'lab-cases.py)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Portfolio heritage records]('+base+'craft-portfolio.json)\n- [Public professional profile]('+base+'craft-profile.json)\n- [Living heritage dossiers]('+base+'craft-living-heritage.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
+(out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Digital laboratory results]('+base+'lab-results.json)\n- [Digital laboratory source]('+base+'lab-cases.py)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Portfolio heritage records]('+base+'craft-portfolio.json)\n- [Public professional profile]('+base+'craft-profile.json)\n- [Living heritage dossiers]('+base+'craft-living-heritage.json)\n- [Living heritage structural audit]('+base+'craft-heritage-audit.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
 for l in langs:
  (out/l/'miners').mkdir(parents=True,exist_ok=True)
  source=(root/l/'miners'/'index.html').read_text(encoding='utf-8')
@@ -168,6 +172,8 @@ for l in langs:
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
 craft_heritage.audit(out,heritage,urls,base)
+living_heritage.audit(out,living,urls,base)
+whip_editorial.audit(out,urls,base)
 research_pages.manifest(out,idx['version'])
 library_pages.validate(out,library_index)
 for p in assistant_corpus['passages']:
