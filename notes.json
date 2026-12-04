@@ -1190,6 +1190,600 @@
       "date": "2026-12-04",
       "version": "1.0",
       "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-017",
+      "slug": "vecteurs-tests-reproductibilite",
+      "book": "daemon",
+      "title": {
+        "fr": "Vecteurs de test et reproductibilité logicielle",
+        "en": "Test vectors and software reproducibility"
+      },
+      "description": {
+        "fr": "Construire des preuves de conformité limitées à des entrées et sorties spécifiées.",
+        "en": "Building conformance evidence limited to specified inputs and outputs."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Vecteurs de référence",
+            "en": "Reference vectors"
+          },
+          "text": {
+            "fr": "Le RFC 8032, section 7, fournit des vecteurs EdDSA publics. Chaque cas associe les paramètres de l’algorithme, un message et un résultat attendu. Le test doit comparer les octets exacts et signaler séparément les écarts de format et de résultat. Les clés publiées pour les essais ne doivent pas être réutilisées en production.",
+            "en": "RFC 8032, section 7, supplies public EdDSA test vectors. Each case associates algorithm parameters, a message and an expected result. A test must compare exact bytes and report format and result discrepancies separately. Published test keys must not be reused in production."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas négatifs et limites",
+            "en": "Negative cases and limitations"
+          },
+          "text": {
+            "fr": "Un plan d’essai comprend les cas acceptés, les entrées mal formées et les altérations contrôlées d’un message. Il précise avant l’exécution la sortie attendue ou la catégorie de rejet. Un test réussi n’établit que la conformité au cas exécuté ; la couverture des chemins et la sécurité de l’intégration demeurent distinctes.",
+            "en": "A test plan includes accepted cases, malformed inputs and controlled message alterations. It specifies expected output or rejection category before execution. A successful test establishes conformance only for the executed case; path coverage and integration security remain distinct."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Dossier reproductible",
+            "en": "Reproducible package"
+          },
+          "text": {
+            "fr": "Conserver la version du code, les dépendances, les données d’essai, les instructions, les empreintes des fichiers et les résultats bruts. Les critères ACM d’évaluation des artefacts distinguent leur disponibilité, leur fonctionnalité et la reproduction indépendante des résultats. Une empreinte démontre l’identité des octets comparés, pas la validité scientifique du contenu.",
+            "en": "Retain code version, dependencies, test data, instructions, file hashes and raw results. ACM artifact evaluation criteria distinguish availability, functionality and independent reproduction of results. A hash establishes identity of compared bytes, not scientific validity of content."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Protocole méthodologique ; aucun vecteur propre à DÆMON n’a été exécuté dans le cadre de cette note.",
+        "en": "Methodological protocol; no DÆMON-specific vector was executed for this note."
+      },
+      "sources": [
+        {
+          "title": "RFC 8032 — EdDSA, §7 Test Vectors",
+          "url": "https://www.rfc-editor.org/rfc/rfc8032.html#section-7"
+        },
+        {
+          "title": "ACM SIGSIM PADS — Reproducibility and Artifact Evaluation",
+          "url": "https://sigsim.acm.org/conf/pads/2025/blog/artifact-evaluation/"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-018",
+      "slug": "verification-formelle-distribuee",
+      "book": "daemon",
+      "title": {
+        "fr": "Vérification formelle des systèmes distribués",
+        "en": "Formal verification of distributed systems"
+      },
+      "description": {
+        "fr": "Distinguer propriétés de sûreté, vivacité et couverture d’un modèle.",
+        "en": "Distinguishing safety, liveness and model coverage."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Système de transitions",
+            "en": "Transition system"
+          },
+          "text": {
+            "fr": "Un modèle abstrait est défini par un ensemble d’états, des états initiaux et des transitions autorisées. TLA+ permet de spécifier les comportements d’un système ; TLC explore des modèles d’états explicites et peut rechercher des violations de propriétés dans les limites du modèle choisi.",
+            "en": "An abstract model is defined by a state set, initial states and allowed transitions. TLA+ specifies system behaviors; TLC explores explicit-state models and can search for property violations within the selected model."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple fini",
+            "en": "Finite example"
+          },
+          "text": {
+            "fr": "Considérons un registre de tâches fictif, dont chaque tâche possède un état parmi prêt, en cours et terminé. Pour deux tâches, neuf combinaisons d’états sont possibles avant contraintes. Un invariant pédagogique interdit une transition directe de prêt vers terminé ; formulé correctement, il porte sur les transitions plutôt que sur le seul état courant. Une exploration exhaustive du modèle borné peut identifier une transition qui le viole.",
+            "en": "Consider a fictional task register with states ready, running and done. Two tasks yield nine state combinations before constraints. A teaching property forbids a direct ready-to-done transition; properly formulated it constrains transitions rather than the current state alone. Exhaustive exploration of the bounded model can identify a violating transition."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Sûreté et vivacité",
+            "en": "Safety and liveness"
+          },
+          "text": {
+            "fr": "Une propriété de sûreté exclut certains comportements indésirables ; la vivacité exprime qu’un événement souhaité finit par se produire sous certaines hypothèses. Les hypothèses de planification et de livraison doivent être explicites. Une vérification bornée ne constitue pas automatiquement une preuve pour un système réel de taille quelconque.",
+            "en": "A safety property excludes undesirable behaviors; liveness expresses that a desired event eventually occurs under stated assumptions. Scheduling and delivery assumptions must be explicit. Bounded checking is not automatically a proof for a real system of arbitrary size."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Modèle pédagogique, non exécuté dans TLC ; aucune preuve formelle du système DÆMON revendiquée.",
+        "en": "Teaching model, not executed in TLC; no formal proof of DÆMON claimed."
+      },
+      "sources": [
+        {
+          "title": "Leslie Lamport — TLA+",
+          "url": "https://lamport.azurewebsites.net/tla/tla.html"
+        },
+        {
+          "title": "Leslie Lamport — TLA+ Tools",
+          "url": "https://lamport.azurewebsites.net/tla/tools.html"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-019",
+      "slug": "archives-analyse-quantitative",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Analyse quantitative des fonds d’archives",
+        "en": "Quantitative analysis of archival collections"
+      },
+      "description": {
+        "fr": "Définir l’unité d’analyse, les dénominateurs et les lacunes avant de compter.",
+        "en": "Defining units of analysis, denominators and gaps before counting."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Unité et provenance",
+            "en": "Unit and provenance"
+          },
+          "text": {
+            "fr": "Les instruments de recherche archivistique décrivent des ensembles à différents niveaux. Une notice de fonds, une boîte et un document ne constituent pas des unités interchangeables. Le catalogue NARA et ses données ouvertes permettent d’étudier la couverture descriptive, à condition de conserver le niveau de chaque notice.",
+            "en": "Archival finding aids describe collections at different levels. A collection record, box and document are not interchangeable units. NARA catalog and open datasets support studies of descriptive coverage, provided each record's level is retained."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple synthétique",
+            "en": "Synthetic example"
+          },
+          "text": {
+            "fr": "Dans un lot fictif de 40 notices de documents, 28 possèdent une date complète, 8 une date approximative et 4 aucune date. La complétude exacte est 28/40 = 70 %, tandis que la présence de toute indication temporelle vaut 36/40 = 90 %. Ces deux taux répondent à des questions distinctes. Les notices sans date ne doivent pas disparaître silencieusement du dénominateur.",
+            "en": "In a fictional batch of 40 document records, 28 have complete dates, 8 approximate dates and 4 no date. Exact-date completeness is 28/40 = 70%, while presence of any temporal indication is 36/40 = 90%. These rates address different questions. Undated records must not silently disappear from the denominator."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Reproductibilité du corpus",
+            "en": "Corpus reproducibility"
+          },
+          "text": {
+            "fr": "Consigner les requêtes, les critères d’inclusion et d’exclusion, la date d’extraction, les identifiants archivistiques et le traitement des doublons. Conserver les données initiales et la table normalisée séparément. Tout résultat doit préciser s’il concerne des descriptions archivistiques, des pièces numérisées ou des documents effectivement consultés.",
+            "en": "Record queries, inclusion and exclusion criteria, extraction date, archival identifiers and deduplication rules. Keep raw records and normalized tables separately. Results must state whether they concern archival descriptions, digitized items or documents actually examined."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Données fictives ; aucun taux réel de complétude des archives du renseignement n’est estimé.",
+        "en": "Fictional data; no real completeness rate for intelligence archives is estimated."
+      },
+      "sources": [
+        {
+          "title": "NARA — Archival Descriptions dataset",
+          "url": "https://www.archives.gov/open/dataset-arc.html"
+        },
+        {
+          "title": "Library of Congress — Archival Description",
+          "url": "https://www.loc.gov/librarians/archival-description/"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "library"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-020",
+      "slug": "chronologies-graphes-institutionnels",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Chronologies technologiques et graphes institutionnels",
+        "en": "Technology timelines and institutional graphs"
+      },
+      "description": {
+        "fr": "Représenter des relations historiques avec des dates, des sources et des types explicites.",
+        "en": "Representing historical relationships with explicit dates, sources and types."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Graphe documentaire",
+            "en": "Documentary graph"
+          },
+          "text": {
+            "fr": "Un graphe historique peut représenter des institutions publiques, des collections et des projets documentés. Chaque relation doit posséder un type, une période et une référence. Les instruments de recherche signalent les producteurs et le contexte des archives ; leur existence ne démontre pas à elle seule une relation causale entre deux institutions.",
+            "en": "A historical graph can represent public institutions, collections and documented projects. Each relation requires a type, period and reference. Finding aids identify creators and archival context; their existence alone does not establish a causal relationship between institutions."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mesure illustrative",
+            "en": "Illustrative measure"
+          },
+          "text": {
+            "fr": "Dans un graphe simple non orienté de quatre nœuds fictifs et trois arêtes, la densité vaut 2m/[n(n−1)] = 6/12 = 0,5. Elle décrit la proportion d’arêtes présentes parmi les arêtes possibles du modèle. La densité d’un graphe documentaire incomplet ne mesure ni influence politique ni pouvoir institutionnel.",
+            "en": "In a simple undirected graph of four fictional nodes and three edges, density is 2m/[n(n−1)] = 6/12 = 0.5. It describes the proportion of present edges among possible edges in the model. Density in an incomplete documentary graph measures neither political influence nor institutional power."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Temps et incertitude",
+            "en": "Time and uncertainty"
+          },
+          "text": {
+            "fr": "Séparer la date de création d’une institution, la durée d’un projet et la date du document attestant une relation. Les intervalles incertains doivent rester explicites. Une relation absente du graphe signifie seulement qu’elle n’est pas représentée dans le corpus ; elle ne démontre pas son inexistence.",
+            "en": "Separate an institution's creation date, a project's duration and the date of the document supporting a relation. Uncertain intervals must remain explicit. A missing graph relation means only that it is not represented in the corpus, not that it never existed."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exemple abstrait sans cartographie de personnes, de cibles ou de réseaux opérationnels actuels.",
+        "en": "Abstract example without mapping people, targets or current operational networks."
+      },
+      "sources": [
+        {
+          "title": "NARA — Finding Aid Requirements",
+          "url": "https://www.archives.gov/records-mgmt/accessioning/finding-aid.html"
+        },
+        {
+          "title": "Library of Congress — Archival Description",
+          "url": "https://www.loc.gov/librarians/archival-description/"
+        }
+      ],
+      "related": [
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-021",
+      "slug": "optique-resolution-instrumentale",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Optique instrumentale et résolution des images",
+        "en": "Instrumental optics and image resolution"
+      },
+      "description": {
+        "fr": "Distinguer résolution, agrandissement et artefacts avec une mire de laboratoire.",
+        "en": "Distinguishing resolution, magnification and artifacts with a laboratory target."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Limite de diffraction",
+            "en": "Diffraction limit"
+          },
+          "text": {
+            "fr": "Pour une ouverture circulaire idéale, le critère de Rayleigh donne une séparation angulaire θ ≈ 1,22λ/D en radians, où λ est la longueur d’onde et D le diamètre de l’ouverture. Ce modèle suppose notamment une ouverture suffisamment grande devant la longueur d’onde. Il ne décrit pas toutes les limites d’un système d’imagerie réel.",
+            "en": "For an ideal circular aperture, the Rayleigh criterion gives angular separation θ ≈ 1.22λ/D in radians, where λ is wavelength and D aperture diameter. The model assumes an aperture sufficiently large relative to wavelength. It does not describe every limitation of a real imaging system."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mire et résolution",
+            "en": "Target and resolution"
+          },
+          "text": {
+            "fr": "Dans un essai d’imagerie sur une mire immobile, enregistrer les conditions de lumière, l’échelle de référence, les réglages et le fichier original. Comparer les détails visibles à différents agrandissements numériques permet de distinguer la taille d’affichage de l’information effectivement enregistrée. L’interpolation ne garantit pas la récupération de détails absents des données.",
+            "en": "In an imaging test using a stationary laboratory chart, record lighting conditions, reference scale, settings and original file. Comparing visible details at different digital magnifications distinguishes display size from recorded information. Interpolation does not guarantee recovery of details absent from the data."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Critère de conclusion",
+            "en": "Conclusion criterion"
+          },
+          "text": {
+            "fr": "Le résultat doit spécifier ce que la mire permet de séparer et dans quelles conditions. Flou, bruit, saturation et compression peuvent limiter l’interprétation. Pour une observation sans données originales ni calibration, une mesure de taille ou une attribution de forme doit rester conditionnelle.",
+            "en": "The result must specify which chart features can be resolved and under what conditions. Blur, noise, saturation and compression may limit interpretation. For an observation without original data or calibration, size estimates and shape attribution must remain conditional."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exercice proposé sur une mire fixe, non exécuté ; aucune caractérisation d’un UAP réel.",
+        "en": "Proposed exercise using a stationary chart, not performed; no characterization of a real UAP."
+      },
+      "sources": [
+        {
+          "title": "OpenStax — Circular Apertures and Resolution",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/4-5-circular-apertures-and-resolution"
+        }
+      ],
+      "related": [
+        "technology/skywatch",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-022",
+      "slug": "statistiques-hypotheses-refutabilite",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Statistiques, hypothèses concurrentes et réfutabilité",
+        "en": "Statistics, competing hypotheses and falsifiability"
+      },
+      "description": {
+        "fr": "Séparer prédictions vérifiables, seuils statistiques et conclusions causales.",
+        "en": "Separating testable predictions, statistical thresholds and causal conclusions."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Hypothèses définies avant analyse",
+            "en": "Hypotheses defined before analysis"
+          },
+          "text": {
+            "fr": "Une hypothèse doit préciser les observations compatibles avec elle et celles susceptibles de la contredire. Une comparaison statistique suppose un modèle des données, des conditions d’application et un critère décidé avant examen des résultats. Une non-réjection ne prouve pas l’hypothèse nulle.",
+            "en": "A hypothesis must identify observations compatible with it and those that could contradict it. Statistical comparison requires a data model, applicability conditions and a criterion decided before examining results. Failure to reject does not prove the null hypothesis."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple numérique fictif",
+            "en": "Fictional numerical example"
+          },
+          "text": {
+            "fr": "Dans un contrôle de laboratoire fictif, une moyenne vaut 10,0 unités, l’écart-type de population supposé connu vaut 2,0 unités et n = 100 observations indépendantes. Sous hypothèses normales, l’intervalle bilatéral à 95 % est 10,0 ± 1,96 × 2/√100, soit [9,608 ; 10,392]. Le niveau de confiance concerne la procédure répétée, non une probabilité attribuée après coup au paramètre fixe.",
+            "en": "In a fictional laboratory control, the mean is 10.0 units, the assumed known population standard deviation is 2.0 units and n = 100 independent observations. Under normal assumptions the two-sided 95% interval is 10.0 ± 1.96 × 2/√100, or [9.608, 10.392]. Confidence level concerns the repeated procedure, not a posterior probability assigned to a fixed parameter."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Hypothèses concurrentes",
+            "en": "Competing hypotheses"
+          },
+          "text": {
+            "fr": "Plusieurs explications peuvent produire des observations semblables. Une analyse doit distinguer les prédictions communes des prédictions discriminantes, documenter les données manquantes et éviter de transformer une anomalie statistique en preuve d’une cause spécifique. Les comparaisons multiples et les sélections a posteriori doivent être déclarées.",
+            "en": "Multiple explanations may generate similar observations. Analysis must distinguish shared from discriminating predictions, document missing data and avoid converting a statistical anomaly into proof of a specific cause. Multiple comparisons and post-hoc selection must be disclosed."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Données fictives et hypothèses statistiques explicites ; aucun résultat probabiliste concernant un événement UAP réel.",
+        "en": "Fictional data and explicit statistical assumptions; no probabilistic conclusion about a real UAP event."
+      },
+      "sources": [
+        {
+          "title": "NIST — Confidence Intervals",
+          "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm"
+        },
+        {
+          "title": "NIST — Confidence Limits for the Mean",
+          "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+        }
+      ],
+      "related": [
+        "technology/skywatch",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-023",
+      "slug": "microscopie-conservation",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Microscopie et caractérisation non destructive du patrimoine",
+        "en": "Microscopy and nondestructive heritage characterization"
+      },
+      "description": {
+        "fr": "Documenter les surfaces et la composition des matériaux organiques sans traitement irréversible.",
+        "en": "Documenting organic-material surfaces and composition without irreversible treatment."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Des techniques complémentaires",
+            "en": "Complementary techniques"
+          },
+          "text": {
+            "fr": "L’Institut canadien de conservation utilise l’examen optique, des techniques spectroscopiques et des méthodes analytiques adaptées aux objets patrimoniaux. La microscopie visible renseigne sur les structures observables ; la spectroscopie infrarouge peut contribuer à identifier des constituants. Certaines méthodes requièrent un prélèvement, d’autres permettent des examens sans prélèvement.",
+            "en": "The Canadian Conservation Institute uses optical examination, spectroscopy and analytical methods suited to heritage objects. Visible microscopy informs on observable structures; infrared spectroscopy may assist constituent identification. Some methods require sampling; others permit examination without sampling."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Documentation d’une observation",
+            "en": "Documenting an observation"
+          },
+          "text": {
+            "fr": "Un dossier d’imagerie doit conserver l’original, l’échelle, les conditions d’éclairage et une description de la zone examinée. Pour un objet fragile, privilégier les examens autorisés par le responsable de conservation. Une observation de surface ne suffit pas à caractériser toutes les couches d’un objet composite.",
+            "en": "An imaging record should preserve the original, scale, illumination conditions and a description of the examined area. For fragile objects, prioritize examinations approved by the conservation manager. A surface observation cannot characterize every layer of a composite object."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Critères de validation",
+            "en": "Validation criteria"
+          },
+          "text": {
+            "fr": "Distinguer les structures effectivement observées des attributions proposées. Comparer les résultats à des références documentées, consigner les incertitudes et demander une expertise complémentaire lorsque les signatures se recouvrent. Une composition compatible avec un matériau ne démontre ni sa date ni sa provenance.",
+            "en": "Distinguish observed structures from proposed attributions. Compare results with documented references, record uncertainty and seek further expertise when signatures overlap. Composition compatible with a material establishes neither age nor provenance."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Protocole documentaire de conservation ; aucune analyse de pièce réelle ni prescription de fabrication.",
+        "en": "Conservation documentation protocol; no analysis of an actual object or manufacturing prescription."
+      },
+      "sources": [
+        {
+          "title": "CCI — Scientific examination and analysis services",
+          "url": "https://www.canada.ca/en/conservation-institute/services/scientific-services/scientific-examination-analysis-services.html"
+        },
+        {
+          "title": "CCI — On-site scientific services",
+          "url": "https://www.canada.ca/en/conservation-institute/services/scientific-services/on-site-scientific-services.html"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-024",
+      "slug": "viscoelasticite-vieillissement",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Viscoélasticité et vieillissement des matériaux organiques",
+        "en": "Viscoelasticity and aging of organic materials"
+      },
+      "description": {
+        "fr": "Comprendre la dépendance temporelle des matériaux et les limites des modèles de vieillissement.",
+        "en": "Understanding time-dependent materials and limitations of aging models."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle de Maxwell",
+            "en": "Maxwell model"
+          },
+          "text": {
+            "fr": "Dans un modèle viscoélastique linéaire idéal, un ressort de module E et un amortisseur de viscosité η placés en série donnent un temps de relaxation τ = η/E. Sous déformation maintenue, la contrainte décroît selon σ(t) = σ₀ exp(−t/τ). Le modèle ne représente qu’une composante possible d’un comportement complexe.",
+            "en": "In an ideal linear viscoelastic model, a spring of modulus E and a dashpot of viscosity η in series yield relaxation time τ = η/E. Under constant strain, stress decays as σ(t) = σ₀ exp(−t/τ). The model represents only one possible component of complex behavior."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple normalisé",
+            "en": "Normalized example"
+          },
+          "text": {
+            "fr": "Pour un matériau fictif, au temps t = τ, le rapport σ(t)/σ₀ vaut exp(−1) ≈ 0,368. À t = 2τ, il vaut environ 0,135. Ces rapports sans dimension illustrent le modèle ; ils ne sont pas des propriétés mesurées du cuir, ni des paramètres d’un objet artisanal.",
+            "en": "For a fictional material, at t = τ the ratio σ(t)/σ₀ equals exp(−1) ≈ 0.368. At t = 2τ it is approximately 0.135. These dimensionless ratios illustrate the model; they are not measured leather properties or craft-object parameters."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Vieillissement et conservation",
+            "en": "Aging and conservation"
+          },
+          "text": {
+            "fr": "Le vieillissement implique des transformations physiques ou chimiques qui ne se réduisent pas à une relaxation mécanique réversible. L’Institut canadien de conservation souligne les différences entre cuirs selon leur traitement et leur environnement. Comparer des observations datées et non invasives permet de suivre l’état d’un objet sans assimiler un modèle accéléré à sa durée de vie réelle.",
+            "en": "Aging involves physical or chemical changes not reducible to reversible mechanical relaxation. The Canadian Conservation Institute emphasizes differences among leathers according to processing and environment. Comparing dated noninvasive observations supports condition monitoring without equating accelerated models with actual lifespan."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Modèle théorique générique ; aucun essai accéléré, estimation de durée de vie ou optimisation d’un fouet.",
+        "en": "Generic theoretical model; no accelerated test, lifespan estimate or whip optimization."
+      },
+      "sources": [
+        {
+          "title": "Roylance — Linear Viscoelasticity, Engineering LibreTexts",
+          "url": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/05%3A_General_Stress_Analysis/5.04%3A_Linear_Viscoelasticity"
+        },
+        {
+          "title": "CCI — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
     }
   ]
 }
