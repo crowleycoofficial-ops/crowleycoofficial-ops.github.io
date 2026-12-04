@@ -14632,6 +14632,36 @@
           "url": "https://www.metmuseum.org/art/collection/search/359816",
           "rights": "Institutional record only / no image reproduced",
           "image": null
+        },
+        {
+          "title": "Medal of John VIII Palaeologus",
+          "creator": "Pisanello",
+          "date": "1438 (date du modèle / model date)",
+          "institution": "Musée des Beaux-Arts de Lyon",
+          "inventory": "Institutional object record",
+          "url": "https://www.mba-lyon.fr/en/fiche-oeuvre/medal-john-viii-palaeologus",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
+        },
+        {
+          "title": "Reducing machine",
+          "creator": "",
+          "date": "",
+          "institution": "Royal Mint Museum",
+          "inventory": "Institutional equipment record",
+          "url": "https://www.royalmintmuseum.org.uk/collection/minting-equipment/reducing-machine/",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
+        },
+        {
+          "title": "Great Exhibition plaster model",
+          "creator": "",
+          "date": "Mid-19th century",
+          "institution": "Royal Mint Museum",
+          "inventory": "Institutional object record",
+          "url": "https://www.royalmintmuseum.org.uk/collection/artwork/great-exhibition-plaster-model/",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
         }
       ],
       "artisans": [
@@ -14830,6 +14860,150 @@
             "en": "Homo Faber profile: former Tiffany engraver, independent studio."
           },
           "url": "https://www.homofaber.com/en/artisans/homofaber-o2s1ko",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Nicolas Salagnac",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Gravure et art médallique",
+            "en": "Engraving and medallic art"
+          },
+          "evidence": {
+            "fr": "Site professionnel : outillage manuel et procédés numériques.",
+            "en": "Professional website: hand tooling and digital processes."
+          },
+          "url": "https://en.nicolas-salagnac.com/workshop/",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Franck Benito",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Taille et gravure du cristal",
+            "en": "Crystal cutting and engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Colombes ; atelier familial.",
+            "en": "Homo Faber profile, Colombes; family workshop."
+          },
+          "url": "https://www.homofaber.com/en/artisans/franck-benito-crystal-glass-engraving-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Gérald Vatrin",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Arts du verre et gravure",
+            "en": "Glass arts and engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : technique de gravure sur verre développée en atelier.",
+            "en": "Homo Faber profile: workshop-developed glass engraving technique."
+          },
+          "url": "https://www.homofaber.com/en/artisans/grald-vatrin-glassblowing-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Anne Wenzel",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Flensburg ; transmission documentée.",
+            "en": "Homo Faber profile, Flensburg; teaching documented."
+          },
+          "url": "https://www.homofaber.com/en/artisans/anne_wenzel-glass_engraving-flensburg",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Michaela Swade",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Kassel.",
+            "en": "Homo Faber profile, Kassel."
+          },
+          "url": "https://www.homofaber.com/it/artisans/michaela_swade-glass_engraving-kassel",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Angela Dödtman",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Bremen.",
+            "en": "Homo Faber profile, Bremen."
+          },
+          "url": "https://www.homofaber.com/it/artisans/angela_d%C3%B6dtman-glass_engraving-bremen",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Isabelle Pirotte",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre et restauration",
+            "en": "Glass engraving and restoration"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Beyne-Heusay ; formation en conservation-restauration.",
+            "en": "Homo Faber profile, Beyne-Heusay; conservation-restoration training."
+          },
+          "url": "https://www.homofaber.com/en/artisans/isabelle_pirotte-glass_engraving-beyne-heusay",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Anna Polanská",
+          "country": {
+            "fr": "Tchéquie",
+            "en": "Czechia"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Železný Brod.",
+            "en": "Homo Faber profile, Železný Brod."
+          },
+          "url": "https://www.homofaber.com/it/artisans/anna-polansk-glass-engraving-czech-republic",
           "status": "contemporary",
           "checked": "2026-12-04"
         }
@@ -15056,6 +15230,254 @@
             {
               "title": "Ackland Art Museum — Printmaking Glossary",
               "url": "https://ackland.org/education/printmaking-glossary/"
+            }
+          ]
+        },
+        {
+          "id": "graver-metallurgy",
+          "title": {
+            "fr": "Métallurgie des burins : aciers au carbone, HSS et carbures",
+            "en": "Graver metallurgy: carbon steels, HSS and carbides"
+          },
+          "body": {
+            "fr": "Les aciers d'outillage au carbone, les aciers rapides (HSS) et les carbures cémentés offrent des compromis distincts de dureté, ténacité, stabilité de l'arête et résistance à l'usure. Les carbures cémentés sont des composites de particules dures et d'une phase liante métallique ; ils ne sont pas un acier. La métallurgie des poudres est une voie de fabrication, non une composition unique ni une garantie de performance. La dureté seule ne permet pas de choisir un burin : l'écaillage, la déformation et les sollicitations intermittentes comptent aussi. Comparer les fiches matière, les méthodes de mesure de dureté, la qualité de l'arête et le comportement sur coupons de métal décoratif. Les témoignages professionnels et documents commerciaux ne remplacent pas une caractérisation métallographique ou un essai d'usure indépendant.",
+            "en": "Carbon tool steels, high-speed steels (HSS) and cemented carbides offer different trade-offs in hardness, toughness, edge stability and wear resistance. Cemented carbides are composites of hard particles and a metallic binder; they are not steel. Powder metallurgy is a manufacturing route, not a single composition or performance guarantee. Hardness alone does not select a graver: chipping, deformation and intermittent loading also matter. Compare material records, hardness test methods, edge quality and behaviour on decorative metal coupons. Professional accounts and commercial documents do not replace metallographic characterization or independent wear testing."
+          },
+          "sources": [
+            {
+              "title": "Jewelers of America — Get to Know Your Gravers (2025)",
+              "url": "https://www.jewelers.org/2025/11/04/get-to-know-your-gravers/"
+            },
+            {
+              "title": "ISCAR — Tool materials FAQ",
+              "url": "https://www.iscar.dk/faq.aspx/countryid/39"
+            },
+            {
+              "title": "Eurotechni — BÖHLER special steels and tool steels",
+              "url": "https://industry.eurotechni.com/en/activity/tooling-steels/"
+            }
+          ]
+        },
+        {
+          "id": "graver-tribology-sharpening",
+          "title": {
+            "fr": "Tribologie, affûtage et géométrie des outils",
+            "en": "Tribology, sharpening and tool geometry"
+          },
+          "body": {
+            "fr": "Le frottement entre outil, copeau et support intervient dans l'effort, l'échauffement local et le rendu de surface. Distinguer face de coupe, dépouille, arête et talon ; la géométrie effective dépend aussi de la position de l'outil pendant le geste. L'usure abrasive, adhésive, la déformation et les micro-écaillages peuvent coexister. Les abrasifs et systèmes d'affûtage ont des fonctions distinctes de mise en forme et de finition ; un poli miroir n'est pas une preuve de géométrie correcte. Comparer la régularité des traits, la morphologie de l'arête et l'évolution au fil de coupons identiques. Une étude de 2026 sur la mesure optique robotisée d'usure en usinage illustre une méthode de suivi, sans valider directement l'usure du burin manuel. Conserver des images étalonnées avant et après essai ; aucun essai d'affûtage n'a été exécuté.",
+            "en": "Friction between tool, chip and substrate affects force, local heating and surface appearance. Distinguish rake face, clearance, cutting edge and heel; effective geometry also depends on tool orientation during use. Abrasive and adhesive wear, deformation and microchipping may coexist. Abrasives and sharpening systems perform distinct shaping and finishing functions; a mirror polish does not establish correct geometry. Compare line regularity, edge morphology and evolution across identical coupons. A 2026 study of robotic optical wear measurement in machining illustrates a tracking method without directly validating hand-graver wear. Preserve calibrated before-and-after images; no sharpening test was conducted."
+          },
+          "sources": [
+            {
+              "title": "Jewelers of America — Get to Know Your Gravers (2025)",
+              "url": "https://www.jewelers.org/2025/11/04/get-to-know-your-gravers/"
+            },
+            {
+              "title": "GRS — Best Selling Engraving Tools: Customer Favorites",
+              "url": "https://grs.com/best-selling-engraving-tools-customer-favorites/"
+            },
+            {
+              "title": "A robot-assisted optical approach for the in-situ measurement of cutting tool wear development (2026)",
+              "url": "https://link.springer.com/article/10.1007/s11740-026-01468-w"
+            }
+          ]
+        },
+        {
+          "id": "pneumatic-engraving",
+          "title": {
+            "fr": "Gravure pneumatique et mécanique de précision",
+            "en": "Pneumatic engraving and precision mechanics"
+          },
+          "body": {
+            "fr": "L'assistance pneumatique transmet des impulsions mécaniques à un outil tenu par l'opérateur. Elle se distingue d'un outil rotatif, d'une gravure manuelle poussée et d'une trajectoire commandée numériquement. Le geste conserve des fonctions de guidage et de perception tactile. Les documents GRS décrivent plusieurs architectures commerciales ; ils ne constituent pas une comparaison indépendante des performances. L'étau rotatif, la stabilité de la fixation, les vibrations et l'ergonomie du poste influencent la précision. Évaluer répétabilité sur motifs décoratifs identiques, continuité du trait, fatigue de l'opérateur et entretien du système. Consulter les instructions du fabricant pour les équipements sous pression et respecter la protection des yeux. Le corpus ne revendique aucune mesure de fréquence, force ou précision d'un équipement testé par Lux Ferox.",
+            "en": "Pneumatic assistance transmits mechanical impulses to an operator-held tool. It differs from rotary tools, hand-pushed engraving and numerically controlled toolpaths. Guidance and tactile perception remain functions of the operator. GRS documents several commercial architectures; they are not independent performance comparisons. Rotary workholding, fixture stability, vibration and workstation ergonomics influence accuracy. Evaluate repeatability on identical decorative motifs, line continuity, operator fatigue and maintenance. Follow manufacturer instructions for pressurized equipment and eye protection. The corpus claims no measured frequency, force or accuracy for equipment tested by Lux Ferox."
+          },
+          "sources": [
+            {
+              "title": "GRS — Air Systems",
+              "url": "https://grs.com/grs-air-systems/"
+            },
+            {
+              "title": "GRS — GraverMax",
+              "url": "https://grs.com/product/gravermax/"
+            },
+            {
+              "title": "Jewelers of America — Get to Know Your Gravers (2025)",
+              "url": "https://www.jewelers.org/2025/11/04/get-to-know-your-gravers/"
+            },
+            {
+              "title": "Nicolas Salagnac — Workshop",
+              "url": "https://en.nicolas-salagnac.com/workshop/"
+            }
+          ]
+        },
+        {
+          "id": "heraldry-sigillography",
+          "title": {
+            "fr": "Gravure héraldique, sigillographie et glyptique avancée",
+            "en": "Heraldic engraving, sigillography and advanced glyptics"
+          },
+          "body": {
+            "fr": "La sigillographie distingue matrice, empreinte, inscription, iconographie, support et document associé. L'héraldique constitue un langage de composition et de description ; un motif ressemblant à des armoiries ne permet pas à lui seul d'identifier une personne ou une autorité. Les collections des National Archives, de King's College et du Museum Wales permettent de comparer formats et contextes d'usage. La glyptique sur pierre implique d'autres contraintes de matière, orientation, dureté et fracture que la gravure sur métal. Étudier l'intaille et le camée par lumière rasante et observation des reliefs. Les reproductions patrimoniales doivent être distinguées des originaux et des sceaux d'autorité en usage. Pour les créations contemporaines, privilégier des compositions originales explicitement décoratives. Aucune attribution ou authentification nouvelle n'est revendiquée.",
+            "en": "Sigillography distinguishes matrix, impression, inscription, iconography, substrate and associated document. Heraldry is a language of composition and description; resemblance to a coat of arms alone cannot establish identity or authority. National Archives, King's College and Museum Wales collections permit comparison of formats and contexts of use. Stone glyptics involves different material, orientation, hardness and fracture constraints than metal engraving. Study intaglios and cameos with raking light and relief observation. Heritage reproductions must be distinguished from originals and official seals in use. Contemporary creations should favour original explicitly decorative compositions. No new attribution or authentication is claimed."
+          },
+          "sources": [
+            {
+              "title": "The National Archives — Seals",
+              "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/seals/"
+            },
+            {
+              "title": "King's College Cambridge — Seals: Stamps of Authority",
+              "url": "https://www.kings.cam.ac.uk/seals-stamps-authority"
+            },
+            {
+              "title": "Museum Wales — Seal Matrices",
+              "url": "https://museum.wales/blog/2165/Seal-Matrices/"
+            },
+            {
+              "title": "Metropolitan Museum — Seal, French or Italian",
+              "url": "https://www.metmuseum.org/art/collection/search/464660"
+            }
+          ]
+        },
+        {
+          "id": "medallic-art-history",
+          "title": {
+            "fr": "Art médallique, gravure monétaire et histoire des matrices",
+            "en": "Medallic art, coin engraving and history of matrices"
+          },
+          "body": {
+            "fr": "Distinguer une médaille artistique coulée, un relief frappé et une monnaie ayant cours légal. L'art médallique de la Renaissance met en relation portrait, bas-relief, inscription, composition du revers et mémoire du commanditaire. Les notices de Pisanello à Lyon et au Met illustrent l'étude d'exemplaires distincts d'un même modèle historique. Les archives du Royal Mint Museum documentent la transition historique entre gravure directe, modèles agrandis et réduction mécanique. L'analyse des outils, des modèles et des épreuves renseigne la division du travail entre artistes, graveurs et ateliers. Pour une création contemporaine, les médailles et jetons artistiques originaux constituent un domaine autonome ; l'étude historique des monnaies ne vaut pas autorisation de reproduire des signes monétaires ou officiels. Le dossier ne fournit pas de matrices de monnaies contemporaines ni de processus de reproduction de celles-ci.",
+            "en": "Distinguish a cast artistic medal, a struck relief and legal-tender coinage. Renaissance medallic art connects portrait, low relief, inscription, reverse composition and patronal memory. Pisanello records in Lyon and at the Met illustrate study of distinct specimens of a historical model. Royal Mint Museum archives document the historical transition between direct engraving, enlarged models and mechanical reduction. Study of tools, models and proofs illuminates labour division among artists, engravers and workshops. Original artistic medals and tokens form an autonomous contemporary field; historical coin study does not authorize reproduction of monetary or official signs. This dossier supplies neither modern currency dies nor a workflow for reproducing them."
+          },
+          "sources": [
+            {
+              "title": "Metropolitan Museum — Portrait Medals: History and Production Processes",
+              "url": "https://www.metmuseum.org/exhibitions/listings/2016/renaissance-portrait-medals/exhibition-themes"
+            },
+            {
+              "title": "Musée des Beaux-Arts de Lyon — Medal of John VIII Palaeologus",
+              "url": "https://www.mba-lyon.fr/en/fiche-oeuvre/medal-john-viii-palaeologus"
+            },
+            {
+              "title": "Metropolitan Museum — Medal: John VIII Palaeologus",
+              "url": "https://www.metmuseum.org/art/collection/search/460706"
+            },
+            {
+              "title": "From Renaissance medals to the Jaguar E-Type car bonnet: mechanised production and the making of luxury goods (2022)",
+              "url": "https://journal.sciencemuseum.ac.uk/article/from-renaissance-medals-to-the-jaguar-e-type-car-bonnet-mechanised-production-and-the-making-of-luxury-goods/"
+            },
+            {
+              "title": "Royal Mint Museum — Reducing machine",
+              "url": "https://www.royalmintmuseum.org.uk/collection/minting-equipment/reducing-machine/"
+            },
+            {
+              "title": "Royal Mint Museum — Great Exhibition plaster model",
+              "url": "https://www.royalmintmuseum.org.uk/collection/artwork/great-exhibition-plaster-model/"
+            },
+            {
+              "title": "Royal Mint Museum — Library and Archive",
+              "url": "https://www.royalmintmuseum.org.uk/collection/library-and-archive/"
+            }
+          ]
+        },
+        {
+          "id": "engraver-optics",
+          "title": {
+            "fr": "Microscopie et systèmes optiques pour graveurs",
+            "en": "Microscopy and optical systems for engravers"
+          },
+          "body": {
+            "fr": "Un stéréomicroscope fournit deux perspectives et une perception de relief utile au geste. Distinguer grossissement, résolution, ouverture numérique, profondeur de champ et distance de travail. Selon le critère de Rayleigh idéal, d ≈ 0,61 λ/NA ; avec λ = 550 nm et NA = 0,10, d ≈ 3,36 µm, sans représenter la résolution mesurée d'un poste de gravure. L'éclairage coaxial, oblique ou diffus rend visibles des aspects différents des sillons et bavures. Les surfaces réfléchissantes peuvent saturer l'image ; une image agrandie n'est pas automatiquement plus résolue. Documenter l'étalonnage, l'échelle, le champ et les conditions d'éclairage. Comparer l'ergonomie avec loupes et microscopes ; aucune mesure instrumentale n'a été effectuée.",
+            "en": "A stereomicroscope provides two perspectives and depth perception useful during engraving. Distinguish magnification, resolution, numerical aperture, depth of field and working distance. Under the ideal Rayleigh criterion, d ≈ 0.61 λ/NA; with λ = 550 nm and NA = 0.10, d ≈ 3.36 µm, not the measured resolution of an engraving workstation. Coaxial, oblique or diffuse illumination reveals different aspects of grooves and burrs. Reflective surfaces may saturate images; greater magnification does not automatically improve resolution. Record calibration, scale, field and lighting conditions. Compare ergonomics with loupes and microscopes; no instrumental measurements were performed."
+          },
+          "sources": [
+            {
+              "title": "Nikon MicroscopyU — Introduction to Stereomicroscopy",
+              "url": "https://www.microscopyu.com/techniques/stereomicroscopy/introduction-to-stereomicroscopy"
+            },
+            {
+              "title": "Nikon MicroscopyU — Resolution",
+              "url": "https://www.microscopyu.com/microscopy-basics/resolution"
+            },
+            {
+              "title": "Nikon MicroscopyU — Depth of Field and Depth of Focus",
+              "url": "https://www.microscopyu.com/microscopy-basics/depth-of-field-and-depth-of-focus"
+            },
+            {
+              "title": "ZEISS — Understanding Numerical Aperture & Image Resolution",
+              "url": "https://www.zeiss.com/microscopy/en/resources/insights-hub/foundational-knowledge/understanding-numerical-aperture-image-resolution.html"
+            }
+          ]
+        },
+        {
+          "id": "electrochemical-photochemical-engraving",
+          "title": {
+            "fr": "Gravure électrochimique et photochimique",
+            "en": "Electrochemical and photochemical engraving"
+          },
+          "body": {
+            "fr": "L'usinage électrochimique retire de la matière par dissolution anodique ; la gravure photochimique combine sélection spatiale par masque et enlèvement chimique. Ces mécanismes sont distincts de l'incision mécanique et de l'électroérosion. La localisation de réaction, la compatibilité des matériaux, la rugosité, les défauts de contour et les effluents sont des questions centrales. Les revues de 2017, 2025 et 2026 documentent leur transfert vers les microstructures et composants industriels. Les performances publiées dépendent des dispositifs et protocoles étudiés et ne prédisent pas celles d'un atelier artisanal. La caractérisation de coupons décoratifs peut porter sur fidélité dimensionnelle, topographie et répétabilité ; la manipulation de produits corrosifs et les déchets nécessitent équipements et procédures adaptés. Aucune recette chimique, configuration de machine ou expérimentation n'est revendiquée.",
+            "en": "Electrochemical machining removes material through anodic dissolution; photochemical etching combines spatial selection by a mask with chemical removal. These mechanisms differ from mechanical incision and electrical discharge machining. Reaction localization, material compatibility, roughness, contour defects and effluents are central issues. Reviews from 2017, 2025 and 2026 document translation to microstructures and industrial components. Published performance depends on tested devices and protocols and does not predict workshop performance. Decorative coupon characterization may address dimensional fidelity, topography and repeatability; handling corrosive products and waste requires suitable equipment and procedures. No chemical recipe, machine configuration or experiment is claimed."
+          },
+          "sources": [
+            {
+              "title": "Research Progress of Electrochemical Machining Technology in Surface Processing: A Review (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41156420/"
+            },
+            {
+              "title": "A Review of Processing Methods, Tool Electrodes and Electrolytes in Micro-ECM (2026)",
+              "url": "https://www.mdpi.com/2072-666X/17/11/1291"
+            },
+            {
+              "title": "Electrochemical micro/nano-machining: principles and practices (2017)",
+              "url": "https://pubs.rsc.org/en/content/articlelanding/2017/cs/c6cs00735j"
+            },
+            {
+              "title": "Photochemical machining: a comprehensive review of process parameters, optimisation strategies and applications (2026)",
+              "url": "https://doi.org/10.1080/00084433.2026.2638099"
+            },
+            {
+              "title": "Latest trends in chemical machining: a systematic review in Open Access (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2212827126001794"
+            }
+          ]
+        },
+        {
+          "id": "engraving-professional-networks",
+          "title": {
+            "fr": "Réseaux professionnels, ateliers, fabricants et collections",
+            "en": "Professional networks, workshops, manufacturers and collections"
+          },
+          "body": {
+            "fr": "Un répertoire technique distingue fabricants d'outils, fournisseurs de matières, ateliers, organismes professionnels et collections patrimoniales. Les catalogues GRS et les informations ISCAR et Eurotechni éclairent les familles d'outillage, mais ne constituent pas un classement indépendant ni une garantie de disponibilité. Les archives du Royal Mint Museum et les collections de Lyon et du Met complètent les ressources historiques. Les profils individuels Homo Faber et les témoignages d'atelier permettent de documenter des spécialisations contemporaines. Consigner spécialité, lieu, source publique et date de consultation, sans présumer des capacités non attestées. Le site de Nicolas Salagnac décrit notamment la coexistence d'outils manuels, de modelage et de techniques numériques. Vérifier les conditions commerciales et la compatibilité des outils auprès des professionnels concernés.",
+            "en": "A technical directory distinguishes tool manufacturers, material suppliers, workshops, professional organizations and heritage collections. GRS catalogues and ISCAR and Eurotechni information illuminate tooling families but are neither independent rankings nor availability guarantees. Royal Mint Museum archives and Lyon and Met collections complement historical resources. Individual Homo Faber profiles and workshop accounts document contemporary specializations. Record specialty, location, public source and access date without presuming undocumented capabilities. Nicolas Salagnac's site describes the coexistence of hand tools, modelling and digital techniques. Verify commercial conditions and tooling compatibility directly with professionals."
+          },
+          "sources": [
+            {
+              "title": "GRS — Air Systems",
+              "url": "https://grs.com/grs-air-systems/"
+            },
+            {
+              "title": "ISCAR — Tool materials FAQ",
+              "url": "https://www.iscar.dk/faq.aspx/countryid/39"
+            },
+            {
+              "title": "Eurotechni — BÖHLER special steels and tool steels",
+              "url": "https://industry.eurotechni.com/en/activity/tooling-steels/"
+            },
+            {
+              "title": "Royal Mint Museum — Library and Archive",
+              "url": "https://www.royalmintmuseum.org.uk/collection/library-and-archive/"
+            },
+            {
+              "title": "Musée des Beaux-Arts de Lyon — Medal of John VIII Palaeologus",
+              "url": "https://www.mba-lyon.fr/en/fiche-oeuvre/medal-john-viii-palaeologus"
+            },
+            {
+              "title": "Nicolas Salagnac — Workshop",
+              "url": "https://en.nicolas-salagnac.com/workshop/"
             }
           ]
         }
@@ -15384,6 +15806,370 @@
           "description": {
             "fr": "Estampe d'après Zoffany et marché de reproduction.",
             "en": "Print after Zoffany and reproduction market."
+          }
+        },
+        {
+          "id": "graver-materials-ja",
+          "title": "Jewelers of America — Get to Know Your Gravers (2025)",
+          "url": "https://www.jewelers.org/2025/11/04/get-to-know-your-gravers/",
+          "kind": {
+            "fr": "Témoignage professionnel",
+            "en": "Professional account"
+          },
+          "description": {
+            "fr": "Témoignages professionnels sur les aciers, carbures et géométries.",
+            "en": "Professional accounts on steels, carbides and geometries."
+          }
+        },
+        {
+          "id": "carbide-iscar",
+          "title": "ISCAR — Tool materials FAQ",
+          "url": "https://www.iscar.dk/faq.aspx/countryid/39",
+          "kind": {
+            "fr": "Documentation commerciale",
+            "en": "Commercial documentation"
+          },
+          "description": {
+            "fr": "Carbures cémentés et phases liantes ; documentation fabricant.",
+            "en": "Cemented carbides and binder phases; manufacturer documentation."
+          }
+        },
+        {
+          "id": "bohler-tool-steels",
+          "title": "Eurotechni — BÖHLER special steels and tool steels",
+          "url": "https://industry.eurotechni.com/en/activity/tooling-steels/",
+          "kind": {
+            "fr": "Documentation commerciale",
+            "en": "Commercial documentation"
+          },
+          "description": {
+            "fr": "Distribution et familles d'aciers d'outillage ; source commerciale.",
+            "en": "Distribution and tool-steel families; commercial source."
+          }
+        },
+        {
+          "id": "tool-wear-optical",
+          "title": "A robot-assisted optical approach for the in-situ measurement of cutting tool wear development (2026)",
+          "url": "https://link.springer.com/article/10.1007/s11740-026-01468-w",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Mesure optique d'usure en usinage ; transposition au burin à vérifier.",
+            "en": "Optical machining wear measurement; transfer to gravers requires validation."
+          }
+        },
+        {
+          "id": "grs-systems",
+          "title": "GRS — Air Systems",
+          "url": "https://grs.com/grs-air-systems/",
+          "kind": {
+            "fr": "Documentation commerciale",
+            "en": "Commercial documentation"
+          },
+          "description": {
+            "fr": "Architectures d'assistance pneumatique ; documentation constructeur.",
+            "en": "Pneumatic assistance architectures; manufacturer documentation."
+          }
+        },
+        {
+          "id": "grs-gravermax",
+          "title": "GRS — GraverMax",
+          "url": "https://grs.com/product/gravermax/",
+          "kind": {
+            "fr": "Documentation commerciale",
+            "en": "Commercial documentation"
+          },
+          "description": {
+            "fr": "Notice commerciale de centrale pneumatique.",
+            "en": "Commercial pneumatic system record."
+          }
+        },
+        {
+          "id": "grs-sharpening",
+          "title": "GRS — Best Selling Engraving Tools: Customer Favorites",
+          "url": "https://grs.com/best-selling-engraving-tools-customer-favorites/",
+          "kind": {
+            "fr": "Documentation commerciale",
+            "en": "Commercial documentation"
+          },
+          "description": {
+            "fr": "Répertoire d'outillage, systèmes d'affûtage et de maintien ; source commerciale.",
+            "en": "Tooling, sharpening and workholding systems; commercial source."
+          }
+        },
+        {
+          "id": "salagnac-workshop",
+          "title": "Nicolas Salagnac — Workshop",
+          "url": "https://en.nicolas-salagnac.com/workshop/",
+          "kind": {
+            "fr": "Témoignage professionnel",
+            "en": "Professional account"
+          },
+          "description": {
+            "fr": "Témoignage d'atelier : outils manuels, modelage et méthodes numériques.",
+            "en": "Workshop account: hand tools, modelling and digital methods."
+          }
+        },
+        {
+          "id": "stereomicroscopy",
+          "title": "Nikon MicroscopyU — Introduction to Stereomicroscopy",
+          "url": "https://www.microscopyu.com/techniques/stereomicroscopy/introduction-to-stereomicroscopy",
+          "kind": {
+            "fr": "Documentation optique et technique",
+            "en": "Optical and technical documentation"
+          },
+          "description": {
+            "fr": "Vision stéréoscopique et distance de travail.",
+            "en": "Stereoscopic vision and working distance."
+          }
+        },
+        {
+          "id": "optical-resolution",
+          "title": "Nikon MicroscopyU — Resolution",
+          "url": "https://www.microscopyu.com/microscopy-basics/resolution",
+          "kind": {
+            "fr": "Documentation optique et technique",
+            "en": "Optical and technical documentation"
+          },
+          "description": {
+            "fr": "Résolution optique et ouverture numérique.",
+            "en": "Optical resolution and numerical aperture."
+          }
+        },
+        {
+          "id": "depth-focus",
+          "title": "Nikon MicroscopyU — Depth of Field and Depth of Focus",
+          "url": "https://www.microscopyu.com/microscopy-basics/depth-of-field-and-depth-of-focus",
+          "kind": {
+            "fr": "Documentation optique et technique",
+            "en": "Optical and technical documentation"
+          },
+          "description": {
+            "fr": "Profondeur de champ et résolution axiale.",
+            "en": "Depth of field and axial resolution."
+          }
+        },
+        {
+          "id": "zeiss-na",
+          "title": "ZEISS — Understanding Numerical Aperture & Image Resolution",
+          "url": "https://www.zeiss.com/microscopy/en/resources/insights-hub/foundational-knowledge/understanding-numerical-aperture-image-resolution.html",
+          "kind": {
+            "fr": "Documentation optique et technique",
+            "en": "Optical and technical documentation"
+          },
+          "description": {
+            "fr": "Bases d'optique instrumentale ; documentation constructeur.",
+            "en": "Instrumental optics fundamentals; manufacturer documentation."
+          }
+        },
+        {
+          "id": "archives-seals",
+          "title": "The National Archives — Seals",
+          "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/seals/",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Guide de recherche, distinction matrice et empreinte.",
+            "en": "Research guide, matrix and impression distinction."
+          }
+        },
+        {
+          "id": "cambridge-seals",
+          "title": "King's College Cambridge — Seals: Stamps of Authority",
+          "url": "https://www.kings.cam.ac.uk/seals-stamps-authority",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Archives de sceaux et contexte documentaire.",
+            "en": "Seal archives and documentary context."
+          }
+        },
+        {
+          "id": "wales-seals",
+          "title": "Museum Wales — Seal Matrices",
+          "url": "https://museum.wales/blog/2165/Seal-Matrices/",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Typologie et inscriptions des matrices médiévales.",
+            "en": "Typology and inscriptions of medieval matrices."
+          }
+        },
+        {
+          "id": "met-seal",
+          "title": "Metropolitan Museum — Seal, French or Italian",
+          "url": "https://www.metmuseum.org/art/collection/search/464660",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Notice de collection d'un sceau médiéval.",
+            "en": "Medieval seal collection record."
+          }
+        },
+        {
+          "id": "portrait-medals",
+          "title": "Metropolitan Museum — Portrait Medals: History and Production Processes",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2016/renaissance-portrait-medals/exhibition-themes",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Histoire du portrait médallique et des procédés.",
+            "en": "History of portrait medals and processes."
+          }
+        },
+        {
+          "id": "pisanello-lyon",
+          "title": "Musée des Beaux-Arts de Lyon — Medal of John VIII Palaeologus",
+          "url": "https://www.mba-lyon.fr/en/fiche-oeuvre/medal-john-viii-palaeologus",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Notice de la médaille de Pisanello, 1438.",
+            "en": "Record of Pisanello's medal, 1438."
+          }
+        },
+        {
+          "id": "pisanello-met",
+          "title": "Metropolitan Museum — Medal: John VIII Palaeologus",
+          "url": "https://www.metmuseum.org/art/collection/search/460706",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Notice d'exemplaire, à distinguer du modèle originel.",
+            "en": "Individual object record, distinct from original model."
+          }
+        },
+        {
+          "id": "medal-industry-history",
+          "title": "From Renaissance medals to the Jaguar E-Type car bonnet: mechanised production and the making of luxury goods (2022)",
+          "url": "https://journal.sciencemuseum.ac.uk/article/from-renaissance-medals-to-the-jaguar-e-type-car-bonnet-mechanised-production-and-the-making-of-luxury-goods/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude historique sur la mécanisation et les biens de luxe.",
+            "en": "Historical study of mechanization and luxury goods."
+          }
+        },
+        {
+          "id": "mint-reducing-machine",
+          "title": "Royal Mint Museum — Reducing machine",
+          "url": "https://www.royalmintmuseum.org.uk/collection/minting-equipment/reducing-machine/",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Histoire de la réduction mécanique des modèles.",
+            "en": "History of mechanical model reduction."
+          }
+        },
+        {
+          "id": "mint-plaster",
+          "title": "Royal Mint Museum — Great Exhibition plaster model",
+          "url": "https://www.royalmintmuseum.org.uk/collection/artwork/great-exhibition-plaster-model/",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Modèle de médaille du milieu du XIXe siècle.",
+            "en": "Mid-nineteenth-century medal model."
+          }
+        },
+        {
+          "id": "mint-archives",
+          "title": "Royal Mint Museum — Library and Archive",
+          "url": "https://www.royalmintmuseum.org.uk/collection/library-and-archive/",
+          "kind": {
+            "fr": "Archives et collections",
+            "en": "Archives and collections"
+          },
+          "description": {
+            "fr": "Archives professionnelles et bibliothèques numismatiques.",
+            "en": "Trade archives and numismatic libraries."
+          }
+        },
+        {
+          "id": "ecm-review",
+          "title": "Research Progress of Electrochemical Machining Technology in Surface Processing: A Review (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41156420/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Principes de dissolution anodique et état de la recherche.",
+            "en": "Anodic dissolution principles and research status."
+          }
+        },
+        {
+          "id": "ecm-micro-review",
+          "title": "A Review of Processing Methods, Tool Electrodes and Electrolytes in Micro-ECM (2026)",
+          "url": "https://www.mdpi.com/2072-666X/17/11/1291",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des familles de micro-usinage électrochimique et limites.",
+            "en": "Review of micro-electrochemical machining families and limitations."
+          }
+        },
+        {
+          "id": "ecm-nano-review",
+          "title": "Electrochemical micro/nano-machining: principles and practices (2017)",
+          "url": "https://pubs.rsc.org/en/content/articlelanding/2017/cs/c6cs00735j",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des mécanismes de localisation de réaction.",
+            "en": "Review of reaction localization mechanisms."
+          }
+        },
+        {
+          "id": "pcm-review",
+          "title": "Photochemical machining: a comprehensive review of process parameters, optimisation strategies and applications (2026)",
+          "url": "https://doi.org/10.1080/00084433.2026.2638099",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue du procédé par masque, précision et limites.",
+            "en": "Review of mask-based processing, accuracy and limitations."
+          }
+        },
+        {
+          "id": "chemical-machining-review",
+          "title": "Latest trends in chemical machining: a systematic review in Open Access (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2212827126001794",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de procédés chimiques et enjeux environnementaux.",
+            "en": "Review of chemical processes and environmental issues."
           }
         }
       ]

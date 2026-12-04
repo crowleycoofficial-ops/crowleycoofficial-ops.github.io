@@ -3395,6 +3395,46 @@
         {
           "title": "Heritage Crafts — Engine turned engraving",
           "url": "https://heritagecrafts.org.uk/craft/engine-turned-engraving/"
+        },
+        {
+          "title": "The National Archives — Seals",
+          "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/seals/"
+        },
+        {
+          "title": "Museum Wales — Seal Matrices",
+          "url": "https://museum.wales/blog/2165/Seal-Matrices/"
+        },
+        {
+          "title": "King's College Cambridge — Seals: Stamps of Authority",
+          "url": "https://www.kings.cam.ac.uk/seals-stamps-authority"
+        },
+        {
+          "title": "Metropolitan Museum — Seal, French or Italian",
+          "url": "https://www.metmuseum.org/art/collection/search/464660"
+        },
+        {
+          "title": "Metropolitan Museum — Portrait Medals: History and Production Processes",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2016/renaissance-portrait-medals/exhibition-themes"
+        },
+        {
+          "title": "Musée des Beaux-Arts de Lyon — Medal of John VIII Palaeologus",
+          "url": "https://www.mba-lyon.fr/en/fiche-oeuvre/medal-john-viii-palaeologus"
+        },
+        {
+          "title": "Metropolitan Museum — Medal: John VIII Palaeologus",
+          "url": "https://www.metmuseum.org/art/collection/search/460706"
+        },
+        {
+          "title": "From Renaissance medals to the Jaguar E-Type car bonnet: mechanised production and the making of luxury goods (2022)",
+          "url": "https://journal.sciencemuseum.ac.uk/article/from-renaissance-medals-to-the-jaguar-e-type-car-bonnet-mechanised-production-and-the-making-of-luxury-goods/"
+        },
+        {
+          "title": "Royal Mint Museum — Reducing machine",
+          "url": "https://www.royalmintmuseum.org.uk/collection/minting-equipment/reducing-machine/"
+        },
+        {
+          "title": "Royal Mint Museum — Great Exhibition plaster model",
+          "url": "https://www.royalmintmuseum.org.uk/collection/artwork/great-exhibition-plaster-model/"
         }
       ],
       "sections": [
@@ -3576,6 +3616,40 @@
             19,
             20,
             21
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. Sceaux médiévaux : image, inscription et autorité",
+            "en": "XIV. Medieval seals: image, inscription and authority"
+          },
+          "body": {
+            "fr": "Les guides des National Archives et de Museum Wales distinguent la matrice et son empreinte et replacent l'inscription dans le contexte du document scellé. Les collections de King's College Cambridge illustrent l'usage de sceaux par des institutions et des particuliers. Leurs dimensions, formes et motifs constituent des indices de classement, sans établir à eux seuls une identité. La perte ou le vol de matrices, évoqués dans la notice du Met, montrent que l'autorité d'un sceau dépendait également de pratiques documentaires et sociales. La sigillographie associe donc histoire de la gravure, archives et histoire institutionnelle. L'examen des notices ne vaut pas authentification d'un objet particulier.",
+            "en": "National Archives and Museum Wales guides distinguish matrices from impressions and place inscriptions in the context of sealed documents. King's College Cambridge collections illustrate use of seals by institutions and individuals. Dimensions, shapes and motifs provide classification evidence without establishing identity alone. Loss or theft of matrices, mentioned in the Met record, shows that seal authority also depended on documentary and social practices. Sigillography thus combines engraving history, archives and institutional history. Reviewing records does not authenticate any particular object."
+          },
+          "refs": [
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Pisanello et la mécanisation de l'art médallique",
+            "en": "XV. Pisanello and mechanization of medallic art"
+          },
+          "body": {
+            "fr": "La médaille de Jean VIII Paléologue attribuée à Pisanello, associée au congrès de Ferrare de 1438, est un jalon de l'art médallique de la Renaissance. Les collections de Lyon et du Metropolitan Museum conservent des exemplaires à étudier séparément : date du modèle, matière, dimensions et provenance ne doivent pas être confondues. L'étude publiée par le Science Museum Journal examine la mécanisation de productions de luxe à partir notamment des médailles. Au XIXe siècle, le modèle en plâtre de la Great Exhibition et les machines de réduction conservées au Royal Mint Museum illustrent une autre transformation du travail artistique. La réduction mécanique modifie la relation entre échelle de création et échelle finale, sans supprimer le rôle de l'artiste et du graveur. Cette chronologie reste une histoire de techniques et de collections, non un manuel de reproduction monétaire.",
+            "en": "The medal of John VIII Palaeologus attributed to Pisanello, associated with the 1438 Ferrara congress, is a milestone in Renaissance medallic art. Lyon and Metropolitan Museum collections preserve specimens to study separately: model date, material, dimensions and provenance must not be conflated. The Science Museum Journal study examines mechanization of luxury production including medals. In the nineteenth century, the Great Exhibition plaster model and reducing machines preserved at the Royal Mint Museum illustrate another transformation of artistic work. Mechanical reduction alters the relationship between creative and final scale without eliminating the artist and engraver. This chronology remains a history of techniques and collections, not a currency reproduction manual."
+          },
+          "refs": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
           ]
         }
       ]
