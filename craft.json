@@ -14702,6 +14702,16 @@
           "url": "https://www.metmuseum.org/art/collection/search/892222",
           "rights": "Institutional record only / no image reproduced",
           "image": null
+        },
+        {
+          "title": "Scanning tunneling microscope",
+          "creator": "",
+          "date": "",
+          "institution": "Smithsonian National Museum of American History",
+          "inventory": "NMAH object record 2059355",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_2059355",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
         }
       ],
       "artisans": [
@@ -16194,6 +16204,262 @@
             {
               "title": "Getty — Guidelines for the Technical Examination of Bronze Sculpture: Tool Marks",
               "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
+            }
+          ]
+        },
+        {
+          "id": "optical-photolithography",
+          "title": {
+            "fr": "Photolithographie UV, DUV et EUV",
+            "en": "UV, DUV and EUV photolithography"
+          },
+          "body": {
+            "fr": "La lithographie optique définit spatialement un motif dans un matériau photosensible ; le transfert dans le substrat constitue une opération distincte. Les systèmes industriels UV, DUV et EUV utilisent des longueurs d'onde et architectures optiques différentes. Les sources DUV à 248 et 193 nm et EUV à 13,5 nm illustrent cette évolution ; l'EUV emploie des optiques réfléchissantes. La relation de Rayleigh CD ≈ k1 λ/NA exprime une échelle de résolution, mais le facteur k1 dépend du procédé et du critère retenu. La résolution, le contraste, les défauts, la superposition des couches et le rendement sont des grandeurs distinctes. Les appellations commerciales de nœuds technologiques ne sont pas des dimensions géométriques universelles. Comparer les sources institutionnelles et les documents des fabricants, sans assimiler une spécification à une mesure indépendante. Aucun procédé de lithographie n'a été exécuté.",
+            "en": "Optical lithography spatially defines a pattern in a photosensitive material; transfer into the substrate is a separate operation. Industrial UV, DUV and EUV systems use different wavelengths and optical architectures. DUV sources at 248 and 193 nm and EUV at 13.5 nm illustrate this evolution; EUV uses reflective optics. The Rayleigh relationship CD ≈ k1 λ/NA expresses a resolution scale, but k1 depends on process and criterion. Resolution, contrast, defects, layer overlay and yield are distinct quantities. Commercial technology-node names are not universal geometric dimensions. Compare institutional and manufacturer sources without treating specifications as independent measurements. No lithography process was executed."
+          },
+          "sources": [
+            {
+              "title": "ASML — Light & lasers",
+              "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+            },
+            {
+              "title": "ASML — The Rayleigh criterion for resolution",
+              "url": "https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion"
+            },
+            {
+              "title": "ASML — Lenses & mirrors",
+              "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors"
+            },
+            {
+              "title": "ASML — Our history",
+              "url": "https://www.asml.com/en/company/about-asml/history"
+            },
+            {
+              "title": "Lithography Technology for Micro- and Nanofabrication (2021)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33782874/"
+            }
+          ]
+        },
+        {
+          "id": "electron-ion-lithography",
+          "title": {
+            "fr": "Lithographie électronique et faisceaux d'ions focalisés",
+            "en": "Electron-beam lithography and focused ion beams"
+          },
+          "body": {
+            "fr": "La lithographie électronique (EBL) utilise une interaction électron-matière pour définir un motif, souvent dans une résine. Le faisceau d'ions focalisé (FIB) peut modifier directement une surface par pulvérisation ou participer à un dépôt assisté. Les deux procédés se distinguent par masse des particules, mécanismes d'interaction et effets sur le substrat. La taille nominale du faisceau ne suffit pas à définir la résolution effective : diffusion, dérive, charge électrique et réponse du matériau interviennent. Un FIB peut aussi créer des dommages, implantation ionique ou redéposition ; il n'est pas un instrument d'observation intrinsèquement non destructif. Les programmes du NIST et les plateformes du CSIC documentent les familles d'instruments et des usages en métrologie et optique. Pour un motif optique de recherche, distinguer géométrie dessinée, motif matérialisé et mesures. Aucun faisceau, appareil ou masque n'a été configuré.",
+            "en": "Electron-beam lithography (EBL) uses electron–matter interactions to define a pattern, often in a resist. A focused ion beam (FIB) can directly modify surfaces by sputtering or participate in assisted deposition. The processes differ in particle mass, interaction mechanisms and substrate effects. Nominal beam size alone does not determine effective resolution: scattering, drift, charging and material response matter. FIB may also cause damage, ion implantation or redeposition; it is not an inherently nondestructive observation instrument. NIST programmes and CSIC facilities document instrument families and applications in metrology and optics. For a research optical pattern, distinguish drawn geometry, materialized pattern and measurements. No beam, instrument or mask was configured."
+          },
+          "sources": [
+            {
+              "title": "NIST — Electron-beam lithography",
+              "url": "https://www.nist.gov/programs-projects/electron-beam-lithography"
+            },
+            {
+              "title": "NIST — Focused-ion-beam machining",
+              "url": "https://www.nist.gov/programs-projects/focused-ion-beam-machining"
+            },
+            {
+              "title": "NIST — Focused Ion Beam",
+              "url": "https://www.nist.gov/laboratories/tools-instruments/focused-ion-beam"
+            },
+            {
+              "title": "IMB-CNM (CSIC) — Equipment and processes of the Nanolithography Area",
+              "url": "https://www.imb-cnm.csic.es/en/micro-and-nanofabrication-clean-room/technology-offer/nanolithography"
+            }
+          ]
+        },
+        {
+          "id": "nanoimprint-pattern-replication",
+          "title": {
+            "fr": "Nano-impression et nano-imprint lithography",
+            "en": "Nanoimprint lithography and pattern replication"
+          },
+          "body": {
+            "fr": "La nano-impression (NIL) reproduit une architecture de surface au moyen d'un moule ; elle établit une analogie avec l'estampage artisanal, sans identité des matériaux ou conditions mécaniques. Les familles thermiques et assistées par UV se distinguent par le comportement de la matière de réplication. La publication de Chou, Krauss et Renstrom de 1996 rapporte des structures de 25 nm dans son dispositif expérimental, non une résolution garantie sur toute surface. Les défauts de remplissage, contamination, déformation du moule, contraintes résiduelles et démoulage peuvent limiter fidélité et répétabilité. Une couche résiduelle peut séparer motif imprimé et substrat ; la réplication n'est pas nécessairement un enlèvement de matière. Les études de 2023 et 2025 sur des métalentilles illustrent une transposition vers des composants optiques. Évaluer dimensions, uniformité, défauts et performances optiques indépendamment ; aucun moule n'a été fabriqué.",
+            "en": "Nanoimprint lithography (NIL) replicates a surface architecture using a mould; this provides an analogy to craft stamping, not identical materials or mechanical conditions. Thermal and UV-assisted families differ in replication-material behaviour. The 1996 paper by Chou, Krauss and Renstrom reports 25 nm structures in its experimental setup, not guaranteed resolution on every surface. Filling defects, contamination, mould distortion, residual stress and demoulding can limit fidelity and repeatability. A residual layer may separate imprinted pattern from substrate; replication does not necessarily remove material. Studies from 2023 and 2025 on metalenses illustrate transfer toward optical components. Evaluate dimensions, uniformity, defects and optical performance independently; no mould was fabricated."
+          },
+          "sources": [
+            {
+              "title": "Chou, Krauss & Renstrom — Imprint Lithography with 25-Nanometer Resolution (1996)",
+              "url": "https://doi.org/10.1126/science.272.5258.85"
+            },
+            {
+              "title": "Chou, Krauss & Renstrom — Nanoimprint lithography (1996)",
+              "url": "https://doi.org/10.1116/1.588605"
+            },
+            {
+              "title": "NIST — Metrology for Nanoimprint Lithography",
+              "url": "https://www.nist.gov/programs-projects/metrology-nanoimprint-lithography"
+            },
+            {
+              "title": "Scalable manufacturing of high-index atomic layer–polymer hybrid metasurfaces for metaphotonics in the visible (2023)",
+              "url": "https://www.nature.com/articles/s41563-023-01485-5"
+            },
+            {
+              "title": "Full Wafer Scale Manufacturing of Directly Printed TiO2 Metalenses at Visible Wavelengths with Outstanding Focusing Efficiencies (2025)",
+              "url": "https://doi.org/10.1002/adma.202500327"
+            }
+          ]
+        },
+        {
+          "id": "plasma-rie-drie",
+          "title": {
+            "fr": "Gravure plasma, RIE et DRIE",
+            "en": "Plasma etching, RIE and DRIE"
+          },
+          "body": {
+            "fr": "La gravure plasma combine selon le procédé réactions chimiques de surface et interactions avec des particules énergétiques. La gravure ionique réactive (RIE) peut privilégier une direction d'enlèvement ; la gravure ionique réactive profonde (DRIE) vise des structures plus profondes, notamment dans le silicium. Distinguer anisotropie, sélectivité entre matériaux, profil latéral, rugosité, uniformité et dommages. Le rapport d'aspect est le rapport profondeur/largeur d'une structure, non un indicateur suffisant de qualité. Les infrastructures universitaires distinguent ces familles selon leurs équipements et matériaux. La gravure atomique cyclique représente une approche différente de contrôle de surface. Les risques liés au vide, aux plasmas et aux substances réactives nécessitent une infrastructure et une formation adaptées. Aucun procédé, recette chimique ni réglage expérimental n'est fourni.",
+            "en": "Plasma etching combines surface chemical reactions and energetic-particle interactions depending on the process. Reactive ion etching (RIE) can favour a removal direction; deep reactive ion etching (DRIE) targets deeper structures, particularly in silicon. Distinguish anisotropy, material selectivity, sidewall profile, roughness, uniformity and damage. Aspect ratio is depth divided by width, not a sufficient quality measure. University facilities distinguish these process families by equipment and materials. Cyclic atomic layer etching represents a different approach to surface control. Vacuum, plasma and reactive-substance hazards require appropriate infrastructure and training. No process recipe, chemical formulation or experimental settings are supplied."
+          },
+          "sources": [
+            {
+              "title": "University of Alberta nanoFAB — Plasma Etch",
+              "url": "https://www.nanofab.ualberta.ca/capabilities/plasma-etch/"
+            },
+            {
+              "title": "Kanarik et al. — Overview of atomic layer etching in the semiconductor industry (2015)",
+              "url": "https://doi.org/10.1116/1.4913379"
+            },
+            {
+              "title": "Lithography Technology for Micro- and Nanofabrication (2021)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33782874/"
+            }
+          ]
+        },
+        {
+          "id": "electron-probe-microscopy",
+          "title": {
+            "fr": "Microscopie électronique et microscopie à force atomique",
+            "en": "Electron microscopy and atomic force microscopy"
+          },
+          "body": {
+            "fr": "Le microscope électronique à balayage (MEB/SEM) produit un signal dépendant des interactions électron-échantillon ; le contraste ne représente pas uniquement l'altitude. La microscopie électronique en transmission (MET/TEM) observe des échantillons adaptés à la transmission des électrons et renseigne notamment la structure interne. La microscopie à force atomique (AFM) mesure une réponse mécanique de sonde près de la surface ; la géométrie de pointe influence les dimensions latérales et l'accès aux creux. La résolution verticale, latérale et l'exactitude dimensionnelle ne se confondent pas. Une mesure doit préciser étalonnage, mode de signal, échelle, répétabilité, dérive, incertitude et préparation éventuelle. Associer plusieurs techniques lorsque le contraste ou la géométrie limite l'interprétation. Les programmes du NIST documentent notamment la métrologie des dimensions et les mesures corrélatives SEM-AFM. Aucun échantillon n'a été observé.",
+            "en": "Scanning electron microscopy (SEM) produces signals dependent on electron–sample interactions; contrast does not represent height alone. Transmission electron microscopy (TEM) examines specimens suited to electron transmission and provides information including internal structure. Atomic force microscopy (AFM) measures mechanical probe response near a surface; tip geometry affects lateral dimensions and access to recesses. Vertical and lateral resolution and dimensional accuracy are distinct. Measurements should specify calibration, signal mode, scale, repeatability, drift, uncertainty and any specimen preparation. Combine methods when contrast or geometry limits interpretation. NIST programmes document dimensional metrology and correlative SEM-AFM measurements. No specimen was examined."
+          },
+          "sources": [
+            {
+              "title": "NIST — Scanning-electron microscopy",
+              "url": "https://www.nist.gov/programs-projects/scanning-electron-microscopy"
+            },
+            {
+              "title": "NIST — Atomic-force microscopy",
+              "url": "https://www.nist.gov/programs-projects/atomic-force-microscopy"
+            },
+            {
+              "title": "Binnig, Quate & Gerber — Atomic Force Microscope (1986)",
+              "url": "https://doi.org/10.1103/PhysRevLett.56.930"
+            },
+            {
+              "title": "NIST — Focused Ion Beam",
+              "url": "https://www.nist.gov/laboratories/tools-instruments/focused-ion-beam"
+            }
+          ]
+        },
+        {
+          "id": "micro-nano-electromechanics",
+          "title": {
+            "fr": "Microfabrication MEMS et NEMS",
+            "en": "MEMS and NEMS microfabrication"
+          },
+          "body": {
+            "fr": "Les systèmes micro- et nanoélectromécaniques associent une structure mécanique, des interfaces de transduction et des fonctions électriques ou optiques. Membranes, poutres, résonateurs et capteurs inertiels illustrent des architectures distinctes. Le micro-usinage de surface, le micro-usinage volumique et l'assemblage de plaquettes sont des familles de fabrication et non des synonymes de gravure. Pour un oscillateur idéal à un degré de liberté, f0=(1/2π)√(k/m), mais un dispositif réel présente modes multiples, pertes, contraintes résiduelles et couplages. La miniaturisation modifie l'importance relative des effets de surface, du bruit et de la dissipation ; réduire une géométrie ne garantit pas une sensibilité accrue. L'encapsulation, les contacts et la stabilité environnementale sont des éléments du système. Le NIST documente la métrologie MEMS/NEMS ; le CEA-Leti présente des capteurs optomécaniques et une offre de prototypage LUMIK. Aucun dispositif n'a été conçu ni qualifié.",
+            "en": "Micro- and nanoelectromechanical systems combine mechanical structures, transduction interfaces and electrical or optical functions. Membranes, beams, resonators and inertial sensors illustrate different architectures. Surface micromachining, bulk micromachining and wafer assembly are manufacturing families, not synonyms for etching. For an ideal single-degree-of-freedom oscillator, f0=(1/2π)√(k/m), but real devices exhibit multiple modes, losses, residual stresses and coupling. Miniaturization changes the relative significance of surface effects, noise and dissipation; scaling down geometry does not guarantee increased sensitivity. Packaging, contacts and environmental stability are system components. NIST documents MEMS/NEMS metrology; CEA-Leti presents optomechanical sensors and LUMIK prototyping access. No device was designed or qualified."
+          },
+          "sources": [
+            {
+              "title": "NIST — Micro- and Nanoelectromechanical Systems",
+              "url": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems"
+            },
+            {
+              "title": "MEMS Exchange — Fabricating MEMS and Nanotechnology",
+              "url": "https://fab.mems-exchange.org/MEMS/fabrication.html"
+            },
+            {
+              "title": "CEA-Leti — Capteurs optomécaniques",
+              "url": "https://www.cea.fr/cea-tech/leti/Pages/innovation-industrielle/Demonstrateurs/optomechanical-sensor-FR.aspx"
+            },
+            {
+              "title": "CEA-Leti — Le CEA-Leti propose de prototyper des capteurs de nouvelle génération avec sa technologie LUMIK (2026)",
+              "url": "https://www.cea.fr/cea-tech/leti/Pages/actualites/News/LUMIK-Technology-FR.aspx"
+            },
+            {
+              "title": "EPFL — Center of MicroNanoTechnology",
+              "url": "https://www.epfl.ch/research/facilities/cmi/"
+            }
+          ]
+        },
+        {
+          "id": "photonic-metasurfaces",
+          "title": {
+            "fr": "Métasurfaces optiques et composants photoniques",
+            "en": "Optical metasurfaces and photonic components"
+          },
+          "body": {
+            "fr": "Une métasurface optique organise des éléments dont les interactions avec la lumière permettent de modifier phase, amplitude ou polarisation. Les mécanismes peuvent relever de résonances diélectriques ou plasmoniques et de phase géométrique ; le contrôle de dispersion importe lorsque plusieurs longueurs d'onde sont utilisées. Métalentilles, éléments de polarisation et hologrammes illustrent des applications distinctes. Le motif calculé n'est pas équivalent à une réponse expérimentale : pertes, tolérances, dispersion, défauts et sensibilité angulaire peuvent réduire les performances. Les revues de 2014, 2018 et 2020 explicitent les principes ; les publications de 2023 et 2025 illustrent des voies de fabrication et une perspective de 2026 discute l'optique informationnelle. Relier cette discipline aux couleurs structurelles déjà étudiées et à la joaillerie photonique, sans affirmer une continuité historique démontrée depuis le guillochage. Aucun calcul électromagnétique ni composant n'a été réalisé.",
+            "en": "An optical metasurface organizes elements whose interactions with light allow control of phase, amplitude or polarization. Mechanisms may involve dielectric or plasmonic resonances and geometric phase; dispersion control matters when multiple wavelengths are used. Metalenses, polarization elements and holograms illustrate distinct applications. A computed pattern is not equivalent to an experimental response: losses, tolerances, dispersion, defects and angular sensitivity may reduce performance. Reviews from 2014, 2018 and 2020 explain principles; papers from 2023 and 2025 illustrate fabrication routes and a 2026 perspective discusses information optics. Connect this discipline to structural colours and photonic jewellery already studied, without claiming a demonstrated historical lineage from engine turning. No electromagnetic calculation or component was produced."
+          },
+          "sources": [
+            {
+              "title": "Yu & Capasso — Flat optics with designer metasurfaces (2014)",
+              "url": "https://www.nature.com/articles/nmat3839"
+            },
+            {
+              "title": "Optical metasurfaces: new generation building blocks for multi-functional optics (2018)",
+              "url": "https://www.nature.com/articles/s41377-018-0058-1"
+            },
+            {
+              "title": "Flat optics with dispersion-engineered metasurfaces (2020)",
+              "url": "https://www.nature.com/articles/s41578-020-0203-3"
+            },
+            {
+              "title": "Scalable manufacturing of high-index atomic layer–polymer hybrid metasurfaces for metaphotonics in the visible (2023)",
+              "url": "https://www.nature.com/articles/s41563-023-01485-5"
+            },
+            {
+              "title": "Full Wafer Scale Manufacturing of Directly Printed TiO2 Metalenses at Visible Wavelengths with Outstanding Focusing Efficiencies (2025)",
+              "url": "https://doi.org/10.1002/adma.202500327"
+            },
+            {
+              "title": "How metasurfaces transformed flat optics into information optics (2026)",
+              "url": "https://www.nature.com/articles/s41565-026-02286-y"
+            }
+          ]
+        },
+        {
+          "id": "atomic-scale-surface-engineering",
+          "title": {
+            "fr": "Gravure atomique et ingénierie des surfaces nanométriques",
+            "en": "Atomic layer etching and nanoscale surface engineering"
+          },
+          "body": {
+            "fr": "La gravure par couches atomiques (ALE) repose sur des réactions séparées et contrôlées permettant un enlèvement cyclique fin de matière. Elle ne signifie pas nécessairement qu'une couche atomique entière et parfaitement uniforme est retirée à chaque cycle. La manipulation d'atomes individuels par microscope à effet tunnel (STM) constitue une approche distincte : le travail d'Eigler et Schweizer en 1990 démontre le positionnement d'atomes de xénon dans un système expérimental spécifique à basse température. Le STM mesure un courant tunnel lié à la séparation et aux propriétés électroniques locales ; une image ne représente pas directement un relief géométrique pur. Distinguer définition de motif, enlèvement, dépôt, déplacement d'atomes, mesure et modification électronique de surface. Les revues ALE de 2015 et 2018 et les publications STM de 1990 et 1991 fournissent des jalons documentaires, non une capacité de fabrication atomique universelle. Aucun procédé ALE ou STM n'a été exécuté.",
+            "en": "Atomic layer etching (ALE) relies on separated, controlled reactions enabling fine cyclic material removal. It does not necessarily mean that one entire, perfectly uniform atomic layer is removed in each cycle. Manipulating individual atoms with a scanning tunnelling microscope (STM) is a distinct approach: Eigler and Schweizer's 1990 work demonstrates xenon atom positioning in a specific low-temperature experimental system. STM measures a tunnelling current linked to separation and local electronic properties; an image does not directly represent pure geometric relief. Distinguish pattern definition, removal, deposition, atom displacement, measurement and electronic surface modification. The 2015 and 2018 ALE reviews and 1990 and 1991 STM publications provide documentary milestones, not universal atomic manufacturing capabilities. No ALE or STM process was executed."
+          },
+          "sources": [
+            {
+              "title": "Kanarik et al. — Overview of atomic layer etching in the semiconductor industry (2015)",
+              "url": "https://doi.org/10.1116/1.4913379"
+            },
+            {
+              "title": "Kanarik et al. — Atomic Layer Etching: Rethinking the Art of Etch (2018)",
+              "url": "https://doi.org/10.1021/acs.jpclett.8b00997"
+            },
+            {
+              "title": "NIST — Scanning Tunneling Microscope Introduction",
+              "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction"
+            },
+            {
+              "title": "Eigler & Schweizer — Positioning single atoms with a scanning tunnelling microscope (1990)",
+              "url": "https://www.nature.com/articles/344524a0"
+            },
+            {
+              "title": "Stroscio & Eigler — Atomic and Molecular Manipulation With the Scanning Tunneling Microscope (1991)",
+              "url": "https://www.nist.gov/publications/atomic-and-molecular-manipulation-scanning-tunneling-microscope"
+            },
+            {
+              "title": "Smithsonian National Museum of American History — scanning tunneling microscope",
+              "url": "https://americanhistory.si.edu/collections/object/nmah_2059355"
             }
           ]
         }
@@ -17692,6 +17958,435 @@
           "description": {
             "fr": "Orfèvrerie américaine du XIXe siècle et décor floral.",
             "en": "Nineteenth-century American silver and floral ornament."
+          }
+        },
+        {
+          "id": "optical-lithography-asml",
+          "title": "ASML — Light & lasers",
+          "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+          "kind": {
+            "fr": "Documentation industrielle",
+            "en": "Industrial documentation"
+          },
+          "description": {
+            "fr": "Longueurs d'onde et familles de lithographie optique.",
+            "en": "Wavelengths and optical lithography families."
+          }
+        },
+        {
+          "id": "lithography-rayleigh",
+          "title": "ASML — The Rayleigh criterion for resolution",
+          "url": "https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion",
+          "kind": {
+            "fr": "Documentation industrielle",
+            "en": "Industrial documentation"
+          },
+          "description": {
+            "fr": "Relation de résolution et facteurs de procédé.",
+            "en": "Resolution relationship and process factors."
+          }
+        },
+        {
+          "id": "lithography-mirrors",
+          "title": "ASML — Lenses & mirrors",
+          "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
+          "kind": {
+            "fr": "Documentation industrielle",
+            "en": "Industrial documentation"
+          },
+          "description": {
+            "fr": "Optiques transmissives et réfléchissantes.",
+            "en": "Transmissive and reflective optics."
+          }
+        },
+        {
+          "id": "lithography-history",
+          "title": "ASML — Our history",
+          "url": "https://www.asml.com/en/company/about-asml/history",
+          "kind": {
+            "fr": "Documentation industrielle",
+            "en": "Industrial documentation"
+          },
+          "description": {
+            "fr": "Chronologie industrielle présentée par le fabricant.",
+            "en": "Industrial chronology as reported by manufacturer."
+          }
+        },
+        {
+          "id": "lithography-review",
+          "title": "Lithography Technology for Micro- and Nanofabrication (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33782874/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Panorama des procédés de lithographie et références historiques.",
+            "en": "Overview of lithographic processes and historical references."
+          }
+        },
+        {
+          "id": "electron-lithography-nist",
+          "title": "NIST — Electron-beam lithography",
+          "url": "https://www.nist.gov/programs-projects/electron-beam-lithography",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Écriture directe et applications de recherche en nanophotonique.",
+            "en": "Direct writing and nanophotonic research applications."
+          }
+        },
+        {
+          "id": "fib-nist",
+          "title": "NIST — Focused-ion-beam machining",
+          "url": "https://www.nist.gov/programs-projects/focused-ion-beam-machining",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Interactions ioniques, enlèvement et dépôt de matière.",
+            "en": "Ion interactions, removal and deposition."
+          }
+        },
+        {
+          "id": "fib-instrument",
+          "title": "NIST — Focused Ion Beam",
+          "url": "https://www.nist.gov/laboratories/tools-instruments/focused-ion-beam",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Instrument combiné de caractérisation et de nanofabrication.",
+            "en": "Combined characterization and nanofabrication instrument."
+          }
+        },
+        {
+          "id": "csic-nanolithography",
+          "title": "IMB-CNM (CSIC) — Equipment and processes of the Nanolithography Area",
+          "url": "https://www.imb-cnm.csic.es/en/micro-and-nanofabrication-clean-room/technology-offer/nanolithography",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Plateforme publique de nanolithographie en Espagne.",
+            "en": "Public nanolithography facility in Spain."
+          }
+        },
+        {
+          "id": "nanoimprint-chou",
+          "title": "Chou, Krauss & Renstrom — Imprint Lithography with 25-Nanometer Resolution (1996)",
+          "url": "https://doi.org/10.1126/science.272.5258.85",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Publication historique de démonstration.",
+            "en": "Historical demonstration paper."
+          }
+        },
+        {
+          "id": "nanoimprint-chou-review",
+          "title": "Chou, Krauss & Renstrom — Nanoimprint lithography (1996)",
+          "url": "https://doi.org/10.1116/1.588605",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Publication de recherche sur la réplication de motifs.",
+            "en": "Research publication on pattern replication."
+          }
+        },
+        {
+          "id": "nanoimprint-metrology",
+          "title": "NIST — Metrology for Nanoimprint Lithography",
+          "url": "https://www.nist.gov/programs-projects/metrology-nanoimprint-lithography",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Contraintes résiduelles et mesures de matériaux.",
+            "en": "Residual stresses and materials measurements."
+          }
+        },
+        {
+          "id": "nanoimprint-metalenses",
+          "title": "Scalable manufacturing of high-index atomic layer–polymer hybrid metasurfaces for metaphotonics in the visible (2023)",
+          "url": "https://www.nature.com/articles/s41563-023-01485-5",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstration de fabrication de métalentilles par lithographie et réplication.",
+            "en": "Demonstration of metalens fabrication by lithography and replication."
+          }
+        },
+        {
+          "id": "nanoimprint-printed-optics",
+          "title": "Full Wafer Scale Manufacturing of Directly Printed TiO2 Metalenses at Visible Wavelengths with Outstanding Focusing Efficiencies (2025)",
+          "url": "https://doi.org/10.1002/adma.202500327",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstration de métalentilles imprimées ; résultats propres à l'étude.",
+            "en": "Printed metalens demonstration; results specific to the study."
+          }
+        },
+        {
+          "id": "plasma-etch-facility",
+          "title": "University of Alberta nanoFAB — Plasma Etch",
+          "url": "https://www.nanofab.ualberta.ca/capabilities/plasma-etch/",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Typologie des moyens RIE et gravure profonde.",
+            "en": "RIE and deep etching equipment taxonomy."
+          }
+        },
+        {
+          "id": "ale-industry-review",
+          "title": "Kanarik et al. — Overview of atomic layer etching in the semiconductor industry (2015)",
+          "url": "https://doi.org/10.1116/1.4913379",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des mécanismes cycliques de gravure atomique.",
+            "en": "Review of cyclic atomic-layer etching mechanisms."
+          }
+        },
+        {
+          "id": "ale-rethinking",
+          "title": "Kanarik et al. — Atomic Layer Etching: Rethinking the Art of Etch (2018)",
+          "url": "https://doi.org/10.1021/acs.jpclett.8b00997",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Concepts de sélectivité et de contrôle de l'enlèvement.",
+            "en": "Concepts of selectivity and removal control."
+          }
+        },
+        {
+          "id": "sem-nist",
+          "title": "NIST — Scanning-electron microscopy",
+          "url": "https://www.nist.gov/programs-projects/scanning-electron-microscopy",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Mesures dimensionnelles et interprétation du contraste.",
+            "en": "Dimensional measurements and contrast interpretation."
+          }
+        },
+        {
+          "id": "afm-nist",
+          "title": "NIST — Atomic-force microscopy",
+          "url": "https://www.nist.gov/programs-projects/atomic-force-microscopy",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Métrologie dimensionnelle et effets de géométrie de pointe.",
+            "en": "Dimensional metrology and tip geometry effects."
+          }
+        },
+        {
+          "id": "afm-original",
+          "title": "Binnig, Quate & Gerber — Atomic Force Microscope (1986)",
+          "url": "https://doi.org/10.1103/PhysRevLett.56.930",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Publication fondatrice de la microscopie à force atomique.",
+            "en": "Foundational atomic force microscopy paper."
+          }
+        },
+        {
+          "id": "mems-nems-nist",
+          "title": "NIST — Micro- and Nanoelectromechanical Systems",
+          "url": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Métrologie et applications de capteurs et résonateurs.",
+            "en": "Metrology and sensor and resonator applications."
+          }
+        },
+        {
+          "id": "mems-fabrication",
+          "title": "MEMS Exchange — Fabricating MEMS and Nanotechnology",
+          "url": "https://fab.mems-exchange.org/MEMS/fabrication.html",
+          "kind": {
+            "fr": "Documentation technique",
+            "en": "Technical documentation"
+          },
+          "description": {
+            "fr": "Familles de micro-usinage et assemblage.",
+            "en": "Micromachining and assembly families."
+          }
+        },
+        {
+          "id": "leti-optomechanics",
+          "title": "CEA-Leti — Capteurs optomécaniques",
+          "url": "https://www.cea.fr/cea-tech/leti/Pages/innovation-industrielle/Demonstrateurs/optomechanical-sensor-FR.aspx",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Association de MEMS et photonique sur silicium.",
+            "en": "Integration of MEMS and silicon photonics."
+          }
+        },
+        {
+          "id": "leti-lumik",
+          "title": "CEA-Leti — Le CEA-Leti propose de prototyper des capteurs de nouvelle génération avec sa technologie LUMIK (2026)",
+          "url": "https://www.cea.fr/cea-tech/leti/Pages/actualites/News/LUMIK-Technology-FR.aspx",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Annonce institutionnelle d'accès au prototypage ; conditions à vérifier.",
+            "en": "Institutional prototyping access announcement; conditions require checking."
+          }
+        },
+        {
+          "id": "epfl-cmi",
+          "title": "EPFL — Center of MicroNanoTechnology",
+          "url": "https://www.epfl.ch/research/facilities/cmi/",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Infrastructure académique de micro-nanofabrication.",
+            "en": "Academic micro-nanofabrication infrastructure."
+          }
+        },
+        {
+          "id": "metasurface-flat-optics",
+          "title": "Yu & Capasso — Flat optics with designer metasurfaces (2014)",
+          "url": "https://www.nature.com/articles/nmat3839",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de l'optique plane et du contrôle de la phase.",
+            "en": "Review of flat optics and phase control."
+          }
+        },
+        {
+          "id": "metasurface-multifunction",
+          "title": "Optical metasurfaces: new generation building blocks for multi-functional optics (2018)",
+          "url": "https://www.nature.com/articles/s41377-018-0058-1",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Fonctions optiques et limites physiques.",
+            "en": "Optical functions and physical limitations."
+          }
+        },
+        {
+          "id": "metasurface-dispersion",
+          "title": "Flat optics with dispersion-engineered metasurfaces (2020)",
+          "url": "https://www.nature.com/articles/s41578-020-0203-3",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Dispersion et aberrations des métalentilles.",
+            "en": "Metalens dispersion and aberrations."
+          }
+        },
+        {
+          "id": "metasurface-information",
+          "title": "How metasurfaces transformed flat optics into information optics (2026)",
+          "url": "https://www.nature.com/articles/s41565-026-02286-y",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Perspective de recherche récente ; intérêt commercial déclaré dans l'article.",
+            "en": "Recent research perspective; commercial interest disclosed in article."
+          }
+        },
+        {
+          "id": "stm-nist",
+          "title": "NIST — Scanning Tunneling Microscope Introduction",
+          "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Effet tunnel et imagerie de surface.",
+            "en": "Tunnelling and surface imaging."
+          }
+        },
+        {
+          "id": "atomic-positioning",
+          "title": "Eigler & Schweizer — Positioning single atoms with a scanning tunnelling microscope (1990)",
+          "url": "https://www.nature.com/articles/344524a0",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstration de positionnement atomique dans des conditions expérimentales spécifiques.",
+            "en": "Atomic positioning demonstration under specific experimental conditions."
+          }
+        },
+        {
+          "id": "atomic-manipulation",
+          "title": "Stroscio & Eigler — Atomic and Molecular Manipulation With the Scanning Tunneling Microscope (1991)",
+          "url": "https://www.nist.gov/publications/atomic-and-molecular-manipulation-scanning-tunneling-microscope",
+          "kind": {
+            "fr": "Documentation institutionnelle",
+            "en": "Institutional documentation"
+          },
+          "description": {
+            "fr": "Revue historique des possibilités de manipulation.",
+            "en": "Historical review of manipulation capabilities."
+          }
+        },
+        {
+          "id": "stm-museum",
+          "title": "Smithsonian National Museum of American History — scanning tunneling microscope",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_2059355",
+          "kind": {
+            "fr": "Patrimoine scientifique",
+            "en": "Scientific heritage"
+          },
+          "description": {
+            "fr": "Notice patrimoniale d'un instrument de recherche.",
+            "en": "Heritage record for a research instrument."
           }
         }
       ]

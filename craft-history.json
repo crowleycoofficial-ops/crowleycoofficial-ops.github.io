@@ -3515,6 +3515,54 @@
         {
           "title": "Robotized Incremental Sheet Forming trajectory control using deep neural network for force/torque compensator and task-space error tracking controller (2025)",
           "url": "https://www.sciencedirect.com/science/article/pii/S0957415825000698"
+        },
+        {
+          "title": "NIST — Scanning Tunneling Microscope Introduction",
+          "url": "https://www.nist.gov/pml/scanning-tunneling-microscope/scanning-tunneling-microscope-introduction"
+        },
+        {
+          "title": "Binnig, Quate & Gerber — Atomic Force Microscope (1986)",
+          "url": "https://doi.org/10.1103/PhysRevLett.56.930"
+        },
+        {
+          "title": "Eigler & Schweizer — Positioning single atoms with a scanning tunnelling microscope (1990)",
+          "url": "https://www.nature.com/articles/344524a0"
+        },
+        {
+          "title": "Smithsonian National Museum of American History — scanning tunneling microscope",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_2059355"
+        },
+        {
+          "title": "Chou, Krauss & Renstrom — Imprint Lithography with 25-Nanometer Resolution (1996)",
+          "url": "https://doi.org/10.1126/science.272.5258.85"
+        },
+        {
+          "title": "Yu & Capasso — Flat optics with designer metasurfaces (2014)",
+          "url": "https://www.nature.com/articles/nmat3839"
+        },
+        {
+          "title": "Flat optics with dispersion-engineered metasurfaces (2020)",
+          "url": "https://www.nature.com/articles/s41578-020-0203-3"
+        },
+        {
+          "title": "Scalable manufacturing of high-index atomic layer–polymer hybrid metasurfaces for metaphotonics in the visible (2023)",
+          "url": "https://www.nature.com/articles/s41563-023-01485-5"
+        },
+        {
+          "title": "Full Wafer Scale Manufacturing of Directly Printed TiO2 Metalenses at Visible Wavelengths with Outstanding Focusing Efficiencies (2025)",
+          "url": "https://doi.org/10.1002/adma.202500327"
+        },
+        {
+          "title": "ASML — Our history",
+          "url": "https://www.asml.com/en/company/about-asml/history"
+        },
+        {
+          "title": "Kanarik et al. — Overview of atomic layer etching in the semiconductor industry (2015)",
+          "url": "https://doi.org/10.1116/1.4913379"
+        },
+        {
+          "title": "Kanarik et al. — Atomic Layer Etching: Rethinking the Art of Etch (2018)",
+          "url": "https://doi.org/10.1021/acs.jpclett.8b00997"
         }
       ],
       "sections": [
@@ -3810,6 +3858,54 @@
             49,
             50,
             51
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. De la microscopie de surface à la manipulation atomique",
+            "en": "XXI. From surface microscopy to atomic manipulation"
+          },
+          "body": {
+            "fr": "Le développement du microscope à effet tunnel au début des années 1980 ouvre une nouvelle voie d'observation des surfaces. En 1986, Binnig, Quate et Gerber publient le principe du microscope à force atomique. En 1990, Eigler et Schweizer démontrent le positionnement d'atomes de xénon à basse température. La notice instrumentale du Smithsonian documente la matérialité de ces équipements et leurs évolutions. Le passage de l'observation à l'action locale sur la matière constitue un jalon de l'histoire des instruments, sans établir une capacité universelle de construction atomique. La distinction entre image, mesure et intervention reste fondamentale.",
+            "en": "Development of the scanning tunnelling microscope in the early 1980s opened a new route to surface observation. In 1986, Binnig, Quate and Gerber published the atomic force microscope principle. In 1990, Eigler and Schweizer demonstrated xenon atom positioning at low temperature. The Smithsonian instrument record documents the material reality of such equipment and its development. The transition from observation to local intervention is a milestone in instrument history, not evidence of universal atomic construction capability. Distinguishing image, measurement and intervention remains fundamental."
+          },
+          "refs": [
+            52,
+            53,
+            54,
+            55
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Réplication nanométrique et industrialisation de l'optique plane",
+            "en": "XXII. Nanoscale replication and industrialization of flat optics"
+          },
+          "body": {
+            "fr": "La publication de Chou, Krauss et Renstrom de 1996 sur une nano-impression de résolution de 25 nm fournit un jalon documenté de réplication à petite échelle. Les revues de 2014 et 2020 sur les métasurfaces exposent l'évolution de la conception optique vers des éléments plans architecturés. Les travaux de 2023 et 2025 sur les métalentilles illustrent la recherche de procédés de fabrication à plus grande échelle. Cette chronologie relie des publications, non une adoption industrielle universelle. L'analogie avec les matrices d'estampage historiques concerne la réplication géométrique, et ne doit pas masquer les mécanismes optiques, matériaux et contraintes métrologiques spécifiques.",
+            "en": "The 1996 paper by Chou, Krauss and Renstrom on 25 nm resolution imprint lithography supplies a documented milestone in small-scale replication. Reviews from 2014 and 2020 on metasurfaces describe the evolution of optical design toward architected flat elements. Metalens studies from 2023 and 2025 illustrate research into larger-scale fabrication. This chronology connects publications, not universal industrial adoption. The analogy with historic stamping dies concerns geometric replication and should not obscure specific optical mechanisms, materials and metrological constraints."
+          },
+          "refs": [
+            56,
+            57,
+            58,
+            59,
+            60
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. Lithographie industrielle et contrôle de l'enlèvement",
+            "en": "XXIII. Industrial lithography and control of material removal"
+          },
+          "body": {
+            "fr": "La chronologie publiée par ASML décrit le passage de systèmes DUV aux machines EUV et signale les commandes de systèmes de production en 2016. Cette source industrielle est distinguée des revues scientifiques. Les études de Kanarik et collègues de 2015 et 2018 documentent parallèlement l'intérêt du contrôle cyclique de la gravure atomique. La fabrication de motifs miniaturisés dépend de la coordination de plusieurs fonctions : exposition, transfert, métrologie et gestion des défauts. La gravure et la lithographie ne sont pas des synonymes, et leurs progrès ne se réduisent pas à une seule valeur de résolution.",
+            "en": "ASML's published chronology describes the transition from DUV to EUV systems and identifies production system orders in 2016. This industrial source is distinguished from scientific reviews. Studies by Kanarik and colleagues in 2015 and 2018 document in parallel the value of cyclic atomic layer etching control. Miniaturized pattern fabrication depends on coordinating exposure, transfer, metrology and defect management. Etching and lithography are not synonyms, and their progress cannot be reduced to one resolution value."
+          },
+          "refs": [
+            61,
+            62,
+            63
           ]
         }
       ]
