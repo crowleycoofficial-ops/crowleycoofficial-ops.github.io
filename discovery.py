@@ -2890,6 +2890,353 @@ def render_industrial(l,data,local,d):
     table=f'<table><thead><tr><th>{"Scénario" if fr else "Scenario"}</th><th>{"Plans admissibles" if fr else "Feasible plans"}</th><th>{"Durée minimale" if fr else "Minimum makespan"}</th></tr></thead><tbody>{"".join(cells)}</tbody></table>'
     return f'<section class="section"><h2>{"Industrialisation et continuité productive" if fr else "Industrialization and production continuity"}</h2><p>{h(registry["policy"][l])}</p>{"".join(rows)}<p>{len(registry["inventory"])} {"fiches de stock" if fr else "inventory records"} · {len(registry["equipment_candidates"])} {"familles de ressources candidates" if fr else "candidate resource families"}</p><h3>{"Banc synthétique d’ordonnancement" if fr else "Synthetic scheduling benchmark"}</h3>{table}</section>'
 
+
+# Campaign VIII: documentary integration and synthetic orchestration.
+INTEGRATED_DEMONSTRATORS=[
+  [
+    "instrumented-workshop",
+    "Atelier instrumenté",
+    "Instrumented workshop",
+    [
+      "sensors",
+      "measurement-units"
+    ],
+    [
+      "process:acquire-sensor",
+      "process:inspect-dimension"
+    ],
+    [
+      "fixture-program",
+      "station-program"
+    ],
+    [
+      "sensor",
+      "controller",
+      "reference-gauge"
+    ],
+    [
+      "twin",
+      "validation"
+    ],
+    [
+      "constraints"
+    ],
+    [
+      "quality",
+      "maintenance"
+    ]
+  ],
+  [
+    "repairable-station",
+    "Station modulaire réparable",
+    "Repairable modular station",
+    [
+      "electronics-maintenance",
+      "test-bench"
+    ],
+    [
+      "process:acquire-sensor"
+    ],
+    [
+      "station-program"
+    ],
+    [
+      "sensor",
+      "controller",
+      "enclosure",
+      "interface-board"
+    ],
+    [
+      "circuits",
+      "validation"
+    ],
+    [
+      "constraints",
+      "pareto"
+    ],
+    [
+      "maintenance",
+      "obsolescence"
+    ]
+  ],
+  [
+    "multiphysics-bench",
+    "Banc de comparaison multiphysique",
+    "Multiphysics comparison bench",
+    [
+      "thermal-transfer",
+      "ceramic-classification"
+    ],
+    [
+      "process:form-ceramic"
+    ],
+    [
+      "ceramic-program"
+    ],
+    [
+      "ceramic-insulator",
+      "thermal-interface"
+    ],
+    [
+      "heat",
+      "constitutive",
+      "numerical"
+    ],
+    [
+      "parametric",
+      "metamaterials"
+    ],
+    [
+      "energy",
+      "quality"
+    ]
+  ],
+  [
+    "virtual-cell",
+    "Cellule robotisée virtuelle",
+    "Virtual robotic cell",
+    [
+      "robot-calibration",
+      "dimensional-measurement"
+    ],
+    [
+      "process:calibrate-robot"
+    ],
+    [
+      "fixture-program"
+    ],
+    [
+      "linear-guide",
+      "bearing",
+      "mount"
+    ],
+    [
+      "robot",
+      "solid"
+    ],
+    [
+      "codesign"
+    ],
+    [
+      "automation",
+      "planning"
+    ]
+  ],
+  [
+    "resource-manager",
+    "Gestionnaire de ressources",
+    "Resource manager",
+    [
+      "material-characterisation",
+      "material-naming"
+    ],
+    [
+      "process:identify-metal"
+    ],
+    [
+      "fixture-program",
+      "ceramic-program"
+    ],
+    [
+      "fixture",
+      "ceramic-insulator"
+    ],
+    [
+      "validation"
+    ],
+    [
+      "constraints"
+    ],
+    [
+      "procurement",
+      "inventory",
+      "resilience"
+    ]
+  ],
+  [
+    "production-planner",
+    "Planificateur industriel",
+    "Industrial planner",
+    [
+      "dimensional-measurement",
+      "test-bench"
+    ],
+    [
+      "process:inspect-dimension"
+    ],
+    [
+      "fixture-program",
+      "station-program",
+      "ceramic-program"
+    ],
+    [
+      "fixture",
+      "reference-gauge"
+    ],
+    [
+      "numerical",
+      "validation"
+    ],
+    [
+      "pareto",
+      "constraints"
+    ],
+    [
+      "planning",
+      "logistics",
+      "economics"
+    ]
+  ],
+  [
+    "generative-loop",
+    "Boucle de conception générative",
+    "Generative design loop",
+    [
+      "shape-model",
+      "tolerance"
+    ],
+    [
+      "process:inspect-dimension"
+    ],
+    [
+      "fixture-program"
+    ],
+    [
+      "fixture",
+      "mount"
+    ],
+    [
+      "solid",
+      "numerical",
+      "validation"
+    ],
+    [
+      "parametric",
+      "topology",
+      "pareto"
+    ],
+    [
+      "quality",
+      "planning"
+    ]
+  ],
+  [
+    "unified-architecture",
+    "Architecture unifiée Lux Ferox",
+    "Unified Lux Ferox architecture",
+    [
+      "material-characterisation",
+      "sensors",
+      "thermal-transfer",
+      "dimensional-measurement"
+    ],
+    [
+      "process:identify-metal",
+      "process:acquire-sensor",
+      "process:form-ceramic"
+    ],
+    [
+      "fixture-program",
+      "station-program",
+      "ceramic-program"
+    ],
+    [
+      "fixture",
+      "sensor",
+      "controller",
+      "ceramic-insulator"
+    ],
+    [
+      "heat",
+      "circuits",
+      "twin",
+      "validation"
+    ],
+    [
+      "pareto",
+      "constraints"
+    ],
+    [
+      "procurement",
+      "inventory",
+      "energy",
+      "planning",
+      "quality",
+      "maintenance"
+    ]
+  ]
+]
+
+def integration_decision(gates):
+    if any(v=='failed' for v in gates.values()):
+        return 'blocked'
+    if any(v!='passed' for v in gates.values()):
+        return 'evidence_required'
+    return 'review_required'
+
+def integration_registry(competencies,physical,production,library,simulation,design,industrial):
+    indexes={
+        'competencies':{x['id'] for x in competencies},
+        'physical_processes':{x['id'] for x in physical['nodes'] if x['kind']=='process'},
+        'production_programs':{x['id'] for x in production['programs']},
+        'components':{x['id'] for x in library['components']},
+        'simulation_models':{x['id'] for x in simulation['models']},
+        'design_methods':{x['id'] for x in design['methods']},
+        'industrial_axes':{x['id'] for x in industrial['axes']},
+    }
+    demos=[]; seen=set()
+    for ident,fr,en,*groups in INTEGRATED_DEMONSTRATORS:
+        assert ident not in seen and fr.strip() and en.strip()
+        assert len(groups)==len(indexes)
+        seen.add(ident)
+        links=dict(zip(indexes,groups))
+        for key,refs in links.items():
+            assert refs and len(refs)==len(set(refs)) and set(refs)<=indexes[key],(ident,key,refs)
+        gates=dict(documentary_traceability='passed',verified_specification='unknown',qualified_interfaces='unknown',physical_inventory='unknown',validated_model='unknown',experimental_evidence='unknown',regulatory_review='unknown',operational_approval='unknown')
+        demos.append(dict(id=ident,title={'fr':fr,'en':en},links=links,gates=gates,decision=integration_decision(gates),status='documentary_integration',physical_validation='not_performed'))
+    bench=simulation['benchmarks']
+    pareto=design['benchmark']['front']
+    schedules={r['id']:r for r in industrial['benchmark']['results']}
+    cases=[
+        ('baseline','nominal',24,32,0.004),
+        ('delayed','delayed',24,32,0.004),
+        ('stock-shortage','shortage',24,32,0.004),
+        ('energy-shortage','energy-limit',24,32,0.004),
+        ('incompatible-objectives','nominal',6,16,0.004),
+        ('verification-threshold','nominal',24,32,0.0001),
+        ('missing-criterion','nominal',24,32,None),
+    ]
+    results=[]
+    for ident,scenario,max_f1,max_f2,max_error in cases:
+        candidates=[r for r in pareto if r['objectives'][0]<=max_f1 and r['objectives'][1]<=max_f2]
+        selected=min(candidates,key=lambda r:(r['budget'],r['objectives'],r['id'])) if candidates else None
+        schedule=schedules[scenario]
+        measured_error=max(b['runs'][-1]['absolute_error'] for b in bench)
+        gates=dict(numerical_verification='unknown' if max_error is None else ('passed' if measured_error<=max_error else 'failed'),synthetic_design='passed' if selected is not None else 'failed',synthetic_schedule='passed' if schedule['feasible_schedules']>0 else 'failed')
+        results.append(dict(id=ident,scenario=scenario,thresholds=dict(f1=max_f1,f2=max_f2,absolute_error=max_error),selected_design=selected['id'] if selected else None,observed_max_synthetic_error=measured_error,makespan=schedule['makespan'],gates=gates,decision=integration_decision(gates),execution_authorized=False))
+    assert [r['decision'] for r in results]==['review_required','review_required','blocked','blocked','blocked','blocked','evidence_required']
+    assert all(not r['execution_authorized'] for r in results)
+    assert all(d['decision']=='evidence_required' for d in demos)
+    assert integration_decision({'a':'passed','b':'unknown'})=='evidence_required'
+    assert integration_decision({'a':'failed','b':'unknown'})=='blocked'
+    return dict(version='0.1.0',demonstrators=demos,layer_counts={key:len(ids) for key,ids in indexes.items()},benchmark=dict(id='cross-layer-synthetic-orchestration',results=results,status='synthetic_verification_passed',physical_validation='not_performed'),policy={'fr':'L’intégration vérifie les références des sept couches et compose les sorties des bancs synthétiques existants. Elle ne constitue ni une simulation couplée, ni une cellule opérationnelle, ni une autorisation de fabrication. Les données physiques absentes empêchent la qualification.','en':'Integration checks references across the seven layers and combines outputs of existing synthetic benchmarks. It is not a coupled simulation, operational cell or manufacturing authorization. Missing physical data prevent qualification.'})
+
+def render_integration(l,data,local,d):
+    fr=l=='fr'; registry=data['integration_registry']; rows=[]
+    for demo in registry['demonstrators']:
+        link_count=sum(len(refs) for refs in demo['links'].values())
+        unknown=sum(v=='unknown' for v in demo['gates'].values())
+        rows.append(f'<article class="card"><h3>{h(demo["title"][l])}</h3><p>{link_count} {"renvois inter-couches" if fr else "cross-layer references"}</p><p>{unknown} {"conditions de qualification inconnues" if fr else "unknown qualification conditions"}</p><p class="muted">{"Intégration documentaire uniquement" if fr else "Documentary integration only"}</p></article>')
+    labels={'baseline':('Nominal','Baseline'),'delayed':('Retard de livraison','Delayed receipt'),'stock-shortage':('Pénurie de stock','Stock shortage'),'energy-shortage':('Pénurie énergétique','Energy shortage'),'incompatible-objectives':('Objectifs incompatibles','Incompatible objectives'),'verification-threshold':('Seuil numérique non atteint','Numerical threshold missed'),'missing-criterion':('Critère absent','Missing criterion')}
+    decisions={'review_required':('Revue requise','Review required'),'blocked':('Bloqué','Blocked'),'evidence_required':('Données requises','Evidence required')}
+    cells=[]
+    for r in registry['benchmark']['results']:
+        lab=labels[r['id']][0 if fr else 1]
+        decision=decisions[r['decision']][0 if fr else 1]
+        cells.append(f'<tr><td>{h(lab)}</td><td>{h(decision)}</td><td>{h(r["selected_design"] or "—")}</td><td>{r["makespan"] if r["makespan"] is not None else "—"}</td></tr>')
+    table=f'<table><thead><tr><th>{"Scénario" if fr else "Scenario"}</th><th>{"Décision" if fr else "Decision"}</th><th>{"Configuration" if fr else "Configuration"}</th><th>{"Durée synthétique" if fr else "Synthetic makespan"}</th></tr></thead><tbody>{"".join(cells)}</tbody></table>'
+    return f'<section class="section"><h2>{"Démonstrateurs intégrés" if fr else "Integrated demonstrators"}</h2><p>{h(registry["policy"][l])}</p><div class="grid">{"".join(rows)}</div><h3>{"Vérification inter-couches" if fr else "Cross-layer verification"}</h3>{table}</section>'
+
 def convergence(craft):
     catalog={(t['slug'],p['id']):p for t in craft['trades'] for p in t.get('workshop',[])}
     kinds={k:dict(title={'fr':f,'en':e},definition={'fr':df,'en':de}) for k,f,e,df,de in CONVERGENCE_TYPES}
@@ -2911,7 +3258,9 @@ def convergence(craft):
     production=production_graph(catalog,physical,nodes)
     library=component_library(catalog,production)
     simulation=simulation_registry(catalog,library)
-    return dict(version='0.7.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=library,simulation_registry=simulation,design_registry=design_registry(catalog,simulation),industrial_registry=industrial_registry(catalog,production,library),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV','V','VI','VII') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
+    design=design_registry(catalog,simulation)
+    industrial=industrial_registry(catalog,production,library)
+    return dict(version='1.0.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=library,simulation_registry=simulation,design_registry=design,industrial_registry=industrial,integration_registry=integration_registry(nodes,physical,production,library,simulation,design,industrial),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV','V','VI','VII','VIII') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
 
 def render_convergence(l,craft,idx,local,d):
     fr=l=='fr'; data=idx['convergence']; names={n['id']:n['title'][l] for n in data['nodes']}
@@ -2923,7 +3272,7 @@ def render_convergence(l,craft,idx,local,d):
         rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
     rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
     plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
-    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)+render_design(l,data,local,d)+render_industrial(l,data,local,d)
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)+render_design(l,data,local,d)+render_industrial(l,data,local,d)+render_integration(l,data,local,d)
 
 def records(craft,history):
     result=[]
@@ -2949,7 +3298,7 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.15.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.16.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
