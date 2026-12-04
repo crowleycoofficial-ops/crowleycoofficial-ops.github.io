@@ -1,5 +1,5 @@
 {
-  "version": "0.2.17",
+  "version": "0.2.18",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -32057,6 +32057,222 @@
           "url": "https://www.homofaber.com/en/artisans/julien_truchon-ceramics-patrimonio",
           "status": "contemporary",
           "checked": "2026-12-04"
+        },
+        {
+          "name": "Moleria Locchi",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Taille, gravure et restauration du verre",
+            "en": "Glass cutting, engraving and restoration"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente l'atelier florentin, ses procédés manuels et la restauration de verreries.",
+            "en": "Homo Faber presents the Florence workshop, hand techniques and glass restoration."
+          },
+          "url": "https://www.homofaber.com/en/artisans/moleria-locchi-glass-engraving-italy",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Pietro & Riccardo Ferro",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Gravure de verre coloré",
+            "en": "Coloured-glass engraving"
+          },
+          "evidence": {
+            "fr": "Le profil Homo Faber décrit le travail de gravure révélant les couches colorées.",
+            "en": "Homo Faber describes engraving that reveals coloured layers."
+          },
+          "url": "https://www.homofaber.com/it/artisans/pietro__riccardo_ferro-glass_engraving-venice",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Béatrice Binétruy",
+          "country": {
+            "fr": "Suisse",
+            "en": "Switzerland"
+          },
+          "specialty": {
+            "fr": "Vitrail et techniques mixtes",
+            "en": "Stained glass and mixed techniques"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente la combinaison de techniques traditionnelles et de procédés modernes dans son atelier.",
+            "en": "Homo Faber documents her workshop's combination of traditional and modern techniques."
+          },
+          "url": "https://www.homofaber.com/en/artisans/b%C3%A9atrice_bin%C3%A9truy-stained_glass_making-attalens",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Edmond Byrne",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Soufflage et recherche sur la couleur",
+            "en": "Glassblowing and colour research"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : exploration des effets de profondeur des couleurs.",
+            "en": "Homo Faber profile: exploration of colour depth effects."
+          },
+          "url": "https://www.homofaber.com/en/artisans/edmond-byrne-glassblowing-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Sara Sorribes",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Verre à la flamme, fusing et gravure",
+            "en": "Flameworking, fusing and engraving"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son parcours familial et ses différentes techniques verrières.",
+            "en": "Homo Faber presents her family background and glassworking techniques."
+          },
+          "url": "https://www.homofaber.com/en/artisans/sara-sorribes-glassblowing-spain",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Michael Ruh",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Soufflage du verre recyclé",
+            "en": "Recycled-glass blowing"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son atelier avec Natascha Wahl et l'emploi de verre recyclé de qualité optique.",
+            "en": "Homo Faber documents his studio with Natascha Wahl and use of recycled optical-quality glass."
+          },
+          "url": "https://www.homofaber.com/en/artisans/ruh-michael-eg1clz",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Luis Machí",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Sculpture de verre et luminaires",
+            "en": "Glass sculpture and lighting"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son travail sur la formulation du verre et les caractéristiques visuelles.",
+            "en": "Homo Faber presents his work on glass formulation and visual characteristics."
+          },
+          "url": "https://www.homofaber.com/en/artisans/luis-mach-sfuciq",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "John Dierickx",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Vitrail et transmission",
+            "en": "Stained glass and teaching"
+          },
+          "evidence": {
+            "fr": "Homo Faber identifie sa pratique et son enseignement à Zonhoven.",
+            "en": "Homo Faber identifies his practice and teaching in Zonhoven."
+          },
+          "url": "https://www.homofaber.com/en/artisans/john-dierickx-stained-glass-making-belgium",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Charlotte & Marie Rousvoal",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Vitrail et atelier patrimonial",
+            "en": "Stained glass and heritage workshop"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente les Ateliers Duchemin et la transmission familiale du métier.",
+            "en": "Homo Faber presents Ateliers Duchemin and family craft transmission."
+          },
+          "url": "https://www.homofaber.com/en/artisans/charlotte--marie-rousvoal-stained-glass-making-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Marco Franzato",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Vitrail",
+            "en": "Stained glass"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente le métier et l'enseignement à Venise.",
+            "en": "Homo Faber documents craft practice and teaching in Venice."
+          },
+          "url": "https://www.homofaber.com/en/artisans/marco_franzato-stained_glass_making-venice",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Sandrine Bauer & Matthias Rathmann",
+          "country": {
+            "fr": "Luxembourg",
+            "en": "Luxembourg"
+          },
+          "specialty": {
+            "fr": "Vitrail et conservation",
+            "en": "Stained glass and conservation"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente leur formation de maîtres verriers et leur atelier.",
+            "en": "Homo Faber presents their master glazier training and workshop."
+          },
+          "url": "https://www.homofaber.com/en/artisans/sandrine-bauer--matthias-rathmann-stained-glass-making-luxembourg",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Jonatan Díaz",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Vitrail artistique",
+            "en": "Artistic stained glass"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa formation autodidacte et ses échanges avec Rudy Bellemans.",
+            "en": "Homo Faber documents his self-directed learning and exchanges with Rudy Bellemans."
+          },
+          "url": "https://www.homofaber.com/en/artisans/jonatan-diaz-0z3upj",
+          "status": "contemporary",
+          "checked": "2026-12-04"
         }
       ],
       "workshop": [
@@ -32465,6 +32681,438 @@
               "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing"
             }
           ]
+        },
+        {
+          "id": "glass-ceramics-glass-families",
+          "title": {
+            "fr": "Verres sodocalciques, borosilicates, aluminosilicates et silice fondue",
+            "en": "Soda-lime, borosilicate, aluminosilicate and fused silica glasses"
+          },
+          "body": {
+            "fr": "Comparer composition, dilatation, viscosité, indice, transmission spectrale et résistance chimique. La silice fondue est amorphe et distincte du quartz cristallin. Les borosilicates commerciaux ont des propriétés propres à chaque formulation ; certains aluminosilicates bénéficient d'un renforcement par échange ionique qui crée une compression superficielle, sans les rendre indestructibles ni réfractaires par définition. Consigner grade, épaisseur, traitement, bande spectrale et limites documentées. Ne pas généraliser les valeurs fabricant à toute la famille.",
+            "en": "Compare composition, expansion, viscosity, refractive index, spectral transmission and chemical resistance. Fused silica is amorphous, distinct from crystalline quartz. Commercial borosilicates have formulation-specific properties; some aluminosilicates benefit from ion-exchange strengthening that creates surface compression without making them indestructible or inherently refractory. Record grade, thickness, treatment, spectral band and documented limits. Do not generalise manufacturer values to the entire family."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — Optical glass",
+              "url": "https://www.schott.com/en-us/products/optical-glass"
+            },
+            {
+              "title": "SCHOTT — BOROFLOAT technical details",
+              "url": "https://www.schott.com/en-us/products/borofloat/technical-details?tab=5b5dab237da04b079ce9dbc06fcc0f24"
+            },
+            {
+              "title": "Corning — High Purity Fused Silica",
+              "url": "https://www.corning.com/emea/fr/products/advanced-optics/product-materials/semiconductor-laser-optic-components/high-purity-fused-silica.html"
+            },
+            {
+              "title": "Corning — Gorilla Glass FAQ",
+              "url": "https://www.corning.com/gorillaglass/worldwide/en/faqs.html"
+            },
+            {
+              "title": "Corning — Glass composition",
+              "url": "https://libanswers.cmog.org/faq/144163"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-glass-ceramics-metallic",
+          "title": {
+            "fr": "Vitrocéramiques et verres métalliques : ordre et désordre",
+            "en": "Glass-ceramics and metallic glasses: order and disorder"
+          },
+          "body": {
+            "fr": "Une vitrocéramique résulte d'une cristallisation contrôlée d'un matériau vitreux ; les phases et leurs fractions influencent la dilatation. ZERODUR est un exemple commercial à faible dilatation, non un isolant universel. Un verre métallique est un alliage amorphe, généralement opaque, dont la stabilité et la déformation dépendent de la composition et de l'histoire thermique. Distinguer transparence, amorphisme et propriétés mécaniques. Renvoyer au corpus Joaillerie pour la métallurgie des verres métalliques.",
+            "en": "A glass-ceramic results from controlled crystallisation of a glassy material; phases and fractions influence expansion. ZERODUR is a commercial low-expansion example, not a universal insulator. Metallic glass is an amorphous, generally opaque alloy whose stability and deformation depend on composition and thermal history. Distinguish transparency, amorphous structure and mechanical properties. Refer to Jewellery for metallic-glass metallurgy."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — ZERODUR glass-ceramic",
+              "url": "https://www.schott.com/en-us/products/zerodur-p1000269"
+            },
+            {
+              "title": "Caltech — Atomic Fractals in Metallic Glasses",
+              "url": "https://www.caltech.edu/about/news/atomic-fractals-metallic-glasses-47917"
+            },
+            {
+              "title": "Caltech — Johnson research",
+              "url": "https://www.its.caltech.edu/~matsci/wlj/wlj_research.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-optical-refraction",
+          "title": {
+            "fr": "Réfraction, dispersion et aberrations chromatiques",
+            "en": "Refraction, dispersion and chromatic aberrations"
+          },
+          "body": {
+            "fr": "Pour deux milieux isotropes transparents, n1 sin(theta1)=n2 sin(theta2), angles mesurés à la normale. L'indice dépend de la longueur d'onde et de la température. Le nombre d'Abbe caractérise conventionnellement une dispersion entre raies définies ; il ne décrit pas tout le spectre. Distinguer angle de réfraction, foyer et aberration chromatique. Comparer les fiches de verre dans la même convention et à la même température.",
+            "en": "For two isotropic transparent media, n1 sin(theta1)=n2 sin(theta2), angles measured from the normal. Index depends on wavelength and temperature. Abbe number conventionally characterises dispersion between defined spectral lines; it does not describe the entire spectrum. Distinguish refraction angle, focus and chromatic aberration. Compare glass data using matching conventions and temperatures."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — Optical glass",
+              "url": "https://www.schott.com/en-us/products/optical-glass"
+            },
+            {
+              "title": "OpenStax — Refraction",
+              "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+            },
+            {
+              "title": "OpenStax — University Physics, geometrical optics summary",
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/1-summary"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-optical-polarisation",
+          "title": {
+            "fr": "Polarisation, biréfringence et contraintes résiduelles",
+            "en": "Polarisation, birefringence and residual stress"
+          },
+          "body": {
+            "fr": "Un verre isotrope non contraint et un cristal anisotrope ne présentent pas nécessairement les mêmes indices selon la polarisation. Le saphir est cristallin ; des contraintes peuvent induire une biréfringence dans un verre. Distinguer retard optique, épaisseur, orientation et coefficient photoélastique. Une observation entre polariseurs croisés est qualitative si ces paramètres ne sont pas calibrés. Documenter l'éclairage et les conventions avant de déduire une contrainte.",
+            "en": "Unstressed isotropic glass and anisotropic crystals need not have the same indices for different polarisations. Sapphire is crystalline; stresses can induce birefringence in glass. Distinguish optical retardance, thickness, orientation and photoelastic coefficient. Crossed-polariser observation is qualitative unless these parameters are calibrated. Record illumination and conventions before inferring stress."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — Optical glass",
+              "url": "https://www.schott.com/en-us/products/optical-glass"
+            },
+            {
+              "title": "OpenStax — University Physics, geometrical optics summary",
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/1-summary"
+            },
+            {
+              "title": "Edmund Optics — Common Laser Optics Materials",
+              "url": "https://www.edmundoptics.com/knowledge-center/application-notes/lasers/common-laser-optics-materials/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-optical-finishing",
+          "title": {
+            "fr": "Lentilles, taille et polissage optique de précision",
+            "en": "Lenses, grinding and precision optical polishing"
+          },
+          "body": {
+            "fr": "Distinguer courbure nominale, erreur de forme, rugosité, rayures, piqûres, transmission et front d'onde. Le polissage doit être évalué à l'échelle appropriée : un aspect brillant ne garantit ni une forme optique exacte ni une rugosité nanométrique. Les asphères ajoutent des degrés de liberté de conception et de mesure. Comparer relevés de forme, état de surface et résultats optiques selon des critères séparés ; les notices de tolérances ne remplacent pas les normes ou une réception métrologique.",
+            "en": "Distinguish nominal curvature, figure error, roughness, scratches, digs, transmission and wavefront. Polishing requires assessment at the appropriate scale: gloss guarantees neither accurate optical figure nor nanometric roughness. Aspheres add design and measurement degrees of freedom. Compare figure, surface and optical results using separate criteria; tolerance guides replace neither standards nor metrological acceptance."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — Optical glass",
+              "url": "https://www.schott.com/en-us/products/optical-glass"
+            },
+            {
+              "title": "Edmund Optics — Understanding Optical Specifications",
+              "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/understanding-optical-specifications"
+            },
+            {
+              "title": "Edmund Optics — All About Aspheric Lenses",
+              "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/all-about-aspheric-lenses"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-fiber-waveguides",
+          "title": {
+            "fr": "Fibres optiques et guides d'ondes",
+            "en": "Optical fibres and waveguides"
+          },
+          "body": {
+            "fr": "Le cœur et la gaine d'une fibre conventionnelle présentent des indices distincts. Pour une fibre à saut d'indice faiblement guidante, dans l'air, NA≈sqrt(n_core²−n_clad²) ; cette formule ne suffit pas à décrire tous les modes ni toutes les architectures. Distinguer atténuation, dispersion modale, dispersion chromatique et pertes par courbure. La gaine protectrice, les connecteurs et le conditionnement peuvent limiter la tenue thermique bien avant le verre lui-même. Définir les conditions et le budget de pertes d'une liaison industrielle.",
+            "en": "The core and cladding of a conventional fibre have different indices. For a weakly guiding step-index fibre in air, NA≈sqrt(n_core²−n_clad²); this formula does not describe all modes or architectures. Distinguish attenuation, modal dispersion, chromatic dispersion and bending loss. Protective coatings, connectors and packaging can limit thermal endurance long before the glass. Define conditions and loss budget for an industrial link."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — Refraction",
+              "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+            },
+            {
+              "title": "Corning — How It Works: Optical Fiber",
+              "url": "https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-optical-fiber.html"
+            },
+            {
+              "title": "RP Photonics — Numerical Aperture",
+              "url": "https://www.rp-photonics.com/numerical_aperture.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-fiber-sensors",
+          "title": {
+            "fr": "Capteurs photoniques : réseaux de Bragg, température et déformation",
+            "en": "Photonic sensors: Bragg gratings, temperature and strain"
+          },
+          "body": {
+            "fr": "Un réseau de Bragg dans une fibre réfléchit une bande liée à l'indice effectif et à la période : lambda_B≈2 n_eff Lambda en première approximation. Température et déformation modifient ces paramètres, créant une sensibilité croisée. Les travaux NIST traitent de la dérive des capteurs ; les réseaux régénérés font l'objet de recherches à haute température. Distinguer capteur nu, packaging, interrogateur distant et calibration. Aucun seuil thermique générique ou dispositif Lux Ferox opérationnel n'est établi.",
+            "en": "A fibre Bragg grating reflects a band related to effective index and grating period: lambda_B≈2 n_eff Lambda to first approximation. Temperature and strain change these parameters, creating cross-sensitivity. NIST studies sensor drift; regenerated gratings are investigated at high temperature. Distinguish bare sensor, packaging, remote interrogator and calibration. No generic thermal threshold or operational Lux Ferox device is established."
+          },
+          "sources": [
+            {
+              "title": "NIST — Fiber Bragg Grating Based Thermometry",
+              "url": "https://www.nist.gov/publications/fiber-bragg-grating-based-thermometry"
+            },
+            {
+              "title": "NIST — Hooked on Photonics? Math to the Rescue",
+              "url": "https://www.nist.gov/news-events/news/2022/09/hooked-photonics-math-rescue"
+            },
+            {
+              "title": "Optica — Regenerated fiber Bragg grating temperature sensor",
+              "url": "https://opg.optica.org/jot/abstract.cfm?uri=jot-91-5-330"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-photosensitive-glass",
+          "title": {
+            "fr": "Verres photosensibles et microstructuration",
+            "en": "Photosensitive glass and microstructuring"
+          },
+          "body": {
+            "fr": "Distinguer modification optique réversible et transformation structurale durable. Les verres photostructurables tels que FOTURAN II permettent une transformation sélective de zones exposées, exploitée pour obtenir des microstructures. Les contraintes de résolution, géométrie, retrait et compatibilité sont spécifiques au matériau et au procédé. Décrire le mécanisme et les applications civiles de microfluidique ou d'intégration optique ; aucune procédure chimique ni qualification de microfabrication n'est fournie.",
+            "en": "Distinguish reversible optical modification from lasting structural transformation. Photo-structurable glasses such as FOTURAN II permit selective transformation of exposed regions, exploited to create microstructures. Resolution, geometry, shrinkage and compatibility constraints are material- and process-specific. Describe the mechanism and civilian microfluidic or optical integration applications; no chemical procedure or microfabrication qualification is provided."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — FOTURAN II",
+              "url": "https://www.schott.com/fr-fr/products/foturan-2-p1000321"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-chromic-glass",
+          "title": {
+            "fr": "Photochromisme et électrochromisme",
+            "en": "Photochromism and electrochromism"
+          },
+          "body": {
+            "fr": "Le photochromisme est une modification réversible d'absorption sous illumination ; certains verres utilisent des nanocristaux d'halogénures d'argent. L'électrochromisme est commandé électriquement par un changement d'état du matériau actif ; des dispositifs modulent transmission ou réflexion. Comparer spectre, temps de réponse, cyclabilité, hystérésis, consommation et stabilité thermique. Une protection visuelle dynamique ne remplace pas un filtre de sécurité certifié, et les performances d'un vitrage architectural ne se transposent pas automatiquement à un robot.",
+            "en": "Photochromism is a reversible absorption change under illumination; some glasses use silver-halide nanocrystals. Electrochromism is electrically driven by changes in the active material state; devices modulate transmission or reflection. Compare spectra, response time, cycling, hysteresis, consumption and thermal stability. Dynamic visual protection does not replace a certified safety filter, and architectural glazing performance does not automatically transfer to robots."
+          },
+          "sources": [
+            {
+              "title": "Corning — Photochromic glass lenses",
+              "url": "https://www.corning.com/asean/en/products/advanced-optics/product-materials/specialty-glass-and-glass-ceramics/ophthalmic-glass/photochromism.html"
+            },
+            {
+              "title": "US DOE — Dynamic Windows",
+              "url": "https://www.energy.gov/cmei/buildings/articles/dynamic-windows"
+            },
+            {
+              "title": "Fraunhofer IST — Transparent Conductive Oxides",
+              "url": "https://www.ist.fraunhofer.de/en/expertise/optical-systems-applications/optical-electrical-systems/transparent-conductive-oxides.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-conductive-glass",
+          "title": {
+            "fr": "Verres conducteurs et couches fonctionnelles",
+            "en": "Conductive glazing and functional coatings"
+          },
+          "body": {
+            "fr": "Les oxydes conducteurs transparents tels que ITO et certains ZnO dopés combinent transport électrique et transmission dans une bande définie. La résistance carrée, la transmittance spectrale et l'adhésion caractérisent des fonctions distinctes ; diminuer la résistance n'améliore pas nécessairement la transparence. Les couches chauffantes, électrodes et revêtements à faible émissivité exigent des critères différents. Documenter support, couche, épaisseur, vieillissement et mesures avant d'évaluer une interface robotique.",
+            "en": "Transparent conductive oxides such as ITO and selected doped ZnO combine electrical transport and transmission over a defined band. Sheet resistance, spectral transmittance and adhesion describe different functions; lower resistance does not necessarily improve transparency. Heating layers, electrodes and low-emissivity coatings require different criteria. Record substrate, coating, thickness, ageing and measurements before evaluating a robotic interface."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer IST — Transparent Conductive Oxides",
+              "url": "https://www.ist.fraunhofer.de/en/expertise/optical-systems-applications/optical-electrical-systems/transparent-conductive-oxides.html"
+            },
+            {
+              "title": "Advanced Energy Materials Laboratory — Transparent Conducting Oxides",
+              "url": "https://aeml.mines.edu/research/transparent-conducting-oxides/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-spectral-windows",
+          "title": {
+            "fr": "Fenêtres optiques pour capteurs haute température",
+            "en": "Optical windows for high-temperature sensors"
+          },
+          "body": {
+            "fr": "Séparer bande visible, proche infrarouge et infrarouge thermique. Une fenêtre doit être sélectionnée pour le spectre du détecteur, sa transmission à température réelle, ses traitements de surface, ses contraintes de montage et son environnement. Silice fondue, saphir et germanium sont des familles différentes, non interchangeables. Le germanium est un semi-conducteur cristallin, non un verre. Les guides industriels donnent des plages dépendant du grade et de l'épaisseur. Pour un robot de forge, documenter poussières, projections, dérive et état sûr ; aucune fenêtre ni architecture n'est certifiée.",
+            "en": "Separate visible, near-infrared and thermal infrared bands. Select a window for detector spectrum, transmission at actual temperature, coatings, mounting stresses and environment. Fused silica, sapphire and germanium are different, non-interchangeable families. Germanium is a crystalline semiconductor, not glass. Industrial guides give grade- and thickness-dependent bands. For a forge robot, document dust, splashes, drift and safe state; no window or architecture is certified."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — Optical glass",
+              "url": "https://www.schott.com/en-us/products/optical-glass"
+            },
+            {
+              "title": "Corning — High Purity Fused Silica",
+              "url": "https://www.corning.com/emea/fr/products/advanced-optics/product-materials/semiconductor-laser-optic-components/high-purity-fused-silica.html"
+            },
+            {
+              "title": "Edmund Optics — Understanding Optical Windows",
+              "url": "https://www.edmundoptics.eu/knowledge-center/application-notes/optics/understanding-optical-windows"
+            },
+            {
+              "title": "Edmund Optics — Common Laser Optics Materials",
+              "url": "https://www.edmundoptics.com/knowledge-center/application-notes/lasers/common-laser-optics-materials/"
+            },
+            {
+              "title": "NIST — Radiation Thermometry",
+              "url": "https://www.nist.gov/programs-projects/radiation-thermometry"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-radiation-thermometry",
+          "title": {
+            "fr": "Thermographie, pyrométrie et émissivité spectrale",
+            "en": "Thermography, pyrometry and spectral emissivity"
+          },
+          "body": {
+            "fr": "Un radiomètre mesure une luminance dans une bande, pas directement une température. Dans un modèle simplifié, la luminance émise est epsilon(lambda,T) fois la luminance du corps noir ; les réflexions, transmissions et contributions du trajet optique s'ajoutent. Un métal brillant peut refléter un environnement chaud et fausser la mesure. La thermographie fournit des cartes apparentes à convertir par étalonnage et hypothèses ; la pyrométrie ne dispense pas de connaître l'émissivité. Évaluer incertitude, saturation et transmission de la fenêtre. Le NIST documente des étalons et les difficultés des mesures sur métaux.",
+            "en": "A radiometer measures radiance in a band, not temperature directly. In a simplified model, emitted radiance is epsilon(lambda,T) times blackbody radiance; reflections, transmission and optical path contributions are added. Shiny metal may reflect hot surroundings and bias measurement. Thermography produces apparent maps converted using calibration and assumptions; pyrometry does not remove emissivity dependence. Assess uncertainty, saturation and window transmission. NIST documents standards and difficulties of measurements on metals."
+          },
+          "sources": [
+            {
+              "title": "NIST — Radiation Thermometry",
+              "url": "https://www.nist.gov/programs-projects/radiation-thermometry"
+            },
+            {
+              "title": "NIST — Calibration and Measurement Procedures for a High Magnification Thermal Camera",
+              "url": "https://www.nist.gov/publications/calibration-and-measurement-procedures-high-magnification-thermal-camera"
+            },
+            {
+              "title": "NIST — Characterization of Uncertainties When Measuring Metal Cutting Temperatures",
+              "url": "https://www.nist.gov/publications/characterization-uncertainties-when-measuring-metal-cutting-temperatures-using-infrared"
+            },
+            {
+              "title": "NIST — System for infrared spectral emittance of materials",
+              "url": "https://www.nist.gov/laboratories/tools-instruments/system-infrared-spectral-emittance-materials"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-stained-glass",
+          "title": {
+            "fr": "Vitrail, peinture sur verre et lumière transmise",
+            "en": "Stained glass, glass painting and transmitted light"
+          },
+          "body": {
+            "fr": "Distinguer verre coloré dans la masse, couches peintes, assemblage de pièces et éclairage. La couleur observée dépend du spectre incident et de la transmission ; des zones paraissant semblables sous une lampe peuvent diverger sous une autre. Le vitrail associe géométrie, supports et interfaces, avec exigences structurelles propres aux installations. Les guides du Corning Museum introduisent histoire et techniques. Documenter pièces, joints, orientation et lumière ; les ouvrages patrimoniaux exigent une conservation qualifiée.",
+            "en": "Distinguish body-coloured glass, painted layers, assembled pieces and illumination. Observed colour depends on incident spectrum and transmission; regions appearing similar under one lamp may differ under another. Stained glass combines geometry, supports and interfaces with installation-specific structural requirements. Corning Museum guides introduce history and techniques. Record pieces, joints, orientation and lighting; heritage works require qualified conservation."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — University Physics, geometrical optics summary",
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/1-summary"
+            },
+            {
+              "title": "Corning Museum — Stained and Painted Glass",
+              "url": "https://libguides.cmog.org/stainedglass"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-pate-crystal-engraving",
+          "title": {
+            "fr": "Pâte de verre, cristallerie et gravure à froid",
+            "en": "Pâte de verre, crystal glass and cold engraving"
+          },
+          "body": {
+            "fr": "La pâte de verre moderne exploite des particules vitreuses consolidées dans une forme ; porosité, interfaces et taille des grains modifient la diffusion. Le terme commercial cristal ne signifie pas réseau cristallin ; le verre au plomb est une famille historique, avec exigences sanitaires propres à l'usage. La taille et la gravure modifient surface, réfraction et contraste. Distinguer gravure décorative et polissage optique de précision. Renvoyer au corpus Gravure pour les outils ; documenter composition et état de surface, sans supposer aptitude alimentaire.",
+            "en": "Modern pâte de verre uses glass particles consolidated into shape; porosity, interfaces and particle size alter scattering. Commercial crystal does not mean crystalline lattice; lead glass is a historic family with use-specific health requirements. Cutting and engraving change surface, refraction and contrast. Distinguish decorative engraving from precision optical polishing. Refer to Engraving for tools; record composition and finish without assuming food-contact suitability."
+          },
+          "sources": [
+            {
+              "title": "Edmund Optics — Understanding Optical Specifications",
+              "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/understanding-optical-specifications"
+            },
+            {
+              "title": "Corning Museum — Pâte de Verre",
+              "url": "https://libguides.cmog.org/patedeverre"
+            },
+            {
+              "title": "Corning Museum — Pâte de Verre Techniques",
+              "url": "https://libguides.cmog.org/patedeverre/techniques"
+            },
+            {
+              "title": "Corning Museum — Lead glass",
+              "url": "https://allaboutglass.cmog.org/definition/lead-glass"
+            },
+            {
+              "title": "Corning Museum — Plaque with Gilt Frame",
+              "url": "https://glasscollection.cmog.org/objects/31375"
+            },
+            {
+              "title": "Corning Museum — Journal of Glass Studies 51",
+              "url": "https://info.cmog.org/publication/journal-glass-studies-vol-51"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-glass-additive",
+          "title": {
+            "fr": "Fabrication additive du verre et optique géométrique",
+            "en": "Glass additive manufacturing and geometric optics"
+          },
+          "body": {
+            "fr": "G3DP et G3DP2 du MIT démontrent l'extrusion de verre chaud pour des objets transparents et des formes architecturales. La transparence apparente n'est pas une qualification optique : interfaces, ondulations, bulles, contraintes et géométrie affectent diffusion et front d'onde. Distinguer impression de matière vitreuse chaude, consolidation d'une suspension et autres voies additives. Comparer modèle, dimensions, transmission spectrale et défauts ; documenter refroidissement et recuit. Aucun procédé réel n'a été exécuté dans le cadre du corpus.",
+            "en": "MIT G3DP and G3DP2 demonstrate hot-glass extrusion for transparent objects and architectural forms. Apparent transparency is not optical qualification: interfaces, waviness, bubbles, stress and geometry affect scattering and wavefront. Distinguish hot-glass printing, suspension consolidation and other additive routes. Compare model, dimensions, spectral transmission and flaws; record cooling and annealing. No actual process was run for this corpus."
+          },
+          "sources": [
+            {
+              "title": "MIT Media Lab — Glass I",
+              "url": "https://www.media.mit.edu/projects/g3p/overview/"
+            },
+            {
+              "title": "MIT — Additive Manufacturing of Optically Transparent Glass",
+              "url": "https://dspace.mit.edu/entities/publication/b893bfe8-8cd0-40ec-99ae-77c000896d4a"
+            },
+            {
+              "title": "MIT Media Lab — Glass II",
+              "url": "https://www.media.mit.edu/projects/g3p-II/overview/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-optical-system-validation",
+          "title": {
+            "fr": "Chaîne sensorielle robotique : étalonnage et validation",
+            "en": "Robotic sensing chain: calibration and validation"
+          },
+          "body": {
+            "fr": "Décrire source lumineuse ou radiative, trajet, fenêtre, optique, détecteur, acquisition et conversion. L'étalonnage doit couvrir la chaîne complète avec références adaptées, incluant la dérive thermique et les changements d'état de surface. Une fibre peut déporter une partie de l'électronique hors d'une zone chaude mais ne résout pas la protection des interfaces. Séparer observation, estimation et décision ; prévoir mesure indépendante, signal invalide et état sûr. Les passerelles Organum, Energia et robotique restent documentaires, sans interface implémentée.",
+            "en": "Describe luminous or radiative source, path, window, optics, detector, acquisition and conversion. Calibration must cover the complete chain with suitable references, including thermal drift and surface state changes. A fibre can relocate part of the electronics outside a hot zone but does not solve interface protection. Separate observation, estimation and decision; provide independent measurement, invalid-signal handling and safe state. Organum, Energia and robotics links remain documentary, without implemented interfaces."
+          },
+          "sources": [
+            {
+              "title": "SCHOTT — Optical glass",
+              "url": "https://www.schott.com/en-us/products/optical-glass"
+            },
+            {
+              "title": "Edmund Optics — Understanding Optical Windows",
+              "url": "https://www.edmundoptics.eu/knowledge-center/application-notes/optics/understanding-optical-windows"
+            },
+            {
+              "title": "NIST — Fiber Bragg Grating Based Thermometry",
+              "url": "https://www.nist.gov/publications/fiber-bragg-grating-based-thermometry"
+            },
+            {
+              "title": "NIST — Hooked on Photonics? Math to the Rescue",
+              "url": "https://www.nist.gov/news-events/news/2022/09/hooked-photonics-math-rescue"
+            },
+            {
+              "title": "NIST — Radiation Thermometry",
+              "url": "https://www.nist.gov/programs-projects/radiation-thermometry"
+            },
+            {
+              "title": "NIST — Calibration and Measurement Procedures for a High Magnification Thermal Camera",
+              "url": "https://www.nist.gov/publications/calibration-and-measurement-procedures-high-magnification-thermal-camera"
+            },
+            {
+              "title": "NIST — Characterization of Uncertainties When Measuring Metal Cutting Temperatures",
+              "url": "https://www.nist.gov/publications/characterization-uncertainties-when-measuring-metal-cutting-temperatures-using-infrared"
+            }
+          ]
         }
       ],
       "resources": [
@@ -32843,6 +33491,474 @@
           "description": {
             "fr": "Exemple de protection optique en silice fondue refroidie par air.",
             "en": "Example of air-cooled fused-silica optical protection."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-1",
+          "title": "SCHOTT — Optical glass",
+          "url": "https://www.schott.com/en-us/products/optical-glass",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Index des informations techniques TIE : dispersion, homogénéité, contraintes, transmission et propriétés thermiques.",
+            "en": "Index of TIE technical information: dispersion, homogeneity, stress, transmission and thermal properties."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-2",
+          "title": "SCHOTT — BOROFLOAT technical details",
+          "url": "https://www.schott.com/en-us/products/borofloat/technical-details?tab=5b5dab237da04b079ce9dbc06fcc0f24",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Caractéristiques déclarées d'un borosilicate commercial.",
+            "en": "Declared properties of a commercial borosilicate."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-3",
+          "title": "Corning — High Purity Fused Silica",
+          "url": "https://www.corning.com/emea/fr/products/advanced-optics/product-materials/semiconductor-laser-optic-components/high-purity-fused-silica.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Famille de silices fondues de haute pureté ; données fabricant.",
+            "en": "High-purity fused silica family; manufacturer data."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-4",
+          "title": "Corning — Gorilla Glass FAQ",
+          "url": "https://www.corning.com/gorillaglass/worldwide/en/faqs.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Aluminosilicates et renforcement chimique par échange ionique.",
+            "en": "Aluminosilicates and chemical strengthening by ion exchange."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-5",
+          "title": "SCHOTT — ZERODUR glass-ceramic",
+          "url": "https://www.schott.com/en-us/products/zerodur-p1000269",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Vitrocéramique à très faible dilatation ; spécifications propres au produit.",
+            "en": "Very low expansion glass-ceramic; product-specific specifications."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-6",
+          "title": "Caltech — Atomic Fractals in Metallic Glasses",
+          "url": "https://www.caltech.edu/about/news/atomic-fractals-metallic-glasses-47917",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Présentation de recherches sur la structure des alliages amorphes.",
+            "en": "Research summary on amorphous alloy structure."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-7",
+          "title": "Caltech — Johnson research",
+          "url": "https://www.its.caltech.edu/~matsci/wlj/wlj_research.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Recherche sur verres métalliques massifs et composites.",
+            "en": "Research on bulk metallic glasses and composites."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-8",
+          "title": "OpenStax — Refraction",
+          "url": "https://openstax.org/books/physics/pages/16-2-refraction",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Loi de Snell-Descartes, indice et réflexion totale.",
+            "en": "Snell's law, refractive index and total internal reflection."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-9",
+          "title": "OpenStax — University Physics, geometrical optics summary",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/1-summary",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Réflexion, dispersion et polarisation.",
+            "en": "Reflection, dispersion and polarisation."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-10",
+          "title": "Edmund Optics — Understanding Optical Specifications",
+          "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/understanding-optical-specifications",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Distinction forme, rugosité, rayures et défauts.",
+            "en": "Distinction between figure, roughness, scratches and defects."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-11",
+          "title": "Edmund Optics — All About Aspheric Lenses",
+          "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/all-about-aspheric-lenses",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Lentilles asphériques et tolérances ; guide fabricant.",
+            "en": "Aspheric lenses and tolerances; manufacturer guide."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-12",
+          "title": "Edmund Optics — Understanding Optical Windows",
+          "url": "https://www.edmundoptics.eu/knowledge-center/application-notes/optics/understanding-optical-windows",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Comparaison spectrale, mécanique et thermique des substrats.",
+            "en": "Spectral, mechanical and thermal substrate comparison."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-13",
+          "title": "Edmund Optics — Common Laser Optics Materials",
+          "url": "https://www.edmundoptics.com/knowledge-center/application-notes/lasers/common-laser-optics-materials/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Transmission spectrale et biréfringence de matériaux optiques.",
+            "en": "Spectral transmission and birefringence of optical materials."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-14",
+          "title": "Corning — How It Works: Optical Fiber",
+          "url": "https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-optical-fiber.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Cœur, gaine et guidage optique.",
+            "en": "Core, cladding and optical guidance."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-15",
+          "title": "RP Photonics — Numerical Aperture",
+          "url": "https://www.rp-photonics.com/numerical_aperture.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Ouverture numérique et limites de l'approximation géométrique.",
+            "en": "Numerical aperture and limits of the geometrical approximation."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-16",
+          "title": "NIST — Fiber Bragg Grating Based Thermometry",
+          "url": "https://www.nist.gov/publications/fiber-bragg-grating-based-thermometry",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice de publication sur thermométrie photonique.",
+            "en": "Publication record on photonic thermometry."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-17",
+          "title": "NIST — Hooked on Photonics? Math to the Rescue",
+          "url": "https://www.nist.gov/news-events/news/2022/09/hooked-photonics-math-rescue",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Dérive à long terme de capteurs à réseaux de Bragg.",
+            "en": "Long-term drift of Bragg grating sensors."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-18",
+          "title": "Optica — Regenerated fiber Bragg grating temperature sensor",
+          "url": "https://opg.optica.org/jot/abstract.cfm?uri=jot-91-5-330",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Résumé de recherche sur un capteur à haute température ; performance propre au montage étudié.",
+            "en": "Research abstract on a high-temperature sensor; performance specific to the studied setup."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-19",
+          "title": "SCHOTT — FOTURAN II",
+          "url": "https://www.schott.com/fr-fr/products/foturan-2-p1000321",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Exemple industriel de verre photostructurable.",
+            "en": "Industrial example of photo-structurable glass."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-20",
+          "title": "Corning — Photochromic glass lenses",
+          "url": "https://www.corning.com/asean/en/products/advanced-optics/product-materials/specialty-glass-and-glass-ceramics/ophthalmic-glass/photochromism.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Mécanisme des verres photochromiques à halogénures d'argent.",
+            "en": "Mechanism of silver-halide photochromic glass."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-21",
+          "title": "US DOE — Dynamic Windows",
+          "url": "https://www.energy.gov/cmei/buildings/articles/dynamic-windows",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Projet de dispositif électrochrome à réflectance commutable.",
+            "en": "Switchable-reflectance electrochromic device project."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-22",
+          "title": "Fraunhofer IST — Transparent Conductive Oxides",
+          "url": "https://www.ist.fraunhofer.de/en/expertise/optical-systems-applications/optical-electrical-systems/transparent-conductive-oxides.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Couches conductrices transparentes, chauffage et dispositifs optoélectroniques.",
+            "en": "Transparent conducting coatings, heating and optoelectronic devices."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-23",
+          "title": "Advanced Energy Materials Laboratory — Transparent Conducting Oxides",
+          "url": "https://aeml.mines.edu/research/transparent-conducting-oxides/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Familles ITO, ZnO et autres oxydes ; compromis de propriétés.",
+            "en": "ITO, ZnO and other oxide families; property tradeoffs."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-24",
+          "title": "NIST — Radiation Thermometry",
+          "url": "https://www.nist.gov/programs-projects/radiation-thermometry",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Étalons de luminance et mesure radiométrique.",
+            "en": "Radiance standards and radiometric measurement."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-25",
+          "title": "NIST — Calibration and Measurement Procedures for a High Magnification Thermal Camera",
+          "url": "https://www.nist.gov/publications/calibration-and-measurement-procedures-high-magnification-thermal-camera",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice de rapport sur étalonnage et émissivité.",
+            "en": "Report record on calibration and emissivity."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-26",
+          "title": "NIST — Characterization of Uncertainties When Measuring Metal Cutting Temperatures",
+          "url": "https://www.nist.gov/publications/characterization-uncertainties-when-measuring-metal-cutting-temperatures-using-infrared",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice sur les incertitudes de thermographie des métaux.",
+            "en": "Record on uncertainty in metal thermography."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-27",
+          "title": "NIST — System for infrared spectral emittance of materials",
+          "url": "https://www.nist.gov/laboratories/tools-instruments/system-infrared-spectral-emittance-materials",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Installation de mesure de l'émissivité spectrale.",
+            "en": "Facility for spectral emissivity measurement."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-28",
+          "title": "Corning Museum — Stained and Painted Glass",
+          "url": "https://libguides.cmog.org/stainedglass",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Guide bibliographique sur vitrail et peinture sur verre.",
+            "en": "Bibliographic guide to stained and painted glass."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-29",
+          "title": "Corning Museum — Pâte de Verre",
+          "url": "https://libguides.cmog.org/patedeverre",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Guide historique et technique sur la pâte de verre.",
+            "en": "Historical and technical guide to pâte de verre."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-30",
+          "title": "Corning Museum — Pâte de Verre Techniques",
+          "url": "https://libguides.cmog.org/patedeverre/techniques",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Bibliographie des techniques de fabrication.",
+            "en": "Bibliography of fabrication techniques."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-31",
+          "title": "Corning Museum — Lead glass",
+          "url": "https://allaboutglass.cmog.org/definition/lead-glass",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Définition du verre au plomb et du cristal commercial.",
+            "en": "Definition of lead glass and commercial crystal."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-32",
+          "title": "Corning Museum — Plaque with Gilt Frame",
+          "url": "https://glasscollection.cmog.org/objects/31375",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice d'objet en verre poli et gravé à la roue et à la pointe.",
+            "en": "Object record of polished glass engraved by wheel and point."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-33",
+          "title": "Corning Museum — Journal of Glass Studies 51",
+          "url": "https://info.cmog.org/publication/journal-glass-studies-vol-51",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Sommaire et notices sur décoration vénitienne et verre au plomb.",
+            "en": "Contents and records on Venetian decoration and lead glass."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-34",
+          "title": "MIT Media Lab — Glass I",
+          "url": "https://www.media.mit.edu/projects/g3p/overview/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Démonstrateur G3DP de fabrication additive du verre.",
+            "en": "G3DP glass additive manufacturing demonstrator."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-35",
+          "title": "MIT — Additive Manufacturing of Optically Transparent Glass",
+          "url": "https://dspace.mit.edu/entities/publication/b893bfe8-8cd0-40ec-99ae-77c000896d4a",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice de l'article de 2015, DOI 10.1089/3dp.2015.0021.",
+            "en": "Record of the 2015 paper, DOI 10.1089/3dp.2015.0021."
+          }
+        },
+        {
+          "id": "glass-ceramics-optics-36",
+          "title": "MIT Media Lab — Glass II",
+          "url": "https://www.media.mit.edu/projects/g3p-II/overview/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Extension G3DP2 à des applications de plus grande échelle.",
+            "en": "G3DP2 extension to larger-scale applications."
           }
         }
       ]

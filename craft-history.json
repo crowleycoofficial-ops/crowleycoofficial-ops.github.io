@@ -1,5 +1,5 @@
 {
-  "version": "0.3.20",
+  "version": "0.3.21",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -7278,6 +7278,150 @@
         {
           "title": "Corning Museum — FAQ",
           "url": "https://info.cmog.org/frequently-asked-questions"
+        },
+        {
+          "title": "SCHOTT — Optical glass",
+          "url": "https://www.schott.com/en-us/products/optical-glass"
+        },
+        {
+          "title": "SCHOTT — BOROFLOAT technical details",
+          "url": "https://www.schott.com/en-us/products/borofloat/technical-details?tab=5b5dab237da04b079ce9dbc06fcc0f24"
+        },
+        {
+          "title": "Corning — High Purity Fused Silica",
+          "url": "https://www.corning.com/emea/fr/products/advanced-optics/product-materials/semiconductor-laser-optic-components/high-purity-fused-silica.html"
+        },
+        {
+          "title": "Corning — Gorilla Glass FAQ",
+          "url": "https://www.corning.com/gorillaglass/worldwide/en/faqs.html"
+        },
+        {
+          "title": "SCHOTT — ZERODUR glass-ceramic",
+          "url": "https://www.schott.com/en-us/products/zerodur-p1000269"
+        },
+        {
+          "title": "Caltech — Atomic Fractals in Metallic Glasses",
+          "url": "https://www.caltech.edu/about/news/atomic-fractals-metallic-glasses-47917"
+        },
+        {
+          "title": "Caltech — Johnson research",
+          "url": "https://www.its.caltech.edu/~matsci/wlj/wlj_research.html"
+        },
+        {
+          "title": "OpenStax — Refraction",
+          "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+        },
+        {
+          "title": "OpenStax — University Physics, geometrical optics summary",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/1-summary"
+        },
+        {
+          "title": "Edmund Optics — Understanding Optical Specifications",
+          "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/understanding-optical-specifications"
+        },
+        {
+          "title": "Edmund Optics — All About Aspheric Lenses",
+          "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/all-about-aspheric-lenses"
+        },
+        {
+          "title": "Edmund Optics — Understanding Optical Windows",
+          "url": "https://www.edmundoptics.eu/knowledge-center/application-notes/optics/understanding-optical-windows"
+        },
+        {
+          "title": "Edmund Optics — Common Laser Optics Materials",
+          "url": "https://www.edmundoptics.com/knowledge-center/application-notes/lasers/common-laser-optics-materials/"
+        },
+        {
+          "title": "Corning — How It Works: Optical Fiber",
+          "url": "https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-optical-fiber.html"
+        },
+        {
+          "title": "RP Photonics — Numerical Aperture",
+          "url": "https://www.rp-photonics.com/numerical_aperture.html"
+        },
+        {
+          "title": "NIST — Fiber Bragg Grating Based Thermometry",
+          "url": "https://www.nist.gov/publications/fiber-bragg-grating-based-thermometry"
+        },
+        {
+          "title": "NIST — Hooked on Photonics? Math to the Rescue",
+          "url": "https://www.nist.gov/news-events/news/2022/09/hooked-photonics-math-rescue"
+        },
+        {
+          "title": "Optica — Regenerated fiber Bragg grating temperature sensor",
+          "url": "https://opg.optica.org/jot/abstract.cfm?uri=jot-91-5-330"
+        },
+        {
+          "title": "SCHOTT — FOTURAN II",
+          "url": "https://www.schott.com/fr-fr/products/foturan-2-p1000321"
+        },
+        {
+          "title": "Corning — Photochromic glass lenses",
+          "url": "https://www.corning.com/asean/en/products/advanced-optics/product-materials/specialty-glass-and-glass-ceramics/ophthalmic-glass/photochromism.html"
+        },
+        {
+          "title": "US DOE — Dynamic Windows",
+          "url": "https://www.energy.gov/cmei/buildings/articles/dynamic-windows"
+        },
+        {
+          "title": "Fraunhofer IST — Transparent Conductive Oxides",
+          "url": "https://www.ist.fraunhofer.de/en/expertise/optical-systems-applications/optical-electrical-systems/transparent-conductive-oxides.html"
+        },
+        {
+          "title": "Advanced Energy Materials Laboratory — Transparent Conducting Oxides",
+          "url": "https://aeml.mines.edu/research/transparent-conducting-oxides/"
+        },
+        {
+          "title": "NIST — Radiation Thermometry",
+          "url": "https://www.nist.gov/programs-projects/radiation-thermometry"
+        },
+        {
+          "title": "NIST — Calibration and Measurement Procedures for a High Magnification Thermal Camera",
+          "url": "https://www.nist.gov/publications/calibration-and-measurement-procedures-high-magnification-thermal-camera"
+        },
+        {
+          "title": "NIST — Characterization of Uncertainties When Measuring Metal Cutting Temperatures",
+          "url": "https://www.nist.gov/publications/characterization-uncertainties-when-measuring-metal-cutting-temperatures-using-infrared"
+        },
+        {
+          "title": "NIST — System for infrared spectral emittance of materials",
+          "url": "https://www.nist.gov/laboratories/tools-instruments/system-infrared-spectral-emittance-materials"
+        },
+        {
+          "title": "Corning Museum — Stained and Painted Glass",
+          "url": "https://libguides.cmog.org/stainedglass"
+        },
+        {
+          "title": "Corning Museum — Pâte de Verre",
+          "url": "https://libguides.cmog.org/patedeverre"
+        },
+        {
+          "title": "Corning Museum — Pâte de Verre Techniques",
+          "url": "https://libguides.cmog.org/patedeverre/techniques"
+        },
+        {
+          "title": "Corning Museum — Lead glass",
+          "url": "https://allaboutglass.cmog.org/definition/lead-glass"
+        },
+        {
+          "title": "Corning Museum — Plaque with Gilt Frame",
+          "url": "https://glasscollection.cmog.org/objects/31375"
+        },
+        {
+          "title": "Corning Museum — Journal of Glass Studies 51",
+          "url": "https://info.cmog.org/publication/journal-glass-studies-vol-51"
+        },
+        {
+          "title": "MIT Media Lab — Glass I",
+          "url": "https://www.media.mit.edu/projects/g3p/overview/"
+        },
+        {
+          "title": "MIT — Additive Manufacturing of Optically Transparent Glass",
+          "url": "https://dspace.mit.edu/entities/publication/b893bfe8-8cd0-40ec-99ae-77c000896d4a"
+        },
+        {
+          "title": "MIT Media Lab — Glass II",
+          "url": "https://www.media.mit.edu/projects/g3p-II/overview/"
         }
       ],
       "sections": [
@@ -7367,6 +7511,79 @@
             14,
             15,
             16
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Le vitrail : géométrie, couleur et architecture",
+            "en": "VII. Stained glass: geometry, colour and architecture"
+          },
+          "body": {
+            "fr": "Le guide du Corning Museum rassemble des travaux sur le vitrail et le verre peint. Les compositions architecturales doivent être étudiées comme des assemblages de surfaces transmettant une lumière variable, avec des contraintes de fabrication et de conservation. Distinguer datation du verre, peinture, assemblage et restaurations. La documentation retenue constitue une entrée bibliographique, pas une chronologie mondiale exhaustive.",
+            "en": "The Corning Museum guide gathers research on stained and painted glass. Architectural compositions should be studied as assemblies of surfaces transmitting variable light, with fabrication and conservation constraints. Distinguish dates of glass, paint, assembly and restorations. The selected documentation is a bibliographic entry point, not an exhaustive global chronology."
+          },
+          "refs": [
+            57
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Venise et Europe moderne : cristallerie et gravure",
+            "en": "VIII. Venice and early modern Europe: crystal glass and engraving"
+          },
+          "body": {
+            "fr": "Les notices du Journal of Glass Studies 51 abordent la décoration vénitienne et l'apparition de verres au plomb incolores en Europe du Nord-Ouest à la fin du XVIIe siècle. La désignation cristal relève ici de l'histoire des matériaux et du commerce, non de la cristallographie. La plaque du Corning Museum documente la gravure à la roue et à la pointe sur verre poli. Éviter d'inférer une chaîne de transmission directe à partir de similitudes décoratives.",
+            "en": "Records in Journal of Glass Studies 51 address Venetian decoration and the emergence of colourless lead glass in northwestern Europe in the late seventeenth century. Crystal here belongs to material and trade history, not crystallography. The Corning Museum plaque documents wheel and point engraving on polished glass. Avoid inferring direct transmission from decorative similarities."
+          },
+          "refs": [
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "title": {
+            "fr": "IX. Renaissance moderne de la pâte de verre",
+            "en": "IX. Modern revival of pâte de verre"
+          },
+          "body": {
+            "fr": "Le guide Rakow du Corning Museum situe la pâte de verre moderne dans la France de la fin du XIXe siècle tout en reconnaissant des usages anciens des pâtes vitreuses. Cette distinction évite de confondre similarité matérielle et continuité technique. Les bibliographies historiques et techniques constituent des pistes vers les objets et archives d'ateliers ; elles ne suffisent pas à établir les paramètres précis d'une pièce.",
+            "en": "The Corning Museum Rakow guide locates modern pâte de verre in late nineteenth-century France while recognising ancient uses of glass pastes. This distinction avoids conflating material similarity with technological continuity. Historical and technical bibliographies lead to objects and workshop archives; they do not establish exact parameters for an individual work."
+          },
+          "refs": [
+            58,
+            59
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Verres actifs et instrumentation photonique",
+            "en": "X. Active glass and photonic instrumentation"
+          },
+          "body": {
+            "fr": "Les dossiers de Corning sur le photochromisme et de SCHOTT sur le verre photostructurable montrent deux fonctions distinctes de la réponse à la lumière. Les travaux du NIST sur les réseaux de Bragg ajoutent une fonction de mesure. Ces exemples documentent une diversification fonctionnelle du verre plutôt qu'une disparition des savoir-faire classiques. Les résultats concernent les matériaux et appareils cités, pas un capteur robotique universel.",
+            "en": "Corning photochromism and SCHOTT photo-structurable glass records show two distinct light-response functions. NIST work on Bragg gratings adds a measurement function. These examples document functional diversification rather than disappearance of traditional skills. Results concern the cited materials and devices, not a universal robotic sensor."
+          },
+          "refs": [
+            45,
+            46,
+            48,
+            49
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. G3DP : la géométrie verrière devient programmable",
+            "en": "XI. G3DP: glass geometry becomes programmable"
+          },
+          "body": {
+            "fr": "L'article de 2015 référencé dans le dépôt MIT et les projets Glass I et II documentent la fabrication additive de verre transparent. La trajectoire et la géométrie des couches deviennent des variables du processus ; leur rôle optique doit être caractérisé. Les démonstrateurs mettent en relation art, génie mécanique et science des matériaux, sans prouver que l'impression remplace tous les procédés traditionnels.",
+            "en": "The 2015 paper indexed in the MIT repository and Glass I and II projects document additive manufacture of transparent glass. Layer path and geometry become process variables whose optical role requires characterisation. Demonstrators connect art, mechanical engineering and materials science without proving printing replaces all traditional processes."
+          },
+          "refs": [
+            63,
+            64,
+            65
           ]
         }
       ]
