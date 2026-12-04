@@ -2971,6 +2971,586 @@
       "date": "2026-12-04",
       "version": "1.0",
       "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-041",
+      "slug": "banc-essai-integrite",
+      "book": "daemon",
+      "title": {
+        "fr": "Banc d’essai d’intégrité numérique",
+        "en": "Digital integrity test bench"
+      },
+      "description": {
+        "fr": "Vérifier des empreintes de référence et distinguer intégrité et authenticité.",
+        "en": "Checking reference digests and distinguishing integrity from authenticity."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Référentiel",
+            "en": "Reference standard"
+          },
+          "text": {
+            "fr": "Le programme CAVP du NIST propose des vecteurs pour vérifier de manière informelle les implémentations de fonctions de hachage. Un vecteur fixe permet de comparer un résultat à une valeur attendue indépendante du calcul testé.",
+            "en": "NIST CAVP provides vectors for informal testing of hash-function implementations. A fixed vector permits comparison with an expected value independent of the tested calculation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-001",
+            "en": "Case LF-LAB-001"
+          },
+          "text": {
+            "fr": "Le banc utilise SHA-256 sur les trois octets ASCII abc. La valeur de référence est ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad. La comparaison est stricte ; aucun encodage ni saut de ligne implicite n’est ajouté.",
+            "en": "The bench uses SHA-256 over the three ASCII bytes abc. The reference value is ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad. Comparison is exact; no implicit encoding or newline is added."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Interprétation",
+            "en": "Interpretation"
+          },
+          "text": {
+            "fr": "La réussite atteste uniquement que l’appel de bibliothèque reproduit cette valeur de référence. Elle ne démontre ni sécurité générale, ni conformité certifiée, ni authenticité d’un document. Le code et le rapport sont accessibles dans le laboratoire.",
+            "en": "Success only establishes that the library call reproduces this reference value. It demonstrates neither general security, certified compliance nor document authenticity. Code and report are available in the lab."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Contrôle d’un vecteur standard, pas un audit de DÆMON.",
+        "en": "Check of a standard vector, not a DÆMON audit."
+      },
+      "sources": [
+        {
+          "title": "NIST — Secure Hashing, Cryptographic Algorithm Validation Program",
+          "url": "https://csrc.nist.gov/Projects/cryptographic-algorithm-validation-program/Secure-Hashing"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-042",
+      "slug": "artefacts-reproductibles",
+      "book": "daemon",
+      "title": {
+        "fr": "Artefacts logiciels et résultats reproductibles",
+        "en": "Software artifacts and reproducible results"
+      },
+      "description": {
+        "fr": "Rendre les hypothèses, entrées et sorties contrôlables indépendamment.",
+        "en": "Making assumptions, inputs and outputs independently checkable."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Dossier de calcul",
+            "en": "Computational package"
+          },
+          "text": {
+            "fr": "Les recommandations ACM relatives aux artefacts distinguent leur disponibilité et leur évaluation. Pour une expérience numérique, une recette de calcul ne suffit pas : conserver les données, le code, la version de l’environnement et les résultats attendus.",
+            "en": "ACM artifact recommendations distinguish availability and evaluation. For a numerical experiment, a recipe alone is insufficient: preserve data, code, environment version and expected outputs."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-002",
+            "en": "Case LF-LAB-002"
+          },
+          "text": {
+            "fr": "Deux dictionnaires fictifs contenant les mêmes paires clé-valeur dans des ordres différents doivent produire la même représentation JSON avec les options fixées dans le programme. La chaîne attendue est {\"a\":1,\"b\":2}. Le test porte sur ce format local limité, et non sur la conformité au RFC 8785.",
+            "en": "Two fictional dictionaries containing identical key-value pairs in different orders must produce the same JSON representation with the program’s fixed options. The expected string is {\"a\":1,\"b\":2}. The test concerns this limited local format, not RFC 8785 conformance."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Échec explicite",
+            "en": "Explicit failure"
+          },
+          "text": {
+            "fr": "Le laboratoire compare résultats observés et attendus, enregistre leur statut et l’empreinte du code. Un échec entraîne un code de sortie non nul et bloque la génération du site. Une réexécution réussie ne constitue pas une reproduction indépendante tant qu’elle utilise la même implémentation.",
+            "en": "The laboratory compares observed and expected results, records status and the source hash. Failure produces a nonzero exit status and blocks site generation. A successful rerun does not constitute independent replication while using the same implementation."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Test de sérialisation restreint ; aucune certification ni évaluation ACM revendiquée.",
+        "en": "Restricted serialization test; no certification or ACM evaluation claimed."
+      },
+      "sources": [
+        {
+          "title": "ACM SIGCOMM 2026 — Artifact Evaluation",
+          "url": "https://conferences.sigcomm.org/sigcomm/2026/artifacts/"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-043",
+      "slug": "bibliometrie-distributions",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Bibliométrie : distributions de citations et indicateurs",
+        "en": "Bibliometrics: citation distributions and indicators"
+      },
+      "description": {
+        "fr": "Comparer moyenne, médiane et concentration sans assimiler citations et qualité.",
+        "en": "Comparing mean, median and concentration without equating citations with quality."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Unité et contexte",
+            "en": "Unit and context"
+          },
+          "text": {
+            "fr": "OpenAlex décrit les publications et leurs relations de citation. Les comptes dépendent de la couverture du registre, de la date d’extraction et du type de document. Le manifeste de Leiden recommande de contextualiser les indicateurs plutôt que de remplacer le jugement scientifique par un chiffre.",
+            "en": "OpenAlex describes publications and citation relationships. Counts depend on database coverage, extraction date and document type. The Leiden Manifesto recommends contextualizing indicators rather than replacing scientific judgment with a number."
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-003",
+            "en": "Case LF-LAB-003"
+          },
+          "text": {
+            "fr": "Les cinq comptes fictifs 0, 1, 2, 3 et 24 totalisent 30 citations. Leur moyenne vaut 6 et leur médiane 2. La valeur extrême modifie fortement la moyenne. Le banc vérifie ces trois résultats sur les données fournies.",
+            "en": "The five fictional counts 0, 1, 2, 3 and 24 total 30 citations. Their mean is 6 and median 2. The extreme value strongly affects the mean. The bench checks these three results on the supplied data."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Lecture responsable",
+            "en": "Responsible interpretation"
+          },
+          "text": {
+            "fr": "Comparer des corpus de disciplines ou d’années différentes nécessite de tenir compte des pratiques de publication et de citation. Une distribution de citations ne démontre pas la qualité, la validité ou la valeur industrielle des travaux cités.",
+            "en": "Comparing corpora across fields or years requires accounting for publication and citation practices. A citation distribution does not establish quality, validity or industrial value of cited work."
+          },
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Corpus intégralement fictif ; aucun classement d’auteur, laboratoire ou institution.",
+        "en": "Entirely fictional corpus; no ranking of authors, laboratories or institutions."
+      },
+      "sources": [
+        {
+          "title": "OpenAlex — Works",
+          "url": "https://help.openalex.org/data/works/"
+        },
+        {
+          "title": "OpenAlex — Citations",
+          "url": "https://help.openalex.org/data/works/citations/"
+        },
+        {
+          "title": "Hicks et al. (2015), The Leiden Manifesto for research metrics",
+          "url": "https://www.nature.com/articles/520429a"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-044",
+      "slug": "scientometrie-identifiants",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Scientométrie : identifiants, doublons et couverture",
+        "en": "Scientometrics: identifiers, duplicates and coverage"
+      },
+      "description": {
+        "fr": "Éviter le double comptage et documenter les unités bibliographiques.",
+        "en": "Avoiding double counting and documenting bibliographic units."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Identifiants",
+            "en": "Identifiers"
+          },
+          "text": {
+            "fr": "Une publication peut avoir plusieurs manifestations et plusieurs notices. Un identifiant stable du registre est utile pour dédoublonner les occurrences d’une même notice, mais il ne garantit pas l’équivalence de différentes versions d’un travail.",
+            "en": "A publication may have several manifestations and records. A stable database identifier helps deduplicate repeated occurrences of one record, but does not guarantee equivalence across versions of a work."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-004",
+            "en": "Case LF-LAB-004"
+          },
+          "text": {
+            "fr": "Le corpus fictif contient les identifiants A, B, A et C. Le nombre d’occurrences est 4 ; le nombre d’identifiants distincts est 3 et le doublon supplémentaire représente une occurrence. Cette règle ne fusionne aucune notice sur la base de titres ressemblants.",
+            "en": "The fictional corpus contains identifiers A, B, A and C. There are four occurrences, three distinct identifiers and one duplicate occurrence. This rule does not merge records based on similar titles."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Traçabilité",
+            "en": "Traceability"
+          },
+          "text": {
+            "fr": "Conserver les identifiants d’origine et la règle de transformation. Les métadonnées manquantes doivent rester explicites. Une déduplication sur un identifiant ne démontre pas l’exhaustivité d’une bibliographie ni la circulation réelle des connaissances.",
+            "en": "Preserve original identifiers and the transformation rule. Missing metadata must remain explicit. Identifier deduplication demonstrates neither bibliographic completeness nor actual knowledge circulation."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Jeu de données fictif ; aucune collecte massive ni mesure d’une organisation réelle.",
+        "en": "Fictional dataset; no bulk collection or measurement of a real organization."
+      },
+      "sources": [
+        {
+          "title": "OpenAlex — Works",
+          "url": "https://help.openalex.org/data/works/"
+        },
+        {
+          "title": "Hicks et al. (2015), The Leiden Manifesto for research metrics",
+          "url": "https://www.nature.com/articles/520429a"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "library",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-045",
+      "slug": "incertitude-covariance",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Propagation d’incertitude et covariance",
+        "en": "Uncertainty propagation and covariance"
+      },
+      "description": {
+        "fr": "Contrôler un modèle de mesure linéaire et son hypothèse de dépendance.",
+        "en": "Checking a linear measurement model and its dependence assumption."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle de mesure",
+            "en": "Measurement model"
+          },
+          "text": {
+            "fr": "Pour une somme y=x₁+x₂, la variance vaut u₁²+u₂²+2cov(x₁,x₂). Le GUM décrit l’expression de l’incertitude et les conditions du calcul. Une hypothèse d’indépendance doit être justifiée par le contexte de mesure.",
+            "en": "For a sum y=x₁+x₂, variance equals u₁²+u₂²+2cov(x₁,x₂). The GUM describes expression of uncertainty and calculation conditions. An independence assumption must be justified by the measurement context."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-005",
+            "en": "Case LF-LAB-005"
+          },
+          "text": {
+            "fr": "Avec deux incertitudes-types fictives de 0,3 K et 0,4 K, indépendantes, la variance composée est 0,25 K². Avec un coefficient de corrélation 0,5, elle devient 0,37 K². Le programme utilise des fractions exactes et compare les deux variances aux références 1/4 et 37/100.",
+            "en": "With fictional standard uncertainties of 0.3 K and 0.4 K, independent, combined variance is 0.25 K². With a correlation coefficient of 0.5, it becomes 0.37 K². The program uses exact fractions and checks both variances against references 1/4 and 37/100."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Portée",
+            "en": "Scope"
+          },
+          "text": {
+            "fr": "Le calcul vérifie une formule sur deux cas connus. Il ne valide ni le choix du modèle de mesure, ni une distribution réelle, ni un instrument. Les données originales et la justification des covariances restent nécessaires pour une mesure réelle.",
+            "en": "The calculation checks a formula on two known cases. It validates neither measurement-model selection, a real distribution nor an instrument. Original data and justification of covariances remain necessary for real measurement."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exemple de thermométrie fictive ; aucune reconstruction d’une observation UAP.",
+        "en": "Fictional thermometry example; no reconstruction of a UAP observation."
+      },
+      "sources": [
+        {
+          "title": "JCGM 100:2008 — Guide to the Expression of Uncertainty in Measurement",
+          "url": "https://doi.org/10.59161/JCGM100-2008E"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-046",
+      "slug": "residus-comparaison-modeles",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Résidus et comparaison de modèles scientifiques",
+        "en": "Residuals and scientific model comparison"
+      },
+      "description": {
+        "fr": "Évaluer les écarts entre prédictions et observations de contrôle.",
+        "en": "Assessing deviations between predictions and checking observations."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Résidus",
+            "en": "Residuals"
+          },
+          "text": {
+            "fr": "Un résidu est la différence entre une observation et la prédiction correspondante. Le manuel statistique du NIST souligne l’intérêt de leur analyse graphique pour examiner la pertinence d’un modèle. Une seule erreur moyenne ne révèle pas toutes les structures des écarts.",
+            "en": "A residual is the difference between an observation and the corresponding prediction. NIST's statistics handbook emphasizes graphical residual analysis for examining model adequacy. A single average error cannot reveal every residual pattern."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-006",
+            "en": "Case LF-LAB-006"
+          },
+          "text": {
+            "fr": "Pour les observations fictives 2, 4, 6, le modèle A prédit 2, 3, 6 et le modèle B prédit 1, 3, 5. Les erreurs quadratiques moyennes valent respectivement 1/3 et 1. Le calcul est effectué en fractions exactes ; le modèle A présente une erreur plus faible sur ce jeu uniquement.",
+            "en": "For fictional observations 2, 4, 6, model A predicts 2, 3, 6 and model B predicts 1, 3, 5. Mean squared errors are respectively 1/3 and 1. The computation uses exact fractions; model A has lower error on this dataset only."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Validation externe",
+            "en": "External validation"
+          },
+          "text": {
+            "fr": "Un modèle peut présenter une faible erreur sur des données utilisées pour l’ajuster sans généraliser à de nouvelles observations. Prévoir des contrôles indépendants et documenter les critères de comparaison, les résidus et les incertitudes. Le modèle le mieux ajusté n’est pas nécessairement une explication causale correcte.",
+            "en": "A model can have low error on fitting data without generalizing to new observations. Use independent checks and document comparison criteria, residuals and uncertainties. The best-fitting model is not necessarily a correct causal explanation."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Série numérique fictive ; aucune conclusion sur l’origine d’un événement réel.",
+        "en": "Fictional numerical series; no conclusion about the origin of a real event."
+      },
+      "sources": [
+        {
+          "title": "NIST — How can I tell if a model fits my data?",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-047",
+      "slug": "metrologie-patrimoniale-echelle",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Métrologie patrimoniale et contrôle d’échelle",
+        "en": "Heritage metrology and scale checks"
+      },
+      "description": {
+        "fr": "Vérifier l’échelle d’une représentation numérique à partir d’un étalon fictif.",
+        "en": "Checking digital representation scale against a fictional reference."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Qualité géométrique",
+            "en": "Geometric quality"
+          },
+          "text": {
+            "fr": "Les principes européens de numérisation patrimoniale associent la qualité à l’exactitude, à la résolution, aux métadonnées et à l’objectif de documentation. Le contrôle d’échelle est un élément distinct de la qualité visuelle du modèle.",
+            "en": "European heritage digitization principles link quality to accuracy, resolution, metadata and documentation objectives. Scale checking is distinct from a model's visual quality."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-007",
+            "en": "Case LF-LAB-007"
+          },
+          "text": {
+            "fr": "Dans une mire plane virtuelle, une longueur de référence de 50 mm couvre 250 pixels. Le facteur vaut 1/5 mm par pixel ; un segment fictif de 125 pixels représente alors 25 mm sous les hypothèses d’échelle uniforme. Le banc vérifie ces valeurs exactes.",
+            "en": "In a virtual planar chart, a 50 mm reference length spans 250 pixels. The factor is 1/5 mm per pixel; a fictional 125-pixel segment then represents 25 mm assuming uniform scale. The bench checks these exact values."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Limites de la projection",
+            "en": "Projection limits"
+          },
+          "text": {
+            "fr": "Une conversion pixels–longueur n’est valable que pour les conditions géométriques établies, notamment le plan de référence. Perspective, déformation de l’objectif et échelle non uniforme peuvent invalider une mesure. Une image seule ne constitue pas une calibration.",
+            "en": "Pixel-to-length conversion is valid only under established geometry, including the reference plane. Perspective, lens distortion and nonuniform scale can invalidate a measurement. An image alone is not calibration."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Mire virtuelle générique ; aucune caractérisation d’un fouet ou d’une pièce réelle.",
+        "en": "Generic virtual chart; no characterization of a whip or actual artifact."
+      },
+      "sources": [
+        {
+          "title": "European Commission — Basic principles and tips for 3D digitisation of cultural heritage",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/basic-principles-and-tips-3d-digitisation-cultural-heritage"
+        },
+        {
+          "title": "JCGM 100:2008 — Guide to the Expression of Uncertainty in Measurement",
+          "url": "https://doi.org/10.59161/JCGM100-2008E"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-048",
+      "slug": "jumeaux-numeriques-conservation",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Jumeaux numériques de conservation et comparaison temporelle",
+        "en": "Conservation digital twins and temporal comparison"
+      },
+      "description": {
+        "fr": "Associer des mesures datées et des modèles à une documentation patrimoniale.",
+        "en": "Connecting dated measurements and models to heritage documentation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle et archive",
+            "en": "Model and archive"
+          },
+          "text": {
+            "fr": "Un modèle numérique figé représente un état documenté ; un jumeau numérique suppose une relation entretenue avec un objet ou système observé. Pour la conservation, conserver les versions, les données d’acquisition et leurs métadonnées, ainsi que l’indication des éléments reconstruits.",
+            "en": "A static digital model represents a documented state; a digital twin implies a maintained relationship with an observed object or system. For conservation, retain versions, acquisition data and metadata, and identify reconstructed elements."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-008",
+            "en": "Case LF-LAB-008"
+          },
+          "text": {
+            "fr": "Deux séries de trois mesures fictives d’un bloc patrimonial générique, [10, 20, 30] et [10, 21, 29] mm, donnent des écarts signés [0, 1, −1] mm. Leur écart absolu maximal est 1 mm. Le calcul ne permet pas de décider si une évolution réelle est significative sans budget d’incertitude.",
+            "en": "Two series of three fictional measurements of a generic heritage block, [10, 20, 30] and [10, 21, 29] mm, yield signed differences [0, 1, −1] mm. Their maximum absolute difference is 1 mm. The calculation cannot determine whether a real change is significant without an uncertainty budget."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Conservation responsable",
+            "en": "Responsible conservation"
+          },
+          "text": {
+            "fr": "Les comparaisons temporelles doivent porter sur les mêmes grandeurs et des conditions compatibles. Préserver les données de référence plutôt que remplacer silencieusement le modèle précédent. Une variation numérique peut résulter de l’acquisition et non de l’état matériel de l’objet.",
+            "en": "Temporal comparisons must concern identical quantities and compatible conditions. Preserve reference data rather than silently replacing the preceding model. Numerical variation may arise from acquisition rather than the physical condition of the object."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Données fictives ; aucun jumeau connecté, diagnostic patrimonial ou essai physique effectué.",
+        "en": "Fictional data; no connected twin, heritage diagnosis or physical test performed."
+      },
+      "sources": [
+        {
+          "title": "European Commission — Basic principles and tips for 3D digitisation of cultural heritage",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/basic-principles-and-tips-3d-digitisation-cultural-heritage"
+        },
+        {
+          "title": "JCGM 100:2008 — Guide to the Expression of Uncertainty in Measurement",
+          "url": "https://doi.org/10.59161/JCGM100-2008E"
+        }
+      ],
+      "related": [
+        "craft/gallery",
+        "craft/history",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
     }
   ]
 }

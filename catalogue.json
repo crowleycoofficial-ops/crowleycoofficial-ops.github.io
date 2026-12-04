@@ -332,6 +332,20 @@
             "fr": "Automates cellulaires et dynamique discrète",
             "en": "Cellular automata and discrete dynamics"
           }
+        },
+        {
+          "route": "notes/banc-essai-integrite",
+          "title": {
+            "fr": "Banc d’essai d’intégrité numérique",
+            "en": "Digital integrity test bench"
+          }
+        },
+        {
+          "route": "notes/artefacts-reproductibles",
+          "title": {
+            "fr": "Artefacts logiciels et résultats reproductibles",
+            "en": "Software artifacts and reproducible results"
+          }
         }
       ],
       "related": [
@@ -606,6 +620,20 @@
             "fr": "Réseaux d'innovation et évolution des infrastructures",
             "en": "Innovation networks and infrastructure evolution"
           }
+        },
+        {
+          "route": "notes/bibliometrie-distributions",
+          "title": {
+            "fr": "Bibliométrie : distributions de citations et indicateurs",
+            "en": "Bibliometrics: citation distributions and indicators"
+          }
+        },
+        {
+          "route": "notes/scientometrie-identifiants",
+          "title": {
+            "fr": "Scientométrie : identifiants, doublons et couverture",
+            "en": "Scientometrics: identifiers, duplicates and coverage"
+          }
         }
       ]
     },
@@ -786,6 +814,20 @@
             "fr": "Données synthétiques et validation des modèles statistiques",
             "en": "Synthetic data and statistical model validation"
           }
+        },
+        {
+          "route": "notes/incertitude-covariance",
+          "title": {
+            "fr": "Propagation d’incertitude et covariance",
+            "en": "Uncertainty propagation and covariance"
+          }
+        },
+        {
+          "route": "notes/residus-comparaison-modeles",
+          "title": {
+            "fr": "Résidus et comparaison de modèles scientifiques",
+            "en": "Residuals and scientific model comparison"
+          }
         }
       ]
     },
@@ -923,6 +965,20 @@
           "title": {
             "fr": "Numérisation 3D et conservation numérique du patrimoine",
             "en": "3D digitization and digital heritage preservation"
+          }
+        },
+        {
+          "route": "notes/metrologie-patrimoniale-echelle",
+          "title": {
+            "fr": "Métrologie patrimoniale et contrôle d’échelle",
+            "en": "Heritage metrology and scale checks"
+          }
+        },
+        {
+          "route": "notes/jumeaux-numeriques-conservation",
+          "title": {
+            "fr": "Jumeaux numériques de conservation et comparaison temporelle",
+            "en": "Conservation digital twins and temporal comparison"
           }
         }
       ],
