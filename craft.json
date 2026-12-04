@@ -1,5 +1,5 @@
 {
-  "version": "0.2.7",
+  "version": "0.2.8",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–V : origines, cinématique, horlogerie, énergie, commande et mécatronique.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–V: origins, kinematics, horology, energy, control and mechatronics."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–VI : origines, cinématique, horlogerie, énergie, commande, mécatronique et morphologies souples.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–VI: origins, kinematics, horology, energy, control, mechatronics and soft morphologies."
       },
       "heritage": [
         {
@@ -19469,6 +19469,16 @@
           "inventory": "183434 (catalogue record ID)",
           "url": "https://www.thehenryford.org/collections/explore/artifact/183434",
           "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Les automates de Vaucanson",
+          "creator": "Gravelot (Hubert-François Bourguignon)",
+          "date": "1747–1773 (drawing)",
+          "institution": "Musée Carnavalet, Paris",
+          "inventory": "D.4099",
+          "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-automates-de-vaucanson",
+          "rights": "CC0 institutional record; no image reproduced",
           "image": ""
         }
       ],
@@ -21019,6 +21029,313 @@
             {
               "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
               "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems"
+            }
+          ]
+        },
+        {
+          "id": "soft-anatomy",
+          "title": {
+            "fr": "Anatomie fonctionnelle comparée et hydrostats musculaires",
+            "en": "Comparative functional anatomy and muscular hydrostats"
+          },
+          "body": {
+            "fr": "Distinguer endosquelette, exosquelette, squelette hydrostatique et hydrostat musculaire. Dans une approximation cylindrique à volume constant, V=πr²L; si la longueur est multipliée par λ, le rayon est divisé par √λ. Cette relation ne prédit pas à elle seule contraintes, force, mouvement ou déformation réelle. Kier et Smith montrent que langue, trompe et tentacules combinent orientations musculaires et contraintes volumétriques. Traduire les fonctions biologiques en exigences mesurables plutôt que copier la silhouette. Exemples civils: préhension de verrerie, animation de sculptures et manipulation de textiles.",
+            "en": "Distinguish endoskeleton, exoskeleton, hydrostatic skeleton and muscular hydrostat. In a constant-volume cylindrical approximation V=πr²L; multiplying length by λ divides radius by √λ. This alone does not predict stress, force, motion or actual deformation. Kier and Smith show how tongues, trunks and tentacles combine muscle orientation and volume constraints. Translate biological functions into measurable requirements rather than copying outlines. Civil examples: handling glassware, animating sculptures and manipulating textiles."
+          },
+          "sources": [
+            {
+              "title": "Kier and Smith — Tongues, tentacles and trunks: the biomechanics of movement in muscular-hydrostats (1985)",
+              "url": "https://doi.org/10.1111/j.1096-3642.1985.tb01178.x"
+            },
+            {
+              "title": "Biological Soft Robotics (2015)",
+              "url": "https://doi.org/10.1146/annurev-bioeng-071114-040632"
+            },
+            {
+              "title": "Rus and Tolley — Design, fabrication and control of soft robots (2015)",
+              "url": "https://www.nature.com/articles/nature14543"
+            }
+          ]
+        },
+        {
+          "id": "soft-musculoskeletal",
+          "title": {
+            "fr": "Architectures musculosquelettiques et tendons synthétiques",
+            "en": "Musculoskeletal architectures and synthetic tendons"
+          },
+          "body": {
+            "fr": "Un tendon transmet des efforts de traction et peut contribuer au stockage élastique; il n'est pas nécessairement un actionneur. Distinguer articulation, muscle, tendon, ligament, guidage et capteur. Les travaux sur Kenshiro et Kengoro comparent des structures artificielles à l'anatomie humaine; OpenSim fournit un cadre de simulation musculosquelettique. L'équivalence morphologique ne garantit pas les mêmes performances ou la même physiologie. Étudier frottements, compliance, relaxation, hystérésis, fatigue et maintenance sur éprouvettes et dispositifs non anthropomorphes avant intégration. Aucun modèle OpenSim exécuté.",
+            "en": "A tendon transmits tensile loads and may contribute elastic storage; it is not necessarily an actuator. Distinguish joint, muscle, tendon, ligament, guide and sensor. Kenshiro and Kengoro research compares artificial structures with human anatomy; OpenSim provides a musculoskeletal simulation framework. Morphological equivalence does not imply identical performance or physiology. Study friction, compliance, relaxation, hysteresis, fatigue and maintenance on specimens and non-anthropomorphic devices before integration. No OpenSim model run."
+          },
+          "sources": [
+            {
+              "title": "Delp et al. — OpenSim: open-source software to create and analyze dynamic simulations of movement (2007)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+            },
+            {
+              "title": "Asano et al. — Design principles of a human mimetic humanoid (2017)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33157878/"
+            },
+            {
+              "title": "Biological Soft Robotics (2015)",
+              "url": "https://doi.org/10.1146/annurev-bioeng-071114-040632"
+            }
+          ]
+        },
+        {
+          "id": "soft-continuum",
+          "title": {
+            "fr": "Robotique continue, élasticité et modèles réduits",
+            "en": "Continuum robotics, elasticity and reduced models"
+          },
+          "body": {
+            "fr": "Un robot continu se déforme le long de sa structure plutôt que seulement aux articulations discrètes. Pour un arc idéal de longueur L et courbure constante κ, l'angle balayé vaut κL; la courbure réelle varie sous charges et contacts. Comparer modèles de courbure constante, tiges de Cosserat, éléments finis et modèles réduits selon hypothèses et coût numérique. La réponse viscoélastique dépend du temps et de l'histoire de sollicitation. La convergence d'un calcul ne valide pas ses lois constitutives. Applications: sculptures déformables et supports de restauration d'œuvres.",
+            "en": "A continuum robot deforms along its structure rather than only at discrete joints. For an ideal arc of length L and constant curvature κ, swept angle is κL; actual curvature changes under load and contact. Compare constant-curvature models, Cosserat rods, finite elements and reduced models by assumptions and computational cost. Viscoelastic response depends on time and loading history. Numerical convergence does not validate constitutive laws. Applications: deformable sculptures and artwork restoration supports."
+          },
+          "sources": [
+            {
+              "title": "Webster and Jones — Design and Kinematic Modeling of Constant Curvature Continuum Robots (2010)",
+              "url": "https://doi.org/10.1177/0278364910368147"
+            },
+            {
+              "title": "Review on generic methods for mechanical modeling, simulation and control of soft robots (2022)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8759680/"
+            },
+            {
+              "title": "Rus and Tolley — Design, fabrication and control of soft robots (2015)",
+              "url": "https://www.nature.com/articles/nature14543"
+            }
+          ]
+        },
+        {
+          "id": "soft-tensegrity",
+          "title": {
+            "fr": "Tenségrité, précontrainte et architectures distribuées",
+            "en": "Tensegrity, prestress and distributed structures"
+          },
+          "body": {
+            "fr": "Les structures tenségritaires organisent des éléments de compression et de traction en équilibre, généralement avec précontrainte. Distinguer équilibre statique, rigidité tangentielle, stabilité et réponse dynamique; la présence d'un réseau de câbles ne suffit pas à définir une tenségrité. Le programme Super Ball Bot de la NASA documente une piste de recherche sur les structures déployables, non une mission opérationnelle attestée. Les usages artistiques incluent mobiles, structures suspendues et sculptures réversibles; toute installation réelle requiert une vérification professionnelle de la tenue et des ancrages.",
+            "en": "Tensegrity structures arrange compression and tension members in equilibrium, generally with prestress. Distinguish static equilibrium, tangent stiffness, stability and dynamic response; a cable network alone does not define tensegrity. NASA's Super Ball Bot documents research into deployable structures, not an attested operational mission. Artistic uses include mobiles, suspended structures and reversible sculptures; real installations require professional verification of load capacity and anchors."
+          },
+          "sources": [
+            {
+              "title": "NASA — Super Ball Bot (2014)",
+              "url": "https://www.nasa.gov/image-article/super-ball-bot/"
+            },
+            {
+              "title": "NASA — Super Ball Bot: Structures for Planetary Landing and Exploration",
+              "url": "https://ntrs.nasa.gov/citations/20190001164"
+            },
+            {
+              "title": "Bertoldi et al. — Flexible mechanical metamaterials (2017)",
+              "url": "https://www.nature.com/articles/natrevmats201766"
+            }
+          ]
+        },
+        {
+          "id": "soft-muscles",
+          "title": {
+            "fr": "Muscles artificiels : familles physiques et critères de comparaison",
+            "en": "Artificial muscles: physical families and comparison criteria"
+          },
+          "body": {
+            "fr": "Comparer actionneurs fluidiques, élastomères électroactifs, alliages et polymères à mémoire de forme, fibres thermoréactives et matériaux à cristaux liquides. Les études de Haines (2014) et Acome (2018) illustrent des principes distincts; la littérature HASEL décrit le couplage électrohydraulique. Évaluer déformation, travail par cycle, bande passante, rendement total, fatigue, masse des auxiliaires, conditions thermiques et sécurité électrique. Un record de puissance spécifique d'un matériau ne décrit pas une machine intégrée. Pas de protocole de fabrication ou d'alimentation haute tension; les systèmes de laboratoire sont documentés à partir des publications.",
+            "en": "Compare fluidic actuators, electroactive elastomers, shape-memory alloys and polymers, thermoresponsive fibres and liquid-crystal materials. Haines (2014) and Acome (2018) illustrate distinct principles; HASEL literature describes electrohydraulic coupling. Assess strain, work per cycle, bandwidth, total efficiency, fatigue, auxiliary mass, thermal conditions and electrical safety. A material-specific power record does not characterise an integrated machine. No fabrication or high-voltage supply protocol; laboratory systems are documented from publications."
+          },
+          "sources": [
+            {
+              "title": "Haines et al. — Artificial muscles from fishing line and sewing thread (2014)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24558156/"
+            },
+            {
+              "title": "Artificial Muscles: Mechanisms, Applications, and Challenges (2018)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29250838/"
+            },
+            {
+              "title": "Acome et al. — Hydraulically amplified self-healing electrostatic actuators with muscle-like performance (2018)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29302008/"
+            },
+            {
+              "title": "HASEL Artificial Muscles for a New Generation of Lifelike Robots (2021)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33166000/"
+            },
+            {
+              "title": "Progress on Artificial Muscles: Material Designs, Structural Engineering, and Actuation Strategies (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42683600/"
+            }
+          ]
+        },
+        {
+          "id": "soft-variable-stiffness",
+          "title": {
+            "fr": "Rigidité variable, jamming et transitions de phase",
+            "en": "Variable stiffness, jamming and phase transitions"
+          },
+          "body": {
+            "fr": "Distinguer rigidité structurelle k=dF/dx, en N/m dans un mode de déplacement donné, et module de matériau, en Pa. Les deux dépendent éventuellement de l'état, de la fréquence et de la température. Comparer jamming granulaire, laminaire et fibreux, changements de configuration et matériaux à transition de phase. Le rapport entre états rigide et souple n'est comparable que sous conditions de mesure identiques; examiner hystérésis, fluage, usure et temps de retour. Pour les supports d'œuvres et orthèses expérimentales, la conformité et la stabilité sont des exigences distinctes. Aucun dispositif pressurisé construit.",
+            "en": "Distinguish structural stiffness k=dF/dx, in N/m for a specified displacement mode, from material modulus, in Pa. Both may depend on state, frequency and temperature. Compare granular, layer and fibre jamming, configuration changes and phase-transition materials. Stiff-to-soft ratios are comparable only under identical measurement conditions; examine hysteresis, creep, wear and recovery time. For artwork supports and experimental orthoses, compliance and stability are distinct requirements. No pressurised device constructed."
+          },
+          "sources": [
+            {
+              "title": "A Review of Jamming Actuation in Soft Robotics (2020)",
+              "url": "https://www.mdpi.com/2076-0825/9/4/104"
+            },
+            {
+              "title": "A Review of Mechanisms to Vary the Stiffness of Laminar Jamming Structures (2024)",
+              "url": "https://www.mdpi.com/2076-0825/13/2/64"
+            },
+            {
+              "title": "A Review of Variable Stiffness in Continuum Robots (2026)",
+              "url": "https://www.mdpi.com/2075-1702/14/5/572"
+            },
+            {
+              "title": "Research Progress on Variable Stiffness Methods Based on Mechanical and Non-Mechanical Adjustments (2026)",
+              "url": "https://www.mdpi.com/2076-0825/15/11/576"
+            },
+            {
+              "title": "Soft robotics for personalized and sustainable wearables (2026 volume; online 2025)",
+              "url": "https://www.nature.com/articles/s44222-025-00359-6"
+            }
+          ]
+        },
+        {
+          "id": "soft-metamaterials",
+          "title": {
+            "fr": "Métamatériaux mécaniques et propriétés émergentes",
+            "en": "Mechanical metamaterials and emergent properties"
+          },
+          "body": {
+            "fr": "Une architecture interne peut produire une réponse effective différente de celle du matériau massif, par anisotropie, mécanismes géométriques, flambement ou multistabilité. Dans un essai uniaxial de petites déformations, ν=−ε_transverse/ε_axial; une valeur négative caractérise un comportement auxétique dans les conditions considérées. Un comportement effectif n'est pas nécessairement isotrope ni constant au-delà du domaine mesuré. Comparer motifs, échelles et conditions aux limites; distinguer réponse passive, modification réversible et commande. Applications: bijoux cinétiques, enveloppes conformables et supports déformables.",
+            "en": "Internal architecture can produce effective responses unlike bulk material through anisotropy, geometric mechanisms, buckling or multistability. In a small-strain uniaxial test ν=−ε_transverse/ε_axial; a negative value indicates auxetic behaviour under the stated conditions. Effective behaviour need not be isotropic or constant beyond the measured range. Compare patterns, scales and boundary conditions; distinguish passive response, reversible change and control. Applications: kinetic jewellery, conformable envelopes and deformable supports."
+          },
+          "sources": [
+            {
+              "title": "Bertoldi et al. — Flexible mechanical metamaterials (2017)",
+              "url": "https://www.nature.com/articles/natrevmats201766"
+            },
+            {
+              "title": "Monolithic soft robotics enabled by programmable materials (2026)",
+              "url": "https://doi.org/10.1016/j.mser.2026.101229"
+            },
+            {
+              "title": "Recent advances in multifunctional soft robots: A materials–structures–systems co-design perspective (2026)",
+              "url": "https://doi.org/10.1002/flm2.70053"
+            }
+          ]
+        },
+        {
+          "id": "soft-morphogenesis",
+          "title": {
+            "fr": "Morphogenèse artificielle et impression 4D",
+            "en": "Artificial morphogenesis and 4D printing"
+          },
+          "body": {
+            "fr": "L'impression 4D désigne ici des objets fabriqués dont la forme ou la fonction évolue en réponse à un stimulus ou au temps. Gladman et al. (2016) illustrent l'utilisation d'anisotropies de gonflement inspirées du végétal. Distinguer gonflement, transition thermique, déformation élastique et croissance biologique. La géométrie finale dépend des propriétés locales, du stimulus et des contraintes aux limites; la réversibilité et le nombre de cycles doivent être mesurés. Pour la sculpture et les textiles techniques, comparer écart de forme, temps de réponse et durabilité. Une transformation programmée ne prouve pas une auto-fabrication autonome.",
+            "en": "4D printing here denotes fabricated objects whose form or function evolves in response to a stimulus or time. Gladman et al. (2016) illustrate plant-inspired swelling anisotropy. Distinguish swelling, thermal transition, elastic deformation and biological growth. Final geometry depends on local properties, stimulus and boundary constraints; reversibility and cycle life require measurement. For sculpture and technical textiles, compare shape error, response time and durability. Programmed transformation does not demonstrate autonomous self-manufacture."
+          },
+          "sources": [
+            {
+              "title": "Gladman et al. — Biomimetic 4D printing (2016)",
+              "url": "https://doi.org/10.1038/nmat4544"
+            },
+            {
+              "title": "Monolithic soft robotics enabled by programmable materials (2026)",
+              "url": "https://doi.org/10.1016/j.mser.2026.101229"
+            },
+            {
+              "title": "Recent advances in multifunctional soft robots: A materials–structures–systems co-design perspective (2026)",
+              "url": "https://doi.org/10.1002/flm2.70053"
+            }
+          ]
+        },
+        {
+          "id": "soft-repair",
+          "title": {
+            "fr": "Matériaux autoréparants et récupération fonctionnelle",
+            "en": "Self-healing materials and functional recovery"
+          },
+          "body": {
+            "fr": "Distinguer réparation d'une fissure, restauration d'étanchéité, récupération de propriétés mécaniques, rétablissement des capteurs et récupération de la fonction globale. Terryn et al. (2017) documentent des robots souples utilisant des élastomères réparables; la revue de 2025 souligne le besoin d'intégrer détection du dommage et restauration. Définir un indice de récupération R=X_après/X_initial pour une propriété X explicitée, mesurée dans les mêmes conditions; ne pas assimiler restauration d'aspect et résistance retrouvée. Documenter durée, conditions, interventions externes et répétabilité. Aucun matériau synthétisé ni dommage expérimental provoqué.",
+            "en": "Distinguish crack repair, sealing restoration, recovery of mechanical properties, sensor restoration and recovery of overall function. Terryn et al. (2017) document soft robots using healable elastomers; a 2025 review stresses integration of damage detection and restoration. Define recovery ratio R=X_after/X_initial for a specified property X measured under identical conditions; appearance restoration is not recovered strength. Record duration, conditions, external intervention and repeatability. No material synthesis or experimental damage performed."
+          },
+          "sources": [
+            {
+              "title": "Terryn et al. — Self-healing soft pneumatic robots (2017)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33157852/"
+            },
+            {
+              "title": "Self-Healing Soft Robots: Materials, Sensors and Integrated Systems (2025)",
+              "url": "https://link.springer.com/article/10.1007/s12541-025-01272-z"
+            },
+            {
+              "title": "Recent advances in multifunctional soft robots: A materials–structures–systems co-design perspective (2026)",
+              "url": "https://doi.org/10.1002/flm2.70053"
+            }
+          ]
+        },
+        {
+          "id": "soft-locomotion",
+          "title": {
+            "fr": "Locomotion biomimétique et interaction avec le milieu",
+            "en": "Biomimetic locomotion and environmental interaction"
+          },
+          "body": {
+            "fr": "Les organismes exploitent appuis, déformation, friction et interactions fluides-structures selon leur milieu. Les revues terrestres et aquatiques de 2026 permettent de comparer marche, ondulation, péristaltisme et propulsion aquatique comme catégories fonctionnelles. Les métriques de comparaison sont coût énergétique, répétabilité, stabilité, effet sur le substrat et conditions d'essai. Une morphologie efficace dans un milieu ne l'est pas nécessairement dans un autre. Applications de recherche: modèles d'exposition, observation environnementale et manipulation douce; aucune plateforme de déplacement autonome déployée.",
+            "en": "Organisms exploit support, deformation, friction and fluid–structure interactions according to their medium. The 2026 terrestrial and aquatic reviews compare walking, undulation, peristalsis and aquatic propulsion as functional categories. Comparison metrics include energy cost, repeatability, stability, substrate effects and test conditions. Morphologies effective in one medium need not be effective in another. Research applications: exhibition models, environmental observation and gentle handling; no autonomous locomotion platform deployed."
+          },
+          "sources": [
+            {
+              "title": "Kier and Smith — Tongues, tentacles and trunks: the biomechanics of movement in muscular-hydrostats (1985)",
+              "url": "https://doi.org/10.1111/j.1096-3642.1985.tb01178.x"
+            },
+            {
+              "title": "Terrestrial Bioinspired Robots: Biological Models, Locomotion Modes and a Review of Technological Progress (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43029792/"
+            },
+            {
+              "title": "Bioinspired underwater soft robots: from biology to robotics and back (2026)",
+              "url": "https://doi.org/10.1038/s44182-026-00088-x"
+            },
+            {
+              "title": "Rus and Tolley — Design, fabrication and control of soft robots (2015)",
+              "url": "https://www.nature.com/articles/nature14543"
+            }
+          ]
+        },
+        {
+          "id": "soft-codesign",
+          "title": {
+            "fr": "Conception générative et co-optimisation morphologie–commande",
+            "en": "Generative design and morphology–control co-optimisation"
+          },
+          "body": {
+            "fr": "La co-conception traite géométrie, propriétés de matière et commande comme variables couplées. Formuler une tâche civile, par exemple maintenir un objet fragile sans dommage, avec contraintes vérifiables et critères de comparaison. Distinguer optimisation numérique, fabricabilité, caractérisation physique et validation indépendante; les résultats d'une simulation à voxels ne garantissent pas la réalisation matérielle. Les études 2021–2026 présentent évolution numérique et optimisation conjointe. Consigner données, version du modèle, hypothèses, coût de calcul et écart simulation-réalité. Aucun algorithme évolutif ni solveur exécuté dans cette campagne.",
+            "en": "Co-design treats geometry, material properties and control as coupled variables. Define a civil task, such as supporting a fragile object without damage, with verifiable constraints and comparison criteria. Distinguish numerical optimisation, manufacturability, physical characterisation and independent validation; voxel simulation results do not guarantee physical realisation. Studies from 2021–2026 present digital evolution and joint optimisation. Record data, model version, assumptions, computational cost and simulation-to-reality gap. No evolutionary algorithm or solver run in this campaign."
+          },
+          "sources": [
+            {
+              "title": "Review on generic methods for mechanical modeling, simulation and control of soft robots (2022)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8759680/"
+            },
+            {
+              "title": "Recent advances in multifunctional soft robots: A materials–structures–systems co-design perspective (2026)",
+              "url": "https://doi.org/10.1002/flm2.70053"
+            },
+            {
+              "title": "Criticality-Driven Evolution of Adaptable Morphologies of Voxel-Based Soft-Robots (2021)",
+              "url": "https://doi.org/10.3389/frobt.2021.673156"
+            },
+            {
+              "title": "Bio-Inspired Optimization in Soft Robot Design (2026)",
+              "url": "https://doi.org/10.3390/biomimetics11100714"
+            },
+            {
+              "title": "Phased genetic algorithm for simultaneous morphology and controller optimization in soft robots (2026)",
+              "url": "https://link.springer.com/article/10.1007/s10791-026-10490-6"
+            },
+            {
+              "title": "Soft robotics: what's next in bioinspired design and applications of soft robots? (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40939621/"
             }
           ]
         }
@@ -23245,6 +23562,435 @@
           "description": {
             "fr": "Transduction tactile à transistors à effet de champ.",
             "en": "Field-effect transistor tactile transduction."
+          }
+        },
+        {
+          "id": "soft-source-1",
+          "title": "Kier and Smith — Tongues, tentacles and trunks: the biomechanics of movement in muscular-hydrostats (1985)",
+          "url": "https://doi.org/10.1111/j.1096-3642.1985.tb01178.x",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Biomécanique des hydrostats musculaires.",
+            "en": "Biomechanics of muscular hydrostats."
+          }
+        },
+        {
+          "id": "soft-source-2",
+          "title": "Delp et al. — OpenSim: open-source software to create and analyze dynamic simulations of movement (2007)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Modélisation musculosquelettique; logiciel non exécuté ici.",
+            "en": "Musculoskeletal modelling; software not run here."
+          }
+        },
+        {
+          "id": "soft-source-3",
+          "title": "Asano et al. — Design principles of a human mimetic humanoid (2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33157878/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Étude des humanoïdes Kenshiro et Kengoro.",
+            "en": "Study of Kenshiro and Kengoro humanoids."
+          }
+        },
+        {
+          "id": "soft-source-4",
+          "title": "Webster and Jones — Design and Kinematic Modeling of Constant Curvature Continuum Robots (2010)",
+          "url": "https://doi.org/10.1177/0278364910368147",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Hypothèses de courbure constante et cinématique continue.",
+            "en": "Constant-curvature assumptions and continuum kinematics."
+          }
+        },
+        {
+          "id": "soft-source-5",
+          "title": "Review on generic methods for mechanical modeling, simulation and control of soft robots (2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8759680/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Comparaison des méthodes de modélisation.",
+            "en": "Comparison of modelling methods."
+          }
+        },
+        {
+          "id": "soft-source-6",
+          "title": "NASA — Super Ball Bot (2014)",
+          "url": "https://www.nasa.gov/image-article/super-ball-bot/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Programme de recherche sur structures tenségritaires.",
+            "en": "Tensegrity structure research programme."
+          }
+        },
+        {
+          "id": "soft-source-7",
+          "title": "NASA — Super Ball Bot: Structures for Planetary Landing and Exploration",
+          "url": "https://ntrs.nasa.gov/citations/20190001164",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice de rapport de recherche; non preuve de mission réalisée.",
+            "en": "Research report record; not proof of completed mission."
+          }
+        },
+        {
+          "id": "soft-source-8",
+          "title": "Biological Soft Robotics (2015)",
+          "url": "https://doi.org/10.1146/annurev-bioeng-071114-040632",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Organisation multiéchelle des moteurs et tissus biologiques.",
+            "en": "Multiscale organisation of biological motors and tissues."
+          }
+        },
+        {
+          "id": "soft-source-9",
+          "title": "Haines et al. — Artificial muscles from fishing line and sewing thread (2014)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24558156/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Étude expérimentale de fibres polymères torsadées.",
+            "en": "Experimental study of twisted polymer fibres."
+          }
+        },
+        {
+          "id": "soft-source-10",
+          "title": "Artificial Muscles: Mechanisms, Applications, and Challenges (2018)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29250838/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Panorama des familles de matériaux actionneurs.",
+            "en": "Overview of actuator material families."
+          }
+        },
+        {
+          "id": "soft-source-11",
+          "title": "Acome et al. — Hydraulically amplified self-healing electrostatic actuators with muscle-like performance (2018)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29302008/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Étude fondatrice des actionneurs HASEL.",
+            "en": "Foundational study of HASEL actuators."
+          }
+        },
+        {
+          "id": "soft-source-12",
+          "title": "HASEL Artificial Muscles for a New Generation of Lifelike Robots (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33166000/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Revue des performances et limites des HASEL.",
+            "en": "Review of HASEL performance and limitations."
+          }
+        },
+        {
+          "id": "soft-source-13",
+          "title": "Progress on Artificial Muscles: Material Designs, Structural Engineering, and Actuation Strategies (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42683600/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Revue récente des familles d'actionnement.",
+            "en": "Recent review of actuation families."
+          }
+        },
+        {
+          "id": "soft-source-14",
+          "title": "A Review of Jamming Actuation in Soft Robotics (2020)",
+          "url": "https://www.mdpi.com/2076-0825/9/4/104",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Rigidification granulaire, fibreuse et laminaire.",
+            "en": "Granular, fibre and layer jamming."
+          }
+        },
+        {
+          "id": "soft-source-15",
+          "title": "A Review of Mechanisms to Vary the Stiffness of Laminar Jamming Structures (2024)",
+          "url": "https://www.mdpi.com/2076-0825/13/2/64",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Comparaison des structures laminaires.",
+            "en": "Comparison of laminar structures."
+          }
+        },
+        {
+          "id": "soft-source-16",
+          "title": "A Review of Variable Stiffness in Continuum Robots (2026)",
+          "url": "https://www.mdpi.com/2075-1702/14/5/572",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Modèles, architectures et limites de rigidité variable.",
+            "en": "Variable stiffness models, architectures and limits."
+          }
+        },
+        {
+          "id": "soft-source-17",
+          "title": "Research Progress on Variable Stiffness Methods Based on Mechanical and Non-Mechanical Adjustments (2026)",
+          "url": "https://www.mdpi.com/2076-0825/15/11/576",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Synthèse des méthodes mécaniques et des matériaux actifs.",
+            "en": "Survey of mechanical methods and active materials."
+          }
+        },
+        {
+          "id": "soft-source-18",
+          "title": "Bertoldi et al. — Flexible mechanical metamaterials (2017)",
+          "url": "https://www.nature.com/articles/natrevmats201766",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Revue fondamentale des propriétés émergentes architecturées.",
+            "en": "Foundational review of architected emergent properties."
+          }
+        },
+        {
+          "id": "soft-source-19",
+          "title": "Gladman et al. — Biomimetic 4D printing (2016)",
+          "url": "https://doi.org/10.1038/nmat4544",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Déformation programmée par anisotropie de matériaux.",
+            "en": "Shape programming through material anisotropy."
+          }
+        },
+        {
+          "id": "soft-source-20",
+          "title": "Monolithic soft robotics enabled by programmable materials (2026)",
+          "url": "https://doi.org/10.1016/j.mser.2026.101229",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Morphologies continues et gradients de propriétés.",
+            "en": "Continuous morphologies and property gradients."
+          }
+        },
+        {
+          "id": "soft-source-21",
+          "title": "Terryn et al. — Self-healing soft pneumatic robots (2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33157852/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Démonstration de réparation de matériaux souples.",
+            "en": "Demonstration of soft-material healing."
+          }
+        },
+        {
+          "id": "soft-source-22",
+          "title": "Self-Healing Soft Robots: Materials, Sensors and Integrated Systems (2025)",
+          "url": "https://link.springer.com/article/10.1007/s12541-025-01272-z",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Distinction réparation de matière et récupération fonctionnelle.",
+            "en": "Distinguishes material repair from functional recovery."
+          }
+        },
+        {
+          "id": "soft-source-23",
+          "title": "Recent advances in multifunctional soft robots: A materials–structures–systems co-design perspective (2026)",
+          "url": "https://doi.org/10.1002/flm2.70053",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Co-conception et intégration des fonctions.",
+            "en": "Co-design and functional integration."
+          }
+        },
+        {
+          "id": "soft-source-24",
+          "title": "Terrestrial Bioinspired Robots: Biological Models, Locomotion Modes and a Review of Technological Progress (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43029792/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Revue de locomotions terrestres, novembre 2026.",
+            "en": "Review of terrestrial locomotion, November 2026."
+          }
+        },
+        {
+          "id": "soft-source-25",
+          "title": "Bioinspired underwater soft robots: from biology to robotics and back (2026)",
+          "url": "https://doi.org/10.1038/s44182-026-00088-x",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Interactions fluide-structure et biomimétisme aquatique.",
+            "en": "Fluid–structure interactions and aquatic biomimetics."
+          }
+        },
+        {
+          "id": "soft-source-26",
+          "title": "Criticality-Driven Evolution of Adaptable Morphologies of Voxel-Based Soft-Robots (2021)",
+          "url": "https://doi.org/10.3389/frobt.2021.673156",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Étude en simulation de morphologies évolutives.",
+            "en": "Simulation study of evolved morphologies."
+          }
+        },
+        {
+          "id": "soft-source-27",
+          "title": "Bio-Inspired Optimization in Soft Robot Design (2026)",
+          "url": "https://doi.org/10.3390/biomimetics11100714",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Revue des méthodes d'optimisation, octobre 2026.",
+            "en": "Review of optimisation methods, October 2026."
+          }
+        },
+        {
+          "id": "soft-source-28",
+          "title": "Phased genetic algorithm for simultaneous morphology and controller optimization in soft robots (2026)",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10490-6",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Co-conception numérique du corps et de la commande.",
+            "en": "Digital co-design of body and control."
+          }
+        },
+        {
+          "id": "soft-source-29",
+          "title": "CTHS — Vaucanson Jacques de",
+          "url": "https://cths.fr/an/savant.php?id=111451",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice biographique historique.",
+            "en": "Historical biographical record."
+          }
+        },
+        {
+          "id": "soft-source-30",
+          "title": "Paris Musées — Les automates de Vaucanson, D.4099",
+          "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-automates-de-vaucanson",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Dessin de Gravelot; document iconographique, non automate.",
+            "en": "Drawing by Gravelot; iconographic document, not automaton."
+          }
+        },
+        {
+          "id": "soft-source-31",
+          "title": "Musée d'art et d'histoire de Neuchâtel — Automates Jaquet-Droz",
+          "url": "https://www.mahn.ch/fr/expositions/automates-jaquet-droz",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Trois automates conservés, réalisés entre 1768 et 1774.",
+            "en": "Three surviving automata made between 1768 and 1774."
+          }
+        },
+        {
+          "id": "soft-source-33",
+          "title": "Soft robotics for personalized and sustainable wearables (2026 volume; online 2025)",
+          "url": "https://www.nature.com/articles/s44222-025-00359-6",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Interfaces corporelles, durabilité et personnalisation.",
+            "en": "Body interfaces, durability and personalisation."
+          }
+        },
+        {
+          "id": "soft-source-34",
+          "title": "Soft robotics: what's next in bioinspired design and applications of soft robots? (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40939621/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Feuille de route sur conception et applications.",
+            "en": "Roadmap for design and applications."
           }
         }
       ]

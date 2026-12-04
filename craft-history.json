@@ -1,5 +1,5 @@
 {
-  "version": "0.3.10",
+  "version": "0.3.11",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4949,6 +4949,138 @@
         {
           "title": "Intelligent Tactile Perception Revolution: Flexible FET-Based Tactile Sensors (2026)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41486885/"
+        },
+        {
+          "title": "Kier and Smith — Tongues, tentacles and trunks: the biomechanics of movement in muscular-hydrostats (1985)",
+          "url": "https://doi.org/10.1111/j.1096-3642.1985.tb01178.x"
+        },
+        {
+          "title": "Delp et al. — OpenSim: open-source software to create and analyze dynamic simulations of movement (2007)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+        },
+        {
+          "title": "Asano et al. — Design principles of a human mimetic humanoid (2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33157878/"
+        },
+        {
+          "title": "Webster and Jones — Design and Kinematic Modeling of Constant Curvature Continuum Robots (2010)",
+          "url": "https://doi.org/10.1177/0278364910368147"
+        },
+        {
+          "title": "Review on generic methods for mechanical modeling, simulation and control of soft robots (2022)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8759680/"
+        },
+        {
+          "title": "NASA — Super Ball Bot (2014)",
+          "url": "https://www.nasa.gov/image-article/super-ball-bot/"
+        },
+        {
+          "title": "NASA — Super Ball Bot: Structures for Planetary Landing and Exploration",
+          "url": "https://ntrs.nasa.gov/citations/20190001164"
+        },
+        {
+          "title": "Biological Soft Robotics (2015)",
+          "url": "https://doi.org/10.1146/annurev-bioeng-071114-040632"
+        },
+        {
+          "title": "Haines et al. — Artificial muscles from fishing line and sewing thread (2014)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24558156/"
+        },
+        {
+          "title": "Artificial Muscles: Mechanisms, Applications, and Challenges (2018)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29250838/"
+        },
+        {
+          "title": "Acome et al. — Hydraulically amplified self-healing electrostatic actuators with muscle-like performance (2018)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29302008/"
+        },
+        {
+          "title": "HASEL Artificial Muscles for a New Generation of Lifelike Robots (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33166000/"
+        },
+        {
+          "title": "Progress on Artificial Muscles: Material Designs, Structural Engineering, and Actuation Strategies (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42683600/"
+        },
+        {
+          "title": "A Review of Jamming Actuation in Soft Robotics (2020)",
+          "url": "https://www.mdpi.com/2076-0825/9/4/104"
+        },
+        {
+          "title": "A Review of Mechanisms to Vary the Stiffness of Laminar Jamming Structures (2024)",
+          "url": "https://www.mdpi.com/2076-0825/13/2/64"
+        },
+        {
+          "title": "A Review of Variable Stiffness in Continuum Robots (2026)",
+          "url": "https://www.mdpi.com/2075-1702/14/5/572"
+        },
+        {
+          "title": "Research Progress on Variable Stiffness Methods Based on Mechanical and Non-Mechanical Adjustments (2026)",
+          "url": "https://www.mdpi.com/2076-0825/15/11/576"
+        },
+        {
+          "title": "Bertoldi et al. — Flexible mechanical metamaterials (2017)",
+          "url": "https://www.nature.com/articles/natrevmats201766"
+        },
+        {
+          "title": "Gladman et al. — Biomimetic 4D printing (2016)",
+          "url": "https://doi.org/10.1038/nmat4544"
+        },
+        {
+          "title": "Monolithic soft robotics enabled by programmable materials (2026)",
+          "url": "https://doi.org/10.1016/j.mser.2026.101229"
+        },
+        {
+          "title": "Terryn et al. — Self-healing soft pneumatic robots (2017)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33157852/"
+        },
+        {
+          "title": "Self-Healing Soft Robots: Materials, Sensors and Integrated Systems (2025)",
+          "url": "https://link.springer.com/article/10.1007/s12541-025-01272-z"
+        },
+        {
+          "title": "Recent advances in multifunctional soft robots: A materials–structures–systems co-design perspective (2026)",
+          "url": "https://doi.org/10.1002/flm2.70053"
+        },
+        {
+          "title": "Terrestrial Bioinspired Robots: Biological Models, Locomotion Modes and a Review of Technological Progress (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43029792/"
+        },
+        {
+          "title": "Bioinspired underwater soft robots: from biology to robotics and back (2026)",
+          "url": "https://doi.org/10.1038/s44182-026-00088-x"
+        },
+        {
+          "title": "Criticality-Driven Evolution of Adaptable Morphologies of Voxel-Based Soft-Robots (2021)",
+          "url": "https://doi.org/10.3389/frobt.2021.673156"
+        },
+        {
+          "title": "Bio-Inspired Optimization in Soft Robot Design (2026)",
+          "url": "https://doi.org/10.3390/biomimetics11100714"
+        },
+        {
+          "title": "Phased genetic algorithm for simultaneous morphology and controller optimization in soft robots (2026)",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10490-6"
+        },
+        {
+          "title": "CTHS — Vaucanson Jacques de",
+          "url": "https://cths.fr/an/savant.php?id=111451"
+        },
+        {
+          "title": "Paris Musées — Les automates de Vaucanson, D.4099",
+          "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-automates-de-vaucanson"
+        },
+        {
+          "title": "Musée d'art et d'histoire de Neuchâtel — Automates Jaquet-Droz",
+          "url": "https://www.mahn.ch/fr/expositions/automates-jaquet-droz"
+        },
+        {
+          "title": "Soft robotics for personalized and sustainable wearables (2026 volume; online 2025)",
+          "url": "https://www.nature.com/articles/s44222-025-00359-6"
+        },
+        {
+          "title": "Soft robotics: what's next in bioinspired design and applications of soft robots? (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40939621/"
         }
       ],
       "sections": [
@@ -5406,6 +5538,59 @@
             164,
             165,
             167
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXX. Vaucanson et la représentation mécanique du vivant",
+            "en": "XXX. Vaucanson and the mechanical representation of life"
+          },
+          "body": {
+            "fr": "Les automates instrumentistes et le canard de Jacques de Vaucanson appartiennent à l'histoire de l'imitation mécanique des fonctions animales et humaines au XVIIIe siècle. La notice du CTHS situe le flûteur dans les années 1730. Le dessin de Gravelot conservé au Carnavalet, D.4099, daté entre 1747 et 1773, atteste la représentation de ces automates, non leur fonctionnement interne ni une digestion biologique. Il faut distinguer objet disparu, témoignage iconographique et reconstruction. L'Écrivain, la Musicienne et le Dessinateur de Jaquet-Droz et Leschot, réalisés entre 1768 et 1774, offrent un corpus mécanique conservé à Neuchâtel.",
+            "en": "Jacques de Vaucanson's musical automata and duck belong to the eighteenth-century history of mechanical imitation of human and animal functions. The CTHS record dates the flautist to the 1730s. Gravelot's drawing at Carnavalet, D.4099, dated 1747–1773, attests representations of these automata, not internal operation or biological digestion. Distinguish lost objects, iconographic evidence and reconstruction. The Writer, Musician and Draughtsman by Jaquet-Droz and Leschot, made in 1768–1774, provide a surviving mechanical corpus in Neuchâtel."
+          },
+          "refs": [
+            200,
+            201,
+            202
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXI. Biomécanique et architectures artificielles au XXe–XXIe siècle",
+            "en": "XXXI. Biomechanics and artificial architectures in the twentieth and twenty-first centuries"
+          },
+          "body": {
+            "fr": "L'étude des hydrostats musculaires par Kier et Smith en 1985 formalise des mouvements sans squelette rigide. OpenSim (2007) illustre la formalisation numérique du mouvement musculosquelettique. Les recherches sur humanoïdes mimétiques et tenségrité explorent des organisations matérielles distinctes. Il ne s'agit pas d'une filiation technique directe depuis les automates du XVIIIe siècle mais d'un changement d'échelle et de méthodes d'observation et de conception.",
+            "en": "Kier and Smith's 1985 study of muscular hydrostats formalises motion without a rigid skeleton. OpenSim (2007) illustrates digital formalisation of musculoskeletal movement. Mimetic humanoid and tensegrity studies explore distinct material organisations. This is not a direct technical lineage from eighteenth-century automata but a change in scale and methods of observation and design."
+          },
+          "refs": [
+            172,
+            173,
+            174,
+            177,
+            178
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXII. Des matériaux actionneurs aux corps programmables",
+            "en": "XXXII. From actuator materials to programmable bodies"
+          },
+          "body": {
+            "fr": "Les études sur fibres polymères (2014), la synthèse de Rus et Tolley (2015), l'impression 4D biomimétique (2016), les métamatériaux flexibles et élastomères réparables (2017), puis HASEL (2018) constituent des jalons complémentaires. Les synthèses de 2026 mettent l'accent sur la conception conjointe matière-structure-système, la durabilité et les applications. Chaque publication relève d'un périmètre expérimental distinct: aucune ne démontre à elle seule un organisme artificiel autonome complet.",
+            "en": "Studies of polymer fibres (2014), Rus and Tolley's review (2015), biomimetic 4D printing (2016), flexible metamaterials and healable elastomers (2017), then HASEL (2018) form complementary milestones. Reviews in 2026 emphasise materials–structures–systems co-design, durability and applications. Each publication has a distinct experimental scope: none alone demonstrates a complete autonomous artificial organism."
+          },
+          "refs": [
+            180,
+            182,
+            189,
+            190,
+            192,
+            194,
+            103,
+            203,
+            204
           ]
         }
       ]
