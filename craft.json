@@ -1,5 +1,5 @@
 {
-  "version": "0.2.15",
+  "version": "0.2.16",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -20165,6 +20165,132 @@
           "url": "https://prm.web.ox.ac.uk/kingdom-benin",
           "status": "contemporary",
           "checked": "2026-12-04"
+        },
+        {
+          "name": "Anja Hessler",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Sculpture métallique cinétique",
+            "en": "Kinetic metal sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son profil de sculptrice métallique et Orbital #5 en cuivre forgé.",
+            "en": "Homo Faber documents her metal sculpture profile and forged copper Orbital #5."
+          },
+          "url": "https://www.homofaber.com/en/artisans/anja-hessler-zmotgq",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Arthur Ganson",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Sculpture cinétique et mécanique",
+            "en": "Kinetic sculpture and mechanics"
+          },
+          "evidence": {
+            "fr": "Le MIT documente son œuvre et sa collection muséale ; statut d'activité actuel non vérifié.",
+            "en": "MIT documents his work and museum collection; current activity not verified."
+          },
+          "url": "https://lemelson.mit.edu/resources/arthur-ganson",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Theo Jansen",
+          "country": {
+            "fr": "Pays-Bas",
+            "en": "Netherlands"
+          },
+          "specialty": {
+            "fr": "Sculpture locomotrice éolienne",
+            "en": "Wind-powered locomoting sculpture"
+          },
+          "evidence": {
+            "fr": "Le Peabody Essex Museum documente l'exposition Strandbeest ; statut d'activité actuel non vérifié.",
+            "en": "Peabody Essex Museum documents the Strandbeest exhibition; current activity not verified."
+          },
+          "url": "https://www.pem.org/exhibitions/strandbeest-the-dream-machines-of-theo-jansen",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Daniel Clayman",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Sculpture en verre moulé",
+            "en": "Cast-glass sculpture"
+          },
+          "evidence": {
+            "fr": "Le Corning Museum of Glass documente son enseignement et sa sculpture en verre à grande échelle ; activité actuelle non vérifiée.",
+            "en": "Corning Museum of Glass documents his teaching and large-scale glass sculpture; current activity not verified."
+          },
+          "url": "https://info.cmog.org/publication/master-class-series-volume-9-casting-glass-daniel-clayman",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Jaroslav Prošek",
+          "country": {
+            "fr": "Tchéquie",
+            "en": "Czechia"
+          },
+          "specialty": {
+            "fr": "Sculpture sur verre",
+            "en": "Glass sculpture"
+          },
+          "evidence": {
+            "fr": "Identifié comme sculpteur sur verre dans le catalogue Homo Faber 2026.",
+            "en": "Identified as a glass sculptor in the Homo Faber 2026 catalogue."
+          },
+          "url": "https://www.homofaber.com/en/an-island-of-light/e-catalogue/hf26-room-3/exhibitors",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Julia Smirnova",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Sculpture en fil métallique",
+            "en": "Wire sculpture"
+          },
+          "evidence": {
+            "fr": "Identifiée comme sculptrice en fil dans le catalogue Homo Faber 2026.",
+            "en": "Identified as a wire sculptor in the Homo Faber 2026 catalogue."
+          },
+          "url": "https://www.homofaber.com/en/an-island-of-light/e-catalogue/hf26-room-3/exhibitors",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Racso Jugarap",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Sculpture en fil métallique",
+            "en": "Wire sculpture"
+          },
+          "evidence": {
+            "fr": "Identifié comme sculpteur en fil dans le catalogue Homo Faber 2026.",
+            "en": "Identified as a wire sculptor in the Homo Faber 2026 catalogue."
+          },
+          "url": "https://www.homofaber.com/en/an-island-of-light/e-catalogue/hf26-room-3/exhibitors",
+          "status": "contemporary",
+          "checked": "2026-12-04"
         }
       ],
       "workshop": [
@@ -22284,6 +22410,564 @@
               "url": "https://www.getty.edu/publications/bronze-guidelines/vol-2/2/"
             }
           ]
+        },
+        {
+          "id": "sculpture-capture-3d",
+          "title": {
+            "fr": "Photogrammétrie, LiDAR et reconstruction volumétrique",
+            "en": "Photogrammetry, LiDAR and volumetric reconstruction"
+          },
+          "body": {
+            "fr": "Distinguer triangulation photographique, mesure de distance et reconstruction d'une surface. Documenter calibration, unités, repère, occultations et points de contrôle indépendants ; les faces spéculaires ou translucides peuvent compliquer les mesures. Conserver acquisitions brutes, nuages, maillages et dérivés séparément. Tester sur un objet autorisé avec une dimension connue. Un volume reconstruit par fermeture de trous contient des hypothèses et non des mesures supplémentaires.",
+            "en": "Distinguish image triangulation, range measurement and surface reconstruction. Record calibration, units, frames, occlusions and independent check points; specular or translucent surfaces can complicate measurements. Preserve raw acquisitions, clouds, meshes and derivatives separately. Test on an authorised object with a known dimension. Filling holes adds assumptions, not measurements."
+          },
+          "sources": [
+            {
+              "title": "Historic England — Geospatial survey techniques",
+              "url": "https://historicengland.org.uk/research/methods/terrestrial-remote-sensing/specialist-survey-techniques/"
+            },
+            {
+              "title": "Historic England — Photogrammetric applications for cultural heritage",
+              "url": "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/"
+            },
+            {
+              "title": "Smithsonian — Open Access Highlights",
+              "url": "https://3d.si.edu/collections/openaccesshighlights"
+            },
+            {
+              "title": "OSGeo — PDAL",
+              "url": "https://www.osgeo.org/projects/pdal/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-mesh-geometry",
+          "title": {
+            "fr": "Sculpture numérique, maillages et géométrie implicite",
+            "en": "Digital sculpting, meshes and implicit geometry"
+          },
+          "body": {
+            "fr": "Comparer maillages triangulés, voxels, surfaces paramétriques et champs de distance signée. Une isosurface f(x)=0 définit une frontière ; le signe et la qualité du champ dépendent de la convention et de la géométrie. Le remaillage modifie la discrétisation et peut effacer détails ou changer des épaisseurs. Contrôler orientations, intersections, fermeture et écarts au modèle de référence ; ne pas assimiler davantage de polygones à davantage d'exactitude.",
+            "en": "Compare triangle meshes, voxels, parametric surfaces and signed distance fields. An isosurface f(x)=0 defines a boundary; sign and field quality depend on convention and geometry. Remeshing changes discretisation and may erase details or alter thickness. Check orientation, intersections, closure and deviation from the reference; more polygons do not imply greater accuracy."
+          },
+          "sources": [
+            {
+              "title": "Blender 4.5 LTS — Remeshing",
+              "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/retopology.html"
+            },
+            {
+              "title": "libigl — Geometry processing tutorial",
+              "url": "https://libigl.github.io/tutorial/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-generative-topology",
+          "title": {
+            "fr": "Conception générative et optimisation topologique",
+            "en": "Generative design and topology optimisation"
+          },
+          "body": {
+            "fr": "Définir variables, charges, appuis, objectifs et contraintes avant optimisation. Pour une structure linéaire élastique sous chargement fixé, la compliance Fᵀu représente un objectif possible, sous contrainte de volume ; elle ne résume pas l'ensemble des états limites. Les exemples TopOpt 2D illustrent le principe mais ne certifient pas une œuvre 3D. Contrôler sensibilité au maillage, fabrication, fatigue et critères artistiques. Conserver les variantes rejetées et leurs motifs.",
+            "en": "Define variables, loads, supports, objectives and constraints before optimisation. For a linear elastic structure under fixed loads, compliance Fᵀu is one possible objective under a volume constraint; it does not cover every limit state. TopOpt 2D examples illustrate the principle but do not certify 3D artwork. Check mesh sensitivity, manufacturability, fatigue and artistic criteria. Preserve rejected variants and reasons."
+          },
+          "sources": [
+            {
+              "title": "libigl — Geometry processing tutorial",
+              "url": "https://libigl.github.io/tutorial/"
+            },
+            {
+              "title": "Sigmund (2001) — A 99 line topology optimization code",
+              "url": "https://doi.org/10.1007/S001580050176"
+            },
+            {
+              "title": "DTU — TopOpt 99-line code",
+              "url": "https://www.topopt.mek.dtu.dk/apps-and-software/a-99-line-topology-optimization-code-written-in-matlab"
+            },
+            {
+              "title": "Andreassen et al. (2011) — Efficient topology optimization",
+              "url": "https://orbit.dtu.dk/en/publications/efficient-topology-optimization-in-matlab-using-88-lines-of-code/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-cnc-multiaxis",
+          "title": {
+            "fr": "Usinage CNC multiaxe et accessibilité géométrique",
+            "en": "Multi-axis CNC machining and geometric accessibility"
+          },
+          "body": {
+            "fr": "Distinguer repère pièce, repère machine, orientation de l'outil et transformation cinématique. Une trajectoire nominale peut être inaccessible selon courses, singularités, bridage et enveloppes de collision. Les erreurs de montage, flexion et usure modifient la surface réelle. Étudier des trajectoires dans une simulation de pièce inerte avec contrôle de dégagement ; ne pas exécuter de programme non validé sur une machine réelle. La finition manuelle reste un choix de procédé.",
+            "en": "Distinguish workpiece and machine frames, tool orientation and kinematic transforms. A nominal path may be inaccessible given travel limits, singularities, fixtures and collision envelopes. Setup errors, deflection and wear alter the real surface. Study trajectories in a simulation of an inert workpiece with clearance checks; do not execute unvalidated programs on a real machine. Hand finishing remains a process choice."
+          },
+          "sources": [
+            {
+              "title": "LinuxCNC — 5-axis kinematics",
+              "url": "https://linuxcnc.org/docs/html/motion/5-axis-kinematics.html"
+            },
+            {
+              "title": "ETH Zürich — RobotSculptor",
+              "url": "https://gramaziokohler.arch.ethz.ch/web/e/forschung/431.html"
+            },
+            {
+              "title": "ETH Zürich — Stylized robotic clay sculpting",
+              "url": "https://www.research-collection.ethz.ch/entities/publication/0648d11a-5395-4fbe-8a6f-bc154a8fc418"
+            },
+            {
+              "title": "OSHA — Industrial robot systems safety",
+              "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-robotic-carving",
+          "title": {
+            "fr": "Sculpture robotisée et interactions outil-matière",
+            "en": "Robotic sculpting and tool-material interactions"
+          },
+          "body": {
+            "fr": "RobotSculptor et les travaux de sculpture stylisée sur argile illustrent la traduction d'intentions en trajectoires. Les essais de retour d'effort explorent l'interaction avec une matière déformable. Distinguer commande de position, force et impédance ; un robot en position exacte ne garantit pas la forme résultante. Comparer intention, relevé de surface et traces de contact. L'adaptation à une autre matière nécessite une validation distincte ; aucune cellule réelle n'est mise en service ici.",
+            "en": "RobotSculptor and stylised clay sculpting research illustrate translation of intentions into paths. Force-feedback studies explore interaction with deformable material. Distinguish position, force and impedance control; exact robot position does not guarantee final shape. Compare intent, surface survey and contact traces. Adaptation to another material needs separate validation; no real cell is commissioned here."
+          },
+          "sources": [
+            {
+              "title": "ETH Zürich — RobotSculptor",
+              "url": "https://gramaziokohler.arch.ethz.ch/web/e/forschung/431.html"
+            },
+            {
+              "title": "ETH Zürich — Stylized robotic clay sculpting",
+              "url": "https://www.research-collection.ethz.ch/entities/publication/0648d11a-5395-4fbe-8a6f-bc154a8fc418"
+            },
+            {
+              "title": "Craft-Inspired Digital Fabrication (2022)",
+              "url": "https://doi.org/10.1145/3559400.3562003"
+            },
+            {
+              "title": "Modern Robotics — Control System Overview",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/"
+            },
+            {
+              "title": "Modern Robotics — Force Control",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-5-force-control/"
+            },
+            {
+              "title": "Modern Robotics — Hybrid Motion-Force Control",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-6-hybrid-motion-force-control/"
+            },
+            {
+              "title": "OSHA — Industrial robot systems safety",
+              "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-multimaterial-am",
+          "title": {
+            "fr": "Fabrication additive multimatériaux et interfaces",
+            "en": "Multimaterial additive manufacturing and interfaces"
+          },
+          "body": {
+            "fr": "Séparer extrusion, dépôt de matière et autres familles additives ; la possibilité de déposer plusieurs matériaux ne garantit pas leur compatibilité. Étudier adhésion interfaciale, gradients, anisotropie, retrait et résolution effective. Le NIST documente des plateformes multimatériaux et la qualification des pièces. Déclarer composition, géométrie, orientation, procédé et post-traitement. Comparer témoins mesurés et modèle ; une forme réussie n'atteste pas sa résistance.",
+            "en": "Separate extrusion, material deposition and other additive families; ability to deposit multiple materials does not guarantee compatibility. Study interfacial adhesion, gradients, anisotropy, shrinkage and effective resolution. NIST documents multimaterial platforms and part qualification. Declare composition, geometry, orientation, process and post-processing. Compare measured specimens with the model; a successful shape does not establish strength."
+          },
+          "sources": [
+            {
+              "title": "NIST — Measurement Science for Additive Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+            },
+            {
+              "title": "NIST — Advanced Machines, Monitoring and Control",
+              "url": "https://www.nist.gov/programs-projects/advanced-machines-monitoring-and-control-additive-manufacturing"
+            },
+            {
+              "title": "NIST — Additive Manufacturing Research Center",
+              "url": "https://www.nist.gov/laboratories/tools-instruments/additive-manufacturing-research-center-amrc"
+            },
+            {
+              "title": "NIST — Additive Manufacturing Part Qualification",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification"
+            },
+            {
+              "title": "NIST — Additive Manufacturing of Ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-ceramic-sculpture",
+          "title": {
+            "fr": "Sculpture céramique : rhéologie, séchage, cuisson et retrait",
+            "en": "Ceramic sculpture: rheology, drying, firing and shrinkage"
+          },
+          "body": {
+            "fr": "Distinguer argile crue, biscuit, terre cuite, grès et porcelaine selon composition et traitement. Le séchage et la cuisson produisent des transformations différentes ; la cuisson modifie irréversiblement la matière. Vitrification, porosité et réactions de phase dépendent de la pâte et du cycle. Les suspensions imprimables posent des questions de rhéologie et stabilité de forme. Comparer dimensions à plusieurs stades et mesurer le retrait plutôt que supposer un coefficient universel ; documenter les défauts et les limites du four.",
+            "en": "Distinguish raw clay, bisque, terracotta, stoneware and porcelain by composition and processing. Drying and firing produce different changes; firing irreversibly alters the material. Vitrification, porosity and phase reactions depend on the body and cycle. Printable suspensions raise rheology and shape stability questions. Compare dimensions at multiple stages and measure shrinkage rather than assume a universal coefficient; record defects and kiln limits."
+          },
+          "sources": [
+            {
+              "title": "NIST — Additive Manufacturing of Ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            },
+            {
+              "title": "V&A — An A–Z of Ceramics",
+              "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+            },
+            {
+              "title": "V&A — Ceramics: a risky business",
+              "url": "https://www.vam.ac.uk/articles/ceramics-a-risky-business"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-glass-sculpture",
+          "title": {
+            "fr": "Sculpture du verre : viscosité, recuit et optique",
+            "en": "Glass sculpture: viscosity, annealing and optics"
+          },
+          "body": {
+            "fr": "Le verre est généralement amorphe ; sa viscosité varie fortement avec la température. Distinguer soufflage, travail à la flamme, moulage au four, pâte de verre et façonnage à froid. Les gradients thermiques peuvent induire contraintes et rupture ; le recuit dépend de la composition et de la géométrie. La réfraction, diffusion et transmission participent au volume perçu. Documenter matière, procédé, épaisseurs et contraintes observables ; ne pas transposer les cycles de fonderie métallique au verre.",
+            "en": "Glass is generally amorphous; viscosity varies strongly with temperature. Distinguish blowing, flameworking, kiln casting, pâte de verre and cold working. Thermal gradients can induce stress and fracture; annealing depends on composition and geometry. Refraction, scattering and transmission contribute to perceived volume. Record material, process, thicknesses and observable stress; do not transfer metal casting cycles to glass."
+          },
+          "sources": [
+            {
+              "title": "Corning Museum of Glass — Process and Properties",
+              "url": "https://glassmaking.cmog.org/process-and-properties-video-clips"
+            },
+            {
+              "title": "Corning Museum of Glass — Kilnworking",
+              "url": "https://libguides.cmog.org/kilnworking"
+            },
+            {
+              "title": "Corning Museum of Glass — Through the Cone",
+              "url": "https://glasscollection.cmog.org/objects/57366/through-the-cone?ctx=26f6479ffd5eef9ff3d835d44cee1da349af9ee0&idx=5"
+            },
+            {
+              "title": "Corning Museum of Glass — Casting Glass with Daniel Clayman",
+              "url": "https://info.cmog.org/publication/master-class-series-volume-9-casting-glass-daniel-clayman"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-kinetic-structures",
+          "title": {
+            "fr": "Sculpture cinétique, articulations et mobilité",
+            "en": "Kinetic sculpture, joints and mobility"
+          },
+          "body": {
+            "fr": "Définir degrés de liberté, liaisons, masses, inerties, frottements et source d'énergie. Distinguer équilibre statique, oscillation, mécanisme entraîné et structure déformable. Les mobiles de Calder et les mécanismes de Ganson illustrent des familles différentes ; les Strandbeests transforment l'énergie du vent en locomotion. Étudier les positions extrêmes et l'enveloppe de mouvement ; la conformité d'une pose ne suffit pas à valider un cycle dynamique.",
+            "en": "Define degrees of freedom, joints, masses, inertia, friction and energy source. Distinguish static balance, oscillation, driven mechanisms and deformable structures. Calder mobiles and Ganson mechanisms illustrate different families; Strandbeests convert wind energy into locomotion. Study extreme positions and motion envelopes; one conforming pose does not validate a dynamic cycle."
+          },
+          "sources": [
+            {
+              "title": "Modern Robotics — Control System Overview",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/"
+            },
+            {
+              "title": "National Gallery of Art — Alexander Calder",
+              "url": "https://www.nga.gov/artists/2047-alexander-calder"
+            },
+            {
+              "title": "National Gallery of Art — The Constellation Mobile",
+              "url": "https://www.nga.gov/artworks/92731-untitled-constellation-mobile"
+            },
+            {
+              "title": "MIT — Arthur Ganson",
+              "url": "https://lemelson.mit.edu/resources/arthur-ganson"
+            },
+            {
+              "title": "Peabody Essex Museum — Strandbeest",
+              "url": "https://www.pem.org/exhibitions/strandbeest-the-dream-machines-of-theo-jansen"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-smart-materials",
+          "title": {
+            "fr": "Matériaux intelligents et impression 4D",
+            "en": "Smart materials and 4D printing"
+          },
+          "body": {
+            "fr": "Distinguer matériaux à mémoire de forme, gonflement différentiel, actionnement thermique et autres réponses à un stimulus. L'impression 4D désigne ici une fabrication programmant une transformation ultérieure sous conditions définies ; elle ne signifie pas création d'une dimension spatiale supplémentaire. Décrire stimulus, réponse, temps, hystérésis, réversibilité et énergie. Tester répétabilité et vieillissement sur témoins. Les démonstrateurs MIT ne qualifient pas automatiquement un matériau pour un usage structurel.",
+            "en": "Distinguish shape-memory materials, differential swelling, thermal actuation and other stimulus responses. Here 4D printing denotes fabrication programming a subsequent transformation under defined conditions, not an extra spatial dimension. Describe stimulus, response, time, hysteresis, reversibility and energy. Test repeatability and ageing on specimens. MIT demonstrations do not automatically qualify a material for structural service."
+          },
+          "sources": [
+            {
+              "title": "Tibbits (2014) — 4D Printing: Multi-Material Shape Change",
+              "url": "https://doi.org/10.1002/ad.1710"
+            },
+            {
+              "title": "MIT Self-Assembly Lab — Programmable Materials",
+              "url": "https://selfassemblylab.mit.edu/programmable-materials"
+            },
+            {
+              "title": "MIT Self-Assembly Lab — 4D Printing",
+              "url": "https://selfassemblylab.mit.edu/4d-printing"
+            },
+            {
+              "title": "Soft Robotics Toolkit — Actuators",
+              "url": "https://softroboticstoolkit.com/actuators"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-adaptive-morphogenesis",
+          "title": {
+            "fr": "Morphogenèse artificielle et structures adaptatives",
+            "en": "Artificial morphogenesis and adaptive structures"
+          },
+          "body": {
+            "fr": "Comparer croissance biologique, auto-assemblage, déformation programmée et adaptation commandée. Un système peut changer de forme sans être vivant ni autonome. Définir état, stimulus, lois locales, contraintes et coût énergétique ; distinguer réponse passive et boucle de commande active. Mesurer les trajectoires de forme et les erreurs par rapport à des cibles. Relier Biosphera et les modèles génératifs sans prétendre reproduire un organisme complet.",
+            "en": "Compare biological growth, self-assembly, programmed deformation and controlled adaptation. A system can change shape without being living or autonomous. Define state, stimulus, local laws, constraints and energy cost; distinguish passive response and active control loop. Measure shape trajectories and target errors. Connect Biosphera and generative models without claiming reproduction of an entire organism."
+          },
+          "sources": [
+            {
+              "title": "Tibbits (2014) — 4D Printing: Multi-Material Shape Change",
+              "url": "https://doi.org/10.1002/ad.1710"
+            },
+            {
+              "title": "MIT Self-Assembly Lab — Programmable Materials",
+              "url": "https://selfassemblylab.mit.edu/programmable-materials"
+            },
+            {
+              "title": "MIT Self-Assembly Lab — 4D Printing",
+              "url": "https://selfassemblylab.mit.edu/4d-printing"
+            },
+            {
+              "title": "Soft Robotics Toolkit — Actuators",
+              "url": "https://softroboticstoolkit.com/actuators"
+            },
+            {
+              "title": "Peabody Essex Museum — Strandbeest",
+              "url": "https://www.pem.org/exhibitions/strandbeest-the-dream-machines-of-theo-jansen"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-embedded-sculpture",
+          "title": {
+            "fr": "Capteurs, actionneurs et systèmes embarqués",
+            "en": "Sensors, actuators and embedded systems"
+          },
+          "body": {
+            "fr": "Définir grandeurs mesurées, étalonnage, dérive, cadence et synchronisation. Un capteur fournit une observation partielle ; un actionneur convertit une énergie disponible selon un rendement et des limites. Distinguer puissance instantanée, énergie consommée et travail mécanique. Pour une œuvre interactive, documenter état sûr, pertes d'alimentation, limites de mouvement et maintenance. Les liens Energia et Organum sont des correspondances fonctionnelles, non une intégration matérielle ou logicielle.",
+            "en": "Define measured quantities, calibration, drift, sampling and synchronisation. A sensor supplies a partial observation; an actuator converts available energy with efficiency and limits. Distinguish instantaneous power, consumed energy and mechanical work. For interactive artwork, document safe state, power loss, motion limits and maintenance. Energia and Organum links are functional correspondences, not hardware or software integration."
+          },
+          "sources": [
+            {
+              "title": "Modern Robotics — Control System Overview",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/"
+            },
+            {
+              "title": "Modern Robotics — Force Control",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-5-force-control/"
+            },
+            {
+              "title": "Modern Robotics — Hybrid Motion-Force Control",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-6-hybrid-motion-force-control/"
+            },
+            {
+              "title": "Soft Robotics Toolkit — Actuators",
+              "url": "https://softroboticstoolkit.com/actuators"
+            },
+            {
+              "title": "OSHA — Industrial robot systems safety",
+              "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-gesture-capture",
+          "title": {
+            "fr": "Acquisition multimodale et reproduction du geste artisanal",
+            "en": "Multimodal capture and reproduction of craft gestures"
+          },
+          "body": {
+            "fr": "Enregistrer séparément pose et orientation de l'outil, effort ou couple, état de surface, temps et contexte matériau, avec accord du praticien. La trajectoire seule ne capture pas le savoir-faire : la boucle perception-action et les corrections sont déterminantes. Étiqueter les observations, les inférences et les inconnues ; aligner les horodatages et estimer l'incertitude. Comparer un geste manuel et une reproduction sur matériau témoin sans extrapoler à d'autres outils. Le corpus ne contient aucune campagne d'acquisition réelle.",
+            "en": "Record tool pose and orientation, force or torque, surface state, time and material context separately with practitioner consent. A trajectory alone does not capture skill: perception-action feedback and corrections matter. Label observations, inferences and unknowns; align timestamps and estimate uncertainty. Compare manual gestures and reproduction on witness material without extrapolating to other tools. This corpus contains no real acquisition campaign."
+          },
+          "sources": [
+            {
+              "title": "ETH Zürich — RobotSculptor",
+              "url": "https://gramaziokohler.arch.ethz.ch/web/e/forschung/431.html"
+            },
+            {
+              "title": "ETH Zürich — Stylized robotic clay sculpting",
+              "url": "https://www.research-collection.ethz.ch/entities/publication/0648d11a-5395-4fbe-8a6f-bc154a8fc418"
+            },
+            {
+              "title": "Craft-Inspired Digital Fabrication (2022)",
+              "url": "https://doi.org/10.1145/3559400.3562003"
+            },
+            {
+              "title": "Modern Robotics — Control System Overview",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/"
+            },
+            {
+              "title": "Modern Robotics — Force Control",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-5-force-control/"
+            },
+            {
+              "title": "Modern Robotics — Hybrid Motion-Force Control",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-6-hybrid-motion-force-control/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-digital-thread",
+          "title": {
+            "fr": "Continuité numérique, formats et provenance des transformations",
+            "en": "Digital thread, formats and transformation provenance"
+          },
+          "body": {
+            "fr": "Distinguer fichier maître, dérivés, unités, systèmes de coordonnées et contraintes de fabrication. Le STEP et les représentations maillées ne préservent pas les mêmes informations. Archiver versions, paramètres, licences et empreintes des fichiers ; une empreinte vérifie des octets, non la vérité géométrique. Associer intention, simulation, procédé, mesures et écarts dans un dossier de fabrication. Tester les conversions par comparaison de dimensions et invariants, conserver les sources originales.",
+            "en": "Distinguish master files, derivatives, units, coordinate systems and manufacturing constraints. STEP and mesh representations do not preserve identical information. Archive versions, parameters, licences and hashes; a hash verifies bytes, not geometric truth. Associate intent, simulation, process, measurements and deviations in a production record. Test conversions by comparing dimensions and invariants; retain original sources."
+          },
+          "sources": [
+            {
+              "title": "Smithsonian — Open Access Highlights",
+              "url": "https://3d.si.edu/collections/openaccesshighlights"
+            },
+            {
+              "title": "OSGeo — PDAL",
+              "url": "https://www.osgeo.org/projects/pdal/"
+            },
+            {
+              "title": "Blender 4.5 LTS — Remeshing",
+              "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/retopology.html"
+            },
+            {
+              "title": "libigl — Geometry processing tutorial",
+              "url": "https://libigl.github.io/tutorial/"
+            },
+            {
+              "title": "NIST — Digital Thread for Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-simulation-validation",
+          "title": {
+            "fr": "Validation physique, incertitude et boucle de fabrication",
+            "en": "Physical validation, uncertainty and fabrication feedback"
+          },
+          "body": {
+            "fr": "Distinguer vérification numérique, validation expérimentale et qualification d'un procédé. Une simulation convergée peut rester physiquement inexacte ; documenter hypothèses, paramètres, données indépendantes et domaines d'application. Comparer modèle, témoin et pièce par critères volumétriques, mécaniques et d'aspect. Enregistrer écarts et corrections avant nouvelle itération. Un jumeau numérique revendiqué doit préciser les échanges de données réels ; aucun jumeau opérationnel n'est livré.",
+            "en": "Distinguish numerical verification, experimental validation and process qualification. A converged simulation can remain physically inaccurate; document assumptions, parameters, independent data and applicability. Compare model, witness and part using volumetric, mechanical and appearance criteria. Record deviations and corrections before iteration. A claimed digital twin must specify actual data exchanges; no operational twin is delivered."
+          },
+          "sources": [
+            {
+              "title": "NIST — Measurement Science for Additive Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+            },
+            {
+              "title": "NIST — Advanced Machines, Monitoring and Control",
+              "url": "https://www.nist.gov/programs-projects/advanced-machines-monitoring-and-control-additive-manufacturing"
+            },
+            {
+              "title": "NIST — Additive Manufacturing Part Qualification",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification"
+            },
+            {
+              "title": "NIST — Digital Thread for Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-sculpture-convergence",
+          "title": {
+            "fr": "Convergence des ateliers : Biosphera, Organum, Energia et robotique",
+            "en": "Workshop convergence: Biosphera, Organum, Energia and robotics"
+          },
+          "body": {
+            "fr": "Proposer une chaîne documentaire commune : matière identifiée, représentation volumétrique, comportement mécanique, outillage, énergie, perception, transformation et réception. Biosphera correspond à l'architecture biologique ; Organum aux fonctions et interfaces ; Energia aux bilans et conversions ; le corpus robotique aux mouvements et commandes. Les correspondances sont une proposition éditoriale, sans interface implémentée ni fusion des dépôts. Préserver la capacité de revenir au geste et au matériau réel lorsque le modèle est insuffisant.",
+            "en": "Propose a common documentary chain: identified material, volumetric representation, mechanical behaviour, tooling, energy, perception, transformation and acceptance. Biosphera relates to biological architecture; Organum to functions and interfaces; Energia to energy balances and conversion; the robotics corpus to motion and control. These correspondences are an editorial proposal, not implemented interfaces or merged repositories. Preserve the ability to return to gesture and actual material when models are insufficient."
+          },
+          "sources": [
+            {
+              "title": "ETH Zürich — RobotSculptor",
+              "url": "https://gramaziokohler.arch.ethz.ch/web/e/forschung/431.html"
+            },
+            {
+              "title": "Craft-Inspired Digital Fabrication (2022)",
+              "url": "https://doi.org/10.1145/3559400.3562003"
+            },
+            {
+              "title": "Modern Robotics — Control System Overview",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/"
+            },
+            {
+              "title": "NIST — Measurement Science for Additive Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+            },
+            {
+              "title": "MIT Self-Assembly Lab — Programmable Materials",
+              "url": "https://selfassemblylab.mit.edu/programmable-materials"
+            },
+            {
+              "title": "Soft Robotics Toolkit — Actuators",
+              "url": "https://softroboticstoolkit.com/actuators"
+            },
+            {
+              "title": "NIST — Digital Thread for Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-robotic-workshop-safety",
+          "title": {
+            "fr": "Cellules robotisées, énergie et sécurité fonctionnelle",
+            "en": "Robotic cells, energy and functional safety"
+          },
+          "body": {
+            "fr": "Analyser l'ensemble robot, outil, pièce, maintien, alimentation et personnes ; les risques varient selon mode normal, réglage et maintenance. La présence d'un robot collaboratif ne rend pas automatiquement l'application collaborative sûre. Prévoir analyse de risques, protections, mise hors énergie, validation des fonctions de sécurité et personnel qualifié conformément aux règles applicables. Les documents OSHA constituent des références américaines, pas une certification universelle. Aucune procédure de mise en service réelle n'est fournie.",
+            "en": "Assess the complete robot, tool, workpiece, fixture, power supply and people; hazards vary between operation, setup and maintenance. A collaborative robot does not automatically make an application safely collaborative. Provide risk assessment, guarding, energy isolation, validated safety functions and qualified personnel under applicable rules. OSHA documents are US references, not universal certification. No actual commissioning procedure is provided."
+          },
+          "sources": [
+            {
+              "title": "Modern Robotics — Control System Overview",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/"
+            },
+            {
+              "title": "OSHA — Industrial robot systems safety",
+              "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-sculpture-final-audit",
+          "title": {
+            "fr": "Clôture des six campagnes : contrôle documentaire et limites",
+            "en": "Closure of six campaigns: documentary checks and limits"
+          },
+          "body": {
+            "fr": "Les six campagnes couvrent géométrie, anatomie, matériaux minéraux, biologiques et métalliques, puis céramique, verre et procédés numériques. L'index et les dossiers sont des ressources documentaires évolutives, non un traité exhaustif. Distinguer références repérées, résumés consultés, textes complets et essais réellement réalisés ; ne pas confondre validation logicielle et validation scientifique. Les liens externes hérités nécessitent une vérification bibliographique approfondie. Les protocoles de comparaison proposés restent à exécuter dans des ateliers qualifiés.",
+            "en": "Six campaigns cover geometry, anatomy, mineral, biological and metallic materials, then ceramics, glass and digital processes. The index and dossiers are evolving documentary resources, not an exhaustive treatise. Distinguish identified references, reviewed abstracts, full texts and actually performed experiments; do not confuse software validation with scientific validation. Inherited external links require thorough bibliographic verification. Proposed comparison protocols remain to be performed in qualified workshops."
+          },
+          "sources": [
+            {
+              "title": "Historic England — Photogrammetric applications for cultural heritage",
+              "url": "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/"
+            },
+            {
+              "title": "NIST — Measurement Science for Additive Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+            },
+            {
+              "title": "NIST — Additive Manufacturing Part Qualification",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification"
+            },
+            {
+              "title": "NIST — Digital Thread for Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            },
+            {
+              "title": "OSHA — Industrial robot systems safety",
+              "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+            }
+          ]
         }
       ],
       "resources": [
@@ -24365,6 +25049,526 @@
           "description": {
             "fr": "Documentation photographique et imagerie.",
             "en": "Photographic documentation and imaging."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-1",
+          "title": "Historic England — Geospatial survey techniques",
+          "url": "https://historicengland.org.uk/research/methods/terrestrial-remote-sensing/specialist-survey-techniques/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Comparaison des méthodes de relevé.",
+            "en": "Comparison of survey methods."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-3",
+          "title": "Smithsonian — Open Access Highlights",
+          "url": "https://3d.si.edu/collections/openaccesshighlights",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Modèles 3D identifiés CC0.",
+            "en": "Identified CC0 3D models."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-4",
+          "title": "OSGeo — PDAL",
+          "url": "https://www.osgeo.org/projects/pdal/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Bibliothèque de traitement de nuages de points.",
+            "en": "Point-cloud processing library."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-5",
+          "title": "Blender 4.5 LTS — Remeshing",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/retopology.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Documentation versionnée du remaillage.",
+            "en": "Versioned remeshing documentation."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-6",
+          "title": "libigl — Geometry processing tutorial",
+          "url": "https://libigl.github.io/tutorial/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Opérateurs discrets, distances et reconstruction.",
+            "en": "Discrete operators, distances and reconstruction."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-7",
+          "title": "Sigmund (2001) — A 99 line topology optimization code",
+          "url": "https://doi.org/10.1007/S001580050176",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Exemple pédagogique d'optimisation topologique.",
+            "en": "Educational topology optimisation example."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-8",
+          "title": "DTU — TopOpt 99-line code",
+          "url": "https://www.topopt.mek.dtu.dk/apps-and-software/a-99-line-topology-optimization-code-written-in-matlab",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Code et référence universitaire.",
+            "en": "Code and university reference."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-9",
+          "title": "Andreassen et al. (2011) — Efficient topology optimization",
+          "url": "https://orbit.dtu.dk/en/publications/efficient-topology-optimization-in-matlab-using-88-lines-of-code/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Extension algorithmique de l'exemple de Sigmund.",
+            "en": "Algorithmic extension of Sigmund's example."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-10",
+          "title": "LinuxCNC — 5-axis kinematics",
+          "url": "https://linuxcnc.org/docs/html/motion/5-axis-kinematics.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Transformations et repères multiaxes.",
+            "en": "Multi-axis frames and transforms."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-11",
+          "title": "ETH Zürich — RobotSculptor",
+          "url": "https://gramaziokohler.arch.ethz.ch/web/e/forschung/431.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Système de conception et sculpture robotisée guidée.",
+            "en": "User-guided design and robotic sculpting system."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-12",
+          "title": "ETH Zürich — Stylized robotic clay sculpting",
+          "url": "https://www.research-collection.ethz.ch/entities/publication/0648d11a-5395-4fbe-8a6f-bc154a8fc418",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice de publication sur la sculpture soustractive robotisée.",
+            "en": "Publication record on robotic subtractive sculpting."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-13",
+          "title": "Craft-Inspired Digital Fabrication (2022)",
+          "url": "https://doi.org/10.1145/3559400.3562003",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Étude sur la sculpture d'argile avec retour d'effort.",
+            "en": "Study of clay carving with force feedback."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-14",
+          "title": "Modern Robotics — Control System Overview",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Commande en mouvement, force et impédance.",
+            "en": "Motion, force and impedance control."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-15",
+          "title": "Modern Robotics — Force Control",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-5-force-control/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Fondements de la commande d'effort.",
+            "en": "Force control foundations."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-16",
+          "title": "Modern Robotics — Hybrid Motion-Force Control",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-6-hybrid-motion-force-control/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Commande hybride dans les contacts.",
+            "en": "Hybrid control in contact."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-17",
+          "title": "NIST — Measurement Science for Additive Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Métrologie et qualification des procédés additifs.",
+            "en": "Metrology and additive process qualification."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-18",
+          "title": "NIST — Advanced Machines, Monitoring and Control",
+          "url": "https://www.nist.gov/programs-projects/advanced-machines-monitoring-and-control-additive-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Contrôle, matériaux multiples et données.",
+            "en": "Control, multiple materials and data."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-19",
+          "title": "NIST — Additive Manufacturing Research Center",
+          "url": "https://www.nist.gov/laboratories/tools-instruments/additive-manufacturing-research-center-amrc",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Installation de recherche et dépôts multimatériaux.",
+            "en": "Research facility and multimaterial deposition."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-20",
+          "title": "NIST — Additive Manufacturing Part Qualification",
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Qualification des pièces et contrôles internes.",
+            "en": "Part qualification and internal inspection."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-21",
+          "title": "NIST — Additive Manufacturing of Ceramics",
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Rhéologie et caractérisation des suspensions céramiques.",
+            "en": "Rheology and ceramic suspension characterisation."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-22",
+          "title": "Tibbits (2014) — 4D Printing: Multi-Material Shape Change",
+          "url": "https://doi.org/10.1002/ad.1710",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Publication sur les transformations de forme programmées.",
+            "en": "Publication on programmed shape transformation."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-23",
+          "title": "MIT Self-Assembly Lab — Programmable Materials",
+          "url": "https://selfassemblylab.mit.edu/programmable-materials",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Recherches sur matériaux et formes adaptatifs.",
+            "en": "Research on adaptive materials and forms."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-24",
+          "title": "MIT Self-Assembly Lab — 4D Printing",
+          "url": "https://selfassemblylab.mit.edu/4d-printing",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Exemples de changements de forme après impression.",
+            "en": "Examples of post-print shape change."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-25",
+          "title": "Soft Robotics Toolkit — Actuators",
+          "url": "https://softroboticstoolkit.com/actuators",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Typologie des actionneurs souples.",
+            "en": "Soft actuator taxonomy."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-26",
+          "title": "NIST — Digital Thread for Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Continuité numérique, STEP et données produit.",
+            "en": "Digital continuity, STEP and product data."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-27",
+          "title": "OSHA — Industrial robot systems safety",
+          "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Analyse des dangers des cellules robotisées ; référence américaine.",
+            "en": "Robotic cell hazard analysis; US reference."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-28",
+          "title": "V&A — An A–Z of Ceramics",
+          "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Terminologie des pâtes, cuissons et décors.",
+            "en": "Bodies, firing and decoration terminology."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-29",
+          "title": "V&A — Ceramics: a risky business",
+          "url": "https://www.vam.ac.uk/articles/ceramics-a-risky-business",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Transformation irréversible et défauts de cuisson.",
+            "en": "Irreversible transformation and firing defects."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-30",
+          "title": "Corning Museum of Glass — Process and Properties",
+          "url": "https://glassmaking.cmog.org/process-and-properties-video-clips",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Familles de mise en forme du verre.",
+            "en": "Glass forming process families."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-31",
+          "title": "Corning Museum of Glass — Kilnworking",
+          "url": "https://libguides.cmog.org/kilnworking",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Bibliographie des procédés au four.",
+            "en": "Bibliography of kilnworking processes."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-32",
+          "title": "Corning Museum of Glass — Through the Cone",
+          "url": "https://glasscollection.cmog.org/objects/57366/through-the-cone?ctx=26f6479ffd5eef9ff3d835d44cee1da349af9ee0&idx=5",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Œuvre et procédé de Libenský et Brychtová.",
+            "en": "Work and process of Libenský and Brychtová."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-33",
+          "title": "Tate Archive — Naum Gabo",
+          "url": "https://archive.tate.org.uk/Record.aspx?id=TG+4%2F2%2F363%2F5&src=calmview.catalog",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Dessins de constructions mobiles et cinétiques.",
+            "en": "Drawings for mobile and kinetic constructions."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-34",
+          "title": "National Gallery of Art — Alexander Calder",
+          "url": "https://www.nga.gov/artists/2047-alexander-calder",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Biographie et sculptures mobiles.",
+            "en": "Biography and mobile sculptures."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-35",
+          "title": "National Gallery of Art — The Constellation Mobile",
+          "url": "https://www.nga.gov/artworks/92731-untitled-constellation-mobile",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice de collection d'un mobile de 1941.",
+            "en": "Collection record of a 1941 mobile."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-36",
+          "title": "MIT — Arthur Ganson",
+          "url": "https://lemelson.mit.edu/resources/arthur-ganson",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Sculpture cinétique et invention.",
+            "en": "Kinetic sculpture and invention."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-37",
+          "title": "Peabody Essex Museum — Strandbeest",
+          "url": "https://www.pem.org/exhibitions/strandbeest-the-dream-machines-of-theo-jansen",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Sculptures locomotrices alimentées par le vent.",
+            "en": "Wind-powered locomoting sculptures."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-38",
+          "title": "Homo Faber — Anja Hessler",
+          "url": "https://www.homofaber.com/en/artisans/anja-hessler-zmotgq",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice professionnelle de sculpture métallique.",
+            "en": "Professional metal sculpture record."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-39",
+          "title": "Homo Faber — Orbital #5",
+          "url": "https://www.homofaber.com/en/objects/a1VTG000000f2Pt2AI",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Sculpture cinétique de cuivre forgé.",
+            "en": "Kinetic forged copper sculpture."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-40",
+          "title": "Homo Faber — 2026 exhibitors",
+          "url": "https://www.homofaber.com/en/an-island-of-light/e-catalogue/hf26-room-3/exhibitors",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Catalogue d'exposants : verre, céramique, fil métallique.",
+            "en": "Exhibitor catalogue: glass, ceramics, wire sculpture."
+          }
+        },
+        {
+          "id": "sculpture-digital-final-41",
+          "title": "Corning Museum of Glass — Casting Glass with Daniel Clayman",
+          "url": "https://info.cmog.org/publication/master-class-series-volume-9-casting-glass-daniel-clayman",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice pédagogique sur sculpture en verre moulé.",
+            "en": "Educational record on cast-glass sculpture."
           }
         }
       ]
