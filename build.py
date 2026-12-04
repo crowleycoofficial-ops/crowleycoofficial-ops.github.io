@@ -74,7 +74,7 @@ for l in langs:
  for t in craft['trades']:
   if not t.get('portfolio'): continue
   s='craft/gallery/'+t['slug']; d=out/l/s
-  title='Fabrication de fouets' if fr and t['slug']=='whipmaking' else t['title'][l]
+  title=craft_pages.gallery_title(l,t)
   desc=f"{len(t['portfolio'])} "+('photographies de l’atelier' if fr else 'workshop photographs')
   back=f'<p><a class="button ghost" href="{h(local(d,l+"/craft/gallery"))}">{"← Toutes les galeries" if fr else "← All galleries"}</a></p>'
   page(l,s,title,desc,intro(l,title,desc)+back+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+back,[person])
