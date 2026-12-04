@@ -11,7 +11,8 @@
       "https://www.facebook.com/profile.php?id=100094344382984",
       "https://fetlife.com/WhipsFromChaos",
       "https://herodotelesage.wixsite.com/craftsman-of-ancient",
-      "https://github.com/crowleycoofficial-ops"
+      "https://github.com/crowleycoofficial-ops",
+      "https://www.amazon.com/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9"
     ],
     "bio": {
       "fr": "François Mathieu publie des ouvrages sur l’histoire du renseignement, les phénomènes aérospatiaux non identifiés, le patrimoine artisanal et la cryptographie appliquée aux agents autonomes. Ses travaux sont présentés sous la signature Lux Ferox.",
@@ -157,32 +158,78 @@
         ]
       },
       "release": {
-        "date": "2026-12-04",
+        "date": "2026-12-03",
         "format": {
-          "fr": "Broché et Kindle · publication confirmée par KDP",
-          "en": "Paperback and Kindle · publication confirmed by KDP"
-        }
+          "fr": "Broché et Kindle · français et anglais",
+          "en": "Paperback and Kindle · French and English"
+        },
+        "confirmation_date": "2026-12-04"
       },
       "editions": {
         "fr": {
-          "isbn": null,
-          "goodreads": []
+          "isbn": "9798148514213",
+          "asin": "B0HTTVY52L",
+          "amazon": "https://www.amazon.fr/dp/B0HTTVY52L",
+          "goodreads": [],
+          "format": "paperback",
+          "pages": 132,
+          "publication_date": "2026-12-03",
+          "publisher": "Independently published",
+          "dimensions_cm": [
+            21.59,
+            0.76,
+            27.94
+          ],
+          "weight_g": 408,
+          "additional_formats": [
+            {
+              "format": "kindle",
+              "asin": "B0HTKD22SP",
+              "amazon": "https://www.amazon.fr/dp/B0HTKD22SP",
+              "publication_date": "2026-12-03",
+              "pages": 267,
+              "page_count_kind": "amazon_kindle_display",
+              "file_size_mb": 10.5,
+              "screen_reader": true,
+              "enhanced_typesetting": true,
+              "page_flip": true,
+              "word_wise": false
+            }
+          ]
         },
         "en": {
-          "isbn": null,
-          "goodreads": []
+          "isbn": "9798148526896",
+          "asin": "B0HTTZWVPB",
+          "amazon": "https://www.amazon.com/dp/B0HTTZWVPB",
+          "goodreads": [],
+          "format": "paperback",
+          "pages": 122,
+          "publication_date": "2026-12-03",
+          "publisher": "Independently published",
+          "dimensions_in": [
+            8.5,
+            0.28,
+            11
+          ],
+          "weight_oz": 13.4,
+          "additional_formats": [
+            {
+              "format": "kindle",
+              "asin": "B0HTSLBHFY",
+              "amazon": "https://www.amazon.com/dp/B0HTSLBHFY",
+              "publication_date": "2026-12-03",
+              "pages": 251,
+              "page_count_kind": "amazon_kindle_display",
+              "file_size_mb": 10.5,
+              "screen_reader": true,
+              "enhanced_typesetting": true,
+              "page_flip": true,
+              "word_wise": false,
+              "x_ray": false
+            }
+          ]
         }
       },
-      "unassigned_amazon": [
-        {
-          "asin": "B0HTTZWVPB",
-          "url": "https://www.amazon.com/dp/B0HTTZWVPB"
-        },
-        {
-          "asin": "B0HTTVY52L",
-          "url": "https://www.amazon.com/dp/B0HTTVY52L"
-        }
-      ],
       "internal": [
         {
           "route": "technology",
@@ -191,7 +238,27 @@
             "en": "Technology and artificial intelligence"
           }
         }
-      ]
+      ],
+      "related": [
+        {
+          "title": {
+            "fr": "Page auteur Amazon France",
+            "en": "Amazon France author page"
+          },
+          "url": "https://www.amazon.fr/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9"
+        },
+        {
+          "title": {
+            "fr": "Page auteur Amazon internationale",
+            "en": "Amazon international author page"
+          },
+          "url": "https://www.amazon.com/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9"
+        }
+      ],
+      "metadata_source": {
+        "fr": "Caractéristiques bibliographiques des quatre fiches Amazon communiquées par l’auteur.",
+        "en": "Bibliographic details from the four Amazon listings supplied by the author."
+      }
     },
     {
       "slug": "rocket-beast-complex",
