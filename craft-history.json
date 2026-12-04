@@ -1,5 +1,5 @@
 {
-  "version": "0.3.16",
+  "version": "0.3.17",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4461,6 +4461,146 @@
         {
           "title": "Met — Shellac specimen for jade carving",
           "url": "https://www.metmuseum.org/art/collection/search/62089"
+        },
+        {
+          "title": "USFS — Wood Handbook (2021), overview",
+          "url": "https://research.fs.usda.gov/fpl/wood-handbook"
+        },
+        {
+          "title": "InsideWood — Database details",
+          "url": "https://insidewood.lib.ncsu.edu/databasedetails"
+        },
+        {
+          "title": "InsideWood — Identification key",
+          "url": "https://insidewood.lib.ncsu.edu/search"
+        },
+        {
+          "title": "USFS — Moisture relations and physical properties of wood",
+          "url": "https://research.fs.usda.gov/treesearch/62243"
+        },
+        {
+          "title": "Alméras & Clair (2016) — Maturation stresses in trees",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27605169/"
+        },
+        {
+          "title": "BioResources — Review of wood machining literature",
+          "url": "https://doi.org/10.15376/biores.8.2.3122-3135"
+        },
+        {
+          "title": "Thibaut et al. — Wood machining: French research over 50 years",
+          "url": "https://doi.org/10.1007/s13595-015-0460-2"
+        },
+        {
+          "title": "USFS — Wood adhesives: bond formation and performance",
+          "url": "https://research.fs.usda.gov/treesearch/62250"
+        },
+        {
+          "title": "USFS — Finishing wood",
+          "url": "https://research.fs.usda.gov/treesearch/62269"
+        },
+        {
+          "title": "USFS — Wood-based composite materials",
+          "url": "https://research.fs.usda.gov/treesearch/62258"
+        },
+        {
+          "title": "USFS — Mechanical properties of wood-based composites",
+          "url": "https://research.fs.usda.gov/treesearch/62260"
+        },
+        {
+          "title": "Met — Woodcut",
+          "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut"
+        },
+        {
+          "title": "Met — The Printed Image in the West: Woodcut",
+          "url": "https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut"
+        },
+        {
+          "title": "Rho, Kuhn-Spearing & Zioupos (1998) — Hierarchical structure of bone",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9679227/"
+        },
+        {
+          "title": "Organic and mechanical properties of Cervidae antlers: a review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27618827/"
+        },
+        {
+          "title": "Tubular frameworks guiding bone formation in red deer antler",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21704707/"
+        },
+        {
+          "title": "Experimental study of cattle horn sheaths",
+          "url": "https://doi.org/10.1242/jeb.035428"
+        },
+        {
+          "title": "Microstructure and mechanical properties of different keratinous horns",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6030630/"
+        },
+        {
+          "title": "Hierarchical structure and mechanical properties of nacre: a review",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2012/ra/c2ra20218b"
+        },
+        {
+          "title": "Barthelat et al. — On the mechanics of mother-of-pearl",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022509606001268"
+        },
+        {
+          "title": "The toughening mechanism of nacre and structural materials inspired by nacre",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090675/"
+        },
+        {
+          "title": "Bioinspired structural materials",
+          "url": "https://www.nature.com/articles/nmat4089"
+        },
+        {
+          "title": "CCI — Care of ivory, bone, horn and antler",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html"
+        },
+        {
+          "title": "CCI — Caring for keratinous materials",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/feathers-quills-horn-keratinous-materials.html"
+        },
+        {
+          "title": "CCI — Basic care of wooden objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/furniture-wooden-objects-basketry/basic-care-furniture-objects-wood.html"
+        },
+        {
+          "title": "CITES — Species checklist",
+          "url": "https://checklist.cites.org/"
+        },
+        {
+          "title": "CITES — The CITES species",
+          "url": "https://cites.org/eng/disc/species.php"
+        },
+        {
+          "title": "INRS — Poussières de bois",
+          "url": "https://www.inrs.fr/risques/poussieres-bois/ce-qu-il-faut-retenir.html"
+        },
+        {
+          "title": "Met — Late Medieval German Sculpture: Polychromy and Monochromy",
+          "url": "https://www.metmuseum.org/de/essays/late-medieval-german-sculpture-polychromy-and-monochromy"
+        },
+        {
+          "title": "Met — Netsuke: From Fashion Fobs to Coveted Collectibles",
+          "url": "https://www.metmuseum.org/it/essays/netsuke-from-fashion-fobs-to-coveted-collectibles"
+        },
+        {
+          "title": "Met — Netsuke of Ox with Bokudo",
+          "url": "https://www.metmuseum.org/art/collection/search/60152"
+        },
+        {
+          "title": "New Bedford Whaling Museum — Art and Literature",
+          "url": "https://www.whalingmuseum.org/research/research-resources/whaling-history/art-and-literature/"
+        },
+        {
+          "title": "Smithsonian — Passing the Time at Sea",
+          "url": "https://americanhistory.si.edu/explore/exhibitions/on-the-water/online/fishing-living/commercial-fishers/whaling/passing-time"
+        },
+        {
+          "title": "New Bedford Whaling Museum — The Wider World & Scrimshaw",
+          "url": "https://www.whalingmuseum.org/exhibitions/wider-world-and-scrimshaw-content/"
+        },
+        {
+          "title": "Mariners' Museum — Fitting Out",
+          "url": "https://catalogs.marinersmuseum.org/object/CL9027"
         }
       ],
       "sections": [
@@ -4776,6 +4916,82 @@
             86,
             88,
             89
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. Sculpture germanique : bois, assemblage et polychromie",
+            "en": "XXIII. German sculpture: wood, assembly and polychromy"
+          },
+          "body": {
+            "fr": "Les études du Met sur la sculpture allemande de la fin du Moyen Âge décrivent le travail des blocs, les assemblages et le rôle du peintre dans les finitions. La couche visible peut ainsi résulter de plusieurs métiers. L'absence actuelle de polychromie ne démontre pas à elle seule une intention monochrome originale. L'examen des traces de fabrication et des couches conservées doit précéder les conclusions sur la réception de l'objet.",
+            "en": "The Met studies of late medieval German sculpture describe block working, assemblies and the painter's role in finishing. The visible layer may therefore result from several trades. Present absence of polychromy alone does not demonstrate an originally monochrome intention. Examination of fabrication traces and preserved layers must precede conclusions about reception."
+          },
+          "refs": [
+            27,
+            132
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. Xylographie : de la matrice au tirage",
+            "en": "XXIV. Woodcut: from block to print"
+          },
+          "body": {
+            "fr": "Le Met documente l'impression en relief et les usages asiatiques et européens des matrices de bois. Les blocs de ton et de trait du clair-obscur illustrent une répartition géométrique de l'image entre plusieurs matrices. Distinguer support sculpté, épreuve, état et attribution. Les chronologies régionales ne prouvent pas à elles seules une filiation technique directe.",
+            "en": "The Met documents relief printing and Asian and European uses of woodblocks. Chiaroscuro line and tone blocks illustrate geometric division of an image across multiple matrices. Distinguish carved support, print, state and attribution. Regional chronologies alone do not prove direct technical transmission."
+          },
+          "refs": [
+            115,
+            116
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. Japon : netsuke et miniaturisation fonctionnelle",
+            "en": "XXV. Japan: netsuke and functional miniaturisation"
+          },
+          "body": {
+            "fr": "Les netsuke servaient notamment à retenir des objets suspendus à la ceinture avant leur développement comme objets de collection. La notice du bœuf avec Bokudo au Met distingue le bois du bœuf et l'ivoire de la figure. La miniaturisation combine relief, préhension et intégration des attaches. Cette notice historique documente une composition matérielle, sans autoriser la commercialisation de matières protégées.",
+            "en": "Netsuke served notably to retain objects suspended from a sash before developing as collectibles. The Met record of the ox with Bokudo distinguishes the wooden ox and ivory figure. Miniaturisation combines relief, handling and integration of attachments. This historical record documents material composition without authorising trade in protected materials."
+          },
+          "refs": [
+            129,
+            133,
+            134
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. Scrimshaw maritime : travail, circulation et archives",
+            "en": "XXVI. Maritime scrimshaw: labour, circulation and archives"
+          },
+          "body": {
+            "fr": "Le New Bedford Whaling Museum et le Smithsonian situent les pratiques de scrimshaw dans la durée des voyages, la culture matérielle des équipages et les circulations mondiales. Le musée de New Bedford documente des œuvres de baleiniers britanniques précoces et des échanges avec les peuples autochtones, invitant à ne pas réduire l'histoire à la seule Nouvelle-Angleterre. Les objets conservés sont des archives de travail, de commerce et de représentations ; ils ne légitiment pas l'exploitation contemporaine des espèces protégées.",
+            "en": "The New Bedford Whaling Museum and Smithsonian situate scrimshaw in long voyages, crew material culture and worldwide circulation. New Bedford documents early British whalers' works and exchanges with Indigenous peoples, discouraging reduction of the history to New England alone. Preserved objects archive labour, commerce and representations; they do not legitimise contemporary exploitation of protected species."
+          },
+          "refs": [
+            135,
+            136,
+            137,
+            138
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. Des matériaux naturels aux architectures biomimétiques",
+            "en": "XXVII. From natural materials to biomimetic architectures"
+          },
+          "body": {
+            "fr": "Les études de Rho et de Barthelat relient les performances de l'os et de la nacre à plusieurs échelles structurales. Les synthèses contemporaines sur les matériaux bio-inspirés distinguent observation, modèle et fabrication d'analogues. L'atelier peut reproduire certains principes géométriques ou interfaces sans reproduire la croissance biologique. Cette continuité est une comparaison scientifique, non une affirmation de filiation historique directe entre artisans anciens et laboratoires modernes.",
+            "en": "Studies by Rho and Barthelat relate bone and nacre performance to multiple structural scales. Contemporary reviews of bioinspired materials distinguish observation, modelling and analogue fabrication. Workshops may reproduce selected geometric principles or interfaces without reproducing biological growth. This continuity is scientific comparison, not a claim of direct historical lineage between ancient craftspeople and modern laboratories."
+          },
+          "refs": [
+            117,
+            122,
+            123,
+            124,
+            125
           ]
         }
       ]
