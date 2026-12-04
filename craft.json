@@ -1,5 +1,5 @@
 {
-  "version": "0.2.16",
+  "version": "0.2.17",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -31795,6 +31795,1054 @@
           "description": {
             "fr": "Perspectives d'orchestration et d'interopérabilité.",
             "en": "Orchestration and interoperability perspectives."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "glass-ceramics",
+      "title": {
+        "fr": "Verrerie et céramique",
+        "en": "Glassmaking and ceramics"
+      },
+      "description": {
+        "fr": "Du verre et de l'argile aux silicates, aux céramiques techniques et à la protection thermique des systèmes.",
+        "en": "From glass and clay to silicates, technical ceramics and thermal protection of systems."
+      },
+      "heritage": [
+        {
+          "title": "Glass flask",
+          "creator": "Roman, maker unidentified",
+          "date": "3rd–4th century CE",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "81.10.74",
+          "url": "https://www.metmuseum.org/art/collection/search/245231",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Vase — flambé glaze",
+          "creator": "Chinese, maker unidentified",
+          "date": "Qing dynasty (1644–1911)",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "79.2.953",
+          "url": "https://www.metmuseum.org/art/collection/search/51161",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Vase — crackled glaze",
+          "creator": "Chinese, maker unidentified",
+          "date": "Qing dynasty (1644–1911)",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "29.100.292",
+          "url": "https://www.metmuseum.org/art/collection/search/47407",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Lise Gonthier",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Soufflage et sculpture du verre",
+            "en": "Glassblowing and sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son parcours entre peinture et sculpture sur verre.",
+            "en": "Homo Faber presents her practice across painting and glass sculpture."
+          },
+          "url": "https://www.homofaber.com/en/artisans/lise-gonthier-glass-sculpting-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Eri Maeda",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Pâte de verre",
+            "en": "Pâte de verre"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa formation au Japon et sa pratique du moulage au four en France.",
+            "en": "Homo Faber documents her training in Japan and kiln casting practice in France."
+          },
+          "url": "https://www.homofaber.com/en/artisans/eri-maeda-glass-sculpting-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Francine Delmotte",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Fusing et céramique",
+            "en": "Glass fusing and ceramics"
+          },
+          "evidence": {
+            "fr": "Profil à Charleroi : parcours de la céramique au verre selon Homo Faber.",
+            "en": "Charleroi profile: transition from ceramics to glass according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/francine-delmotte-glass-fusing-belgium",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "John Moran",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Sculpture en verre et matières mixtes",
+            "en": "Glass and mixed-media sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa pratique à Gand.",
+            "en": "Homo Faber documents his Ghent practice."
+          },
+          "url": "https://www.homofaber.com/en/artisans/john-moran-u1mb4b",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Carol Youngner",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Verre et argile",
+            "en": "Glass and clay"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente la convergence de ses pratiques à Waterloo.",
+            "en": "Homo Faber features her combined practices in Waterloo."
+          },
+          "url": "https://www.homofaber.com/en/artisans/carol-youngner-glass-sculpting-belgium",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Alain Villechange & Laurence Brabant",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Verre à la flamme",
+            "en": "Flameworking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber documentant leur pratique et enseignement.",
+            "en": "Homo Faber profile documenting practice and teaching."
+          },
+          "url": "https://www.homofaber.com/en/artisans/alain_villechange__laurence_brabant-lampworking-gurcy-le-ch%C3%A2tel",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Cica Gomez",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Tournage céramique",
+            "en": "Ceramic throwing"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son atelier et enseignement à Lyon.",
+            "en": "Homo Faber documents her Lyon workshop and teaching."
+          },
+          "url": "https://www.homofaber.com/en/artisans/cica-gomez-ceramics-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Martine Mikaeloff",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Porcelaine et céramique",
+            "en": "Porcelain and ceramics"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Neupré, avec des pièces de porcelaine.",
+            "en": "Homo Faber profile in Neupré with porcelain works."
+          },
+          "url": "https://www.homofaber.com/en/artisans/martine-mikaeloff-ceramics-belgium",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Eva Kengen",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Céramique artisanale",
+            "en": "Studio ceramics"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente sa pratique à Vaux-sur-Sûre.",
+            "en": "Homo Faber documents her Vaux-sur-Sûre practice."
+          },
+          "url": "https://www.homofaber.com/en/artisans/eva_kengen-ceramics-vaux-sur-s%C3%BBre",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Hugo Meert",
+          "country": {
+            "fr": "Belgique",
+            "en": "Belgium"
+          },
+          "specialty": {
+            "fr": "Argile et porcelaine",
+            "en": "Clay and porcelain"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son parcours autodidacte et ses recherches de formes.",
+            "en": "Homo Faber presents his self-taught career and exploration of forms."
+          },
+          "url": "https://www.homofaber.com/en/artisans/hugo-meert-ceramics-belgium",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Thierry Damant",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Porcelaine et glaçures",
+            "en": "Porcelain and glazes"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son travail de translucidité et d'émaux.",
+            "en": "Homo Faber documents his exploration of translucency and glazes."
+          },
+          "url": "https://www.homofaber.com/en/artisans/thierry_damant-ceramics-saint-martin-le-vieux",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Julien Truchon",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Céramique et cuisson au bois",
+            "en": "Ceramics and wood firing"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son parcours et ses échanges avec les potiers de Bizen.",
+            "en": "Homo Faber documents his career and encounters with Bizen potters."
+          },
+          "url": "https://www.homofaber.com/en/artisans/julien_truchon-ceramics-patrimonio",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "glass-ceramics-taxonomy",
+          "title": {
+            "fr": "Classification : verre, céramique, vitrocéramique et réfractaire",
+            "en": "Classification: glass, ceramics, glass-ceramics and refractories"
+          },
+          "body": {
+            "fr": "Distinguer matériaux cristallins, amorphes et multiphasés. Le verre est un solide amorphe hors équilibre ; une vitrocéramique contient des phases cristallines développées dans une matrice vitreuse. Le terme réfractaire décrit une fonction en environnement chaud, pas une composition unique. Classer matière, procédé, structure et usage séparément ; aucune propriété universelle ne découle du seul mot céramique.",
+            "en": "Distinguish crystalline, amorphous and multiphase materials. Glass is a non-equilibrium amorphous solid; glass-ceramics contain crystalline phases developed in a glassy matrix. Refractory describes a hot-environment function, not a single composition. Classify material, process, structure and use separately; no universal property follows from the term ceramic alone."
+          },
+          "sources": [
+            {
+              "title": "ACerS — What Are Ceramics?",
+              "url": "https://ceramics.org/about/what-are-ceramics/"
+            },
+            {
+              "title": "ACerS — Branches of Ceramics",
+              "url": "https://ceramics.org/about/what-are-ceramics/branches-of-ceramics/"
+            },
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "Corning Museum — Glassworking Processes and Properties",
+              "url": "https://info.cmog.org/publication/glassworking-processes-and-properties"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-silicate-chemistry",
+          "title": {
+            "fr": "Chimie des silicates : réseaux et matières premières",
+            "en": "Silicate chemistry: networks and raw materials"
+          },
+          "body": {
+            "fr": "Dans de nombreux verres silicatés, les tétraèdres SiO4 constituent un réseau dont les modificateurs changent la connectivité et les propriétés. Comparer silice fondue, sodocalcique et borosilicate ; distinguer composition nominale, impuretés et phases. Les céramiques ne sont pas toutes des silicates : alumine, zircone et carbures constituent d'autres familles. Conserver composition et provenance ; aucune recette générique ne garantit un verre compatible avec un autre.",
+            "en": "In many silicate glasses SiO4 tetrahedra form a network whose connectivity and properties change with modifiers. Compare fused silica, soda-lime and borosilicate; distinguish nominal composition, impurities and phases. Not all ceramics are silicates: alumina, zirconia and carbides are other families. Retain composition and provenance; no generic recipe guarantees glass compatibility."
+          },
+          "sources": [
+            {
+              "title": "ACerS — What Are Ceramics?",
+              "url": "https://ceramics.org/about/what-are-ceramics/"
+            },
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "Corning Museum — Glass Dictionary",
+              "url": "https://allaboutglass.cmog.org/glass-dictionary"
+            },
+            {
+              "title": "Corning Museum — Glass composition",
+              "url": "https://libanswers.cmog.org/faq/144163"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-glass-transition",
+          "title": {
+            "fr": "Transition vitreuse, viscosité et relaxation",
+            "en": "Glass transition, viscosity and relaxation"
+          },
+          "body": {
+            "fr": "La transition vitreuse correspond à un domaine cinétique dépendant de l'histoire thermique et de la méthode de mesure, distinct de la fusion d'un cristal. La viscosité gouverne la mise en forme du verre chaud et varie fortement avec la température et la composition. Ne pas traiter Tg comme une température universelle de fusion. Documenter propriétés et courbes du verre réellement employé ; les points conventionnels de viscosité doivent être rapportés à leur définition.",
+            "en": "Glass transition is a kinetic range dependent on thermal history and measurement method, distinct from crystal melting. Viscosity controls hot glass forming and varies strongly with temperature and composition. Do not treat Tg as a universal melting point. Document properties and curves of the actual glass; conventional viscosity points require their definitions."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "Corning Museum — Glassworking Processes and Properties",
+              "url": "https://info.cmog.org/publication/glassworking-processes-and-properties"
+            },
+            {
+              "title": "Corning Museum — Glass Dictionary",
+              "url": "https://allaboutglass.cmog.org/glass-dictionary"
+            },
+            {
+              "title": "Corning Museum — Glass composition",
+              "url": "https://libanswers.cmog.org/faq/144163"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-glass-forming",
+          "title": {
+            "fr": "Soufflage, moulage, travail à la flamme et fusing",
+            "en": "Blowing, casting, flameworking and fusing"
+          },
+          "body": {
+            "fr": "Séparer soufflage, moulage, façonnage à la flamme et assemblage thermique. Le soufflage transforme une enveloppe visqueuse par pression et geste ; les épaisseurs évoluent localement. Le moulage et le fusing reposent sur d'autres interactions avec supports et interfaces. Documenter composition, géométrie et traces de procédé ; comparer les épaisseurs sur un témoin froid. Aucun cycle de chauffe universel n'est fourni.",
+            "en": "Separate blowing, casting, flameworking and thermal joining. Blowing transforms a viscous shell through pressure and manipulation; wall thickness changes locally. Casting and fusing involve different support and interface interactions. Record composition, geometry and process marks; compare wall thicknesses on a cold specimen. No universal heating schedule is supplied."
+          },
+          "sources": [
+            {
+              "title": "Corning Museum — Glassworking Processes and Properties",
+              "url": "https://info.cmog.org/publication/glassworking-processes-and-properties"
+            },
+            {
+              "title": "Corning Museum — Glass Dictionary",
+              "url": "https://allaboutglass.cmog.org/glass-dictionary"
+            },
+            {
+              "title": "Corning Museum — Origins of Glassmaking",
+              "url": "https://whatson.cmog.org/exhibitions-galleries/origins-glassmaking"
+            },
+            {
+              "title": "Corning Museum — Glass of the Romans",
+              "url": "https://whatson.cmog.org/exhibitions-galleries/glass-romans"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-glass-annealing",
+          "title": {
+            "fr": "Recuit, dilatation et choc thermique",
+            "en": "Annealing, expansion and thermal shock"
+          },
+          "body": {
+            "fr": "Les gradients thermiques provoquent des déformations différentielles et peuvent laisser des contraintes résiduelles. Une estimation de la dilatation libre est ΔL=αLΔT sous hypothèse de coefficient constant et température uniforme. Elle ne prédit pas la rupture sous gradient. Le recuit permet la relaxation dans un domaine adapté à la composition ; épaisseur, géométrie et hétérogénéité imposent des limites. Comparer données du fabricant et mesures de contraintes ; aucun cycle n'est qualifié.",
+            "en": "Thermal gradients produce differential strain and can leave residual stress. Free expansion is approximated by ΔL=αLΔT assuming constant coefficient and uniform temperature. It does not predict gradient-induced fracture. Annealing enables relaxation in a composition-appropriate range; thickness, geometry and heterogeneity impose limits. Compare manufacturer data and stress measurements; no cycle is qualified."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "Corning Museum — Glass Dictionary",
+              "url": "https://allaboutglass.cmog.org/glass-dictionary"
+            },
+            {
+              "title": "Corning Museum — Glass composition",
+              "url": "https://libanswers.cmog.org/faq/144163"
+            },
+            {
+              "title": "Corning Museum — Annealing",
+              "url": "https://allaboutglass.cmog.org/definition/annealing"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-clay-rheology",
+          "title": {
+            "fr": "Argiles, plasticité, suspensions et rhéologie",
+            "en": "Clays, plasticity, suspensions and rheology"
+          },
+          "body": {
+            "fr": "Les propriétés d'une pâte dépendent de minéralogie, distribution granulométrique, eau et additifs. Distinguer plasticité, seuil d'écoulement, viscosité apparente et thixotropie. Le tournage, modelage, coulage et extrusion sollicitent différemment la matière. Conserver préparation, état hydrique et méthode de mesure. Le NIST étudie notamment la rhéologie de suspensions fortement chargées pour impression ; une pâte imprimable n'est pas nécessairement adaptée au tournage.",
+            "en": "Body properties depend on mineralogy, particle distribution, water and additives. Distinguish plasticity, yield stress, apparent viscosity and thixotropy. Throwing, modelling, slip casting and extrusion load material differently. Retain preparation, moisture state and measurement method. NIST studies highly loaded printing suspensions; printable feedstock is not necessarily suitable for throwing."
+          },
+          "sources": [
+            {
+              "title": "V&A — An A–Z of Ceramics",
+              "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+            },
+            {
+              "title": "NIST — Additive Manufacturing of Ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            },
+            {
+              "title": "NIST — Ceramic Additive Manufacturing",
+              "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-ceramic-forming",
+          "title": {
+            "fr": "Modelage, tournage, pressage et coulage",
+            "en": "Modelling, throwing, pressing and slip casting"
+          },
+          "body": {
+            "fr": "Distinguer mise en forme par pâte plastique, consolidation de poudre et dépôt à partir d'une suspension. Les géométries, gradients de densité, interfaces et orientations peuvent influencer séchage et retrait. Mesurer masse, dimensions et épaisseurs avant et après transformation ; documenter les défauts. La forme crue ne garantit ni la forme cuite ni la résistance finale.",
+            "en": "Distinguish plastic-body forming, powder consolidation and deposition from suspension. Geometry, density gradients, interfaces and orientations can influence drying and shrinkage. Measure mass, dimensions and thickness before and after transformation; record defects. Green shape guarantees neither fired shape nor final strength."
+          },
+          "sources": [
+            {
+              "title": "V&A — An A–Z of Ceramics",
+              "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+            },
+            {
+              "title": "NIST — Additive Manufacturing of Ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            },
+            {
+              "title": "NIST — Ceramic Additive Manufacturing",
+              "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-sintering",
+          "title": {
+            "fr": "Frittage, densification, porosité et croissance des grains",
+            "en": "Sintering, densification, porosity and grain growth"
+          },
+          "body": {
+            "fr": "Le frittage peut réduire l'énergie interfaciale et densifier un compact par transport de matière, sans fusion complète. Distinguer mécanismes de densification et croissance des grains ; ils ne sont pas toujours simultanés. Porosité ouverte, fermée et taille des défauts influencent propriétés mécaniques et thermiques. La porosité peut être recherchée pour l'isolation. Comparer densité et microstructure à composition et cycle documentés, sans supposer que la densité maximale est toujours optimale.",
+            "en": "Sintering can reduce interfacial energy and densify a compact through material transport without complete melting. Distinguish densification mechanisms and grain growth; they do not always occur simultaneously. Open and closed porosity and flaw size influence mechanical and thermal properties. Porosity may be desirable for insulation. Compare density and microstructure with documented composition and cycle; maximum density is not always optimal."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "ACerS — Ceramics processing: sintering and creep models",
+              "url": "https://ceramics.org/ceramic-tech-today/ceramics-processing-are-we-using-the-correct-sintering-and-creep-models/"
+            },
+            {
+              "title": "ACerS — Porosity and strength in bioceramics",
+              "url": "https://ceramics.org/ceramic-tech-today/sintering-effects-on-bioceramic-porosity-and-strength/"
+            },
+            {
+              "title": "NIST — Additive Manufacturing of Ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-firing",
+          "title": {
+            "fr": "Cuisson, vitrification, retrait et défauts",
+            "en": "Firing, vitrification, shrinkage and defects"
+          },
+          "body": {
+            "fr": "Séchage, élimination des organiques, réactions de phase et vitrification sont distincts. Le retrait linéaire entre deux états vaut (L_initial-L_final)/L_initial ; préciser orientation et stade. Terre cuite, grès et porcelaine ne se définissent pas uniquement par une température. Cartographier fissures, déformations, porosité et défauts de surface. Aucun cycle de cuisson universel ne remplace la caractérisation de la pâte et du four.",
+            "en": "Drying, organic removal, phase reactions and vitrification are distinct. Linear shrinkage between two states is (L_initial-L_final)/L_initial; specify direction and stage. Earthenware, stoneware and porcelain are not defined by temperature alone. Map cracks, warping, porosity and surface flaws. No universal firing schedule replaces body and kiln characterisation."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "V&A — An A–Z of Ceramics",
+              "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+            },
+            {
+              "title": "ACerS — Ceramics processing: sintering and creep models",
+              "url": "https://ceramics.org/ceramic-tech-today/ceramics-processing-are-we-using-the-correct-sintering-and-creep-models/"
+            },
+            {
+              "title": "NIST — Additive Manufacturing of Ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-glazes",
+          "title": {
+            "fr": "Émaux, glaçures, interfaces et couleur",
+            "en": "Enamels, glazes, interfaces and colour"
+          },
+          "body": {
+            "fr": "Une glaçure est une couche vitreuse ou multiphasée associée au support céramique. Les différences de dilatation, l'adhésion, les réactions et la cristallisation influencent aspect et intégrité. Distinguer engobe, glaçure et décor rapporté. Une craquelure peut être recherchée mais n'établit pas l'aptitude alimentaire ; la composition et les essais de migration appropriés sont distincts du jugement esthétique. Documenter support, couche, traitements et éclairage.",
+            "en": "A glaze is a glassy or multiphase layer associated with a ceramic substrate. Expansion differences, adhesion, reactions and crystallisation affect appearance and integrity. Distinguish slip, glaze and applied decoration. Crazing may be intentional but does not establish food-contact suitability; composition and suitable migration tests are separate from aesthetic judgement. Document substrate, layer, treatments and illumination."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "Corning Museum — Glass Dictionary",
+              "url": "https://allaboutglass.cmog.org/glass-dictionary"
+            },
+            {
+              "title": "V&A — An A–Z of Ceramics",
+              "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+            },
+            {
+              "title": "Met — Vase 79.2.953",
+              "url": "https://www.metmuseum.org/art/collection/search/51161"
+            },
+            {
+              "title": "Met — Vase 29.100.292",
+              "url": "https://www.metmuseum.org/art/collection/search/47407"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-thermal-transfer",
+          "title": {
+            "fr": "Transferts thermiques : conduction, convection et rayonnement",
+            "en": "Heat transfer: conduction, convection and radiation"
+          },
+          "body": {
+            "fr": "Pour une couche plane homogène en régime stationnaire unidimensionnel, q''=kΔT/e représente le flux conductif, hors résistances de contact ; les propriétés peuvent varier avec T. Le rayonnement et la convection peuvent dominer l'exposition externe, notamment près d'un four. Distinguer résistance thermique, capacité calorifique, émissivité et température admissible. Une céramique réfractaire n'est pas nécessairement isolante. Définir conditions aux limites et mesures avant toute qualification.",
+            "en": "For a homogeneous plane layer in steady one-dimensional conditions, q''=kΔT/e represents conductive flux, excluding contact resistances; properties can vary with T. Radiation and convection can dominate external exposure, notably near a furnace. Distinguish thermal resistance, heat capacity, emissivity and allowable temperature. A refractory ceramic is not necessarily insulating. Define boundary conditions and measurements before qualification."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "ACerS — Industry",
+              "url": "https://ceramics.org/about/what-are-ceramics/industry/"
+            },
+            {
+              "title": "NASA — Special Projects Laboratory",
+              "url": "https://www.nasa.gov/special-projects-laboratory-materials-research/"
+            },
+            {
+              "title": "NASA — Environmental Effects and Coatings",
+              "url": "https://www.nasa.gov/glenn/research/environmental-effects-coatings/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-refractory-robotics",
+          "title": {
+            "fr": "Réfractaires, CMC et protection thermique des robots",
+            "en": "Refractories, CMCs and robot thermal protection"
+          },
+          "body": {
+            "fr": "Séparer peau exposée, isolation, structure porteuse, interfaces, joints, électronique et évacuation de chaleur. Les CMC et revêtements environnementaux étudiés par la NASA illustrent des solutions à haute température mais leurs résultats ne sont pas directement transférables à un robot. Définir mission, flux, durée, cycles, contraintes, masse et limites des composants ; la température du feu ne suffit pas. Prévoir capteurs et état sûr. Aucune architecture robotique qualifiée ni dimensionnement réel ne sont revendiqués.",
+            "en": "Separate exposed skin, insulation, load-bearing frame, interfaces, joints, electronics and heat removal. NASA CMC and environmental coating studies illustrate high-temperature solutions but their results do not directly transfer to robots. Define mission, flux, duration, cycles, loads, mass and component limits; fire temperature alone is insufficient. Provide sensing and safe state. No qualified robot architecture or actual sizing is claimed."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Industry",
+              "url": "https://ceramics.org/about/what-are-ceramics/industry/"
+            },
+            {
+              "title": "NASA — Special Projects Laboratory",
+              "url": "https://www.nasa.gov/special-projects-laboratory-materials-research/"
+            },
+            {
+              "title": "NASA — Ceramic Composites Revolutionize Engine Efficiency",
+              "url": "https://www.nasa.gov/aeronautics/ceramic-composites-revolutionize-engine-efficiency/"
+            },
+            {
+              "title": "NASA — Environmental Effects and Coatings",
+              "url": "https://www.nasa.gov/glenn/research/environmental-effects-coatings/"
+            },
+            {
+              "title": "NASA — Environmental Barrier Coatings for CMCs",
+              "url": "https://technology.nasa.gov/patent/lew-tops-136"
+            },
+            {
+              "title": "Corning Museum — FAQ",
+              "url": "https://info.cmog.org/frequently-asked-questions"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-ceramic-safety",
+          "title": {
+            "fr": "Prévention des poussières, fibres et risques thermiques",
+            "en": "Dust, fibre and thermal hazard prevention"
+          },
+          "body": {
+            "fr": "La silice cristalline respirable et certaines fibres réfractaires présentent des risques professionnels importants. Distinguer forme massive, poussière et fibre ; les transformations thermiques peuvent modifier les phases, notamment former de la cristobalite. Prévenir les émissions, appliquer captage, entretien et protections adaptés, évaluer l'exposition et les risques de brûlure. Les références INRS concernent notamment la France ; aucune installation ni exposition n'est certifiée par cette notice.",
+            "en": "Respirable crystalline silica and certain refractory fibres pose important occupational hazards. Distinguish bulk, dust and fibre; thermal transformations may change phases, including cristobalite formation. Prevent emissions, apply suitable extraction, maintenance and protection, assess exposure and burn risks. INRS references concern notably France; no installation or exposure is certified here."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Industry",
+              "url": "https://ceramics.org/about/what-are-ceramics/industry/"
+            },
+            {
+              "title": "INRS — Fibres inorganiques",
+              "url": "https://www.inrs.fr/risques/fibres-hors-amiante/fibres-inorganiques.html"
+            },
+            {
+              "title": "INRS — Silice cristalline, FT 232",
+              "url": "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_232&section=caracteristiques"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-ceramic-metrology",
+          "title": {
+            "fr": "Métrologie, témoins et qualification des procédés",
+            "en": "Metrology, witness samples and process qualification"
+          },
+          "body": {
+            "fr": "Distinguer densité apparente, porosité, dimensions, état de surface, résistance et stabilité chimique. Une mesure ou un contrôle visuel ne couvre pas tous les défauts. Déclarer méthode, résolution, état du spécimen et conditions d'essai. Les recherches NIST associent rhéologie, mesures en cours de fabrication et caractérisation des transformations. Conserver séries de témoins et écarts ; la validation d'un procédé exige des données réelles.",
+            "en": "Distinguish bulk density, porosity, dimensions, surface condition, strength and chemical stability. A single measurement or visual inspection cannot cover all flaws. Declare method, resolution, specimen condition and test conditions. NIST research combines rheology, in-process measurements and transformation characterisation. Retain witness samples and deviations; process validation requires real data."
+          },
+          "sources": [
+            {
+              "title": "ACerS — Structure and Properties",
+              "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/"
+            },
+            {
+              "title": "ACerS — Porosity and strength in bioceramics",
+              "url": "https://ceramics.org/ceramic-tech-today/sintering-effects-on-bioceramic-porosity-and-strength/"
+            },
+            {
+              "title": "NIST — Additive Manufacturing of Ceramics",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics"
+            },
+            {
+              "title": "NIST — Ceramic Additive Manufacturing",
+              "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "glass-ceramics-foundation-1",
+          "title": "ACerS — What Are Ceramics?",
+          "url": "https://ceramics.org/about/what-are-ceramics/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Classification générale des céramiques et verres.",
+            "en": "General classification of ceramics and glass."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-2",
+          "title": "ACerS — Branches of Ceramics",
+          "url": "https://ceramics.org/about/what-are-ceramics/branches-of-ceramics/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Familles traditionnelles et avancées.",
+            "en": "Traditional and advanced families."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-3",
+          "title": "ACerS — Structure and Properties",
+          "url": "https://ceramics.org/about/what-are-ceramics/structure-and-properties-of-ceramics/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Liaisons, propriétés et fragilité.",
+            "en": "Bonding, properties and brittleness."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-4",
+          "title": "Corning Museum — Glassworking Processes and Properties",
+          "url": "https://info.cmog.org/publication/glassworking-processes-and-properties",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice pédagogique sur procédés, composition et recuit.",
+            "en": "Educational record on processes, composition and annealing."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-5",
+          "title": "Corning Museum — Glass Dictionary",
+          "url": "https://allaboutglass.cmog.org/glass-dictionary",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Terminologie des procédés verriers.",
+            "en": "Glassworking terminology."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-6",
+          "title": "Corning Museum — Glass composition",
+          "url": "https://libanswers.cmog.org/faq/144163",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Composition des verres usuels, borosilicates et silice fondue.",
+            "en": "Composition of common glasses, borosilicates and fused silica."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-7",
+          "title": "Corning Museum — Annealing",
+          "url": "https://allaboutglass.cmog.org/definition/annealing",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Recuit et contraintes résiduelles.",
+            "en": "Annealing and residual stresses."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-8",
+          "title": "V&A — An A–Z of Ceramics",
+          "url": "https://www.vam.ac.uk/articles/a-z-of-ceramics",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Vocabulaire de la céramique, biscuit et décors.",
+            "en": "Ceramic terminology, bisque and decoration."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-9",
+          "title": "ACerS — Ceramics processing: sintering and creep models",
+          "url": "https://ceramics.org/ceramic-tech-today/ceramics-processing-are-we-using-the-correct-sintering-and-creep-models/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Discussion des modèles de frittage et de fluage.",
+            "en": "Discussion of sintering and creep models."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-10",
+          "title": "ACerS — Porosity and strength in bioceramics",
+          "url": "https://ceramics.org/ceramic-tech-today/sintering-effects-on-bioceramic-porosity-and-strength/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Études sur densification et porosité contrôlée.",
+            "en": "Studies of densification and controlled porosity."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-11",
+          "title": "NIST — Additive Manufacturing of Ceramics",
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-ceramics",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Caractérisation et fabrication additive.",
+            "en": "Characterisation and additive manufacturing."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-12",
+          "title": "NIST — Ceramic Additive Manufacturing",
+          "url": "https://www.nist.gov/mml/mmsd/primary-focus-areas/ceramic-additive-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Mesure de rhéologie, extrusion et suivi des transformations.",
+            "en": "Rheological measurement, extrusion and transformation monitoring."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-13",
+          "title": "ACerS — Industry",
+          "url": "https://ceramics.org/about/what-are-ceramics/industry/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Usages industriels des réfractaires.",
+            "en": "Industrial refractory uses."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-14",
+          "title": "NASA — Special Projects Laboratory",
+          "url": "https://www.nasa.gov/special-projects-laboratory-materials-research/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Approches combinant matériaux, refroidissement et revêtements.",
+            "en": "Combined materials, cooling and coating approaches."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-15",
+          "title": "NASA — Ceramic Composites Revolutionize Engine Efficiency",
+          "url": "https://www.nasa.gov/aeronautics/ceramic-composites-revolutionize-engine-efficiency/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Exemple de CMC pour environnement thermique sévère.",
+            "en": "Example of CMCs in severe thermal environments."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-16",
+          "title": "NASA — Environmental Effects and Coatings",
+          "url": "https://www.nasa.gov/glenn/research/environmental-effects-coatings/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Durabilité environnementale des matériaux et revêtements.",
+            "en": "Environmental durability of materials and coatings."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-17",
+          "title": "NASA — Environmental Barrier Coatings for CMCs",
+          "url": "https://technology.nasa.gov/patent/lew-tops-136",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice technologique sur barrières environnementales.",
+            "en": "Technology record on environmental barriers."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-18",
+          "title": "INRS — Fibres inorganiques",
+          "url": "https://www.inrs.fr/risques/fibres-hors-amiante/fibres-inorganiques.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Risques des fibres et poussières.",
+            "en": "Fibre and dust hazards."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-19",
+          "title": "INRS — Silice cristalline, FT 232",
+          "url": "https://www.inrs.fr/publications/bdd/fichetox/fiche.html?refINRS=FICHETOX_232&section=caracteristiques",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Quartz et formation de cristobalite.",
+            "en": "Quartz and cristobalite formation."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-20",
+          "title": "Corning Museum — Origins of Glassmaking",
+          "url": "https://whatson.cmog.org/exhibitions-galleries/origins-glassmaking",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Techniques anciennes de moulage et façonnage sur noyau.",
+            "en": "Early casting and core-forming techniques."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-21",
+          "title": "Corning Museum — Glass of the Romans",
+          "url": "https://whatson.cmog.org/exhibitions-galleries/glass-romans",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Diffusion du soufflage et verre camée.",
+            "en": "Spread of blowing and cameo glass."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-22",
+          "title": "Corning Museum — Glass in the Islamic World",
+          "url": "https://whatson.cmog.org/exhibitions-galleries/glass-islamic-world",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Traditions et circulations de décors.",
+            "en": "Decorative traditions and circulation."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-23",
+          "title": "Met — How to Read Chinese Ceramics",
+          "url": "https://www.metmuseum.org/met-publications/how-to-read-chinese-ceramics",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice de publication et collection chinoise.",
+            "en": "Publication record and Chinese collection."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-24",
+          "title": "Met — Edo-Period Japanese Porcelain",
+          "url": "https://www.metmuseum.org/essays/edo-period-japanese-porcelain",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Ateliers, influences coréennes et chinoises, commerce.",
+            "en": "Workshops, Korean and Chinese influences, trade."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-25",
+          "title": "Met — Art of the Korean Renaissance",
+          "url": "https://www.metmuseum.org/essays/art-of-the-korean-renaissance-1400-1600",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Fours et production de porcelaine.",
+            "en": "Kilns and porcelain production."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-26",
+          "title": "Met — Glass flask 81.10.74",
+          "url": "https://www.metmuseum.org/art/collection/search/245231",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Flacon soufflé romain et traces d'altération.",
+            "en": "Roman blown flask and weathering evidence."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-27",
+          "title": "Met — Vase 79.2.953",
+          "url": "https://www.metmuseum.org/art/collection/search/51161",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Porcelaine de Jingdezhen à glaçure flambée.",
+            "en": "Jingdezhen porcelain with flambé glaze."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-28",
+          "title": "Met — Vase 29.100.292",
+          "url": "https://www.metmuseum.org/art/collection/search/47407",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Porcelaine de Jingdezhen à glaçure craquelée.",
+            "en": "Jingdezhen porcelain with crackled glaze."
+          }
+        },
+        {
+          "id": "glass-ceramics-foundation-29",
+          "title": "Corning Museum — FAQ",
+          "url": "https://info.cmog.org/frequently-asked-questions",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Exemple de protection optique en silice fondue refroidie par air.",
+            "en": "Example of air-cooled fused-silica optical protection."
           }
         }
       ]
