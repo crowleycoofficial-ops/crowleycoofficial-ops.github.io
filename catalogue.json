@@ -318,6 +318,20 @@
             "fr": "Complexité algorithmique et bilan énergétique du calcul",
             "en": "Algorithmic complexity and computational energy budgets"
           }
+        },
+        {
+          "route": "notes/graphes-systemes-distribues",
+          "title": {
+            "fr": "Graphes et systèmes distribués",
+            "en": "Graphs and distributed systems"
+          }
+        },
+        {
+          "route": "notes/automates-cellulaires-dynamique",
+          "title": {
+            "fr": "Automates cellulaires et dynamique discrète",
+            "en": "Cellular automata and discrete dynamics"
+          }
         }
       ],
       "related": [
@@ -578,6 +592,20 @@
             "fr": "Économie de la recherche et histoire industrielle",
             "en": "Research economics and industrial history"
           }
+        },
+        {
+          "route": "notes/diffusion-technologique-logistique",
+          "title": {
+            "fr": "Diffusion technologique et courbes logistiques",
+            "en": "Technology diffusion and logistic curves"
+          }
+        },
+        {
+          "route": "notes/reseaux-innovation-infrastructures",
+          "title": {
+            "fr": "Réseaux d'innovation et évolution des infrastructures",
+            "en": "Innovation networks and infrastructure evolution"
+          }
         }
       ]
     },
@@ -744,6 +772,20 @@
             "fr": "Phénomènes optiques atmosphériques et classification scientifique",
             "en": "Atmospheric optical phenomena and scientific classification"
           }
+        },
+        {
+          "route": "notes/simulation-optique-refraction",
+          "title": {
+            "fr": "Simulation optique : réfraction et modèles idéaux",
+            "en": "Optical simulation: refraction and ideal models"
+          }
+        },
+        {
+          "route": "notes/donnees-synthetiques-validation",
+          "title": {
+            "fr": "Données synthétiques et validation des modèles statistiques",
+            "en": "Synthetic data and statistical model validation"
+          }
         }
       ]
     },
@@ -867,6 +909,20 @@
           "title": {
             "fr": "Spectroscopie et archéométrie des cuirs",
             "en": "Spectroscopy and archaeometry of leather"
+          }
+        },
+        {
+          "route": "notes/biomimetisme-hierarchie-fibres",
+          "title": {
+            "fr": "Biomimétisme et hiérarchie des matériaux fibreux",
+            "en": "Biomimicry and hierarchy in fibrous materials"
+          }
+        },
+        {
+          "route": "notes/patrimoine-numerisation-3d",
+          "title": {
+            "fr": "Numérisation 3D et conservation numérique du patrimoine",
+            "en": "3D digitization and digital heritage preservation"
           }
         }
       ],

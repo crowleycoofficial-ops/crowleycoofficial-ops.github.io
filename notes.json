@@ -2390,6 +2390,587 @@
       "date": "2026-12-04",
       "version": "1.0",
       "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-033",
+      "slug": "graphes-systemes-distribues",
+      "book": "daemon",
+      "title": {
+        "fr": "Graphes et systèmes distribués",
+        "en": "Graphs and distributed systems"
+      },
+      "description": {
+        "fr": "Décrire des relations abstraites entre composants logiciels.",
+        "en": "Describing abstract relationships between software components."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Représentation",
+            "en": "Representation"
+          },
+          "text": {
+            "fr": "Un graphe G=(V,E) distingue les sommets V des relations E. Dans un graphe non orienté simple, la somme des degrés vaut 2|E|. Dans un exemple de quatre modules pédagogiques reliés en chaîne, les degrés sont 1, 2, 2 et 1 ; leur somme vaut 6 pour trois arêtes.",
+            "en": "A graph G=(V,E) distinguishes vertices V from relations E. In a simple undirected graph, the sum of degrees equals 2|E|. In a teaching example of four modules connected in a chain, degrees are 1, 2, 2 and 1; their sum is 6 for three edges."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Dynamique",
+            "en": "Dynamics"
+          },
+          "text": {
+            "fr": "Un état associé aux sommets peut évoluer selon une règle discrète. Le graphe représente alors les dépendances du modèle, tandis que les équations spécifient son évolution. La présence d'une arête ne constitue pas une preuve de synchronisation ni de causalité physique.",
+            "en": "A state associated with vertices may evolve according to a discrete rule. The graph then represents model dependencies while equations specify its evolution. An edge does not establish synchronization or physical causality."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Validation",
+            "en": "Validation"
+          },
+          "text": {
+            "fr": "Pour une simulation, préciser l'orientation des arêtes, les conditions initiales, la règle de mise à jour et les unités. Comparer les résultats à des cas simples calculables avant d'interpréter des comportements complexes.",
+            "en": "For simulation, specify edge direction, initial conditions, update rule and units. Compare results with analytically tractable cases before interpreting complex behavior."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Graphe pédagogique, sans architecture opérationnelle de coordination autonome ni validation de DÆMON.",
+        "en": "Teaching graph, without operational autonomous coordination architecture or DÆMON validation."
+      },
+      "sources": [
+        {
+          "title": "Scholarpedia — Nonlinear dynamical systems",
+          "url": "https://www.scholarpedia.org/article/Nonlinear_dynamical_system"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-034",
+      "slug": "automates-cellulaires-dynamique",
+      "book": "daemon",
+      "title": {
+        "fr": "Automates cellulaires et dynamique discrète",
+        "en": "Cellular automata and discrete dynamics"
+      },
+      "description": {
+        "fr": "Comprendre la relation entre règles locales et évolution globale.",
+        "en": "Understanding the relationship between local rules and global evolution."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle discret",
+            "en": "Discrete model"
+          },
+          "text": {
+            "fr": "Un automate cellulaire possède un ensemble de cellules, des états discrets et une règle locale. Le jeu de la vie illustre des comportements collectifs issus de mises à jour déterministes. Les motifs obtenus dépendent aussi de l'état initial et des conditions aux limites.",
+            "en": "A cellular automaton has cells, discrete states and a local rule. Conway's Game of Life illustrates collective behavior arising from deterministic updates. Patterns also depend on initial state and boundary conditions."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple analytique",
+            "en": "Analytical example"
+          },
+          "text": {
+            "fr": "Pour la récurrence scalaire fictive x(t+1)=0,5x(t), avec x(0)=1, les valeurs successives sont 1, 0,5, 0,25 et 0,125. Cette dynamique converge vers zéro. Elle constitue un cas témoin de calcul discret, distinct d'un automate spatial.",
+            "en": "For the fictional scalar recurrence x(t+1)=0.5x(t), with x(0)=1, successive values are 1, 0.5, 0.25 and 0.125. This dynamics converges to zero. It is a discrete-computation reference case, distinct from a spatial automaton."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Interprétation",
+            "en": "Interpretation"
+          },
+          "text": {
+            "fr": "Un motif émergent ne démontre ni intelligence ni intention. Pour étudier un système dynamique, documenter ses attracteurs éventuels, sa sensibilité aux conditions initiales et la différence entre comportement observé sur une durée finie et propriété démontrée.",
+            "en": "An emergent pattern does not establish intelligence or intention. To study a dynamical system, document possible attractors, sensitivity to initial conditions and the difference between behavior observed over a finite duration and a proven property."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Modèles mathématiques élémentaires ; aucun système autonome réel ni mesure de cognition.",
+        "en": "Elementary mathematical models; no real autonomous system or cognition measurement."
+      },
+      "sources": [
+        {
+          "title": "Scholarpedia — Nonlinear dynamical systems",
+          "url": "https://www.scholarpedia.org/article/Nonlinear_dynamical_system"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-035",
+      "slug": "diffusion-technologique-logistique",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Diffusion technologique et courbes logistiques",
+        "en": "Technology diffusion and logistic curves"
+      },
+      "description": {
+        "fr": "Étudier des trajectoires d'adoption avec des paramètres interprétables.",
+        "en": "Studying adoption trajectories with interpretable parameters."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle",
+            "en": "Model"
+          },
+          "text": {
+            "fr": "Une courbe logistique a(t)=K/(1+exp(−r(t−t₀))) décrit une trajectoire en S, avec saturation K, taux r et point médian t₀. L'OCDE emploie des modèles de diffusion apparentés pour étudier l'adoption de technologies numériques. Une courbe ajustée ne constitue pas une loi universelle d'innovation.",
+            "en": "A logistic curve a(t)=K/(1+exp(−r(t−t₀))) describes an S-shaped trajectory with saturation K, rate r and midpoint t₀. OECD uses related diffusion models to study digital technology adoption. A fitted curve is not a universal law of innovation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas synthétique",
+            "en": "Synthetic case"
+          },
+          "text": {
+            "fr": "Avec K=1, r=1 par unité de temps et t₀=0, les valeurs aux temps −1, 0 et 1 sont environ 0,269, 0,500 et 0,731. Les valeurs illustrent la symétrie du modèle, sans prédire l'adoption réelle d'une technologie.",
+            "en": "With K=1, r=1 per time unit and t₀=0, values at times −1, 0 and 1 are approximately 0.269, 0.500 and 0.731. They illustrate model symmetry without predicting actual adoption of a technology."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Évaluation",
+            "en": "Evaluation"
+          },
+          "text": {
+            "fr": "Distinguer diffusion de connaissances et adoption de produits. Comparer une courbe ajustée à des observations indépendantes, préciser le périmètre et examiner les écarts. Une saturation estimée à partir d'une courte série demeure incertaine.",
+            "en": "Distinguish knowledge diffusion from product adoption. Compare a fitted curve against independent observations, state the scope and examine residuals. Saturation estimated from a short series remains uncertain."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Paramètres fictifs ; aucune prévision sectorielle ou stratégie de compétition industrielle.",
+        "en": "Fictional parameters; no sector forecast or industrial competition strategy."
+      },
+      "sources": [
+        {
+          "title": "OECD — Digital technology diffusion and the economy (2026)",
+          "url": "https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en/full-report/digital-technology-diffusion-and-the-economy_b355e780.html"
+        },
+        {
+          "title": "OECD — Oslo Manual, business innovation and knowledge flows",
+          "url": "https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b/full-report/component-12.html"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "technology/tech-miner"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-036",
+      "slug": "reseaux-innovation-infrastructures",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Réseaux d'innovation et évolution des infrastructures",
+        "en": "Innovation networks and infrastructure evolution"
+      },
+      "description": {
+        "fr": "Distinguer les flux documentés et les hypothèses de diffusion.",
+        "en": "Distinguishing documented flows and diffusion hypotheses."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Réseau documentaire",
+            "en": "Documentary network"
+          },
+          "text": {
+            "fr": "Le manuel d'Oslo présente l'innovation comme un processus qui comporte des interactions et des rétroactions. Pour une étude historique, distinguer les liens de coopération, de publication et de financement, sans confondre proximité dans un graphe et transmission démontrée d'une connaissance.",
+            "en": "The Oslo Manual presents innovation as a process involving interactions and feedback. In historical research, distinguish cooperation, publication and funding links without conflating proximity in a graph with demonstrated knowledge transfer."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas abstrait",
+            "en": "Abstract case"
+          },
+          "text": {
+            "fr": "Pour un corpus fictif de cinq notices publiques dont deux documentent un transfert, la couverture de ce type de relation est 2/5=40 % des notices. Elle ne représente ni la probabilité d'un transfert futur ni l'efficacité économique d'une institution.",
+            "en": "For a fictional corpus of five public records, two documenting a transfer, coverage of that relationship type is 2/5=40% of records. It represents neither the probability of future transfer nor institutional economic efficiency."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Limites",
+            "en": "Limits"
+          },
+          "text": {
+            "fr": "La comparaison de réseaux historiques exige des définitions et fenêtres temporelles cohérentes. Les relations non documentées restent inconnues. L'analyse qualitative des mécanismes est complémentaire aux statistiques descriptives.",
+            "en": "Comparison of historical networks requires consistent definitions and time windows. Undocumented relations remain unknown. Qualitative analysis of mechanisms complements descriptive statistics."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Analyse documentaire abstraite, sans cartographie de fournisseurs sensibles ni planification de capacités militaires.",
+        "en": "Abstract documentary analysis, without mapping sensitive suppliers or planning military capabilities."
+      },
+      "sources": [
+        {
+          "title": "OECD — Oslo Manual, concepts for measuring innovation",
+          "url": "https://www.oecd.org/en/publications/oslo-manual-2018_9789264304604-en/full-report/component-7.html"
+        },
+        {
+          "title": "OECD — Innovation diffusion: regional assessments",
+          "url": "https://www.oecd.org/en/publications/innovation-diffusion_959acfec-en.html"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "library"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-037",
+      "slug": "simulation-optique-refraction",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Simulation optique : réfraction et modèles idéaux",
+        "en": "Optical simulation: refraction and ideal models"
+      },
+      "description": {
+        "fr": "Comparer un modèle élémentaire de lumière à des situations pédagogiques.",
+        "en": "Comparing an elementary light model with teaching scenarios."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Interface plane",
+            "en": "Plane interface"
+          },
+          "text": {
+            "fr": "La loi de Snell-Descartes relie les angles à la normale par n₁ sin θ₁=n₂ sin θ₂ pour deux milieux homogènes isotropes. Elle décrit une interface idéalisée et ne suffit pas à représenter les gradients atmosphériques continus.",
+            "en": "Snell's law relates angles to the normal by n₁ sin θ₁=n₂ sin θ₂ for two homogeneous isotropic media. It describes an idealized interface and is insufficient for continuous atmospheric gradients."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple",
+            "en": "Example"
+          },
+          "text": {
+            "fr": "Pour un rayon pédagogique à 30° passant d'un milieu d'indice 1 à un milieu d'indice 1,5, sin θ₂=1/3 et θ₂≈19,47°. Ce résultat analytique peut servir de référence à une simulation éducative d'interface plane.",
+            "en": "For a teaching ray at 30° passing from a medium of index 1 into one of index 1.5, sin θ₂=1/3 and θ₂≈19.47°. This analytical result can serve as a reference for an educational plane-interface simulation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Interférences et limites",
+            "en": "Interference and limits"
+          },
+          "text": {
+            "fr": "La lumière présente aussi des phénomènes ondulatoires de diffraction et d'interférence. Le choix du modèle dépend de la question physique et de son domaine de validité. Une ressemblance visuelle entre une simulation et une photographie ne suffit pas à identifier un événement.",
+            "en": "Light also exhibits wave phenomena of diffraction and interference. Model choice depends on the physical question and domain of validity. Visual similarity between a simulation and photograph does not establish event identity."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exemple de laboratoire idéal ; aucune reconstruction ou simulation de poursuite d'un objet réel.",
+        "en": "Ideal laboratory example; no reconstruction or tracking simulation of a real object."
+      },
+      "sources": [
+        {
+          "title": "OpenStax — Refraction",
+          "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+        },
+        {
+          "title": "OpenStax — Understanding diffraction and interference",
+          "url": "https://openstax.org/books/physics/pages/17-1-understanding-diffraction-and-interference"
+        }
+      ],
+      "related": [
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-038",
+      "slug": "donnees-synthetiques-validation",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Données synthétiques et validation des modèles statistiques",
+        "en": "Synthetic data and statistical model validation"
+      },
+      "description": {
+        "fr": "Distinguer propriétés d'un générateur et validité externe d'une simulation.",
+        "en": "Distinguishing generator properties from external validity of a simulation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Données produites",
+            "en": "Generated data"
+          },
+          "text": {
+            "fr": "Des données synthétiques sont générées par un modèle explicite ou appris. Elles peuvent faciliter l'évaluation de méthodes lorsqu'un corpus réel est limité. Leur représentativité dépend cependant du générateur et des critères de qualité. Le NIST étudie notamment cette question pour l'inspection industrielle civile.",
+            "en": "Synthetic data are generated by an explicit or learned model. They can support method evaluation when real datasets are limited. Representativeness depends on the generator and quality criteria. NIST studies this issue notably for civilian industrial inspection."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas de référence",
+            "en": "Reference case"
+          },
+          "text": {
+            "fr": "Considérons les valeurs fictives 1, 2, 3, 4 et 5. Leur moyenne vaut 3 et leur variance de population vaut 2. Ces grandeurs sont des références calculables ; les reproduire ne prouve pas qu'un modèle reflète un phénomène extérieur.",
+            "en": "Consider fictional values 1, 2, 3, 4 and 5. Their mean is 3 and population variance is 2. These are computable reference quantities; reproducing them does not establish that a model reflects an external phenomenon."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Validation indépendante",
+            "en": "Independent validation"
+          },
+          "text": {
+            "fr": "Séparer données d'ajustement, données de contrôle et observations réelles indépendantes lorsque disponibles. Décrire les biais du générateur, les métriques et les limites de transfert. La reproductibilité d'une simulation n'est pas une validation physique de son hypothèse.",
+            "en": "Separate fitting data, checking data and independent real observations when available. Describe generator biases, metrics and transfer limitations. Simulation reproducibility is not physical validation of its hypothesis."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exemple statistique fictif ; aucune attribution d'origine UAP ni estimation instrumentale réelle.",
+        "en": "Fictional statistical example; no attribution of UAP origin or real instrumental estimation."
+      },
+      "sources": [
+        {
+          "title": "NIST — Super Intelligence for Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/super-intelligence-si-manufacturing"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "technology/skywatch"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-039",
+      "slug": "biomimetisme-hierarchie-fibres",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Biomimétisme et hiérarchie des matériaux fibreux",
+        "en": "Biomimicry and hierarchy in fibrous materials"
+      },
+      "description": {
+        "fr": "Étudier les niveaux d'organisation dans les tissus et biomatériaux civils.",
+        "en": "Studying organizational scales in tissues and civilian biomaterials."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Hiérarchie structurale",
+            "en": "Structural hierarchy"
+          },
+          "text": {
+            "fr": "Le collagène de type I forme des assemblages hiérarchiques allant des molécules aux fibrilles et fibres. Les études de biomatériaux pour la régénération tissulaire s'intéressent à cette organisation, car la géométrie et la composition contribuent aux propriétés observées.",
+            "en": "Type I collagen forms hierarchical assemblies ranging from molecules to fibrils and fibers. Biomaterial research for tissue regeneration examines this organization because geometry and composition contribute to observed properties."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Modèle de représentation",
+            "en": "Representation model"
+          },
+          "text": {
+            "fr": "Une représentation numérique peut distinguer les niveaux moléculaire, fibrillaire et tissulaire. À chaque niveau correspondent des variables descriptives et une résolution. Un schéma hiérarchique n'est pas un modèle constitutif complet ; il ne suffit pas à prédire des propriétés mécaniques.",
+            "en": "A digital representation can distinguish molecular, fibrillar and tissue levels. Each level has descriptive variables and a resolution. A hierarchical diagram is not a complete constitutive model and cannot by itself predict mechanical properties."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Validation des analogies",
+            "en": "Validating analogies"
+          },
+          "text": {
+            "fr": "Le biomimétisme transfère des principes observés vers un contexte différent. Il faut vérifier que la fonction biologique retenue et la fonction technique étudiée sont comparables. L'organisation visuelle seule ne garantit ni biocompatibilité ni équivalence mécanique.",
+            "en": "Biomimicry transfers observed principles into a different context. The selected biological function and studied technical function must be shown comparable. Visual organization alone guarantees neither biocompatibility nor mechanical equivalence."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Synthèse sur la recherche en biomatériaux et la documentation ; aucune recette ni optimisation de fouets.",
+        "en": "Synthesis of biomaterial research and documentation; no recipe or whip optimization."
+      },
+      "sources": [
+        {
+          "title": "Mimicking the Hierarchical Organization of Natural Collagen",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112590/"
+        },
+        {
+          "title": "Hierarchical Design of Tissue-Mimetic Fibrillar Hydrogel Scaffolds",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11209813/"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-040",
+      "slug": "patrimoine-numerisation-3d",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Numérisation 3D et conservation numérique du patrimoine",
+        "en": "3D digitization and digital heritage preservation"
+      },
+      "description": {
+        "fr": "Distinguer représentation géométrique, provenance et conservation physique.",
+        "en": "Distinguishing geometric representation, provenance and physical conservation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Acquisition",
+            "en": "Acquisition"
+          },
+          "text": {
+            "fr": "Les recommandations européennes de numérisation 3D du patrimoine distinguent les méthodes selon les objets et objectifs de documentation. Les surfaces brillantes, transparentes ou mobiles peuvent limiter certaines acquisitions. Le choix doit tenir compte de la fragilité de l'objet et des droits de publication.",
+            "en": "European guidance on 3D heritage digitization distinguishes methods by object and documentation objectives. Shiny, transparent or moving surfaces can limit some acquisitions. Selection must account for object fragility and publication rights."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Dossier numérique",
+            "en": "Digital record"
+          },
+          "text": {
+            "fr": "Préserver les fichiers originaux, la version dérivée, les métadonnées d'acquisition, l'échelle, les droits et les transformations documentées. Identifier séparément les parties observées et celles reconstruites ou interpolées. Une représentation publique allégée ne remplace pas l'archive de référence.",
+            "en": "Preserve original files, derived versions, acquisition metadata, scale, rights and documented transformations. Distinguish observed parts from reconstructed or interpolated parts. A lightweight public representation does not replace the reference archive."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Validation et conservation",
+            "en": "Validation and preservation"
+          },
+          "text": {
+            "fr": "La qualité d'un modèle dépend de son objectif, qu'il s'agisse d'inventaire, d'étude ou de médiation. Comparer ses dimensions à des références autorisées et signaler les zones manquantes. La conservation numérique complète la conservation physique sans s'y substituer.",
+            "en": "Model quality depends on its purpose, whether inventory, research or interpretation. Compare dimensions against authorized references and disclose missing areas. Digital preservation complements rather than replaces physical conservation."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Cadre patrimonial général ; aucun modèle 3D d'objet réel produit dans cette note.",
+        "en": "General heritage framework; no 3D model of an actual object produced in this note."
+      },
+      "sources": [
+        {
+          "title": "European Commission — Basic principles and tips for 3D digitisation of cultural heritage",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/basic-principles-and-tips-3d-digitisation-cultural-heritage"
+        },
+        {
+          "title": "European Commission — Study on quality in 3D digitisation of tangible cultural heritage",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/study-quality-3d-digitisation-tangible-cultural-heritage"
+        }
+      ],
+      "related": [
+        "craft/gallery",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
     }
   ]
 }
