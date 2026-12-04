@@ -1,5 +1,6 @@
 import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
 import craft_pages
+import craft_seo
 import book_pages
 import note_pages
 import lab_cases
@@ -17,6 +18,7 @@ notes=note_pages.load(root,data['books'])
 data['notes']=notes['notes']
 identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','sameAs':[x['url'] for x in author['links'] if x.get('sameAs')]}
 craft=craft_pages.load(root)
+craft_seo.prepare(root,out,craft)
 history=craft_pages.load_history(root,craft)
 research=research_pages.load(root)
 config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
@@ -25,7 +27,7 @@ def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),'craft/profile','craft/contact',*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
@@ -46,7 +48,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
  social=f'<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(here)}"><meta property="og:type" content="{"book" if s.startswith("books/") else ("article" if s.startswith("notes/") else "website")}"><meta property="og:site_name" content="Lux Ferox"><meta property="og:locale" content="{"fr_FR" if l=="fr" else "en_US"}"><meta name="twitter:card" content="{"summary_large_image" if share_image else "summary"}">'
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
- footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/about")}">{"Réseaux" if l=="fr" else "Links"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>PROTOTYPE · v{h(idx["version"])}</small></footer>'
+ footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">Contact atelier</a><a href="{link(l+"/about")}">{"Réseaux" if l=="fr" else "Links"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>PROTOTYPE · v{h(idx["version"])}</small></footer>'
  (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a><nav aria-label="Navigation">{nav}</nav><a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{body}</main>{footer}</body></html>''',encoding='utf-8')
 def external_links(l,groups):
  fr=l=='fr'
@@ -73,10 +75,21 @@ for l in langs:
   elif s=='technology':body+=research_pages.hub(l,s,research,local,d)
   elif s=='about':body+=f'<section class="section"><h2>{h(author["name"])}</h2><p>{h(author["bio"][l])}</p></section>'+external_section(l,{'research','craft','technology','archive'},'Sites et profils' if fr else 'Websites and profiles')+external_section(l,{'media'},'Médias externes' if fr else 'External media')+f'<section class="section"><h2>{"Ouvrages de l’auteur" if fr else "Author’s books"}</h2>{cards(l,[dict(b,slug="books/"+b["slug"]) for b in data["books"]],d)}</section>'
   elif s=='archives':body+=f'<section class="section"><a class="button" href="{local(d,"catalogue.json")}">Catalogue JSON ↗</a> <a class="button ghost" href="{h(author["profiles"][0])}">Substack ↗</a></section>'+external_section(l,{'archive'},'Ancien site' if fr else 'Former website')
-  elif s=='craft':body+=discovery.hub(l,local,d)+craft_pages.render_home(l,craft,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
+  elif s=='craft':body+=f'<section class="section"><a class="button" href="{local(d,l+"/craft/gallery")}">{"Réalisations" if fr else "Portfolio"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/profile")}">{"Parcours" if fr else "Background"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/contact")}">Contact ↗</a></section>'+craft_pages.render_home(l,craft,local,d)+discovery.hub(l,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
   page(l,s,x['title'][l],x['description'][l],body,[person])
  for t in craft['trades']:
-  s='craft/'+t['slug']; d=out/l/s; page(l,s,t['title'][l],t['description'][l],intro(l,t['title'][l],t['description'][l])+craft_pages.render_dossier(l,t['slug'],history)+(f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><p>{"François Mathieu, Du sang au spectacle : Le fouet, de la domination à l’artisanat (2026)." if fr else "François Mathieu, From Blood to Spectacle: The Whip, from Domination to Craft (2026)."}</p><a class="button ghost" href="{local(d,l+"/books/blood-to-spectacle")}">{"Consulter la fiche de l’ouvrage" if fr else "View the book record"} ↗</a></section>' if t['slug']=='whipmaking' else '')+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+craft_pages.render_trade(l,t,craft),[person])
+  s='craft/'+t['slug']; d=out/l/s; title,desc=craft_seo.metadata(l,t)
+  portfolio=t.get('portfolio',[])
+  share=portfolio[0]['_seo']['path'] if portfolio else None
+  page(l,s,title,desc,intro(l,title,desc)+craft_seo.trade_intro(l,t,d,local)+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+craft_pages.render_dossier(l,t['slug'],history)+(f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><p>{"François Mathieu, Du sang au spectacle : Le fouet, de la domination à l’artisanat (2026)." if fr else "François Mathieu, From Blood to Spectacle: The Whip, from Domination to Craft (2026)."}</p><a class="button ghost" href="{local(d,l+"/books/blood-to-spectacle")}">{"Consulter la fiche de l’ouvrage" if fr else "View the book record"} ↗</a></section>' if t['slug']=='whipmaking' else '')+craft_pages.render_trade(l,t,craft),[person,{'@type':'CollectionPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'about':{'@id':identity}}],share)
+ s='craft/profile'; d=out/l/s
+ title='L’atelier et le parcours' if fr else 'Workshop and background'
+ desc='Parcours artisanal de François Mathieu, réalisations et démarche documentaire.' if fr else 'François Mathieu’s craft background, portfolio and documentary approach.'
+ page(l,s,title,desc,intro(l,title,desc)+craft_seo.profile(l,craft,d,local),[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l,s),'inLanguage':l}])
+ s='craft/contact'; d=out/l/s
+ title='Contact atelier et projets' if fr else 'Workshop and project contact'
+ desc='Échanges sur les projets décoratifs et les réalisations documentées.' if fr else 'Enquiries about decorative projects and documented works.'
+ page(l,s,title,desc,intro(l,title,desc)+craft_seo.contact(l,author,d,local),[person,{'@type':'ContactPage','url':url(l,s),'inLanguage':l,'about':{'@id':identity}}])
  # Preserve old saddlery URLs and historical citation fragments without a duplicate craft entry.
  legacy=out/l/'craft/saddlery'; legacy.mkdir(parents=True,exist_ok=True)
  legacy_fragments={"history-saddlery-1":"history-leatherwork-11","history-saddlery-2":"history-leatherwork-12","history-saddlery-3":"history-leatherwork-13","history-saddlery-4":"history-leatherwork-14","history-saddlery-5":"history-leatherwork-15","history-saddlery-6":"history-leatherwork-16","history-saddlery-7":"history-leatherwork-17","history-saddlery-8":"history-leatherwork-18","history-saddlery-9":"history-leatherwork-19","history-saddlery-10":"history-leatherwork-20","history-saddlery-11":"history-leatherwork-21","history-saddlery-ref-1":"history-leatherwork-ref-17","history-saddlery-ref-2":"history-leatherwork-ref-18","history-saddlery-ref-3":"history-leatherwork-ref-19","history-saddlery-ref-4":"history-leatherwork-ref-20","history-saddlery-ref-5":"history-leatherwork-ref-21","history-saddlery-ref-6":"history-leatherwork-ref-22","history-saddlery-ref-7":"history-leatherwork-ref-23","history-saddlery-ref-8":"history-leatherwork-ref-24","history-saddlery-ref-9":"history-leatherwork-ref-25","history-saddlery-ref-10":"history-leatherwork-ref-26","history-saddlery-ref-11":"history-leatherwork-ref-27","history-saddlery-ref-12":"history-leatherwork-ref-28","history-saddlery-ref-13":"history-leatherwork-ref-29","history-saddlery-ref-14":"history-leatherwork-ref-30","history-saddlery-ref-15":"history-leatherwork-ref-31","history-saddlery-ref-16":"history-leatherwork-ref-16","history-saddlery-ref-17":"history-leatherwork-ref-32"}
@@ -92,9 +105,9 @@ for l in langs:
   if not t.get('portfolio'): continue
   s='craft/gallery/'+t['slug']; d=out/l/s
   title=craft_pages.gallery_title(l,t)
-  desc=f"{len(t['portfolio'])} "+('photographies de l’atelier' if fr else 'workshop photographs')
+  desc=f"{title} : {len(t['portfolio'])} "+('photographies originales et légendes documentaires.' if fr else 'original photographs and documentary captions.')
   back=f'<p><a class="button ghost" href="{h(local(d,l+"/craft/gallery"))}">{"← Toutes les galeries" if fr else "← All galleries"}</a></p>'
-  page(l,s,title,desc,intro(l,title,desc)+back+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+back,[person])
+  page(l,s,title,desc,intro(l,title,desc)+back+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+back,craft_seo.gallery_schema(l,t,base,person),t['portfolio'][0]['_seo']['path'])
  for slug, meta in discovery.ROUTES.items():
   s='craft/'+slug; d=out/l/s; title=meta[0 if fr else 1]; desc=meta[2 if fr else 3]
   page(l,s,title,desc,intro(l,title,desc)+discovery.render(l,slug,craft,idx,local,d),[person])
@@ -136,7 +149,14 @@ for p in assistant_corpus['passages']:
   if p['anchor']:assert 'id="'+p['anchor']+'"' in target.read_text(),(p['id'],l)
 print(f'PASS: {len(assistant_corpus["passages"])} documentary passages with bilingual citation targets.')
 ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns); tree=ET.Element('{'+ns+'}urlset')
-for u in [base]+urls: ET.SubElement(ET.SubElement(tree,'{'+ns+'}url'),'{'+ns+'}loc').text=u
+image_ns='http://www.google.com/schemas/sitemap-image/1.1'; ET.register_namespace('image',image_ns)
+gallery_images={url(l,'craft/gallery/'+t['slug']):[base+a['_seo']['path'] for a in t['portfolio']] for l in langs for t in craft_pages.portfolio_packs.gallery_categories(craft) if t.get('portfolio')}
+for u in [base]+urls:
+ entry=ET.SubElement(tree,'{'+ns+'}url'); ET.SubElement(entry,'{'+ns+'}loc').text=u
+ for img in gallery_images.get(u,[]):
+  ET.SubElement(ET.SubElement(entry,'{'+image_ns+'}image'),'{'+image_ns+'}loc').text=img
+assert all(u in urls for u in gallery_images)
+print(f'PASS: {sum(map(len,gallery_images.values()))} image sitemap associations.')
 ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
