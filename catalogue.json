@@ -337,7 +337,26 @@
           },
           "url": "https://www.amazon.fr/dp/B0H89WQ9H3"
         }
-      ]
+      ],
+      "covers": {
+        "pack": "book-covers-rocket-beast-complex.zip",
+        "fr": {
+          "file": "rocket-beast-complex.webp",
+          "sha256": "11cbc83dc6f973a54a6bd84e6533c08461fd7ea5b840d1aa004d26cad4843444",
+          "width": 784,
+          "height": 1168
+        },
+        "en": {
+          "file": "rocket-beast-complex.webp",
+          "sha256": "11cbc83dc6f973a54a6bd84e6533c08461fd7ea5b840d1aa004d26cad4843444",
+          "width": 784,
+          "height": 1168
+        }
+      },
+      "cover_note": {
+        "fr": "Illustration commune aux éditions française et anglaise, fournie par l’auteur.",
+        "en": "Shared cover illustration for the French and English editions, supplied by the author."
+      }
     },
     {
       "slug": "agency-wars",
