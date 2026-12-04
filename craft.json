@@ -1,5 +1,5 @@
 {
-  "version": "0.2.22",
+  "version": "0.2.23",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -37555,6 +37555,904 @@
           "description": {
             "fr": "Production continue et automatisation",
             "en": "Continuous production and automation"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "precision-machining",
+      "title": {
+        "fr": "Mécanique de précision et machines-outils",
+        "en": "Precision engineering and machine tools"
+      },
+      "description": {
+        "fr": "Conception mécanique, usinage civil, transmissions, guidages et métrologie des machines qui fabriquent les composants.",
+        "en": "Mechanical design, civilian machining, transmissions, guides and metrology of machines that manufacture components."
+      },
+      "heritage": [
+        {
+          "title": "Henry Maudslay's original screw-cutting lathe",
+          "creator": "Henry Maudslay",
+          "date": "c. 1800",
+          "institution": "Science Museum Group",
+          "inventory": "1900-20",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Whitworth Measuring Machine",
+          "creator": "Joseph Whitworth and Company Limited",
+          "date": "1889",
+          "institution": "Science Museum Group",
+          "inventory": "Y1985.11.1",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8405991/whitworth-measuring-machine",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Horizontal boring machine with adjustable head",
+          "creator": "Kearns / British Thomson Houston",
+          "date": "",
+          "institution": "Science Museum Group",
+          "inventory": "Y1979.16",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8430958",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Henry Maudslay",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Construction historique de machines-outils",
+            "en": "Historical machine tool building"
+          },
+          "evidence": {
+            "fr": "Tour à fileter et outil de génération de filetages conservés par le Science Museum Group.",
+            "en": "Screw-cutting lathe and thread origination tool held by the Science Museum Group."
+          },
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Joseph Whitworth",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Mécanique de précision et métrologie",
+            "en": "Precision engineering and metrology"
+          },
+          "evidence": {
+            "fr": "Le Science Museum Group documente son apport aux instruments de mesure et à la précision des machines.",
+            "en": "Science Museum Group documents his contribution to measuring instruments and machine accuracy."
+          },
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8405991/whitworth-measuring-machine",
+          "status": "historical",
+          "checked": "2026-12-04"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "precision-machining-machine-architecture",
+          "title": {
+            "fr": "Architecture des machines-outils",
+            "en": "Machine tool architecture"
+          },
+          "body": {
+            "fr": "Distinguer bâti, broche, guidages, axes, entraînements, porte-outil et bridage. La précision dépend de la boucle mécanique complète entre outil et pièce. Identifier degrés de liberté, chemins des efforts, rigidité et conditions de service ; distinguer caractéristiques nominales et mesures sur machine assemblée.",
+            "en": "Distinguish frame, spindle, guides, axes, drives, toolholding and workholding. Accuracy depends on the full mechanical loop between tool and workpiece. Identify degrees of freedom, load paths, stiffness and service conditions; distinguish nominal characteristics from assembled-machine measurements."
+          },
+          "sources": [
+            {
+              "title": "MIT — Fundamentals of Precision Product Design",
+              "url": "https://web.mit.edu/2.70/"
+            },
+            {
+              "title": "MIT — FUNdaMentals of Design",
+              "url": "https://meddevdesign.mit.edu/fundamentals-of-design/"
+            },
+            {
+              "title": "NIST — Machine tool calibration: measurement, modeling and compensation",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-turning",
+          "title": {
+            "fr": "Tournage conventionnel et CNC",
+            "en": "Manual and CNC turning"
+          },
+          "body": {
+            "fr": "Le tournage associe rotation de la pièce et déplacement de l'outil ; les opérations sur surfaces cylindriques et planes exigent des références géométriques distinctes. Comparer rigidité du montage, usure et erreurs de forme. Les paramètres de coupe doivent provenir du fabricant et être qualifiés pour une application civile définie.",
+            "en": "Turning combines workpiece rotation and tool motion; cylindrical and planar operations require distinct geometric references. Compare setup rigidity, wear and form errors. Cutting parameters must come from the manufacturer and be qualified for a defined civilian application."
+          },
+          "sources": [
+            {
+              "title": "MIT Edgerton Center — Training",
+              "url": "https://edgerton.mit.edu/for-MIT-students/student-shops/edgerton-6c-student-shop/training"
+            },
+            {
+              "title": "Sandvik Coromant — Metal Cutting Technology e-learning",
+              "url": "https://videos.sandvik.coromant.com/metal-cutting-technology-e-learning"
+            },
+            {
+              "title": "Sandvik Coromant — How to improve tool life in turning",
+              "url": "https://www.sandvik.coromant.com/en-us/knowledge/general-turning/how-to-improve-tool-life-in-turning"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-milling",
+          "title": {
+            "fr": "Fraisage et architectures multiaxes",
+            "en": "Milling and multi-axis architectures"
+          },
+          "body": {
+            "fr": "Le fraisage emploie une fraise rotative dont les arêtes travaillent de manière généralement intermittente. Distinguer axes commandés, axes simultanés et géométrie accessible. Évaluer engagement, vibrations, usure, déformation du montage et métrologie de la pièce ; ne pas assimiler nombre d'axes et précision.",
+            "en": "Milling uses a rotating cutter whose edges typically engage intermittently. Distinguish controlled axes, simultaneous axes and accessible geometry. Assess engagement, vibration, wear, fixture deformation and part metrology; axis count is not accuracy."
+          },
+          "sources": [
+            {
+              "title": "MIT Edgerton Center — Training",
+              "url": "https://edgerton.mit.edu/for-MIT-students/student-shops/edgerton-6c-student-shop/training"
+            },
+            {
+              "title": "Sandvik Coromant — Metal Cutting Technology e-learning",
+              "url": "https://videos.sandvik.coromant.com/metal-cutting-technology-e-learning"
+            },
+            {
+              "title": "Sandvik Coromant — Dry milling or with cutting fluid",
+              "url": "https://www.sandvik.coromant.com/en-us/knowledge/milling/dry-milling-or-with-cutting-fluid"
+            },
+            {
+              "title": "Haas — Mill control display",
+              "url": "https://haascnc.com/service/online-operator-s-manuals/mill-operator-s-manual/mill---control-display.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-holes",
+          "title": {
+            "fr": "Perçage, alésage et finition des trous",
+            "en": "Drilling, boring and hole finishing"
+          },
+          "body": {
+            "fr": "Distinguer création d'un trou et correction de son diamètre, de sa forme ou de son axe. Contrôler faux-rond, état de surface, position et conditions de mesure. Le diamètre nominal d'un outil ne garantit pas la géométrie finale ; appliquer les protections et procédures de l'atelier.",
+            "en": "Distinguish creating a hole from correcting diameter, form or axis. Check runout, finish, position and measurement conditions. Nominal tool diameter does not guarantee final geometry; apply workshop safeguards and procedures."
+          },
+          "sources": [
+            {
+              "title": "Sandvik Coromant — Metal Cutting Technology e-learning",
+              "url": "https://videos.sandvik.coromant.com/metal-cutting-technology-e-learning"
+            },
+            {
+              "title": "Sandvik Coromant — Drilling tool maintenance and safety precautions",
+              "url": "https://www.sandvik.coromant.com/en-us/knowledge/drilling/safety-precautions-and-tool-maintenance"
+            },
+            {
+              "title": "NIST — Uncertainty and Dimensional Calibrations",
+              "url": "https://www.nist.gov/publications/uncertainty-and-dimensional-calibrations"
+            },
+            {
+              "title": "OSHA — Machine guarding: general requirements",
+              "url": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-grinding",
+          "title": {
+            "fr": "Rectification plane et cylindrique",
+            "en": "Surface and cylindrical grinding"
+          },
+          "body": {
+            "fr": "La rectification emploie des grains abrasifs liés ; elle combine géométrie de meule, état du dressage et interactions thermomécaniques. Évaluer rugosité, erreurs de forme et intégrité superficielle, notamment les altérations thermiques. Sélection et vitesse admissible des meules relèvent des spécifications constructeur.",
+            "en": "Grinding uses bonded abrasive grains; it combines wheel geometry, dressing condition and thermomechanical interactions. Assess roughness, form errors and surface integrity, including thermal damage. Wheel selection and permitted speed depend on manufacturer specifications."
+          },
+          "sources": [
+            {
+              "title": "UNITED GRINDING — Surface & Profile Grinding Solutions",
+              "url": "https://www.grinding.com/en/products-and-services/surface-profile-grinding/"
+            },
+            {
+              "title": "UNITED GRINDING — Setting up and optimizing your grinding process",
+              "url": "https://www.grinding.com/en/news-media/motion-blog/article/news/setting-up-and-optimizing-your-grinding-process-a-step-by-step-guide/"
+            },
+            {
+              "title": "OSHA — Machine guarding: general requirements",
+              "url": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+            },
+            {
+              "title": "INRS — Démarche de conception des machines",
+              "url": "https://www.inrs.fr/risques/conception-machines/demarche-conception.html"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-cutting-tribology",
+          "title": {
+            "fr": "Physique de la coupe et tribologie des outils",
+            "en": "Cutting physics and tool tribology"
+          },
+          "body": {
+            "fr": "La séparation de matière mobilise déformation, frottement et chaleur. Distinguer usure progressive, écaillage et rupture ; les matériaux et revêtements ont des domaines distincts. Comparer observations d'usure, qualité et conditions d'essai avant d'attribuer une cause. Captage des brouillards et poussières fait partie du procédé.",
+            "en": "Material separation involves deformation, friction and heat. Distinguish progressive wear, chipping and fracture; materials and coatings have distinct application domains. Compare wear observations, quality and test conditions before assigning a cause. Mist and dust extraction is part of the process."
+          },
+          "sources": [
+            {
+              "title": "Sandvik Coromant — Metal Cutting Technology e-learning",
+              "url": "https://videos.sandvik.coromant.com/metal-cutting-technology-e-learning"
+            },
+            {
+              "title": "Sandvik Coromant — How to improve tool life in turning",
+              "url": "https://www.sandvik.coromant.com/en-us/knowledge/general-turning/how-to-improve-tool-life-in-turning"
+            },
+            {
+              "title": "Sandvik Coromant — Dry milling or with cutting fluid",
+              "url": "https://www.sandvik.coromant.com/en-us/knowledge/milling/dry-milling-or-with-cutting-fluid"
+            },
+            {
+              "title": "INRS — Usinage des métaux",
+              "url": "https://www.inrs.fr/media.html?refINRS=FAR+1"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-spindles",
+          "title": {
+            "fr": "Broches et roulements de précision",
+            "en": "Spindles and precision bearings"
+          },
+          "body": {
+            "fr": "La broche doit maintenir la position et l'orientation de l'outil ou de la pièce sous charges variables. Roulements, précharge, lubrification, équilibrage et température influencent les erreurs. Distinguer faux-rond mesuré et mouvement d'erreur de broche ; comparer données fabricant et assemblage réel.",
+            "en": "The spindle must maintain tool or workpiece position and orientation under varying loads. Bearings, preload, lubrication, balance and temperature affect errors. Distinguish measured runout from spindle error motion; compare manufacturer data and actual assembly."
+          },
+          "sources": [
+            {
+              "title": "MIT — Fundamentals of Precision Product Design",
+              "url": "https://web.mit.edu/2.70/"
+            },
+            {
+              "title": "SKF — Cylindrical roller bearings",
+              "url": "https://www.skf.com/us/products/super-precision-bearings/cylindrical-roller-bearings"
+            },
+            {
+              "title": "SKF — Super-precision angular contact ball bearings",
+              "url": "https://www.skf.com/group/industries/machine-tools/products-and-solutions/super-precision-angular-contact-ball-bearings-optimized-for-confined-spaces"
+            },
+            {
+              "title": "NIST — Machine tool calibration: measurement, modeling and compensation",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-linear-guides",
+          "title": {
+            "fr": "Guidages prismatiques et linéaires",
+            "en": "Prismatic and linear guides"
+          },
+          "body": {
+            "fr": "Comparer glissières, guidages roulants et paliers selon rigidité, frottement, charge, environnement et maintenance. La rectitude du déplacement dépend aussi du support, de l'alignement et des efforts. Un guide de qualité ne corrige pas un bâti déformé.",
+            "en": "Compare sliding, rolling and other guides by stiffness, friction, load, environment and maintenance. Travel straightness also depends on support, alignment and forces. A high-quality guide does not correct a distorted frame."
+          },
+          "sources": [
+            {
+              "title": "MIT — Fundamentals of Precision Product Design",
+              "url": "https://web.mit.edu/2.70/"
+            },
+            {
+              "title": "MIT — FUNdaMentals of Design",
+              "url": "https://meddevdesign.mit.edu/fundamentals-of-design/"
+            },
+            {
+              "title": "THK — LM Guide",
+              "url": "https://www.thk.com/us/en/products/lm_guide/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-lead-screws",
+          "title": {
+            "fr": "Vis de translation et vis à billes",
+            "en": "Lead screws and ball screws"
+          },
+          "body": {
+            "fr": "La vis transforme une rotation en translation ; le pas d'avance définit le déplacement nominal par tour. Jeu, erreur de pas, raideur et dilatation modifient la position réelle. Distinguer résolution de commande, répétabilité et exactitude mesurée ; vérifier l'ensemble vis, écrou et supports.",
+            "en": "A screw converts rotation into translation; lead defines nominal travel per revolution. Backlash, lead error, stiffness and expansion change actual position. Distinguish command resolution, repeatability and measured accuracy; check the screw, nut and supports as an assembly."
+          },
+          "sources": [
+            {
+              "title": "MIT — Fundamentals of Precision Product Design",
+              "url": "https://web.mit.edu/2.70/"
+            },
+            {
+              "title": "THK — Ball Screw",
+              "url": "https://www.thk.com/eu/en/products/ball_screw/"
+            },
+            {
+              "title": "NIST — Machine tool calibration: measurement, modeling and compensation",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            },
+            {
+              "title": "Science Museum Group — Machine-Screw thread making tool",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46546/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-gears",
+          "title": {
+            "fr": "Engrenages, réducteurs et transmissions",
+            "en": "Gears, reducers and transmissions"
+          },
+          "body": {
+            "fr": "Classer engrenages selon géométrie et axes, puis distinguer rapport cinématique idéal et comportement réel. Jeu, rigidité torsionnelle, rendement, bruit et usure dépendent de la transmission assemblée. Comparer les données sous charges et conditions déclarées ; une absence de jeu nominale ne signifie pas absence de déformation.",
+            "en": "Classify gears by geometry and shaft arrangement, then distinguish ideal kinematic ratio from actual behaviour. Backlash, torsional stiffness, efficiency, noise and wear depend on the assembled transmission. Compare data under declared loads and conditions; nominal zero backlash does not mean zero deflection."
+          },
+          "sources": [
+            {
+              "title": "MIT — Fundamentals of Precision Product Design",
+              "url": "https://web.mit.edu/2.70/"
+            },
+            {
+              "title": "KHK — The first step of mechanism design using gears",
+              "url": "https://khkgears.net/new/gear_knowledge/the-first-step-of-mechanism-design-using-gears/"
+            },
+            {
+              "title": "KHK — Gear Design Procedure in Practical Design",
+              "url": "https://khkgears.net/new/gear_knowledge/gear-design-procedure-in-practical-design/"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-workholding",
+          "title": {
+            "fr": "Bridage, porte-outils et références géométriques",
+            "en": "Workholding, toolholding and geometric datums"
+          },
+          "body": {
+            "fr": "Un montage doit contraindre les degrés de liberté nécessaires sans déformer excessivement la pièce. Séparer références fonctionnelles, références de fabrication et références de contrôle. Documenter stabilité, répétabilité du repositionnement et accessibilité ; protéger contre les projections et contacts avec les pièces mobiles.",
+            "en": "A fixture must constrain required degrees of freedom without excessive workpiece deformation. Separate functional, manufacturing and inspection datums. Document stability, repositioning repeatability and access; protect against ejection and contact with moving parts."
+          },
+          "sources": [
+            {
+              "title": "MIT — Fundamentals of Precision Product Design",
+              "url": "https://web.mit.edu/2.70/"
+            },
+            {
+              "title": "MIT — FUNdaMentals of Design",
+              "url": "https://meddevdesign.mit.edu/fundamentals-of-design/"
+            },
+            {
+              "title": "Sandvik Coromant — Metal Cutting Technology e-learning",
+              "url": "https://videos.sandvik.coromant.com/metal-cutting-technology-e-learning"
+            },
+            {
+              "title": "OSHA — Machine guarding: general requirements",
+              "url": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-cnc",
+          "title": {
+            "fr": "Commande numérique et repères",
+            "en": "Numerical control and coordinate systems"
+          },
+          "body": {
+            "fr": "Distinguer repère machine, repère pièce, modèle CAO et position mesurée. La programmation décrit une trajectoire mais sa réalisation dépend du contrôle, de la cinématique et de la configuration réelle. Vérifier les références et la compatibilité des données ; la simulation ne remplace ni la qualification ni les protections de la machine.",
+            "en": "Distinguish machine coordinates, work coordinates, CAD model and measured position. Programming describes a path, but execution depends on control, kinematics and actual configuration. Verify datums and data compatibility; simulation replaces neither qualification nor machine safeguards."
+          },
+          "sources": [
+            {
+              "title": "NIST — Machine tool calibration: measurement, modeling and compensation",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            },
+            {
+              "title": "Haas — Mill control display",
+              "url": "https://haascnc.com/service/online-operator-s-manuals/mill-operator-s-manual/mill---control-display.html"
+            },
+            {
+              "title": "INRS — Démarche de conception des machines",
+              "url": "https://www.inrs.fr/risques/conception-machines/demarche-conception.html"
+            },
+            {
+              "title": "Science Museum Group — Horizontal boring machine with adjustable head",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8430958"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-dimensional-metrology",
+          "title": {
+            "fr": "Métrologie dimensionnelle et cales étalons",
+            "en": "Dimensional metrology and gauge blocks"
+          },
+          "body": {
+            "fr": "Pieds à coulisse, micromètres, comparateurs et cales étalons remplissent des fonctions distinctes. Résolution d'affichage, justesse, répétabilité et incertitude ne sont pas synonymes. Documenter étalonnage, température, effort de mesure, référence et règle de décision ; une cote mesurée sans incertitude n'établit pas à elle seule la conformité.",
+            "en": "Calipers, micrometers, comparators and gauge blocks have distinct functions. Display resolution, trueness, repeatability and uncertainty are not synonymous. Document calibration, temperature, measurement force, reference and decision rule; a measured dimension without uncertainty does not alone establish conformity."
+          },
+          "sources": [
+            {
+              "title": "NIST — The Gage Block Handbook",
+              "url": "https://www.nist.gov/publications/gage-block-handbook"
+            },
+            {
+              "title": "NIST — Uncertainty and Dimensional Calibrations",
+              "url": "https://www.nist.gov/publications/uncertainty-and-dimensional-calibrations"
+            },
+            {
+              "title": "Science Museum Group — Whitworth Measuring Machine",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8405991/whitworth-measuring-machine"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-error-budget",
+          "title": {
+            "fr": "Budget d'erreur, vibrations et dérive thermique",
+            "en": "Error budgets, vibration and thermal drift"
+          },
+          "body": {
+            "fr": "Séparer contributions géométriques, thermiques, élastiques et dynamiques, avec leurs corrélations. En dilatation libre uniforme, ΔL≈αLΔT pour α constant ; un gradient ou un montage contraint exige un modèle distinct. Relier modèles et mesures, sans addition quadratique automatique de contributions corrélées.",
+            "en": "Separate geometric, thermal, elastic and dynamic contributions, including correlations. For uniform free expansion, ΔL≈αLΔT for constant α; a gradient or constrained assembly requires a different model. Connect models with measurements without automatically combining correlated terms in quadrature."
+          },
+          "sources": [
+            {
+              "title": "MIT — Fundamentals of Precision Product Design",
+              "url": "https://web.mit.edu/2.70/"
+            },
+            {
+              "title": "NIST — Machine tool calibration: measurement, modeling and compensation",
+              "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors"
+            },
+            {
+              "title": "NIST — Thermal Issues in Machine Tools",
+              "url": "https://www.nist.gov/publications/thermal-issues-machine-tools"
+            },
+            {
+              "title": "Renishaw — Machine calibration and optimisation",
+              "url": "https://www.renishaw.com/en/machine-calibration-and-optimisation--6330"
+            },
+            {
+              "title": "NIST — In-process optical measurement and compensation of machine tool thermal deformations",
+              "url": "https://www.nist.gov/publications/process-optical-measurement-and-compensation-machine-tool-thermal-deformations"
+            }
+          ]
+        },
+        {
+          "id": "precision-machining-shop-safety",
+          "title": {
+            "fr": "Sécurité des machines et hygiène industrielle",
+            "en": "Machine safety and industrial hygiene"
+          },
+          "body": {
+            "fr": "Identifier risques de happement, écrasement, projection, abrasion, bruit et exposition aux fluides de coupe. Privilégier protections intégrées, maintenance sécurisée, captage et formation supervisée. Les documents OSHA et INRS ont des périmètres réglementaires distincts ; leur citation n'établit pas la conformité locale d'un atelier.",
+            "en": "Identify entanglement, crushing, ejection, abrasion, noise and cutting-fluid exposure hazards. Prioritise integrated safeguards, safe maintenance, extraction and supervised training. OSHA and INRS documents have distinct regulatory scopes; citing them does not establish local workshop compliance."
+          },
+          "sources": [
+            {
+              "title": "MIT Edgerton Center — Training",
+              "url": "https://edgerton.mit.edu/for-MIT-students/student-shops/edgerton-6c-student-shop/training"
+            },
+            {
+              "title": "Sandvik Coromant — Drilling tool maintenance and safety precautions",
+              "url": "https://www.sandvik.coromant.com/en-us/knowledge/drilling/safety-precautions-and-tool-maintenance"
+            },
+            {
+              "title": "OSHA — Machine guarding: general requirements",
+              "url": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+            },
+            {
+              "title": "INRS — Usinage des métaux",
+              "url": "https://www.inrs.fr/media.html?refINRS=FAR+1"
+            },
+            {
+              "title": "INRS — Démarche de conception des machines",
+              "url": "https://www.inrs.fr/risques/conception-machines/demarche-conception.html"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "precision-machining-foundation-1",
+          "title": "MIT — Fundamentals of Precision Product Design",
+          "url": "https://web.mit.edu/2.70/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Conception déterministe, éléments de machines et budget d'erreur.",
+            "en": "Deterministic design, machine elements and error budgeting."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-2",
+          "title": "MIT — FUNdaMentals of Design",
+          "url": "https://meddevdesign.mit.edu/fundamentals-of-design/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Ressources pédagogiques de conception et calcul.",
+            "en": "Design and calculation teaching resources."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-3",
+          "title": "MIT Edgerton Center — Training",
+          "url": "https://edgerton.mit.edu/for-MIT-students/student-shops/edgerton-6c-student-shop/training",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Formation pratique supervisée au tournage et fraisage.",
+            "en": "Supervised lathe and mill training."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-4",
+          "title": "Sandvik Coromant — Metal Cutting Technology e-learning",
+          "url": "https://videos.sandvik.coromant.com/metal-cutting-technology-e-learning",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Panorama de l'usinage par enlèvement de matière.",
+            "en": "Overview of material-removal machining."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-5",
+          "title": "Sandvik Coromant — How to improve tool life in turning",
+          "url": "https://www.sandvik.coromant.com/en-us/knowledge/general-turning/how-to-improve-tool-life-in-turning",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Diagnostic des formes d'usure.",
+            "en": "Tool wear diagnostics."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-6",
+          "title": "Sandvik Coromant — Dry milling or with cutting fluid",
+          "url": "https://www.sandvik.coromant.com/en-us/knowledge/milling/dry-milling-or-with-cutting-fluid",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Influence des cycles thermiques sur l'outil.",
+            "en": "Influence of thermal cycling on tools."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-7",
+          "title": "Sandvik Coromant — Drilling tool maintenance and safety precautions",
+          "url": "https://www.sandvik.coromant.com/en-us/knowledge/drilling/safety-precautions-and-tool-maintenance",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Entretien et sécurité du perçage.",
+            "en": "Drilling maintenance and safety."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-8",
+          "title": "UNITED GRINDING — Surface & Profile Grinding Solutions",
+          "url": "https://www.grinding.com/en/products-and-services/surface-profile-grinding/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Exemples industriels de rectification.",
+            "en": "Industrial grinding examples."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-9",
+          "title": "UNITED GRINDING — Setting up and optimizing your grinding process",
+          "url": "https://www.grinding.com/en/news-media/motion-blog/article/news/setting-up-and-optimizing-your-grinding-process-a-step-by-step-guide/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Familles d'abrasifs, liants et paramètres de procédé.",
+            "en": "Abrasive families, bonds and process variables."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-10",
+          "title": "THK — Ball Screw",
+          "url": "https://www.thk.com/eu/en/products/ball_screw/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Catalogue de vis à billes et variantes.",
+            "en": "Ball screw catalogue and variants."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-11",
+          "title": "THK — LM Guide",
+          "url": "https://www.thk.com/us/en/products/lm_guide/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Guidages linéaires à roulement.",
+            "en": "Rolling-element linear guides."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-12",
+          "title": "SKF — Cylindrical roller bearings",
+          "url": "https://www.skf.com/us/products/super-precision-bearings/cylindrical-roller-bearings",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Roulements de broche et charges radiales.",
+            "en": "Spindle bearings and radial loads."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-13",
+          "title": "SKF — Super-precision angular contact ball bearings",
+          "url": "https://www.skf.com/group/industries/machine-tools/products-and-solutions/super-precision-angular-contact-ball-bearings-optimized-for-confined-spaces",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Roulements à contact oblique.",
+            "en": "Angular-contact bearings."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-14",
+          "title": "KHK — The first step of mechanism design using gears",
+          "url": "https://khkgears.net/new/gear_knowledge/the-first-step-of-mechanism-design-using-gears/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Classification des engrenages et axes.",
+            "en": "Gear and shaft arrangement classification."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-15",
+          "title": "KHK — Gear Design Procedure in Practical Design",
+          "url": "https://khkgears.net/new/gear_knowledge/gear-design-procedure-in-practical-design/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Démarche générale de conception des transmissions.",
+            "en": "General transmission design methodology."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-16",
+          "title": "NIST — Machine tool calibration: measurement, modeling and compensation",
+          "url": "https://www.nist.gov/publications/machine-tool-calibration-measurement-modeling-and-compensation-machine-tool-errors",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Revue des erreurs cinématiques, thermiques et de charge.",
+            "en": "Review of kinematic, thermal and load errors."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-17",
+          "title": "NIST — Thermal Issues in Machine Tools",
+          "url": "https://www.nist.gov/publications/thermal-issues-machine-tools",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Dérive thermique et compensation.",
+            "en": "Thermal drift and compensation."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-18",
+          "title": "NIST — The Gage Block Handbook",
+          "url": "https://www.nist.gov/publications/gage-block-handbook",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice du manuel de cales étalons.",
+            "en": "Gauge block handbook record."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-19",
+          "title": "NIST — Uncertainty and Dimensional Calibrations",
+          "url": "https://www.nist.gov/publications/uncertainty-and-dimensional-calibrations",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice sur les budgets d'incertitude.",
+            "en": "Record on uncertainty budgets."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-20",
+          "title": "Renishaw — Machine calibration and optimisation",
+          "url": "https://www.renishaw.com/en/machine-calibration-and-optimisation--6330",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Interférométrie et ballbar : équipements commerciaux.",
+            "en": "Interferometry and ballbar: commercial equipment."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-21",
+          "title": "Haas — Mill control display",
+          "url": "https://haascnc.com/service/online-operator-s-manuals/mill-operator-s-manual/mill---control-display.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Repères machine et pièce, documentation constructeur.",
+            "en": "Machine and work coordinates, manufacturer documentation."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-22",
+          "title": "OSHA — Machine guarding: general requirements",
+          "url": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Prévention des risques mécaniques, référence américaine.",
+            "en": "Mechanical hazard prevention, US reference."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-23",
+          "title": "INRS — Usinage des métaux",
+          "url": "https://www.inrs.fr/media.html?refINRS=FAR+1",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Risques chimiques et cancérogènes en usinage.",
+            "en": "Chemical and carcinogenic risks in machining."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-24",
+          "title": "INRS — Démarche de conception des machines",
+          "url": "https://www.inrs.fr/risques/conception-machines/demarche-conception.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Prévention intégrée et protections.",
+            "en": "Integrated prevention and safeguards."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-25",
+          "title": "Science Museum Group — Maudslay's screw-cutting lathe",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46284/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Tour à fileter vers 1800, inventaire 1900-20.",
+            "en": "Screw-cutting lathe c.1800, accession 1900-20."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-26",
+          "title": "Science Museum Group — Machine-Screw thread making tool",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co46546/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Origination des filetages de référence.",
+            "en": "Origination of reference screw threads."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-27",
+          "title": "Science Museum Group — Whitworth Measuring Machine",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8405991/whitworth-measuring-machine",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Micromètre d'établi de 1889, inventaire Y1985.11.1.",
+            "en": "1889 bench micrometer, accession Y1985.11.1."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-28",
+          "title": "Science Museum Group — Horizontal boring machine with adjustable head",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8430958",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Aléseuse équipée d'une commande numérique ancienne, inventaire Y1979.16.",
+            "en": "Early numerically controlled boring machine, accession Y1979.16."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-29",
+          "title": "American Precision Museum — Frederick Howe's horizontal milling machine",
+          "url": "https://americanprecision.org/learning-resources/machine-of-the-month-frederick-howes-horizontal-milling-machine/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Histoire des fraiseuses horizontales.",
+            "en": "History of horizontal milling machines."
+          }
+        },
+        {
+          "id": "precision-machining-foundation-30",
+          "title": "NIST — In-process optical measurement and compensation of machine tool thermal deformations",
+          "url": "https://www.nist.gov/publications/process-optical-measurement-and-compensation-machine-tool-thermal-deformations",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Recherche sur les erreurs thermiques en cours d'usinage.",
+            "en": "Research on in-process thermal error measurement."
           }
         }
       ]
