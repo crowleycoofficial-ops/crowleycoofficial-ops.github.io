@@ -1,5 +1,5 @@
 {
-  "version": "0.2.18",
+  "version": "0.2.19",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -33113,6 +33113,438 @@
               "url": "https://www.nist.gov/publications/characterization-uncertainties-when-measuring-metal-cutting-temperatures-using-infrared"
             }
           ]
+        },
+        {
+          "id": "glass-ceramics-oxide-engineering",
+          "title": {
+            "fr": "Alumine, zircone et composites ZTA",
+            "en": "Alumina, zirconia and ZTA composites"
+          },
+          "body": {
+            "fr": "L'alumine sert notamment d'isolant électrique et de surface d'usure. La zircone stabilisée présente des mécanismes de ténacification dépendant des phases ; certaines nuances vieillissent en milieu humide. Les composites ZTA combinent des phases aux fonctions distinctes. Comparer les nuances, la porosité, les propriétés à température de service et la dispersion statistique ; ne pas assimiler dureté à ténacité.",
+            "en": "Alumina serves as an electrical insulator and wear surface. Stabilised zirconia exhibits phase-dependent toughening; some grades age in humid environments. ZTA composites combine phases with different functions. Compare grades, porosity, service-temperature properties and statistical scatter; hardness is not toughness."
+          },
+          "sources": [
+            {
+              "title": "CeramTec — Technical ceramics",
+              "url": "https://www.ceramtec-group.com/en/high-tech-ceramics"
+            },
+            {
+              "title": "Kyocera — Ceramic materials",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/index.html"
+            },
+            {
+              "title": "Kyocera — Material characteristics",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html"
+            },
+            {
+              "title": "CoorsTek — Materials",
+              "url": "https://www.coorstek.com/en/materials"
+            },
+            {
+              "title": "NTK CERATEC — Products",
+              "url": "https://www.ceratech.co.jp/en/product/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-aluminum-nitride",
+          "title": {
+            "fr": "Nitrure d'aluminium : isolation électrique et transfert thermique",
+            "en": "Aluminium nitride: electrical insulation and heat transfer"
+          },
+          "body": {
+            "fr": "AlN est un candidat pour substrats dissipateurs électriquement isolants. Conductivité effective, joints, métallisation et interfaces déterminent la résistance thermique réelle. La conduction élevée n'est pas une barrière contre un four ; elle est utile pour transférer la chaleur vers un puits approprié. Vérifier la compatibilité environnementale de la nuance.",
+            "en": "AlN is a candidate for electrically insulating heat-spreading substrates. Effective conductivity, bonds, metallisation and interfaces determine actual thermal resistance. High conductivity is not a furnace barrier; it helps transfer heat to a suitable sink. Check the grade's environmental compatibility."
+          },
+          "sources": [
+            {
+              "title": "Kyocera — Ceramic materials",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/index.html"
+            },
+            {
+              "title": "Kyocera — Material characteristics",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html"
+            },
+            {
+              "title": "CeramTec — Electronic substrates",
+              "url": "https://www.ceramtec-group.com/en/ceramtec-us/substrates"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-silicon-carbide",
+          "title": {
+            "fr": "Carbure de silicium : surfaces chaudes et usure",
+            "en": "Silicon carbide: hot surfaces and wear"
+          },
+          "body": {
+            "fr": "Distinguer SiC fritté, infiltré et semi-conducteur : microstructure et phases secondaires modifient les propriétés. Pour le contact avec des pièces chaudes, documenter conduction, oxydation, usure et gradients. Une pièce résistante à la chaleur peut transmettre rapidement celle-ci au reste du robot.",
+            "en": "Distinguish sintered, infiltrated and semiconductor SiC: microstructure and secondary phases modify properties. For hot workpiece contact, document conduction, oxidation, wear and gradients. A heat-resistant part can rapidly conduct heat into the rest of the robot."
+          },
+          "sources": [
+            {
+              "title": "CeramTec — Technical ceramics",
+              "url": "https://www.ceramtec-group.com/en/high-tech-ceramics"
+            },
+            {
+              "title": "Kyocera — Material characteristics",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html"
+            },
+            {
+              "title": "CoorsTek — Materials",
+              "url": "https://www.coorstek.com/en/materials"
+            },
+            {
+              "title": "NTK CERATEC — Products",
+              "url": "https://www.ceratech.co.jp/en/product/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-silicon-nitride",
+          "title": {
+            "fr": "Nitrure de silicium et SiAlON",
+            "en": "Silicon nitride and SiAlON"
+          },
+          "body": {
+            "fr": "Les microstructures de nitrure de silicium peuvent offrir une combinaison de ténacité, résistance à l'usure et dilatation relativement faible. Les phases intergranulaires influencent le comportement à chaud. Comparer matériaux de roulement et pièces de contact, sans extrapoler une fiche à toutes les nuances.",
+            "en": "Silicon nitride microstructures can combine toughness, wear resistance and relatively low expansion. Grain-boundary phases influence hot behaviour. Compare bearing grades and contact components without extrapolating one datasheet to all grades."
+          },
+          "sources": [
+            {
+              "title": "CeramTec — Technical ceramics",
+              "url": "https://www.ceramtec-group.com/en/high-tech-ceramics"
+            },
+            {
+              "title": "Kyocera — Ceramic materials",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/index.html"
+            },
+            {
+              "title": "Kyocera — Material characteristics",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html"
+            },
+            {
+              "title": "NTK CERATEC — Products",
+              "url": "https://www.ceratech.co.jp/en/product/"
+            },
+            {
+              "title": "SKF — Bearing basics",
+              "url": "https://www.skf.com/my/products/super-precision-bearings/principles/general-bearing-knowledge/bearing-basics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-uhtc-chemistry",
+          "title": {
+            "fr": "Carbures et borures ultraréfractaires : limites chimiques",
+            "en": "Ultra-refractory carbides and borides: chemical limits"
+          },
+          "body": {
+            "fr": "Les UHTC constituent des familles de composés à très haute stabilité thermique intrinsèque. Une température de fusion élevée ne prédit pas la durée de service en air : réactions avec l'environnement, changements de phase, fragilité et densité restent déterminants. Étudier leurs propriétés générales et leur pertinence économique pour les installations de traitement thermique.",
+            "en": "UHTCs are families of compounds with very high intrinsic thermal stability. High melting temperature does not predict service life in air: environmental reactions, phase changes, brittleness and density remain decisive. Study general properties and economic relevance to heat-treatment installations."
+          },
+          "sources": [
+            {
+              "title": "Nature Reviews Materials — Ultra-high temperature ceramics for extreme environments",
+              "url": "https://www.nature.com/articles/s41578-023-00619-0"
+            },
+            {
+              "title": "NIST — Structural behavior of ceramics",
+              "url": "https://www.nist.gov/publications/structural-behavior-ceramics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-cmc",
+          "title": {
+            "fr": "Composites à matrice céramique (CMC)",
+            "en": "Ceramic matrix composites (CMCs)"
+          },
+          "body": {
+            "fr": "Les CMC associent une matrice céramique à un renfort ; le transfert de charge et la déviation des fissures peuvent limiter la rupture catastrophique. L'architecture, l'interface et l'environnement déterminent la durabilité. Distinguer comportement du coupon et d'une pièce assemblée ; inspecter délaminage, dommages et vieillissement.",
+            "en": "CMCs combine a ceramic matrix with reinforcement; load transfer and crack deflection can limit catastrophic fracture. Architecture, interface and environment determine durability. Distinguish coupon from assembled component behaviour; inspect delamination, damage and ageing."
+          },
+          "sources": [
+            {
+              "title": "NASA — Ceramic composites",
+              "url": "https://www.nasa.gov/aeronautics/ceramic-composites-revolutionize-engine-efficiency/"
+            },
+            {
+              "title": "NASA — Environmental effects and coatings",
+              "url": "https://www.nasa.gov/glenn/research/environmental-effects-coatings/"
+            },
+            {
+              "title": "NASA NTRS — EBC durability under thermal gradients",
+              "url": "https://ntrs.nasa.gov/citations/20160010348"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-tbc-ebc",
+          "title": {
+            "fr": "Barrières thermiques (TBC) et environnementales (EBC)",
+            "en": "Thermal (TBC) and environmental (EBC) barrier coatings"
+          },
+          "body": {
+            "fr": "Une TBC réduit le flux vers un substrat dans certaines conditions ; une EBC limite les réactions avec l'environnement. Les fonctions peuvent coexister sans être équivalentes. Adhésion, dilatation différentielle, érosion et cycles doivent être évalués ; un revêtement n'est pas une qualification du système complet.",
+            "en": "A TBC reduces heat flow to a substrate under certain conditions; an EBC limits environmental reactions. Functions can coexist without being equivalent. Evaluate adhesion, differential expansion, erosion and cycles; a coating does not qualify the complete system."
+          },
+          "sources": [
+            {
+              "title": "NASA — Ceramic composites",
+              "url": "https://www.nasa.gov/aeronautics/ceramic-composites-revolutionize-engine-efficiency/"
+            },
+            {
+              "title": "NASA — Environmental effects and coatings",
+              "url": "https://www.nasa.gov/glenn/research/environmental-effects-coatings/"
+            },
+            {
+              "title": "NASA NTRS — EBC durability under thermal gradients",
+              "url": "https://ntrs.nasa.gov/citations/20160010348"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-fast-sps-hip",
+          "title": {
+            "fr": "Frittage avancé, FAST/SPS et HIP",
+            "en": "Advanced sintering, FAST/SPS and HIP"
+          },
+          "body": {
+            "fr": "Le FAST/SPS combine chauffage électrique et pression uniaxiale ; le HIP emploie une pression gazeuse isostatique à chaud. Distinguer densification, croissance de grains, texture et défauts résiduels. L'efficacité dépend du matériau, du précurseur et de la géométrie ; aucun cycle générique n'est qualifié. Comparer densité et microstructure avant d'attribuer une performance.",
+            "en": "FAST/SPS combines electrical heating and uniaxial pressure; HIP uses hot isostatic gas pressure. Distinguish densification, grain growth, texture and residual defects. Effectiveness depends on material, precursor and geometry; no generic cycle is qualified. Compare density and microstructure before assigning performance."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer IKTS — FAST/SPS",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment/fieldassistedsinteringtechnology.html"
+            },
+            {
+              "title": "Fraunhofer IKTS — HIP",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment/hot_isostatic_pressing.html"
+            },
+            {
+              "title": "Fraunhofer IKTS — Heat treatment",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment.html"
+            },
+            {
+              "title": "Fraunhofer IKTS — Institute",
+              "url": "https://www.ikts.fraunhofer.de/en.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-aerogels-foams",
+          "title": {
+            "fr": "Aérogels, mousses et isolants poreux",
+            "en": "Aerogels, foams and porous insulators"
+          },
+          "body": {
+            "fr": "La porosité réduit souvent la conduction solide mais les gaz et le rayonnement participent au transfert total. À chaud, retrait, frittage, écrasement et poussières peuvent modifier l'isolation. Comparer conductivité effective en fonction de la température, densité et stabilité après cycles ; ne pas présumer qu'un isolant poreux est porteur.",
+            "en": "Porosity often reduces solid conduction, but gases and radiation contribute to total heat transfer. At elevated temperatures shrinkage, sintering, crushing and dust can alter insulation. Compare effective conductivity versus temperature, density and stability after cycling; do not assume porous insulation is load-bearing."
+          },
+          "sources": [
+            {
+              "title": "Review — High-temperature aerogels",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11121034/"
+            },
+            {
+              "title": "Nature — Hypocrystalline ceramic aerogels",
+              "url": "https://www.nature.com/articles/s41586-022-04784-0"
+            },
+            {
+              "title": "NIST — Structural behavior of ceramics",
+              "url": "https://www.nist.gov/publications/structural-behavior-ceramics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-thermal-fatigue",
+          "title": {
+            "fr": "Choc thermique, fatigue, fluage et fractographie",
+            "en": "Thermal shock, fatigue, creep and fractography"
+          },
+          "body": {
+            "fr": "Les contraintes dépendent des gradients, de la rigidité, de la dilatation et du montage. La propagation des fissures dépend des défauts et de l'environnement. Documenter cycles, humidité, état de surface, origine de rupture et incertitude ; éviter de convertir une résistance en flexion nominale en durée de vie garantie.",
+            "en": "Stresses depend on gradients, stiffness, expansion and mounting. Crack growth depends on flaws and environment. Document cycles, humidity, surface state, fracture origin and uncertainty; avoid converting nominal flexural strength into guaranteed service life."
+          },
+          "sources": [
+            {
+              "title": "NIST — Fractography of ceramics and glasses, 4th ed.",
+              "url": "https://www.nist.gov/publications/nist-recommended-practice-guide-fractography-ceramics-and-glasses-4th-edition"
+            },
+            {
+              "title": "NIST — Structural behavior of ceramics",
+              "url": "https://www.nist.gov/publications/structural-behavior-ceramics"
+            },
+            {
+              "title": "Kyocera — Material characteristics",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-tribology",
+          "title": {
+            "fr": "Roulements et tribologie haute température",
+            "en": "Bearings and high-temperature tribology"
+          },
+          "body": {
+            "fr": "Un roulement hybride peut comporter des billes de Si3N4 et des bagues en acier. La limite thermique dépend également de la cage, du lubrifiant, des joints, des jeux et des charges. Évaluer frottement, contamination, dérive du jeu et couple résistant sur l'ensemble ; une bille céramique ne rend pas le roulement entier réfractaire.",
+            "en": "A hybrid bearing may have Si3N4 balls and steel rings. Thermal limits also depend on cage, lubricant, seals, clearances and loads. Assess friction, contamination, clearance drift and resisting torque of the assembly; a ceramic ball does not make the entire bearing refractory."
+          },
+          "sources": [
+            {
+              "title": "SKF — Hybrid ceramic bearings",
+              "url": "https://www.skf.com/group/products/rolling-bearings/engineered-products/hybrid-bearings/why-skf-hybrid-ceramic-bearings"
+            },
+            {
+              "title": "SKF — Bearing basics",
+              "url": "https://www.skf.com/my/products/super-precision-bearings/principles/general-bearing-knowledge/bearing-basics"
+            },
+            {
+              "title": "Kyocera — Material characteristics",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-piezo-ferro",
+          "title": {
+            "fr": "Céramiques piézoélectriques et ferroélectriques",
+            "en": "Piezoelectric and ferroelectric ceramics"
+          },
+          "body": {
+            "fr": "Les coefficients piézoélectriques et la polarisation varient avec température, champ et contraintes. La température de Curie n'est pas une limite de fonctionnement garantie ; dépolarisation, adhésifs et électrodes peuvent limiter plus tôt. Séparer sensibilité, dérive et hystérésis ; vérifier l'étalonnage du capteur monté.",
+            "en": "Piezoelectric coefficients and polarisation vary with temperature, field and stress. Curie temperature is not a guaranteed operating limit; depolarisation, adhesives and electrodes may limit operation earlier. Separate sensitivity, drift and hysteresis; verify mounted sensor calibration."
+          },
+          "sources": [
+            {
+              "title": "PI Ceramic — Ambient conditions",
+              "url": "https://www.piceramic.com/en/expertise/piezo-technology/properties-piezo-actuators/ambient-conditions"
+            },
+            {
+              "title": "CeramTec — Technical ceramics",
+              "url": "https://www.ceramtec-group.com/en/high-tech-ceramics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-transparent-ceramics",
+          "title": {
+            "fr": "Céramiques transparentes et optocéramiques",
+            "en": "Transparent ceramics and optoceramics"
+          },
+          "body": {
+            "fr": "La transmission de céramiques polycristallines dépend notamment des pores, joints de grains, phases et épaisseur. Spinelle et alumine optique ne sont pas interchangeables avec un verre. Documenter spectre, diffusion et température de mesure ; réutiliser les principes de validation spectrale de la campagne II.",
+            "en": "Transmission in polycrystalline ceramics depends on pores, grain boundaries, phases and thickness. Spinel and optical alumina are not interchangeable with glass. Document spectrum, scattering and measurement temperature; reuse campaign II spectral validation principles."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer IKTS — Transparent spinel",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/materials_synthesis_development/transp_spinel_ceramics.html"
+            },
+            {
+              "title": "Fraunhofer IKTS — Optoceramic components",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/oxide_and_polymer-ceramic_components/optoceramic_components.html"
+            },
+            {
+              "title": "Kyocera — Ceramic materials",
+              "url": "https://global.kyocera.com/prdct/fc/material-property/material/index.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-hot-electronics",
+          "title": {
+            "fr": "Électronique haute température et boîtiers",
+            "en": "High-temperature electronics and packaging"
+          },
+          "body": {
+            "fr": "Des travaux sur l'électronique SiC montrent la possibilité de déporter ou de conserver certaines fonctions de mesure en milieu chaud. Ils ne démontrent pas la disponibilité d'un ordinateur généraliste complet à ces températures. Évaluer séparément puces, interconnexions, encapsulation, alimentation et dérive du signal.",
+            "en": "SiC electronics research shows that some sensing functions can be relocated or retained in hot environments. It does not establish availability of a complete general-purpose computer at those temperatures. Evaluate chips, interconnects, packaging, power and signal drift separately."
+          },
+          "sources": [
+            {
+              "title": "NASA — Silicon carbide electronics and sensors",
+              "url": "https://www.nasa.gov/glenn/research/silicon-carbide-electronics-sensors/"
+            },
+            {
+              "title": "NASA — Microsystems fabrication laboratory",
+              "url": "https://www.nasa.gov/centers-and-facilities/glenn/microsystems-fabrication-laboratory/"
+            },
+            {
+              "title": "CeramTec — Electronic substrates",
+              "url": "https://www.ceramtec-group.com/en/ceramtec-us/substrates"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-robot-thermal-balance",
+          "title": {
+            "fr": "Bilan thermique et thermorégulation robotique",
+            "en": "Robot thermal balance and thermal regulation"
+          },
+          "body": {
+            "fr": "Séparer rayonnement incident, conduction par contact, convection et pertes internes. Le bilan transitoire s'écrit dU/dt = puissance entrante moins puissance évacuée. Un isolant ralentit aussi l'évacuation des pertes internes ; prévoir surveillance thermique, limites déclarées et arrêt sûr si elles sont dépassées. Étudier les cas industriels existants sans déduire d'un indice IP une tenue au feu.",
+            "en": "Separate incident radiation, contact conduction, convection and internal losses. The transient balance is dU/dt = input power minus removed power. Insulation also slows removal of internal losses; provide thermal monitoring, declared limits and safe shutdown if exceeded. Study existing industrial cases without inferring fire resistance from an IP rating."
+          },
+          "sources": [
+            {
+              "title": "KUKA — Foundry robots",
+              "url": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/foundryrobots"
+            },
+            {
+              "title": "KUKA — Georg Fischer casting case",
+              "url": "https://www.kuka.com/en-us/industries/solutions-database/2016/07/solution-robotics-georg-fischer/"
+            },
+            {
+              "title": "ABB — Foundries and forges portfolio",
+              "url": "https://new.abb.com/news/detail/25747/abb-demonstrates-unique-robot-portfolio-for-foundries-and-forges-at-gifa-2019"
+            },
+            {
+              "title": "Association for Advancing Automation — Taking the heat",
+              "url": "https://www.automate.org/robotics/industry-insights/taking-the-heat-robotics-in-foundries"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-robot-thermal-validation",
+          "title": {
+            "fr": "Interfaces, qualification et maintenance du robot chaud",
+            "en": "Interfaces, qualification and maintenance of hot-environment robots"
+          },
+          "body": {
+            "fr": "Distinguer enveloppe, structure porteuse, articulations et organes sensibles ; chaque interface peut être le maillon faible. Définir ambiance, exposition, cycles, contraintes chimiques, critères de précision et sécurité avant qualification. Contrôler température interne, dérive géométrique, intégrité des joints et vieillissement ; conserver résultats, incertitudes et critères d'arrêt. Aucun prototype n'est validé.",
+            "en": "Distinguish enclosure, load-bearing structure, joints and sensitive organs; every interface may be the weak link. Define atmosphere, exposure, cycles, chemical constraints, accuracy and safety criteria before qualification. Monitor internal temperature, geometric drift, joint integrity and ageing; retain results, uncertainty and stop criteria. No prototype is validated."
+          },
+          "sources": [
+            {
+              "title": "NIST — Fractography of ceramics and glasses, 4th ed.",
+              "url": "https://www.nist.gov/publications/nist-recommended-practice-guide-fractography-ceramics-and-glasses-4th-edition"
+            },
+            {
+              "title": "NIST — Structural behavior of ceramics",
+              "url": "https://www.nist.gov/publications/structural-behavior-ceramics"
+            },
+            {
+              "title": "KUKA — Foundry robots",
+              "url": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/foundryrobots"
+            },
+            {
+              "title": "KUKA — Georg Fischer casting case",
+              "url": "https://www.kuka.com/en-us/industries/solutions-database/2016/07/solution-robotics-georg-fischer/"
+            },
+            {
+              "title": "ABB — Foundries and forges portfolio",
+              "url": "https://new.abb.com/news/detail/25747/abb-demonstrates-unique-robot-portfolio-for-foundries-and-forges-at-gifa-2019"
+            },
+            {
+              "title": "Association for Advancing Automation — Taking the heat",
+              "url": "https://www.automate.org/robotics/industry-insights/taking-the-heat-robotics-in-foundries"
+            }
+          ]
         }
       ],
       "resources": [
@@ -33959,6 +34391,396 @@
           "description": {
             "fr": "Extension G3DP2 à des applications de plus grande échelle.",
             "en": "G3DP2 extension to larger-scale applications."
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-1",
+          "title": "CeramTec — Technical ceramics",
+          "url": "https://www.ceramtec-group.com/en/high-tech-ceramics",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Classification des familles",
+            "en": "Classification of ceramic families"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-2",
+          "title": "Kyocera — Ceramic materials",
+          "url": "https://global.kyocera.com/prdct/fc/material-property/material/index.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Catalogue de nuances",
+            "en": "Material grade catalogue"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-3",
+          "title": "Kyocera — Material characteristics",
+          "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Données typiques comparatives",
+            "en": "Comparative typical data"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-4",
+          "title": "CoorsTek — Materials",
+          "url": "https://www.coorstek.com/en/materials",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Catalogue industriel",
+            "en": "Industrial catalogue"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-5",
+          "title": "NTK CERATEC — Products",
+          "url": "https://www.ceratech.co.jp/en/product/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Nuances et propriétés déclarées",
+            "en": "Declared grades and properties"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-6",
+          "title": "Nature Reviews Materials — Ultra-high temperature ceramics for extreme environments",
+          "url": "https://www.nature.com/articles/s41578-023-00619-0",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Revue de chimie, structure et oxydation",
+            "en": "Review of chemistry, structure and oxidation"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-9",
+          "title": "NASA NTRS — EBC durability under thermal gradients",
+          "url": "https://ntrs.nasa.gov/citations/20160010348",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice sur essais sous gradient",
+            "en": "Record on thermal-gradient testing"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-10",
+          "title": "Fraunhofer IKTS — FAST/SPS",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment/fieldassistedsinteringtechnology.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Principe de densification assistée",
+            "en": "Assisted densification principle"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-11",
+          "title": "Fraunhofer IKTS — HIP",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment/hot_isostatic_pressing.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Pressage isostatique à chaud",
+            "en": "Hot isostatic pressing"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-12",
+          "title": "Fraunhofer IKTS — Heat treatment",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Panorama des procédés",
+            "en": "Process overview"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-13",
+          "title": "Review — High-temperature aerogels",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11121034/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Familles et mécanismes d'isolation",
+            "en": "Families and insulation mechanisms"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-14",
+          "title": "Nature — Hypocrystalline ceramic aerogels",
+          "url": "https://www.nature.com/articles/s41586-022-04784-0",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Recherche sur isolation à haute température",
+            "en": "High-temperature insulation research"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-15",
+          "title": "NIST — Fractography of ceramics and glasses, 4th ed.",
+          "url": "https://www.nist.gov/publications/nist-recommended-practice-guide-fractography-ceramics-and-glasses-4th-edition",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Guide de fractographie, notice 2026",
+            "en": "Fractography guide, 2026 record"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-16",
+          "title": "NIST — Structural behavior of ceramics",
+          "url": "https://www.nist.gov/publications/structural-behavior-ceramics",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Rupture, fluage et fatigue",
+            "en": "Fracture, creep and fatigue"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-17",
+          "title": "SKF — Hybrid ceramic bearings",
+          "url": "https://www.skf.com/group/products/rolling-bearings/engineered-products/hybrid-bearings/why-skf-hybrid-ceramic-bearings",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Roulements hybrides, données fabricant",
+            "en": "Hybrid bearings, manufacturer data"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-18",
+          "title": "SKF — Bearing basics",
+          "url": "https://www.skf.com/my/products/super-precision-bearings/principles/general-bearing-knowledge/bearing-basics",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Matériaux et lubrification",
+            "en": "Materials and lubrication"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-19",
+          "title": "PI Ceramic — Ambient conditions",
+          "url": "https://www.piceramic.com/en/expertise/piezo-technology/properties-piezo-actuators/ambient-conditions",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Domaine thermique des actionneurs",
+            "en": "Actuator thermal range"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-20",
+          "title": "Fraunhofer IKTS — Transparent spinel",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/materials_synthesis_development/transp_spinel_ceramics.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Céramiques optiques de spinelle",
+            "en": "Optical spinel ceramics"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-21",
+          "title": "Fraunhofer IKTS — Optoceramic components",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/oxide_and_polymer-ceramic_components/optoceramic_components.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Composants optiques polycristallins",
+            "en": "Polycrystalline optical components"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-22",
+          "title": "NASA — Silicon carbide electronics and sensors",
+          "url": "https://www.nasa.gov/glenn/research/silicon-carbide-electronics-sensors/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Recherche électronique SiC",
+            "en": "SiC electronics research"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-23",
+          "title": "NASA — Microsystems fabrication laboratory",
+          "url": "https://www.nasa.gov/centers-and-facilities/glenn/microsystems-fabrication-laboratory/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Intégration et boîtiers céramiques",
+            "en": "Integration and ceramic packaging"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-24",
+          "title": "KUKA — Foundry robots",
+          "url": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/foundryrobots",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Robots de fonderie et protections",
+            "en": "Foundry robots and protection"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-25",
+          "title": "KUKA — Georg Fischer casting case",
+          "url": "https://www.kuka.com/en-us/industries/solutions-database/2016/07/solution-robotics-georg-fischer/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Retour industriel sur housse thermique",
+            "en": "Industrial thermal-cover case"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-26",
+          "title": "ABB — Foundries and forges portfolio",
+          "url": "https://new.abb.com/news/detail/25747/abb-demonstrates-unique-robot-portfolio-for-foundries-and-forges-at-gifa-2019",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Présentation industrielle de 2019",
+            "en": "2019 industrial overview"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-27",
+          "title": "ACerS — Brief history of ceramics and glass",
+          "url": "https://ceramics.org/about/what-are-ceramics/a-brief-history-of-ceramics-and-glass/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Chronologie des céramiques techniques",
+            "en": "Technical ceramics chronology"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-28",
+          "title": "Keramverband — History",
+          "url": "https://www.keramverband.de/brevier_engl/geschichte.htm",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Histoire des matériaux techniques",
+            "en": "History of technical materials"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-29",
+          "title": "ACerS Bulletin — Alumina-enriched porcelain",
+          "url": "https://bulletin.ceramics.org/article/alumina-enriched-porcelain-fifty-years-in-the-production-of-high-voltage-insulators/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Histoire des isolateurs",
+            "en": "Insulator history"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-30",
+          "title": "Fraunhofer IKTS — Institute",
+          "url": "https://www.ikts.fraunhofer.de/en.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Recherche et transfert industriel",
+            "en": "Research and industrial transfer"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-31",
+          "title": "Association for Advancing Automation — Taking the heat",
+          "url": "https://www.automate.org/robotics/industry-insights/taking-the-heat-robotics-in-foundries",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Exemples de contraintes de fonderie",
+            "en": "Foundry constraint examples"
+          }
+        },
+        {
+          "id": "glass-ceramics-technical-32",
+          "title": "CeramTec — Electronic substrates",
+          "url": "https://www.ceramtec-group.com/en/ceramtec-us/substrates",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Substrats électroniques",
+            "en": "Electronic substrates"
           }
         }
       ]

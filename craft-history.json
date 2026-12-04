@@ -1,5 +1,5 @@
 {
-  "version": "0.3.21",
+  "version": "0.3.22",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -7422,6 +7422,126 @@
         {
           "title": "MIT Media Lab — Glass II",
           "url": "https://www.media.mit.edu/projects/g3p-II/overview/"
+        },
+        {
+          "title": "CeramTec — Technical ceramics",
+          "url": "https://www.ceramtec-group.com/en/high-tech-ceramics"
+        },
+        {
+          "title": "Kyocera — Ceramic materials",
+          "url": "https://global.kyocera.com/prdct/fc/material-property/material/index.html"
+        },
+        {
+          "title": "Kyocera — Material characteristics",
+          "url": "https://global.kyocera.com/prdct/fc/material-property/material/comparison/index.html"
+        },
+        {
+          "title": "CoorsTek — Materials",
+          "url": "https://www.coorstek.com/en/materials"
+        },
+        {
+          "title": "NTK CERATEC — Products",
+          "url": "https://www.ceratech.co.jp/en/product/"
+        },
+        {
+          "title": "Nature Reviews Materials — Ultra-high temperature ceramics for extreme environments",
+          "url": "https://www.nature.com/articles/s41578-023-00619-0"
+        },
+        {
+          "title": "NASA NTRS — EBC durability under thermal gradients",
+          "url": "https://ntrs.nasa.gov/citations/20160010348"
+        },
+        {
+          "title": "Fraunhofer IKTS — FAST/SPS",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment/fieldassistedsinteringtechnology.html"
+        },
+        {
+          "title": "Fraunhofer IKTS — HIP",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment/hot_isostatic_pressing.html"
+        },
+        {
+          "title": "Fraunhofer IKTS — Heat treatment",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/materials_process_characterization/sintering_characterization/heattreatment.html"
+        },
+        {
+          "title": "Review — High-temperature aerogels",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11121034/"
+        },
+        {
+          "title": "Nature — Hypocrystalline ceramic aerogels",
+          "url": "https://www.nature.com/articles/s41586-022-04784-0"
+        },
+        {
+          "title": "NIST — Fractography of ceramics and glasses, 4th ed.",
+          "url": "https://www.nist.gov/publications/nist-recommended-practice-guide-fractography-ceramics-and-glasses-4th-edition"
+        },
+        {
+          "title": "NIST — Structural behavior of ceramics",
+          "url": "https://www.nist.gov/publications/structural-behavior-ceramics"
+        },
+        {
+          "title": "SKF — Hybrid ceramic bearings",
+          "url": "https://www.skf.com/group/products/rolling-bearings/engineered-products/hybrid-bearings/why-skf-hybrid-ceramic-bearings"
+        },
+        {
+          "title": "SKF — Bearing basics",
+          "url": "https://www.skf.com/my/products/super-precision-bearings/principles/general-bearing-knowledge/bearing-basics"
+        },
+        {
+          "title": "PI Ceramic — Ambient conditions",
+          "url": "https://www.piceramic.com/en/expertise/piezo-technology/properties-piezo-actuators/ambient-conditions"
+        },
+        {
+          "title": "Fraunhofer IKTS — Transparent spinel",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/materials_synthesis_development/transp_spinel_ceramics.html"
+        },
+        {
+          "title": "Fraunhofer IKTS — Optoceramic components",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/oxide_and_polymer-ceramic_components/optoceramic_components.html"
+        },
+        {
+          "title": "NASA — Silicon carbide electronics and sensors",
+          "url": "https://www.nasa.gov/glenn/research/silicon-carbide-electronics-sensors/"
+        },
+        {
+          "title": "NASA — Microsystems fabrication laboratory",
+          "url": "https://www.nasa.gov/centers-and-facilities/glenn/microsystems-fabrication-laboratory/"
+        },
+        {
+          "title": "KUKA — Foundry robots",
+          "url": "https://www.kuka.com/en-us/products/robotics-systems/industrial-robots/foundryrobots"
+        },
+        {
+          "title": "KUKA — Georg Fischer casting case",
+          "url": "https://www.kuka.com/en-us/industries/solutions-database/2016/07/solution-robotics-georg-fischer/"
+        },
+        {
+          "title": "ABB — Foundries and forges portfolio",
+          "url": "https://new.abb.com/news/detail/25747/abb-demonstrates-unique-robot-portfolio-for-foundries-and-forges-at-gifa-2019"
+        },
+        {
+          "title": "ACerS — Brief history of ceramics and glass",
+          "url": "https://ceramics.org/about/what-are-ceramics/a-brief-history-of-ceramics-and-glass/"
+        },
+        {
+          "title": "Keramverband — History",
+          "url": "https://www.keramverband.de/brevier_engl/geschichte.htm"
+        },
+        {
+          "title": "ACerS Bulletin — Alumina-enriched porcelain",
+          "url": "https://bulletin.ceramics.org/article/alumina-enriched-porcelain-fifty-years-in-the-production-of-high-voltage-insulators/"
+        },
+        {
+          "title": "Fraunhofer IKTS — Institute",
+          "url": "https://www.ikts.fraunhofer.de/en.html"
+        },
+        {
+          "title": "Association for Advancing Automation — Taking the heat",
+          "url": "https://www.automate.org/robotics/industry-insights/taking-the-heat-robotics-in-foundries"
+        },
+        {
+          "title": "CeramTec — Electronic substrates",
+          "url": "https://www.ceramtec-group.com/en/ceramtec-us/substrates"
         }
       ],
       "sections": [
@@ -7584,6 +7704,81 @@
             63,
             64,
             65
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. La porcelaine devient isolateur électrique",
+            "en": "XII. Porcelain becomes an electrical insulator"
+          },
+          "body": {
+            "fr": "Au XIXe siècle, les besoins du télégraphe et de l'électricité ouvrent un champ technique à la porcelaine. La composition et les propriétés diélectriques deviennent des paramètres industriels, distincts des qualités décoratives.",
+            "en": "In the nineteenth century, telegraphy and electrical power opened a technical field for porcelain. Composition and dielectric properties became industrial parameters distinct from decorative qualities."
+          },
+          "refs": [
+            90,
+            91,
+            92
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. L'alumine frittée et les céramiques de structure",
+            "en": "XIII. Sintered alumina and structural ceramics"
+          },
+          "body": {
+            "fr": "Au XXe siècle, les isolateurs et bougies d'allumage illustrent le passage à des compositions et microstructures contrôlées. Les céramiques de structure à base d'oxydes puis de composés du silicium étendent les usages mécaniques.",
+            "en": "In the twentieth century, insulators and spark plugs illustrate the shift toward controlled compositions and microstructures. Structural ceramics based on oxides and then silicon compounds extended mechanical uses."
+          },
+          "refs": [
+            90,
+            91
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. Des céramiques monolithiques aux composites",
+            "en": "XIV. From monolithic ceramics to composites"
+          },
+          "body": {
+            "fr": "Les composites à matrice céramique et les revêtements environnementaux marquent une évolution vers des systèmes multiphasés dont la durabilité dépend des interfaces. Les recherches documentées par la NASA illustrent cette transition.",
+            "en": "Ceramic matrix composites and environmental coatings mark a shift toward multiphase systems whose durability depends on interfaces. NASA-documented research illustrates this transition."
+          },
+          "refs": [
+            15,
+            16,
+            72
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Céramiques fonctionnelles et électronique des milieux chauds",
+            "en": "XV. Functional ceramics and hot-environment electronics"
+          },
+          "body": {
+            "fr": "La chronologie de l'ACerS identifie les condensateurs céramiques au titanate de baryum au milieu du XXe siècle. Les travaux actuels sur les boîtiers et circuits SiC prolongent la convergence entre céramique et électronique.",
+            "en": "The ACerS chronology identifies barium titanate ceramic capacitors in the mid-twentieth century. Current work on SiC circuits and packaging extends the convergence of ceramics and electronics."
+          },
+          "refs": [
+            90,
+            85,
+            86
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVI. Robotique industrielle et métiers du feu",
+            "en": "XVI. Industrial robotics and hot trades"
+          },
+          "body": {
+            "fr": "Les cas documentés par KUKA et ABB montrent que l'automatisation de fonderie s'appuie sur des variantes spécialisées et des protections adaptées. Ces exemples attestent des usages industriels, pas d'une résistance universelle au feu.",
+            "en": "Cases documented by KUKA and ABB show that foundry automation relies on specialised variants and adapted protection. These examples establish industrial uses, not universal fire resistance."
+          },
+          "refs": [
+            87,
+            88,
+            89,
+            94
           ]
         }
       ]
