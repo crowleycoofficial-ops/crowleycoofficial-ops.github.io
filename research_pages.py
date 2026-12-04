@@ -46,6 +46,8 @@ def make_public_index(out,r,idx,data):
         entries.append(dict(id='project-'+p['id'],kind='project',title={'fr':p['name'],'en':p['name']},description=p['description'],route='technology/'+p['id'],anchor=''))
     for p in data['books']:
         entries.append(dict(id='book-'+p['slug'],kind='book',title=p['title'],description=p['description'],route='books/'+p['slug'],anchor=''))
+    for n in data.get('notes',[]):
+        entries.append(dict(id=n['id'].lower(),kind='note',title=n['title'],description=n['description'],route='notes/'+n['slug'],anchor=''))
     for p in idx['records']:
         if p['kind']=='article':
             entries.append(dict(id=p['anchor'],kind='history',title=p['title'],description=p['body'],route='craft/'+p['trade'],anchor=p['anchor']))
@@ -53,7 +55,7 @@ def make_public_index(out,r,idx,data):
     (out/'public-index.json').write_text(json.dumps(public,ensure_ascii=False,indent=2),encoding='utf-8')
     return public
 def manifest(out,version):
-    names=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','llms.txt','technical-library/index.json']
+    names=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','llms.txt','technical-library/index.json','notes.json']
     files=[]
     for name in names:
         b=(out/name).read_bytes()
@@ -80,7 +82,7 @@ def render(l,s,r,public,local,d):
         src=''.join(f'<li><a href="{h(x["url"])}">{h(x["label"])}</a></li>' for x in p['sources'])
         return f'<article class="section"><span class="research-status">{project_status(l,p)}</span>'+''.join(f'<section class="history-part" id="detail-{i}"><h2>{h(x["title"][l])}</h2><p>{h(x["body"][l])}</p></section>' for i,x in enumerate(p['details'],1))+(f'<h2>{"Sources publiques" if fr else "Public sources"}</h2><ul>{src}</ul>' if src else f'<p class="muted">{"Présentation éditoriale ; aucun dépôt public associé dans ce registre." if fr else "Editorial overview; no associated public repository in this registry."}</p>')+'</article>'
     if s=='ai/explorer':
-        labels={'publication':('Recherche','Research'),'project':('Projet','Project'),'book':('Livre','Book'),'history':('Histoire','History')}
+        labels={'publication':('Recherche','Research'),'project':('Projet','Project'),'book':('Livre','Book'),'history':('Histoire','History'),'note':('Note éditoriale','Editorial note')}
         parts=[]
         for p in public['entries']:
             target=h(local(d,l+'/'+p['route'])+('#'+p['anchor'] if p['anchor'] else ''))
@@ -88,7 +90,7 @@ def render(l,s,r,public,local,d):
             parts.append(f'<article class="discovery-record" data-kind="{h(p["kind"])}"><span class="kicker">{h(labels[p["kind"]][0 if fr else 1])}</span><h2><a href="{target}">{h(p["title"][l])}</a></h2><p>{h(desc)}</p></article>')
         return filter_panel(l,parts,[(k,v[0 if fr else 1]) for k,v in labels.items()],"Type" if fr else "Type")
     if s=='ai/data':
-        files=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','data-manifest.json','llms.txt']
+        files=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','data-manifest.json','llms.txt','notes.json']
         rows=''.join(f'<li><a href="{h(local(d,x))}">{h(x)}</a></li>' for x in files)
         msg=('Le portail expose des fichiers statiques en lecture seule. Le manifeste SHA-256 permet de comparer les octets téléchargés à ceux du registre publié ; il ne constitue pas une signature ni une attestation d’identité. Aucun MCP, modèle hébergé ou service d’exécution distant n’est disponible.' if fr else 'The portal exposes read-only static files. The SHA-256 manifest compares downloaded bytes with published records; it is neither a signature nor an identity attestation. No MCP, hosted model or remote execution service is available.')
         return f'<section class="section"><p class="scope-note">{h(msg)}</p><ul>{rows}</ul><h2>{"Vérification locale" if fr else "Local verification"}</h2><pre><code>sha256sum research.json</code></pre><p>{"Comparer le résultat au champ sha256 dans data-manifest.json." if fr else "Compare the result with the sha256 field in data-manifest.json."}</p></section>'
