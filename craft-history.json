@@ -1,5 +1,5 @@
 {
-  "version": "0.3.12",
+  "version": "0.3.13",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -5193,6 +5193,142 @@
         {
           "title": "Meng et al. — Robotic Ultra-Long-Horizon Manipulation Skills via Human-Guided Lifelong Code Generation (2026)",
           "url": "https://portal.fis.tum.de/en/publications/robotic-ultra-long-horizon-manipulation-skills-via-human-guided-l/"
+        },
+        {
+          "title": "Purcell — Life at low Reynolds number (1977)",
+          "url": "https://doi.org/10.1119/1.10903"
+        },
+        {
+          "title": "Nathanson et al. — The resonant gate transistor (1967)",
+          "url": "https://doi.org/10.1109/T-ED.1967.15912"
+        },
+        {
+          "title": "NIST — NanoFab Equipment",
+          "url": "https://www.nist.gov/cnst/equipment"
+        },
+        {
+          "title": "NIST — Access to Nanofabrication Technology",
+          "url": "https://www.nist.gov/nist-work/access-nanofabrication-technology"
+        },
+        {
+          "title": "Maruo, Nakamura and Kawata — Three-dimensional microfabrication with two-photon-absorbed photopolymerization (1997)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18183126/"
+        },
+        {
+          "title": "Kelly et al. — Volumetric additive manufacturing via tomographic reconstruction (2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30705152/"
+        },
+        {
+          "title": "Technology Roadmap of Micro/Nanorobots (2025)",
+          "url": "https://doi.org/10.1021/acsnano.5c03911"
+        },
+        {
+          "title": "Microrobots: Two Decades of Progress (2026)",
+          "url": "https://doi.org/10.1002/smb2.70043"
+        },
+        {
+          "title": "The scale matters: A review on stimuli-responsive microrobots categorized by scale (2026)",
+          "url": "https://doi.org/10.1002/rpm2.70055"
+        },
+        {
+          "title": "Genesis of the Nanomachines: The 2016 Nobel Prize in Chemistry (2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27763727/"
+        },
+        {
+          "title": "MRC LMB — John Walker, Nobel Prize 1997",
+          "url": "https://mrclmb.ac.uk/achievements/awards-and-prizes/nobel-prizes/1997-john-walker/"
+        },
+        {
+          "title": "Programming DNA machines to move (2026)",
+          "url": "https://www.nature.com/articles/s41570-025-00791-7"
+        },
+        {
+          "title": "Whitesides and Grzybowski — Self-assembly at all scales (2002)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11923529/"
+        },
+        {
+          "title": "Rothemund — Folding DNA to create nanoscale shapes and patterns (2006)",
+          "url": "https://www.nature.com/articles/nature04586"
+        },
+        {
+          "title": "Biofabrication of Living Actuators (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38959387/"
+        },
+        {
+          "title": "Biohybrid actuators in robotics: recent trends and future perspectives (2025)",
+          "url": "https://www.nature.com/articles/s44182-025-00049-w"
+        },
+        {
+          "title": "Soft Biological Actuators for Meter-Scale Homeostatic Biohybrid Robots (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40138615/"
+        },
+        {
+          "title": "Biohybrid living robotics: A comprehensive review (2025)",
+          "url": "https://www.nature.com/articles/s44182-025-00056-x"
+        },
+        {
+          "title": "Translational bottlenecks for biohybrid microrobots (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42268940/"
+        },
+        {
+          "title": "Ethics and responsibility in biohybrid robotics research (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39042690/"
+        },
+        {
+          "title": "Co-optimized volumetric muscle design for large dynamic deformations in versatile biohybrid robots (2026)",
+          "url": "https://www.nature.com/articles/s41467-026-77655-1"
+        },
+        {
+          "title": "Okazaki, Mishima and Ashida — Microfactory: Concept, History, and Developments (2004)",
+          "url": "https://cir.nii.ac.jp/crid/1363670318629932544"
+        },
+        {
+          "title": "From Microfactory towards Minimal Manufacturing (2011)",
+          "url": "https://www.jstage.jst.go.jp/article/jjspe/77/3/77_3_245/_article/-char/ja"
+        },
+        {
+          "title": "Local on-demand fabrication: microfactories and online manufacturing platforms (2021)",
+          "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1741038X20000863"
+        },
+        {
+          "title": "Microfactories and the new economies of scale and scope (2019)",
+          "url": "https://www.sciencedirect.com/org/science/article/pii/S1741038X19000087"
+        },
+        {
+          "title": "Binnig, Quate and Gerber — Atomic Force Microscope (1986)",
+          "url": "https://doi.org/10.1103/PhysRevLett.56.930"
+        },
+        {
+          "title": "NIST — Atomic-force microscopy",
+          "url": "https://www.nist.gov/programs-projects/atomic-force-microscopy"
+        },
+        {
+          "title": "NIST — Nanoscale Property Measurements by Atomic Force Microscopy",
+          "url": "https://www.nist.gov/programs-projects/nanoscale-property-measurements-atomic-force-microscopy"
+        },
+        {
+          "title": "Science Museum Group — Scanning Tunnelling Microscope, Cambridge, 1986",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8609/scanning-tunnelling-microscope-cambridge-england-1986"
+        },
+        {
+          "title": "Atomic force microscopy from characterisation to metrology at nanoscale (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43033030/"
+        },
+        {
+          "title": "Szymanski et al. — An autonomous laboratory for the accelerated synthesis of inorganic materials (2023)",
+          "url": "https://www.nature.com/articles/s41586-023-06734-w"
+        },
+        {
+          "title": "Author Correction: An autonomous laboratory for the accelerated synthesis of inorganic materials (2026)",
+          "url": "https://www.nature.com/articles/s41586-025-09992-y"
+        },
+        {
+          "title": "The past, present and future of self-driving laboratories (2026)",
+          "url": "https://www.nature.com/articles/s41570-026-00847-2"
+        },
+        {
+          "title": "Toward self-driving laboratory 2.0 for chemistry and materials discovery (2026)",
+          "url": "https://pubs.rsc.org/cs/content/articlehtml/2026/mh/d5mh01984b"
         }
       ],
       "sections": [
@@ -5757,6 +5893,76 @@
             228,
             229,
             232
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVI. De la micromécanique à la nanométrie",
+            "en": "XXXVI. From micromechanics to nanoscale measurement"
+          },
+          "body": {
+            "fr": "Le transistor à grille résonante de Nathanson et al. (1967) documente la convergence des structures mécaniques et électroniques miniaturisées. Le STM des années 1980 et l'AFM publié en 1986 ouvrent des possibilités distinctes d'observation des surfaces. Le STM fabriqué par W A Technology à Cambridge en 1986, conservé sous le numéro 1989-576 au Science Museum, est un appareil commercial, non l'instrument original de Binnig et Rohrer. Les travaux de Maruo (1997) prolongent la microfabrication tridimensionnelle. Ce sont des jalons instrumentaux, pas des preuves d'une nanorobotique antique.",
+            "en": "Nathanson et al.'s resonant-gate transistor (1967) documents convergence of miniaturised mechanical and electronic structures. STM in the 1980s and AFM published in 1986 open distinct surface observation possibilities. The STM made by W A Technology in Cambridge in 1986, Science Museum inventory 1989-576, is a commercial instrument, not Binnig and Rohrer's original. Maruo's 1997 work extends three-dimensional microfabrication. These are instrumental milestones, not evidence of ancient nanorobotics."
+          },
+          "refs": [
+            234,
+            237,
+            258,
+            261
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVII. Machines moléculaires et architectures vivantes",
+            "en": "XXXVII. Molecular machines and living architectures"
+          },
+          "body": {
+            "fr": "Les études de la conversion énergétique biologique, récompensées notamment en 1997, et celles des machines moléculaires synthétiques, récompensées en 2016, constituent deux traditions distinctes. Les travaux sur l'auto-assemblage et l'origami ADN en 2002 et 2006 éclairent la structuration de la matière. Les études biohybrides récentes associent tissus et matériaux artificiels dans des dispositifs limités. Talos et les servantes d'Héphaïstos restent des préfigurations littéraires; aucune filiation expérimentale avec ces technologies modernes n'est établie.",
+            "en": "Studies of biological energy conversion recognised notably in 1997 and synthetic molecular machines recognised in 2016 constitute distinct traditions. Self-assembly and DNA origami studies in 2002 and 2006 illuminate material structuring. Recent biohybrid studies combine tissues and artificial materials in bounded devices. Talos and Hephaestus' attendants remain literary prefigurations; no experimental lineage to these modern technologies is established."
+          },
+          "refs": [
+            242,
+            243,
+            245,
+            246,
+            247,
+            248,
+            250
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVIII. Micro-usines et automatisation de la recherche",
+            "en": "XXXVIII. Microfactories and research automation"
+          },
+          "body": {
+            "fr": "Le développement japonais des micro-usines à partir des années 1990 est analysé dans la synthèse de 2004, puis les travaux sur fabrication minimale et distribuée. Les laboratoires autonomes contemporains déplacent une partie de la planification et de l'exécution vers des systèmes instrumentés. La publication A-Lab de 2023 doit être lue avec le correctif de 2026, qui précise notamment la portée de la nouveauté revendiquée. Cette histoire documente la réduction de certains délais expérimentaux, non la disparition de toutes les contraintes de production ou de validation.",
+            "en": "Japanese microfactory development from the 1990s is analysed in the 2004 survey and subsequent work on minimal and distributed fabrication. Contemporary self-driving laboratories move parts of planning and execution to instrumented systems. The 2023 A-Lab publication must be read with the 2026 correction clarifying, notably, the scope of claimed novelty. This history documents reductions in some experimental delays, not the disappearance of all production or validation constraints."
+          },
+          "refs": [
+            254,
+            255,
+            256,
+            263,
+            264,
+            265
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIX. Conclusion : du patrimoine mécanique à l'ingénierie multiscalaire",
+            "en": "XXXIX. Conclusion: from mechanical heritage to multiscale engineering"
+          },
+          "body": {
+            "fr": "Le corpus 0–VIII constitue un ensemble documentaire, non un traité exhaustif ni une réalisation matérielle. L'atelier d'Héphaïstos, la réflexion d'Aristote sur le travail automatique, les objets égyptiens, les traditions mécaniques intercivilisationnelles et les ateliers de précision offrent des antécédents conceptuels ou matériels de statuts différents. La robotique contemporaine combine énergie, structure, information, mesure et apprentissage. Les axes de recherche Lux Ferox sont l'explicitation du savoir-faire, la comparaison de mécanismes, la réduction des délais entre théorie et expérience et la conservation des résultats. Les limitations expérimentales et bibliographiques restent explicites; la clôture éditoriale de la campagne n'est pas la validation des technologies recensées.",
+            "en": "The 0–VIII corpus is a documentary collection, not an exhaustive treatise or material implementation. Hephaestus' workshop, Aristotle's reflection on automatic work, Egyptian objects, cross-cultural mechanical traditions and precision workshops offer conceptual or material precedents of different statuses. Modern robotics combines energy, structure, information, measurement and learning. Lux Ferox research axes are skill formalisation, comparison of mechanisms, reducing theory-to-experiment delays and preservation of results. Experimental and bibliographic limits remain explicit; editorial campaign closure is not validation of catalogued technologies."
+          },
+          "refs": [
+            71,
+            239,
+            254,
+            262,
+            265
           ]
         }
       ]

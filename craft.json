@@ -1,5 +1,5 @@
 {
-  "version": "0.2.9",
+  "version": "0.2.10",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–VII : origines, cinématique, horlogerie, énergie, commande, mécatronique, morphologies souples et apprentissage incarné.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–VII: origins, kinematics, horology, energy, control, mechatronics, soft morphologies and embodied learning."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–VIII : cycle documentaire complet, des origines à l'ingénierie multiscalaire.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–VIII: complete documentary cycle from origins to multiscale engineering."
       },
       "heritage": [
         {
@@ -19479,6 +19479,16 @@
           "inventory": "D.4099",
           "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/les-automates-de-vaucanson",
           "rights": "CC0 institutional record; no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Scanning Tunnelling Microscope, Cambridge, England, 1986",
+          "creator": "W A Technology Limited",
+          "date": "1986",
+          "institution": "Science Museum Group",
+          "inventory": "1989-576",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8609/scanning-tunnelling-microscope-cambridge-england-1986",
+          "rights": "Catalogue record only; images CC BY-NC-SA 4.0, not reproduced",
           "image": ""
         }
       ],
@@ -21688,6 +21698,399 @@
             {
               "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning (2023)",
               "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html"
+            }
+          ]
+        },
+        {
+          "id": "nano-scaling",
+          "title": {
+            "fr": "Changement d'échelle et régimes physiques",
+            "en": "Scaling and physical regimes"
+          },
+          "body": {
+            "fr": "Pour des objets géométriquement semblables, aire ∝ L², volume ∝ L³ et rapport aire/volume ∝ 1/L. Diminuer L d'un facteur mille multiplie ce rapport par mille. Le poids, l'adhésion, les forces interfaciales, l'agitation thermique et les pertes ne suivent pas tous les mêmes lois d'échelle. Le nombre de Reynolds caractérise le rapport inertie-viscosité d'un écoulement; le régime dépend des conditions et non de la taille seule. Purcell et Squires–Quake fournissent les bases physiques. Ne pas extrapoler une machine macroscopique par simple réduction homothétique.",
+            "en": "For geometrically similar objects area ∝ L², volume ∝ L³ and area/volume ∝ 1/L. Reducing L by a factor of one thousand increases this ratio one thousandfold. Weight, adhesion, interfacial forces, thermal agitation and losses obey different scaling laws. Reynolds number characterises inertia versus viscosity in flow; regime depends on conditions, not size alone. Purcell and Squires–Quake provide physical foundations. Do not extrapolate macroscale machines by geometric shrinking alone."
+          },
+          "sources": [
+            {
+              "title": "Purcell — Life at low Reynolds number (1977)",
+              "url": "https://doi.org/10.1119/1.10903"
+            },
+            {
+              "title": "Squires and Quake — Microfluidics: Fluid physics at the nanoliter scale (2005)",
+              "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.977"
+            },
+            {
+              "title": "Microrobots: Two Decades of Progress (2026)",
+              "url": "https://doi.org/10.1002/smb2.70043"
+            },
+            {
+              "title": "The scale matters: A review on stimuli-responsive microrobots categorized by scale (2026)",
+              "url": "https://doi.org/10.1002/rpm2.70055"
+            }
+          ]
+        },
+        {
+          "id": "nano-mems-nems",
+          "title": {
+            "fr": "MEMS, NEMS et couplages multiphysiques",
+            "en": "MEMS, NEMS and multiphysics coupling"
+          },
+          "body": {
+            "fr": "Les MEMS et NEMS intègrent des structures mécaniques et des fonctions électriques ou autres transductions à petite échelle. Le transistor à grille résonante décrit en 1967 constitue un jalon; les programmes NIST contemporains traitent de la dissipation, des résonateurs et de la traçabilité. Comparer capteurs inertiels, résonateurs et dispositifs optiques selon domaine de mesure, stabilité, bruit et intégration. Le conditionnement et la lecture externe peuvent être plus volumineux que l'élément actif. Distinguer une fonction miniaturisée d'un robot autonome. Aucun composant fabriqué.",
+            "en": "MEMS and NEMS integrate mechanical structures and electrical or other transduction functions at small scales. The resonant-gate transistor described in 1967 is a milestone; contemporary NIST programmes address dissipation, resonators and traceability. Compare inertial sensors, resonators and optical devices by measurement range, stability, noise and integration. Packaging and external readout can exceed active element size. Distinguish a miniaturised function from an autonomous robot. No component fabricated."
+          },
+          "sources": [
+            {
+              "title": "Nathanson et al. — The resonant gate transistor (1967)",
+              "url": "https://doi.org/10.1109/T-ED.1967.15912"
+            },
+            {
+              "title": "NIST — Micro- and Nanoelectromechanical Systems",
+              "url": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems"
+            },
+            {
+              "title": "NIST — NanoFab Equipment",
+              "url": "https://www.nist.gov/cnst/equipment"
+            }
+          ]
+        },
+        {
+          "id": "nano-fabrication",
+          "title": {
+            "fr": "Micromécanique et familles de nanofabrication",
+            "en": "Micromechanics and nanofabrication families"
+          },
+          "body": {
+            "fr": "Distinguer fabrication soustractive, additive, dépôt de couches, lithographie et assemblage. Les inventaires NanoFab du NIST documentent une diversité d'instruments et d'infrastructures mutualisées. La photopolymérisation à deux photons de Maruo et al. (1997) et la fabrication volumétrique de Kelly et al. (2019) représentent deux développements distincts. La résolution d'écriture n'est ni la tolérance finale ni la taille d'un système complet. Pour les microstructures décoratives et étalons de surface, comparer dimension, défauts, répétabilité, matériaux et coût de contrôle. Aucun procédé ni recette de fabrication exécuté.",
+            "en": "Distinguish subtractive, additive, thin-film deposition, lithography and assembly. NIST NanoFab inventories document diverse tools and shared infrastructure. Two-photon photopolymerisation by Maruo et al. (1997) and volumetric manufacturing by Kelly et al. (2019) represent distinct developments. Writing resolution is neither final tolerance nor complete system size. For decorative microstructures and surface standards, compare dimensions, defects, repeatability, materials and inspection cost. No manufacturing process or recipe executed."
+          },
+          "sources": [
+            {
+              "title": "NIST — NanoFab Equipment",
+              "url": "https://www.nist.gov/cnst/equipment"
+            },
+            {
+              "title": "NIST — Access to Nanofabrication Technology",
+              "url": "https://www.nist.gov/nist-work/access-nanofabrication-technology"
+            },
+            {
+              "title": "Maruo, Nakamura and Kawata — Three-dimensional microfabrication with two-photon-absorbed photopolymerization (1997)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18183126/"
+            },
+            {
+              "title": "Kelly et al. — Volumetric additive manufacturing via tomographic reconstruction (2019)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/30705152/"
+            }
+          ]
+        },
+        {
+          "id": "nano-microrobotics",
+          "title": {
+            "fr": "Microrobotique : fonctions, dimensions et maturité",
+            "en": "Microrobotics: functions, dimensions and maturity"
+          },
+          "body": {
+            "fr": "Les revues 2025–2026 distinguent microdispositifs mobiles, capteurs, outils de manipulation et systèmes comportant des sous-ensembles externes. Décrire la dimension de l'objet entier, son milieu, les fonctions effectivement démontrées et la dépendance à l'instrumentation externe. Les familles d'actionnement magnétique, optique, acoustique et biologique relèvent de mécanismes physiques différents. Le fonctionnement dans un milieu de laboratoire n'établit ni autonomie générale ni efficacité clinique. Le corpus retient une taxonomie comparative et les obstacles de mesure, de reproductibilité et de fabrication, sans conception de dispositifs de déploiement.",
+            "en": "Reviews from 2025–2026 distinguish mobile microdevices, sensors, manipulation tools and systems with external subsystems. Report complete object size, environment, actually demonstrated functions and dependence on external instrumentation. Magnetic, optical, acoustic and biological actuation families involve different physics. Laboratory operation establishes neither general autonomy nor clinical efficacy. The corpus retains comparative taxonomy and measurement, reproducibility and fabrication barriers, without deployment-device design."
+          },
+          "sources": [
+            {
+              "title": "Technology Roadmap of Micro/Nanorobots (2025)",
+              "url": "https://doi.org/10.1021/acsnano.5c03911"
+            },
+            {
+              "title": "Microrobots: Two Decades of Progress (2026)",
+              "url": "https://doi.org/10.1002/smb2.70043"
+            },
+            {
+              "title": "The scale matters: A review on stimuli-responsive microrobots categorized by scale (2026)",
+              "url": "https://doi.org/10.1002/rpm2.70055"
+            },
+            {
+              "title": "Translational bottlenecks for biohybrid microrobots (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42268940/"
+            }
+          ]
+        },
+        {
+          "id": "nano-molecular-machines",
+          "title": {
+            "fr": "Nanomachines moléculaires et limites de l'analogie robotique",
+            "en": "Molecular nanomachines and limits of robotics analogy"
+          },
+          "body": {
+            "fr": "Distinguer nanoparticule passive, commutateur moléculaire, moteur moléculaire et système robotique instrumenté. Les caténanes et rotaxanes étudiés par Sauvage et Stoddart, puis les moteurs de Feringa, illustrent des transformations mécaniques à l'échelle moléculaire; le Nobel 2016 reconnaît ce domaine. Les machines ADN étudiées en 2026 nécessitent également une terminologie précise. Une transition contrôlée ou un mouvement directionnel n'implique pas perception, calcul généraliste ni reproduction autonome. Les applications documentaires retenues concernent science des matériaux et représentation des mécanismes chimiques.",
+            "en": "Distinguish passive nanoparticle, molecular switch, molecular motor and instrumented robotic system. Catenanes and rotaxanes studied by Sauvage and Stoddart, followed by Feringa's motors, illustrate mechanical transformations at molecular scales; the 2016 Nobel recognises this field. DNA machines reviewed in 2026 also require precise terminology. Controlled transitions or directional motion do not imply perception, general computation or autonomous replication. Documentary applications concern materials science and representation of chemical mechanisms."
+          },
+          "sources": [
+            {
+              "title": "Genesis of the Nanomachines: The 2016 Nobel Prize in Chemistry (2016)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27763727/"
+            },
+            {
+              "title": "Programming DNA machines to move (2026)",
+              "url": "https://www.nature.com/articles/s41570-025-00791-7"
+            },
+            {
+              "title": "Rothemund — Folding DNA to create nanoscale shapes and patterns (2006)",
+              "url": "https://www.nature.com/articles/nature04586"
+            }
+          ]
+        },
+        {
+          "id": "nano-biological-motors",
+          "title": {
+            "fr": "Moteurs moléculaires biologiques et conversion d'énergie",
+            "en": "Biological molecular motors and energy conversion"
+          },
+          "body": {
+            "fr": "L'ATP synthase constitue un exemple de machine moléculaire biologique associant conversion énergétique et changements de conformation; les travaux de Walker ont été récompensés en 1997. Les protéines motrices comme la myosine et la kinésine illustrent d'autres fonctions biologiques. Le mouvement résulte de cycles couplés à des apports d'énergie et à des fluctuations thermiques; ne pas assimiler ces mécanismes à des engrenages rigides ou à une source d'énergie gratuite. Comparer les fonctions à partir de la littérature de biochimie et de physique, sans protocole de modification d'organismes.",
+            "en": "ATP synthase is an example of biological molecular machinery coupling energy conversion and conformational changes; Walker's work was awarded in 1997. Motor proteins such as myosin and kinesin illustrate other biological functions. Motion arises from cycles coupled to energy input and thermal fluctuations; these are neither rigid gears nor free energy sources. Compare functions using biochemistry and physics literature, without organism modification protocols."
+          },
+          "sources": [
+            {
+              "title": "MRC LMB — John Walker, Nobel Prize 1997",
+              "url": "https://mrclmb.ac.uk/achievements/awards-and-prizes/nobel-prizes/1997-john-walker/"
+            },
+            {
+              "title": "Programming DNA machines to move (2026)",
+              "url": "https://www.nature.com/articles/s41570-025-00791-7"
+            },
+            {
+              "title": "Biofabrication of Living Actuators (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38959387/"
+            },
+            {
+              "title": "Biohybrid actuators in robotics: recent trends and future perspectives (2025)",
+              "url": "https://www.nature.com/articles/s44182-025-00049-w"
+            }
+          ]
+        },
+        {
+          "id": "nano-biohybrid",
+          "title": {
+            "fr": "Robotique biohybride et interfaces vivant–matière",
+            "en": "Biohybrid robotics and living–material interfaces"
+          },
+          "body": {
+            "fr": "Un système biohybride combine des éléments vivants et des composants artificiels dans une fonction intégrée. Distinguer biomimétisme non vivant, biomatériaux, tissu vivant et organisme complet. Les revues 2024–2026 décrivent des prototypes musculaires et des difficultés de maintien des fonctions. Les interfaces soulèvent des questions de compatibilité mécanique, viabilité, suivi, vieillissement, responsabilité et conditions d'utilisation. La simple présence d'un tissu ne démontre ni homéostasie globale ni autonomie. Les études sont examinées au niveau documentaire; aucun organisme ni tissu manipulé.",
+            "en": "A biohybrid system combines living elements and artificial components in an integrated function. Distinguish nonliving biomimetics, biomaterials, living tissue and complete organism. Reviews from 2024–2026 describe muscle prototypes and challenges in maintaining function. Interfaces raise mechanical compatibility, viability, monitoring, ageing, responsibility and use-condition questions. Tissue presence alone does not establish system-wide homeostasis or autonomy. Studies are examined as literature; no organism or tissue handled."
+          },
+          "sources": [
+            {
+              "title": "Biofabrication of Living Actuators (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38959387/"
+            },
+            {
+              "title": "Biohybrid actuators in robotics: recent trends and future perspectives (2025)",
+              "url": "https://www.nature.com/articles/s44182-025-00049-w"
+            },
+            {
+              "title": "Soft Biological Actuators for Meter-Scale Homeostatic Biohybrid Robots (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40138615/"
+            },
+            {
+              "title": "Biohybrid living robotics: A comprehensive review (2025)",
+              "url": "https://www.nature.com/articles/s44182-025-00056-x"
+            },
+            {
+              "title": "Translational bottlenecks for biohybrid microrobots (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42268940/"
+            },
+            {
+              "title": "Ethics and responsibility in biohybrid robotics research (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39042690/"
+            }
+          ]
+        },
+        {
+          "id": "nano-living-actuation",
+          "title": {
+            "fr": "Tissus musculaires vivants et actionnement biologique",
+            "en": "Living muscle tissues and biological actuation"
+          },
+          "body": {
+            "fr": "Les actionneurs à base de muscles cardiaques ou squelettiques présentent des contraintes distinctes de celles des moteurs électriques. La fonction mécanique dépend notamment de la relation tissu-support et de l'état biologique; il faut évaluer la durée de fonctionnement, la variabilité et la consommation de l'ensemble, y compris les équipements auxiliaires. Les revues de 2025 et l'étude de 2026 sur la co-conception muscle-support illustrent un domaine expérimental en développement. Une perspective de systèmes métriques ne constitue pas un résultat déjà obtenu. Aucun protocole de culture, stimulation ni fabrication biologique mis en œuvre.",
+            "en": "Cardiac and skeletal muscle actuators have constraints distinct from electric motors. Mechanical function depends on the tissue–support relationship and biological state; operating life, variability and whole-system consumption including auxiliaries require assessment. The 2025 reviews and 2026 muscle–support co-design study illustrate a developing experimental field. A vision of metre-scale systems is not an already achieved result. No culture, stimulation or biological fabrication protocol implemented."
+          },
+          "sources": [
+            {
+              "title": "Biofabrication of Living Actuators (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38959387/"
+            },
+            {
+              "title": "Biohybrid actuators in robotics: recent trends and future perspectives (2025)",
+              "url": "https://www.nature.com/articles/s44182-025-00049-w"
+            },
+            {
+              "title": "Soft Biological Actuators for Meter-Scale Homeostatic Biohybrid Robots (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40138615/"
+            },
+            {
+              "title": "Biohybrid living robotics: A comprehensive review (2025)",
+              "url": "https://www.nature.com/articles/s44182-025-00056-x"
+            },
+            {
+              "title": "Co-optimized volumetric muscle design for large dynamic deformations in versatile biohybrid robots (2026)",
+              "url": "https://www.nature.com/articles/s41467-026-77655-1"
+            }
+          ]
+        },
+        {
+          "id": "nano-self-assembly",
+          "title": {
+            "fr": "Auto-assemblage et morphogenèse moléculaire",
+            "en": "Self-assembly and molecular morphogenesis"
+          },
+          "body": {
+            "fr": "L'auto-assemblage repose sur des interactions entre composants et des conditions physiques permettant l'émergence de structures. Whitesides et Grzybowski (2002) distinguent plusieurs échelles; Rothemund (2006) démontre des formes nanométriques en ADN. L'assemblage spontané, la transformation programmée, la croissance vivante et la fabrication robotisée ne sont pas synonymes. Distinguer structure cible, distribution de défauts, conditions de stabilité et preuve de caractérisation. Ni auto-assemblage ni morphogenèse ne prouvent une capacité de réplication autonome. Applications documentaires: motifs, surfaces et science des matériaux.",
+            "en": "Self-assembly relies on interactions among components and physical conditions enabling structures to emerge. Whitesides and Grzybowski (2002) distinguish multiple scales; Rothemund (2006) demonstrates nanoscale DNA shapes. Spontaneous assembly, programmed transformation, living growth and robotic fabrication are not synonyms. Distinguish target structure, defect distribution, stability conditions and characterisation evidence. Neither self-assembly nor morphogenesis establishes autonomous replication. Documentary applications: patterns, surfaces and materials science."
+          },
+          "sources": [
+            {
+              "title": "Programming DNA machines to move (2026)",
+              "url": "https://www.nature.com/articles/s41570-025-00791-7"
+            },
+            {
+              "title": "Whitesides and Grzybowski — Self-assembly at all scales (2002)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11923529/"
+            },
+            {
+              "title": "Rothemund — Folding DNA to create nanoscale shapes and patterns (2006)",
+              "url": "https://www.nature.com/articles/nature04586"
+            }
+          ]
+        },
+        {
+          "id": "nano-microfactories",
+          "title": {
+            "fr": "Micro-usines, fabrication distribuée et économie de la précision",
+            "en": "Microfactories, distributed fabrication and precision economics"
+          },
+          "body": {
+            "fr": "Le concept japonais de microfactory adapte la taille du système de production aux dimensions des pièces. Les synthèses de 2004 et 2011 documentent des machines de bureau et des systèmes miniaturisés; les études de 2019–2021 examinent les modèles de production locale à la demande. Pour un atelier de bijouterie ou d'instrumentation, comparer coût par pièce conforme, taux de rebut, énergie totale, maintenance, métrologie, disponibilité et capacités de réparation. La distribution de la production ne supprime pas automatiquement les dépendances aux matériaux, machines et compétences. Aucun atelier physique ni ligne de production installé.",
+            "en": "The Japanese microfactory concept matches production-system size to part dimensions. Surveys from 2004 and 2011 document desktop machines and miniaturised systems; studies from 2019–2021 examine local on-demand production models. For jewellery or instrumentation workshops compare cost per conforming part, scrap, total energy, maintenance, metrology, availability and repair capability. Distributed production does not automatically remove dependencies on materials, machines and skills. No physical workshop or production line installed."
+          },
+          "sources": [
+            {
+              "title": "Okazaki, Mishima and Ashida — Microfactory: Concept, History, and Developments (2004)",
+              "url": "https://cir.nii.ac.jp/crid/1363670318629932544"
+            },
+            {
+              "title": "From Microfactory towards Minimal Manufacturing (2011)",
+              "url": "https://www.jstage.jst.go.jp/article/jjspe/77/3/77_3_245/_article/-char/ja"
+            },
+            {
+              "title": "Local on-demand fabrication: microfactories and online manufacturing platforms (2021)",
+              "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1741038X20000863"
+            },
+            {
+              "title": "Microfactories and the new economies of scale and scope (2019)",
+              "url": "https://www.sciencedirect.com/org/science/article/pii/S1741038X19000087"
+            }
+          ]
+        },
+        {
+          "id": "nano-metrology",
+          "title": {
+            "fr": "Métrologie nanométrique et microscopies à sonde locale",
+            "en": "Nanoscale metrology and scanning probe microscopy"
+          },
+          "body": {
+            "fr": "La microscopie à effet tunnel (STM) et la microscopie à force atomique (AFM) reposent sur des interactions différentes. Binnig, Quate et Gerber publient l'AFM en 1986; le Science Museum conserve un STM commercial de 1986. Les programmes NIST documentent la calibration de pointes, les mesures dimensionnelles traçables et la cartographie de propriétés. Une image à résolution nanométrique n'est pas nécessairement une mesure dimensionnelle traçable; géométrie de pointe, dérive, étalonnage et modèle de mesure importent. Distinguer observation, déplacement contrôlé et fabrication. Aucun microscope utilisé dans cette campagne.",
+            "en": "Scanning tunnelling microscopy (STM) and atomic force microscopy (AFM) rely on different interactions. Binnig, Quate and Gerber published AFM in 1986; the Science Museum preserves a commercial 1986 STM. NIST programmes document probe calibration, traceable dimensional measurements and property mapping. A nanoscale-resolution image is not necessarily a traceable dimensional measurement; tip geometry, drift, calibration and measurement model matter. Distinguish observation, controlled displacement and fabrication. No microscope used in this campaign."
+          },
+          "sources": [
+            {
+              "title": "Binnig, Quate and Gerber — Atomic Force Microscope (1986)",
+              "url": "https://doi.org/10.1103/PhysRevLett.56.930"
+            },
+            {
+              "title": "NIST — Atomic-force microscopy",
+              "url": "https://www.nist.gov/programs-projects/atomic-force-microscopy"
+            },
+            {
+              "title": "NIST — Nanoscale Property Measurements by Atomic Force Microscopy",
+              "url": "https://www.nist.gov/programs-projects/nanoscale-property-measurements-atomic-force-microscopy"
+            },
+            {
+              "title": "Science Museum Group — Scanning Tunnelling Microscope, Cambridge, 1986",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8609/scanning-tunnelling-microscope-cambridge-england-1986"
+            },
+            {
+              "title": "Atomic force microscopy from characterisation to metrology at nanoscale (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43033030/"
+            }
+          ]
+        },
+        {
+          "id": "nano-autonomous-labs",
+          "title": {
+            "fr": "Laboratoires automatisés et validation scientifique",
+            "en": "Automated laboratories and scientific validation"
+          },
+          "body": {
+            "fr": "Les laboratoires autonomes associent planification expérimentale, instrumentation, acquisition de données et analyse dans un domaine borné. A-Lab (2023) et son correctif publié en 2026 constituent une étude de cas: une phase nouvelle pour la plateforme de prédiction n'est pas nécessairement nouvelle pour la science; l'identification structurale requiert des preuves. Les revues de 2026 examinent interopérabilité, gouvernance et infrastructure. Pour Lux Ferox, retenir un registre d'hypothèses, résultats négatifs, provenance, contrôles et révisions. Une boucle automatisée ne garantit ni découverte originale ni validation indépendante. Aucun laboratoire, agent expérimental ni synthèse déployé.",
+            "en": "Self-driving laboratories combine experimental planning, instrumentation, data acquisition and analysis in a bounded domain. A-Lab (2023) and its 2026 correction are a case study: a phase new to a prediction platform is not necessarily new to science; structural identification requires evidence. Reviews from 2026 examine interoperability, governance and infrastructure. For Lux Ferox retain a register of hypotheses, negative results, provenance, controls and revisions. An automated loop guarantees neither original discovery nor independent validation. No laboratory, experimental agent or synthesis deployed."
+          },
+          "sources": [
+            {
+              "title": "Szymanski et al. — An autonomous laboratory for the accelerated synthesis of inorganic materials (2023)",
+              "url": "https://www.nature.com/articles/s41586-023-06734-w"
+            },
+            {
+              "title": "Author Correction: An autonomous laboratory for the accelerated synthesis of inorganic materials (2026)",
+              "url": "https://www.nature.com/articles/s41586-025-09992-y"
+            },
+            {
+              "title": "The past, present and future of self-driving laboratories (2026)",
+              "url": "https://www.nature.com/articles/s41570-026-00847-2"
+            },
+            {
+              "title": "Toward self-driving laboratory 2.0 for chemistry and materials discovery (2026)",
+              "url": "https://pubs.rsc.org/cs/content/articlehtml/2026/mh/d5mh01984b"
+            }
+          ]
+        },
+        {
+          "id": "nano-multiscale",
+          "title": {
+            "fr": "Architecture multiscalaire et synthèse des campagnes 0–VIII",
+            "en": "Multiscale architecture and synthesis of campaigns 0–VIII"
+          },
+          "body": {
+            "fr": "Les neuf campagnes documentent les origines mécaniques, la cinématique, la précision, l'énergie, l'information, la mécatronique, les morphologies souples, l'apprentissage et les technologies micro/nanométriques. Pour relier les échelles, décrire chaque fonction avec grandeur physique, domaine de validité, interface, dépendance énergétique, observation possible et niveau de preuve. Les modèles numériques et les publications expérimentales ne sont pas des capacités acquises par Lux Ferox. Le corpus constitue une bibliothèque de recherche bilingue; aucun organisme artificiel complet, système de fabrication autonome ou prototype intégré n'a été démontré. Les axes communs aux autres métiers sont précision, matière, geste, métrologie et conservation des connaissances.",
+            "en": "The nine campaigns document mechanical origins, kinematics, precision, energy, information, mechatronics, compliant morphologies, learning and micro/nanoscale technologies. To connect scales describe each function by physical quantity, validity domain, interface, energy dependence, observable and evidence level. Digital models and published experiments are not capabilities acquired by Lux Ferox. The corpus is a bilingual research library; no complete artificial organism, autonomous manufacturing system or integrated prototype has been demonstrated. Shared axes with other crafts are precision, matter, gesture, metrology and knowledge preservation."
+          },
+          "sources": [
+            {
+              "title": "NIST — Micro- and Nanoelectromechanical Systems",
+              "url": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems"
+            },
+            {
+              "title": "Technology Roadmap of Micro/Nanorobots (2025)",
+              "url": "https://doi.org/10.1021/acsnano.5c03911"
+            },
+            {
+              "title": "Whitesides and Grzybowski — Self-assembly at all scales (2002)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11923529/"
+            },
+            {
+              "title": "Soft Biological Actuators for Meter-Scale Homeostatic Biohybrid Robots (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40138615/"
+            },
+            {
+              "title": "Okazaki, Mishima and Ashida — Microfactory: Concept, History, and Developments (2004)",
+              "url": "https://cir.nii.ac.jp/crid/1363670318629932544"
+            },
+            {
+              "title": "Atomic force microscopy from characterisation to metrology at nanoscale (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43033030/"
+            },
+            {
+              "title": "The past, present and future of self-driving laboratories (2026)",
+              "url": "https://www.nature.com/articles/s41570-026-00847-2"
             }
           ]
         }
@@ -24707,6 +25110,448 @@
           "description": {
             "fr": "Notice institutionnelle d'article de décembre 2026 sur apprentissage guidé.",
             "en": "Institutional record for December 2026 paper on guided learning."
+          }
+        },
+        {
+          "id": "nano-source-1",
+          "title": "Purcell — Life at low Reynolds number (1977)",
+          "url": "https://doi.org/10.1119/1.10903",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Physique des petits écoulements.",
+            "en": "Physics of small-scale flows."
+          }
+        },
+        {
+          "id": "nano-source-3",
+          "title": "Nathanson et al. — The resonant gate transistor (1967)",
+          "url": "https://doi.org/10.1109/T-ED.1967.15912",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Jalon historique du couplage micromécanique-électronique.",
+            "en": "Historical milestone in micromechanical-electronic coupling."
+          }
+        },
+        {
+          "id": "nano-source-5",
+          "title": "NIST — NanoFab Equipment",
+          "url": "https://www.nist.gov/cnst/equipment",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Inventaire institutionnel des familles d'instruments.",
+            "en": "Institutional inventory of instrument families."
+          }
+        },
+        {
+          "id": "nano-source-6",
+          "title": "NIST — Access to Nanofabrication Technology",
+          "url": "https://www.nist.gov/nist-work/access-nanofabrication-technology",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Infrastructure mutualisée de nanofabrication.",
+            "en": "Shared nanofabrication infrastructure."
+          }
+        },
+        {
+          "id": "nano-source-7",
+          "title": "Maruo, Nakamura and Kawata — Three-dimensional microfabrication with two-photon-absorbed photopolymerization (1997)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18183126/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Jalon de la microfabrication tridimensionnelle.",
+            "en": "Milestone in three-dimensional microfabrication."
+          }
+        },
+        {
+          "id": "nano-source-8",
+          "title": "Kelly et al. — Volumetric additive manufacturing via tomographic reconstruction (2019)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30705152/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Fabrication volumétrique; distinction avec la résolution nanométrique.",
+            "en": "Volumetric manufacturing; distinction from nanoscale resolution."
+          }
+        },
+        {
+          "id": "nano-source-9",
+          "title": "Technology Roadmap of Micro/Nanorobots (2025)",
+          "url": "https://doi.org/10.1021/acsnano.5c03911",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "État des lieux, production et obstacles à la translation.",
+            "en": "State of the art, production and translation barriers."
+          }
+        },
+        {
+          "id": "nano-source-10",
+          "title": "Microrobots: Two Decades of Progress (2026)",
+          "url": "https://doi.org/10.1002/smb2.70043",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Perspective sur les régimes physiques et la maturité.",
+            "en": "Perspective on physical regimes and maturity."
+          }
+        },
+        {
+          "id": "nano-source-11",
+          "title": "The scale matters: A review on stimuli-responsive microrobots categorized by scale (2026)",
+          "url": "https://doi.org/10.1002/rpm2.70055",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Importance de la dimension du dispositif complet.",
+            "en": "Importance of complete device dimensions."
+          }
+        },
+        {
+          "id": "nano-source-12",
+          "title": "Genesis of the Nanomachines: The 2016 Nobel Prize in Chemistry (2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27763727/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Contexte des caténanes, rotaxanes et moteurs moléculaires.",
+            "en": "Context of catenanes, rotaxanes and molecular motors."
+          }
+        },
+        {
+          "id": "nano-source-13",
+          "title": "MRC LMB — John Walker, Nobel Prize 1997",
+          "url": "https://mrclmb.ac.uk/achievements/awards-and-prizes/nobel-prizes/1997-john-walker/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "ATP synthase et conversion énergétique biologique.",
+            "en": "ATP synthase and biological energy conversion."
+          }
+        },
+        {
+          "id": "nano-source-14",
+          "title": "Programming DNA machines to move (2026)",
+          "url": "https://www.nature.com/articles/s41570-025-00791-7",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Distinction machines, moteurs et commutateurs moléculaires.",
+            "en": "Distinction among molecular machines, motors and switches."
+          }
+        },
+        {
+          "id": "nano-source-15",
+          "title": "Whitesides and Grzybowski — Self-assembly at all scales (2002)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11923529/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Auto-assemblage à différentes échelles.",
+            "en": "Self-assembly at different scales."
+          }
+        },
+        {
+          "id": "nano-source-16",
+          "title": "Rothemund — Folding DNA to create nanoscale shapes and patterns (2006)",
+          "url": "https://www.nature.com/articles/nature04586",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Origami ADN, jalon expérimental de structuration moléculaire.",
+            "en": "DNA origami, experimental molecular structuring milestone."
+          }
+        },
+        {
+          "id": "nano-source-17",
+          "title": "Biofabrication of Living Actuators (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38959387/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Revue de la biofabrication d'actionneurs vivants.",
+            "en": "Review of living actuator biofabrication."
+          }
+        },
+        {
+          "id": "nano-source-18",
+          "title": "Biohybrid actuators in robotics: recent trends and future perspectives (2025)",
+          "url": "https://www.nature.com/articles/s44182-025-00049-w",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Intégration des tissus musculaires cardiaques et squelettiques.",
+            "en": "Cardiac and skeletal muscle tissue integration."
+          }
+        },
+        {
+          "id": "nano-source-19",
+          "title": "Soft Biological Actuators for Meter-Scale Homeostatic Biohybrid Robots (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40138615/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Perspective sur le changement d'échelle; non preuve d'un robot métrique autonome.",
+            "en": "Scaling perspective; not proof of an autonomous metre-scale robot."
+          }
+        },
+        {
+          "id": "nano-source-20",
+          "title": "Biohybrid living robotics: A comprehensive review (2025)",
+          "url": "https://www.nature.com/articles/s44182-025-00056-x",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Typologie des dispositifs biohybrides de laboratoire.",
+            "en": "Typology of laboratory biohybrid devices."
+          }
+        },
+        {
+          "id": "nano-source-21",
+          "title": "Translational bottlenecks for biohybrid microrobots (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42268940/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Obstacles à la transition vers des usages validés.",
+            "en": "Barriers to translation into validated uses."
+          }
+        },
+        {
+          "id": "nano-source-22",
+          "title": "Ethics and responsibility in biohybrid robotics research (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39042690/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Responsabilité expérimentale, éthique et gouvernance.",
+            "en": "Experimental responsibility, ethics and governance."
+          }
+        },
+        {
+          "id": "nano-source-23",
+          "title": "Co-optimized volumetric muscle design for large dynamic deformations in versatile biohybrid robots (2026)",
+          "url": "https://www.nature.com/articles/s41467-026-77655-1",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Résultats expérimentaux sur bioactionneurs centimétriques.",
+            "en": "Experimental results on centimetre-scale bioactuators."
+          }
+        },
+        {
+          "id": "nano-source-24",
+          "title": "Okazaki, Mishima and Ashida — Microfactory: Concept, History, and Developments (2004)",
+          "url": "https://cir.nii.ac.jp/crid/1363670318629932544",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Histoire des micro-usines et adaptation de l'échelle productive.",
+            "en": "History of microfactories and production scale matching."
+          }
+        },
+        {
+          "id": "nano-source-25",
+          "title": "From Microfactory towards Minimal Manufacturing (2011)",
+          "url": "https://www.jstage.jst.go.jp/article/jjspe/77/3/77_3_245/_article/-char/ja",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Développement des machines de précision de bureau.",
+            "en": "Development of precision desktop machining."
+          }
+        },
+        {
+          "id": "nano-source-26",
+          "title": "Local on-demand fabrication: microfactories and online manufacturing platforms (2021)",
+          "url": "https://www.sciencedirect.com/org/science/article/abs/pii/S1741038X20000863",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Analyse de la fabrication distribuée à la demande.",
+            "en": "Analysis of distributed on-demand fabrication."
+          }
+        },
+        {
+          "id": "nano-source-27",
+          "title": "Microfactories and the new economies of scale and scope (2019)",
+          "url": "https://www.sciencedirect.com/org/science/article/pii/S1741038X19000087",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Étude des économies d'échelle et de variété.",
+            "en": "Study of economies of scale and scope."
+          }
+        },
+        {
+          "id": "nano-source-28",
+          "title": "Binnig, Quate and Gerber — Atomic Force Microscope (1986)",
+          "url": "https://doi.org/10.1103/PhysRevLett.56.930",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Article fondateur de microscopie à force atomique.",
+            "en": "Foundational atomic force microscopy paper."
+          }
+        },
+        {
+          "id": "nano-source-29",
+          "title": "NIST — Atomic-force microscopy",
+          "url": "https://www.nist.gov/programs-projects/atomic-force-microscopy",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Mesures traçables et caractérisation des pointes.",
+            "en": "Traceable measurements and probe characterisation."
+          }
+        },
+        {
+          "id": "nano-source-30",
+          "title": "NIST — Nanoscale Property Measurements by Atomic Force Microscopy",
+          "url": "https://www.nist.gov/programs-projects/nanoscale-property-measurements-atomic-force-microscopy",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Cartographie des propriétés physiques locales.",
+            "en": "Local physical property mapping."
+          }
+        },
+        {
+          "id": "nano-source-31",
+          "title": "Science Museum Group — Scanning Tunnelling Microscope, Cambridge, 1986",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8609/scanning-tunnelling-microscope-cambridge-england-1986",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Notice 1989-576: appareil commercial, non prototype IBM original.",
+            "en": "Record 1989-576: commercial instrument, not original IBM prototype."
+          }
+        },
+        {
+          "id": "nano-source-32",
+          "title": "Atomic force microscopy from characterisation to metrology at nanoscale (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43033030/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Exigences de traçabilité, calibration et incertitude.",
+            "en": "Traceability, calibration and uncertainty requirements."
+          }
+        },
+        {
+          "id": "nano-source-33",
+          "title": "Szymanski et al. — An autonomous laboratory for the accelerated synthesis of inorganic materials (2023)",
+          "url": "https://www.nature.com/articles/s41586-023-06734-w",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "A-Lab, article original à lire avec son correctif.",
+            "en": "A-Lab, original paper to be read with its correction."
+          }
+        },
+        {
+          "id": "nano-source-34",
+          "title": "Author Correction: An autonomous laboratory for the accelerated synthesis of inorganic materials (2026)",
+          "url": "https://www.nature.com/articles/s41586-025-09992-y",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Correctif sur la portée de la nouveauté et l'identification des structures.",
+            "en": "Correction on scope of novelty and structural identification."
+          }
+        },
+        {
+          "id": "nano-source-35",
+          "title": "The past, present and future of self-driving laboratories (2026)",
+          "url": "https://www.nature.com/articles/s41570-026-00847-2",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Revue critique de l'automatisation scientifique et de ses infrastructures.",
+            "en": "Critical review of scientific automation and infrastructure."
+          }
+        },
+        {
+          "id": "nano-source-36",
+          "title": "Toward self-driving laboratory 2.0 for chemistry and materials discovery (2026)",
+          "url": "https://pubs.rsc.org/cs/content/articlehtml/2026/mh/d5mh01984b",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Perspectives d'orchestration et d'interopérabilité.",
+            "en": "Orchestration and interoperability perspectives."
           }
         }
       ]
