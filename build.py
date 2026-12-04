@@ -27,6 +27,11 @@ public_index=research_pages.make_public_index(out,research,idx,data)
 assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data)
 library_index=library_pages.build_index(out,data,research,history)
 technical_library.build(root,out)
+# Preserve the exact Google Search Console verification file in every Pages build.
+for verification in root.glob('google*.html'):
+ if re.fullmatch(r'google[0-9a-f]+[.]html',verification.name):
+  assert verification.read_text().strip()=='google-site-verification: '+verification.name
+  (out/verification.name).write_bytes(verification.read_bytes())
 for asset in ['style.css','forge.svg','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js']:(out/asset).write_bytes((root/asset).read_bytes())
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
