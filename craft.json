@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19327,6 +19327,418 @@
           "url": "https://www.homofaber.com/en/artisans/naomi_mcintosh-wood_sculpting-crathie_aberdeenshire",
           "status": "contemporary",
           "checked": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "slug": "automata-robotics",
+      "title": {
+        "fr": "Automates, mécanique d’art et robotique",
+        "en": "Automata, mechanical arts and robotics"
+      },
+      "description": {
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagne 0, corpus introductif en développement.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaign 0, introductory corpus under development."
+      },
+      "heritage": [
+        {
+          "title": "Karnak water clock",
+          "creator": "Unknown Egyptian maker",
+          "date": "Reign of Amenhotep III, 14th century BCE",
+          "institution": "Egyptian Museum, Cairo",
+          "inventory": "JE 37525",
+          "url": "https://aea.physics.mcmaster.ca/index.php/en/?catid=137%3Awater-clocks&id=513%3Awco1&option=com_content&view=article",
+          "rights": "Catalogue record only / no image reproduced",
+          "image": ""
+        }
+      ],
+      "artisans": [],
+      "workshop": [
+        {
+          "id": "evidence-classes",
+          "title": {
+            "fr": "Statuts de preuve",
+            "en": "Evidence classes"
+          },
+          "body": {
+            "fr": "Classifier chaque proposition selon artefact, texte technique, hypothèse philosophique ou récit mythique. Pour chaque rapprochement moderne, identifier l'opération commune et les différences d'échelle, d'énergie, d'autonomie et de validation.",
+            "en": "Classify each claim as artefact, technical text, philosophical hypothesis or myth. For modern comparisons identify shared operations and differences in scale, energy, autonomy and validation."
+          },
+          "sources": [
+            {
+              "title": "Metropolitan Museum of Art — Statuette with moveable arms, 945–664 BCE",
+              "url": "https://www.metmuseum.org/art/collection/search/566713"
+            },
+            {
+              "title": "Adrienne Mayor — Gods and Robots (2018)",
+              "url": "https://www.jstor.org/stable/j.ctvc779xn"
+            },
+            {
+              "title": "Stanford Humanities Center — Did the Greeks Believe in Their Robots?",
+              "url": "https://shc.stanford.edu/arcade/interventions/did-greeks-believe-their-robots"
+            }
+          ]
+        },
+        {
+          "id": "motion-energy",
+          "title": {
+            "fr": "Mouvement, énergie et autonomie",
+            "en": "Motion, energy and autonomy"
+          },
+          "body": {
+            "fr": "Distinguer source d'énergie, transmission, commande et retour sensoriel. Un mécanisme articulé n'est pas nécessairement autonome; la mesure temporelle par écoulement n'implique pas une régulation en boucle fermée.",
+            "en": "Distinguish energy source, transmission, command and feedback. An articulated mechanism is not necessarily autonomous; flow-based timing does not imply closed-loop regulation."
+          },
+          "sources": [
+            {
+              "title": "McMaster University — Karnak clepsydra, JE 37525",
+              "url": "https://aea.physics.mcmaster.ca/index.php/en/?catid=137%3Awater-clocks&id=513%3Awco1&option=com_content&view=article"
+            },
+            {
+              "title": "Metropolitan Museum of Art — Statuette with moveable arms, 945–664 BCE",
+              "url": "https://www.metmuseum.org/art/collection/search/566713"
+            },
+            {
+              "title": "Freeth et al. — Decoding the Antikythera Mechanism (2006)",
+              "url": "https://www.nature.com/articles/nature05357"
+            }
+          ]
+        },
+        {
+          "id": "myth-workshop",
+          "title": {
+            "fr": "Atelier automatisé et vie artificielle",
+            "en": "Automated workshop and artificial life"
+          },
+          "body": {
+            "fr": "Étudier la forge homérique comme modèle narratif de production assistée, les êtres artificiels comme préfigurations et non comme plans d'ingénierie. Distinguer autonomie, intelligence incarnée, miniaturisation et intégration de tissus vivants.",
+            "en": "Study the Homeric forge as a narrative model of assisted production and artificial beings as prefigurations, not engineering plans. Distinguish autonomy, embodied intelligence, miniaturisation and integration of living tissue."
+          },
+          "sources": [
+            {
+              "title": "Homer — Iliad XVIII, forge of Hephaestus",
+              "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg001.bryant1870-eng2%3A18.360/"
+            },
+            {
+              "title": "Adrienne Mayor — Gods and Robots (2018)",
+              "url": "https://www.jstor.org/stable/j.ctvc779xn"
+            },
+            {
+              "title": "Signe Cohen — I, Yantra (2024)",
+              "url": "https://www.jstor.org/stable/jj.18255359"
+            },
+            {
+              "title": "Richard Feynman — There's Plenty of Room at the Bottom (1959–1960)",
+              "url": "https://authors.library.caltech.edu/records/gb0rq-ab484"
+            }
+          ]
+        },
+        {
+          "id": "craft-communities",
+          "title": {
+            "fr": "Associations, rites et apprentissage",
+            "en": "Associations, rites and apprenticeship"
+          },
+          "body": {
+            "fr": "Comparer inscriptions professionnelles, contextes cultuels et pratiques d'apprentissage sans présumer une organisation commune. Tlos atteste une association; Lemnos documente le culte et le renouvellement du feu. La transmission initiatique de techniques reste à démontrer.",
+            "en": "Compare professional inscriptions, cult contexts and apprenticeship without assuming a common organisation. Tlos attests an association; Lemnos documents cult and fire renewal. Initiatory transmission of techniques remains unproven."
+          },
+          "sources": [
+            {
+              "title": "Ephorate of Antiquities of Lesbos — Sanctuary of the Kabeiroi",
+              "url": "https://efales-lem.gr/en/ancient_site/%CE%B9%CE%B5%CF%81%CF%8C-%CF%84%CF%89%CE%BD-%CE%BA%CE%B1%CE%B2%CE%B5%CE%AF%CF%81%CF%89%CE%BD/"
+            },
+            {
+              "title": "Philostratus — Heroikos 53.5–7",
+              "url": "https://chs.harvard.edu/primary-source/flavius-philostratus-on-heroes/"
+            },
+            {
+              "title": "Walter Burkert — Jason, Hypsipyle, and New Fire at Lemnos (1970)",
+              "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/jason-hypsipyle-and-new-fire-at-lemnos-a-study-in-myth-and-ritual/B785B972318079A6146EFBB9F8B3DA45"
+            },
+            {
+              "title": "CAPInv. 1655 — to koinon ton chalkeon, SEG 58.1640",
+              "url": "https://ancientassociations.ku.dk/GR/viewing.php?id=1655&view=resultassoc"
+            },
+            {
+              "title": "Ilias Arnaoutoglou — Were there craftsmen associations in the Hellenistic world?",
+              "url": "https://www.academia.edu/45448942/Were_there_craftsmen_associations_in_the_Hellenistic_world_1_Ilias_N_Arnaoutoglou_Director_of_research_Academy_of_Athens_KEIED"
+            },
+            {
+              "title": "École française d’Athènes — Lemnos, Cabirion (Chloè), Beschi epigraphic corpus",
+              "url": "https://chronique.efa.gr/?id=11268&r=report"
+            }
+          ]
+        },
+        {
+          "id": "knowledge-transfer",
+          "title": {
+            "fr": "Formalisation et transfert du geste",
+            "en": "Formalisation and skill transfer"
+          },
+          "body": {
+            "fr": "Programme de recherche: documentation ouverte, acquisition consentie des démonstrations, mesures de précision, modèles de matière et validation comparative sur tâches artisanales. Aucun prototype ou essai réalisé à ce stade. Le savoir tacite reste une variable expérimentale, non un obstacle supposé absolu.",
+            "en": "Research programme: open documentation, consensual recording of demonstrations, precision measurements, material models and comparative validation on craft tasks. No prototype or experiment has been performed. Tacit knowledge remains an experimental variable, not an assumed absolute barrier."
+          },
+          "sources": [
+            {
+              "title": "Frugal Science Powered by Curiosity (2021)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222071/"
+            },
+            {
+              "title": "Aristotle — Politics I.4, 1253b–1254a",
+              "url": "https://web.mit.edu/classics/Aristotle/politics.1.one.html"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "automata-source-1",
+          "title": "Homer — Iliad XVIII, forge of Hephaestus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg001.bryant1870-eng2%3A18.360/",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-2",
+          "title": "Aristotle — Politics I.4, 1253b–1254a",
+          "url": "https://web.mit.edu/classics/Aristotle/politics.1.one.html",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-3",
+          "title": "McMaster University — Karnak clepsydra, JE 37525",
+          "url": "https://aea.physics.mcmaster.ca/index.php/en/?catid=137%3Awater-clocks&id=513%3Awco1&option=com_content&view=article",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-4",
+          "title": "Metropolitan Museum of Art — Statuette with moveable arms, 945–664 BCE",
+          "url": "https://www.metmuseum.org/art/collection/search/566713",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-5",
+          "title": "Freeth et al. — Decoding the Antikythera Mechanism (2006)",
+          "url": "https://www.nature.com/articles/nature05357",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-6",
+          "title": "Freeth et al. — A Model of the Cosmos (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33712674/",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-7",
+          "title": "Adrienne Mayor — Gods and Robots (2018)",
+          "url": "https://www.jstor.org/stable/j.ctvc779xn",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-8",
+          "title": "Signe Cohen — I, Yantra (2024)",
+          "url": "https://www.jstor.org/stable/jj.18255359",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-9",
+          "title": "Ephorate of Antiquities of Lesbos — Sanctuary of the Kabeiroi",
+          "url": "https://efales-lem.gr/en/ancient_site/%CE%B9%CE%B5%CF%81%CF%8C-%CF%84%CF%89%CE%BD-%CE%BA%CE%B1%CE%B2%CE%B5%CE%AF%CF%81%CF%89%CE%BD/",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-10",
+          "title": "Philostratus — Heroikos 53.5–7",
+          "url": "https://chs.harvard.edu/primary-source/flavius-philostratus-on-heroes/",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-11",
+          "title": "Walter Burkert — Jason, Hypsipyle, and New Fire at Lemnos (1970)",
+          "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/jason-hypsipyle-and-new-fire-at-lemnos-a-study-in-myth-and-ritual/B785B972318079A6146EFBB9F8B3DA45",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-12",
+          "title": "CAPInv. 1655 — to koinon ton chalkeon, SEG 58.1640",
+          "url": "https://ancientassociations.ku.dk/GR/viewing.php?id=1655&view=resultassoc",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-13",
+          "title": "Ilias Arnaoutoglou — Were there craftsmen associations in the Hellenistic world?",
+          "url": "https://www.academia.edu/45448942/Were_there_craftsmen_associations_in_the_Hellenistic_world_1_Ilias_N_Arnaoutoglou_Director_of_research_Academy_of_Athens_KEIED",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-14",
+          "title": "École française d’Athènes — Lemnos, Cabirion (Chloè), Beschi epigraphic corpus",
+          "url": "https://chronique.efa.gr/?id=11268&r=report",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-15",
+          "title": "Richard Feynman — There's Plenty of Room at the Bottom (1959–1960)",
+          "url": "https://authors.library.caltech.edu/records/gb0rq-ab484",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-16",
+          "title": "Frugal Science Powered by Curiosity (2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222071/",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-17",
+          "title": "University of Warwick — Hephaisteion",
+          "url": "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database2/clulbx",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-18",
+          "title": "Stanford Humanities Center — Did the Greeks Believe in Their Robots?",
+          "url": "https://shc.stanford.edu/arcade/interventions/did-greeks-believe-their-robots",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "automata-source-19",
+          "title": "E. R. Truitt — Medieval Robots (2015)",
+          "url": "https://www.pennpress.org/9780812223576/medieval-robots/",
+          "kind": {
+            "fr": "Source documentaire",
+            "en": "Documentary source"
+          },
+          "description": {
+            "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
+            "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
         }
       ]
     }

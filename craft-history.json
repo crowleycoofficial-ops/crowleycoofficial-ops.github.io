@@ -1,5 +1,5 @@
 {
-  "version": "0.3.4",
+  "version": "0.3.5",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -287,6 +287,30 @@
         {
           "title": "Heritage Crafts — Coppersmithing (objects)",
           "url": "https://heritagecrafts.org.uk/craft/coppersmithing-objects/"
+        },
+        {
+          "title": "CAPInv. 1655 — to koinon ton chalkeon, SEG 58.1640",
+          "url": "https://ancientassociations.ku.dk/GR/viewing.php?id=1655&view=resultassoc"
+        },
+        {
+          "title": "Ilias Arnaoutoglou — Were there craftsmen associations in the Hellenistic world?",
+          "url": "https://www.academia.edu/45448942/Were_there_craftsmen_associations_in_the_Hellenistic_world_1_Ilias_N_Arnaoutoglou_Director_of_research_Academy_of_Athens_KEIED"
+        },
+        {
+          "title": "Ephorate of Antiquities of Lesbos — Sanctuary of the Kabeiroi",
+          "url": "https://efales-lem.gr/en/ancient_site/%CE%B9%CE%B5%CF%81%CF%8C-%CF%84%CF%89%CE%BD-%CE%BA%CE%B1%CE%B2%CE%B5%CE%AF%CF%81%CF%89%CE%BD/"
+        },
+        {
+          "title": "Philostratus — Heroikos 53.5–7",
+          "url": "https://chs.harvard.edu/primary-source/flavius-philostratus-on-heroes/"
+        },
+        {
+          "title": "Walter Burkert — Jason, Hypsipyle, and New Fire at Lemnos (1970)",
+          "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/jason-hypsipyle-and-new-fire-at-lemnos-a-study-in-myth-and-ritual/B785B972318079A6146EFBB9F8B3DA45"
+        },
+        {
+          "title": "École française d’Athènes — Lemnos, Cabirion (Chloè), Beschi epigraphic corpus",
+          "url": "https://chronique.efa.gr/?id=11268&r=report"
         }
       ],
       "sections": [
@@ -722,6 +746,24 @@
           "refs": [
             69,
             70
+          ]
+        },
+        {
+          "title": {
+            "fr": "Confréries, cultes métallurgiques et transmission des connaissances",
+            "en": "Craft associations, metallurgical cults and knowledge transmission"
+          },
+          "body": {
+            "fr": "L'association des chalkeis de Tlos (SEG 58.1640) est attestée. À Lemnos, les Cabires et le renouvellement rituel du feu des ateliers fournissent un contexte distinct. La coexistence d'associations professionnelles et de rites ne démontre ni une caste ni une initiation technique commune. Voir Automates, mécanique d’art et robotique, campagne 0, pour le dossier comparatif. Le corpus épigraphique complet reste à examiner.",
+            "en": "The association of chalkeis at Tlos (SEG 58.1640) is attested. At Lemnos, the Kabeiroi and ritual renewal of workshop fires provide a separate context. Coexistence of professional associations and rites does not establish caste or a shared technical initiation. See Automata, mechanical arts and robotics, Campaign 0, for the comparative dossier. The complete epigraphic corpus remains to be reviewed."
+          },
+          "refs": [
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
           ]
         }
       ]
@@ -4218,6 +4260,260 @@
           "refs": [
             17,
             18
+          ]
+        }
+      ]
+    },
+    "automata-robotics": {
+      "sources": [
+        {
+          "title": "Homer — Iliad XVIII, forge of Hephaestus",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg001.bryant1870-eng2%3A18.360/"
+        },
+        {
+          "title": "Aristotle — Politics I.4, 1253b–1254a",
+          "url": "https://web.mit.edu/classics/Aristotle/politics.1.one.html"
+        },
+        {
+          "title": "McMaster University — Karnak clepsydra, JE 37525",
+          "url": "https://aea.physics.mcmaster.ca/index.php/en/?catid=137%3Awater-clocks&id=513%3Awco1&option=com_content&view=article"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Statuette with moveable arms, 945–664 BCE",
+          "url": "https://www.metmuseum.org/art/collection/search/566713"
+        },
+        {
+          "title": "Freeth et al. — Decoding the Antikythera Mechanism (2006)",
+          "url": "https://www.nature.com/articles/nature05357"
+        },
+        {
+          "title": "Freeth et al. — A Model of the Cosmos (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33712674/"
+        },
+        {
+          "title": "Adrienne Mayor — Gods and Robots (2018)",
+          "url": "https://www.jstor.org/stable/j.ctvc779xn"
+        },
+        {
+          "title": "Signe Cohen — I, Yantra (2024)",
+          "url": "https://www.jstor.org/stable/jj.18255359"
+        },
+        {
+          "title": "Ephorate of Antiquities of Lesbos — Sanctuary of the Kabeiroi",
+          "url": "https://efales-lem.gr/en/ancient_site/%CE%B9%CE%B5%CF%81%CF%8C-%CF%84%CF%89%CE%BD-%CE%BA%CE%B1%CE%B2%CE%B5%CE%AF%CF%81%CF%89%CE%BD/"
+        },
+        {
+          "title": "Philostratus — Heroikos 53.5–7",
+          "url": "https://chs.harvard.edu/primary-source/flavius-philostratus-on-heroes/"
+        },
+        {
+          "title": "Walter Burkert — Jason, Hypsipyle, and New Fire at Lemnos (1970)",
+          "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/jason-hypsipyle-and-new-fire-at-lemnos-a-study-in-myth-and-ritual/B785B972318079A6146EFBB9F8B3DA45"
+        },
+        {
+          "title": "CAPInv. 1655 — to koinon ton chalkeon, SEG 58.1640",
+          "url": "https://ancientassociations.ku.dk/GR/viewing.php?id=1655&view=resultassoc"
+        },
+        {
+          "title": "Ilias Arnaoutoglou — Were there craftsmen associations in the Hellenistic world?",
+          "url": "https://www.academia.edu/45448942/Were_there_craftsmen_associations_in_the_Hellenistic_world_1_Ilias_N_Arnaoutoglou_Director_of_research_Academy_of_Athens_KEIED"
+        },
+        {
+          "title": "École française d’Athènes — Lemnos, Cabirion (Chloè), Beschi epigraphic corpus",
+          "url": "https://chronique.efa.gr/?id=11268&r=report"
+        },
+        {
+          "title": "Richard Feynman — There's Plenty of Room at the Bottom (1959–1960)",
+          "url": "https://authors.library.caltech.edu/records/gb0rq-ab484"
+        },
+        {
+          "title": "Frugal Science Powered by Curiosity (2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222071/"
+        },
+        {
+          "title": "University of Warwick — Hephaisteion",
+          "url": "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database2/clulbx"
+        },
+        {
+          "title": "Stanford Humanities Center — Did the Greeks Believe in Their Robots?",
+          "url": "https://shc.stanford.edu/arcade/interventions/did-greeks-believe-their-robots"
+        },
+        {
+          "title": "E. R. Truitt — Medieval Robots (2015)",
+          "url": "https://www.pennpress.org/9780812223576/medieval-robots/"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "I. Périmètre et preuves",
+            "en": "I. Scope and evidence"
+          },
+          "body": {
+            "fr": "Un automate réalise une action suivant un mécanisme ou une commande; un outil transmet une action sans nécessairement être autonome. Le corpus distingue quatre statuts: objet matériel, description technique, hypothèse philosophique et préfiguration mythologique. Une analogie n'établit ni filiation ni existence d'une machine.",
+            "en": "An automaton performs an action through a mechanism or command; a tool transmits an action without necessarily being autonomous. Four evidence classes are distinguished: physical artefact, technical description, philosophical hypothesis and mythological prefiguration. Analogy establishes neither descent nor the existence of a machine."
+          },
+          "refs": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "title": {
+            "fr": "II. Préhistoire des principes mécaniques",
+            "en": "II. Prehistory of mechanical principles"
+          },
+          "body": {
+            "fr": "Rotation, articulation, levier, élasticité, stockage et transmission d'énergie précèdent l'automate. La chronologie détaillée des forets à archet, tours, soufflets et systèmes de levage reste à établir par contexte archéologique. La clepsydre de Karnak (règne d'Amenhotep III) atteste la mesure du temps par écoulement, pas nécessairement la rétroaction.",
+            "en": "Rotation, articulation, leverage, elasticity, energy storage and transmission precede automata. A detailed chronology of bow drills, wheels, bellows and lifting devices requires contextual archaeological research. The Karnak water clock (Amenhotep III) attests flow-based time measurement, not necessarily feedback."
+          },
+          "refs": [
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "III. Figures articulées égyptiennes",
+            "en": "III. Egyptian articulated figures"
+          },
+          "body": {
+            "fr": "Une figurine conservée au Metropolitan Museum, datée de 945–664 av. n.è., comporte un axe interne et une commande par fil des bras. Elle établit l'existence de la mécanique figurative bien avant les automates hellénistiques, sans démontrer une autonomie.",
+            "en": "A Metropolitan Museum figure dated 945–664 BCE has an internal axle and string-actuated arms. It establishes figurative mechanics before Hellenistic automata, without establishing autonomy."
+          },
+          "refs": [
+            4
+          ]
+        },
+        {
+          "title": {
+            "fr": "IV. La forge homérique",
+            "en": "IV. The Homeric forge"
+          },
+          "body": {
+            "fr": "Iliade XVIII, 372–379, 417–420 et 468–473: trépieds mobiles, servantes d'or dotées de facultés humaines, soufflets fonctionnant sur ordre. Le récit présente un atelier de production assisté par des dispositifs et des êtres artificiels. Il préfigure commande, robotique de service et intelligence incarnée, sans modèle physique testable.",
+            "en": "Iliad XVIII, 372–379, 417–420 and 468–473: mobile tripods, golden attendants endowed with human faculties, bellows responding to commands. The narrative presents a production workshop assisted by artificial devices and beings. It prefigures control, service robotics and embodied intelligence without supplying a testable physical model."
+          },
+          "refs": [
+            1,
+            7,
+            18
+          ]
+        },
+        {
+          "title": {
+            "fr": "V. Vie artificielle et miniaturisation",
+            "en": "V. Artificial life and miniaturisation"
+          },
+          "body": {
+            "fr": "Talos et son fluide vital, Pandore et le filet imperceptible d'Héphaïstos fournissent des analogies avec circulation artificielle, fabrication du vivant et structures ultrafines. Rien n'établit un dispositif biologique hybride réel, une échelle moléculaire ou des agents microscopiques autonomes. La conférence de Feynman constitue un repère physique moderne, distinct du récit ancien.",
+            "en": "Talos and his vital fluid, Pandora and Hephaestus' imperceptible net offer analogies with artificial circulation, fabrication of life and ultrafine structures. None establishes a real biohybrid device, molecular scale or autonomous microscopic agents. Feynman's lecture is a modern physical milestone distinct from ancient narrative."
+          },
+          "refs": [
+            7,
+            15
+          ]
+        },
+        {
+          "title": {
+            "fr": "VI. Aristote et l'automatisation du travail",
+            "en": "VI. Aristotle and the automation of labour"
+          },
+          "body": {
+            "fr": "Politique I.4: Aristote évoque des instruments exécutant ou anticipant une tâche et cite les trépieds d'Héphaïstos. Il envisage une réduction du besoin de serviteurs et d'esclaves. Il s'agit d'une expérience de pensée dans un traité qui défend par ailleurs l'esclavage, non d'une doctrine abolitionniste moderne.",
+            "en": "Politics I.4: Aristotle imagines tools executing or anticipating a task and invokes Hephaestus' tripods. He envisages reduced need for attendants and enslaved labour. This is a thought experiment within a treatise that otherwise defends slavery, not a modern abolitionist doctrine."
+          },
+          "refs": [
+            2,
+            18
+          ]
+        },
+        {
+          "title": {
+            "fr": "VII. Calcul mécanique et traditions techniques",
+            "en": "VII. Mechanical computation and technical traditions"
+          },
+          "body": {
+            "fr": "Le mécanisme d'Anticythère est un calculateur astronomique attesté par des fragments matériels et l'imagerie moderne. Les reconstructions distinguent les engrenages conservés des éléments hypothétiques. Ctésibios, Philon et Héron constituent des axes d'étude de l'hydraulique, de la pneumatique et des automates; leurs filiations précises doivent être documentées.",
+            "en": "The Antikythera mechanism is an astronomical calculator attested by material fragments and modern imaging. Reconstructions distinguish surviving gears from hypothetical elements. Ctesibius, Philo and Hero are research axes for hydraulics, pneumatics and automata; specific transmission pathways require documentation."
+          },
+          "refs": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": {
+            "fr": "VIII. Traditions chinoises et sud-asiatiques",
+            "en": "VIII. Chinese and South Asian traditions"
+          },
+          "body": {
+            "fr": "Le récit de Yan Shi dans le Liezi présente un être artificiel doté de fonctions analogues à des organes; la date narrative ne doit pas être confondue avec la compilation du texte transmis. Les récits indiens de yantra, étudiés par Cohen, documentent d'autres conceptions de l'agence artificielle. Ni l'un ni l'autre ne prouve la réalisation matérielle des êtres décrits.",
+            "en": "The Yan Shi story in the Liezi presents an artificial being with organ-like functions; the narrative date must not be confused with the compilation of the transmitted text. Indian yantra tales studied by Cohen document other conceptions of artificial agency. Neither establishes the physical construction of the beings described."
+          },
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "title": {
+            "fr": "IX. Circulations médiévales",
+            "en": "IX. Medieval circulation"
+          },
+          "body": {
+            "fr": "L'étude des traditions byzantines, arabophones et européennes doit éviter la thèse d'une disparition totale de la mécanique occidentale. Les Banū Mūsā, Al-Jazari, Su Song, les horloges astronomiques et les automates de cour constituent les prochains dossiers à documenter par éditions et objets. Une chaîne de transmission ne peut être présumée à partir de similitudes.",
+            "en": "Study of Byzantine, Arabic-speaking and European traditions must avoid claiming that Western mechanics disappeared entirely. The Banu Musa, al-Jazari, Su Song, astronomical clocks and court automata are next research dossiers requiring editions and objects. Transmission cannot be inferred merely from resemblance."
+          },
+          "refs": [
+            19,
+            7
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. Héphaïstos, Athéna et les communautés artisanales",
+            "en": "X. Hephaestus, Athena and craft communities"
+          },
+          "body": {
+            "fr": "L'Héphaïstéion athénien et les célébrations artisanales fournissent un cadre de recherche sur le lien entre métier et culte civique. Le koinon des chalkeis de Tlos (SEG 58.1640, IIe siècle av. n.è.) atteste une association de métallurgistes administrant une fondation. Le terme proto-guilde est une analogie institutionnelle, pas la preuve d'une caste, d'un monopole professionnel ou d'une initiation secrète.",
+            "en": "The Athenian Hephaisteion and craft celebrations provide a research context for the relationship between occupation and civic cult. The koinon of the chalkeis at Tlos (SEG 58.1640, second century BCE) attests a metalworkers' association administering an endowment. Proto-guild is an institutional analogy, not evidence of caste, professional monopoly or secret initiation."
+          },
+          "refs": [
+            12,
+            13,
+            17
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. Cabires et renouvellement du feu à Lemnos",
+            "en": "XI. Kabeiroi and renewal of fire on Lemnos"
+          },
+          "body": {
+            "fr": "Le sanctuaire de Chloï comporte des structures cultuelles et un corpus épigraphique. Philostrate, Heroikos 53.5–7, relate l'interruption puis le renouvellement des feux de l'île, dont ceux des ateliers. Burkert analyse le rite en 1970. Les liens mythologiques entre Cabires et Héphaïstos n'établissent ni une initiation réservée aux métallurgistes ni la transmission de secrets techniques. Le rapport de fouilles et le corpus de Beschi restent à dépouiller intégralement.",
+            "en": "The Chloi sanctuary contains cult structures and an epigraphic corpus. Philostratus, Heroikos 53.5–7, describes the interruption and renewal of the island's fires, including workshops. Burkert analyses the rite in 1970. Mythological links between Kabeiroi and Hephaestus establish neither a metalworker-only initiation nor transmission of technical secrets. The excavation report and Beschi corpus still require full review."
+          },
+          "refs": [
+            9,
+            10,
+            11,
+            14
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. Transmission du savoir à l'époque numérique",
+            "en": "XII. Knowledge transmission in the digital age"
+          },
+          "body": {
+            "fr": "Orientation de recherche Lux Ferox: le savoir-faire situé des artisans, associé aux publications ouvertes, à la simulation et à l'IA, peut réduire le coût de reconstruction indépendante et de transmission d'un procédé. Distinguer compétence pratique, documentation, droits, accès aux instruments et validation expérimentale. La disparition universelle du secret industriel reste une hypothèse non démontrée. Priorité: rendre explicites les connaissances consenties par les praticiens et mesurer la reproductibilité, sans confondre accès à une information et capacité de production.",
+            "en": "Lux Ferox research direction: situated craft skill combined with open publications, simulation and AI may reduce the cost of independent reconstruction and transmission of a process. Distinguish practical competence, documentation, rights, access to instruments and experimental validation. Universal disappearance of industrial secrecy remains unproven. Priority: formalise knowledge shared voluntarily by practitioners and measure reproducibility without equating information access with production capability."
+          },
+          "refs": [
+            16,
+            13
           ]
         }
       ]
