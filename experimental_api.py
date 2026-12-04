@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import math
 import re
 from pathlib import Path
 
@@ -48,7 +49,11 @@ def decode(raw):
         return result
     def invalid(value):
         raise ValueError("nonfinite JSON value: " + value)
-    return json.loads(raw.decode("utf-8"), object_pairs_hook=pairs, parse_constant=invalid)
+    def finite_float(value):
+        number = float(value)
+        require(math.isfinite(number), "nonfinite JSON number: " + value)
+        return number
+    return json.loads(raw.decode("utf-8"), object_pairs_hook=pairs, parse_constant=invalid, parse_float=finite_float)
 
 def valid_hash(value):
     return isinstance(value, str) and re.fullmatch(r"[a-f0-9]{64}", value) is not None
@@ -128,6 +133,7 @@ def negative_checks(source):
         raise RuntimeError("negative test unexpectedly accepted")
     rejects(lambda: decode(b'{"x":1,"x":2}'))
     rejects(lambda: decode(b'{"x":NaN}'))
+    rejects(lambda: decode(b'{"x":1e999}'))
     rejects(lambda: verify_artifact(b"changed", {"bytes": 7, "sha256": sha256(b"initial")}))
     rejects(lambda: validate_dataset({"api_version": "9.0.0", "kind": "physical", "source": source, "data": {}}, "physical", source))
     rejects(lambda: validate_dataset({"api_version": VERSION, "kind": "physical", "source": source}, "physical", source))
