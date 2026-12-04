@@ -4,30 +4,164 @@ import base64, hashlib, zipfile
 
 EVENT_PHOTO='assets/whipsfromchaos/fosse-aux-lions-photo.webp'
 
-# Documentary views of the event space; archives remain unmodified.
+# Public documentary gallery, drawn from the supplied event recordings.
 EVENT_CLIPS = [
-    ('fosse-aux-lions-11.mp4', 'c32413efe35d50abc3d235d70fe92667642e3f084cdec4e1ab4aa65e2984f0f2', 368, 640, 'Vue de la salle et des participants', 'View of the hall and participants'),
-    ('fosse-aux-lions-15.mp4', 'a66696dae24fc19c95e5699d5842f2230eb58ef387a90aa85205b13331cabed6', 640, 368, 'Ambiance du tournoi AMHE', 'HEMA tournament atmosphere'),
+  [
+    "01",
+    "fosse-aux-lions-01.mp4",
+    "c9b573b1978805227ad4e107d58c955f61f5ea094e5b5bd0b441a40fc8e9f830",
+    640,
+    368,
+    "Démonstration dans la salle du tournoi",
+    "Demonstration in the tournament hall"
+  ],
+  [
+    "02",
+    "fosse-aux-lions-03.mp4",
+    "9dc5910502f700d0df99a5a40afd435da42fee2d5f34339f795de13b8a59f88d",
+    368,
+    640,
+    "Séquence individuelle de maniement",
+    "Individual whip performance"
+  ],
+  [
+    "02",
+    "fosse-aux-lions-04.mp4",
+    "5e3eb0b2c1996df2005605d1dcf7fc021753ac76f9fc04eb14e3d459ba1a5bbe",
+    368,
+    640,
+    "Démonstration individuelle",
+    "Individual demonstration"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-10.mp4",
+    "5a62b435210763e31fdd441b963c869e049277833e878292daeded43a7c3a9e0",
+    368,
+    640,
+    "Démonstration en tenue de protection",
+    "Demonstration in protective clothing"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-11.mp4",
+    "c32413efe35d50abc3d235d70fe92667642e3f084cdec4e1ab4aa65e2984f0f2",
+    368,
+    640,
+    "Vue de la salle et des participants",
+    "View of the hall and participants"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-12.mp4",
+    "67499cc2a0584a6b63b56fb9d391c606a0793255f2ba4e724d79cd9ff1d20381",
+    368,
+    640,
+    "Séquence de l’atelier",
+    "Workshop footage"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-13.mp4",
+    "8a76c4edcf7e088107155a938d36b8bb2c6b97c6ca5ec742dd5ca03ff2dde631",
+    368,
+    640,
+    "Démonstration individuelle",
+    "Individual demonstration"
+  ],
+  [
+    "02",
+    "fosse-aux-lions-14.mp4",
+    "5b61c82d447a1ba4aff93840675041e6055c0472c423ca9f338cebf493fb6f9d",
+    640,
+    368,
+    "Vue panoramique de l’atelier",
+    "Wide view of the workshop"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-15.mp4",
+    "a66696dae24fc19c95e5699d5842f2230eb58ef387a90aa85205b13331cabed6",
+    640,
+    368,
+    "Ambiance du tournoi AMHE",
+    "HEMA tournament atmosphere"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-16.mp4",
+    "4cae4aa04ad3b558178de56df229e89d7ad1771cbf617ce2edf3918081a259c5",
+    640,
+    368,
+    "Démonstration dans le gymnase",
+    "Demonstration in the sports hall"
+  ],
+  [
+    "02",
+    "fosse-aux-lions-17.mp4",
+    "9584ee78f89cff04737a1ef443e5c3a4bbf1e010dd28df33ddca09c4f180de9f",
+    640,
+    368,
+    "Séquence individuelle de démonstration",
+    "Individual demonstration footage"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-18.mp4",
+    "c805ae6eda17f80c96f12cd697e75f91283cfd055ee13853eb20ce9ce647795f",
+    640,
+    368,
+    "Vue d’ensemble de l’espace de pratique",
+    "Wide view of the practice area"
+  ],
+  [
+    "02",
+    "fosse-aux-lions-19.mp4",
+    "fe044100fb32e13fa3850192d788cfa457d9214d33fa03256bfbcd668423f833",
+    640,
+    368,
+    "Séquences de démonstration individuelle",
+    "Individual demonstration footage"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-20.mp4",
+    "95d855252ec4ca83f3c060053ecc54ac597689c0e0e4d3e18c7c7fe6e3efad2c",
+    640,
+    368,
+    "Démonstration publique",
+    "Public demonstration"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-21.mp4",
+    "2b3c523b17db6f5d05d73f784b26d35dd73ebbc3c3570becfb2e27b91b0dc1ca",
+    640,
+    368,
+    "Vue d’ensemble de la rencontre",
+    "Wide view of the gathering"
+  ]
 ]
 
 def publish_event_clips(root,out):
-    archive=root/'fosse-aux-lions-videos-01.zip'
-    with zipfile.ZipFile(archive) as z:
-        for name, digest, width, height, fr, en in EVENT_CLIPS:
+    for archive,name,digest,width,height,fr,en in EVENT_CLIPS:
+        with zipfile.ZipFile(root/('fosse-aux-lions-videos-'+archive+'.zip')) as z:
             data=z.read(name)
-            assert hashlib.sha256(data).hexdigest()==digest, name
-            target=out/'assets'/'whipsfromchaos'/name
-            target.parent.mkdir(parents=True,exist_ok=True)
-            target.write_bytes(data)
+        assert hashlib.sha256(data).hexdigest()==digest, name
+        target=out/'assets'/'whipsfromchaos'/name
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_bytes(data)
 
 def render_event_clips(l,d,local):
     fr=l=='fr'
     cards=[]
-    for name,digest,w,ht,caption_fr,caption_en in EVENT_CLIPS:
+    for archive,name,digest,w,ht,caption_fr,caption_en in EVENT_CLIPS:
         path=h(local(d,'assets/whipsfromchaos/'+name))
         caption=h(caption_fr if fr else caption_en)
-        cards.append(f'<figure><video controls playsinline preload="none" width="{w}" height="{ht}" style="max-width:100%;height:auto" aria-label="{caption}"><source src="{path}" type="video/mp4">{"Vidéo MP4" if fr else "MP4 video"}</video><figcaption>{caption}</figcaption></figure>')
-    return '<div class="grid">'+''.join(cards)+'</div>'
+        cards.append(f'<figure class="card"><video controls playsinline preload="none" width="{w}" height="{ht}" style="display:block;width:100%;height:auto;max-height:420px;aspect-ratio:{w}/{ht};background:#111" aria-label="{caption}"><source src="{path}" type="video/mp4">{"Vidéo MP4" if fr else "MP4 video"}</video><figcaption>{caption}</figcaption></figure>')
+    title="Galerie vidéo — La Fosse aux Lions" if fr else "Video gallery — La Fosse aux Lions"
+    intro="Démonstrations publiques et vues de la rencontre AMHE à Écully. L’enseignement pratique se déroule en présentiel." if fr else "Public demonstrations and views of the HEMA event in Écully. Practical teaching takes place in person."
+    return f'<section class="section" id="videos"><h2>{title}</h2><p>{intro}</p><p>{len(cards)} {"vidéos" if fr else "videos"}</p><div class="grid">'+''.join(cards)+'</div></section>'
 
 def publish_event_photo(root,out):
     photo=base64.b64decode((root/'event-photo.webp.b64').read_text().strip(),validate=True)
@@ -124,8 +258,8 @@ PAGES=[
           "en": "Practice context"
         },
         "text": {
-          "fr": "Les activités présentant un risque de blessure exigent un encadrement adapté et le respect des personnes et des règles applicables. Cette notice ne présente ni programme de combat ni calendrier de stages.",
-          "en": "Activities involving injury risk require appropriate supervision, respect for others and applicable rules. This record presents neither a combat curriculum nor a course schedule."
+          "fr": "Les démonstrations publiques documentent la pratique des arts martiaux historiques européens et la transmission d’un patrimoine gestuel. L’enseignement pratique se déroule en présentiel, dans un cadre encadré.",
+          "en": "Public demonstrations document European historical martial arts and the transmission of movement heritage. Practical teaching takes place in person, under supervision."
         }
       }
     ],
@@ -229,12 +363,17 @@ def render(l,x,d,local):
     if x['slug']=='craft/whipmaking/practice':
         body+=f'<section class="section"><h2>La Fosse aux Lions — Lyon AMHE, Écully</h2><p>{"François Mathieu rapporte être intervenu lors de La Fosse aux Lions, organisée par Lyon AMHE à Écully. Une affiche nominative et une transcription d’une annonce publique de Lyon AMHE, communiquées par l’auteur, présentent son atelier « Introduction au maniement du fouet » et le désignent comme fabricant. Ces pièces documentent l’annonce de l’intervention ; la publication originale, sa date et la réalisation effective restent à vérifier indépendamment." if fr else "François Mathieu reports having participated at La Fosse aux Lions, organized by Lyon AMHE in Écully. A named event poster and a transcription of a public Lyon AMHE announcement, supplied by the author, describe his introductory whip workshop and identify him as a maker. These records document the announced appearance; the original publication, its date and actual delivery remain to be independently verified."}</p><p><a href="https://www.lyonamhe.fr/">Lyon AMHE — {"site officiel" if fr else "official website"} ↗</a> · <a href="https://www.facebook.com/LyonAMHE">Lyon AMHE — Facebook ↗</a></p></section>'
     if x['slug']=='craft/whipmaking/practice':
-        body+=f'<section class="section"><h2>{"Archives photographiques et audiovisuelles" if fr else "Photographic and audiovisual archives"}</h2><figure><img src="{h(local(d,EVENT_PHOTO))}" width="240" height="320" loading="lazy" alt="{"Photographie documentaire dans une salle de sport, avec matériel présenté sur une table" if fr else "Documentary photograph in a sports hall, with equipment displayed on a table"}"><figcaption>{"Photographie communiquée par l’auteur ; date et crédit photographique non établis." if fr else "Photograph supplied by the author; date and photographer credit not established."}</figcaption></figure><p>{"Le fonds communiqué comprend 21 séquences vidéo distinctes, d’une durée cumulée de 3 min 28 s environ, et une photographie. Deux courts extraits d’ambiance sont présentés ci-dessous ; les autres séquences sont conservées dans le fonds d’origine. L’inventaire technique des fichiers ne constitue pas une attestation indépendante de leur date ni de leur provenance." if fr else "The supplied archive contains 21 distinct video recordings totaling approximately 3 min 28 s, and one photograph. Two short documentary views are presented below; the other recordings remain in the original archive. Technical inventory of the files does not independently establish their date or provenance."}</p></section>'
+        body+=f'<section class="section"><h2>{"La rencontre en images" if fr else "The event in pictures"}</h2><figure><img src="{h(local(d,EVENT_PHOTO))}" width="240" height="320" loading="lazy" alt="{"Photographie documentaire dans une salle de sport, avec matériel présenté sur une table" if fr else "Documentary photograph in a sports hall, with equipment displayed on a table"}"><figcaption>{"Photographie communiquée par l’auteur ; date et crédit photographique non établis." if fr else "Photograph supplied by the author; date and photographer credit not established."}</figcaption></figure><p>{"La galerie présente une sélection de vidéos originales de la rencontre et une photographie. Le corpus réunit des témoignages audiovisuels du patrimoine martial vivant. Date exacte et crédit photographique restent à confirmer." if fr else "The gallery presents a selection of original footage from the event and one photograph. These audiovisual records document living martial heritage. Exact date and photographer credit remain unconfirmed."}</p></section>'
         body+=render_event_clips(l,d,local)
     links=''.join(f'<li><a href="{h(local(d,l+"/"+r))}">{h(LABELS[r][l])}</a></li>' for r in x['related'])
     return body+f'<section class="section"><h2>{"Ressources connexes" if fr else "Related resources"}</h2><ul>{links}</ul></section>'
 
 def audit(out,urls,base):
+    for archive,name,digest,w,ht,fr,en in EVENT_CLIPS:
+        assert hashlib.sha256((out/'assets'/'whipsfromchaos'/name).read_bytes()).hexdigest()==digest
+    for lang in ('fr','en'):
+        rendered=(out/lang/'craft/whipmaking/practice/index.html').read_text(encoding='utf-8')
+        assert rendered.count('<video controls')==len(EVENT_CLIPS)
     for x in PAGES:
         for l in ('fr','en'):
             route=x['slug']
