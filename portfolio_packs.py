@@ -9,9 +9,15 @@ MAX_EXPANDED = 100_000_000
 MAX_IMAGE = 8_000_000
 MAX_ENTRIES = 1000
 
+def gallery_categories(data):
+    return data['trades'] + data.get('gallery_only', [])
+
 def load_packs(root, data):
     directory = root / 'assets' / 'portfolio'
-    trades = {t['slug']: t for t in data['trades']}
+    data['gallery_only'] = [{'slug':'painting','title':{'fr':'Peinture et arts picturaux','en':'Painting and pictorial arts'},'portfolio':[]}]
+    trades = {t['slug']: t for t in gallery_categories(data)}
+    if len(trades) != len(gallery_categories(data)):
+        raise ValueError('Duplicate gallery category')
     seen = {a['file'] for t in trades.values() for a in t.get('portfolio', [])}
     for path in sorted(directory.glob('portfolio-*.zip')):
         if path.stat().st_size > MAX_PACK:
