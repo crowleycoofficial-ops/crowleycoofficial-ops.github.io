@@ -1,3 +1,4 @@
+import experimental_api
 """Static bilingual discovery layer for the public heritage corpus."""
 from html import escape as h
 import json
@@ -3272,7 +3273,7 @@ def render_convergence(l,craft,idx,local,d):
         rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
     rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
     plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
-    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)+render_design(l,data,local,d)+render_industrial(l,data,local,d)+render_integration(l,data,local,d)
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a> · <a href="{h(local(d,"api/v1/index.json"))}">{"API expérimentale" if fr else "Experimental API"} v1</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)+render_design(l,data,local,d)+render_industrial(l,data,local,d)+render_integration(l,data,local,d)
 
 def records(craft,history):
     result=[]
@@ -3300,6 +3301,7 @@ def landmarks(history):
 def write_index(out,craft,history):
     payload=dict(version='0.16.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
+    experimental_api.write_bundle(out,payload)
     return payload
 def hub(l,local,d):
     return '<nav class="discovery-nav" aria-label="Documentation">'+''.join(f'<a href="{h(local(d,l+"/craft/"+slug))}"'+(' aria-current="page"' if d.name==slug else '')+f'>{h(v[0 if l=="fr" else 1])}</a>' for slug,v in ROUTES.items())+'</nav>'
