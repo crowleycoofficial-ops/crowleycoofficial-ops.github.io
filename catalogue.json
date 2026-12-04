@@ -401,6 +401,25 @@
       "overview": {
         "fr": "Une enquête documentaire sur les institutions qui recueillent, évaluent et communiquent les informations relatives aux OVNI/UAP. Le propos examine les rapports entre témoignages, qualité des preuves, secret institutionnel et interprétation, sans assimiler une observation inexpliquée à une origine démontrée.",
         "en": "A documentary investigation of the institutions that collect, assess and communicate information about UFOs/UAPs. It examines testimony, evidence quality, institutional secrecy and interpretation, without treating an unexplained observation as proof of its origin."
+      },
+      "covers": {
+        "pack": "book-covers-agency-wars.zip",
+        "en": {
+          "file": "agency-wars-en.webp",
+          "sha256": "99f57de6a2e8d4aaaf46d2cf6a3c09d7c6682093c1bff9185d2c0176f1a2695e",
+          "width": 1024,
+          "height": 1536
+        },
+        "fr": {
+          "file": "agency-wars-fr.webp",
+          "sha256": "45e94a49010d7805e168e4a30354a778d073a08bd89a87ff4a6dbba6ee04e171",
+          "width": 1024,
+          "height": 1536
+        }
+      },
+      "cover_note": {
+        "fr": "Couvertures française et anglaise fournies par l’auteur.",
+        "en": "French and English cover artwork supplied by the author."
       }
     },
     {
