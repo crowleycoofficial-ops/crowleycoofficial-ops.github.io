@@ -3551,6 +3551,569 @@
       "date": "2026-12-04",
       "version": "1.0",
       "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-049",
+      "slug": "profilage-comptage-operations",
+      "book": "daemon",
+      "title": {
+        "fr": "Profilage logiciel et comptage des opérations",
+        "en": "Software profiling and operation counts"
+      },
+      "description": {
+        "fr": "Distinguer appels, opérations élémentaires et durée mesurée.",
+        "en": "Distinguishing calls, elementary operations and elapsed time."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Instrumentation",
+            "en": "Instrumentation"
+          },
+          "text": {
+            "fr": "Un profileur déterministe de Python enregistre les appels et leur durée. Le coût du profileur lui-même doit être distingué de celui du programme. Compter une opération explicitement définie offre un contrôle indépendant des fluctuations de l'horloge.",
+            "en": "A deterministic Python profiler records calls and timing. Profiler overhead must be distinguished from program cost. Counting an explicitly defined operation provides a check independent of clock fluctuations."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-009",
+            "en": "Case LF-LAB-009"
+          },
+          "text": {
+            "fr": "Le banc compte les additions d'une somme itérative des entiers de 1 à n, pour n=4, 8 et 16. Les nombres d'additions attendus sont 4, 8 et 16 et les sommes 10, 36 et 136. Le compteur est incrémenté au moment de chaque addition.",
+            "en": "The bench counts additions in an iterative sum of integers 1 through n, for n=4, 8 and 16. Expected addition counts are 4, 8 and 16 and sums are 10, 36 and 136. The counter increments at each addition."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Interprétation",
+            "en": "Interpretation"
+          },
+          "text": {
+            "fr": "Le nombre d'additions décrit cette implémentation et non les instructions exécutées par le processeur. Pour mesurer la durée, répéter les essais dans un environnement documenté et publier les valeurs brutes. Les temps ne doivent pas être comparés à une constante universelle.",
+            "en": "Addition count describes this implementation rather than processor instructions. To measure duration, repeat trials in a documented environment and publish raw values. Timings should not be compared to a universal constant."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Comptage pédagogique ; pas de benchmark de performance de DÆMON.",
+        "en": "Educational operation counting; no DÆMON performance benchmark."
+      },
+      "sources": [
+        {
+          "title": "Python — The Python Profilers",
+          "url": "https://docs.python.org/3.10/library/profile.html"
+        },
+        {
+          "title": "Python — timeit",
+          "url": "https://docs.python.org/3/library/timeit.html"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-050",
+      "slug": "validation-arithmetique-exacte",
+      "book": "daemon",
+      "title": {
+        "fr": "Complexité empirique et validation arithmétique",
+        "en": "Empirical complexity and arithmetic validation"
+      },
+      "description": {
+        "fr": "Contrôler une croissance quadratique par un compteur indépendant.",
+        "en": "Checking quadratic growth with an independent counter."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Modèle",
+            "en": "Model"
+          },
+          "text": {
+            "fr": "Une boucle imbriquée parcourant toutes les paires d'indices d'un carré de côté n effectue n² visites. Cette quantité peut être comparée à une référence analytique. Les profils temporels dépendent cependant de l'environnement et de l'instrumentation.",
+            "en": "Nested loops visiting all index pairs of an n-by-n square perform n² visits. This count can be compared with an analytical reference. Timing profiles nevertheless depend on environment and instrumentation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-010",
+            "en": "Case LF-LAB-010"
+          },
+          "text": {
+            "fr": "Pour n=3, 6 et 12, le compteur attendu vaut 9, 36 et 144. Doubler n multiplie le nombre de visites par quatre. Le programme utilise un comptage effectif des passages, non un calcul direct de n² comme résultat observé.",
+            "en": "For n=3, 6 and 12, expected counts are 9, 36 and 144. Doubling n quadruples visits. The program counts actual loop iterations rather than directly calculating n² as its observed result."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Limites empiriques",
+            "en": "Empirical limitations"
+          },
+          "text": {
+            "fr": "Quelques tailles de données ne démontrent pas à elles seules une loi asymptotique. Un chronométrage distinct peut être exécuté avec timeit, en précisant répétitions et plateforme. L'échec d'un contrôle fonctionnel doit rester distinct d'une variation de durée.",
+            "en": "A few input sizes do not prove an asymptotic law on their own. Separate timings may be run with timeit, specifying repetitions and platform. Functional check failures must remain distinct from timing variation."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Boucles pédagogiques, sans mesure de consommation ou capacité industrielle.",
+        "en": "Teaching loops, without energy or industrial capacity measurement."
+      },
+      "sources": [
+        {
+          "title": "Python — timeit",
+          "url": "https://docs.python.org/3/library/timeit.html"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-051",
+      "slug": "series-temporelles-publications",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Séries temporelles des publications",
+        "en": "Publication time series"
+      },
+      "description": {
+        "fr": "Agréger les notices par année en conservant les dates manquantes.",
+        "en": "Aggregating records by year while retaining missing dates."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Date et précision",
+            "en": "Date and precision"
+          },
+          "text": {
+            "fr": "OpenAlex distingue notamment la date de publication et sa précision. Une date complétée par défaut ne doit pas être interprétée comme un jour attesté. Conserver la précision d'origine permet d'éviter une chronologie artificiellement détaillée.",
+            "en": "OpenAlex distinguishes publication date and its precision. A default-filled date should not be interpreted as a documented day. Retaining original precision avoids artificially detailed chronology."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-011",
+            "en": "Case LF-LAB-011"
+          },
+          "text": {
+            "fr": "Sur six notices fictives datées [2020,2021,2021,2023,2023,null], les effectifs pour 2020 à 2023 sont [1,2,0,2] et une date manque. L'année sans notice est représentée explicitement dans le périmètre fictif.",
+            "en": "For six fictional records dated [2020,2021,2021,2023,2023,null], counts from 2020 through 2023 are [1,2,0,2] with one missing date. The year without a record is explicit in the fictional scope."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Couverture",
+            "en": "Coverage"
+          },
+          "text": {
+            "fr": "Une série doit préciser la fenêtre d'observation et les critères de sélection. Une absence dans une base ne signifie pas absence de publications dans le monde. Une révision des notices peut modifier les résultats.",
+            "en": "A series must specify its observation window and selection criteria. Absence from a database does not mean no publications exist worldwide. Record revisions can change results."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Corpus fictif, aucune collecte de publications réelles.",
+        "en": "Fictional corpus, no real publication collection."
+      },
+      "sources": [
+        {
+          "title": "OpenAlex — Works attributes",
+          "url": "https://help.openalex.org/data/works/attributes/"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-052",
+      "slug": "flux-citations-documentaires",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Visualisation des relations de citation",
+        "en": "Visualization of citation relationships"
+      },
+      "description": {
+        "fr": "Construire une matrice documentaire sans inférer un transfert causal.",
+        "en": "Building a documentary matrix without inferring causal transfer."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Relation orientée",
+            "en": "Directed relation"
+          },
+          "text": {
+            "fr": "Une citation est une relation documentaire orientée entre deux notices. Les références appariées dans OpenAlex dépendent de la couverture de sa base. Une citation peut signaler une discussion, une critique ou une référence méthodologique.",
+            "en": "A citation is a directed documentary relation between two records. Matched references in OpenAlex depend on database coverage. A citation may indicate discussion, criticism or methodological reference."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-012",
+            "en": "Case LF-LAB-012"
+          },
+          "text": {
+            "fr": "Dans un graphe fictif de trois publications A, B, C, les arêtes A→B, A→C, B→C donnent les degrés entrants [0,1,2] et sortants [2,1,0]. Le banc compte les arêtes et construit une matrice d'adjacence binaire.",
+            "en": "In a fictional graph of three publications A, B, C, edges A→B, A→C, B→C yield indegrees [0,1,2] and outdegrees [2,1,0]. The bench counts edges and constructs a binary adjacency matrix."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Prudence",
+            "en": "Caution"
+          },
+          "text": {
+            "fr": "La direction d'une citation n'est pas une mesure de flux matériel ni une preuve de transmission intellectuelle. Les résultats décrivent seulement le graphe observé, à la date et dans le périmètre indiqués.",
+            "en": "Citation direction is not a measure of material flow or proof of intellectual transmission. Results describe only the observed graph at the stated date and scope."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Graphe de publications fictives, sans cartographie d'organisations réelles.",
+        "en": "Fictional publication graph, without mapping real organizations."
+      },
+      "sources": [
+        {
+          "title": "OpenAlex — Citations",
+          "url": "https://help.openalex.org/data/works/citations/"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-053",
+      "slug": "spectre-discret-son-synthetique",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Analyse spectrale d'un signal sonore synthétique",
+        "en": "Spectral analysis of a synthetic audio signal"
+      },
+      "description": {
+        "fr": "Introduire la transformée de Fourier discrète sur une tonalité pédagogique.",
+        "en": "Introducing the discrete Fourier transform with a teaching tone."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Transformée discrète",
+            "en": "Discrete transform"
+          },
+          "text": {
+            "fr": "La DFT décompose une suite finie en coefficients associés à des fréquences discrètes. Pour une suite réelle, les coefficients possèdent une symétrie conjuguée. Le choix de normalisation doit être explicite.",
+            "en": "The DFT decomposes a finite sequence into coefficients associated with discrete frequencies. For a real sequence, coefficients have conjugate symmetry. The normalization choice must be explicit."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-013",
+            "en": "Case LF-LAB-013"
+          },
+          "text": {
+            "fr": "Le banc utilise une séquence fictive de huit échantillons [1,0,-1,0,1,0,-1,0]. Sa DFT non normalisée présente deux coefficients de module 4 aux indices 2 et 6, les autres étant nuls à la tolérance numérique près. Les modules calculés sont comparés à ces références.",
+            "en": "The bench uses a fictional eight-sample sequence [1,0,-1,0,1,0,-1,0]. Its unnormalized DFT has two coefficients of magnitude 4 at indices 2 and 6, with the others zero within numerical tolerance. Computed magnitudes are compared with these references."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Portée",
+            "en": "Scope"
+          },
+          "text": {
+            "fr": "Ce signal périodique artificiel est un contrôle mathématique. Des acquisitions réelles exigeraient de documenter les conditions de mesure, le bruit et les transformations. Une raie spectrale ne démontre pas à elle seule une cause physique.",
+            "en": "This artificial periodic signal is a mathematical check. Real recordings would require documentation of measurement conditions, noise and transformations. A spectral line alone does not establish a physical cause."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Signal jouet sans données de capteur réel, ni détection ou suivi d'objet.",
+        "en": "Toy signal with no real sensor data, object detection or tracking."
+      },
+      "sources": [
+        {
+          "title": "SciPy — Discrete Fourier Transforms",
+          "url": "https://docs.scipy.org/doc/scipy/tutorial/fft.html"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-054",
+      "slug": "parseval-validation-spectrale",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Identité de Parseval et cohérence numérique",
+        "en": "Parseval identity and numerical consistency"
+      },
+      "description": {
+        "fr": "Contrôler l'accord entre deux représentations d'une suite.",
+        "en": "Checking agreement between two representations of a sequence."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Identité",
+            "en": "Identity"
+          },
+          "text": {
+            "fr": "Pour une DFT non normalisée de N échantillons, la somme des carrés des modules temporels égale la somme des carrés des modules spectraux divisée par N. Ce contrôle vérifie la cohérence de la normalisation numérique.",
+            "en": "For an unnormalized DFT of N samples, the sum of squared time-domain magnitudes equals the sum of squared spectral magnitudes divided by N. This check assesses consistency of numerical normalization."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-014",
+            "en": "Case LF-LAB-014"
+          },
+          "text": {
+            "fr": "Pour la suite fictive [1,2,3,4], la somme des carrés temporelle vaut 30. La somme spectrale divisée par quatre doit également valoir 30. Les résultats flottants sont comparés avec une tolérance absolue de 10⁻⁹.",
+            "en": "For the fictional sequence [1,2,3,4], the time-domain sum of squares is 30. The spectral sum divided by four must also equal 30. Floating-point results are compared with an absolute tolerance of 10⁻⁹."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Limites",
+            "en": "Limits"
+          },
+          "text": {
+            "fr": "La conservation de cette grandeur mathématique ne valide ni une calibration, ni l'origine d'un signal. Elle sert de contrôle interne complémentaire à des vecteurs de référence indépendants.",
+            "en": "Conservation of this mathematical quantity validates neither calibration nor signal origin. It is an internal consistency check complementary to independent reference vectors."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Calcul sur données fictives, sans analyse d'un événement UAP.",
+        "en": "Calculation on fictional data, without analysis of a UAP event."
+      },
+      "sources": [
+        {
+          "title": "SciPy — Discrete Fourier Transforms",
+          "url": "https://docs.scipy.org/doc/scipy/tutorial/fft.html"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-055",
+      "slug": "calibration-virtuelle-mire",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Calibration virtuelle d'une mire patrimoniale",
+        "en": "Virtual calibration of a heritage reference chart"
+      },
+      "description": {
+        "fr": "Vérifier une relation affine sur des repères géométriques fictifs.",
+        "en": "Checking an affine relationship on fictional geometric references."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Relation affine",
+            "en": "Affine relation"
+          },
+          "text": {
+            "fr": "Une calibration linéaire représente la réponse d'un instrument par une pente et une ordonnée à l'origine. Le NIST décrit le rôle des étalons et de la validation des résidus. Une relation exacte dans une simulation ne constitue pas un étalonnage réel.",
+            "en": "Linear calibration represents instrument response by a slope and intercept. NIST describes reference standards and residual validation. An exact relationship in simulation is not real calibration."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-015",
+            "en": "Case LF-LAB-015"
+          },
+          "text": {
+            "fr": "Sur une mire fictive plane, les valeurs x=[0,1,2,3,4] et y=[2,5,8,11,14] définissent y=3x+2. Le banc calcule par moindres carrés la pente 3, l'ordonnée 2 et les cinq résidus nuls avec des fractions exactes.",
+            "en": "On a fictional planar chart, x=[0,1,2,3,4] and y=[2,5,8,11,14] define y=3x+2. The bench computes slope 3, intercept 2 and five zero residuals by least squares using exact fractions."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Validation indépendante",
+            "en": "Independent validation"
+          },
+          "text": {
+            "fr": "Une mire numérique sert à contrôler le calcul. Un instrument physique nécessite des références appropriées, des répétitions et une estimation d'incertitude. Les résidus nuls d'un exemple construit ne prouvent pas une exactitude absolue.",
+            "en": "A digital chart checks computation. A physical instrument requires appropriate references, repetitions and uncertainty estimates. Zero residuals in a constructed example do not prove absolute accuracy."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Mire générique sans géométrie d'objet artisanal réel.",
+        "en": "Generic chart without geometry of an actual craft object."
+      },
+      "sources": [
+        {
+          "title": "NIST — Models for instrument calibration",
+          "url": "https://itl.nist.gov/div898/handbook/mpc/section3/mpc361.htm"
+        },
+        {
+          "title": "NIST — Linear Least Squares Regression",
+          "url": "https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-056",
+      "slug": "serie-climatique-conservation",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Séries climatiques et conservation préventive",
+        "en": "Climate series and preventive conservation"
+      },
+      "description": {
+        "fr": "Décrire des observations environnementales synthétiques sans prescrire de traitement.",
+        "en": "Describing synthetic environmental observations without prescribing treatment."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Suivi",
+            "en": "Monitoring"
+          },
+          "text": {
+            "fr": "L'Institut canadien de conservation distingue les conditions climatiques et les fluctuations selon les collections. Un relevé doit documenter l'unité, le lieu, la période et les éventuelles données manquantes. La moyenne seule ne décrit pas les variations.",
+            "en": "The Canadian Conservation Institute distinguishes climate conditions and fluctuations by collection. Records should document units, location, period and missing data. The mean alone does not describe variation."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-016",
+            "en": "Case LF-LAB-016"
+          },
+          "text": {
+            "fr": "Une série fictive d'humidité relative [45,50,null,55,50] donne quatre valeurs disponibles, une donnée absente, une moyenne de 50 % et une amplitude de 10 points de pourcentage. Le programme conserve l'absence au lieu de la remplacer par zéro.",
+            "en": "A fictional relative-humidity series [45,50,null,55,50] yields four available values, one missing value, a mean of 50% and a range of 10 percentage points. The program preserves the missing value rather than replacing it with zero."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Interprétation patrimoniale",
+            "en": "Heritage interpretation"
+          },
+          "text": {
+            "fr": "Ces statistiques ne définissent pas des conditions de stockage recommandées. Le matériau, son état et la durée d'exposition interviennent dans une évaluation de conservation. Une expertise spécifique est nécessaire pour une intervention sur une pièce fragile.",
+            "en": "These statistics do not define recommended storage conditions. Material, condition and duration of exposure matter in conservation assessment. Specific expertise is needed for treatment of fragile items."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Valeurs fictives, aucune mesure d'environnement réel ni prescription climatique.",
+        "en": "Fictional values, no real environmental measurement or climate prescription."
+      },
+      "sources": [
+        {
+          "title": "CCI — Climate guidelines overview",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/climate-guidelines/climate-guidelines-overview.html"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
     }
   ]
 }
