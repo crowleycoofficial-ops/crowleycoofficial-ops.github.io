@@ -3467,6 +3467,54 @@
         {
           "title": "High-speed laser writing of structural colors for full-color inkless printing (2023)",
           "url": "https://www.nature.com/articles/s41467-023-36275-9"
+        },
+        {
+          "title": "Metropolitan Museum — Head of a king",
+          "url": "https://www.metmuseum.org/art/collection/search/325717"
+        },
+        {
+          "title": "Metropolitan Museum — Bowl with deer",
+          "url": "https://www.metmuseum.org/art/collection/search/39650"
+        },
+        {
+          "title": "Metropolitan Museum — Bottle with Overlapping Petals",
+          "url": "https://www.metmuseum.org/art/collection/search/73230"
+        },
+        {
+          "title": "Getty — Foundry to Finish: The Making of a Bronze Sculpture",
+          "url": "https://www.getty.edu/art/exhibitions/foundry_finish/"
+        },
+        {
+          "title": "Getty — Guidelines for the Technical Examination of Bronze Sculpture: Tool Marks",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
+        },
+        {
+          "title": "Metropolitan Museum — Covered Bowl, John C. Moore and Son",
+          "url": "https://www.metmuseum.org/art/collection/search/892222"
+        },
+        {
+          "title": "V&A — A guide to metalworking techniques",
+          "url": "https://www.vam.ac.uk/articles/metalworking-techniques/"
+        },
+        {
+          "title": "Smithsonian Archives of American Art — Oral history interview with Eugene and Hiroko Sato Pijanowski (2003)",
+          "url": "https://www.aaa.si.edu/collections/interviews/oral-history-interview-eugene-and-hiroko-sato-pijanowski-12728"
+        },
+        {
+          "title": "Japan Kogei Association — Metalwork",
+          "url": "https://www.nihonkogeikai.or.jp/en/metalwork/"
+        },
+        {
+          "title": "Closed-loop control of product geometry by using an artificial neural network in incremental sheet forming with active medium (2020)",
+          "url": "https://link.springer.com/article/10.1007/s12289-020-01598-1"
+        },
+        {
+          "title": "Real-time stiffness compensation and force control of cooperating robots in robot-based double sided incremental sheet forming (2021)",
+          "url": "https://link.springer.com/article/10.1007/s11740-021-01052-4"
+        },
+        {
+          "title": "Robotized Incremental Sheet Forming trajectory control using deep neural network for force/torque compensator and task-space error tracking controller (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0957415825000698"
         }
       ],
       "sections": [
@@ -3714,6 +3762,54 @@
             37,
             38,
             39
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Argent ciselé et repoussé : de l'Iran sassanide aux ateliers chinois",
+            "en": "XVIII. Chased and repoussé silver: from Sasanian Iran to Chinese workshops"
+          },
+          "body": {
+            "fr": "La tête royale sassanide du Met documente la mise en forme d'une feuille d'argent et la reprise de ses détails. Le bol au cerf de la période Tang associe repoussé, dorure et ciselure ; la notice évoque des influences sogdiennes et des parallèles avec l'orfèvrerie sassanide. La bouteille à pétales de la période Song montre l'association de plusieurs procédés dans un même objet. Ces notices permettent d'étudier les transferts de motifs et de techniques sans postuler une filiation d'atelier non attestée. Les traces de mise en forme et les matériaux doivent être comparés objet par objet.",
+            "en": "The Met's Sasanian royal head documents the forming of a silver sheet and refinement of its details. The Tang deer bowl combines repoussé, gilding and chasing; its record discusses Sogdian influences and parallels with Sasanian silverwork. The Song petal bottle combines several processes in one object. These records support study of motif and technique transfers without assuming undocumented workshop lineage. Forming traces and materials must be compared object by object."
+          },
+          "refs": [
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. Ciselure de fonderie et orfèvrerie : le relief comme travail de finition",
+            "en": "XIX. Foundry chasing and silverwork: relief as finishing labour"
+          },
+          "body": {
+            "fr": "Les études techniques du Getty sur les bronzes distinguent l'état brut de coulée, la réparure et la finition. Le cas d'Adriaen de Vries montre que l'intensité de la ciselure varie selon les artistes et les objets. Le bol couvert de John C. Moore and Son conservé au Met témoigne d'un autre contexte, celui de l'orfèvrerie américaine du XIXe siècle et de ses réseaux de distribution. Ces objets éclairent la division du travail entre création de forme, finition et commercialisation. Le guide du V&A rapproche plusieurs familles de décor métallique, sans les confondre.",
+            "en": "Getty technical studies of bronzes distinguish the as-cast state, fettling and finishing. Adriaen de Vries illustrates how the extent of chasing varies among artists and objects. The Met covered bowl by John C. Moore and Son documents another context, nineteenth-century American silverwork and distribution networks. These objects illuminate division of labour among shaping, finishing and commerce. The V&A guide brings several metal decoration families into comparison without conflating them."
+          },
+          "refs": [
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Transmission du geste et formage incrémental en boucle fermée",
+            "en": "XX. Transmission of gesture and closed-loop incremental forming"
+          },
+          "body": {
+            "fr": "L'entretien oral des Pijanowski réalisé en 2003 documente des échanges de savoir-faire en métallurgie artistique, dont la ciselure, le repoussé et les incrustations japonaises. Les études industrielles de 2020 et 2021 sur le formage incrémental introduisent des architectures utilisant mesure de géométrie et retour d'effort. Une étude de 2025 poursuit cette direction avec correction de trajectoire par apprentissage. Ces références offrent un parallèle fonctionnel avec le geste artisanal adaptatif, non une preuve de filiation historique ou d'équivalence cognitive. Le passage du savoir tacite à des modèles mesurables reste un programme de recherche.",
+            "en": "The 2003 Pijanowski oral history documents exchanges of artistic metalworking knowledge, including chasing, repoussé and Japanese inlay. Industrial studies from 2020 and 2021 on incremental forming introduce architectures using geometric measurement and force feedback. A 2025 study continues this direction with learning-assisted trajectory correction. These references offer a functional analogy with adaptive craft gestures, not proof of historical lineage or cognitive equivalence. Translation of tacit knowledge into measurable models remains a research programme."
+          },
+          "refs": [
+            47,
+            48,
+            49,
+            50,
+            51
           ]
         }
       ]

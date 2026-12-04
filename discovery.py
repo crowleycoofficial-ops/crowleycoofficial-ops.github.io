@@ -39,8 +39,9 @@ LANDMARKS=[
 RELATIONS=[
  ('metalwork','jewellery','Métaux et histoire des ateliers','Metals and workshop history'),
  ('leatherwork','whipmaking','Patrimoine des métiers du cuir','Leatherworking heritage'),
- ('jewellery','engraving','Décor et attribution','Decoration and attribution'),
- ('engraving','sculpture','Représentation et auteur','Representation and authorship'),
+ ('jewellery','engraving','Gravure, ciselure et décor métallique','Engraving, chasing and metal decoration'),
+ ('metalwork','engraving','Ciselets, plasticité et formage des métaux','Chasing tools, plasticity and metal forming'),
+ ('engraving','sculpture','Relief, ciselure de fonderie et auteur','Relief, bronze chasing and authorship'),
  ('sculpture','metalwork','Patrimoine des métiers du métal','Metalworking heritage'),
  ('leatherwork','metalwork','Métiers associés à la culture équestre','Trades linked to equestrian culture')
 ]

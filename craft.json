@@ -14662,6 +14662,46 @@
           "url": "https://www.royalmintmuseum.org.uk/collection/artwork/great-exhibition-plaster-model/",
           "rights": "Institutional record only / no image reproduced",
           "image": null
+        },
+        {
+          "title": "Head of a king",
+          "creator": "Unidentified",
+          "date": "Sasanian",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "Met object record 325717",
+          "url": "https://www.metmuseum.org/art/collection/search/325717",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
+        },
+        {
+          "title": "Bowl with deer",
+          "creator": "Unidentified",
+          "date": "Tang dynasty (618–907)",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "Met object record 39650",
+          "url": "https://www.metmuseum.org/art/collection/search/39650",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
+        },
+        {
+          "title": "Bottle with Overlapping Petals",
+          "creator": "Unidentified",
+          "date": "Northern Song dynasty (960–1127)",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "Met object record 73230",
+          "url": "https://www.metmuseum.org/art/collection/search/73230",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
+        },
+        {
+          "title": "Covered Bowl",
+          "creator": "John C. Moore and Son",
+          "date": "19th century",
+          "institution": "The Metropolitan Museum of Art",
+          "inventory": "Met object record 892222",
+          "url": "https://www.metmuseum.org/art/collection/search/892222",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
         }
       ],
       "artisans": [
@@ -15004,6 +15044,186 @@
             "en": "Homo Faber profile, Železný Brod."
           },
           "url": "https://www.homofaber.com/it/artisans/anna-polansk-glass-engraving-czech-republic",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Yusuke Yamamoto",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie, martelage et ciselure",
+            "en": "Silversmithing, hammering and chasing"
+          },
+          "evidence": {
+            "fr": "Homo Faber : récipients en argent martelé et ciselé.",
+            "en": "Homo Faber: hammered and chased silver vessels."
+          },
+          "url": "https://www.homofaber.com/en/artisans/yusuke_yamamoto-silversmithing-pwllheli",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Christer Jonsson & Lena Bergestad Jonsson",
+          "country": {
+            "fr": "Suède",
+            "en": "Sweden"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie et repoussé",
+            "en": "Silversmithing and repoussé"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber : Christer décrit la mise en forme de récipients et le repoussé.",
+            "en": "Homo Faber collective profile: Christer describes vessel raising and repoussé."
+          },
+          "url": "https://www.homofaber.com/en/artisans/christer-jonsson--lena-bergestad-jonsson-jewellery-making-sweden",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Heinrich Filter",
+          "country": {
+            "fr": "Afrique du Sud",
+            "en": "South Africa"
+          },
+          "specialty": {
+            "fr": "Ciselure d'argent et réparure de bronze",
+            "en": "Silver chasing and bronze fettling"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Pretoria : spécialités déclarées par l'artisan.",
+            "en": "Homo Faber profile, Pretoria: artisan-reported specialties."
+          },
+          "url": "https://www.homofaber.com/en/artisans/heinrich_filter-metal_sculpting-pretoria",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Naama Haneman",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Mise en forme, ciselure et repoussé",
+            "en": "Raising, chasing and repoussé"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Londres : transformation tridimensionnelle de feuilles métalliques.",
+            "en": "Homo Faber profile, London: three-dimensional sheet-metal forming."
+          },
+          "url": "https://www.homofaber.com/en/artisans/naama-haneman-metalworking-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Dosik Seo",
+          "country": {
+            "fr": "Corée du Sud",
+            "en": "South Korea"
+          },
+          "specialty": {
+            "fr": "Sculpture de tôle, martelage et ciselure",
+            "en": "Sheet-metal sculpture, hammering and chasing"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Incheon : argent et cuivre.",
+            "en": "Homo Faber profile, Incheon: silver and copper."
+          },
+          "url": "https://www.homofaber.com/en/artisans/seo_dosik-metal_sculpting-incheon",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Ayat Dhahi",
+          "country": {
+            "fr": "Arabie saoudite",
+            "en": "Saudi Arabia"
+          },
+          "specialty": {
+            "fr": "Ciselure et repoussé",
+            "en": "Chasing and repoussé"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Riyad : spécialisation explicite.",
+            "en": "Homo Faber profile, Riyadh: explicit specialization."
+          },
+          "url": "https://www.homofaber.com/en/artisans/ayat_dhahi-metalsmithing-riyadh",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Bryony Knox",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie et enseignement de la ciselure",
+            "en": "Silversmithing and chasing education"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Édimbourg : argent ciselé et formation.",
+            "en": "Homo Faber profile, Edinburgh: chased silver and teaching."
+          },
+          "url": "https://www.homofaber.com/en/artisans/bryony-knox-silversmithing-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Miriam Hanid",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Orfèvrerie sculpturale et ciselure",
+            "en": "Sculptural silverwork and chasing"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Lowestoft : pratique de la ciselure.",
+            "en": "Homo Faber profile, Lowestoft: chasing practice."
+          },
+          "url": "https://www.homofaber.com/en/artisans/miriam-hanid-silversmithing-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Genevieve Flynn",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Ciselure et repoussé",
+            "en": "Chasing and repoussé"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Kansas City : bijoux et pièces d'orfèvrerie.",
+            "en": "Homo Faber profile, Kansas City: jewellery and silverwork."
+          },
+          "url": "https://www.homofaber.com/en/artisans/genevieve_flynn-silversmithing-kansas_city_mo",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Rūta Petronyte",
+          "country": {
+            "fr": "Lituanie",
+            "en": "Lithuania"
+          },
+          "specialty": {
+            "fr": "Joaillerie et repoussé",
+            "en": "Jewellery and repoussé"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Vilnius : pratique déclarée du repoussé.",
+            "en": "Homo Faber profile, Vilnius: stated repoussé practice."
+          },
+          "url": "https://www.homofaber.com/en/artisans/rta-petronyte-jewellery-making-lithuania",
           "status": "contemporary",
           "checked": "2026-12-04"
         }
@@ -15722,6 +15942,258 @@
             {
               "title": "Smithsonian — From Massive 3D Models to Fast Web Content: The Smithsonian’s Automated 3D Workflow (2026)",
               "url": "https://dpo.si.edu/blog/massive-3d-models-fast-web-content-smithsonians-automated-3d-workflow"
+            }
+          ]
+        },
+        {
+          "id": "metal-chasing-repousse",
+          "title": {
+            "fr": "Ciselure métallique, repoussé et mise en forme artistique",
+            "en": "Metal chasing, repoussé and artistic forming"
+          },
+          "body": {
+            "fr": "La ciselure de tôle travaille principalement par déplacement plastique local sous des outils percutés, tandis que le burin enlève un copeau. Le repoussé développe notamment les volumes depuis le revers ; la ciselure du côté visible précise contours, fonds, modelé et textures. Ces opérations peuvent alterner et se combiner avec incision, planage, martelage ou mise en forme d'un récipient. Les termes varient selon le métier : la ciselure de bronze après fonte peut aussi comprendre enlèvement de matière. Ne pas confondre relief fabriqué à la main, estampage sous matrice, gravure lapidaire et travail du cuir. Pour un coupon décoratif original, documenter état initial, profil cible, relief final, épaisseur résiduelle et traces d'outils. Les démonstrations du V&A et les sources professionnelles attestent la complexité du geste, sans établir de performance universelle.",
+            "en": "Sheet metal chasing works primarily through local plastic displacement under struck tools, whereas a burin removes a chip. Repoussé develops volume particularly from the reverse; chasing on the visible face refines outlines, backgrounds, modelling and textures. These operations can alternate and combine with incision, planishing, hammering or vessel raising. Terminology varies by craft: post-casting bronze chasing may also involve material removal. Distinguish hand-formed relief, die stamping, lapidary engraving and leather tooling. For an original decorative coupon, document initial state, target profile, final relief, residual thickness and tool marks. V&A demonstrations and professional sources attest the complexity of the gesture, not universal performance."
+          },
+          "sources": [
+            {
+              "title": "V&A — A guide to metalworking techniques",
+              "url": "https://www.vam.ac.uk/articles/metalworking-techniques/"
+            },
+            {
+              "title": "Ganoksin — Goldsmithing: Repoussé and Chasing",
+              "url": "https://www.ganoksin.com/article/goldsmithing-repousse-chasing/"
+            },
+            {
+              "title": "Ganoksin — Ornamental Chasing and Repousse",
+              "url": "https://www.ganoksin.com/article/ornamental-chasing-and-repousse/"
+            },
+            {
+              "title": "Getty — Bronze Guidelines: chasing",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vocabulary/chasing/"
+            }
+          ]
+        },
+        {
+          "id": "chasing-tools-contact",
+          "title": {
+            "fr": "Ciselets, traçoirs, matoirs, bouterolles et mécanique du contact",
+            "en": "Chasing punches, liners, matting tools, embossers and contact mechanics"
+          },
+          "body": {
+            "fr": "Les familles d'outils répondent à des fonctions différentes : tracer, modeler, pousser, abaisser, planer ou texturer. Un ciselet à contact arrondi répartit la sollicitation autrement qu'un traçoir étroit ou un matoir texturé. La pression moyenne nominale F/A ne décrit ni la distribution locale réelle ni la dynamique du choc. Le rayon, la rugosité, la dureté relative et la géométrie de l'outil influencent l'empreinte, le glissement et le risque de marques indésirables. Distinguer outil de déplacement, outil coupant et outil abrasif. La métallurgie de l'outil doit arbitrer ténacité, dureté et résistance à l'écaillage ; vérifier la face et la tête avant usage. La fabrication numérique d'outils décoratifs peut être étudiée par comparaison de géométrie, état de surface et durée de service avec les ciselets traditionnels ; aucun outil imprimé ou fabriqué n'est validé ici. Les sources professionnelles documentent les familles de gestes et d'outils.",
+            "en": "Tool families serve different functions: outlining, modelling, pushing, lowering, planishing or texturing. A rounded contact distributes loading differently from a narrow liner or textured matting punch. Nominal average pressure F/A describes neither actual local distribution nor impact dynamics. Radius, roughness, relative hardness and tool geometry influence imprints, sliding and unwanted marks. Distinguish displacement, cutting and abrasive tools. Tool metallurgy balances toughness, hardness and chipping resistance; inspect face and head before use. Digital manufacture of decorative tools may be studied through comparisons of geometry, surface state and service life against traditional punches; no printed or manufactured tool is validated here. Professional sources document tool and gesture families."
+          },
+          "sources": [
+            {
+              "title": "Ganoksin — Ornamental Chasing and Repousse",
+              "url": "https://www.ganoksin.com/article/ornamental-chasing-and-repousse/"
+            },
+            {
+              "title": "Metalwerx — Chasing and Repoussé Basics",
+              "url": "https://metalwerx.org/class-detail/chasing-and-repousse-basics"
+            },
+            {
+              "title": "Ganoksin — Goldsmithing: Repoussé and Chasing",
+              "url": "https://www.ganoksin.com/article/goldsmithing-repousse-chasing/"
+            },
+            {
+              "title": "Getty — Guidelines for the Technical Examination of Bronze Sculpture: Tool Marks",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
+            }
+          ]
+        },
+        {
+          "id": "chasing-pitch-rheology",
+          "title": {
+            "fr": "Ciment de ciseleur, maintien et rhéologie",
+            "en": "Chasing pitch, workholding and rheology"
+          },
+          "body": {
+            "fr": "Le ciment de ciseleur n'est pas un ciment de construction : il forme un support de travail qui adhère à la pièce, résiste au déplacement global et autorise une déformation locale selon sa formulation et son état. Les supports à base de résines ou autres liants peuvent présenter une réponse viscoélastique dépendant du temps et de la température. Un support trop mobile ne maintient pas la géométrie ; un support trop rigide peut gêner le développement du relief. Le maintien, l'amortissement, la récupération après charge et la propreté du contact sont distincts. Comparer des supports par essais de compliance, fluage et répétabilité sur coupons ; documenter température ambiante, histoire de charge et état de surface. Les anciennes prescriptions de remplissage au plomb ne sont pas adoptées : consulter les fiches de sécurité actuelles et privilégier les dispositifs stables et matériaux compatibles. Aucune formulation de ciment ni mesure rhéologique n'a été effectuée.",
+            "en": "Chasing pitch is not construction cement: it provides a work support that adheres to the piece, resists overall movement and permits local deformation depending on formulation and state. Resin-based or other binder supports may show time- and temperature-dependent viscoelastic response. An excessively mobile support fails to hold geometry; an overly rigid support may impede relief development. Workholding, damping, recovery after loading and contact cleanliness are distinct. Compare supports using compliance, creep and repeatability tests on coupons; record ambient temperature, load history and surface state. Historical recommendations for lead filling are not adopted: consult current safety data and favour stable equipment and compatible materials. No pitch formulation or rheological measurement was performed."
+          },
+          "sources": [
+            {
+              "title": "Ganoksin — Pitch Bowls and Alternatives for Jewelers",
+              "url": "https://www.ganoksin.com/article/pitch-bowls-and-alternatives-for-jewelers/"
+            },
+            {
+              "title": "Ganoksin — Goldsmithing: Repoussé and Chasing",
+              "url": "https://www.ganoksin.com/article/goldsmithing-repousse-chasing/"
+            },
+            {
+              "title": "Ganoksin — Ornamental Chasing and Repousse",
+              "url": "https://www.ganoksin.com/article/ornamental-chasing-and-repousse/"
+            },
+            {
+              "title": "Metalwerx — Chasing and Repoussé Basics",
+              "url": "https://metalwerx.org/class-detail/chasing-and-repousse-basics"
+            }
+          ]
+        },
+        {
+          "id": "chasing-plasticity-volume",
+          "title": {
+            "fr": "Plasticité, écrouissage, recuit et calcul volumique",
+            "en": "Plasticity, work hardening, annealing and volumetric calculation"
+          },
+          "body": {
+            "fr": "Le relief évolue par un chemin de déformation : les états de contrainte, la déformation plastique accumulée, l'anisotropie, les contraintes résiduelles et les variations d'épaisseur dépendent de l'histoire des sollicitations. Pour la plasticité métallique dense, l'incompressibilité plastique est souvent une approximation utile : la somme des déformations logarithmiques plastiques principales est proche de zéro. Dans un exemple idéal de membrane homogène à volume constant, t/t0 = A0/A. Une augmentation locale d'aire de 25 % donne t/t0 = 0,8, soit 20 % d'amincissement ; ce résultat ne prédit pas une pièce réelle, où flux latéral, flexion et gradients existent. L'écrouissage modifie la contrainte d'écoulement ; le recuit peut permettre restauration et recristallisation selon alliage et histoire thermique. Distinguer recuit, récupération, recristallisation et croissance des grains. Examiner épaisseur, déformation, défauts et dureté, plutôt que le relief seul. Les études de formage incrémental sont des analogies mécaniques, pas des essais de ciselure manuelle.",
+            "en": "Relief evolves along a strain path: stress states, accumulated plastic strain, anisotropy, residual stresses and thickness variations depend on loading history. For dense metallic plasticity, plastic incompressibility is often a useful approximation: the sum of principal logarithmic plastic strains is close to zero. In an ideal homogeneous constant-volume membrane example, t/t0 = A0/A. A local area increase of 25% yields t/t0 = 0.8, or 20% thinning; this does not predict a real object with lateral flow, bending and gradients. Work hardening changes flow stress; annealing may permit recovery and recrystallization depending on alloy and thermal history. Distinguish annealing, recovery, recrystallization and grain growth. Inspect thickness, strain, defects and hardness rather than relief alone. Incremental forming studies are mechanical analogies, not hand-chasing experiments."
+          },
+          "sources": [
+            {
+              "title": "Multi-pass deformation design for incremental sheet forming: Analytical modeling, finite element analysis and experimental validation",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0924013613003373"
+            },
+            {
+              "title": "Reforming toolpath effect on deformation mechanics in double-sided incremental forming (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0020740324005903"
+            },
+            {
+              "title": "Review on Methodologies and Techniques Dedicated to Improving the Accuracy of Incremental Sheet Forming (2026)",
+              "url": "https://doi.org/10.3390/app16168010"
+            },
+            {
+              "title": "Ganoksin — Goldsmithing: Repoussé and Chasing",
+              "url": "https://www.ganoksin.com/article/goldsmithing-repousse-chasing/"
+            }
+          ]
+        },
+        {
+          "id": "bronze-foundry-chasing",
+          "title": {
+            "fr": "Ciselure de bronze après fonderie : réparure et finition",
+            "en": "Post-casting bronze chasing: fettling and finishing"
+          },
+          "body": {
+            "fr": "Le Getty distingue les opérations de réparure grossière après coulée et de ciselure fine, tout en signalant des recouvrements terminologiques. La ciselure peut restituer ou préciser des détails, traiter des imperfections superficielles et créer des textures. Elle associe selon la pièce compression locale, incision, raclage, limage et brunissage. Ne pas confondre reprise esthétique et réparation structurelle : les défauts de coulée et les assemblages exigent un diagnostic propre. L'examen des marques d'outils, des zones peu accessibles et des transitions entre surfaces permet de proposer des hypothèses sur la chaîne opératoire ; une marque isolée ne suffit pas à attribuer un auteur. Les études de cas du Getty montrent la diversité des finitions, notamment chez Adriaen de Vries. Pour la conservation, préserver les traces historiques et distinguer documentation et intervention. Aucun bronze n'a été restauré.",
+            "en": "Getty distinguishes coarse post-casting fettling from detailed chasing while noting terminological overlap. Chasing may restore or refine details, address superficial imperfections and create textures. Depending on the object it combines local compression, incision, scraping, filing and burnishing. Distinguish aesthetic reworking from structural repair: casting defects and joins require specific diagnosis. Tool marks, inaccessible areas and transitions between surfaces support hypotheses about manufacturing sequences; one mark cannot establish authorship. Getty case studies show the diversity of finishes, including those of Adriaen de Vries. For conservation, preserve historical traces and distinguish documentation from intervention. No bronze was restored."
+          },
+          "sources": [
+            {
+              "title": "Getty — Guidelines for the Technical Examination of Bronze Sculpture: Tool Marks",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
+            },
+            {
+              "title": "Getty — Bronze Guidelines: chasing",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vocabulary/chasing/"
+            },
+            {
+              "title": "Getty — Bronze Guidelines: Casting Defects",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/3/"
+            },
+            {
+              "title": "Getty — Foundry to Finish: The Making of a Bronze Sculpture",
+              "url": "https://www.getty.edu/art/exhibitions/foundry_finish/"
+            },
+            {
+              "title": "Getty — Exquisite Objects, Prodigious Technique",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/case-studies/2/"
+            }
+          ]
+        },
+        {
+          "id": "chasing-inlay-traditions",
+          "title": {
+            "fr": "Damasquinure, incrustations et traditions internationales",
+            "en": "Damascening, inlays and international traditions"
+          },
+          "body": {
+            "fr": "Distinguer incrustation métallique, décor de surface, placage et assemblage métallurgique ; une apparence voisine ne garantit pas un procédé identique. Les collections du Met et la documentation de Tolède illustrent la damasquinure décorative. La Japan Kogei Association distingue chukin (fonte), tankin (mise en forme par martelage) et chokin (travail décoratif), avec des catégories qui ne se superposent pas exactement au vocabulaire français. L'uchidashi relève de la mise en relief ; les variantes de zogan incluent des incrustations linéaires, planes, en relief ou à effet textile. L'entretien Smithsonian des Pijanowski documente la transmission de ces savoirs. La damasquinure ne se confond ni avec le damas de forge ni avec le mokume-gane. Étudier les objets décoratifs originaux par observation des interfaces, provenance et analyses de composition si disponibles. Aucun procédé d'incrustation n'a été exécuté.",
+            "en": "Distinguish metal inlay, surface decoration, plating and metallurgical joining; similar appearance does not establish identical processes. Met collections and Toledo documentation illustrate decorative damascening. The Japan Kogei Association distinguishes chukin (casting), tankin (hammer forming) and chokin (decorative metalwork), categories not exactly aligned with French vocabulary. Uchidashi concerns relief forming; zogan variants include line, flat, raised and textile-effect inlays. The Smithsonian Pijanowski interview documents transmission of these skills. Damascening differs from pattern-welded steel and mokume-gane. Study original decorative objects through interface observation, provenance and composition analysis when available. No inlay process was executed."
+          },
+          "sources": [
+            {
+              "title": "Metropolitan Museum — Damascening",
+              "url": "https://www.metmuseum.org/es/perspectives/metalworking-damascening"
+            },
+            {
+              "title": "Toledo Travel — Damascene Work",
+              "url": "https://www.turismotoledo.com/en/culture-in-toledo/damascene-work"
+            },
+            {
+              "title": "Japan Kogei Association — Metalwork",
+              "url": "https://www.nihonkogeikai.or.jp/en/metalwork/"
+            },
+            {
+              "title": "Gallery Japan — About Metalwork",
+              "url": "https://www.galleryjapan.com/locale/en_US/technique/metalwork/"
+            },
+            {
+              "title": "Gallery Japan — About Metal inlay",
+              "url": "https://www.galleryjapan.com/locale/en_US/technique/metalwork/40307/"
+            },
+            {
+              "title": "Smithsonian Archives of American Art — Oral history interview with Eugene and Hiroko Sato Pijanowski (2003)",
+              "url": "https://www.aaa.si.edu/collections/interviews/oral-history-interview-eugene-and-hiroko-sato-pijanowski-12728"
+            }
+          ]
+        },
+        {
+          "id": "chasing-real-time-feedback",
+          "title": {
+            "fr": "Calcul volumique en temps réel : geste, perception et commande",
+            "en": "Real-time volumetric computation: gesture, perception and control"
+          },
+          "body": {
+            "fr": "Hypothèse de travail Lux Ferox : la ciselure peut être représentée comme un problème inverse de forme et une boucle perception-action. Un état x comprend géométrie, épaisseur et variables internes de plasticité ; une action u représente le contact local ; des observations y issues de vision, toucher et audition renseignent partiellement cet état. Écriture conceptuelle : x(k+1)=F(x(k),u(k),p), y(k)=H(x(k))+n(k), où p représente matériau et maintien et n les erreurs d'observation. L'artisan corrige ses gestes selon l'écart de forme et le comportement perçu. Ce n'est pas l'affirmation que le cerveau résout explicitement des équations par éléments finis. Les études de formage incrémental en boucle fermée associent déjà force, mesure de hauteur et compensation de compliance robotique. Transférer ces concepts au ciselage requiert des observations propres au choc, au maintien et à l'écrouissage. Étudier une plaque décorative originale, définir une cible et des métriques indépendantes : écart 3D, épaisseur, état de surface et temps de cycle. Aucun agent, robot ou modèle de perception n'a été entraîné.",
+            "en": "Lux Ferox working hypothesis: chasing may be represented as an inverse shape problem and perception-action loop. State x includes geometry, thickness and internal plasticity variables; action u represents local contact; visual, tactile and auditory observations y partially inform state. Conceptual notation: x(k+1)=F(x(k),u(k),p), y(k)=H(x(k))+n(k), where p represents material and support and n observation errors. The artisan corrects gestures according to shape error and perceived behaviour. This does not claim that the brain explicitly solves finite-element equations. Closed-loop incremental forming studies already combine force, height measurements and robot compliance compensation. Transfer to chasing requires observations specific to impact, support and work hardening. Study an original decorative plaque, define a target and independent metrics: 3D deviation, thickness, surface state and cycle time. No agent, robot or perception model was trained."
+          },
+          "sources": [
+            {
+              "title": "Closed-loop control of product geometry by using an artificial neural network in incremental sheet forming with active medium (2020)",
+              "url": "https://link.springer.com/article/10.1007/s12289-020-01598-1"
+            },
+            {
+              "title": "Real-time stiffness compensation and force control of cooperating robots in robot-based double sided incremental sheet forming (2021)",
+              "url": "https://link.springer.com/article/10.1007/s11740-021-01052-4"
+            },
+            {
+              "title": "Systematic analysis of geometric inaccuracy and its contributing factors in roboforming (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39217217/"
+            },
+            {
+              "title": "Robotized Incremental Sheet Forming trajectory control using deep neural network for force/torque compensator and task-space error tracking controller (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0957415825000698"
+            },
+            {
+              "title": "Review on Methodologies and Techniques Dedicated to Improving the Accuracy of Incremental Sheet Forming (2026)",
+              "url": "https://doi.org/10.3390/app16168010"
+            }
+          ]
+        },
+        {
+          "id": "chasing-fem-metrology",
+          "title": {
+            "fr": "Métrologie 3D, éléments finis et outillage numérique du ciseleur",
+            "en": "3D metrology, finite elements and digital chasing tooling"
+          },
+          "body": {
+            "fr": "Un modèle numérique de ciselure doit distinguer surface cible, géométrie réelle et état interne non directement observé. Les éléments finis peuvent représenter contact, grandes déformations, plasticité dépendante du trajet, frottement et compliance du support ; une modélisation dynamique du choc diffère d'une approximation quasi statique. Calibrer lois de comportement et support par essais séparés, vérifier convergence de maillage et sensibilité aux hypothèses. Mesurer la topographie par profilométrie ou scanner étalonné et l'épaisseur par méthode adaptée ; le contrôle de forme seul ne démontre pas l'intégrité de la pièce. Les recherches sur formage incrémental illustrent l'intérêt du couplage simulation-mesure, sans valider le ciselage sur ciment. Pour des matrices ou ciselets fabriqués numériquement, documenter géométrie, matériau, qualité de surface, résistance et comparaison à un témoin. Une animation visuelle ou un modèle CAO n'est pas une simulation mécanique validée. Aucun solveur, essai ou prototype n'a été exécuté.",
+            "en": "A digital chasing model must distinguish target surface, actual geometry and internal state not directly observed. Finite elements can represent contact, large deformation, path-dependent plasticity, friction and support compliance; dynamic impact modelling differs from a quasi-static approximation. Calibrate constitutive laws and support through separate tests, check mesh convergence and sensitivity to assumptions. Measure topography by calibrated profilometry or scanning and thickness by a suitable method; shape inspection alone does not establish object integrity. Incremental forming research illustrates simulation-measurement coupling without validating chasing on pitch. For digitally produced dies or punches, document geometry, material, surface quality, strength and comparison to a control. Visual animation or a CAD model is not validated mechanical simulation. No solver, test or prototype was executed."
+          },
+          "sources": [
+            {
+              "title": "Multi-pass deformation design for incremental sheet forming: Analytical modeling, finite element analysis and experimental validation",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0924013613003373"
+            },
+            {
+              "title": "Reforming toolpath effect on deformation mechanics in double-sided incremental forming (2024)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0020740324005903"
+            },
+            {
+              "title": "Review on Methodologies and Techniques Dedicated to Improving the Accuracy of Incremental Sheet Forming (2026)",
+              "url": "https://doi.org/10.3390/app16168010"
+            },
+            {
+              "title": "Systematic analysis of geometric inaccuracy and its contributing factors in roboforming (2024)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/39217217/"
+            },
+            {
+              "title": "Getty — Guidelines for the Technical Examination of Bronze Sculpture: Tool Marks",
+              "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/"
             }
           ]
         }
@@ -16869,6 +17341,357 @@
           "description": {
             "fr": "Distinction modèles sources et dérivés pour diffusion.",
             "en": "Distinction between source models and dissemination derivatives."
+          }
+        },
+        {
+          "id": "chasing-va",
+          "title": "V&A — A guide to metalworking techniques",
+          "url": "https://www.vam.ac.uk/articles/metalworking-techniques/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Démonstration de ciselure sur argent et diversité des techniques.",
+            "en": "Demonstration of silver chasing and range of techniques."
+          }
+        },
+        {
+          "id": "chasing-ganoksin",
+          "title": "Ganoksin — Goldsmithing: Repoussé and Chasing",
+          "url": "https://www.ganoksin.com/article/goldsmithing-repousse-chasing/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Documentation professionnelle sur gestes et supports.",
+            "en": "Professional documentation on gestures and supports."
+          }
+        },
+        {
+          "id": "chasing-ornamental",
+          "title": "Ganoksin — Ornamental Chasing and Repousse",
+          "url": "https://www.ganoksin.com/article/ornamental-chasing-and-repousse/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Outillage et organisation du poste.",
+            "en": "Tooling and workstation organization."
+          }
+        },
+        {
+          "id": "pitch-support",
+          "title": "Ganoksin — Pitch Bowls and Alternatives for Jewelers",
+          "url": "https://www.ganoksin.com/article/pitch-bowls-and-alternatives-for-jewelers/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Supports d'atelier ; prescriptions anciennes à évaluer selon les risques actuels.",
+            "en": "Workshop supports; historical prescriptions require present-day hazard assessment."
+          }
+        },
+        {
+          "id": "chasing-metalwerx",
+          "title": "Metalwerx — Chasing and Repoussé Basics",
+          "url": "https://metalwerx.org/class-detail/chasing-and-repousse-basics",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Programme de formation et familles d'outils.",
+            "en": "Training syllabus and tool families."
+          }
+        },
+        {
+          "id": "bronze-toolmarks",
+          "title": "Getty — Guidelines for the Technical Examination of Bronze Sculpture: Tool Marks",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/6/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Traces d'outils et examen des surfaces de bronze.",
+            "en": "Tool marks and bronze surface examination."
+          }
+        },
+        {
+          "id": "bronze-chasing",
+          "title": "Getty — Bronze Guidelines: chasing",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vocabulary/chasing/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Définitions distinctes selon sculpture et arts décoratifs.",
+            "en": "Definitions differing between sculpture and decorative arts."
+          }
+        },
+        {
+          "id": "bronze-casting-defects",
+          "title": "Getty — Bronze Guidelines: Casting Defects",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/vol-1/3/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Diagnostic de défauts et distinction avec interventions.",
+            "en": "Defect diagnosis and distinction from interventions."
+          }
+        },
+        {
+          "id": "bronze-finishing",
+          "title": "Getty — Foundry to Finish: The Making of a Bronze Sculpture",
+          "url": "https://www.getty.edu/art/exhibitions/foundry_finish/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Étude historique du modelage, de la fonte et de la finition.",
+            "en": "Historical study of modelling, casting and finishing."
+          }
+        },
+        {
+          "id": "bronze-case",
+          "title": "Getty — Exquisite Objects, Prodigious Technique",
+          "url": "https://www.getty.edu/publications/bronze-guidelines/case-studies/2/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Étude de cas sur outils et finition des bronzes.",
+            "en": "Case study on bronze tools and finishing."
+          }
+        },
+        {
+          "id": "japan-kogei-metal",
+          "title": "Japan Kogei Association — Metalwork",
+          "url": "https://www.nihonkogeikai.or.jp/en/metalwork/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Terminologie japonaise : chokin, tankin, chukin et zogan.",
+            "en": "Japanese terminology: chokin, tankin, chukin and zogan."
+          }
+        },
+        {
+          "id": "japan-gallery-metal",
+          "title": "Gallery Japan — About Metalwork",
+          "url": "https://www.galleryjapan.com/locale/en_US/technique/metalwork/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Typologie du travail des métaux et uchidashi.",
+            "en": "Metalworking typology and uchidashi."
+          }
+        },
+        {
+          "id": "japan-gallery-inlay",
+          "title": "Gallery Japan — About Metal inlay",
+          "url": "https://www.galleryjapan.com/locale/en_US/technique/metalwork/40307/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Variantes d'incrustation japonaise.",
+            "en": "Japanese inlay variants."
+          }
+        },
+        {
+          "id": "pijanowski-oral-history",
+          "title": "Smithsonian Archives of American Art — Oral history interview with Eugene and Hiroko Sato Pijanowski (2003)",
+          "url": "https://www.aaa.si.edu/collections/interviews/oral-history-interview-eugene-and-hiroko-sato-pijanowski-12728",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Témoignage de transmission et vocabulaire des techniques.",
+            "en": "Account of transmission and technical vocabulary."
+          }
+        },
+        {
+          "id": "damascening-met",
+          "title": "Metropolitan Museum — Damascening",
+          "url": "https://www.metmuseum.org/es/perspectives/metalworking-damascening",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Damasquinure décorative et exemple Tiffany.",
+            "en": "Decorative damascening and Tiffany example."
+          }
+        },
+        {
+          "id": "damascening-toledo",
+          "title": "Toledo Travel — Damascene Work",
+          "url": "https://www.turismotoledo.com/en/culture-in-toledo/damascene-work",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Tradition décorative de Tolède ; source touristique institutionnelle.",
+            "en": "Toledo decorative tradition; institutional tourism source."
+          }
+        },
+        {
+          "id": "sheet-forming-multipass",
+          "title": "Multi-pass deformation design for incremental sheet forming: Analytical modeling, finite element analysis and experimental validation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0924013613003373",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Modélisation, trajectoires de déformation et épaisseurs.",
+            "en": "Modelling, strain paths and thickness."
+          }
+        },
+        {
+          "id": "sheet-forming-double",
+          "title": "Reforming toolpath effect on deformation mechanics in double-sided incremental forming (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0020740324005903",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Déformation incrémentale, contraintes et transformation métallurgique.",
+            "en": "Incremental deformation, stresses and metallurgical transformation."
+          }
+        },
+        {
+          "id": "sheet-forming-accuracy",
+          "title": "Review on Methodologies and Techniques Dedicated to Improving the Accuracy of Incremental Sheet Forming (2026)",
+          "url": "https://doi.org/10.3390/app16168010",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue de précision, amincissement et compensation.",
+            "en": "Review of accuracy, thinning and compensation."
+          }
+        },
+        {
+          "id": "sheet-closed-loop",
+          "title": "Closed-loop control of product geometry by using an artificial neural network in incremental sheet forming with active medium (2020)",
+          "url": "https://link.springer.com/article/10.1007/s12289-020-01598-1",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur avec capteurs de force et de hauteur.",
+            "en": "Demonstrator with force and height sensors."
+          }
+        },
+        {
+          "id": "sheet-robot-feedback",
+          "title": "Real-time stiffness compensation and force control of cooperating robots in robot-based double sided incremental sheet forming (2021)",
+          "url": "https://link.springer.com/article/10.1007/s11740-021-01052-4",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Compensation de compliance robotique et retour d'effort.",
+            "en": "Robot compliance compensation and force feedback."
+          }
+        },
+        {
+          "id": "sheet-robot-errors",
+          "title": "Systematic analysis of geometric inaccuracy and its contributing factors in roboforming (2024)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39217217/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Facteurs d'erreur géométrique en formage robotisé.",
+            "en": "Geometric error factors in robotic forming."
+          }
+        },
+        {
+          "id": "sheet-robot-learning",
+          "title": "Robotized Incremental Sheet Forming trajectory control using deep neural network for force/torque compensator and task-space error tracking controller (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0957415825000698",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude expérimentale de correction de trajectoire.",
+            "en": "Experimental trajectory correction study."
+          }
+        },
+        {
+          "id": "chased-head",
+          "title": "Metropolitan Museum — Head of a king",
+          "url": "https://www.metmuseum.org/art/collection/search/325717",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Argent sassanide, mise en forme et détails ciselés-repoussés.",
+            "en": "Sasanian silver, raising and chased-repoussé details."
+          }
+        },
+        {
+          "id": "chased-deer",
+          "title": "Metropolitan Museum — Bowl with deer",
+          "url": "https://www.metmuseum.org/art/collection/search/39650",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Bol Tang, décor repoussé et ciselé.",
+            "en": "Tang bowl, repoussé and chased decoration."
+          }
+        },
+        {
+          "id": "chased-song",
+          "title": "Metropolitan Museum — Bottle with Overlapping Petals",
+          "url": "https://www.metmuseum.org/art/collection/search/73230",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Argent Song, ciselure, repoussé et incision.",
+            "en": "Song silver, chasing, repoussé and incision."
+          }
+        },
+        {
+          "id": "chased-moore",
+          "title": "Metropolitan Museum — Covered Bowl, John C. Moore and Son",
+          "url": "https://www.metmuseum.org/art/collection/search/892222",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Orfèvrerie américaine du XIXe siècle et décor floral.",
+            "en": "Nineteenth-century American silver and floral ornament."
           }
         }
       ]
