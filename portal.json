@@ -34,6 +34,18 @@
       }
     },
     {
+      "slug": "notes",
+      "code": "09 / NOTES",
+      "title": {
+        "fr": "Notes scientifiques",
+        "en": "Research notes"
+      },
+      "description": {
+        "fr": "Notes scientifiques et éditoriales originales, sources et prolongements des ouvrages.",
+        "en": "Original scientific and editorial notes, sources and extensions of the books."
+      }
+    },
+    {
       "slug": "library",
       "code": "08 / LIBRARY",
       "title": {
