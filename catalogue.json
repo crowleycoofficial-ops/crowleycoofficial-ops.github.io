@@ -11,11 +11,12 @@
       "https://www.facebook.com/profile.php?id=100094344382984",
       "https://fetlife.com/WhipsFromChaos",
       "https://herodotelesage.wixsite.com/craftsman-of-ancient",
-      "https://github.com/crowleycoofficial-ops"
+      "https://github.com/crowleycoofficial-ops",
+      "https://www.amazon.com/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9"
     ],
     "bio": {
-      "fr": "François Mathieu publie des ouvrages sur l’histoire du renseignement, les phénomènes aérospatiaux non identifiés et le patrimoine artisanal. Ses travaux sont présentés sous la signature Lux Ferox Research Collective.",
-      "en": "François Mathieu writes on intelligence history, unidentified aerospace phenomena and craft heritage. His research is presented under the name Lux Ferox Research Collective."
+      "fr": "François Mathieu publie des ouvrages sur l’histoire du renseignement, les phénomènes aérospatiaux non identifiés, le patrimoine artisanal et la cryptographie appliquée aux agents autonomes. Ses travaux sont présentés sous la signature Lux Ferox.",
+      "en": "François Mathieu writes on intelligence history, unidentified aerospace phenomena, craft heritage and cryptography for autonomous agents. His work is presented under the name Lux Ferox."
     },
     "links": [
       {
@@ -123,6 +124,160 @@
   },
   "books": [
     {
+      "slug": "daemon",
+      "title": {
+        "fr": "DÆMON",
+        "en": "DÆMON"
+      },
+      "subtitle": {
+        "fr": "Le Grimoire de la cryptographie autonome",
+        "en": "The Grimoire of Autonomous Cryptography"
+      },
+      "description": {
+        "fr": "Cryptographie, cybernétique et architectures de confiance à l’ère des agents autonomes.",
+        "en": "Cryptography, cybernetics and trust architectures in the age of autonomous agents."
+      },
+      "overview": {
+        "fr": "DÆMON explore les fondements de la confiance vérifiable lorsque des agents logiciels doivent agir, échanger et coopérer. La cryptographie y est abordée comme une infrastructure de contrôle et de vérification, au croisement de l’intelligence artificielle, de la cybernétique et du transhumanisme. L’ouvrage distingue les mécanismes spécifiés, les éléments expérimentaux et les limites de validation.",
+        "en": "DÆMON explores the foundations of verifiable trust when software agents act, exchange information and cooperate. Cryptography is approached as an infrastructure for control and verification at the intersection of artificial intelligence, cybernetics and transhumanism. The book distinguishes specified mechanisms, experimental elements and validation limits."
+      },
+      "themes": {
+        "fr": [
+          "Signatures et intégrité",
+          "Identité et confiance numérique",
+          "Agents autonomes",
+          "Cryptographie post-quantique",
+          "Vérification et limites"
+        ],
+        "en": [
+          "Signatures and integrity",
+          "Digital identity and trust",
+          "Autonomous agents",
+          "Post-quantum cryptography",
+          "Verification and limitations"
+        ]
+      },
+      "release": {
+        "date": "2026-12-03",
+        "format": {
+          "fr": "Broché et Kindle · français et anglais",
+          "en": "Paperback and Kindle · French and English"
+        },
+        "confirmation_date": "2026-12-04"
+      },
+      "editions": {
+        "fr": {
+          "isbn": "9798148514213",
+          "asin": "B0HTTVY52L",
+          "amazon": "https://www.amazon.fr/dp/B0HTTVY52L",
+          "goodreads": [],
+          "format": "paperback",
+          "pages": 132,
+          "publication_date": "2026-12-03",
+          "publisher": "Independently published",
+          "dimensions_cm": [
+            21.59,
+            0.76,
+            27.94
+          ],
+          "weight_g": 408,
+          "additional_formats": [
+            {
+              "format": "kindle",
+              "asin": "B0HTKD22SP",
+              "amazon": "https://www.amazon.fr/dp/B0HTKD22SP",
+              "publication_date": "2026-12-03",
+              "pages": 267,
+              "page_count_kind": "amazon_kindle_display",
+              "file_size_mb": 10.5,
+              "screen_reader": true,
+              "enhanced_typesetting": true,
+              "page_flip": true,
+              "word_wise": false
+            }
+          ]
+        },
+        "en": {
+          "isbn": "9798148526896",
+          "asin": "B0HTTZWVPB",
+          "amazon": "https://www.amazon.com/dp/B0HTTZWVPB",
+          "goodreads": [],
+          "format": "paperback",
+          "pages": 122,
+          "publication_date": "2026-12-03",
+          "publisher": "Independently published",
+          "dimensions_in": [
+            8.5,
+            0.28,
+            11
+          ],
+          "weight_oz": 13.4,
+          "additional_formats": [
+            {
+              "format": "kindle",
+              "asin": "B0HTSLBHFY",
+              "amazon": "https://www.amazon.com/dp/B0HTSLBHFY",
+              "publication_date": "2026-12-03",
+              "pages": 251,
+              "page_count_kind": "amazon_kindle_display",
+              "file_size_mb": 10.5,
+              "screen_reader": true,
+              "enhanced_typesetting": true,
+              "page_flip": true,
+              "word_wise": false,
+              "x_ray": false
+            }
+          ]
+        }
+      },
+      "internal": [
+        {
+          "route": "technology",
+          "title": {
+            "fr": "Technologies et intelligence artificielle",
+            "en": "Technology and artificial intelligence"
+          }
+        }
+      ],
+      "related": [
+        {
+          "title": {
+            "fr": "Page auteur Amazon France",
+            "en": "Amazon France author page"
+          },
+          "url": "https://www.amazon.fr/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9"
+        },
+        {
+          "title": {
+            "fr": "Page auteur Amazon internationale",
+            "en": "Amazon international author page"
+          },
+          "url": "https://www.amazon.com/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9"
+        }
+      ],
+      "metadata_source": {
+        "fr": "Caractéristiques bibliographiques des quatre fiches Amazon communiquées par l’auteur.",
+        "en": "Bibliographic details from the four Amazon listings supplied by the author."
+      },
+      "covers": {
+        "pack": "book-covers-daemon.zip",
+        "fr": {
+          "file": "daemon-fr.webp",
+          "sha256": "7e258d05cc4cd45fc53c90488f61ece05f5a9e9b6cab7e39f13e10635e83c1de",
+          "format": "kindle",
+          "width": 1570,
+          "height": 2048
+        },
+        "en": {
+          "file": "daemon-en.webp",
+          "sha256": "bc2b81ebc74b494da5abbc4f9a5b90ef7fecc3ba2ae58666bec6cacae309063e",
+          "format": "kindle",
+          "width": 1570,
+          "height": 2048
+        }
+      }
+    },
+    {
       "slug": "rocket-beast-complex",
       "title": {
         "fr": "La Fusée, la Bête et le Complexe",
@@ -138,14 +293,69 @@
           "goodreads": [
             "https://www.goodreads.com/book/show/255185191-la-fus-e-la-b-te-et-le-complexe",
             "https://www.goodreads.com/book/show/255186977-la-fus-e-la-b-te-et-le-complexe"
-          ]
+          ],
+          "asin": "B0H89YD9M9",
+          "amazon": "https://www.amazon.fr/dp/B0H89YD9M9"
         },
         "en": {
           "isbn": null,
           "goodreads": [
             "https://www.goodreads.com/book/show/256887995-the-rocket-the-beast-and-the-complex"
-          ]
+          ],
+          "asin": "B0HF7BHX4S",
+          "amazon": "https://www.amazon.com/dp/B0HF7BHX4S"
         }
+      },
+      "themes": {
+        "fr": [
+          "Histoire du renseignement",
+          "Institutions et géopolitique",
+          "Intelligence artificielle"
+        ],
+        "en": [
+          "Intelligence history",
+          "Institutions and geopolitics",
+          "Artificial intelligence"
+        ]
+      },
+      "overview": {
+        "fr": "Le livre propose une lecture historique et comparative des institutions du renseignement, de leurs transformations techniques et de la place croissante des systèmes d’intelligence artificielle. Il met en relation les structures de sécurité, les stratégies nationales et les architectures informationnelles.",
+        "en": "The book offers a historical and comparative reading of intelligence institutions, their technological transformations and the growing role of artificial intelligence. It connects security institutions, national strategies and information architectures."
+      },
+      "related": [
+        {
+          "title": {
+            "fr": "Présentation de l’ouvrage par l’auteur",
+            "en": "Author’s introduction to the book"
+          },
+          "url": "https://francoismathieu.substack.com/p/la-fusee-la-bete-et-le-complexe-la"
+        },
+        {
+          "title": {
+            "fr": "Édition Kindle française",
+            "en": "French Kindle edition"
+          },
+          "url": "https://www.amazon.fr/dp/B0H89WQ9H3"
+        }
+      ],
+      "covers": {
+        "pack": "book-covers-rocket-beast-complex.zip",
+        "fr": {
+          "file": "rocket-beast-complex.webp",
+          "sha256": "11cbc83dc6f973a54a6bd84e6533c08461fd7ea5b840d1aa004d26cad4843444",
+          "width": 784,
+          "height": 1168
+        },
+        "en": {
+          "file": "rocket-beast-complex.webp",
+          "sha256": "11cbc83dc6f973a54a6bd84e6533c08461fd7ea5b840d1aa004d26cad4843444",
+          "width": 784,
+          "height": 1168
+        }
+      },
+      "cover_note": {
+        "fr": "Illustration commune aux éditions française et anglaise, fournie par l’auteur.",
+        "en": "Shared cover illustration for the French and English editions, supplied by the author."
       }
     },
     {
@@ -163,14 +373,53 @@
           "isbn": "9798193909408",
           "goodreads": [
             "https://www.goodreads.com/book/show/257259439-ovni"
-          ]
+          ],
+          "asin": "B0HG22DF45",
+          "amazon": "https://www.amazon.fr/dp/B0HG22DF45"
         },
         "en": {
           "isbn": null,
           "goodreads": [
             "https://www.goodreads.com/book/show/257318066-uaps-the-agency-wars"
-          ]
+          ],
+          "asin": "B0HGGMSH85",
+          "amazon": "https://www.amazon.com/dp/B0HGGMSH85"
         }
+      },
+      "themes": {
+        "fr": [
+          "Phénomènes aérospatiaux non identifiés",
+          "Renseignement et institutions",
+          "Témoignages et preuves"
+        ],
+        "en": [
+          "Unidentified aerospace phenomena",
+          "Intelligence and institutions",
+          "Testimony and evidence"
+        ]
+      },
+      "overview": {
+        "fr": "Une enquête documentaire sur les institutions qui recueillent, évaluent et communiquent les informations relatives aux OVNI/UAP. Le propos examine les rapports entre témoignages, qualité des preuves, secret institutionnel et interprétation, sans assimiler une observation inexpliquée à une origine démontrée.",
+        "en": "A documentary investigation of the institutions that collect, assess and communicate information about UFOs/UAPs. It examines testimony, evidence quality, institutional secrecy and interpretation, without treating an unexplained observation as proof of its origin."
+      },
+      "covers": {
+        "pack": "book-covers-agency-wars.zip",
+        "en": {
+          "file": "agency-wars-en.webp",
+          "sha256": "99f57de6a2e8d4aaaf46d2cf6a3c09d7c6682093c1bff9185d2c0176f1a2695e",
+          "width": 1024,
+          "height": 1536
+        },
+        "fr": {
+          "file": "agency-wars-fr.webp",
+          "sha256": "45e94a49010d7805e168e4a30354a778d073a08bd89a87ff4a6dbba6ee04e171",
+          "width": 1024,
+          "height": 1536
+        }
+      },
+      "cover_note": {
+        "fr": "Couvertures française et anglaise fournies par l’auteur.",
+        "en": "French and English cover artwork supplied by the author."
       }
     },
     {
@@ -188,14 +437,56 @@
           "isbn": "9798190125627",
           "goodreads": [
             "https://www.goodreads.com/book/show/256293348-du-sang-au-spectacle"
-          ]
+          ],
+          "asin": "B0HCHSKQPP",
+          "amazon": "https://www.amazon.fr/dp/B0HCHSKQPP"
         },
         "en": {
           "isbn": null,
           "goodreads": [
             "https://www.goodreads.com/book/show/256363027-from-blood-to-spectacle"
-          ]
+          ],
+          "asin": "B0HCM7SYTS",
+          "amazon": "https://www.amazon.com/dp/B0HCM7SYTS"
         }
+      },
+      "themes": {
+        "fr": [
+          "Histoire matérielle",
+          "Artisanat du fouet",
+          "Patrimoine et spectacle"
+        ],
+        "en": [
+          "Material history",
+          "Whipmaking",
+          "Heritage and performance"
+        ]
+      },
+      "overview": {
+        "fr": "Une histoire culturelle et matérielle du fouet, de ses fonctions historiques aux traditions artisanales et aux pratiques de spectacle. L’ouvrage relie l’évolution des objets, des métiers et de leurs représentations à un patrimoine technique et culturel.",
+        "en": "A material and cultural history of the whip, from its historical functions to craft traditions and performance practices. The book connects the evolution of objects, trades and representations with their technical and cultural heritage."
+      },
+      "internal": [
+        {
+          "route": "craft/gallery/whipmaking",
+          "title": {
+            "fr": "Galerie des réalisations de l’atelier",
+            "en": "Workshop portfolio"
+          }
+        }
+      ],
+      "covers": {
+        "pack": "book-covers-blood-to-spectacle.zip",
+        "en": {
+          "file": "blood-to-spectacle-en.webp",
+          "sha256": "74ba5fe1c930d6c9642afd9a3a40f97027897127859adc18a2c5d722876def5e",
+          "width": 1280,
+          "height": 2048
+        }
+      },
+      "cover_note": {
+        "fr": "Couverture définitive de l’édition française à venir.",
+        "en": "Final French-edition cover forthcoming."
       }
     }
   ]
