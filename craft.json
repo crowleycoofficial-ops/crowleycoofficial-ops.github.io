@@ -1,5 +1,5 @@
 {
-  "version": "0.2.11",
+  "version": "0.2.12",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19760,6 +19760,358 @@
               "url": "https://www.getty.edu/publications/categories-description-works-art/categories/object-architecture-group/7/"
             }
           ]
+        },
+        {
+          "id": "sculpture-osteology",
+          "title": {
+            "fr": "Ostéologie appliquée et repères palpables",
+            "en": "Applied osteology and palpable landmarks"
+          },
+          "body": {
+            "fr": "Construire d'abord le squelette axial, les ceintures et les segments appendiculaires. Les crêtes, épines, condyles et tubérosités donnent des repères de surface mais leur visibilité dépend de la pose et des tissus. L'os cortical et le réseau trabéculaire ne sont pas un matériau homogène. Atelier : placer les repères sur trois vues d'un modèle autorisé, puis comparer les distances normalisées et l'orientation des segments ; conserver les asymétries observées au lieu de les corriger automatiquement.",
+            "en": "Build the axial skeleton, girdles and appendicular segments first. Crests, spines, condyles and tuberosities provide surface landmarks, but visibility depends on pose and tissues. Cortical bone and trabecular networks are not homogeneous. Workshop: place landmarks on three views of an authorised model, compare normalised distances and segment orientation, and retain observed asymmetries rather than automatically correcting them."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — Anatomy and Physiology 2e",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface"
+            },
+            {
+              "title": "OpenStax — Bone Structure",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+            },
+            {
+              "title": "OpenStax — Divisions of the Skeletal System",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-joints",
+          "title": {
+            "fr": "Arthrologie, axes et degrés de liberté",
+            "en": "Arthrology, axes and degrees of freedom"
+          },
+          "body": {
+            "fr": "Une articulation biologique n'est pas toujours une charnière idéale : surfaces, cartilage, ligaments et contacts modifient sa mobilité. Distinguer rotation, translation et mouvement couplé. Atelier : dessiner les trajectoires d'un segment sur plusieurs poses, puis vérifier les intersections et les limites observées ; documenter les simplifications de l'armature. Un modèle à axes fixes est une approximation, non une description universelle.",
+            "en": "A biological joint is not always an ideal hinge: surfaces, cartilage, ligaments and contacts modify mobility. Distinguish rotation, translation and coupled motion. Workshop: trace segment trajectories across several poses, then check intersections and observed limits; document armature simplifications. A fixed-axis model is an approximation, not a universal description."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — Divisions of the Skeletal System",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system"
+            },
+            {
+              "title": "OpenStax — Joints",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-introduction"
+            },
+            {
+              "title": "Delp et al. (2007) — OpenSim",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+            },
+            {
+              "title": "Multibody dynamics-based musculoskeletal modeling for gait analysis (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11452939/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-myology",
+          "title": {
+            "fr": "Myologie, architecture fibreuse et bras de levier",
+            "en": "Myology, fibre architecture and moment arms"
+          },
+          "body": {
+            "fr": "Identifier origines, insertions, trajet tendineux, ventre musculaire et orientation des fibres. Le raccourcissement et la variation de tension modifient la silhouette sans imposer une augmentation uniforme du volume visible. Le moment articulaire dépend de la force et de son bras de levier perpendiculaire. Atelier : construire deux poses d'un même membre, comparer reliefs et trajectoires, distinguer tension active et étirement passif ; ne pas déduire une force réelle de la seule apparence.",
+            "en": "Identify origins, insertions, tendon path, muscle belly and fibre orientation. Shortening and changes in tension alter silhouette without imposing uniform visible volume increase. Joint moment depends on force and its perpendicular moment arm. Workshop: build two poses of the same limb, compare contours and paths, distinguish active tension from passive stretch; do not infer actual force from appearance alone."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — Joints",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-introduction"
+            },
+            {
+              "title": "OpenStax — Skeletal Muscle",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+            },
+            {
+              "title": "Delp et al. (2007) — OpenSim",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+            },
+            {
+              "title": "Rajagopal et al. (2016) — Full-body musculoskeletal model",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27392337/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-anthropometry",
+          "title": {
+            "fr": "Anthropométrie humaine et variabilité morphologique",
+            "en": "Human anthropometry and morphological variation"
+          },
+          "body": {
+            "fr": "Les canons artistiques sont des conventions de représentation, non des lois biologiques. Mesurer des distances entre repères définis, préciser posture, unité, âge et population de référence lorsque disponibles. Les données ANSUR II décrivent des militaires américains et ne représentent pas automatiquement la population civile ou les enfants. Atelier : comparer des rapports segmentaires et leurs distributions sans reconstruire un individu à partir d'une moyenne composite ; signaler les données manquantes.",
+            "en": "Artistic canons are representational conventions, not biological laws. Measure distances between defined landmarks and specify posture, unit, age and reference population when available. ANSUR II describes US military personnel and does not automatically represent civilians or children. Workshop: compare segment ratios and their distributions without reconstructing an individual from composite means; flag missing data."
+          },
+          "sources": [
+            {
+              "title": "ANSUR II — Defense Centers for Public Health",
+              "url": "https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx"
+            },
+            {
+              "title": "Penn State — ANSUR II",
+              "url": "https://www.openlab.psu.edu/datasets/ansur2/"
+            },
+            {
+              "title": "MPI-IS — SMPL body model",
+              "url": "https://is.mpg.de/code/smpl"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-comparative",
+          "title": {
+            "fr": "Morphologie animale, homologies et locomotion",
+            "en": "Animal morphology, homology and locomotion"
+          },
+          "body": {
+            "fr": "Comparer les segments homologues des vertébrés et leurs fonctions, sans supposer que leurs proportions ou mobilités sont identiques. La marche plantigrade, digitigrade ou onguligrade modifie les contacts et les profils apparents. Les travaux de Biewener relient taille, posture et avantage mécanique chez les mammifères : leur portée ne doit pas être extrapolée à tous les animaux. Atelier : comparer les repères articulaires et phases d'appui d'un humain et d'un quadrupède à partir de documents identifiés.",
+            "en": "Compare homologous vertebrate segments and their functions without assuming identical proportions or mobility. Plantigrade, digitigrade and unguligrade locomotion alter contacts and apparent profiles. Biewener links size, posture and mechanical advantage in mammals; do not extrapolate the findings to all animals. Workshop: compare joint landmarks and stance phases of a human and a quadruped using identified records."
+          },
+          "sources": [
+            {
+              "title": "Biewener (1989) — Scaling body support in mammals",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2740914/"
+            },
+            {
+              "title": "Biewener (1990) — Biomechanics of mammalian terrestrial locomotion",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2251499/"
+            },
+            {
+              "title": "MorphoSource — About Us",
+              "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/104137553/About%2BUs?atl_f=content-tree"
+            },
+            {
+              "title": "Smithsonian — Muybridge animal locomotion archives",
+              "url": "https://www.aaa.si.edu/collections/university-pennsylvania-papers-relating-to-eadweard-muybridges-studies-animal-locomotion-10257"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-soft-tissues",
+          "title": {
+            "fr": "Tissus mous, peau, plis et anisotropie",
+            "en": "Soft tissues, skin, folds and anisotropy"
+          },
+          "body": {
+            "fr": "La forme superficielle résulte des os, muscles, tissus adipeux, fascias et enveloppes cutanées. Les plis émergent de la compression, des attaches et des mouvements relatifs des couches. Les essais de peau excisée montrent une dépendance directionnelle, mais ne fournissent pas directement les paramètres de la peau vivante entière. Atelier : comparer la même région en flexion et extension, distinguer zones de tension et compression, puis tester une membrane sur un support articulé avec des paramètres déclarés.",
+            "en": "Surface shape results from bone, muscle, fat, fascia and skin envelopes. Folds arise from compression, attachments and relative motion of layers. Excised skin tests show direction-dependent behaviour but do not directly provide parameters for whole living skin. Workshop: compare the same region in flexion and extension, distinguish tension and compression zones, then test a membrane on an articulated support with declared parameters."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — Anatomy and Physiology 2e",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface"
+            },
+            {
+              "title": "Ní Annaidh et al. (2012) — Characterization of the anisotropic mechanical properties of excised human skin",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22100088/"
+            },
+            {
+              "title": "Ní Annaidh et al. — Automated estimation of collagen fibre dispersion",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22427196/"
+            },
+            {
+              "title": "MPI-IS — SMPL body model",
+              "url": "https://is.mpg.de/code/smpl"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-face",
+          "title": {
+            "fr": "Anatomie craniofaciale et expressions",
+            "en": "Craniofacial anatomy and expressions"
+          },
+          "body": {
+            "fr": "Séparer structure osseuse, reliefs adipeux et musculature faciale. Les unités d'action FACS décrivent des changements visibles, pas un état psychologique certain. Atelier : comparer un visage au repos et plusieurs expressions volontaires, cartographier déplacements relatifs des lèvres, paupières et sourcils, sans attribuer une émotion à partir de la seule géométrie. Les yeux, le nez et les lèvres exigent une étude propre des couches et des variations individuelles.",
+            "en": "Separate bony structure, fatty contours and facial musculature. FACS action units describe visible changes, not a certain psychological state. Workshop: compare a face at rest and several voluntary expressions, map relative movements of lips, eyelids and brows without attributing emotion from geometry alone. Eyes, nose and lips require separate study of layers and individual variation."
+          },
+          "sources": [
+            {
+              "title": "OpenStax — Anatomy and Physiology 2e",
+              "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface"
+            },
+            {
+              "title": "Bartlett et al. — Classifying Facial Actions",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008166/"
+            },
+            {
+              "title": "Barrett et al. (2019) — Emotional Expressions Reconsidered",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31313636/"
+            },
+            {
+              "title": "Systematic review on forensic craniofacial reconstruction (2023)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37531497/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-hybrids",
+          "title": {
+            "fr": "Morphologies hybrides et cohérence fonctionnelle",
+            "en": "Hybrid morphologies and functional coherence"
+          },
+          "body": {
+            "fr": "Une créature composite peut être imaginaire tout en respectant des contraintes explicites. Définir plan d'organisation, supports, articulations et masses ; vérifier l'espace des mouvements et l'équilibre dans les poses retenues. À similitude géométrique et densité constante, masse proportionnelle à L³ et section à L² : agrandir sans adaptation peut modifier les contraintes. Atelier : comparer deux variantes, consigner les hypothèses, marquer chaque élément spéculatif ; la plausibilité mécanique n'établit pas la viabilité biologique.",
+            "en": "A composite creature may be fictional while following explicit constraints. Define body plan, supports, joints and masses; check movement space and balance for selected poses. Under geometric similarity and constant density, mass scales with L³ and area with L²: enlargement without adaptation can change stresses. Workshop: compare two variants, record assumptions and mark speculative features; mechanical plausibility does not establish biological viability."
+          },
+          "sources": [
+            {
+              "title": "Biewener (1989) — Scaling body support in mammals",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2740914/"
+            },
+            {
+              "title": "Biewener (1990) — Biomechanics of mammalian terrestrial locomotion",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2251499/"
+            },
+            {
+              "title": "Witmer (1995) — Extant Phylogenetic Bracket",
+              "url": "https://serc.carleton.edu/resources/18544.html"
+            },
+            {
+              "title": "Delp et al. (2007) — OpenSim",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-reconstruction",
+          "title": {
+            "fr": "Reconstruction anatomique et niveaux de preuve",
+            "en": "Anatomical reconstruction and levels of evidence"
+          },
+          "body": {
+            "fr": "Pour un spécimen incomplet, distinguer géométrie préservée, parties reconstruites par symétrie, inférences comparatives et choix artistiques. Le cadre phylogénétique de Witmer relie les traces osseuses aux tissus observés chez des parents actuels ; il ne rend pas les tissus disparus directement observables. L'approximation faciale à partir d'un crâne reste non unique. Atelier : produire une carte de provenance des volumes avec catégories observé, inféré, hypothétique et inconnu ; préserver les variantes.",
+            "en": "For an incomplete specimen, distinguish preserved geometry, symmetry-based reconstruction, comparative inference and artistic choices. Witmer's phylogenetic bracket relates bone correlates to tissues observed in living relatives; it does not make vanished tissues directly observable. Facial approximation from a skull remains non-unique. Workshop: produce a volume provenance map labelled observed, inferred, hypothetical and unknown; preserve alternatives."
+          },
+          "sources": [
+            {
+              "title": "Witmer (1995) — Extant Phylogenetic Bracket",
+              "url": "https://serc.carleton.edu/resources/18544.html"
+            },
+            {
+              "title": "MorphoSource — About Us",
+              "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/104137553/About%2BUs?atl_f=content-tree"
+            },
+            {
+              "title": "MorphoSource — Physical Objects",
+              "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/35423022/Specimens"
+            },
+            {
+              "title": "Systematic review on forensic craniofacial reconstruction (2023)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37531497/"
+            },
+            {
+              "title": "Facial soft tissue thicknesses — measurement errors",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31610333/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-dynamics",
+          "title": {
+            "fr": "Déformations dynamiques, équilibre et transfert d'appui",
+            "en": "Dynamic deformation, balance and weight transfer"
+          },
+          "body": {
+            "fr": "En statique, somme des forces et des moments nulle ; en dynamique, les accélérations imposent d'autres relations. La projection du centre de masse dans le polygone d'appui est un indicateur pour une pose quasi statique, pas un critère universel de stabilité en mouvement. Atelier : construire une séquence de poses, identifier contacts et déplacement des masses, puis comparer aux images chronologiques en conservant les intervalles disponibles. Une photographie isolée ne mesure ni les forces ni les accélérations.",
+            "en": "In statics, net force and moment vanish; in dynamics, acceleration imposes different relations. Projection of the centre of mass inside the support polygon is an indicator for a quasi-static pose, not a universal criterion for stability in motion. Workshop: build a pose sequence, identify contacts and mass displacement, then compare with chronological images retaining available intervals. A single photograph measures neither forces nor accelerations."
+          },
+          "sources": [
+            {
+              "title": "Biewener (1989) — Scaling body support in mammals",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2740914/"
+            },
+            {
+              "title": "Biewener (1990) — Biomechanics of mammalian terrestrial locomotion",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/2251499/"
+            },
+            {
+              "title": "Delp et al. (2007) — OpenSim",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+            },
+            {
+              "title": "Rajagopal et al. (2016) — Full-body musculoskeletal model",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27392337/"
+            },
+            {
+              "title": "Smithsonian — Muybridge animal locomotion archives",
+              "url": "https://www.aaa.si.edu/collections/university-pennsylvania-papers-relating-to-eadweard-muybridges-studies-animal-locomotion-10257"
+            },
+            {
+              "title": "Smithsonian — Photographic History Collection: Muybridge",
+              "url": "https://www.americanhistory.si.edu/collections/object/nmah_1344339"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-digital",
+          "title": {
+            "fr": "Morphométrie 3D, modèles paramétriques et provenance",
+            "en": "3D morphometrics, parametric models and provenance"
+          },
+          "body": {
+            "fr": "Conserver unité, échelle, repère, résolution, méthode de capture et droits des maillages. Aligner par repères homologues et distinguer erreur de mesure, choix d'alignement et différence réelle. SMPL représente une surface paramétrique apprise : ce n'est pas un atlas anatomique interne. Atelier : comparer deux maillages autorisés en fixant le protocole et vérifier les distances sur des repères indépendants ; ne pas confondre précision numérique et exactitude anatomique.",
+            "en": "Preserve units, scale, frame, resolution, capture method and mesh rights. Align by homologous landmarks and distinguish measurement error, alignment choices and real differences. SMPL represents a learned parametric surface: it is not an internal anatomical atlas. Workshop: compare two authorised meshes with a fixed protocol and check distances on independent landmarks; do not confuse numerical precision with anatomical accuracy."
+          },
+          "sources": [
+            {
+              "title": "MorphoSource — About Us",
+              "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/104137553/About%2BUs?atl_f=content-tree"
+            },
+            {
+              "title": "MorphoSource — Physical Objects",
+              "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/35423022/Specimens"
+            },
+            {
+              "title": "MPI-IS — SMPL body model",
+              "url": "https://is.mpg.de/code/smpl"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-robotics",
+          "title": {
+            "fr": "Passerelle Biosphera et robotique musculosquelettique",
+            "en": "Biosphera and musculoskeletal robotics bridge"
+          },
+          "body": {
+            "fr": "Transférer vers la robotique des fonctions mesurables plutôt qu'une simple ressemblance : mobilité, bras de levier, masses, conformité et trajectoires. OpenSim permet de tester des hypothèses de mouvement sous un modèle défini ; ses résultats dépendent des paramètres et des conditions aux limites. Atelier conceptuel : associer chaque segment sculpté à un corps rigide ou déformable, puis documenter les écarts entre anatomie, simulation et prototype. Aucun transfert biologique ni prototype validé dans cette campagne.",
+            "en": "Transfer measurable functions to robotics rather than mere resemblance: mobility, moment arms, masses, compliance and trajectories. OpenSim tests movement hypotheses under a defined model; outputs depend on parameters and boundary conditions. Conceptual workshop: associate each sculpted segment with a rigid or deformable body, then document gaps between anatomy, simulation and prototype. No biological transfer or prototype validated in this campaign."
+          },
+          "sources": [
+            {
+              "title": "Delp et al. (2007) — OpenSim",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/"
+            },
+            {
+              "title": "Rajagopal et al. (2016) — Full-body musculoskeletal model",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27392337/"
+            },
+            {
+              "title": "OpenSim — Rajagopal model documentation",
+              "url": "https://github.com/opensim-org/opensim-models/blob/master/Models/Rajagopal/README.txt"
+            },
+            {
+              "title": "Multibody dynamics-based musculoskeletal modeling for gait analysis (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11452939/"
+            },
+            {
+              "title": "MPI-IS — SMPL body model",
+              "url": "https://is.mpg.de/code/smpl"
+            }
+          ]
         }
       ],
       "resources": [
@@ -20060,6 +20412,396 @@
           "description": {
             "fr": "Description normalisée de la matière, des supports et procédés.",
             "en": "Standardised description of media, supports and techniques."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-1",
+          "title": "OpenStax — Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Manuel universitaire ouvert : organisation anatomique.",
+            "en": "Open textbook: anatomical organisation."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-2",
+          "title": "OpenStax — Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Architecture osseuse compacte et trabéculaire.",
+            "en": "Compact and trabecular bone architecture."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-3",
+          "title": "OpenStax — Divisions of the Skeletal System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Squelettes axial et appendiculaire.",
+            "en": "Axial and appendicular skeletons."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-4",
+          "title": "OpenStax — Joints",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-introduction",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Relations entre structure articulaire et mouvement.",
+            "en": "Joint structure and movement relationships."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-5",
+          "title": "OpenStax — Skeletal Muscle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Organisation musculaire et transmission des forces.",
+            "en": "Muscle organisation and force transmission."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-6",
+          "title": "ANSUR II — Defense Centers for Public Health",
+          "url": "https://ph.health.mil/topics/workplacehealth/ergo/Pages/Anthropometric-Database.aspx",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Documentation de l'échantillon anthropométrique militaire.",
+            "en": "Documentation of military anthropometric sample."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-7",
+          "title": "Penn State — ANSUR II",
+          "url": "https://www.openlab.psu.edu/datasets/ansur2/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Mesures et limites de représentativité.",
+            "en": "Measurements and representativeness limitations."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-8",
+          "title": "Biewener (1989) — Scaling body support in mammals",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2740914/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Allométrie et avantage mécanique postural.",
+            "en": "Allometry and postural mechanical advantage."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-9",
+          "title": "Biewener (1990) — Biomechanics of mammalian terrestrial locomotion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2251499/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Contraintes mécaniques et locomotion des mammifères.",
+            "en": "Mechanical constraints and mammalian locomotion."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-10",
+          "title": "Ní Annaidh et al. (2012) — Characterization of the anisotropic mechanical properties of excised human skin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22100088/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Essais sur peau excisée et anisotropie.",
+            "en": "Excised skin tests and anisotropy."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-11",
+          "title": "Ní Annaidh et al. — Automated estimation of collagen fibre dispersion",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22427196/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Orientation des fibres dermiques et comportement mécanique.",
+            "en": "Dermal fibre orientation and mechanical behaviour."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-12",
+          "title": "Bartlett et al. — Classifying Facial Actions",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008166/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Décomposition des mouvements faciaux par unités d'action.",
+            "en": "Decomposition of facial motion into action units."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-13",
+          "title": "Barrett et al. (2019) — Emotional Expressions Reconsidered",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31313636/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Limites de l'inférence émotionnelle à partir du visage.",
+            "en": "Limits of inferring emotion from facial movement."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-14",
+          "title": "Witmer (1995) — Extant Phylogenetic Bracket",
+          "url": "https://serc.carleton.edu/resources/18544.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice bibliographique sur l'inférence des tissus mous fossiles.",
+            "en": "Bibliographic record on fossil soft-tissue inference."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-15",
+          "title": "MorphoSource — About Us",
+          "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/104137553/About%2BUs?atl_f=content-tree",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Entrepôt de données 3D de spécimens et objets.",
+            "en": "3D repository of specimens and objects."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-16",
+          "title": "MorphoSource — Physical Objects",
+          "url": "https://duke.atlassian.net/wiki/spaces/MD/pages/35423022/Specimens",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Métadonnées, provenance et reproductibilité.",
+            "en": "Metadata, provenance and reproducibility."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-17",
+          "title": "Systematic review on forensic craniofacial reconstruction (2023)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37531497/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Variabilité des épaisseurs des tissus faciaux.",
+            "en": "Variability in facial soft-tissue thickness."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-18",
+          "title": "Facial soft tissue thicknesses — measurement errors",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31610333/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Protocoles de mesure et erreurs associées.",
+            "en": "Measurement protocols and associated errors."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-19",
+          "title": "Delp et al. (2007) — OpenSim",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18018689/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Plateforme ouverte de simulation du mouvement.",
+            "en": "Open movement simulation platform."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-20",
+          "title": "Rajagopal et al. (2016) — Full-body musculoskeletal model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27392337/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Modèle musculosquelettique de marche humaine.",
+            "en": "Musculoskeletal model of human gait."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-21",
+          "title": "OpenSim — Rajagopal model documentation",
+          "url": "https://github.com/opensim-org/opensim-models/blob/master/Models/Rajagopal/README.txt",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Documentation du modèle et de ses versions.",
+            "en": "Model documentation and versions."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-22",
+          "title": "Multibody dynamics-based musculoskeletal modeling for gait analysis (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11452939/",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Revue des modèles et limites de comparaison.",
+            "en": "Review of models and comparison limitations."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-23",
+          "title": "MPI-IS — SMPL body model",
+          "url": "https://is.mpg.de/code/smpl",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Modèle statistique de surface et de pose.",
+            "en": "Statistical surface and pose model."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-24",
+          "title": "Royal Collection Trust — Leonardo's Study of Anatomy",
+          "url": "https://www.rct.uk/articles/leonardos-study-of-anatomy",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Contexte des recherches anatomiques et dessins.",
+            "en": "Context of anatomical investigations and drawings."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-25",
+          "title": "Met — Anatomy in the Renaissance",
+          "url": "https://www.metmuseum.org/it/essays/anatomy-in-the-renaissance",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Anatomie artistique, dissection et illustration.",
+            "en": "Artistic anatomy, dissection and illustration."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-26",
+          "title": "Vesalius — Digitised 1543 Fabrica",
+          "url": "https://www.vesaliusfabrica.com/en/original-fabrica/the-art-of-the-fabrica/newly-digitized-1543-edition.html",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Accès documentaire à l'édition de 1543.",
+            "en": "Documentary access to the 1543 edition."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-27",
+          "title": "Met — Jean Antoine Houdon",
+          "url": "https://www.metmuseum.org/ko/essays/jean-antoine-houdon-1741-1828",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Contexte de l'Écorché et de la statuaire.",
+            "en": "Context of the Écorché and statuary."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-28",
+          "title": "Smithsonian — Muybridge animal locomotion archives",
+          "url": "https://www.aaa.si.edu/collections/university-pennsylvania-papers-relating-to-eadweard-muybridges-studies-animal-locomotion-10257",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Archives des études photographiques du mouvement.",
+            "en": "Archives of photographic movement studies."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-29",
+          "title": "Smithsonian — Photographic History Collection: Muybridge",
+          "url": "https://www.americanhistory.si.edu/collections/object/nmah_1344339",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Provenance et montage des planches photographiques.",
+            "en": "Provenance and editing of photographic plates."
+          }
+        },
+        {
+          "id": "sculpture-anatomy-30",
+          "title": "Royal Collection Trust — Shoulder, arm and vertebral column",
+          "url": "https://www.rct.uk/collection/919007/the-surface-anatomy-of-the-shoulder-and-arm-recto-the-vertebral-column-verso",
+          "kind": {
+            "fr": "Référence de campagne II",
+            "en": "Campaign II reference"
+          },
+          "description": {
+            "fr": "Notice d'un dessin anatomique et de ses limites.",
+            "en": "Record of an anatomical drawing and its limitations."
           }
         }
       ]
