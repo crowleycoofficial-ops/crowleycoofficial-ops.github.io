@@ -72,7 +72,7 @@
       },
       {
         "id": "fetlife",
-        "group": "craft",
+        "group": "specialized-context",
         "label": "FetLife — WhipsFromChaos",
         "url": "https://fetlife.com/WhipsFromChaos",
         "description": {
@@ -961,6 +961,27 @@
       },
       "internal": [
         {
+          "route": "craft/whipmaking",
+          "title": {
+            "fr": "WhipsFromChaos : métier de whipmaker et patrimoine",
+            "en": "WhipsFromChaos: whipmaking and heritage"
+          }
+        },
+        {
+          "route": "craft/whipmaking/training",
+          "title": {
+            "fr": "Transmission du métier de whipmaker",
+            "en": "Whipmaking education"
+          }
+        },
+        {
+          "route": "craft/whipmaking/practice",
+          "title": {
+            "fr": "Maniement du fouet et patrimoine martial",
+            "en": "Whip practice and martial heritage"
+          }
+        },
+        {
           "route": "craft/gallery/whipmaking",
           "title": {
             "fr": "Galerie des réalisations de l’atelier",
@@ -1108,12 +1129,12 @@
         "en": "Final French-edition cover forthcoming."
       },
       "seo_description": {
-        "fr": "Du sang au spectacle, de François Mathieu : histoire du fouet, culture matérielle, traditions artisanales, patrimoine et évolution vers les arts du spectacle.",
-        "en": "From Blood to Spectacle by François Mathieu explores whip history, material culture, craft traditions, heritage and the evolution of performance arts."
+        "fr": "Du sang au spectacle de François Mathieu, artisan whipmaker : histoire du fouet, traditions artisanales, culture matérielle et arts du spectacle.",
+        "en": "From Blood to Spectacle by François Mathieu, whipmaker: whip history, craft traditions, material culture and performance arts."
       },
       "audience": {
-        "fr": "Artisans, historiens de la culture matérielle, conservateurs, artistes de spectacle et lecteurs intéressés par le patrimoine technique.",
-        "en": "Craftspeople, material-culture historians, curators, performers and readers interested in technical heritage."
+        "fr": "Artisans, personnes intéressées par le métier de whipmaker, historiens de la culture matérielle, conservateurs et artistes de spectacle.",
+        "en": "Craftspeople, readers interested in whipmaking, material-culture historians, curators and performers."
       },
       "editorial_notes": [
         {
@@ -1134,6 +1155,16 @@
           "text": {
             "fr": "La fabrication artisanale mobilise une connaissance des matériaux, de la géométrie et des gestes. La galerie de l’atelier documente des réalisations personnelles et complète le catalogue bibliographique sans prétendre remplacer les sources historiques de l’ouvrage.",
             "en": "Craftsmanship draws on knowledge of materials, geometry and skilled gestures. The workshop gallery documents personal work and complements the bibliographic catalogue without replacing the book’s historical sources."
+          }
+        },
+        {
+          "title": {
+            "fr": "Un ouvrage en relation avec le métier",
+            "en": "A book connected to craft practice"
+          },
+          "text": {
+            "fr": "L’auteur présente le livre comme un ouvrage spécialisé lié à son activité de whipmaker et de transmission. La fiche du livre renvoie aux ressources documentaires de l’atelier ; elle ne reproduit pas le manuscrit ni une table des matières non vérifiée.",
+            "en": "The author presents the book as a specialized work connected to whipmaking and knowledge transmission. The book record links to workshop resources; it does not reproduce the manuscript or an unverified table of contents."
           }
         }
       ]
