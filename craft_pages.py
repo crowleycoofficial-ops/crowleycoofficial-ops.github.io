@@ -1,6 +1,7 @@
 """Museum-based craft pages and sourced artisan directory."""
 import json,re
 import portfolio_packs
+import craft_seo
 from html import escape as h
 def load(root):
     data=json.loads((root/'craft.json').read_text(encoding='utf-8'))
@@ -85,36 +86,14 @@ def render_gallery_index(l,data,d,local):
         target=h(local(d,l+'/craft/gallery/'+t['slug']))
         name=gallery_title(l,t)
         count=f'{len(items)} '+('photographies' if fr else 'photographs')
-        image=h(local(d,'assets/portfolio/'+items[0]['file']))
-        cards.append(f'<article class="card"><a href="{target}"><img src="{image}" alt="" loading="lazy" decoding="async" style="width:100%;height:220px;object-fit:contain"><h2>{h(name)}</h2></a><p>{h(count)}</p><a class="button ghost" href="{target}">{"Voir la galerie" if fr else "View gallery"} ↗</a></article>')
+        image=craft_seo.image_markup(l,items[0],d,local)
+        cards.append(f'<article class="card"><a href="{target}">{image}<h2>{h(name)}</h2></a><p>{h(count)}</p><a class="button ghost" href="{target}">{"Voir la galerie" if fr else "View gallery"} ↗</a></article>')
     if not cards:
         return '<p>'+('Aucune photographie publiée.' if fr else 'No photographs published.')+'</p>'
     return '<section class="section"><div class="grid">'+''.join(cards)+'</div></section>'
 
 def render_portfolio(l,data,root,out,d,local,trade=None):
-    fr=l=='fr'; figures=[]
-    for t in portfolio_packs.gallery_categories(data):
-        if trade and t['slug']!=trade: continue
-        for a in t.get('portfolio',[]):
-            assert re.fullmatch(r'[a-z0-9-]+\.(?:webp|jpg|png)',a['file'])
-            path='assets/portfolio/'+a['file']
-            if '_pack' in a:
-                photo=portfolio_packs.image_bytes(root,a)
-            else:
-                original=a.get('source_file',a['file'])
-                assert re.fullmatch(r'[A-Za-z0-9_ .-]+\.(?:webp|jpg|png)',original) and '..' not in original
-                assert original.rsplit('.',1)[1]==a['file'].rsplit('.',1)[1]
-                src=root/'assets/portfolio'/original
-                if not src.is_file(): continue
-                photo=src.read_bytes()
-            dst=out/path
-            dst.parent.mkdir(parents=True,exist_ok=True)
-            dst.write_bytes(photo)
-            img=h(local(d,path))
-            title=h(a['title'][l])
-            figures.append(f'<figure class="museum-card"><img src="{img}" alt="{title}" loading="lazy" decoding="async"><figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p><p>{h(a["credit"])}</p><p>{h(a["rights"][l])}</p></figcaption></figure>')
-    if not figures:return ''
-    return f'<section class="section"><h2>{"Réalisations de l’atelier" if fr else "Workshop portfolio"}</h2><div class="museum-grid">{"".join(figures)}</div></section>'
+    return ''.join(craft_seo.portfolio(l,t,d,local) for t in portfolio_packs.gallery_categories(data) if trade is None or t['slug']==trade)
 
 def load_history(root,data):
     history=json.loads((root/'craft-history.json').read_text(encoding='utf-8'))
