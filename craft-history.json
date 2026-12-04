@@ -1,5 +1,5 @@
 {
-  "version": "0.3.35",
+  "version": "0.3.36",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9833,6 +9833,106 @@
         {
           "title": "Hacker Culture — Living Museum",
           "url": "https://www.hackerculture.org/en"
+        },
+        {
+          "title": "Zephyr Project — Kernel and device architecture",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+        },
+        {
+          "title": "FreeRTOS — Task scheduling",
+          "url": "https://developer.freertos.org/Documentation/02-Kernel/02-Kernel-features/01-Tasks-and-co-routines/04-Task-scheduling"
+        },
+        {
+          "title": "Zephyr — Twister test runner",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/develop/twister/index.rst"
+        },
+        {
+          "title": "PLCopen — IEC 61131-3",
+          "url": "https://www.plcopen.org/standards/logic/iec-61131-3/"
+        },
+        {
+          "title": "PLCopen — Status of IEC 61131-3 standard",
+          "url": "https://www.plcopen.org/standards/logic/iec-61131-3/status-iec-61131-3-standard/"
+        },
+        {
+          "title": "PLCopen — XML Exchange",
+          "url": "https://www.plcopen.org/standards/xml-echange/"
+        },
+        {
+          "title": "Analog Devices — AC and DC Data Acquisition Signal Chains Made Easy",
+          "url": "https://www.analog.com/en/resources/analog-dialogue/articles/ac-and-dc-data-acquisition-signal-chains-made-easy.html"
+        },
+        {
+          "title": "CAN in Automation — CAN knowledge",
+          "url": "https://www.can-cia.org/can-knowledge"
+        },
+        {
+          "title": "Modbus Organization — Specifications and Implementation Guides",
+          "url": "https://www.modbus.org/modbus-specifications"
+        },
+        {
+          "title": "EtherCAT Technology Group — Technology",
+          "url": "https://www.ethercat.org/en/technology.html"
+        },
+        {
+          "title": "OPC Foundation — OPC UA Part 1: Scope",
+          "url": "https://reference.opcfoundation.org/specs/OPC-10000-1/4.1"
+        },
+        {
+          "title": "KiCad 9.0 — PCB Editor",
+          "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+        },
+        {
+          "title": "EOS/ESD Association — ESD Fundamentals",
+          "url": "https://www.esda.org/esd-overview/esd-fundamentals/"
+        },
+        {
+          "title": "IEC 62402:2019 — Obsolescence management",
+          "url": "https://webstore.iec.ch/en/publication/59531"
+        },
+        {
+          "title": "JPL — Component Engineering & Assurance",
+          "url": "https://parts.jpl.nasa.gov/"
+        },
+        {
+          "title": "JPL — Radiation Effects Database",
+          "url": "https://www.jpl.nasa.gov/go/space-radiation/radiation-database/"
+        },
+        {
+          "title": "NASA — EEEE Parts",
+          "url": "https://sma.nasa.gov/sma-disciplines/eee-parts"
+        },
+        {
+          "title": "NASA — Quality",
+          "url": "https://sma.nasa.gov/sma-disciplines/quality"
+        },
+        {
+          "title": "Intel — Neuromorphic Computing",
+          "url": "https://www.intel.com/content/www/us/en/research/neuromorphic-computing.html"
+        },
+        {
+          "title": "Intel — Hala Point research system (2024)",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-builds-worlds-largest-neuromorphic-system.html"
+        },
+        {
+          "title": "IBM Research — Analog AI",
+          "url": "https://research.ibm.com/projects/analog-ai"
+        },
+        {
+          "title": "University of Cambridge — Photonic integrated circuit for matrix inversions and multiplications",
+          "url": "https://www.repository.cam.ac.uk/items/92105f66-10ff-4611-bffc-e7468e4760c7"
+        },
+        {
+          "title": "OE-A — Roadmap for Flexible and Printed Electronics, 10th edition (2026)",
+          "url": "https://oe-a.org/oe-a-roadmap-for-flexible-and-printed-electronics-10th-ed-2026/"
+        },
+        {
+          "title": "OpenModelica — User Documentation",
+          "url": "https://openmodelica.org/useresresources/userdocumentation/"
+        },
+        {
+          "title": "ITU — Global E-waste Monitor 2024",
+          "url": "https://www.itu.int/pub/D-GEN-E_WASTE.01-2024"
         }
       ],
       "sections": [
@@ -10474,6 +10574,100 @@
             192,
             193,
             194
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLIV. Du microprocesseur au système embarqué",
+            "en": "XLIV. From microprocessor to embedded system"
+          },
+          "body": {
+            "fr": "L'intégration de mémoire, périphériques et calcul dans des composants spécialisés prolonge l'histoire des microprocesseurs. Arduino Uno R3 et Zephyr documentent des modes distincts de prototypage et de développement; leurs capacités ne sont pas équivalentes.",
+            "en": "Integration of memory, peripherals and computing into specialized components extends microprocessor history. Arduino Uno R3 and Zephyr document distinct prototyping and development approaches; their capabilities are not equivalent."
+          },
+          "refs": [
+            109,
+            131,
+            196
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLV. Automatisation industrielle et normalisation",
+            "en": "XLV. Industrial automation and standardization"
+          },
+          "body": {
+            "fr": "Les automates programmables et les communications de terrain répondent à des besoins de synchronisation et de maintenance. La quatrième édition d'IEC 61131-3 publiée en mai 2025 documente l'évolution des langages; CAN, Modbus, EtherCAT et OPC UA traitent des fonctions distinctes.",
+            "en": "Programmable controllers and field communications address synchronization and maintenance needs. The fourth edition of IEC 61131-3 published in May 2025 documents language evolution; CAN, Modbus, EtherCAT and OPC UA address distinct functions."
+          },
+          "refs": [
+            200,
+            203,
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLVI. De la carte imprimée au contrôle industriel",
+            "en": "XLVI. From printed circuits to industrial inspection"
+          },
+          "body": {
+            "fr": "La conception des empilements, le microassemblage et la qualification constituent une chaîne interdépendante. KiCad et les ressources NASA/JPL documentent des outils et pratiques contemporains; ils ne constituent pas une chronologie exhaustive des procédés.",
+            "en": "Stackup design, microassembly and qualification form an interdependent chain. KiCad and NASA/JPL resources document contemporary tools and practices; they are not an exhaustive process chronology."
+          },
+          "refs": [
+            207,
+            63,
+            210,
+            213
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLVII. Nouveaux substrats du calcul",
+            "en": "XLVII. New computing substrates"
+          },
+          "body": {
+            "fr": "Les recherches neuromorphiques, analogiques en mémoire et photoniques prolongent une histoire où le calcul ne dépend pas d'un substrat unique. L'annonce de Hala Point en 2024 illustre un système de recherche, non une preuve de supériorité générale.",
+            "en": "Neuromorphic, analog in-memory and photonic research extends a history in which computation is not tied to one substrate. The 2024 Hala Point announcement illustrates a research system, not proof of general superiority."
+          },
+          "refs": [
+            215,
+            216,
+            217
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLVIII. Électronique imprimée et cycle de vie",
+            "en": "XLVIII. Printed electronics and lifecycle"
+          },
+          "body": {
+            "fr": "La feuille de route OE-A 2026 et le Global E-waste Monitor 2024 éclairent respectivement les procédés émergents et les enjeux de fin de vie. La gestion d'obsolescence IEC 62402:2019 relie conception et maintenance dans le temps.",
+            "en": "The 2026 OE-A roadmap and 2024 Global E-waste Monitor illuminate emerging processes and end-of-life issues respectively. IEC 62402:2019 obsolescence management connects design and maintenance over time."
+          },
+          "refs": [
+            218,
+            220,
+            209
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLIX. Convergence : de l'atelier à l'infrastructure productive",
+            "en": "XLIX. Convergence: from workshop to production infrastructure"
+          },
+          "body": {
+            "fr": "Les dix corpus Lux Ferox forment un réseau documentaire de compétences allant des matières et formes aux actionneurs, au calcul et aux communications. La convergence est un programme de recherche et de fabrication, soumis à mesures, validation et disponibilité réelle des moyens.",
+            "en": "The ten Lux Ferox corpora form a documentary skills network from materials and shapes to actuation, computation and communication. Convergence is a research and manufacturing program subject to measurement, validation and actual availability of resources."
+          },
+          "refs": [
+            219,
+            213,
+            207,
+            210
           ]
         }
       ]
