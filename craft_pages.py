@@ -1,5 +1,6 @@
 """Museum-based craft pages and sourced artisan directory."""
 import json,re
+import portfolio_packs
 from html import escape as h
 def load(root):
     data=json.loads((root/'craft.json').read_text(encoding='utf-8'))
@@ -21,6 +22,7 @@ def load(root):
             assert item['title'] and all(item['kind'][l] and item['description'][l] for l in ['fr','en'])
         assert len({i['id'] for i in t.get('workshop',[])})==len(t.get('workshop',[]))
         assert len({i['id'] for i in t.get('resources',[])})==len(t.get('resources',[]))
+    portfolio_packs.load_packs(root, data)
     return data
 def routes(data):
     return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']
@@ -74,15 +76,19 @@ def render_portfolio(l,data,root,out,d,local,trade=None):
         if trade and t['slug']!=trade: continue
         for a in t.get('portfolio',[]):
             assert re.fullmatch(r'[a-z0-9-]+\.(?:webp|jpg|png)',a['file'])
-            original=a.get('source_file',a['file'])
-            assert re.fullmatch(r'[A-Za-z0-9_ .-]+\.(?:webp|jpg|png)',original) and '..' not in original
-            assert original.rsplit('.',1)[1]==a['file'].rsplit('.',1)[1]
             path='assets/portfolio/'+a['file']
-            src=root/'assets/portfolio'/original
-            if not src.is_file(): continue
+            if '_pack' in a:
+                photo=portfolio_packs.image_bytes(root,a)
+            else:
+                original=a.get('source_file',a['file'])
+                assert re.fullmatch(r'[A-Za-z0-9_ .-]+\.(?:webp|jpg|png)',original) and '..' not in original
+                assert original.rsplit('.',1)[1]==a['file'].rsplit('.',1)[1]
+                src=root/'assets/portfolio'/original
+                if not src.is_file(): continue
+                photo=src.read_bytes()
             dst=out/path
             dst.parent.mkdir(parents=True,exist_ok=True)
-            dst.write_bytes(src.read_bytes())
+            dst.write_bytes(photo)
             img=h(local(d,path))
             title=h(a['title'][l])
             figures.append(f'<figure class="museum-card"><img src="{img}" alt="{title}" loading="lazy" decoding="async"><figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p><p>{h(a["credit"])}</p><p>{h(a["rights"][l])}</p></figcaption></figure>')
