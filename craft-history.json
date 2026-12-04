@@ -1,5 +1,5 @@
 {
-  "version": "0.3.34",
+  "version": "0.3.35",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9745,6 +9745,94 @@
         {
           "title": "Science Museum Group — Alcatel Minitel communication terminal, 1983",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co447955/alcatel-minitel-communication-terminal-france-1983-personal-computer"
+        },
+        {
+          "title": "CHM — Homebrew Computer Club",
+          "url": "https://www.computerhistory.org/revolution/story/312"
+        },
+        {
+          "title": "CHM — First issue of the Homebrew Computer Club newsletter",
+          "url": "https://www.computerhistory.org/revolution/artifact/312/1138"
+        },
+        {
+          "title": "CHM — Homebrew Computer Club 2013 Reunion",
+          "url": "https://computerhistory.org/blog/the-homebrew-computer-club-2013-reunion/"
+        },
+        {
+          "title": "Demoscene — The Art of Coding",
+          "url": "https://demoscene-the-art-of-coding.net/"
+        },
+        {
+          "title": "GNU — About the GNU Project",
+          "url": "https://www.gnu.org/gnu/thegnuproject.html"
+        },
+        {
+          "title": "OSHWA — Brief History of Open Source Hardware Organizations and Definitions",
+          "url": "https://oshwa.org/resources/brief-history-of-open-source-hardware-organizations-and-definitions/"
+        },
+        {
+          "title": "OSHWA — Open Source Hardware FAQ",
+          "url": "https://oshwa.org/resources/open-source-hardware-faq/"
+        },
+        {
+          "title": "NIST — Cryptographic Standards and Guidelines",
+          "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines"
+        },
+        {
+          "title": "NSA — Ghidra software reverse engineering framework",
+          "url": "https://ghidra-sre.org/"
+        },
+        {
+          "title": "OpenOCD — Documentation",
+          "url": "https://openocd.org/pages/documentation.html"
+        },
+        {
+          "title": "sigrok — PulseView",
+          "url": "https://sigrok.org/wiki/PulseView"
+        },
+        {
+          "title": "QEMU — System Emulation",
+          "url": "https://www.qemu.org/docs/master/system/"
+        },
+        {
+          "title": "Wireshark — Documentation",
+          "url": "https://www.wireshark.org/docs/"
+        },
+        {
+          "title": "NIST SP 800-193 — Platform Firmware Resiliency Guidelines",
+          "url": "https://csrc.nist.gov/pubs/sp/800/193/final"
+        },
+        {
+          "title": "NIST SP 800-86 — Guide to Integrating Forensic Techniques into Incident Response",
+          "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
+        },
+        {
+          "title": "NIST SP 800-218 — Secure Software Development Framework v1.1",
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+        },
+        {
+          "title": "NIST SP 800-161 Rev.1 — Cybersecurity Supply Chain Risk Management",
+          "url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+        },
+        {
+          "title": "CISA — VINCE-NT vulnerability reporting",
+          "url": "https://vulnerabilities.cisa.gov/cvdp/report/"
+        },
+        {
+          "title": "Council of Europe — Convention on Cybercrime",
+          "url": "https://www.coe.int/en/web/cybercrime/convention-on-cybercrime"
+        },
+        {
+          "title": "Eurojust — Budapest Convention and Cross-Border Access to Electronic Evidence",
+          "url": "https://www.eurojust.europa.eu/publication/budapest-convention-cybercrime-and-cross-border-access-electronic-evidence"
+        },
+        {
+          "title": "US Department of Justice — Three North Korean Military Hackers Indicted, 17 February 2021",
+          "url": "https://www.justice.gov/archives/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and"
+        },
+        {
+          "title": "Hacker Culture — Living Museum",
+          "url": "https://www.hackerculture.org/en"
         }
       ],
       "sections": [
@@ -10300,6 +10388,92 @@
             163,
             147,
             169
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVIII. MIT : du chemin de fer miniature au hack",
+            "en": "XXXVIII. MIT: from model railroads to hacking"
+          },
+          "body": {
+            "fr": "Le TMRC fondé en 1946 documente une culture de construction collective et de solutions ingénieuses. Son vocabulaire historique permet de distinguer la pratique créative de l'usage médiatique ultérieur du terme hacker.",
+            "en": "TMRC, founded in 1946, documents a culture of collective construction and ingenious solutions. Its historical vocabulary distinguishes creative practice from later media uses of hacker."
+          },
+          "refs": [
+            23,
+            28
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIX. Phreaking et culture des télécommunications",
+            "en": "XXXIX. Phreaking and telecommunications culture"
+          },
+          "body": {
+            "fr": "L'exploration des réseaux téléphoniques constitue une branche historique de la culture hacker. Les chronologies secondaires associent créativité technique, accès non autorisés et évolution des systèmes; les affirmations particulières nécessitent des sources primaires complémentaires.",
+            "en": "Exploration of telephone networks constitutes a historical branch of hacker culture. Secondary chronologies associate technical creativity, unauthorized access and system evolution; particular claims require further primary sources."
+          },
+          "refs": [
+            195
+          ]
+        },
+        {
+          "title": {
+            "fr": "XL. 1975 : Homebrew Computer Club",
+            "en": "XL. 1975: Homebrew Computer Club"
+          },
+          "body": {
+            "fr": "Le premier bulletin conservé par le Computer History Museum documente l'échange de savoirs entre amateurs. La réunion commémorative de 2013 apporte des témoignages ultérieurs, à distinguer du document contemporain.",
+            "en": "The first newsletter preserved by the Computer History Museum documents knowledge exchange among hobbyists. The 2013 reunion provides later recollections, distinct from the contemporary document."
+          },
+          "refs": [
+            174,
+            175,
+            176
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLI. Demoscene, logiciel libre et matériel ouvert",
+            "en": "XLI. Demoscene, free software and open hardware"
+          },
+          "body": {
+            "fr": "La demoscene des années 1980 transforme les contraintes du calcul en production artistique; le projet GNU et les organisations de matériel ouvert documentent d'autres formes de collaboration et de transmission. Ces mouvements ne sont pas juridiquement ni historiquement identiques.",
+            "en": "The 1980s demoscene turns computational constraints into artistic production; GNU and open hardware organizations document other forms of collaboration and knowledge sharing. These movements are not legally or historically identical."
+          },
+          "refs": [
+            177,
+            178,
+            179
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLII. Cryptographie et ingénierie inverse contemporaines",
+            "en": "XLII. Contemporary cryptography and reverse engineering"
+          },
+          "body": {
+            "fr": "Les normes cryptographiques publiques et les projets d'analyse comme Ghidra illustrent le partage de méthodes techniques. Leur disponibilité ne permet pas de déduire le but d'une utilisation donnée; examiner contexte, provenance et résultats.",
+            "en": "Public cryptographic standards and analysis projects such as Ghidra illustrate shared technical methods. Their availability does not establish the purpose of a particular use; examine context, provenance and outcomes."
+          },
+          "refs": [
+            181,
+            182
+          ]
+        },
+        {
+          "title": {
+            "fr": "XLIII. 2001–2021 : juridictions et opérations étatiques",
+            "en": "XLIII. 2001–2021: jurisdictions and state operations"
+          },
+          "body": {
+            "fr": "La Convention de Budapest ouverte à signature en 2001 et l'acte d'accusation américain rendu public le 17 février 2021 illustrent des niveaux distincts: coopération internationale et procédure nationale. Les allégations américaines concernant le renseignement nord-coréen ne constituent pas une condamnation; la capacité à poursuivre et à exécuter une décision doit être distinguée.",
+            "en": "The Budapest Convention opened for signature in 2001 and the US indictment unsealed on February 17, 2021 illustrate different levels: international cooperation and domestic proceedings. US allegations concerning North Korean intelligence do not constitute a conviction; distinguish ability to prosecute from enforcement."
+          },
+          "refs": [
+            192,
+            193,
+            194
           ]
         }
       ]
