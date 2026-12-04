@@ -240,6 +240,446 @@
       "status": "editorial-synthesis",
       "version": "1.0",
       "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-005",
+      "slug": "ergonomie-intelligence-gestuelle",
+      "title": {
+        "fr": "Ergonomie et intelligence gestuelle",
+        "en": "Ergonomics and skilled movement"
+      },
+      "summary": {
+        "fr": "Distinguer précision du résultat, effort et conditions de travail.",
+        "en": "Distinguishing result accuracy, effort and working conditions."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Le travail comme interaction",
+            "en": "Work as interaction"
+          },
+          "text": {
+            "fr": "L'ergonomie examine les relations entre une personne, son activité et son environnement. Les caractéristiques des outils manuels, les postures et la répétition peuvent affecter la charge physique. Le guide NIOSH aborde notamment le choix ergonomique d'outils non motorisés.",
+            "en": "Ergonomics examines relationships among a person, their activity and environment. Hand-tool characteristics, posture and repetition can affect physical load. NIOSH guidance addresses ergonomic selection of non-powered tools."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Compétence et variabilité",
+            "en": "Skill and variability"
+          },
+          "text": {
+            "fr": "Une tâche peut être réalisée selon plusieurs trajectoires compatibles avec le même résultat. La recherche sensorimotrice distingue l'objectif de la tâche des modalités concrètes du mouvement. La variabilité n'est donc pas automatiquement une erreur.",
+            "en": "A task may be completed through different trajectories compatible with the same outcome. Sensorimotor research distinguishes task goals from the movement used. Variability is therefore not automatically an error."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Observer sans surinterpréter",
+            "en": "Observe without overinterpreting"
+          },
+          "text": {
+            "fr": "Une étude d'atelier peut documenter durée, pauses, difficulté déclarée et qualité du résultat dans une activité non dangereuse, par exemple le modelage à froid de l'argile. Ces variables décrivent des aspects différents de la tâche. Ce dossier ne rapporte aucune mesure biomécanique personnelle et ne prescrit aucun geste sur machine.",
+            "en": "A workshop study can document duration, breaks, reported difficulty and outcome quality in a nonhazardous activity such as cold clay modelling. These variables describe distinct aspects of a task. This dossier reports no personal biomechanical measurements and prescribes no machine operation."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "NIOSH — A Guide to Selecting Non-Powered Hand Tools",
+          "url": "https://www.cdc.gov/niosh/publications/numbered/2004-164.html"
+        },
+        {
+          "title": "Wolpert, Diedrichsen & Flanagan (2011) — Principles of sensorimotor learning",
+          "url": "https://doi.org/10.1038/nrn3112"
+        }
+      ],
+      "related": [
+        "craft/sculpture",
+        "craft/profile",
+        "craft/living-heritage/pedagogie-metiers"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-006",
+      "slug": "coordination-sensorimotrice-toucher",
+      "title": {
+        "fr": "Coordination sensorimotrice et retour tactile",
+        "en": "Sensorimotor coordination and tactile feedback"
+      },
+      "summary": {
+        "fr": "Comprendre les relations entre anticipation, perception et correction.",
+        "en": "Understanding relationships among anticipation, perception and correction."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Prédiction et retour sensoriel",
+            "en": "Prediction and sensory feedback"
+          },
+          "text": {
+            "fr": "Les modèles de l'apprentissage moteur étudient la comparaison entre conséquences attendues et informations sensorielles reçues. Vision, proprioception et toucher participent à l'évaluation du mouvement. Une adaptation à une erreur ne suffit pas à démontrer l'acquisition durable d'une compétence.",
+            "en": "Motor-learning models examine comparisons between expected consequences and received sensory information. Vision, proprioception and touch contribute to movement assessment. Adaptation to an error alone does not demonstrate lasting skill acquisition."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Information du contact",
+            "en": "Contact information"
+          },
+          "text": {
+            "fr": "Les signaux tactiles des doigts renseignent sur les événements de contact et certaines propriétés de surface. Les travaux de Johansson et Flanagan décrivent leur contribution à la manipulation d'objets. Les perceptions dépendent aussi du contexte et ne remplacent pas une mesure instrumentale.",
+            "en": "Fingertip tactile signals convey contact events and some surface properties. Johansson and Flanagan describe their contribution to object manipulation. Perceptions also depend on context and do not replace instrumental measurement."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Portée artisanale",
+            "en": "Craft relevance"
+          },
+          "text": {
+            "fr": "Le modelage et l'assemblage d'objets décoratifs offrent des exemples de coordination entre perception et action. Cette analogie avec la littérature neuroscientifique reste une hypothèse de lecture du travail artisanal ; aucune mesure neurale ou sensorimotrice du praticien n'a été effectuée.",
+            "en": "Modelling and assembly of decorative objects provide examples of coordination between perception and action. This connection to neuroscience remains an interpretive analogy for craft work; no neural or sensorimotor measurement of the practitioner has been performed."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wolpert, Diedrichsen & Flanagan (2011) — Principles of sensorimotor learning",
+          "url": "https://doi.org/10.1038/nrn3112"
+        },
+        {
+          "title": "Johansson & Flanagan (2009) — Coding and use of tactile signals from the fingertips in object manipulation tasks",
+          "url": "https://doi.org/10.1038/nrn2621"
+        }
+      ],
+      "related": [
+        "craft/sculpture",
+        "craft/living-heritage/matiere-science-innovation",
+        "notes/lab"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-007",
+      "slug": "connaissances-tacites-memoire",
+      "title": {
+        "fr": "Connaissances tacites et mémoire procédurale",
+        "en": "Tacit knowledge and procedural memory"
+      },
+      "summary": {
+        "fr": "Comprendre pourquoi expliquer une technique ne suffit pas à maîtriser une pratique.",
+        "en": "Understanding why explaining a technique is not sufficient to master a practice."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Description et compétence",
+            "en": "Description and skill"
+          },
+          "text": {
+            "fr": "Le terme de connaissance tacite désigne ici les aspects d'une compétence que le praticien ne verbalise pas complètement. La mémoire procédurale concerne l'acquisition et la rétention de savoir-faire ; elle n'est pas synonyme de toute connaissance tacite.",
+            "en": "Tacit knowledge here refers to aspects of skill that practitioners do not fully verbalize. Procedural memory concerns skill acquisition and retention; it is not synonymous with all tacit knowledge."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Transmission située",
+            "en": "Situated transmission"
+          },
+          "text": {
+            "fr": "Les ressources de l'UNESCO insistent sur les conditions sociales de transmission des compétences. L'observation, l'accompagnement et la pratique contribuent à la continuité d'un métier. Les modèles d'apprentissage moteur apportent un éclairage complémentaire sur la variabilité et l'adaptation.",
+            "en": "UNESCO resources emphasize social conditions of skill transmission. Observation, guidance and practice contribute to craft continuity. Motor-learning models provide complementary insights into variability and adaptation."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Documenter les écarts",
+            "en": "Documenting differences"
+          },
+          "text": {
+            "fr": "Un récit professionnel peut distinguer ce que le praticien explique, ce qu'il rapporte avoir appris et ce qui est effectivement observé. Conserver les désaccords et les incertitudes évite de transformer un témoignage en règle universelle. Aucun entretien original n'est rapporté dans ce dossier.",
+            "en": "A professional account can distinguish what the practitioner explains, what they report learning and what is actually observed. Retaining disagreements and uncertainty avoids turning testimony into universal rules. No original interview is reported in this dossier."
+          },
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Transmission",
+          "url": "https://ich.unesco.org/en/transmission-00078"
+        },
+        {
+          "title": "Wolpert, Diedrichsen & Flanagan (2011) — Principles of sensorimotor learning",
+          "url": "https://doi.org/10.1038/nrn3112"
+        },
+        {
+          "title": "Oral History Association — Oral History Best Practices",
+          "url": "https://oralhistory.org/best-practices/"
+        }
+      ],
+      "related": [
+        "craft/profile",
+        "craft/living-heritage/patrimoine-vivant",
+        "craft/living-heritage/pedagogie-metiers"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-008",
+      "slug": "perception-etats-surface",
+      "title": {
+        "fr": "Perception des états de surface et des matériaux",
+        "en": "Perception of surface texture and materials"
+      },
+      "summary": {
+        "fr": "Relier descriptions sensorielles et métrologie sans les confondre.",
+        "en": "Connecting sensory descriptions and metrology without conflating them."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Perception qualitative",
+            "en": "Qualitative perception"
+          },
+          "text": {
+            "fr": "Une surface peut être décrite par son aspect, sa texture et ses irrégularités perçues. Les signaux tactiles participent à l'appréciation de certaines caractéristiques. Les observations visuelles dépendent notamment des conditions d'éclairage.",
+            "en": "A surface may be described through appearance, texture and perceived irregularities. Tactile signals contribute to assessing certain characteristics. Visual observations depend in part on lighting conditions."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Grandeurs mesurées",
+            "en": "Measured quantities"
+          },
+          "text": {
+            "fr": "La métrologie des surfaces étudie notamment des paramètres géométriques de texture et leur traçabilité. Les ressources du NIST rappellent l'importance des instruments et des références. Brillance perçue et rugosité mesurée ne sont pas une grandeur unique.",
+            "en": "Surface metrology studies geometric texture parameters and their traceability. NIST resources emphasize instruments and references. Perceived gloss and measured roughness are not a single quantity."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Notice documentaire",
+            "en": "Documentary record"
+          },
+          "text": {
+            "fr": "Pour une pièce décorative, séparer la description visuelle, le matériau déclaré et les données métrologiques effectivement disponibles. Lorsque la grandeur n'a pas été mesurée, ne pas lui attribuer une valeur numérique. Cette note ne contient ni caractérisation d'une pièce réelle ni réglage de polissage.",
+            "en": "For a decorative piece, separate visual description, declared material and available metrology data. Where a quantity has not been measured, do not assign it a numeric value. This note contains neither characterization of an actual piece nor polishing settings."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Johansson & Flanagan (2009) — Coding and use of tactile signals from the fingertips in object manipulation tasks",
+          "url": "https://doi.org/10.1038/nrn2621"
+        },
+        {
+          "title": "NIST — Surface Texture and Forensic Topography",
+          "url": "https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography"
+        }
+      ],
+      "related": [
+        "craft/jewellery",
+        "craft/works",
+        "craft/living-heritage/matiere-science-innovation"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-009",
+      "slug": "documentation-audiovisuelle-gestes",
+      "title": {
+        "fr": "Documentation audiovisuelle et mémoire des métiers",
+        "en": "Audiovisual documentation and craft memory"
+      },
+      "summary": {
+        "fr": "Préserver des témoignages et leurs conditions de production.",
+        "en": "Preserving testimony and its production context."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Le témoignage comme source",
+            "en": "Testimony as a source"
+          },
+          "text": {
+            "fr": "La documentation d'un métier peut réunir récits, photographies et enregistrements autorisés. La convention de l'UNESCO situe la documentation et la transmission parmi les activités de sauvegarde du patrimoine immatériel. Un enregistrement reste une représentation partielle d'une pratique.",
+            "en": "Craft documentation can combine accounts, photographs and authorized recordings. UNESCO's convention includes documentation and transmission among intangible heritage safeguarding activities. A recording remains a partial representation of practice."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Métadonnées et droits",
+            "en": "Metadata and rights"
+          },
+          "text": {
+            "fr": "Les recommandations d'histoire orale soulignent le consentement, les conditions d'accès et la conservation des documents. Un dossier peut associer date, auteur, contexte, licence ou autorisation, transcription et repères temporels. Les restrictions convenues doivent accompagner les fichiers.",
+            "en": "Oral-history guidance emphasizes consent, access conditions and document preservation. A record can combine date, author, context, license or authorization, transcript and time references. Agreed restrictions should accompany files."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Préserver le contexte",
+            "en": "Preserving context"
+          },
+          "text": {
+            "fr": "Distinguer les documents originaux des extraits de médiation et des commentaires ultérieurs. Identifier clairement les lacunes, les observations et les souvenirs rapportés. Le portail ne publie ici aucun nouvel enregistrement ni document issu d'une collaboration confidentielle.",
+            "en": "Distinguish original documents from interpretive excerpts and later commentary. Clearly identify gaps, observations and reported recollections. No new recording or confidential collaborative document is published here."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Convention for the Safeguarding of the Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/convention"
+        },
+        {
+          "title": "Oral History Association — Oral History Best Practices",
+          "url": "https://oralhistory.org/best-practices/"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "craft/works",
+        "craft/profile"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-010",
+      "slug": "apprentissage-humain-robotique",
+      "title": {
+        "fr": "Apprentissage humain et robotique : analogies et limites",
+        "en": "Human learning and robotics: analogies and limitations"
+      },
+      "summary": {
+        "fr": "Comparer les objets de recherche sans assimiler apprentissage biologique et artificiel.",
+        "en": "Comparing research objects without equating biological and artificial learning."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Deux traditions scientifiques",
+            "en": "Two scientific traditions"
+          },
+          "text": {
+            "fr": "La recherche sensorimotrice étudie l'adaptation et l'acquisition de compétences humaines. La robotique par démonstration étudie comment des exemples peuvent informer des modèles ou comportements artificiels. Leurs mécanismes et critères de réussite ne sont pas identiques.",
+            "en": "Sensorimotor research studies human adaptation and skill acquisition. Robot learning from demonstration studies how examples may inform artificial models or behaviors. Their mechanisms and success criteria are not identical."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Représentations partielles",
+            "en": "Partial representations"
+          },
+          "text": {
+            "fr": "Une démonstration fournit des observations d'une activité dans un contexte particulier. Elle n'encode pas nécessairement les raisons d'un choix ou les informations non observées. Les travaux de synthèse en robotique distinguent différentes formes de démonstration et soulignent les difficultés de généralisation et de validation.",
+            "en": "A demonstration provides observations of an activity in a particular context. It does not necessarily encode reasons for decisions or unobserved information. Robotics reviews distinguish types of demonstration and highlight challenges of generalization and validation."
+          },
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Limites de la comparaison",
+            "en": "Limits of comparison"
+          },
+          "text": {
+            "fr": "Dans le cadre patrimonial, il est pertinent de comparer les catégories de données et de connaissances mobilisées par la recherche humaine et artificielle. Ce dossier est une revue conceptuelle ; il ne spécifie aucun contrôleur, protocole d'apprentissage robotique ou transfert de gestes vers une machine physique.",
+            "en": "In a heritage context, comparing categories of data and knowledge in human and artificial learning research is relevant. This dossier is a conceptual review; it specifies no controller, robot-training protocol or transfer of gestures to physical machinery."
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wolpert, Diedrichsen & Flanagan (2011) — Principles of sensorimotor learning",
+          "url": "https://doi.org/10.1038/nrn3112"
+        },
+        {
+          "title": "Argall et al. (2009) — A Survey of Robot Learning from Demonstration",
+          "url": "https://publications.ri.cmu.edu/a-survey-of-robot-learning-from-demonstration"
+        },
+        {
+          "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+          "url": "https://doi.org/10.1146/annurev-control-100819-063206"
+        }
+      ],
+      "related": [
+        "craft/automata-robotics",
+        "craft/living-heritage/connaissances-tacites-memoire",
+        "research/methodology"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
     }
   ]
 }
