@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "version": "1.0",
+  "version": "1.1",
   "updated": "2026-12-04",
   "name": "François Mathieu",
   "identities": [
@@ -85,7 +85,25 @@
       "related": [
         "craft/metalwork",
         "craft/history"
-      ]
+      ],
+      "context": {
+        "text": {
+          "fr": "Le site associe patrimoine minier, musées de l’industrie et du verre, et démonstrations de métiers. Les ressources pédagogiques institutionnelles contextualisent la médiation déclarée dans le parcours.",
+          "en": "The site combines mining heritage, industry and glass museums, and craft demonstrations. Institutional educational resources contextualize the heritage interpretation reported in the career record."
+        },
+        "sources": [
+          {
+            "title": "Le Bois du Cazier — Musées",
+            "url": "https://www.leboisducazier.be/musees-2/"
+          },
+          {
+            "title": "Le Bois du Cazier — Ressources pédagogiques",
+            "url": "https://www.leboisducazier.be/peda/"
+          }
+        ],
+        "status": "institutional-context-not-employment-verification",
+        "checked": "2026-12-04"
+      }
     },
     {
       "id": "guedelon",
@@ -110,7 +128,25 @@
       "related": [
         "craft/history",
         "craft/metalwork"
-      ]
+      ],
+      "context": {
+        "text": {
+          "fr": "Guédelon construit un château du XIIIe siècle en mobilisant plusieurs métiers traditionnels. La démarche d’archéologie expérimentale permet de confronter les hypothèses historiques aux contraintes observées lors de la construction.",
+          "en": "Guédelon builds a thirteenth-century castle through several traditional trades. Experimental archaeology allows historical hypotheses to be confronted with constraints observed during construction."
+        },
+        "sources": [
+          {
+            "title": "Guédelon — Site officiel",
+            "url": "https://www.guedelon.fr/"
+          },
+          {
+            "title": "Université de Poitiers — Guédelon : construire pour comprendre",
+            "url": "https://bu.univ-poitiers.fr/guedelon-construire-pour-comprendre/"
+          }
+        ],
+        "status": "institutional-context-not-employment-verification",
+        "checked": "2026-12-04"
+      }
     },
     {
       "id": "dalloz",
@@ -130,7 +166,25 @@
       ],
       "related": [
         "craft/jewellery"
-      ]
+      ],
+      "context": {
+        "text": {
+          "fr": "Le groupe présente une organisation joaillière associant métiers traditionnels, techniques contemporaines et formation. Le polissage appartient à la chaîne de finition ; les références décrivent le contexte professionnel, non les pièces traitées personnellement.",
+          "en": "The group presents a jewellery organization combining traditional crafts, contemporary techniques and training. Polishing belongs to the finishing chain; the references describe professional context, not pieces personally handled."
+        },
+        "sources": [
+          {
+            "title": "Dalloz Joaillerie — Nos métiers",
+            "url": "https://dalloz-joaillerie.com/nos-metiers/"
+          },
+          {
+            "title": "Dalloz Joaillerie — Nos talents",
+            "url": "https://dalloz-joaillerie.com/nos-talents/"
+          }
+        ],
+        "status": "institutional-context-not-employment-verification",
+        "checked": "2026-12-04"
+      }
     },
     {
       "id": "godot",
@@ -155,7 +209,25 @@
       "related": [
         "craft/jewellery",
         "craft/profile"
-      ]
+      ],
+      "context": {
+        "text": {
+          "fr": "Les pages lyonnaises de Godot & Fils décrivent le négoce des métaux précieux et la numismatique. Elles éclairent le secteur de l’expérience commerciale déclarée sans attester une transaction particulière.",
+          "en": "Godot & Fils’ Lyon pages describe precious-metal trading and numismatics. They contextualize the reported commercial experience without attesting any particular transaction."
+        },
+        "sources": [
+          {
+            "title": "Godot & Fils — Lyon",
+            "url": "https://godotetfils.com/lyon/"
+          },
+          {
+            "title": "Godot & Fils — Numismatique à Lyon",
+            "url": "https://godotetfils.com/lyon/numismatique/"
+          }
+        ],
+        "status": "institutional-context-not-employment-verification",
+        "checked": "2026-12-04"
+      }
     },
     {
       "id": "sentinel",
@@ -284,5 +356,9 @@
         "notes/lab"
       ]
     }
-  ]
+  ],
+  "editorial_policy": {
+    "fr": "Les références publiques décrivent les institutions et leurs activités ; elles ne certifient pas les fonctions, dates, qualifications ou affiliations personnelles déclarées. Les synthèses du portail sont préparées avec assistance IA à partir du CV et des sources citées ; elles ne constituent pas une évaluation par les pairs.",
+    "en": "Public references describe institutions and their activities; they do not certify reported personal roles, dates, qualifications or affiliations. Portal syntheses are prepared with AI assistance from the CV and cited sources; they are not peer-reviewed evaluations."
+  }
 }
