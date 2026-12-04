@@ -1,5 +1,5 @@
 {
-  "version": "0.3.30",
+  "version": "0.3.31",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9241,6 +9241,130 @@
         {
           "title": "Science Museum Group — Original Tesla induction motor",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36643"
+        },
+        {
+          "title": "MIT OCW — Introduction to Solid State Chemistry",
+          "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/"
+        },
+        {
+          "title": "MIT OCW — Microelectronic Devices and Circuits",
+          "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+        },
+        {
+          "title": "MIT OCW — Micro/Nano Processing Technology",
+          "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+        },
+        {
+          "title": "SUMCO — Production Processes",
+          "url": "https://www.sumcosi.com/english/products/process/"
+        },
+        {
+          "title": "SUMCO — Product Lineup",
+          "url": "https://www.sumcosi.com/english/products/lineup.html"
+        },
+        {
+          "title": "Stanford Nanofabrication Facility — Processing Techniques",
+          "url": "https://snfguide.stanford.edu/guide/equipment/purpose"
+        },
+        {
+          "title": "Stanford Nanofabrication Facility — Deposition",
+          "url": "https://snfguide.stanford.edu/guide/equipment/purpose/deposition"
+        },
+        {
+          "title": "ASML — Lithography principles",
+          "url": "https://www.asml.com/en/technology/lithography-principles"
+        },
+        {
+          "title": "ASML — Light and lasers",
+          "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+        },
+        {
+          "title": "ASML — Rayleigh criterion",
+          "url": "https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion"
+        },
+        {
+          "title": "OSHA — Silicon Device Manufacturing",
+          "url": "https://www.osha.gov/semiconductors/silicon"
+        },
+        {
+          "title": "OSHA — Semiconductors: Hazards and Solutions",
+          "url": "https://www.osha.gov/semiconductors/hazards-solutions"
+        },
+        {
+          "title": "Stanford — Introduction to Micro and Nano Electromechanical Systems",
+          "url": "https://bulletin.stanford.edu/courses/engr-240"
+        },
+        {
+          "title": "NIST — CHIPS Metrology Program",
+          "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+        },
+        {
+          "title": "NIST — Overlay Metrology Using Physics and AI-Based SEM",
+          "url": "https://www.nist.gov/programs-projects/overlay-metrology-using-physics-and-ai-based-scanning-electron-microscopy"
+        },
+        {
+          "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+          "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging"
+        },
+        {
+          "title": "NIST — Accurate Cure Kinetics, Stress, Mechanical Properties and Warpage",
+          "url": "https://www.nist.gov/programs-projects/accurate-cure-kinetics-stress-mechanical-properties-and-warpage"
+        },
+        {
+          "title": "imec — NanoIC interconnect PDKs, 2 March 2026",
+          "url": "https://www.imec-int.com/en/press/nanoic-opens-access-first-ever-fine-pitch-rdl-and-d2w-hybrid-bonding-interconnect-pdks"
+        },
+        {
+          "title": "UCIe Consortium — Specifications",
+          "url": "https://www.uciexpress.org/specifications"
+        },
+        {
+          "title": "SkyWater SKY130 PDK — Documentation",
+          "url": "https://skywater-pdk.readthedocs.io/en/main/"
+        },
+        {
+          "title": "USGS — Mineral Commodity Summaries",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries/"
+        },
+        {
+          "title": "ITU — Global E-waste Monitor 2024",
+          "url": "https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-Waste-Monitor-2024.aspx"
+        },
+        {
+          "title": "Computer History Museum — All Semiconductor Solid Circuit is Demonstrated (1958)",
+          "url": "https://www.computerhistory.org/siliconengine/all-semiconductor-solid-circuit-is-demonstrated/"
+        },
+        {
+          "title": "Computer History Museum — Invention of the Planar Manufacturing Process (1959)",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+        },
+        {
+          "title": "Computer History Museum — First Planar Integrated Circuit is Fabricated (1960)",
+          "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+        },
+        {
+          "title": "Computer History Museum — MOS Transistor Demonstrated (1960)",
+          "url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/"
+        },
+        {
+          "title": "Computer History Museum — Complementary MOS Circuit Configuration (1963)",
+          "url": "https://www.computerhistory.org/siliconengine/complementary-mos-circuit-configuration-is-invented/"
+        },
+        {
+          "title": "Computer History Museum — Silicon Engine: People",
+          "url": "https://www.computerhistory.org/siliconengine/people/"
+        },
+        {
+          "title": "Science Museum Group — Intel 4004 processor (open)",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co523245/intel-4004-processor-open-intel-microprocessor"
+        },
+        {
+          "title": "Science Museum Group — Geometry Engine and Pipe Adaptor manufacturing collection",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62565/collection-of-items-relating-to-the-manufacture-of-the-geometry-engine-and-pipe-adaptor-chips-collection"
+        },
+        {
+          "title": "Science Museum Group — Integrated Circuit AD 538",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co411879/integrated-circuit"
         }
       ],
       "sections": [
@@ -9376,6 +9500,78 @@
             35,
             37,
             38
+          ]
+        },
+        {
+          "title": {
+            "fr": "X. 1958 : Kilby et le circuit intégré expérimental",
+            "en": "X. 1958: Kilby and the experimental integrated circuit"
+          },
+          "body": {
+            "fr": "Jack Kilby démontre un circuit sur germanium en 1958. Le prototype prouve une possibilité d'intégration, sans constituer encore la solution planaire de fabrication collective.",
+            "en": "Jack Kilby demonstrates a circuit on germanium in 1958. The prototype proves an integration possibility, without yet providing the planar solution for batch manufacturing."
+          },
+          "refs": [
+            70
+          ]
+        },
+        {
+          "title": {
+            "fr": "XI. 1959–1960 : Hoerni, Noyce et le procédé planaire",
+            "en": "XI. 1959–1960: Hoerni, Noyce and the planar process"
+          },
+          "body": {
+            "fr": "Le procédé de Jean Hoerni s'appuie sur la protection de la surface par oxyde ; Robert Noyce propose une architecture d'intégration monolithique et les équipes de Fairchild la concrétisent. Distinguer invention, brevet et démonstration.",
+            "en": "Jean Hoerni's process relies on oxide surface protection; Robert Noyce proposes a monolithic integration architecture and Fairchild teams implement it. Distinguish invention, patent and demonstration."
+          },
+          "refs": [
+            71,
+            72,
+            75
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. 1960–1963 : MOS et CMOS",
+            "en": "XII. 1960–1963: MOS and CMOS"
+          },
+          "body": {
+            "fr": "Les travaux de Mohamed Atalla et Dawon Kahng sur le MOS et la configuration complémentaire documentée en 1963 jalonnent l'évolution de la logique intégrée. La réduction des consommations dépend ensuite des procédés, des architectures et des conditions d'utilisation.",
+            "en": "Mohamed Atalla and Dawon Kahng's MOS work and the complementary configuration documented in 1963 mark the evolution of integrated logic. Power reduction subsequently depends on processes, architectures and operating conditions."
+          },
+          "refs": [
+            73,
+            74,
+            75
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. 1971–1984 : de la puce au procédé documenté",
+            "en": "XIII. 1971–1984: from chip to documented process"
+          },
+          "body": {
+            "fr": "L'Intel 4004 ouvert (2000-455) permet d'observer le composant encapsulé. L'ensemble Silicon Graphics de 1984 (1984-1618) conserve plans, masque, wafer, puces nues et fils de connexion : une chaîne de fabrication rendue visible.",
+            "en": "The open Intel 4004 (2000-455) provides a view of the packaged device. The 1984 Silicon Graphics collection (1984-1618) preserves layouts, a mask, wafer, bare dies and bond wires: a manufacturing chain made visible."
+          },
+          "refs": [
+            76,
+            77
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. Du calcul analogique à l'intégration hétérogène",
+            "en": "XIV. From analogue computing to heterogeneous integration"
+          },
+          "body": {
+            "fr": "Le circuit AD 538 de 1990 (1996-303) rappelle que l'intégration n'est pas seulement numérique. Les travaux de métrologie NIST et les PDK d'interconnexion NanoIC de 2026 illustrent d'autres problèmes : assemblage, interfaces, thermique et test.",
+            "en": "The 1990 AD 538 circuit (1996-303) illustrates that integration is not exclusively digital. NIST metrology work and the 2026 NanoIC interconnect PDKs illustrate further problems: assembly, interfaces, thermal management and testing."
+          },
+          "refs": [
+            78,
+            63,
+            65
           ]
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "version": "0.2.27",
+  "version": "0.2.28",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -40284,6 +40284,36 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co36643",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
+        },
+        {
+          "title": "Intel 4004 processor (open)",
+          "creator": "Intel Corporation",
+          "date": "1971",
+          "institution": "Science Museum Group",
+          "inventory": "2000-455",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co523245/intel-4004-processor-open-intel-microprocessor",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Collection of items relating to the manufacture of the Geometry Engine and Pipe Adaptor chips",
+          "creator": "Silicon Graphics Inc.",
+          "date": "c. 1984",
+          "institution": "Science Museum Group",
+          "inventory": "1984-1618",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62565/collection-of-items-relating-to-the-manufacture-of-the-geometry-engine-and-pipe-adaptor-chips-collection",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Integrated Circuit (Analogue) type AD 538",
+          "creator": "Analog Devices (catalogue credit)",
+          "date": "1990",
+          "institution": "Science Museum Group",
+          "inventory": "1996-303",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co411879/integrated-circuit",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -40302,6 +40332,60 @@
             "en": "Science Museum Group historical record, including electromagnetic rotations in 1821."
           },
           "url": "https://collection.sciencemuseumgroup.org.uk/people/cp1072",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Jean Hoerni",
+          "country": {
+            "fr": "États-Unis (activité)",
+            "en": "United States (work)"
+          },
+          "specialty": {
+            "fr": "Procédé planaire",
+            "en": "Planar process"
+          },
+          "evidence": {
+            "fr": "Développement du procédé planaire en 1959, documenté par le Computer History Museum.",
+            "en": "Development of the planar process in 1959, documented by the Computer History Museum."
+          },
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Jack Kilby",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Circuit intégré expérimental",
+            "en": "Experimental integrated circuit"
+          },
+          "evidence": {
+            "fr": "Démonstration du circuit sur germanium en 1958.",
+            "en": "Demonstration of the germanium circuit in 1958."
+          },
+          "url": "https://www.computerhistory.org/siliconengine/all-semiconductor-solid-circuit-is-demonstrated/",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Dawon Kahng",
+          "country": {
+            "fr": "États-Unis (activité)",
+            "en": "United States (work)"
+          },
+          "specialty": {
+            "fr": "Transistor MOS",
+            "en": "MOS transistor"
+          },
+          "evidence": {
+            "fr": "Travaux sur le MOS avec Mohamed Atalla documentés par le Computer History Museum.",
+            "en": "MOS work with Mohamed Atalla documented by the Computer History Museum."
+          },
+          "url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/",
           "status": "historical",
           "checked": "2026-12-04"
         }
@@ -41268,6 +41352,548 @@
               "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
             }
           ]
+        },
+        {
+          "id": "electrical-electronics-iii-crystal",
+          "title": {
+            "fr": "Physique du solide et cristallographie",
+            "en": "Solid-state physics and crystallography"
+          },
+          "body": {
+            "fr": "Relier réseau cristallin, liaisons, défauts ponctuels et dislocations aux propriétés de transport. Les bandes d'énergie et la statistique des porteurs décrivent la conduction ; les défauts et interfaces modifient les propriétés idéales.",
+            "en": "Connect crystal lattice, bonding, point defects and dislocations to transport properties. Energy bands and carrier statistics describe conduction; defects and interfaces modify ideal properties."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Introduction to Solid State Chemistry",
+              "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/"
+            },
+            {
+              "title": "MIT OCW — Microelectronic Devices and Circuits",
+              "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-materials",
+          "title": {
+            "fr": "Silicium, germanium et semi-conducteurs composés",
+            "en": "Silicon, germanium and compound semiconductors"
+          },
+          "body": {
+            "fr": "Comparer bande interdite, mobilité, champ critique, conductivité thermique et propriétés optiques de Si, Ge, GaAs, GaN et SiC. Le choix dépend de la fonction, de la qualité des substrats, des interfaces et de la disponibilité des matériaux.",
+            "en": "Compare bandgap, mobility, critical field, thermal conductivity and optical properties of Si, Ge, GaAs, GaN and SiC. Selection depends on function, substrate quality, interfaces and material availability."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Microelectronic Devices and Circuits",
+              "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+            },
+            {
+              "title": "MIT OCW — Introduction to Solid State Chemistry",
+              "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/"
+            },
+            {
+              "title": "USGS — Mineral Commodity Summaries",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-growth",
+          "title": {
+            "fr": "Croissance cristalline : Czochralski, Bridgman et zone flottante",
+            "en": "Crystal growth: Czochralski, Bridgman and float-zone"
+          },
+          "body": {
+            "fr": "Le tirage Czochralski, la solidification directionnelle Bridgman et la zone flottante répondent à des contraintes différentes de pureté, ségrégation, gradients thermiques et diamètre. La compatibilité dépend du matériau ; mesurer orientation, défauts et résistivité plutôt que présumer la qualité du lingot.",
+            "en": "Czochralski pulling, Bridgman directional solidification and float-zone growth address different purity, segregation, thermal gradient and diameter constraints. Suitability depends on material; measure orientation, defects and resistivity rather than assume ingot quality."
+          },
+          "sources": [
+            {
+              "title": "SUMCO — Production Processes",
+              "url": "https://www.sumcosi.com/english/products/process/"
+            },
+            {
+              "title": "MIT OCW — Introduction to Solid State Chemistry",
+              "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/"
+            },
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-wafer",
+          "title": {
+            "fr": "Purification, dopage et fabrication des wafers",
+            "en": "Purification, doping and wafer preparation"
+          },
+          "body": {
+            "fr": "Distinguer silicium métallurgique et qualité électronique ; purification et croissance précèdent découpe, rectification, polissage et nettoyage contrôlé. Caractériser résistivité, orientation, épaisseur, planéité et particules. La qualité d'un substrat n'est pas réductible à sa pureté chimique.",
+            "en": "Distinguish metallurgical and electronic-grade silicon; purification and growth precede slicing, grinding, polishing and controlled cleaning. Characterize resistivity, orientation, thickness, flatness and particles. Substrate quality is not reducible to chemical purity."
+          },
+          "sources": [
+            {
+              "title": "SUMCO — Production Processes",
+              "url": "https://www.sumcosi.com/english/products/process/"
+            },
+            {
+              "title": "SUMCO — Product Lineup",
+              "url": "https://www.sumcosi.com/english/products/lineup.html"
+            },
+            {
+              "title": "OSHA — Silicon Device Manufacturing",
+              "url": "https://www.osha.gov/semiconductors/silicon"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-junction",
+          "title": {
+            "fr": "Jonctions PN et diodes",
+            "en": "PN junctions and diodes"
+          },
+          "body": {
+            "fr": "La diffusion des porteurs établit une zone de déplétion et un potentiel interne. Examiner polarisation, courant inverse, capacité, température et claquage. Comparer les modèles idéaux aux courbes mesurées à faible énergie.",
+            "en": "Carrier diffusion establishes a depletion region and built-in potential. Examine bias, reverse current, capacitance, temperature and breakdown. Compare ideal models with measured low-energy curves."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Microelectronic Devices and Circuits",
+              "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-transistors",
+          "title": {
+            "fr": "BJT, JFET et MOSFET",
+            "en": "BJTs, JFETs and MOSFETs"
+          },
+          "body": {
+            "fr": "Distinguer injection bipolaire, modulation de canal par jonction et commande par grille isolée. Les modèles petits signaux et grands signaux ont des domaines distincts ; comparer transconductance, seuil, fuite, parasites et limites thermiques.",
+            "en": "Distinguish bipolar injection, junction-controlled channel modulation and insulated-gate control. Small- and large-signal models have distinct domains; compare transconductance, threshold, leakage, parasitics and thermal limits."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Microelectronic Devices and Circuits",
+              "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+            },
+            {
+              "title": "Computer History Museum — MOS Transistor Demonstrated (1960)",
+              "url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-cmos",
+          "title": {
+            "fr": "CMOS, portes et intégration à grande échelle",
+            "en": "CMOS, logic gates and large-scale integration"
+          },
+          "body": {
+            "fr": "Les réseaux complémentaires NMOS/PMOS réalisent des fonctions logiques ; la puissance dynamique dépend notamment de la capacité commutée, tension et fréquence. Fuites, variabilité, délais et interconnexions empêchent de réduire les performances au nombre de transistors.",
+            "en": "Complementary NMOS/PMOS networks implement logic; dynamic power depends on switched capacitance, voltage and frequency. Leakage, variability, delays and interconnects prevent reducing performance to transistor count."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Microelectronic Devices and Circuits",
+              "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+            },
+            {
+              "title": "Computer History Museum — Complementary MOS Circuit Configuration (1963)",
+              "url": "https://www.computerhistory.org/siliconengine/complementary-mos-circuit-configuration-is-invented/"
+            },
+            {
+              "title": "SkyWater SKY130 PDK — Documentation",
+              "url": "https://skywater-pdk.readthedocs.io/en/main/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-oxidation",
+          "title": {
+            "fr": "Oxydation thermique, diffusion et budget thermique",
+            "en": "Thermal oxidation, diffusion and thermal budget"
+          },
+          "body": {
+            "fr": "L'oxyde formé à la surface du silicium sert notamment à l'isolation ou à la passivation. La diffusion dépend de la température, du temps et des conditions aux limites ; chaque traitement affecte les structures précédentes. Suivre épaisseur, uniformité et propriétés électriques.",
+            "en": "Oxide grown on silicon provides insulation or passivation among other functions. Diffusion depends on temperature, time and boundary conditions; each treatment affects preceding structures. Track thickness, uniformity and electrical properties."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            },
+            {
+              "title": "Stanford Nanofabrication Facility — Processing Techniques",
+              "url": "https://snfguide.stanford.edu/guide/equipment/purpose"
+            },
+            {
+              "title": "Computer History Museum — Invention of the Planar Manufacturing Process (1959)",
+              "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-implantation",
+          "title": {
+            "fr": "Implantation ionique et activation des dopants",
+            "en": "Ion implantation and dopant activation"
+          },
+          "body": {
+            "fr": "Distinguer distribution des dopants, dommages au réseau et activation électrique après traitement. L'implantation ne suffit pas à garantir la concentration de porteurs recherchée ; la caractérisation et le budget thermique conditionnent le résultat.",
+            "en": "Distinguish dopant distribution, lattice damage and electrical activation after treatment. Implantation alone does not ensure the desired carrier concentration; characterization and thermal budget determine outcomes."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            },
+            {
+              "title": "MIT OCW — Microelectronic Devices and Circuits",
+              "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+            },
+            {
+              "title": "OSHA — Silicon Device Manufacturing",
+              "url": "https://www.osha.gov/semiconductors/silicon"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-lithography",
+          "title": {
+            "fr": "Photolithographie, DUV, EUV et faisceau électronique",
+            "en": "Photolithography, DUV, EUV and electron beam"
+          },
+          "body": {
+            "fr": "Distinguer impression optique et écriture directe ; les longueurs d'onde ArF DUV (193 nm) et EUV (13,5 nm) ne sont pas les dimensions des transistors. Résolution, ouverture numérique, masque, résine, alignement, stochasticité et contrôle des défauts forment un système.",
+            "en": "Distinguish optical printing and direct writing; ArF DUV (193 nm) and EUV (13.5 nm) wavelengths are not transistor dimensions. Resolution, numerical aperture, mask, resist, overlay, stochasticity and defect control form a system."
+          },
+          "sources": [
+            {
+              "title": "ASML — Lithography principles",
+              "url": "https://www.asml.com/en/technology/lithography-principles"
+            },
+            {
+              "title": "ASML — Light and lasers",
+              "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+            },
+            {
+              "title": "ASML — Rayleigh criterion",
+              "url": "https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion"
+            },
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-deposition",
+          "title": {
+            "fr": "Dépôts PVD, CVD, ALD et épitaxie",
+            "en": "PVD, CVD, ALD and epitaxy"
+          },
+          "body": {
+            "fr": "Comparer transport physique, réactions chimiques en phase vapeur, réactions de surface auto-limitantes et croissance cristalline épitaxiale. Évaluer conformité géométrique, adhérence, composition, contraintes, épaisseur et défauts ; distinguer mécanisme et résultat.",
+            "en": "Compare physical transport, vapour-phase chemical reactions, self-limiting surface reactions and epitaxial crystal growth. Assess conformality, adhesion, composition, stress, thickness and defects; distinguish mechanism from outcome."
+          },
+          "sources": [
+            {
+              "title": "Stanford Nanofabrication Facility — Deposition",
+              "url": "https://snfguide.stanford.edu/guide/equipment/purpose/deposition"
+            },
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-etch",
+          "title": {
+            "fr": "Gravure humide, plasma et sélectivité",
+            "en": "Wet etching, plasma and selectivity"
+          },
+          "body": {
+            "fr": "La gravure retire sélectivement des matériaux. Comparer isotropie, anisotropie, sélectivité, rugosité, profil et dommages de surface ; les plasmas et réactifs exigent équipements adaptés et maîtrise des effluents. Vérifier les profils obtenus plutôt que seulement les dimensions du masque.",
+            "en": "Etching selectively removes materials. Compare isotropy, anisotropy, selectivity, roughness, profile and surface damage; plasmas and reagents require suitable equipment and effluent control. Verify resulting profiles rather than mask dimensions alone."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            },
+            {
+              "title": "Stanford Nanofabrication Facility — Processing Techniques",
+              "url": "https://snfguide.stanford.edu/guide/equipment/purpose"
+            },
+            {
+              "title": "OSHA — Silicon Device Manufacturing",
+              "url": "https://www.osha.gov/semiconductors/silicon"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-cleanroom",
+          "title": {
+            "fr": "Salles blanches et contamination",
+            "en": "Cleanrooms and contamination"
+          },
+          "body": {
+            "fr": "Distinguer particules, contamination métallique, organique et moléculaire. Séparer flux de personnes, substrats, outils et déchets ; suivre propreté des équipements et témoins de procédé. La classe particulaire ne garantit pas la pureté chimique ni la sécurité professionnelle.",
+            "en": "Distinguish particles, metallic, organic and molecular contamination. Separate flows of people, substrates, tools and waste; track equipment cleanliness and process monitors. Particle class does not guarantee chemical purity or occupational safety."
+          },
+          "sources": [
+            {
+              "title": "Stanford Nanofabrication Facility — Processing Techniques",
+              "url": "https://snfguide.stanford.edu/guide/equipment/purpose"
+            },
+            {
+              "title": "OSHA — Semiconductors: Hazards and Solutions",
+              "url": "https://www.osha.gov/semiconductors/hazards-solutions"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-beol",
+          "title": {
+            "fr": "Interconnexions, métallisation et planarisation CMP",
+            "en": "Interconnects, metallization and CMP planarization"
+          },
+          "body": {
+            "fr": "Distinguer fabrication des dispositifs (FEOL) et réseaux de contacts/interconnexions (MOL/BEOL selon convention). Résistance, capacité, électromigration, barrières, vias et diélectriques conditionnent fiabilité et délais. La planarisation facilite l'empilement des couches.",
+            "en": "Distinguish device fabrication (FEOL) from contacts/interconnect networks (MOL/BEOL depending on convention). Resistance, capacitance, electromigration, barriers, vias and dielectrics affect reliability and delay. Planarization enables layer stacking."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            },
+            {
+              "title": "Computer History Museum — Invention of the Planar Manufacturing Process (1959)",
+              "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+            },
+            {
+              "title": "Computer History Museum — First Planar Integrated Circuit is Fabricated (1960)",
+              "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-assembly",
+          "title": {
+            "fr": "Microassemblage, wire bonding et flip-chip",
+            "en": "Microassembly, wire bonding and flip-chip"
+          },
+          "body": {
+            "fr": "Comparer fils de liaison, connexions retournées par bumps et intégration hybride. Géométrie, matériaux, dilatations différentielles, résistance de contact et contraintes mécaniques imposent des contrôles. Les compétences de microassemblage rejoignent joaillerie et mécanique de précision.",
+            "en": "Compare wire bonds, flip-chip bump connections and hybrid integration. Geometry, materials, differential thermal expansion, contact resistance and mechanical stress require controls. Microassembly skills connect jewellery and precision engineering."
+          },
+          "sources": [
+            {
+              "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+              "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging"
+            },
+            {
+              "title": "NIST — Accurate Cure Kinetics, Stress, Mechanical Properties and Warpage",
+              "url": "https://www.nist.gov/programs-projects/accurate-cure-kinetics-stress-mechanical-properties-and-warpage"
+            },
+            {
+              "title": "Science Museum Group — Geometry Engine and Pipe Adaptor manufacturing collection",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62565/collection-of-items-relating-to-the-manufacture-of-the-geometry-engine-and-pipe-adaptor-chips-collection"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-mems",
+          "title": {
+            "fr": "MEMS, NEMS et microsystèmes",
+            "en": "MEMS, NEMS and microsystems"
+          },
+          "body": {
+            "fr": "Associer éléments mécaniques micrométriques et transduction capacitive, piézorésistive ou piézoélectrique. Évaluer raideur, fréquence propre, amortissement, bruit et étalonnage. L'encapsulation peut déterminer la réponse du capteur et sa stabilité.",
+            "en": "Combine microscale mechanical elements with capacitive, piezoresistive or piezoelectric transduction. Assess stiffness, resonance, damping, noise and calibration. Packaging may determine sensor response and stability."
+          },
+          "sources": [
+            {
+              "title": "Stanford — Introduction to Micro and Nano Electromechanical Systems",
+              "url": "https://bulletin.stanford.edu/courses/engr-240"
+            },
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            },
+            {
+              "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+              "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-metrology",
+          "title": {
+            "fr": "Métrologie des wafers et inspection des défauts",
+            "en": "Wafer metrology and defect inspection"
+          },
+          "body": {
+            "fr": "Comparer ellipsométrie, profilométrie, microscopie électronique, mesures électriques et contrôle d'alignement. Distinguer résolution, incertitude, répétabilité, représentativité et endommagement éventuel. L'IA d'inspection nécessite validation contre des références physiques.",
+            "en": "Compare ellipsometry, profilometry, electron microscopy, electrical measurements and overlay control. Distinguish resolution, uncertainty, repeatability, representativeness and possible damage. Inspection AI requires validation against physical references."
+          },
+          "sources": [
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            },
+            {
+              "title": "NIST — Overlay Metrology Using Physics and AI-Based SEM",
+              "url": "https://www.nist.gov/programs-projects/overlay-metrology-using-physics-and-ai-based-scanning-electron-microscopy"
+            },
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-open",
+          "title": {
+            "fr": "Microélectronique ouverte, PDK et prototypage",
+            "en": "Open microelectronics, PDKs and prototyping"
+          },
+          "body": {
+            "fr": "Un PDK décrit règles, modèles et fichiers de conception pour un procédé donné. Distinguer dessin, DRC, LVS, simulation, fabrication externalisée et validation silicium. SKY130 est documenté comme préversion expérimentale ; l'ouverture du PDK ne rend pas les équipements de fabrication accessibles à domicile.",
+            "en": "A PDK describes rules, models and design files for a particular process. Distinguish layout, DRC, LVS, simulation, outsourced fabrication and silicon validation. SKY130 is documented as an experimental preview; an open PDK does not make fabrication equipment accessible at home."
+          },
+          "sources": [
+            {
+              "title": "SkyWater SKY130 PDK — Documentation",
+              "url": "https://skywater-pdk.readthedocs.io/en/main/"
+            },
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-chiplet",
+          "title": {
+            "fr": "Packaging avancé, chiplets et intégration 2.5D/3D",
+            "en": "Advanced packaging, chiplets and 2.5D/3D integration"
+          },
+          "body": {
+            "fr": "Comparer boîtier monolithique, interposeur, empilement et chiplets hétérogènes. Interfaces die-to-die, alimentation, dissipation, rendement d'assemblage et test des dies sont interdépendants. Les spécifications UCIe et PDK d'interconnexion ne garantissent pas à eux seuls l'interopérabilité physique.",
+            "en": "Compare monolithic packaging, interposers, stacking and heterogeneous chiplets. Die-to-die interfaces, power, heat dissipation, assembly yield and die testing are interdependent. UCIe specifications and interconnect PDKs alone do not guarantee physical interoperability."
+          },
+          "sources": [
+            {
+              "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+              "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging"
+            },
+            {
+              "title": "imec — NanoIC interconnect PDKs, 2 March 2026",
+              "url": "https://www.imec-int.com/en/press/nanoic-opens-access-first-ever-fine-pitch-rdl-and-d2w-hybrid-bonding-interconnect-pdks"
+            },
+            {
+              "title": "UCIe Consortium — Specifications",
+              "url": "https://www.uciexpress.org/specifications"
+            },
+            {
+              "title": "NIST — Accurate Cure Kinetics, Stress, Mechanical Properties and Warpage",
+              "url": "https://www.nist.gov/programs-projects/accurate-cure-kinetics-stress-mechanical-properties-and-warpage"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-yield",
+          "title": {
+            "fr": "Rendement, qualification et fiabilité",
+            "en": "Yield, qualification and reliability"
+          },
+          "body": {
+            "fr": "Distinguer rendement de wafer, rendement d'assemblage, couverture des tests et fiabilité en service. Les distributions de défauts et variations de procédé exigent échantillonnage, suivi statistique et traçabilité. La réussite d'un prototype ne démontre pas la maîtrise d'une série.",
+            "en": "Distinguish wafer yield, assembly yield, test coverage and field reliability. Defect distributions and process variation require sampling, statistical tracking and traceability. A successful prototype does not demonstrate production control."
+          },
+          "sources": [
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            },
+            {
+              "title": "NIST — Overlay Metrology Using Physics and AI-Based SEM",
+              "url": "https://www.nist.gov/programs-projects/overlay-metrology-using-physics-and-ai-based-scanning-electron-microscopy"
+            },
+            {
+              "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+              "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-recycling",
+          "title": {
+            "fr": "Recyclage, réemploi des wafers et ressources critiques",
+            "en": "Recycling, wafer reuse and critical resources"
+          },
+          "body": {
+            "fr": "Séparer réemploi de wafers de contrôle, récupération de composants et traitement de déchets complexes. Évaluer flux de matières, pureté secondaire, pertes, énergie et impacts ; la présence d'un métal ne garantit pas une récupération économiquement ou écologiquement viable.",
+            "en": "Separate monitor-wafer reuse, component recovery and complex waste processing. Assess material flows, secondary purity, losses, energy and impacts; the presence of a metal does not guarantee economic or environmentally viable recovery."
+          },
+          "sources": [
+            {
+              "title": "SUMCO — Product Lineup",
+              "url": "https://www.sumcosi.com/english/products/lineup.html"
+            },
+            {
+              "title": "USGS — Mineral Commodity Summaries",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries/"
+            },
+            {
+              "title": "ITU — Global E-waste Monitor 2024",
+              "url": "https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-Waste-Monitor-2024.aspx"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-iii-fab",
+          "title": {
+            "fr": "Infrastructure des fabs, utilités et maîtrise des risques",
+            "en": "Fab infrastructure, utilities and risk control"
+          },
+          "body": {
+            "fr": "Une fab dépend d'eau ultrapure, vide, énergie, ventilation, traitement des effluents, contrôle thermique et maintenance. Les gaz, rayonnements, hautes températures et réactifs imposent une analyse de risques spécifique et équipements qualifiés. Comparer coût, consommation, disponibilité et rendement à l'échelle de la chaîne.",
+            "en": "A fab depends on ultrapure water, vacuum, energy, ventilation, effluent treatment, thermal control and maintenance. Gases, radiation, high temperatures and reagents require process-specific risk assessment and qualified equipment. Compare cost, consumption, availability and yield across the chain."
+          },
+          "sources": [
+            {
+              "title": "OSHA — Silicon Device Manufacturing",
+              "url": "https://www.osha.gov/semiconductors/silicon"
+            },
+            {
+              "title": "OSHA — Semiconductors: Hazards and Solutions",
+              "url": "https://www.osha.gov/semiconductors/hazards-solutions"
+            },
+            {
+              "title": "MIT OCW — Micro/Nano Processing Technology",
+              "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            }
+          ]
         }
       ],
       "resources": [
@@ -41880,6 +42506,409 @@
           "description": {
             "fr": "Notice 1927-157",
             "en": "Record 1927-157"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-solid",
+          "title": "MIT OCW — Introduction to Solid State Chemistry",
+          "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Cristallographie et chimie du solide",
+            "en": "Crystallography and solid-state chemistry"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-device",
+          "title": "MIT OCW — Microelectronic Devices and Circuits",
+          "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Physique des composants",
+            "en": "Device physics"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-process",
+          "title": "MIT OCW — Micro/Nano Processing Technology",
+          "url": "https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Procédés de microfabrication",
+            "en": "Microfabrication processes"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-sumco",
+          "title": "SUMCO — Production Processes",
+          "url": "https://www.sumcosi.com/english/products/process/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Cristaux et wafers industriels",
+            "en": "Industrial crystals and wafers"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-wafer",
+          "title": "SUMCO — Product Lineup",
+          "url": "https://www.sumcosi.com/english/products/lineup.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Substrats et wafers reconditionnés",
+            "en": "Substrates and reclaimed wafers"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-stanford",
+          "title": "Stanford Nanofabrication Facility — Processing Techniques",
+          "url": "https://snfguide.stanford.edu/guide/equipment/purpose",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Classification des procédés",
+            "en": "Process classification"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-dep",
+          "title": "Stanford Nanofabrication Facility — Deposition",
+          "url": "https://snfguide.stanford.edu/guide/equipment/purpose/deposition",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Dépôts minces",
+            "en": "Thin film deposition"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-asml",
+          "title": "ASML — Lithography principles",
+          "url": "https://www.asml.com/en/technology/lithography-principles",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Lithographie optique",
+            "en": "Optical lithography"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-light",
+          "title": "ASML — Light and lasers",
+          "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Longueurs d'onde DUV et EUV",
+            "en": "DUV and EUV wavelengths"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-rayleigh",
+          "title": "ASML — Rayleigh criterion",
+          "url": "https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Résolution optique",
+            "en": "Optical resolution"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-osha",
+          "title": "OSHA — Silicon Device Manufacturing",
+          "url": "https://www.osha.gov/semiconductors/silicon",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Risques des procédés industriels américains",
+            "en": "US industrial process hazards"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-hazards",
+          "title": "OSHA — Semiconductors: Hazards and Solutions",
+          "url": "https://www.osha.gov/semiconductors/hazards-solutions",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Prévention professionnelle",
+            "en": "Occupational prevention"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-mems",
+          "title": "Stanford — Introduction to Micro and Nano Electromechanical Systems",
+          "url": "https://bulletin.stanford.edu/courses/engr-240",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "MEMS et NEMS",
+            "en": "MEMS and NEMS"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-metrology",
+          "title": "NIST — CHIPS Metrology Program",
+          "url": "https://www.nist.gov/chips/research-development-programs/metrology-program",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Mesure et qualification",
+            "en": "Measurement and qualification"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-overlay",
+          "title": "NIST — Overlay Metrology Using Physics and AI-Based SEM",
+          "url": "https://www.nist.gov/programs-projects/overlay-metrology-using-physics-and-ai-based-scanning-electron-microscopy",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Alignement et inspection",
+            "en": "Overlay and inspection"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-package",
+          "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+          "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Métrologie de l'intégration hybride",
+            "en": "Hybrid integration metrology"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-warpage",
+          "title": "NIST — Accurate Cure Kinetics, Stress, Mechanical Properties and Warpage",
+          "url": "https://www.nist.gov/programs-projects/accurate-cure-kinetics-stress-mechanical-properties-and-warpage",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Polymères, contraintes et gauchissement",
+            "en": "Polymers, stress and warpage"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-imec",
+          "title": "imec — NanoIC interconnect PDKs, 2 March 2026",
+          "url": "https://www.imec-int.com/en/press/nanoic-opens-access-first-ever-fine-pitch-rdl-and-d2w-hybrid-bonding-interconnect-pdks",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "PDK d'interconnexion avancée",
+            "en": "Advanced interconnect PDKs"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-ucie",
+          "title": "UCIe Consortium — Specifications",
+          "url": "https://www.uciexpress.org/specifications",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Interfaces entre chiplets",
+            "en": "Chiplet interfaces"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-sky",
+          "title": "SkyWater SKY130 PDK — Documentation",
+          "url": "https://skywater-pdk.readthedocs.io/en/main/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Conception ouverte, préversion expérimentale",
+            "en": "Open design, experimental preview"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-usgs",
+          "title": "USGS — Mineral Commodity Summaries",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Ressources et dépendances minérales",
+            "en": "Mineral resources and dependencies"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-itu",
+          "title": "ITU — Global E-waste Monitor 2024",
+          "url": "https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-Waste-Monitor-2024.aspx",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Flux de déchets électroniques",
+            "en": "Electronic waste flows"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-kilby",
+          "title": "Computer History Museum — All Semiconductor Solid Circuit is Demonstrated (1958)",
+          "url": "https://www.computerhistory.org/siliconengine/all-semiconductor-solid-circuit-is-demonstrated/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Circuit de Kilby",
+            "en": "Kilby's circuit"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-planar",
+          "title": "Computer History Museum — Invention of the Planar Manufacturing Process (1959)",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Procédé planaire de Hoerni",
+            "en": "Hoerni's planar process"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-ic",
+          "title": "Computer History Museum — First Planar Integrated Circuit is Fabricated (1960)",
+          "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Circuit planaire et fabrication collective",
+            "en": "Planar circuit and collective manufacturing"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-mos",
+          "title": "Computer History Museum — MOS Transistor Demonstrated (1960)",
+          "url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Origines du MOS",
+            "en": "Origins of MOS"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-cmos",
+          "title": "Computer History Museum — Complementary MOS Circuit Configuration (1963)",
+          "url": "https://www.computerhistory.org/siliconengine/complementary-mos-circuit-configuration-is-invented/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Origines du CMOS",
+            "en": "Origins of CMOS"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-people",
+          "title": "Computer History Museum — Silicon Engine: People",
+          "url": "https://www.computerhistory.org/siliconengine/people/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Profils historiques",
+            "en": "Historical profiles"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-4004",
+          "title": "Science Museum Group — Intel 4004 processor (open)",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co523245/intel-4004-processor-open-intel-microprocessor",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice 2000-455",
+            "en": "Record 2000-455"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-sgi",
+          "title": "Science Museum Group — Geometry Engine and Pipe Adaptor manufacturing collection",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62565/collection-of-items-relating-to-the-manufacture-of-the-geometry-engine-and-pipe-adaptor-chips-collection",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice 1984-1618",
+            "en": "Record 1984-1618"
+          }
+        },
+        {
+          "id": "electrical-electronics-iii-ref-analog",
+          "title": "Science Museum Group — Integrated Circuit AD 538",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co411879/integrated-circuit",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice 1996-303",
+            "en": "Record 1996-303"
           }
         }
       ]
