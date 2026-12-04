@@ -1784,6 +1784,612 @@
       "date": "2026-12-04",
       "version": "1.0",
       "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-025",
+      "slug": "thermodynamique-information-landauer",
+      "book": "daemon",
+      "title": {
+        "fr": "Thermodynamique de l’information et limite de Landauer",
+        "en": "Information thermodynamics and the Landauer bound"
+      },
+      "description": {
+        "fr": "Distinguer effacement logique, dissipation thermique et consommation réelle.",
+        "en": "Distinguishing logical erasure, heat dissipation and actual energy consumption."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Une borne physique",
+            "en": "A physical bound"
+          },
+          "text": {
+            "fr": "Pour la réinitialisation idéale d’un bit classique équiprobable dans un environnement thermique de température T, la limite de Landauer est kBT ln(2). À 300 K, avec kB = 1,380649 × 10⁻²³ J/K, elle vaut environ 2,87 × 10⁻²¹ J. Cette borne porte sur l’effacement d’information sous les hypothèses du modèle, non sur chaque opération logique.",
+            "en": "For ideal reset of an equiprobable classical bit in a thermal environment at temperature T, the Landauer bound is kBT ln(2). At 300 K, using kB = 1.380649 × 10⁻²³ J/K, it is approximately 2.87 × 10⁻²¹ J. This bound concerns information erasure under the model assumptions, not every logic operation."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Résultat expérimental publié",
+            "en": "Published experimental result"
+          },
+          "text": {
+            "fr": "Bérut et ses collègues ont étudié en 2012 un système bistable réalisé avec une particule colloïdale. La chaleur moyenne dissipée lors de l’effacement se rapproche de la borne dans la limite quasi statique. Cela établit un lien expérimental entre thermodynamique et information pour ce dispositif, et non une mesure de la consommation d’un processeur.",
+            "en": "In 2012 Bérut and colleagues studied a bistable system implemented with a colloidal particle. Mean dissipated heat during erasure approaches the bound in the quasistatic limit. This provides experimental evidence linking thermodynamics and information in that device, not a processor power measurement."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Portée architecturale",
+            "en": "Architectural implications"
+          },
+          "text": {
+            "fr": "Pour comparer des architectures de calcul, distinguer la borne thermodynamique, l’énergie de commutation, les accès mémoire et les charges auxiliaires. Réduire les effacements logiques ne garantit pas une réduction équivalente de la consommation totale ; la durée d’exécution, la correction d’erreurs et les coûts matériels restent pertinents.",
+            "en": "When comparing computational architectures, distinguish the thermodynamic bound, switching energy, memory accesses and auxiliary loads. Reducing logical erasures does not guarantee equivalent total energy savings; runtime, error correction and hardware costs remain relevant."
+          },
+          "refs": [
+            2,
+            3
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Calcul analytique et synthèse de résultats publiés ; aucune mesure de DÆMON ni preuve d’un rendement proche de la borne.",
+        "en": "Analytical calculation and synthesis of published results; no DÆMON measurement or proof of near-bound efficiency."
+      },
+      "sources": [
+        {
+          "title": "Bérut et al. (2012), Experimental verification of Landauer’s principle",
+          "url": "https://www.nature.com/articles/nature10872"
+        },
+        {
+          "title": "Landauer Bound in the Context of Minimal Physical Principles (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11119825/"
+        },
+        {
+          "title": "Horowitz (2014), Computing’s energy problem",
+          "url": "https://ieeexplore.ieee.org/document/6757323"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-026",
+      "slug": "complexite-energie-calcul",
+      "book": "daemon",
+      "title": {
+        "fr": "Complexité algorithmique et bilan énergétique du calcul",
+        "en": "Algorithmic complexity and computational energy budgets"
+      },
+      "description": {
+        "fr": "Relier coût asymptotique, mémoire, puissance et travail utile.",
+        "en": "Connecting asymptotic cost, memory, power and useful work."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Complexité et ressources physiques",
+            "en": "Complexity and physical resources"
+          },
+          "text": {
+            "fr": "La notation O décrit une borne asymptotique de croissance, pas une durée ou une énergie absolue. Deux algorithmes de même ordre peuvent avoir des coûts différents selon leur implémentation et leur matériel. Horowitz souligne notamment l’importance des transferts de données dans le bilan énergétique.",
+            "en": "Big-O notation describes an asymptotic growth bound, not an absolute duration or energy. Two algorithms of the same order may have different costs depending on implementation and hardware. Horowitz notably emphasizes the significance of data movement in energy budgets."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Bilan mesurable",
+            "en": "Measurable budget"
+          },
+          "text": {
+            "fr": "L’énergie consommée sur une durée t est l’intégrale de P(t) sur cette durée. Pour une puissance constante fictive de 40 W pendant 25 s, E = 1 000 J. Une autre exécution à 20 W pendant 60 s demande 1 200 J : une puissance moindre n’implique donc pas nécessairement une énergie moindre.",
+            "en": "Energy consumed over time t is the integral of P(t) over that interval. For hypothetical constant power of 40 W over 25 s, E = 1,000 J. Another run at 20 W over 60 s requires 1,200 J: lower power does not necessarily mean lower energy."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Comparer à travail égal",
+            "en": "Compare equal work"
+          },
+          "text": {
+            "fr": "Un banc d’essai doit définir la tâche, la qualité du résultat, le périmètre de mesure et les conditions d’exécution. Une mesure au niveau du processeur et une mesure à la prise électrique ne sont pas directement interchangeables. Les coûts de mémoire et de périphériques doivent être inclus lorsque le périmètre est celui du système entier.",
+            "en": "A benchmark must define the task, result quality, measurement boundary and execution conditions. CPU-level and wall-plug measurements are not directly interchangeable. Memory and peripheral costs must be included when the boundary covers the entire system."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exemples arithmétiques fictifs ; aucun benchmark matériel ni résultat de consommation du projet.",
+        "en": "Fictional arithmetic examples; no hardware benchmark or project energy result."
+      },
+      "sources": [
+        {
+          "title": "Horowitz (2014), Computing’s energy problem",
+          "url": "https://ieeexplore.ieee.org/document/6757323"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "technology/agi-lux-ferox",
+        "craft/electrical-electronics"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-027",
+      "slug": "infrastructures-transfert-technologique",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Infrastructures scientifiques et transferts technologiques",
+        "en": "Scientific infrastructure and technology transfer"
+      },
+      "description": {
+        "fr": "Analyser les relations entre équipements, institutions et diffusion des innovations.",
+        "en": "Analyzing relationships among equipment, institutions and diffusion of innovation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Une infrastructure de recherche",
+            "en": "Research infrastructure"
+          },
+          "text": {
+            "fr": "Une installation scientifique rassemble instruments, personnels, logiciels, maintenance et dispositifs de coopération. L’histoire du Web au CERN illustre comment un besoin interne de circulation de l’information peut déboucher sur une innovation largement adoptée. Le Web a été proposé en 1989 ; il ne doit pas être confondu avec l’invention d’Internet.",
+            "en": "A research facility combines instruments, staff, software, maintenance and collaborative arrangements. CERN’s Web history illustrates how an internal information-sharing need can lead to widely adopted innovation. The Web was proposed in 1989 and should not be confused with the invention of the Internet."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mécanismes de diffusion",
+            "en": "Diffusion mechanisms"
+          },
+          "text": {
+            "fr": "Les publications, standards, logiciels ouverts, licences et partenariats industriels sont des modes distincts de transfert. La diffusion dépend des compétences des destinataires, de la compatibilité des infrastructures et des conditions d’accès. Une invention et son adoption à grande échelle correspondent à des événements historiques différents.",
+            "en": "Publications, standards, open software, licensing and industrial partnerships are distinct transfer channels. Diffusion depends on recipient skills, infrastructure compatibility and access conditions. Invention and large-scale adoption are different historical events."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Dossier comparatif",
+            "en": "Comparative record"
+          },
+          "text": {
+            "fr": "Pour étudier un transfert, consigner le besoin initial, l’organisation productrice, les artefacts accessibles, les étapes de diffusion et les sources. Distinguer une filiation documentée d’une simple analogie technique. Les conséquences industrielles doivent être étudiées avec des données d’adoption, et non déduites d’une déclaration institutionnelle isolée.",
+            "en": "To study transfer, record the initial need, producing organization, accessible artifacts, diffusion stages and sources. Distinguish documented lineage from mere technical analogy. Industrial consequences require adoption evidence rather than inference from an isolated institutional statement."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Étude méthodologique illustrée par le CERN ; aucune attribution exhaustive des retombées économiques.",
+        "en": "Methodological discussion illustrated by CERN; no exhaustive attribution of economic benefits."
+      },
+      "sources": [
+        {
+          "title": "CERN — A short history of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+        },
+        {
+          "title": "OECD — Oslo Manual, innovation activities",
+          "url": "https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b/full-report/component-10.html"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "library",
+        "technology/tech-miner"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-028",
+      "slug": "economie-recherche-industrie",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Économie de la recherche et histoire industrielle",
+        "en": "Research economics and industrial history"
+      },
+      "description": {
+        "fr": "Distinguer dépenses de R&D, développement expérimental, innovation et adoption.",
+        "en": "Distinguishing R&D expenditure, experimental development, innovation and adoption."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Catégories statistiques",
+            "en": "Statistical categories"
+          },
+          "text": {
+            "fr": "Le manuel de Frascati distingue recherche fondamentale, recherche appliquée et développement expérimental. Ces catégories ne constituent pas nécessairement des phases successives. La mesure de la R&D doit suivre des définitions cohérentes afin de comparer les institutions et les périodes.",
+            "en": "The Frascati Manual distinguishes basic research, applied research and experimental development. These categories are not necessarily successive phases. R&D measurement requires consistent definitions to compare institutions and periods."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Exemple de lecture budgétaire",
+            "en": "Illustrative budget reading"
+          },
+          "text": {
+            "fr": "Dans un organisme fictif, 12 millions d’euros de R&D pour 80 millions de dépenses totales représentent 15 %. Ce rapport dépend des frontières comptables choisies. Il ne constitue pas un taux de réussite scientifique ni une mesure du rendement social. Comparer des montants à travers le temps exige aussi de préciser prix courants ou constants.",
+            "en": "In a fictional organization, EUR 12 million in R&D out of EUR 80 million total expenditure represents 15%. The ratio depends on accounting boundaries. It is not a scientific success rate or a measure of social return. Comparing amounts over time also requires specifying current or constant prices."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "De la recherche à l’industrie",
+            "en": "From research to industry"
+          },
+          "text": {
+            "fr": "Le manuel d’Oslo traite des activités d’innovation au-delà de la seule R&D. Les infrastructures de production, la formation, la normalisation et la commercialisation peuvent intervenir dans la diffusion d’un produit ou procédé. Il faut suivre séparément dépenses, résultats techniques et adoption effective.",
+            "en": "The Oslo Manual covers innovation activities beyond R&D alone. Production infrastructure, training, standardization and commercialization can contribute to diffusion of a product or process. Expenditure, technical results and actual adoption should be tracked separately."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Données budgétaires fictives ; pas d’estimation de rentabilité ni d’analyse financière d’une institution réelle.",
+        "en": "Fictional budget data; no profitability estimate or financial analysis of an actual institution."
+      },
+      "sources": [
+        {
+          "title": "OECD — Frascati Manual 2015",
+          "url": "https://doi.org/10.1787/9789264239012-en"
+        },
+        {
+          "title": "OECD — Oslo Manual 2018, innovation activities",
+          "url": "https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b/full-report/component-10.html"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "technology/tech-miner"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-029",
+      "slug": "atmosphere-propagation-electromagnetique",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Atmosphère et propagation électromagnétique",
+        "en": "Atmosphere and electromagnetic propagation"
+      },
+      "description": {
+        "fr": "Comprendre la réfraction atmosphérique et les limites des modèles de propagation.",
+        "en": "Understanding atmospheric refraction and limitations of propagation models."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Indice de réfraction",
+            "en": "Refractive index"
+          },
+          "text": {
+            "fr": "L’indice de réfraction caractérise la vitesse de phase dans un milieu. L’air n’est pas homogène : pression, température et composition, notamment la vapeur d’eau, influencent son indice. La recommandation UIT-R P.453 décrit la réfractivité radioélectrique et des données statistiques atmosphériques.",
+            "en": "Refractive index describes phase velocity in a medium. Air is not homogeneous: pressure, temperature and composition, especially water vapor, influence its index. ITU-R P.453 describes radio refractivity and atmospheric statistical data."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Une échelle sans dimension",
+            "en": "A dimensionless scale"
+          },
+          "text": {
+            "fr": "Pour la réfractivité radio, N = (n − 1) × 10⁶, où n est l’indice de réfraction. Un indice fictif de 1,0003 donne N = 300. Il s’agit d’un changement d’échelle du même paramètre et non d’une mesure atmosphérique réalisée ici.",
+            "en": "For radio refractivity, N = (n − 1) × 10⁶, where n is refractive index. A hypothetical index of 1.0003 gives N = 300. This is a rescaling of the same parameter, not an atmospheric measurement performed here."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Interprétation scientifique",
+            "en": "Scientific interpretation"
+          },
+          "text": {
+            "fr": "Un modèle de propagation doit être associé à ses hypothèses, à son domaine spectral et aux conditions météorologiques pertinentes. Les modèles statistiques climatologiques ne décrivent pas nécessairement l’état local de l’atmosphère au moment d’une observation. Il convient de distinguer hypothèse de propagation et identification confirmée.",
+            "en": "A propagation model must be associated with its assumptions, spectral domain and relevant meteorological conditions. Climatological statistical models do not necessarily describe the local atmospheric state at observation time. A propagation hypothesis must be distinguished from confirmed identification."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exemple théorique ; aucun calcul de portée instrumentale ni reconstruction d’un événement réel.",
+        "en": "Theoretical example; no instrument-range calculation or reconstruction of an actual event."
+      },
+      "sources": [
+        {
+          "title": "ITU-R P.453-14 — Radio refractive index",
+          "url": "https://www.itu.int/rec/R-REC-P.453-14-201908-I/en"
+        },
+        {
+          "title": "NASA — UAP study",
+          "url": "https://science.nasa.gov/uap/"
+        }
+      ],
+      "related": [
+        "technology/skywatch",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-030",
+      "slug": "optique-atmospherique-classification",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Phénomènes optiques atmosphériques et classification scientifique",
+        "en": "Atmospheric optical phenomena and scientific classification"
+      },
+      "description": {
+        "fr": "Comparer les mécanismes physiques connus et expliciter les cas non déterminés.",
+        "en": "Comparing known physical mechanisms and explicitly recording undetermined cases."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Familles de phénomènes",
+            "en": "Phenomenon families"
+          },
+          "text": {
+            "fr": "Les halos et parhélies résultent notamment de la réfraction de la lumière par des cristaux de glace atmosphériques ; les piliers lumineux impliquent principalement la réflexion sur ces cristaux. Les catégories décrivent des mécanismes physiques, pas une identité déduite automatiquement d’une photographie.",
+            "en": "Halos and sundogs arise notably from refraction of light by atmospheric ice crystals; light pillars involve mainly reflection by such crystals. Categories describe physical mechanisms, not identities automatically inferred from a photograph."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Une classification fondée sur les données",
+            "en": "Evidence-based classification"
+          },
+          "text": {
+            "fr": "Une description sépare l’observation initiale, les conditions météorologiques documentées, les caractéristiques visibles et les hypothèses physiques. La compatibilité avec un phénomène connu doit être distinguée de sa confirmation. Un cas peut rester indéterminé lorsque des informations discriminantes manquent.",
+            "en": "A description separates the initial observation, documented weather conditions, visible features and physical hypotheses. Compatibility with a known phenomenon must be distinguished from confirmation. A case may remain undetermined when discriminating information is missing."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Évaluer un système de classement",
+            "en": "Evaluating a classification system"
+          },
+          "text": {
+            "fr": "Sur des données pédagogiques étiquetées indépendamment, mesurer les erreurs par catégorie, les cas ambigus et les abstentions. Une exactitude globale peut masquer des classes rares mal reconnues. Le corpus de validation doit être distinct des exemples utilisés pour construire les règles de classement.",
+            "en": "On independently labeled teaching data, measure errors by category, ambiguous cases and abstentions. Overall accuracy can conceal poor recognition of rare classes. Validation data must be distinct from examples used to construct classification rules."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Cadre documentaire, sans classification d’un dossier UAP particulier ni taux de performance revendiqué.",
+        "en": "Documentary framework, without classification of an individual UAP record or claimed performance rate."
+      },
+      "sources": [
+        {
+          "title": "NOAA/NWS — What Causes Halos, Sundogs and Sun Pillars?",
+          "url": "https://www.weather.gov/arx/why_halos_sundogs_pillars"
+        },
+        {
+          "title": "NASA — UAP FAQs",
+          "url": "https://science.nasa.gov/uap/faqs/"
+        }
+      ],
+      "related": [
+        "technology/skywatch",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-031",
+      "slug": "collagene-physicochimie-tannage",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Physicochimie du collagène et chimie du tannage",
+        "en": "Collagen physicochemistry and tanning chemistry"
+      },
+      "description": {
+        "fr": "Étudier la stabilisation des matrices protéiques et les enjeux de conservation.",
+        "en": "Studying stabilization of protein matrices and conservation issues."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Structure et interactions",
+            "en": "Structure and interactions"
+          },
+          "text": {
+            "fr": "Le collagène est une protéine structurale organisée en assemblages fibrillaires. Sa stabilité dépend notamment des interactions moléculaires, de l’hydratation et de son état chimique. Les transformations liées au tannage modifient ces interactions ; les mécanismes varient selon les familles de substances employées.",
+            "en": "Collagen is a structural protein organized into fibrillar assemblies. Its stability depends notably on molecular interactions, hydration and chemical state. Transformations associated with tanning modify these interactions; mechanisms vary across classes of tanning substances."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Tannage et histoire matérielle",
+            "en": "Tanning and material history"
+          },
+          "text": {
+            "fr": "Les recherches sur les composés phénoliques végétaux montrent leur interaction avec le collagène. Des études sur des cuirs enfouis indiquent également que les signatures chimiques du tannage peuvent se modifier lors de l’altération. La nature du matériau observé aujourd’hui ne restitue donc pas nécessairement son état initial.",
+            "en": "Research on plant phenolic compounds demonstrates interaction with collagen. Studies of buried leather also indicate that chemical signatures of tanning can change during deterioration. The material observed today therefore does not necessarily preserve its original state."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Conséquences pour la conservation",
+            "en": "Conservation implications"
+          },
+          "text": {
+            "fr": "La lumière, l’humidité et les conditions de stockage affectent les objets en cuir. Les risques et les altérations doivent être documentés avant de proposer un traitement. La stabilisation chimique initiale ne signifie pas que le matériau est insensible au vieillissement.",
+            "en": "Light, humidity and storage conditions affect leather objects. Risks and deterioration should be documented before treatment is proposed. Initial chemical stabilization does not imply that the material is immune to aging."
+          },
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Synthèse physicochimique et patrimoniale ; aucune recette de tannage ni optimisation mécanique d’un fouet.",
+        "en": "Physicochemical and heritage synthesis; no tanning recipe or mechanical optimization of a whip."
+      },
+      "sources": [
+        {
+          "title": "RSC Advances (2022) — Collagen and phenolic compounds",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2022/ra/d1ra08059h"
+        },
+        {
+          "title": "RSC Advances (2024) — Rapid deterioration in buried leather",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2024/ra/d3ra07020d"
+        },
+        {
+          "title": "CCI — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-032",
+      "slug": "spectroscopie-archeometrie-cuirs",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Spectroscopie et archéométrie des cuirs",
+        "en": "Spectroscopy and archaeometry of leather"
+      },
+      "description": {
+        "fr": "Comprendre les signatures analytiques des matériaux et les limites de leur attribution historique.",
+        "en": "Understanding material analytical signatures and limitations of historical attribution."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Les bandes spectrales",
+            "en": "Spectral bands"
+          },
+          "text": {
+            "fr": "La spectroscopie infrarouge à transformée de Fourier (FTIR) renseigne sur les vibrations moléculaires. Dans les matrices protéiques, les bandes amide apportent des informations sur les constituants et leur organisation. Les spectres de cuir peuvent également contenir des contributions de substances de tannage, de lipides et de produits d’altération.",
+            "en": "Fourier-transform infrared spectroscopy (FTIR) provides information about molecular vibrations. In protein matrices, amide bands inform on constituents and organization. Leather spectra can also contain contributions from tanning substances, lipids and degradation products."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Complémentarité analytique",
+            "en": "Analytical complementarity"
+          },
+          "text": {
+            "fr": "Une étude publiée en 2025 emploie la spectrométrie de masse à haute résolution pour examiner la composition de cuirs archéologiques et de matériaux soumis à des altérations simulées. Les techniques spectroscopiques et spectrométriques ne répondent pas aux mêmes questions ; certaines nécessitent des prélèvements. Leur choix relève d’une évaluation scientifique et patrimoniale.",
+            "en": "A study published in 2025 uses high-resolution mass spectrometry to investigate the composition of archaeological leather and materials subjected to simulated degradation. Spectroscopy and mass spectrometry address different questions; some methods require sampling. Their selection requires scientific and heritage assessment."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Attribution et limites",
+            "en": "Attribution and limits"
+          },
+          "text": {
+            "fr": "La comparaison de spectres exige des références pertinentes, des conditions d’acquisition documentées et un traitement transparent des données. Une similarité spectrale n’établit pas à elle seule une date, un lieu ou une technique historique. Les résultats doivent être confrontés à la provenance archéologique et aux autres observations disponibles.",
+            "en": "Spectral comparison requires relevant references, documented acquisition conditions and transparent data processing. Spectral similarity alone does not establish a date, place or historical technique. Results must be compared with archaeological provenance and other available observations."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Lecture de travaux publiés ; aucun spectre original, prélèvement ou authentification d’objet réalisé.",
+        "en": "Review of published work; no original spectrum, sampling or object authentication performed."
+      },
+      "sources": [
+        {
+          "title": "RSC Advances (2024) — Rapid deterioration in buried leather",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2024/ra/d3ra07020d"
+        },
+        {
+          "title": "Analytical Methods (2025) — Compositional analysis of archaeological leather and simulated leather",
+          "url": "https://pubs.rsc.org/en/content/articlelanding/2025/ay/d5ay00665a"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
     }
   ]
 }
