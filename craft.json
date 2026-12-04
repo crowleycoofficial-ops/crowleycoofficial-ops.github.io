@@ -1,5 +1,5 @@
 {
-  "version": "0.2.29",
+  "version": "0.2.30",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -40364,6 +40364,36 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
+        },
+        {
+          "title": "Apple II micro computer",
+          "creator": "Apple Inc",
+          "date": "1977",
+          "institution": "Science Museum Group",
+          "inventory": "2000-633",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co522713/apple-ii-micro-computer-1977",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Sinclair ZX 80 Microcomputer",
+          "creator": "Sinclair Research Limited",
+          "date": "1980",
+          "institution": "Science Museum Group",
+          "inventory": "1984-1281",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62316",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "IBM PC Model 5150 with printer",
+          "creator": "IBM",
+          "date": "1983",
+          "institution": "Science Museum Group",
+          "inventory": "1993-1031",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co63961/ibm-pc-model-5150-with-printer-personal-computer",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -40509,6 +40539,42 @@
           },
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60530",
           "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Federico Faggin",
+          "country": {
+            "fr": "États-Unis (activité)",
+            "en": "United States (work)"
+          },
+          "specialty": {
+            "fr": "Intégration des microprocesseurs",
+            "en": "Microprocessor integration"
+          },
+          "evidence": {
+            "fr": "Réalisation du 4004 documentée par le Computer History Museum.",
+            "en": "4004 implementation documented by the Computer History Museum."
+          },
+          "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Ben Eater",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Construction pédagogique de calculateurs",
+            "en": "Educational computer construction"
+          },
+          "evidence": {
+            "fr": "Schémas publiés du calculateur 8 bits sur breadboard.",
+            "en": "Published schematics for the 8-bit breadboard computer."
+          },
+          "url": "https://eater.net/8bit/schematics",
+          "status": "contemporary",
           "checked": "2026-12-04"
         }
       ],
@@ -42551,6 +42617,631 @@
               "url": "https://zuse.zib.de/reconstructionZ3"
             }
           ]
+        },
+        {
+          "id": "electrical-electronics-v-intel8",
+          "title": {
+            "fr": "Intel 4004, 8008 et 8080",
+            "en": "Intel 4004, 8008 and 8080"
+          },
+          "body": {
+            "fr": "Comparer le 4004 à mot de 4 bits et les 8008/8080 à mots de 8 bits, leurs interfaces mémoire et périphériques. Un microprocesseur n'est pas à lui seul un ordinateur ; horloge, mémoire, alimentation et entrées-sorties restent indispensables.",
+            "en": "Compare the 4-bit 4004 and 8-bit 8008/8080, including memory and peripheral interfaces. A microprocessor alone is not a computer; clock, memory, power and I/O remain necessary."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Microprocessor integrates CPU function onto a single chip",
+              "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+            },
+            {
+              "title": "Computer History Museum — Second-generation microprocessors",
+              "url": "https://www.computerhistory.org/revolution/digital-logic/12/284"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-6502z80",
+          "title": {
+            "fr": "MOS 6502 et Zilog Z80",
+            "en": "MOS 6502 and Zilog Z80"
+          },
+          "body": {
+            "fr": "Comparer jeux d'instructions, registres, modes d'adressage, cycles de bus, interruptions et périphériques. Le Z80 étend l'architecture 8080, tandis que le 6502 appartient à une autre famille. Tester la compatibilité au niveau des instructions et des temporisations.",
+            "en": "Compare instruction sets, registers, addressing modes, bus cycles, interrupts and peripherals. Z80 extends the 8080 architecture, while 6502 belongs to another family. Test compatibility at instruction and timing levels."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Second-generation microprocessors",
+              "url": "https://www.computerhistory.org/revolution/digital-logic/12/284"
+            },
+            {
+              "title": "Computer History Museum — Microprocessor integrates CPU function onto a single chip",
+              "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+            },
+            {
+              "title": "RC2014 Classic II",
+              "url": "https://rc2014.co.uk/rc2014-classic-ii/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-motorola",
+          "title": {
+            "fr": "Motorola 6800 et 68000",
+            "en": "Motorola 6800 and 68000"
+          },
+          "body": {
+            "fr": "Le 6800 et le 68000 ne partagent pas le même jeu d'instructions. Le 68000 initial associe des registres 32 bits à un bus externe de données 16 bits. Distinguer largeur interne, bus externe, adressage et performances réelles.",
+            "en": "6800 and 68000 do not share an instruction set. The original 68000 combines 32-bit registers with a 16-bit external data bus. Distinguish internal width, external bus, addressing and actual performance."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Microprocessor integrates CPU function onto a single chip",
+              "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+            },
+            {
+              "title": "Computer History Museum — Second-generation microprocessors",
+              "url": "https://www.computerhistory.org/revolution/digital-logic/12/284"
+            },
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-altair",
+          "title": {
+            "fr": "Altair 8800, Apple I et Apple II",
+            "en": "Altair 8800, Apple I and Apple II"
+          },
+          "body": {
+            "fr": "Comparer commande par panneau frontal, ordinateur sur carte et système à clavier et affichage. Étudier l'extension du matériel, le chargement des programmes et la documentation ; les dates de présentation et de diffusion commerciale ne sont pas interchangeables.",
+            "en": "Compare front-panel operation, board-level computers and keyboard/display systems. Study expansion, program loading and documentation; demonstration and commercial release dates are not interchangeable."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Science Museum Group — Apple II micro computer, 1977",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co522713/apple-ii-micro-computer-1977"
+            },
+            {
+              "title": "Computer History Museum — Personal computers",
+              "url": "https://www.computerhistory.org/revolution/personal-computers/17/304"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-commodore",
+          "title": {
+            "fr": "Commodore PET, VIC-20, C64 et Amiga",
+            "en": "Commodore PET, VIC-20, C64 and Amiga"
+          },
+          "body": {
+            "fr": "Comparer les systèmes 6502 et dérivés avec l'Amiga initial à 68000 et ses circuits spécialisés. Vidéo, audio, mémoire partagée et périphériques définissent la plateforme au-delà du processeur. Distinguer modèles et révisions.",
+            "en": "Compare 6502 and derivative systems with the original 68000-based Amiga and its custom chips. Video, audio, shared memory and peripherals define the platform beyond the CPU. Distinguish models and revisions."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Computer History Museum — Microprocessor integrates CPU function onto a single chip",
+              "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+            },
+            {
+              "title": "Computer History Museum — Second-generation microprocessors",
+              "url": "https://www.computerhistory.org/revolution/digital-logic/12/284"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-sinclair",
+          "title": {
+            "fr": "Sinclair ZX80, ZX81 et Spectrum",
+            "en": "Sinclair ZX80, ZX81 and Spectrum"
+          },
+          "body": {
+            "fr": "Étudier les compromis coût, intégration logique, génération vidéo et mémoire de ces micro-ordinateurs. Les économies de composants peuvent déplacer des fonctions vers le logiciel ou des circuits spécialisés. Documenter les variantes avant comparaison.",
+            "en": "Study cost, logic integration, video generation and memory tradeoffs. Component savings can shift functions to software or custom circuits. Document variants before comparison."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Computer History Museum — Second-generation microprocessors",
+              "url": "https://www.computerhistory.org/revolution/digital-logic/12/284"
+            },
+            {
+              "title": "Science Museum Group — Sinclair ZX 80 Microcomputer",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62316"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-pc5150",
+          "title": {
+            "fr": "IBM PC 5150 et compatibles",
+            "en": "IBM PC 5150 and compatibles"
+          },
+          "body": {
+            "fr": "Le modèle 5150 lancé en 1981 utilise un 8088. Comparer architecture modulaire, bus d'extension, ROM BIOS, stockage et périphériques. La compatibilité des PC comprend les interfaces, le comportement logiciel et le micrologiciel ; elle ne se limite pas à l'ISA.",
+            "en": "Model 5150 introduced in 1981 uses an 8088. Compare modular architecture, expansion bus, BIOS ROM, storage and peripherals. PC compatibility includes interfaces, software behavior and firmware, not just ISA."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Science Museum Group — IBM PC Model 5150 with printer",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co63961/ibm-pc-model-5150-with-printer-personal-computer"
+            },
+            {
+              "title": "Computer History Museum — Personal computers",
+              "url": "https://www.computerhistory.org/revolution/personal-computers/17/304"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-isa",
+          "title": {
+            "fr": "ISA, microarchitecture et ABI",
+            "en": "ISA, microarchitecture and ABI"
+          },
+          "body": {
+            "fr": "L'ISA spécifie le comportement visible des instructions ; la microarchitecture décrit leur réalisation et l'ABI les conventions binaires entre logiciels. Comparer x86, Arm, MIPS, SPARC, Power ISA et RISC-V sans assimiler RISC/CISC à un classement de rendement. Les licences d'ISA, de cœur et de carte sont distinctes.",
+            "en": "An ISA specifies visible instruction behavior; microarchitecture describes implementation and ABI binary software conventions. Compare x86, Arm, MIPS, SPARC, Power ISA and RISC-V without treating RISC/CISC as efficiency rankings. ISA, core and board licenses differ."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Intel — Intel 64 and IA-32 software developer manuals",
+              "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html?wapkw=Manuals"
+            },
+            {
+              "title": "Arm — Cortex-M resources",
+              "url": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/cortex-m-resources"
+            },
+            {
+              "title": "RISC-V — Ratified Specifications Library",
+              "url": "https://docs.riscv.org/reference/home/"
+            },
+            {
+              "title": "OpenPOWER — Instruction Set Architecture",
+              "url": "https://openpowerfoundation.org/specifications/isa/"
+            },
+            {
+              "title": "SPARC International — Technical Documents",
+              "url": "https://sparc.org/technical-documents/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-riscv",
+          "title": {
+            "fr": "RISC-V et architectures ouvertes",
+            "en": "RISC-V and open architectures"
+          },
+          "body": {
+            "fr": "Distinguer base RV32/RV64, extensions ratifiées et profils. Une ISA ouverte permet des implémentations variées, libres ou propriétaires. Vérifier conformité, privilèges, interruptions, mémoire et environnement logiciel ; ne pas assimiler un cœur RV32 minimal à une plateforme universelle.",
+            "en": "Distinguish RV32/RV64 bases, ratified extensions and profiles. An open ISA allows open or proprietary implementations. Verify compliance, privilege levels, interrupts, memory and software environment; a minimal RV32 core is not a universal platform."
+          },
+          "sources": [
+            {
+              "title": "RISC-V — Ratified Specifications Library",
+              "url": "https://docs.riscv.org/reference/home/"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-datapath",
+          "title": {
+            "fr": "Registres, ALU et chemin de données",
+            "en": "Registers, ALU and datapath"
+          },
+          "body": {
+            "fr": "Construire les fonctions à partir de portes, bascules, multiplexeurs et additionneurs. Une ALU traite des opérandes selon un signal de sélection ; les registres et bus déplacent et mémorisent les résultats. Vérifier tables de vérité, drapeaux et débordements indépendamment.",
+            "en": "Build functions from gates, flip-flops, multiplexers and adders. An ALU processes operands according to selection signals; registers and buses move and store results. Verify truth tables, flags and overflow independently."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Ben Eater — 8-bit computer schematics",
+              "url": "https://eater.net/8bit/schematics"
+            },
+            {
+              "title": "Ben Eater — Computer bus",
+              "url": "https://eater.net/8bit/bus"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-control",
+          "title": {
+            "fr": "Unité de contrôle, microcode et séquence d'instructions",
+            "en": "Control unit, microcode and instruction sequencing"
+          },
+          "body": {
+            "fr": "Distinguer extraction, décodage, exécution et écriture des résultats. Une commande câblée ou microprogrammée produit les signaux du chemin de données ; une machine à états permet d'en documenter les transitions. Les interruptions et réinitialisations doivent également être spécifiées.",
+            "en": "Distinguish fetch, decode, execute and writeback. Hardwired or microprogrammed control generates datapath signals; a state machine documents transitions. Interrupts and reset behavior must also be specified."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Ben Eater — 8-bit computer schematics",
+              "url": "https://eater.net/8bit/schematics"
+            },
+            {
+              "title": "Intel — Intel 64 and IA-32 software developer manuals",
+              "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html?wapkw=Manuals"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-harvard",
+          "title": {
+            "fr": "Architectures Harvard et von Neumann",
+            "en": "Harvard and von Neumann architectures"
+          },
+          "body": {
+            "fr": "Comparer espaces d'adressage et chemins d'accès aux instructions et données. Des architectures modernes combinent mémoire principale unifiée et caches séparés. Distinguer le modèle de programmation de la réalisation des accès et de la cohérence.",
+            "en": "Compare address spaces and access paths for instructions and data. Modern architectures can combine unified main memory and separate caches. Distinguish programming model from access and coherence implementation."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Arm — Cortex-M resources",
+              "url": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/cortex-m-resources"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-timing",
+          "title": {
+            "fr": "Horloges, pipeline et contraintes temporelles",
+            "en": "Clocks, pipelines and timing constraints"
+          },
+          "body": {
+            "fr": "Les délais de propagation et contraintes de setup/hold limitent la fréquence ; distinguer latence, débit et nombre de cycles par instruction. Étudier aléas de pipeline, métastabilité et franchissements de domaines d'horloge. Les simulations fonctionnelles ne prouvent pas la fermeture temporelle.",
+            "en": "Propagation delays and setup/hold constraints limit frequency; distinguish latency, throughput and cycles per instruction. Study pipeline hazards, metastability and clock-domain crossings. Functional simulations do not prove timing closure."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "nextpnr — Source and documentation",
+              "url": "https://github.com/YosysHQ/nextpnr"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-bus",
+          "title": {
+            "fr": "Bus ISA, EISA, VLB, PCI, AGP et PCIe",
+            "en": "ISA, EISA, VLB, PCI, AGP and PCIe buses"
+          },
+          "body": {
+            "fr": "Comparer bus parallèles historiques et liaisons série point à point PCIe. Distinguer adressage, transactions, arbitration, interruptions, DMA et débit utile ; une forme de connecteur ne garantit ni compatibilité électrique ni génération de protocole.",
+            "en": "Compare historical parallel buses and PCIe point-to-point serial links. Distinguish addressing, transactions, arbitration, interrupts, DMA and useful throughput; connector shape guarantees neither electrical compatibility nor protocol generation."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "PCI-SIG — Specifications",
+              "url": "https://pcisig.com/specifications"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-memory",
+          "title": {
+            "fr": "SRAM, DRAM, SDRAM, DDR et caches",
+            "en": "SRAM, DRAM, SDRAM, DDR and caches"
+          },
+          "body": {
+            "fr": "Comparer cellule statique et cellule dynamique avec rafraîchissement, puis interfaces synchrones et transfert DDR. Cache est une fonction de hiérarchie, non une technologie unique. Examiner capacité, latence, bande passante, cohérence et ECC selon le système.",
+            "en": "Compare static and refresh-dependent dynamic cells, then synchronous interfaces and DDR transfers. Cache is a hierarchy function, not a unique technology. Examine capacity, latency, bandwidth, coherence and ECC as applicable."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "JEDEC — Standards organization",
+              "url": "https://www.jedec.org/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-storage",
+          "title": {
+            "fr": "Stockage, contrôleurs et périphériques",
+            "en": "Storage, controllers and peripherals"
+          },
+          "body": {
+            "fr": "Distinguer stockage persistant, mémoire de travail et contrôleur. Comparer accès bloc, accès mémoire, disquettes, disques magnétiques et flash, en tenant compte des interfaces et de la durabilité. L'apparence d'un périphérique ne définit pas son protocole.",
+            "en": "Distinguish persistent storage, working memory and controller. Compare block access, memory access, floppy disks, magnetic disks and flash considering interfaces and endurance. A peripheral's appearance does not define its protocol."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Science Museum Group — IBM PC Model 5150 with printer",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co63961/ibm-pc-model-5150-with-printer-personal-computer"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-firmware",
+          "title": {
+            "fr": "BIOS, UEFI et micrologiciels",
+            "en": "BIOS, UEFI and firmware"
+          },
+          "body": {
+            "fr": "Distinguer démarrage, initialisation du matériel, découverte des périphériques et transfert de contrôle. UEFI définit des interfaces et coreboot est un projet d'initialisation pouvant utiliser divers payloads. Évaluer compatibilité de carte, intégrité des images et possibilités de récupération.",
+            "en": "Distinguish boot, hardware initialization, device discovery and transfer of control. UEFI defines interfaces; coreboot initializes hardware and can use various payloads. Assess board compatibility, image integrity and recovery options."
+          },
+          "sources": [
+            {
+              "title": "UEFI Forum — Specifications",
+              "url": "https://uefi.org/specifications"
+            },
+            {
+              "title": "coreboot — Documentation",
+              "url": "https://doc.coreboot.org/"
+            },
+            {
+              "title": "Intel — Intel 64 and IA-32 software developer manuals",
+              "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html?wapkw=Manuals"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-fpga",
+          "title": {
+            "fr": "CPLD, FPGA et logique reconfigurable",
+            "en": "CPLDs, FPGAs and reconfigurable logic"
+          },
+          "body": {
+            "fr": "Comparer logique programmable, LUT, bascules, interconnexions, mémoires internes et blocs spécialisés. Une configuration FPGA réalise un circuit, contrairement à un programme exécuté séquentiellement par une CPU. Choisir selon ressources, temporisation, consommation et outils supportés.",
+            "en": "Compare programmable logic, LUTs, flip-flops, routing, internal memory and specialized blocks. An FPGA configuration implements circuitry rather than a program sequentially executed by a CPU. Select by resources, timing, power and supported tools."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Yosys — Introduction",
+              "url": "https://github.com/YosysHQ/yosys/blob/main/docs/source/introduction.rst"
+            },
+            {
+              "title": "nextpnr — Source and documentation",
+              "url": "https://github.com/YosysHQ/nextpnr"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-hdl",
+          "title": {
+            "fr": "Verilog, SystemVerilog, VHDL et vérification RTL",
+            "en": "Verilog, SystemVerilog, VHDL and RTL verification"
+          },
+          "body": {
+            "fr": "Décrire concurrence, logique combinatoire et séquentielle, puis tester les comportements attendus. Distinguer constructions simulables et synthétisables. Vérifier resets, horloges, tests dirigés et assertions ; séparer simulation, synthèse, placement-routage et validation sur carte.",
+            "en": "Describe concurrency and combinational/sequential logic, then test expected behavior. Distinguish simulatable from synthesizable constructs. Verify resets, clocks, directed tests and assertions; separate simulation, synthesis, place-and-route and board validation."
+          },
+          "sources": [
+            {
+              "title": "GHDL — Documentation",
+              "url": "https://ghdl.github.io/ghdl/"
+            },
+            {
+              "title": "Yosys — Introduction",
+              "url": "https://github.com/YosysHQ/yosys/blob/main/docs/source/introduction.rst"
+            },
+            {
+              "title": "nextpnr — Source and documentation",
+              "url": "https://github.com/YosysHQ/nextpnr"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-ttl",
+          "title": {
+            "fr": "Construction de processeurs en logique TTL/CMOS",
+            "en": "Building processors from TTL/CMOS logic"
+          },
+          "body": {
+            "fr": "Le Gigatron démontre la construction d'un ordinateur sans CPU monolithique. Décomposer architecture, ALU, contrôle, registres, mémoire et interfaces. Comparer familles logiques, niveaux, fan-out et délais ; éviter de supposer la compatibilité entre familles.",
+            "en": "Gigatron demonstrates a computer without a monolithic CPU. Decompose architecture, ALU, control, registers, memory and interfaces. Compare logic families, levels, fan-out and delays; do not assume compatibility between families."
+          },
+          "sources": [
+            {
+              "title": "Gigatron TTL microcomputer",
+              "url": "https://gigatronttl.eu/"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Ben Eater — 8-bit computer schematics",
+              "url": "https://eater.net/8bit/schematics"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-breadboard",
+          "title": {
+            "fr": "Ordinateurs artisanaux sur breadboard",
+            "en": "Homebrew breadboard computers"
+          },
+          "body": {
+            "fr": "Le projet de Ben Eater permet d'étudier séparément horloge, registres, ALU, mémoire, bus et commande. Valider chaque module avant intégration sur alimentation basse tension adaptée. Les connexions longues, masses, découplage et contacts limitent la fréquence et la répétabilité.",
+            "en": "Ben Eater's project supports separate study of clock, registers, ALU, memory, bus and control. Verify each module before integration using suitable low-voltage power. Long connections, grounding, decoupling and contacts limit frequency and repeatability."
+          },
+          "sources": [
+            {
+              "title": "Ben Eater — 8-bit computer schematics",
+              "url": "https://eater.net/8bit/schematics"
+            },
+            {
+              "title": "Ben Eater — Computer bus",
+              "url": "https://eater.net/8bit/bus"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-modular",
+          "title": {
+            "fr": "Ordinateurs modulaires, backplanes et cartes mères ouvertes",
+            "en": "Modular computers, backplanes and open motherboards"
+          },
+          "body": {
+            "fr": "RC2014 illustre un fond de panier passif et des modules CPU, ROM, RAM, série et horloge. Les projets OCP documentent des conceptions de serveurs. Distinguer modularité, publication des schémas, licence des fichiers, fabricabilité et disponibilité des composants.",
+            "en": "RC2014 illustrates a passive backplane and CPU, ROM, RAM, serial and clock modules. OCP projects document server designs. Distinguish modularity, schematic publication, file licenses, manufacturability and component availability."
+          },
+          "sources": [
+            {
+              "title": "RC2014 Classic II",
+              "url": "https://rc2014.co.uk/rc2014-classic-ii/"
+            },
+            {
+              "title": "Open Compute Project — Server",
+              "url": "https://www.opencompute.org/projects/server/"
+            },
+            {
+              "title": "KiCad — Documentation",
+              "url": "https://docs.kicad.org/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-embedded",
+          "title": {
+            "fr": "Microcontrôleurs, Arduino et ordinateurs monocartes",
+            "en": "Microcontrollers, Arduino and single-board computers"
+          },
+          "body": {
+            "fr": "Comparer microcontrôleur intégrant mémoire et périphériques et SBC à SoC avec mémoire et système d'exploitation. Arduino Uno R3 et Raspberry Pi illustrent des plateformes distinctes. Évaluer temps réel, ressources, consommation et interfaces électriques selon application.",
+            "en": "Compare microcontrollers integrating memory and peripherals with SoC-based SBCs with memory and an OS. Arduino Uno R3 and Raspberry Pi illustrate distinct platforms. Assess real-time behavior, resources, power and electrical interfaces per application."
+          },
+          "sources": [
+            {
+              "title": "Arduino — UNO R3",
+              "url": "https://docs.arduino.cc/hardware/uno-rev3/"
+            },
+            {
+              "title": "Raspberry Pi — Getting started",
+              "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html"
+            },
+            {
+              "title": "Arm — Cortex-M resources",
+              "url": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/cortex-m-resources"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-recreation",
+          "title": {
+            "fr": "Émulation logicielle et reconstruction FPGA",
+            "en": "Software emulation and FPGA recreation"
+          },
+          "body": {
+            "fr": "Comparer émulateur logiciel, modèle RTL et système FPGA. MiSTer fournit des reconstructions de systèmes classiques ; vérifier les licences par cœur et ROM séparément. Valider instructions, temporisations, vidéo et périphériques sur traces de référence sans présumer une reproduction cycle-exacte.",
+            "en": "Compare software emulator, RTL model and FPGA system. MiSTer provides classic system recreations; check licenses for each core and ROM separately. Verify instructions, timing, video and peripherals against reference traces without assuming cycle accuracy."
+          },
+          "sources": [
+            {
+              "title": "MiSTer — Main repository and wiki",
+              "url": "https://github.com/MiSTer-devel/Main_MiSTer/"
+            },
+            {
+              "title": "SimH Classic",
+              "url": "https://simh.trailing-edge.com/"
+            },
+            {
+              "title": "GHDL — Documentation",
+              "url": "https://ghdl.github.io/ghdl/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-v-test",
+          "title": {
+            "fr": "Validation, diagnostic et documentation de construction",
+            "en": "Validation, diagnosis and build documentation"
+          },
+          "body": {
+            "fr": "Conserver schémas, nomenclature, révisions, sources HDL, scripts, contraintes et résultats de test. Vérifier alimentation, reset, horloge, mémoire puis programme minimal ; consigner les écarts entre simulation et matériel. Une conception reproductible exige des versions et critères d'acceptation explicites.",
+            "en": "Preserve schematics, bill of materials, revisions, HDL sources, scripts, constraints and test results. Verify power, reset, clock, memory and then a minimal program; record simulation/hardware differences. Reproducible design requires explicit versions and acceptance criteria."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            },
+            {
+              "title": "Ben Eater — 8-bit computer schematics",
+              "url": "https://eater.net/8bit/schematics"
+            },
+            {
+              "title": "nextpnr — Source and documentation",
+              "url": "https://github.com/YosysHQ/nextpnr"
+            },
+            {
+              "title": "Open Compute Project — Server",
+              "url": "https://www.opencompute.org/projects/server/"
+            }
+          ]
         }
       ],
       "resources": [
@@ -43956,6 +44647,370 @@
           "description": {
             "fr": "Histoire du calcul au Japon",
             "en": "Japanese computing history"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-early",
+          "title": "Computer History Museum — Microprocessor integrates CPU function onto a single chip",
+          "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Premiers microprocesseurs",
+            "en": "Early microprocessors"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-second",
+          "title": "Computer History Museum — Second-generation microprocessors",
+          "url": "https://www.computerhistory.org/revolution/digital-logic/12/284",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "8080, 6800, 6502 et Z80",
+            "en": "8080, 6800, 6502 and Z80"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-pc",
+          "title": "Computer History Museum — Personal computers",
+          "url": "https://www.computerhistory.org/revolution/personal-computers/17/304",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Développement du marché informatique",
+            "en": "Personal computing market"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-japanpc",
+          "title": "IPSJ Computer Museum — Personal computers: brief history",
+          "url": "https://museum.ipsj.or.jp/en/computer/personal/history.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Micro-informatique japonaise",
+            "en": "Japanese personal computing"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-mit",
+          "title": "MIT OCW — Computation Structures",
+          "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Logique, processeurs, mémoires et architecture",
+            "en": "Logic, processors, memory and architecture"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-intel",
+          "title": "Intel — Intel 64 and IA-32 software developer manuals",
+          "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html?wapkw=Manuals",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Spécifications x86",
+            "en": "x86 specifications"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-arm",
+          "title": "Arm — Cortex-M resources",
+          "url": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/cortex-m-resources",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Documentation Arm M-profile",
+            "en": "Arm M-profile documentation"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-riscv",
+          "title": "RISC-V — Ratified Specifications Library",
+          "url": "https://docs.riscv.org/reference/home/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "ISA et extensions normalisées",
+            "en": "ISA and ratified extensions"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-power",
+          "title": "OpenPOWER — Instruction Set Architecture",
+          "url": "https://openpowerfoundation.org/specifications/isa/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Architecture Power ISA",
+            "en": "Power ISA architecture"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-sparc",
+          "title": "SPARC International — Technical Documents",
+          "url": "https://sparc.org/technical-documents/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Architecture SPARC et interfaces",
+            "en": "SPARC architecture and interfaces"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-pci",
+          "title": "PCI-SIG — Specifications",
+          "url": "https://pcisig.com/specifications",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "PCI et PCI Express",
+            "en": "PCI and PCI Express"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-jedec",
+          "title": "JEDEC — Standards organization",
+          "url": "https://www.jedec.org/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Catalogue des normes mémoire ; accès intégral non vérifié",
+            "en": "Memory standards catalogue; full access not verified"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-uefi",
+          "title": "UEFI Forum — Specifications",
+          "url": "https://uefi.org/specifications",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Interfaces de micrologiciel",
+            "en": "Firmware interfaces"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-coreboot",
+          "title": "coreboot — Documentation",
+          "url": "https://doc.coreboot.org/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Initialisation matérielle ouverte",
+            "en": "Open hardware initialization"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-ghdl",
+          "title": "GHDL — Documentation",
+          "url": "https://ghdl.github.io/ghdl/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Simulation VHDL",
+            "en": "VHDL simulation"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-yosys",
+          "title": "Yosys — Introduction",
+          "url": "https://github.com/YosysHQ/yosys/blob/main/docs/source/introduction.rst",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Synthèse logique",
+            "en": "Logic synthesis"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-nextpnr",
+          "title": "nextpnr — Source and documentation",
+          "url": "https://github.com/YosysHQ/nextpnr",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Placement et routage FPGA",
+            "en": "FPGA place and route"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-eater",
+          "title": "Ben Eater — 8-bit computer schematics",
+          "url": "https://eater.net/8bit/schematics",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Schémas du calculateur sur breadboard",
+            "en": "Breadboard computer schematics"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-eaterbus",
+          "title": "Ben Eater — Computer bus",
+          "url": "https://eater.net/8bit/bus",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Bus et registres pédagogiques",
+            "en": "Educational bus and registers"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-gigatron",
+          "title": "Gigatron TTL microcomputer",
+          "url": "https://gigatronttl.eu/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Ordinateur sans microprocesseur monolithique",
+            "en": "Computer without a monolithic microprocessor"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-rc",
+          "title": "RC2014 Classic II",
+          "url": "https://rc2014.co.uk/rc2014-classic-ii/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Architecture Z80 modulaire",
+            "en": "Modular Z80 architecture"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-ocp",
+          "title": "Open Compute Project — Server",
+          "url": "https://www.opencompute.org/projects/server/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Cartes mères, documents et fichiers de conception",
+            "en": "Motherboards, documentation and design files"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-arduino",
+          "title": "Arduino — UNO R3",
+          "url": "https://docs.arduino.cc/hardware/uno-rev3/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Microcontrôleur et carte pédagogique",
+            "en": "Microcontroller and educational board"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-pi",
+          "title": "Raspberry Pi — Getting started",
+          "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Ordinateurs monocartes",
+            "en": "Single-board computers"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-mister",
+          "title": "MiSTer — Main repository and wiki",
+          "url": "https://github.com/MiSTer-devel/Main_MiSTer/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Reconstruction de systèmes sur FPGA",
+            "en": "FPGA system recreation"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-apple",
+          "title": "Science Museum Group — Apple II micro computer, 1977",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co522713/apple-ii-micro-computer-1977",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Inventaire 2000-633",
+            "en": "Record 2000-633"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-zx",
+          "title": "Science Museum Group — Sinclair ZX 80 Microcomputer",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62316",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Inventaire 1984-1281",
+            "en": "Record 1984-1281"
+          }
+        },
+        {
+          "id": "electrical-electronics-v-ref-ibmpc",
+          "title": "Science Museum Group — IBM PC Model 5150 with printer",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co63961/ibm-pc-model-5150-with-printer-personal-computer",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Inventaire 1993-1031",
+            "en": "Record 1993-1031"
           }
         }
       ]
