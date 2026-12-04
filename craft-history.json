@@ -1,5 +1,5 @@
 {
-  "version": "0.3.15",
+  "version": "0.3.16",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4329,6 +4329,138 @@
         {
           "title": "Royal Collection Trust — Shoulder, arm and vertebral column",
           "url": "https://www.rct.uk/collection/919007/the-surface-anatomy-of-the-shoulder-and-arm-recto-the-vertebral-column-verso"
+        },
+        {
+          "title": "USGS — Collecting Rocks",
+          "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+        },
+        {
+          "title": "USGS — Igneous rocks",
+          "url": "https://www.usgs.gov/faqs/what-are-igneous-rocks"
+        },
+        {
+          "title": "USGS — Metamorphic rocks",
+          "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+        },
+        {
+          "title": "USGS — Dimension Stone",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information"
+        },
+        {
+          "title": "USGS — Geological glossary",
+          "url": "https://pubs.usgs.gov/gip/acidrain/glossary.html"
+        },
+        {
+          "title": "OpenLearn — Minerals in thin section",
+          "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+        },
+        {
+          "title": "OpenLearn — Cleavage",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=9265&section=1.3.4"
+        },
+        {
+          "title": "ASTM C1721-22 — Petrographic examination",
+          "url": "https://store.astm.org/c1721-22.html"
+        },
+        {
+          "title": "ASTM C170/C170M-24a — Compressive strength",
+          "url": "https://store.astm.org/c0170_c0170m-24a.html"
+        },
+        {
+          "title": "ASTM — Geotechnical engineering standards",
+          "url": "https://store.astm.org/products-services/standards-and-publications/standards/geotechnical-engineering-standards.html"
+        },
+        {
+          "title": "A. F. Bower — Linear elastic fracture mechanics",
+          "url": "https://solidmechanics.org/Text/Chapter9_3/Chapter9_3.htm"
+        },
+        {
+          "title": "GIA — Gem durability",
+          "url": "https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/"
+        },
+        {
+          "title": "GIA — Jade quality factors",
+          "url": "https://www.gia.edu/jade-quality-factor"
+        },
+        {
+          "title": "GIA — Jade care and cleaning",
+          "url": "https://origin.prod.gia.edu/jade-care-cleaning"
+        },
+        {
+          "title": "GIA — Gem cutting styles",
+          "url": "https://www.gia.edu/gia-news-research-value-factors-gem-cutting-styles-definitions"
+        },
+        {
+          "title": "GIA — Optical effects of cabochons",
+          "url": "https://www.gia.edu/gia-news-research/optical-effects-phenomenal-cabochons"
+        },
+        {
+          "title": "GIA — Colored stone cut quality",
+          "url": "https://www.gia.edu/gia-news-research-colored-stone-cut-quality-what-to-look-for"
+        },
+        {
+          "title": "GIA — Michael Dyber's innovative gem carving",
+          "url": "https://www.gia.edu/gems-gemology/spring-2018-gemnews-michael-dybers-innovative-gem-carving"
+        },
+        {
+          "title": "GIA — And Then Came the Fantasy Cut",
+          "url": "https://www.gia.edu/munsteiner-gem-cut"
+        },
+        {
+          "title": "ICOMOS-ISCS — Illustrated glossary on stone deterioration",
+          "url": "https://www.icomos.org/public/publications/monuments_and_sites/15/index.htm"
+        },
+        {
+          "title": "Canadian Conservation Institute — Archaeological collections",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/archaeological-collections.html"
+        },
+        {
+          "title": "INRS — Silice cristalline",
+          "url": "https://www.inrs.fr/risques/silice-cristalline/ce-qu-il-faut-retenir.html"
+        },
+        {
+          "title": "OSHA — Crystalline silica",
+          "url": "https://www.osha.gov/silica-crystalline"
+        },
+        {
+          "title": "Historic England — Photogrammetric applications",
+          "url": "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/"
+        },
+        {
+          "title": "Historic England — 3D laser scanning",
+          "url": "https://historicengland.org.uk/images-books/publications/3d-laser-scanning-heritage/"
+        },
+        {
+          "title": "Historic England — Geospatial survey specifications",
+          "url": "https://historicengland.org.uk/images-books/publications/geospatial-survey-specifications-cultural-heritage/"
+        },
+        {
+          "title": "Met — Hidden Secrets of Ancient Egyptian Technology",
+          "url": "https://www.metmuseum.org/perspectives/ancient-egyptian-technology"
+        },
+        {
+          "title": "Met — Fragment with working traces",
+          "url": "https://www.metmuseum.org/art/collection/search/550038"
+        },
+        {
+          "title": "Met — Cylinder jar, gypsum",
+          "url": "https://www.metmuseum.org/art/collection/search/568658"
+        },
+        {
+          "title": "Met — Stone of Hatshepsut",
+          "url": "https://www.metmuseum.org/art/collection/search/547672"
+        },
+        {
+          "title": "Met — Michelangelo exhibition galleries",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2017/michelangelo/exhibition-galleries"
+        },
+        {
+          "title": "Met — Buddhist column",
+          "url": "https://www.metmuseum.org/art/collection/search/56187"
+        },
+        {
+          "title": "Met — Shellac specimen for jade carving",
+          "url": "https://www.metmuseum.org/art/collection/search/62089"
         }
       ],
       "sections": [
@@ -4570,6 +4702,80 @@
           "refs": [
             68,
             69
+          ]
+        },
+        {
+          "title": {
+            "fr": "XVIII. Amarna : les abrasifs comme preuves matérielles",
+            "en": "XVIII. Amarna: abrasives as material evidence"
+          },
+          "body": {
+            "fr": "Le fragment d'Amarna conservé au Met contient des restes de foret tubulaire en bronze et un abrasif contenant du corindon. L'étude publiée par le musée en 2015 soutient l'emploi de cet abrasif dans ce cas particulier. Cette observation permet de distinguer le rôle de l'outil porteur de celui des grains abrasifs. Elle ne démontre ni l'usage universel du corindon en Égypte ni un procédé unique pour tous les monuments. Les traces et résidus doivent être associés au contexte archéologique et aux comparaisons expérimentales.",
+            "en": "The Met's Amarna fragment contains remains of a bronze tubular drill and a corundum-bearing abrasive. The museum's 2015 study supports use of this abrasive in this particular case. The observation distinguishes the role of the carrier tool from that of abrasive grains. It establishes neither universal use of corundum in Egypt nor a single method for every monument. Marks and residues must be related to archaeological context and experimental comparisons."
+          },
+          "refs": [
+            97,
+            98
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIX. L'albâtre : une histoire de noms et de matières",
+            "en": "XIX. Alabaster: a history of names and materials"
+          },
+          "body": {
+            "fr": "Le catalogue du Met distingue un vase cylindrique en gypse d'un objet associé à Hatshepsout en travertin, appelé albâtre égyptien. Ces notices montrent pourquoi le vocabulaire des ateliers et des inventaires doit être confronté à la caractérisation minéralogique. Une apparence analogue ne constitue pas une identité matérielle. L'histoire du commerce, des usages et des appellations ne dispense pas de séparer les deux familles pour la conservation.",
+            "en": "The Met catalogue distinguishes a cylindrical gypsum jar from an object associated with Hatshepsut in travertine, called Egyptian alabaster. These records show why workshop and inventory vocabulary must be compared with mineralogical characterisation. Similar appearance does not establish material identity. Histories of trade, uses and names do not remove the need to distinguish the families for conservation."
+          },
+          "refs": [
+            99,
+            100
+          ]
+        },
+        {
+          "title": {
+            "fr": "XX. Michel-Ange : surfaces, volumes et inachèvement",
+            "en": "XX. Michelangelo: surfaces, volumes and incompletion"
+          },
+          "body": {
+            "fr": "Les galeries de l'exposition du Met consacrée à Michel-Ange rapprochent les contrastes de finition des dessins et des sculptures en marbre inachevées. Les zones travaillées à des degrés différents constituent des documents de fabrication, mais ne permettent pas toujours de déterminer pourquoi une œuvre a été interrompue. Distinguer traces de dégrossissage, choix expressif, état de conservation et réception ultérieure. Le non-finito n'est pas une explication automatique de toute surface irrégulière.",
+            "en": "The Met's Michelangelo exhibition galleries compare contrasts of finish in drawings and unfinished marble sculpture. Areas worked to different degrees document fabrication but do not always establish why a work was interrupted. Distinguish roughing marks, expressive choice, preservation and later reception. Non-finito is not an automatic explanation for every uneven surface."
+          },
+          "refs": [
+            101,
+            24
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXI. Chine des Qing : jade et savoir-faire lapidaire",
+            "en": "XXI. Qing China: jade and lapidary skill"
+          },
+          "body": {
+            "fr": "La colonne bouddhique de l'époque Qianlong conservée au Met témoigne de la complexité géométrique et du poli possibles dans le jade. Les spécimens de gomme-laque pour la taille conservés dans le même musée documentent aussi l'environnement matériel des ateliers. La ténacité remarquable des jades relève notamment de leur microstructure. Une notice d'objet fini ne révèle pas à elle seule chaque outil, étape ou durée de fabrication ; la comparaison des témoins matériels et des analyses reste nécessaire.",
+            "en": "The Qianlong-period Buddhist column at the Met demonstrates geometric complexity and finish achievable in jade. Shellac specimens for jade carving in the same museum also document the material environment of workshops. Jade's notable toughness is partly related to microstructure. A finished-object record alone does not reveal every tool, stage or production time; comparison of material evidence and analyses remains necessary."
+          },
+          "refs": [
+            83,
+            84,
+            102,
+            103
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Taille lapidaire contemporaine et géométries libres",
+            "en": "XXII. Contemporary lapidary carving and free geometries"
+          },
+          "body": {
+            "fr": "Les publications du GIA consacrées aux Munsteiner et à Michael Dyber documentent des pratiques qui dépassent les facettes planes conventionnelles. Les reliefs, concavités et variations de surface transforment la propagation et la réflexion de la lumière. La géométrie expressive n'abolit pas les limites matérielles, notamment les inclusions, la masse disponible et les défauts. Ces études constituent un point de jonction entre sculpture, glyptique et joaillerie, sans prétendre retracer l'ensemble des traditions lapidaires.",
+            "en": "GIA publications on Munsteiner and Michael Dyber document practices extending beyond conventional flat facets. Reliefs, concavities and surface variation alter light propagation and reflection. Expressive geometry does not remove material constraints, including inclusions, available mass and defects. These studies connect sculpture, glyptic art and jewellery without claiming to encompass all lapidary traditions."
+          },
+          "refs": [
+            85,
+            86,
+            88,
+            89
           ]
         }
       ]
