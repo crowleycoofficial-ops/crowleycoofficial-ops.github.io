@@ -214,7 +214,7 @@
           "amazon": "https://www.amazon.fr/dp/B0H89YD9M9"
         },
         "en": {
-          "isbn": "9798192082188",
+          "isbn": null,
           "goodreads": [
             "https://www.goodreads.com/book/show/256887995-the-rocket-the-beast-and-the-complex"
           ],
@@ -245,6 +245,13 @@
             "en": "Author’s introduction to the book"
           },
           "url": "https://francoismathieu.substack.com/p/la-fusee-la-bete-et-le-complexe-la"
+        },
+        {
+          "title": {
+            "fr": "Édition Kindle française",
+            "en": "French Kindle edition"
+          },
+          "url": "https://www.amazon.fr/dp/B0H89WQ9H3"
         }
       ]
     },
@@ -268,7 +275,7 @@
           "amazon": "https://www.amazon.fr/dp/B0HG22DF45"
         },
         "en": {
-          "isbn": "9798194835669",
+          "isbn": null,
           "goodreads": [
             "https://www.goodreads.com/book/show/257318066-uaps-the-agency-wars"
           ],
@@ -313,7 +320,7 @@
           "amazon": "https://www.amazon.fr/dp/B0HCHSKQPP"
         },
         "en": {
-          "isbn": "9798190375145",
+          "isbn": null,
           "goodreads": [
             "https://www.goodreads.com/book/show/256363027-from-blood-to-spectacle"
           ],
