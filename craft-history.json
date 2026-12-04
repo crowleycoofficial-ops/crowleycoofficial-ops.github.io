@@ -1,5 +1,5 @@
 {
-  "version": "0.3.33",
+  "version": "0.3.34",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9597,6 +9597,154 @@
         {
           "title": "Science Museum Group — IBM PC Model 5150 with printer",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co63961/ibm-pc-model-5150-with-printer-personal-computer"
+        },
+        {
+          "title": "ITU — Overview of ITU's History",
+          "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx"
+        },
+        {
+          "title": "NPL — Donald Davies",
+          "url": "https://www.npl.co.uk/about-us/history/famous/donald-davies"
+        },
+        {
+          "title": "Interstices — Louis Pouzin, la tête dans les réseaux",
+          "url": "https://interstices.info/louis-pouzin-la-tete-dans-les-reseaux/"
+        },
+        {
+          "title": "MIT OCW — Principles of Digital Communication I: calendar",
+          "url": "https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/calendar/"
+        },
+        {
+          "title": "ITU-T — G.992.1 ADSL transceivers",
+          "url": "https://www.itu.int/rec/T-REC-G.992.1"
+        },
+        {
+          "title": "IEEE 802.3 Ethernet Working Group",
+          "url": "https://ieee802.org/3/"
+        },
+        {
+          "title": "IEEE 802.11 Working Group",
+          "url": "https://ieee802.org/11/"
+        },
+        {
+          "title": "Bluetooth SIG — Specifications",
+          "url": "https://www.bluetooth.com/specifications/specs/"
+        },
+        {
+          "title": "FOA — Fiber Optic Testing",
+          "url": "https://www.thefoa.org/tech/ref/basic/test.html"
+        },
+        {
+          "title": "ITU-T G.971 (12/2024) — General features of optical fibre submarine cable systems",
+          "url": "https://www.itu.int/epublications/publication/itu-t-g-971-2024-12-general-features-of-optical-fibre-submarine-cable-systems"
+        },
+        {
+          "title": "ITU — Submarine cable resilience report, 10 July 2026",
+          "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx"
+        },
+        {
+          "title": "RFC 791 — Internet Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc791.html"
+        },
+        {
+          "title": "RFC 768 — User Datagram Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc768.html"
+        },
+        {
+          "title": "RFC 9000 — QUIC",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000.html"
+        },
+        {
+          "title": "RFC 1034 — Domain Names",
+          "url": "https://www.rfc-editor.org/rfc/rfc1034.html"
+        },
+        {
+          "title": "RFC 2131 — DHCP",
+          "url": "https://www.rfc-editor.org/rfc/rfc2131.html"
+        },
+        {
+          "title": "RFC 9110 — HTTP Semantics",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+        },
+        {
+          "title": "RFC 5321 — SMTP",
+          "url": "https://www.rfc-editor.org/rfc/rfc5321.html"
+        },
+        {
+          "title": "RFC 959 — FTP",
+          "url": "https://www.rfc-editor.org/rfc/rfc959.html"
+        },
+        {
+          "title": "RFC 4251 — SSH Protocol Architecture",
+          "url": "https://www.rfc-editor.org/rfc/rfc4251.html"
+        },
+        {
+          "title": "RFC 8446 — TLS 1.3",
+          "url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+        },
+        {
+          "title": "RFC 4271 — BGP-4",
+          "url": "https://www.rfc-editor.org/rfc/rfc4271.html"
+        },
+        {
+          "title": "RFC 2328 — OSPFv2",
+          "url": "https://www.rfc-editor.org/rfc/rfc2328.html"
+        },
+        {
+          "title": "IANA — Internet Assigned Numbers Authority",
+          "url": "https://www.iana.org/"
+        },
+        {
+          "title": "ICANN — The Root Server System",
+          "url": "https://www.icann.org/root-server-system-en"
+        },
+        {
+          "title": "RIPE NCC — Internet Measurements",
+          "url": "https://www.ripe.net/analyse/internet-measurements/"
+        },
+        {
+          "title": "RIPE Atlas",
+          "url": "https://atlas.ripe.net/"
+        },
+        {
+          "title": "FRRouting — User Guide",
+          "url": "https://docs.frrouting.org/en/latest/index.html"
+        },
+        {
+          "title": "OpenWrt — Network configuration",
+          "url": "https://openwrt.org/docs/guide-user/network/network_configuration"
+        },
+        {
+          "title": "OpenWrt — OLSR Mesh",
+          "url": "https://openwrt.org/docs/guide-user/network/wifi/mesh/olsr"
+        },
+        {
+          "title": "ns-3 — Documentation",
+          "url": "https://www2.nsnam.org/documentation/"
+        },
+        {
+          "title": "GNU Radio — Tutorials",
+          "url": "https://wiki.gnuradio.org/index.php?title=Tutorials"
+        },
+        {
+          "title": "Open Compute Project — Data Center Facility",
+          "url": "https://www.opencompute.org/projects/data-center-facility/"
+        },
+        {
+          "title": "Science Museum Group — Specimen of Dover-Calais telegraph cable",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co33775/specimen-of-dover-calais-telegraph-cable-1851"
+        },
+        {
+          "title": "Science Museum Group — Sample of the first transatlantic cable",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8384569/sample-of-the-first-transatlantic-cable-1857-1858-cable"
+        },
+        {
+          "title": "Science Museum Group — Coil of 7mm fibre optic cable, 1977",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8006705/coil-of-7mm-fibre-optic-cable-on-cable-drum-1977"
+        },
+        {
+          "title": "Science Museum Group — Alcatel Minitel communication terminal, 1983",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co447955/alcatel-minitel-communication-terminal-france-1983-personal-computer"
         }
       ],
       "sections": [
@@ -10034,6 +10182,124 @@
             124,
             125,
             133
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXX. 1851–1858 : télégraphie sous-marine",
+            "en": "XXX. 1851–1858: submarine telegraphy"
+          },
+          "body": {
+            "fr": "Les échantillons Dover-Calais (1923-272) et transatlantique (2014-124) témoignent des problèmes d'isolation, de fabrication et de continuité du service. La convention télégraphique de 1865 marque une étape de coordination internationale.",
+            "en": "The Dover-Calais (1923-272) and transatlantic (2014-124) samples illustrate insulation, manufacturing and service continuity challenges. The 1865 telegraph convention marks a stage of international coordination."
+          },
+          "refs": [
+            170,
+            171,
+            137
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXI. Téléphonie, radiocommunications et normalisation",
+            "en": "XXXI. Telephony, radio communications and standardization"
+          },
+          "body": {
+            "fr": "Les réseaux téléphoniques et radio se développent avec des contraintes distinctes de commutation, propagation et interopérabilité. Les archives de l'UIT documentent les conventions successives et le passage de la télégraphie aux télécommunications.",
+            "en": "Telephone and radio networks develop with distinct switching, propagation and interoperability constraints. ITU archives document successive conventions and the transition from telegraphy to telecommunications."
+          },
+          "refs": [
+            137
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXII. Teddington : Donald Davies et la commutation de paquets",
+            "en": "XXXII. Teddington: Donald Davies and packet switching"
+          },
+          "body": {
+            "fr": "Les travaux de Davies et du NPL dans les années 1960 constituent une contribution majeure à la commutation de paquets, parallèle à d'autres recherches. Les sources ne justifient pas une attribution exclusive de l'invention d'Internet.",
+            "en": "Davies and NPL's work in the 1960s constitutes a major contribution to packet switching alongside other research. The sources do not justify exclusive attribution of the invention of the Internet."
+          },
+          "refs": [
+            138,
+            20
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIII. ARPANET, CYCLADES et l'interconnexion",
+            "en": "XXXIII. ARPANET, CYCLADES and internetworking"
+          },
+          "body": {
+            "fr": "ARPANET démarre en 1969; le projet français CYCLADES lancé au début des années 1970 expérimente le datagramme. Les échanges entre chercheurs participent à la formation de l'architecture Internet. Distinguer réseau expérimental et standard ultérieur.",
+            "en": "ARPANET begins in 1969; the French CYCLADES project launched in the early 1970s experiments with datagrams. Exchanges among researchers contribute to Internet architecture. Distinguish experimental networks from later standards."
+          },
+          "refs": [
+            20,
+            19,
+            139
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIV. Ethernet et les réseaux locaux",
+            "en": "XXXIV. Ethernet and local networks"
+          },
+          "body": {
+            "fr": "Ethernet émerge au Xerox PARC dans les années 1970 et fait l'objet de normalisations ultérieures. Les architectures historiques Token Ring et FDDI illustrent d'autres solutions pour les réseaux locaux.",
+            "en": "Ethernet emerges at Xerox PARC in the 1970s and undergoes subsequent standardization. Historical Token Ring and FDDI architectures illustrate other local network approaches."
+          },
+          "refs": [
+            19,
+            142
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXV. 1977–1983 : fibre optique et Minitel",
+            "en": "XXXV. 1977–1983: optical fiber and Minitel"
+          },
+          "body": {
+            "fr": "Le câble optique de 1977 (2014-57) utilisé sur une liaison téléphonique expérimentale et le terminal Minitel de 1983 (1999-35) documentent deux transformations distinctes: support de transmission et service vidéotex. Le Minitel n'est pas le Web.",
+            "en": "The 1977 optical cable (2014-57) used for a telephone link trial and the 1983 Minitel terminal (1999-35) document distinct transformations: transmission medium and videotex service. Minitel is not the Web."
+          },
+          "refs": [
+            172,
+            173
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVI. Du TCP/IP aux services distribués",
+            "en": "XXXVI. From TCP/IP to distributed services"
+          },
+          "body": {
+            "fr": "Les RFC historiques et modernes rendent visible l'évolution des protocoles Internet. DNS, HTTP et QUIC répondent à des fonctions différentes; la coordination des identifiants et la distribution physique des services sont complémentaires.",
+            "en": "Historical and modern RFCs make Internet protocol evolution visible. DNS, HTTP and QUIC serve different functions; identifier coordination and physical service distribution complement each other."
+          },
+          "refs": [
+            148,
+            21,
+            151,
+            153,
+            150,
+            160
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXVII. Infrastructure et continuité des télécommunications",
+            "en": "XXXVII. Infrastructure and telecommunications continuity"
+          },
+          "body": {
+            "fr": "Les mesures RIPE Atlas et les travaux de l'UIT sur la résilience sous-marine documentent la disponibilité des réseaux; l'OCP traite les dépendances matérielles des centres de données. Les infrastructures doivent être évaluées dans leur ensemble.",
+            "en": "RIPE Atlas measurements and ITU work on submarine resilience document network availability; OCP addresses material dependencies of data centers. Infrastructure must be evaluated as a whole."
+          },
+          "refs": [
+            163,
+            147,
+            169
           ]
         }
       ]

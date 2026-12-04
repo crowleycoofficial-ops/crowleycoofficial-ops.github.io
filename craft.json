@@ -1,5 +1,5 @@
 {
-  "version": "0.2.30",
+  "version": "0.2.31",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -40394,6 +40394,46 @@
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co63961/ibm-pc-model-5150-with-printer-personal-computer",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
+        },
+        {
+          "title": "Specimen of Dover-Calais telegraph cable",
+          "creator": "R S Newall and Company",
+          "date": "1851",
+          "institution": "Science Museum Group",
+          "inventory": "1923-272",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co33775/specimen-of-dover-calais-telegraph-cable-1851",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Sample of the first transatlantic cable",
+          "creator": "Gutta-Percha Company; armouring by Newall and Glass, Elliot",
+          "date": "1857–1858",
+          "institution": "Science Museum Group",
+          "inventory": "2014-124",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8384569/sample-of-the-first-transatlantic-cable-1857-1858-cable",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Coil of 7mm fibre optic cable on cable drum",
+          "creator": "Standard Telephones and Cables Limited",
+          "date": "1977",
+          "institution": "Science Museum Group",
+          "inventory": "2014-57",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8006705/coil-of-7mm-fibre-optic-cable-on-cable-drum-1977",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Alcatel Minitel communication terminal",
+          "creator": "Alcatel Business Systems",
+          "date": "1983",
+          "institution": "Science Museum Group",
+          "inventory": "1999-35",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co447955/alcatel-minitel-communication-terminal-france-1983-personal-computer",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
         }
       ],
       "artisans": [
@@ -40575,6 +40615,42 @@
           },
           "url": "https://eater.net/8bit/schematics",
           "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Donald Davies",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Commutation de paquets",
+            "en": "Packet switching"
+          },
+          "evidence": {
+            "fr": "Travaux de recherche au NPL sur les réseaux de données.",
+            "en": "NPL research on data communication networks."
+          },
+          "url": "https://www.npl.co.uk/about-us/history/famous/donald-davies",
+          "status": "historical",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Louis Pouzin",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Datagrammes et réseaux",
+            "en": "Datagrams and networking"
+          },
+          "evidence": {
+            "fr": "Direction du projet CYCLADES documentée dans un entretien publié par Interstices.",
+            "en": "Leadership of CYCLADES documented in an interview published by Interstices."
+          },
+          "url": "https://interstices.info/louis-pouzin-la-tete-dans-les-reseaux/",
+          "status": "historical",
           "checked": "2026-12-04"
         }
       ],
@@ -43242,6 +43318,611 @@
               "url": "https://www.opencompute.org/projects/server/"
             }
           ]
+        },
+        {
+          "id": "electrical-electronics-vi-telegraph",
+          "title": {
+            "fr": "Télégraphie, codage et transmission filaire",
+            "en": "Telegraphy, coding and wired transmission"
+          },
+          "body": {
+            "fr": "Le télégraphe convertit des symboles en signaux électriques. Distinguer codage, débit de symboles, délais, atténuation et répétition. Les câbles historiques illustrent conducteurs, isolants et corrosion.",
+            "en": "Telegraphy converts symbols into electrical signals. Distinguish coding, symbol rate, delay, attenuation and repetition. Historical cables illustrate conductors, insulation and corrosion."
+          },
+          "sources": [
+            {
+              "title": "ITU — Overview of ITU's History",
+              "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx"
+            },
+            {
+              "title": "Science Museum Group — Specimen of Dover-Calais telegraph cable",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co33775/specimen-of-dover-calais-telegraph-cable-1851"
+            },
+            {
+              "title": "Science Museum Group — Sample of the first transatlantic cable",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8384569/sample-of-the-first-transatlantic-cable-1857-1858-cable"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-telephone",
+          "title": {
+            "fr": "Téléphonie et commutation de circuits",
+            "en": "Telephony and circuit switching"
+          },
+          "body": {
+            "fr": "Distinguer conversion acoustique-électrique, boucle locale, signalisation et commutation. Un circuit réservé et un flux de paquets répondent à des contraintes différentes de ressources et de délai. Examiner les évolutions analogiques et numériques.",
+            "en": "Distinguish acoustic-electrical conversion, local loop, signaling and switching. Reserved circuits and packet flows address different resource and delay constraints. Examine analog and digital evolution."
+          },
+          "sources": [
+            {
+              "title": "ITU — Overview of ITU's History",
+              "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-rf",
+          "title": {
+            "fr": "Radiofréquences, antennes et propagation",
+            "en": "Radio frequencies, antennas and propagation"
+          },
+          "body": {
+            "fr": "Relier fréquence, longueur d'onde, polarisation, adaptation d'impédance et propagation. Le gain d'antenne décrit une directivité relative, non une création d'énergie. Comparer pertes, bruit, obstacles et incertitudes de mesure; respecter les allocations de spectre.",
+            "en": "Connect frequency, wavelength, polarization, impedance matching and propagation. Antenna gain describes relative directivity, not energy creation. Compare losses, noise, obstacles and measurement uncertainty; respect spectrum allocations."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Physics II: Electricity and Magnetism",
+              "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+            },
+            {
+              "title": "MIT OCW — Principles of Digital Communication I: calendar",
+              "url": "https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/calendar/"
+            },
+            {
+              "title": "ITU — Overview of ITU's History",
+              "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-modulation",
+          "title": {
+            "fr": "Modulations, codage et théorie de l'information",
+            "en": "Modulation, coding and information theory"
+          },
+          "body": {
+            "fr": "Comparer AM, FM, PSK, QAM et OFDM selon bande passante, rapport signal/bruit et taux d'erreur. Distinguer bit et symbole, capacité théorique et débit utile; le codage correcteur introduit une redondance contrôlée.",
+            "en": "Compare AM, FM, PSK, QAM and OFDM by bandwidth, signal-to-noise ratio and error rate. Distinguish bit and symbol, theoretical capacity and useful throughput; error correction introduces controlled redundancy."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Principles of Digital Communication I: calendar",
+              "url": "https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/calendar/"
+            },
+            {
+              "title": "GNU Radio — Tutorials",
+              "url": "https://wiki.gnuradio.org/index.php?title=Tutorials"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-packet",
+          "title": {
+            "fr": "Commutation de paquets : ARPANET, NPL et CYCLADES",
+            "en": "Packet switching: ARPANET, NPL and CYCLADES"
+          },
+          "body": {
+            "fr": "Distinguer circuit, paquet et datagramme; examiner multiplexage statistique, files d'attente et traitement aux extrémités. ARPANET, NPL et CYCLADES constituent des programmes distincts qui ont contribué au développement des réseaux interconnectés.",
+            "en": "Distinguish circuits, packets and datagrams; examine statistical multiplexing, queues and endpoint processing. ARPANET, NPL and CYCLADES are distinct programs contributing to internetworking."
+          },
+          "sources": [
+            {
+              "title": "Internet Society — A Brief History of the Internet",
+              "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+            },
+            {
+              "title": "NPL — Donald Davies",
+              "url": "https://www.npl.co.uk/about-us/history/famous/donald-davies"
+            },
+            {
+              "title": "Interstices — Louis Pouzin, la tête dans les réseaux",
+              "url": "https://interstices.info/louis-pouzin-la-tete-dans-les-reseaux/"
+            },
+            {
+              "title": "Computer History Museum — Networking and the Web",
+              "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-access",
+          "title": {
+            "fr": "Modems, RTC, DSL et réseaux câblés",
+            "en": "Modems, PSTN, DSL and cable access"
+          },
+          "body": {
+            "fr": "Un modem adapte les signaux aux caractéristiques d'un canal. Le RTC historique, la paire cuivre DSL et le réseau coaxial ou hybride utilisent des architectures différentes. Comparer bruit, partage de capacité, débit asymétrique et distance sans confondre accès et service Internet.",
+            "en": "A modem adapts signals to channel characteristics. Historical PSTN, DSL copper pairs and coaxial or hybrid networks use different architectures. Compare noise, shared capacity, asymmetry and distance without conflating access and Internet service."
+          },
+          "sources": [
+            {
+              "title": "ITU — Overview of ITU's History",
+              "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx"
+            },
+            {
+              "title": "ITU-T — G.992.1 ADSL transceivers",
+              "url": "https://www.itu.int/rec/T-REC-G.992.1"
+            },
+            {
+              "title": "MIT OCW — Principles of Digital Communication I: calendar",
+              "url": "https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/calendar/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-lan",
+          "title": {
+            "fr": "Ethernet, Token Ring et FDDI",
+            "en": "Ethernet, Token Ring and FDDI"
+          },
+          "body": {
+            "fr": "Comparer accès historique partagé, passage de jeton et Ethernet commuté moderne. Distinguer topologie logique et câblage, débit nominal et débit utile; Ethernet couvre plusieurs supports et générations.",
+            "en": "Compare historical shared access, token passing and modern switched Ethernet. Distinguish logical topology and cabling, nominal and useful throughput; Ethernet spans multiple media and generations."
+          },
+          "sources": [
+            {
+              "title": "IEEE 802.3 Ethernet Working Group",
+              "url": "https://ieee802.org/3/"
+            },
+            {
+              "title": "Computer History Museum — Networking and the Web",
+              "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-fiber",
+          "title": {
+            "fr": "Fibre optique, connectique et photoniques",
+            "en": "Optical fiber, connectors and photonics"
+          },
+          "body": {
+            "fr": "Comparer fibre monomode et multimode, atténuation, dispersion, pertes de raccordement et budget optique. Distinguer puissance optique et niveau de signal; mesurer l'insertion et interpréter les traces de réflectométrie. Ne jamais observer directement une fibre potentiellement active.",
+            "en": "Compare single-mode and multimode fiber, attenuation, dispersion, connection loss and optical budget. Distinguish optical power and signal level; measure insertion loss and interpret reflectometry traces. Never look directly into a potentially active fiber."
+          },
+          "sources": [
+            {
+              "title": "FOA — Fiber Optic Testing",
+              "url": "https://www.thefoa.org/tech/ref/basic/test.html"
+            },
+            {
+              "title": "Science Museum Group — Coil of 7mm fibre optic cable, 1977",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8006705/coil-of-7mm-fibre-optic-cable-on-cable-drum-1977"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-wireless",
+          "title": {
+            "fr": "Wi-Fi, Bluetooth et réseaux cellulaires",
+            "en": "Wi-Fi, Bluetooth and cellular networks"
+          },
+          "body": {
+            "fr": "Distinguer réseau local, liaison personnelle et infrastructure cellulaire gérée. Comparer couverture, mobilité, partage radio, consommation et interopérabilité; les normes Wi-Fi et Bluetooth ne spécifient pas les réseaux cellulaires. Les références cellulaires détaillées restent à compléter.",
+            "en": "Distinguish local networks, personal-area links and managed cellular infrastructure. Compare coverage, mobility, radio sharing, energy and interoperability; Wi-Fi and Bluetooth standards do not specify cellular networks. Detailed cellular references remain to be added."
+          },
+          "sources": [
+            {
+              "title": "IEEE 802.11 Working Group",
+              "url": "https://ieee802.org/11/"
+            },
+            {
+              "title": "Bluetooth SIG — Specifications",
+              "url": "https://www.bluetooth.com/specifications/specs/"
+            },
+            {
+              "title": "ITU — Overview of ITU's History",
+              "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-ip",
+          "title": {
+            "fr": "IPv4, IPv6 et adressage",
+            "en": "IPv4, IPv6 and addressing"
+          },
+          "body": {
+            "fr": "Distinguer adresses, préfixes, sous-réseaux, acheminement et résolution locale. IPv4 et IPv6 diffèrent par taille d'adresse et format d'en-tête; la fragmentation et la découverte de voisins ne sont pas identiques. Consulter mises à jour des RFC fondatrices.",
+            "en": "Distinguish addresses, prefixes, subnets, forwarding and local resolution. IPv4 and IPv6 differ in address size and header format; fragmentation and neighbor discovery are not identical. Consult updates to foundational RFCs."
+          },
+          "sources": [
+            {
+              "title": "RFC 791 — Internet Protocol",
+              "url": "https://www.rfc-editor.org/rfc/rfc791.html"
+            },
+            {
+              "title": "RFC 8200 — IPv6",
+              "url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+            },
+            {
+              "title": "IANA — Internet Assigned Numbers Authority",
+              "url": "https://www.iana.org/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-transport",
+          "title": {
+            "fr": "TCP, UDP et QUIC",
+            "en": "TCP, UDP and QUIC"
+          },
+          "body": {
+            "fr": "TCP fournit un flux d'octets fiable; UDP transporte des datagrammes sans garantie de livraison; QUIC fournit des flux multiplexés sécurisés au-dessus d'UDP. Comparer retransmission, contrôle de congestion, latence et besoins applicatifs.",
+            "en": "TCP provides a reliable byte stream; UDP carries datagrams without delivery guarantees; QUIC provides secure multiplexed streams over UDP. Compare retransmission, congestion control, latency and application needs."
+          },
+          "sources": [
+            {
+              "title": "RFC 9293 — TCP",
+              "url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "title": "RFC 768 — User Datagram Protocol",
+              "url": "https://www.rfc-editor.org/rfc/rfc768.html"
+            },
+            {
+              "title": "RFC 9000 — QUIC",
+              "url": "https://www.rfc-editor.org/rfc/rfc9000.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-dns",
+          "title": {
+            "fr": "DNS, résolution et serveurs racine",
+            "en": "DNS, resolution and root servers"
+          },
+          "body": {
+            "fr": "Distinguer zone, autorité, résolveur récursif, cache et délégation. Les treize identités racine ne correspondent pas à treize machines physiques; plusieurs instances servent les mêmes données racine. Examiner TTL, disponibilité et vérification des réponses.",
+            "en": "Distinguish zones, authorities, recursive resolvers, caching and delegation. Thirteen root identities do not mean thirteen physical machines; multiple instances serve the same root data. Examine TTL, availability and response verification."
+          },
+          "sources": [
+            {
+              "title": "RFC 1034 — Domain Names",
+              "url": "https://www.rfc-editor.org/rfc/rfc1034.html"
+            },
+            {
+              "title": "ICANN — The Root Server System",
+              "url": "https://www.icann.org/root-server-system-en"
+            },
+            {
+              "title": "IANA — Internet Assigned Numbers Authority",
+              "url": "https://www.iana.org/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-dhcp",
+          "title": {
+            "fr": "DHCP et configuration des hôtes",
+            "en": "DHCP and host configuration"
+          },
+          "body": {
+            "fr": "DHCPv4 attribue des paramètres selon un mécanisme de bail; distinguer attribution, résolution de noms et routage. IPv6 comporte des mécanismes distincts de configuration. Vérifier la cohérence des paramètres dans un réseau de laboratoire.",
+            "en": "DHCPv4 assigns parameters through a lease mechanism; distinguish assignment, name resolution and routing. IPv6 has distinct configuration mechanisms. Verify parameter consistency in a laboratory network."
+          },
+          "sources": [
+            {
+              "title": "RFC 2131 — DHCP",
+              "url": "https://www.rfc-editor.org/rfc/rfc2131.html"
+            },
+            {
+              "title": "RFC 8200 — IPv6",
+              "url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+            },
+            {
+              "title": "OpenWrt — Network configuration",
+              "url": "https://openwrt.org/docs/guide-user/network/network_configuration"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-applications",
+          "title": {
+            "fr": "HTTP, SMTP, FTP et SSH",
+            "en": "HTTP, SMTP, FTP and SSH"
+          },
+          "body": {
+            "fr": "Distinguer sémantique des requêtes HTTP, transfert de courrier SMTP, FTP historique et accès distant SSH. Les protocoles ont des fonctions et garanties différentes; FTP classique ne chiffre pas les échanges par défaut. Consulter RFC et extensions applicables.",
+            "en": "Distinguish HTTP request semantics, SMTP mail transfer, historical FTP and SSH remote access. Protocols have different functions and guarantees; classic FTP does not encrypt exchanges by default. Consult applicable RFCs and extensions."
+          },
+          "sources": [
+            {
+              "title": "RFC 9110 — HTTP Semantics",
+              "url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "title": "RFC 5321 — SMTP",
+              "url": "https://www.rfc-editor.org/rfc/rfc5321.html"
+            },
+            {
+              "title": "RFC 959 — FTP",
+              "url": "https://www.rfc-editor.org/rfc/rfc959.html"
+            },
+            {
+              "title": "RFC 4251 — SSH Protocol Architecture",
+              "url": "https://www.rfc-editor.org/rfc/rfc4251.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-security",
+          "title": {
+            "fr": "TLS, certificats, pare-feu, NAT et VPN",
+            "en": "TLS, certificates, firewalls, NAT and VPNs"
+          },
+          "body": {
+            "fr": "TLS protège un transport selon son authentification et ses paramètres; un pare-feu applique des règles de flux et NAT traduit des adresses. Un VPN crée une liaison logique protégée selon son protocole; aucune de ces fonctions ne remplace toutes les autres. Étudier administration autorisée et journalisation.",
+            "en": "TLS protects transport according to authentication and parameters; a firewall applies traffic rules and NAT translates addresses. A VPN creates a logical protected link according to its protocol; none replaces all others. Study authorized administration and logging."
+          },
+          "sources": [
+            {
+              "title": "RFC 8446 — TLS 1.3",
+              "url": "https://www.rfc-editor.org/rfc/rfc8446.html"
+            },
+            {
+              "title": "RFC 4251 — SSH Protocol Architecture",
+              "url": "https://www.rfc-editor.org/rfc/rfc4251.html"
+            },
+            {
+              "title": "OpenWrt — Network configuration",
+              "url": "https://openwrt.org/docs/guide-user/network/network_configuration"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-routing",
+          "title": {
+            "fr": "BGP, OSPF et plans de routage",
+            "en": "BGP, OSPF and routing planes"
+          },
+          "body": {
+            "fr": "BGP échange des informations de routage entre systèmes autonomes selon des politiques; OSPF calcule les chemins internes à partir d'une représentation de topologie. Distinguer plan de contrôle et acheminement. Étudier convergence et validation dans des réseaux isolés.",
+            "en": "BGP exchanges routing information between autonomous systems according to policies; OSPF computes internal paths from a topology representation. Distinguish control plane and forwarding. Study convergence and validation in isolated networks."
+          },
+          "sources": [
+            {
+              "title": "RFC 4271 — BGP-4",
+              "url": "https://www.rfc-editor.org/rfc/rfc4271.html"
+            },
+            {
+              "title": "RFC 2328 — OSPFv2",
+              "url": "https://www.rfc-editor.org/rfc/rfc2328.html"
+            },
+            {
+              "title": "FRRouting — User Guide",
+              "url": "https://docs.frrouting.org/en/latest/index.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-equipment",
+          "title": {
+            "fr": "Routeurs, commutateurs et infrastructures locales",
+            "en": "Routers, switches and local infrastructure"
+          },
+          "body": {
+            "fr": "Comparer commutation de trames, routage de paquets et fonctions de passerelle. Documenter ports, modules optiques, alimentation, refroidissement, câblage et redondance. Valider le réseau selon sa topologie et son trafic prévu.",
+            "en": "Compare frame switching, packet routing and gateway functions. Document ports, optical modules, power, cooling, cabling and redundancy. Validate the network against its topology and intended traffic."
+          },
+          "sources": [
+            {
+              "title": "IEEE 802.3 Ethernet Working Group",
+              "url": "https://ieee802.org/3/"
+            },
+            {
+              "title": "FRRouting — User Guide",
+              "url": "https://docs.frrouting.org/en/latest/index.html"
+            },
+            {
+              "title": "OpenWrt — Network configuration",
+              "url": "https://openwrt.org/docs/guide-user/network/network_configuration"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-as",
+          "title": {
+            "fr": "Systèmes autonomes, IXP, peering et transit",
+            "en": "Autonomous systems, IXPs, peering and transit"
+          },
+          "body": {
+            "fr": "Distinguer numéro AS, ressources d'adressage, échange local de trafic, peering et transit. Un IXP fournit une infrastructure d'interconnexion; les relations commerciales et politiques de routage sont distinctes. Les ressources publiques nécessitent coordination avec les organismes compétents.",
+            "en": "Distinguish AS numbers, addressing resources, local traffic exchange, peering and transit. An IXP supplies interconnection infrastructure; commercial relationships and routing policies are distinct. Public resources require coordination with responsible organizations."
+          },
+          "sources": [
+            {
+              "title": "IANA — Internet Assigned Numbers Authority",
+              "url": "https://www.iana.org/"
+            },
+            {
+              "title": "RIPE NCC — Internet Measurements",
+              "url": "https://www.ripe.net/analyse/internet-measurements/"
+            },
+            {
+              "title": "RFC 4271 — BGP-4",
+              "url": "https://www.rfc-editor.org/rfc/rfc4271.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-subsea",
+          "title": {
+            "fr": "Câbles sous-marins et résilience intercontinentale",
+            "en": "Submarine cables and intercontinental resilience"
+          },
+          "body": {
+            "fr": "Les systèmes optiques sous-marins combinent fibres, protections mécaniques, équipements optiques et stations terminales. Étudier fiabilité, corrosion, continuité de service, diversité des liaisons et maintenance. Distinguer redondance logique et indépendance physique.",
+            "en": "Submarine optical systems combine fibers, mechanical protection, optical equipment and terminal stations. Study reliability, corrosion, service continuity, link diversity and maintenance. Distinguish logical redundancy from physical independence."
+          },
+          "sources": [
+            {
+              "title": "ITU-T G.971 (12/2024) — General features of optical fibre submarine cable systems",
+              "url": "https://www.itu.int/epublications/publication/itu-t-g-971-2024-12-general-features-of-optical-fibre-submarine-cable-systems"
+            },
+            {
+              "title": "ITU — Submarine cable resilience report, 10 July 2026",
+              "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx"
+            },
+            {
+              "title": "Science Museum Group — Sample of the first transatlantic cable",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8384569/sample-of-the-first-transatlantic-cable-1857-1858-cable"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-cdn",
+          "title": {
+            "fr": "CDN, caches et services distribués",
+            "en": "CDNs, caches and distributed services"
+          },
+          "body": {
+            "fr": "Un CDN rapproche les contenus de leurs consommateurs; les caches dépendent de règles de fraîcheur et de cohérence. Distinguer réplication, répartition de charge et calcul distribué. Mesurer latence, disponibilité et coût des transferts sur des charges définies.",
+            "en": "A CDN brings content closer to consumers; caches depend on freshness and consistency rules. Distinguish replication, load balancing and distributed computation. Measure latency, availability and transfer costs for defined workloads."
+          },
+          "sources": [
+            {
+              "title": "RFC 9110 — HTTP Semantics",
+              "url": "https://www.rfc-editor.org/rfc/rfc9110.html"
+            },
+            {
+              "title": "Open Compute Project — Data Center Facility",
+              "url": "https://www.opencompute.org/projects/data-center-facility/"
+            },
+            {
+              "title": "RIPE NCC — Internet Measurements",
+              "url": "https://www.ripe.net/analyse/internet-measurements/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-dc",
+          "title": {
+            "fr": "Centres de données, énergie et refroidissement",
+            "en": "Data centers, power and cooling"
+          },
+          "body": {
+            "fr": "Documenter alimentation, UPS, distribution, refroidissement, supervision et réseau interne. Le PUE rapporte énergie totale et énergie informatique sur un périmètre et une période définis; il ne mesure pas seul l'efficacité du calcul utile. Relier électrotechnique, thermique et maintenance.",
+            "en": "Document power, UPS, distribution, cooling, monitoring and internal networking. PUE compares total and IT energy over a defined boundary and period; it does not alone measure useful computing efficiency. Connect electrical engineering, thermal engineering and maintenance."
+          },
+          "sources": [
+            {
+              "title": "Open Compute Project — Data Center Facility",
+              "url": "https://www.opencompute.org/projects/data-center-facility/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-mesh",
+          "title": {
+            "fr": "Réseaux maillés et infrastructures décentralisées",
+            "en": "Mesh networks and decentralized infrastructure"
+          },
+          "body": {
+            "fr": "Comparer maillage physique et logique, redondance des chemins et coût des transmissions multi-sauts. Une passerelle unique peut demeurer un point de dépendance. Évaluer couverture, débit, consommation et capacité de maintenance dans des déploiements autorisés.",
+            "en": "Compare physical and logical mesh, path redundancy and multi-hop transmission cost. A single gateway may remain a dependency. Assess coverage, throughput, energy and maintainability in authorized deployments."
+          },
+          "sources": [
+            {
+              "title": "OpenWrt — OLSR Mesh",
+              "url": "https://openwrt.org/docs/guide-user/network/wifi/mesh/olsr"
+            },
+            {
+              "title": "IEEE 802.11 Working Group",
+              "url": "https://ieee802.org/11/"
+            },
+            {
+              "title": "ns-3 — Documentation",
+              "url": "https://www2.nsnam.org/documentation/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-sdr",
+          "title": {
+            "fr": "SDR et radio logicielle",
+            "en": "SDR and software-defined radio"
+          },
+          "body": {
+            "fr": "La SDR déplace une partie des fonctions radio vers le traitement numérique; antenne, filtres, conversion et horloge restent matériels. Étudier échantillonnage, quantification, filtrage et démodulation sur signaux synthétiques ou autorisés.",
+            "en": "SDR moves some radio functions into digital processing; antenna, filters, conversion and clock remain hardware. Study sampling, quantization, filtering and demodulation with synthetic or authorized signals."
+          },
+          "sources": [
+            {
+              "title": "GNU Radio — Tutorials",
+              "url": "https://wiki.gnuradio.org/index.php?title=Tutorials"
+            },
+            {
+              "title": "MIT OCW — Principles of Digital Communication I: calendar",
+              "url": "https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/calendar/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-measurement",
+          "title": {
+            "fr": "Métrologie des réseaux et diagnostic physique",
+            "en": "Network metrology and physical diagnostics"
+          },
+          "body": {
+            "fr": "Distinguer débit, latence, gigue, pertes, disponibilité et erreurs physiques. Documenter points de mesure, horloges, période, taille d'échantillon et limites; une mesure de bout en bout ne localise pas automatiquement un défaut. Comparer outils locaux et données publiques.",
+            "en": "Distinguish throughput, latency, jitter, loss, availability and physical errors. Document measurement points, clocks, duration, sample size and limits; end-to-end measurement does not automatically locate a fault. Compare local tools and public data."
+          },
+          "sources": [
+            {
+              "title": "RIPE Atlas",
+              "url": "https://atlas.ripe.net/"
+            },
+            {
+              "title": "RIPE NCC — Internet Measurements",
+              "url": "https://www.ripe.net/analyse/internet-measurements/"
+            },
+            {
+              "title": "FOA — Fiber Optic Testing",
+              "url": "https://www.thefoa.org/tech/ref/basic/test.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-vi-lab",
+          "title": {
+            "fr": "Simulation, banc d'essai et infrastructure indépendante",
+            "en": "Simulation, testbeds and independent infrastructure"
+          },
+          "body": {
+            "fr": "Construire un modèle de réseau, documenter adresses, dépendances, configuration et critères d'acceptation. Utiliser des équipements détenus ou autorisés et des simulations pour vérifier interopérabilité, disponibilité et restauration. L'autonomie dépend aussi de l'énergie, des pièces, des compétences et des accords d'interconnexion.",
+            "en": "Build a network model and document addresses, dependencies, configuration and acceptance criteria. Use owned or authorized equipment and simulations to verify interoperability, availability and recovery. Independence also depends on power, parts, expertise and interconnection agreements."
+          },
+          "sources": [
+            {
+              "title": "ns-3 — Documentation",
+              "url": "https://www2.nsnam.org/documentation/"
+            },
+            {
+              "title": "FRRouting — User Guide",
+              "url": "https://docs.frrouting.org/en/latest/index.html"
+            },
+            {
+              "title": "OpenWrt — Network configuration",
+              "url": "https://openwrt.org/docs/guide-user/network/network_configuration"
+            },
+            {
+              "title": "Open Compute Project — Data Center Facility",
+              "url": "https://www.opencompute.org/projects/data-center-facility/"
+            }
+          ]
         }
       ],
       "resources": [
@@ -45011,6 +45692,487 @@
           "description": {
             "fr": "Inventaire 1993-1031",
             "en": "Record 1993-1031"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-itu",
+          "title": "ITU — Overview of ITU's History",
+          "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Télégraphie, téléphonie et radio",
+            "en": "Telegraphy, telephony and radio"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-npl",
+          "title": "NPL — Donald Davies",
+          "url": "https://www.npl.co.uk/about-us/history/famous/donald-davies",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Commutation par paquets",
+            "en": "Packet switching"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-cyclades",
+          "title": "Interstices — Louis Pouzin, la tête dans les réseaux",
+          "url": "https://interstices.info/louis-pouzin-la-tete-dans-les-reseaux/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Témoignage historique sur CYCLADES",
+            "en": "Historical account of CYCLADES"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-digital",
+          "title": "MIT OCW — Principles of Digital Communication I: calendar",
+          "url": "https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/pages/calendar/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Programme de cours sur la transmission numérique",
+            "en": "Digital communication course outline"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-adsl",
+          "title": "ITU-T — G.992.1 ADSL transceivers",
+          "url": "https://www.itu.int/rec/T-REC-G.992.1",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Couche physique ADSL historique",
+            "en": "Historical ADSL physical layer"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ethernet",
+          "title": "IEEE 802.3 Ethernet Working Group",
+          "url": "https://ieee802.org/3/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Normes Ethernet",
+            "en": "Ethernet standards"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-wifi",
+          "title": "IEEE 802.11 Working Group",
+          "url": "https://ieee802.org/11/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Réseaux locaux sans fil",
+            "en": "Wireless local networks"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-bt",
+          "title": "Bluetooth SIG — Specifications",
+          "url": "https://www.bluetooth.com/specifications/specs/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Spécifications Bluetooth",
+            "en": "Bluetooth specifications"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-fiber",
+          "title": "FOA — Fiber Optic Testing",
+          "url": "https://www.thefoa.org/tech/ref/basic/test.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Mesure et qualification des liaisons optiques",
+            "en": "Optical link testing"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-subsea",
+          "title": "ITU-T G.971 (12/2024) — General features of optical fibre submarine cable systems",
+          "url": "https://www.itu.int/epublications/publication/itu-t-g-971-2024-12-general-features-of-optical-fibre-submarine-cable-systems",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Architecture et fiabilité des systèmes sous-marins",
+            "en": "Submarine system architecture and reliability"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-resilience",
+          "title": "ITU — Submarine cable resilience report, 10 July 2026",
+          "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Résilience et continuité des services",
+            "en": "Resilience and continuity of services"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ipv4",
+          "title": "RFC 791 — Internet Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc791.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Spécification historique IPv4, avec mises à jour ultérieures",
+            "en": "Historical IPv4 specification, with subsequent updates"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-udp",
+          "title": "RFC 768 — User Datagram Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc768.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Transport par datagrammes",
+            "en": "Datagram transport"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-quic",
+          "title": "RFC 9000 — QUIC",
+          "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Transport sécurisé multiplexé",
+            "en": "Secure multiplexed transport"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-dns",
+          "title": "RFC 1034 — Domain Names",
+          "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Concepts fondateurs DNS",
+            "en": "Foundational DNS concepts"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-dhcp",
+          "title": "RFC 2131 — DHCP",
+          "url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Configuration dynamique IPv4",
+            "en": "Dynamic IPv4 configuration"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-http",
+          "title": "RFC 9110 — HTTP Semantics",
+          "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Sémantique HTTP",
+            "en": "HTTP semantics"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-smtp",
+          "title": "RFC 5321 — SMTP",
+          "url": "https://www.rfc-editor.org/rfc/rfc5321.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Transport du courrier",
+            "en": "Mail transfer"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ftp",
+          "title": "RFC 959 — FTP",
+          "url": "https://www.rfc-editor.org/rfc/rfc959.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Transfert de fichiers historique",
+            "en": "Historical file transfer"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ssh",
+          "title": "RFC 4251 — SSH Protocol Architecture",
+          "url": "https://www.rfc-editor.org/rfc/rfc4251.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Architecture SSH",
+            "en": "SSH architecture"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-tls",
+          "title": "RFC 8446 — TLS 1.3",
+          "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Sécurité du transport",
+            "en": "Transport security"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-bgp",
+          "title": "RFC 4271 — BGP-4",
+          "url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Routage interdomaines",
+            "en": "Interdomain routing"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ospf",
+          "title": "RFC 2328 — OSPFv2",
+          "url": "https://www.rfc-editor.org/rfc/rfc2328.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Routage interne IPv4",
+            "en": "IPv4 interior routing"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-iana",
+          "title": "IANA — Internet Assigned Numbers Authority",
+          "url": "https://www.iana.org/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Coordination des identifiants Internet",
+            "en": "Internet identifier coordination"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-root",
+          "title": "ICANN — The Root Server System",
+          "url": "https://www.icann.org/root-server-system-en",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Infrastructure racine DNS",
+            "en": "DNS root infrastructure"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ripe",
+          "title": "RIPE NCC — Internet Measurements",
+          "url": "https://www.ripe.net/analyse/internet-measurements/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Mesure et interconnexion",
+            "en": "Measurement and interconnection"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-atlas",
+          "title": "RIPE Atlas",
+          "url": "https://atlas.ripe.net/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Données publiques de mesure",
+            "en": "Public measurement data"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-frr",
+          "title": "FRRouting — User Guide",
+          "url": "https://docs.frrouting.org/en/latest/index.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Suite de routage libre",
+            "en": "Open routing suite"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-openwrt",
+          "title": "OpenWrt — Network configuration",
+          "url": "https://openwrt.org/docs/guide-user/network/network_configuration",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Configuration de réseaux locaux",
+            "en": "Local network configuration"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-mesh",
+          "title": "OpenWrt — OLSR Mesh",
+          "url": "https://openwrt.org/docs/guide-user/network/wifi/mesh/olsr",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Réseaux maillés",
+            "en": "Mesh networks"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ns3",
+          "title": "ns-3 — Documentation",
+          "url": "https://www2.nsnam.org/documentation/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Simulation de réseaux",
+            "en": "Network simulation"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-sdr",
+          "title": "GNU Radio — Tutorials",
+          "url": "https://wiki.gnuradio.org/index.php?title=Tutorials",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Traitement numérique du signal",
+            "en": "Digital signal processing"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-ocp",
+          "title": "Open Compute Project — Data Center Facility",
+          "url": "https://www.opencompute.org/projects/data-center-facility/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Alimentation et refroidissement des centres de données",
+            "en": "Data center power and cooling"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-dover",
+          "title": "Science Museum Group — Specimen of Dover-Calais telegraph cable",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co33775/specimen-of-dover-calais-telegraph-cable-1851",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Inventaire 1923-272",
+            "en": "Record 1923-272"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-atlantic",
+          "title": "Science Museum Group — Sample of the first transatlantic cable",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8384569/sample-of-the-first-transatlantic-cable-1857-1858-cable",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Inventaire 2014-124",
+            "en": "Record 2014-124"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-coil",
+          "title": "Science Museum Group — Coil of 7mm fibre optic cable, 1977",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8006705/coil-of-7mm-fibre-optic-cable-on-cable-drum-1977",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Inventaire 2014-57",
+            "en": "Record 2014-57"
+          }
+        },
+        {
+          "id": "electrical-electronics-vi-ref-minitel",
+          "title": "Science Museum Group — Alcatel Minitel communication terminal, 1983",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co447955/alcatel-minitel-communication-terminal-france-1983-personal-computer",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Inventaire 1999-35",
+            "en": "Record 1999-35"
           }
         }
       ]
