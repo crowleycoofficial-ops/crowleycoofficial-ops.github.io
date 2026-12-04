@@ -1,5 +1,5 @@
 {
-  "version": "0.3.5",
+  "version": "0.3.6",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4341,6 +4341,110 @@
         {
           "title": "E. R. Truitt — Medieval Robots (2015)",
           "url": "https://www.pennpress.org/9780812223576/medieval-robots/"
+        },
+        {
+          "title": "Cornell — Reuleaux Collection",
+          "url": "https://www.duffield.cornell.edu/mae/reuleaux-collection/"
+        },
+        {
+          "title": "Cornell — KMODDL",
+          "url": "https://engineering.library.cornell.edu/kmoddl/"
+        },
+        {
+          "title": "ASME — Reuleaux Collection landmark",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/232-reuleaux-collection-of-kinematic-mechanisms-at"
+        },
+        {
+          "title": "Cornell — Four-bar linkage",
+          "url": "https://digital.library.cornell.edu/catalog/ss%3A29272037"
+        },
+        {
+          "title": "Cornell — Four-bar with parallelogram straight-line mechanism",
+          "url": "https://digital.library.cornell.edu/catalog/ss%3A372722"
+        },
+        {
+          "title": "Cornell — Planetary gear with four-bar linkage",
+          "url": "https://dcp-production-container.library.cornell.edu/catalog/ss%3A29272001"
+        },
+        {
+          "title": "Cornell — Spherical four-bar linkage",
+          "url": "https://dcp-production-container.library.cornell.edu/catalog/ss%3A372516"
+        },
+        {
+          "title": "Cornell — Reuleaux digital collection",
+          "url": "https://dcp-production-container.library.cornell.edu/collections/kmoddl"
+        },
+        {
+          "title": "Carnegie Mellon — Simple machines",
+          "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt2.html"
+        },
+        {
+          "title": "Carnegie Mellon — Machines and mechanisms",
+          "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt3.html"
+        },
+        {
+          "title": "Carnegie Mellon — Kinematics of constrained rigid bodies",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html"
+        },
+        {
+          "title": "Carnegie Mellon — Planar linkages",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html"
+        },
+        {
+          "title": "Carnegie Mellon — Cams",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html"
+        },
+        {
+          "title": "Carnegie Mellon — Gears",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html"
+        },
+        {
+          "title": "Carnegie Mellon — Mechanism examples",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html"
+        },
+        {
+          "title": "Lynch and Park — Modern Robotics, foundations",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/"
+        },
+        {
+          "title": "Lynch and Park — Degrees of freedom",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-2-degrees-of-freedom-of-a-robot/"
+        },
+        {
+          "title": "Lynch and Park — Singularities",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/"
+        },
+        {
+          "title": "MIT — Manipulation: Basic Pick and Place",
+          "url": "https://manipulation.csail.mit.edu/pick.html"
+        },
+        {
+          "title": "Ling et al. — Kinetostatic and Dynamic Modeling of Flexure-Based Compliant Mechanisms",
+          "url": "https://doi.org/10.1115/1.4045679"
+        },
+        {
+          "title": "ASME — The Antikythera Mechanism",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/271-the-antikythera-mechanism"
+        },
+        {
+          "title": "National Archaeological Museum — Antikythera science history",
+          "url": "https://antikythera-mechanism.namuseum.gr/en/science-historian/"
+        },
+        {
+          "title": "Nature Astronomy — Our current knowledge of the Antikythera Mechanism",
+          "url": "https://www.nature.com/articles/s41550-017-0347-2"
+        },
+        {
+          "title": "Met — The Elephant Clock, 1315, 57.51.23",
+          "url": "https://www.metmuseum.org/art/collection/search/451402"
+        },
+        {
+          "title": "Smithsonian — Water clock of the drummers, F1942.10",
+          "url": "https://www.si.edu/object/folio-kitab-fi-ma-arifat-al-hiyal-al-handisaya-book-knowledge-ingenious-mechanical-devices-automata%3Afsg_F1942.10"
+        },
+        {
+          "title": "Routes of Translation: Connected Book Histories and al-Jazari’s Robotic Wonders",
+          "url": "https://doi.org/10.1080/02666030.2023.2287840"
         }
       ],
       "sections": [
@@ -4514,6 +4618,55 @@
           "refs": [
             16,
             13
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. Engrenages antiques et reconstruction",
+            "en": "XIII. Ancient gearing and reconstruction"
+          },
+          "body": {
+            "fr": "Les fragments d'Anticythère témoignent d'une composition de rapports mécaniques pour la représentation des cycles astronomiques. L'historique du musée national d'Athènes et les analyses modernes distinguent observation, reconstruction et incertitude sur les parties absentes. Une sophistication observée ne prouve pas une chaîne de transmission continue vers l'horlogerie ultérieure.",
+            "en": "The Antikythera fragments document compounded mechanical ratios for astronomical cycles. The Athens museum history and modern analyses distinguish observation, reconstruction and uncertainty about missing parts. Observed sophistication does not establish uninterrupted transmission to later clockmaking."
+          },
+          "refs": [
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIV. Al-Jazari et circulation des descriptions techniques",
+            "en": "XIV. Al-Jazari and circulation of technical descriptions"
+          },
+          "body": {
+            "fr": "Le traité achevé vers 1206 est connu par des copies, dont le folio de l'horloge à éléphant daté de 1315 (Met 57.51.23) et le folio de l'horloge des tambours (Smithsonian F1942.10). Ces documents distinguent l'objet décrit, le manuscrit conservé et les reconstructions contemporaines. Les traductions et adaptations persanes constituent des indices de circulation, non une preuve automatique de transfert de chaque mécanisme vers l'Europe.",
+            "en": "The treatise completed around 1206 survives through copies, including the elephant-clock folio dated 1315 (Met 57.51.23) and the drummers' clock folio (Smithsonian F1942.10). These records distinguish the described device, surviving manuscript and modern reconstructions. Persian translations and adaptations evidence circulation, not automatic proof of transfer of every mechanism to Europe."
+          },
+          "refs": [
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "title": {
+            "fr": "XV. Reuleaux et la grammaire des mécanismes",
+            "en": "XV. Reuleaux and the grammar of mechanisms"
+          },
+          "body": {
+            "fr": "Au XIXe siècle, Franz Reuleaux systématise l'analyse des chaînes cinématiques. La collection Cornell conserve des modèles pédagogiques de cette tradition, notamment quadrilatères, trains planétaires et mécanismes de guidage. La bibliothèque KMODDL fournit un point de départ pour cataloguer les fonctions et leurs réalisations, avec distinction entre modèle physique, description numérique et simulation. L'objectif Lux Ferox est une taxonomie exploitable par la conception assistée, non une revendication de corpus exhaustif.",
+            "en": "In the nineteenth century Franz Reuleaux systematised analysis of kinematic chains. Cornell preserves educational models of this tradition, including four-bars, planetary trains and guiding mechanisms. KMODDL provides a starting point for cataloguing functions and implementations while distinguishing physical models, digital descriptions and simulation. Lux Ferox aims at a taxonomy usable in assisted design, not an exhaustive catalogue."
+          },
+          "refs": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
           ]
         }
       ]

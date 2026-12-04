@@ -1,5 +1,5 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagne 0, corpus introductif en développement.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaign 0, introductory corpus under development."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–I: origines et cinématique.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–I: origins and kinematics."
       },
       "heritage": [
         {
@@ -19348,6 +19348,26 @@
           "institution": "Egyptian Museum, Cairo",
           "inventory": "JE 37525",
           "url": "https://aea.physics.mcmaster.ca/index.php/en/?catid=137%3Awater-clocks&id=513%3Awco1&option=com_content&view=article",
+          "rights": "Catalogue record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "The Elephant Clock",
+          "creator": "Al-Jazari; calligrapher Farrukh ibn Abd al-Latif",
+          "date": "1315 CE (manuscript folio)",
+          "institution": "Metropolitan Museum of Art",
+          "inventory": "57.51.23",
+          "url": "https://www.metmuseum.org/art/collection/search/451402",
+          "rights": "Public domain; catalogue record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "The water clock of the drummers",
+          "creator": "Al-Jazari (author); manuscript copy",
+          "date": "",
+          "institution": "Smithsonian National Museum of Asian Art",
+          "inventory": "F1942.10",
+          "url": "https://www.si.edu/object/folio-kitab-fi-ma-arifat-al-hiyal-al-handisaya-book-knowledge-ingenious-mechanical-devices-automata%3Afsg_F1942.10",
           "rights": "Catalogue record only / no image reproduced",
           "image": ""
         }
@@ -19488,6 +19508,230 @@
             {
               "title": "Aristotle — Politics I.4, 1253b–1254a",
               "url": "https://web.mit.edu/classics/Aristotle/politics.1.one.html"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-mobility",
+          "title": {
+            "fr": "Liaisons, mobilité et espaces de configuration",
+            "en": "Joints, mobility and configuration spaces"
+          },
+          "body": {
+            "fr": "Un solide rigide possède six degrés de liberté dans l'espace et trois dans le plan. Pour un mécanisme plan, M=3(n−1)−2j₁−j₂, avec n solides dont le bâti, j₁ liaisons à un degré de liberté et j₂ liaisons à deux degrés de liberté, si les contraintes sont indépendantes. Quatre barres et quatre pivots donnent M=1. Les contraintes redondantes et configurations singulières imposent un calcul du rang. Définir les repères, coordonnées, contraintes, unités et domaine de mouvement avant tout calcul. Applications: modèles didactiques, sculptures cinétiques, positionnement d'outils.",
+            "en": "A rigid body has six spatial and three planar degrees of freedom. Planar mobility M=3(n−1)−2j₁−j₂ counts n bodies including ground, j₁ one-DOF joints and j₂ two-DOF joints, assuming independent constraints. Four links and four revolute joints give M=1. Redundant constraints and singular configurations require rank analysis. Define frames, coordinates, constraints, units and motion domain before computation. Applications: teaching models, kinetic sculptures and tool positioning."
+          },
+          "sources": [
+            {
+              "title": "Carnegie Mellon — Machines and mechanisms",
+              "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt3.html"
+            },
+            {
+              "title": "Carnegie Mellon — Kinematics of constrained rigid bodies",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html"
+            },
+            {
+              "title": "Lynch and Park — Modern Robotics, foundations",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/"
+            },
+            {
+              "title": "Lynch and Park — Degrees of freedom",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-2-degrees-of-freedom-of-a-robot/"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-linkages",
+          "title": {
+            "fr": "Chaînes articulées, quadrilatères et pantographes",
+            "en": "Linkages, four-bars and pantographs"
+          },
+          "body": {
+            "fr": "Le quadrilatère articulé satisfait une fermeture vectorielle: a exp(iθ₂)+b exp(iθ₃)=d+c exp(iθ₄), bâti d sur l'axe réel. Le critère de Grashof compare la somme des longueurs minimale et maximale aux deux autres; l'inversion et le choix du bâti déterminent les mouvements possibles. Exemple illustratif: 20, 40, 45, 50 mm donnent 70<85 mm; le critère est satisfait, sans garantir toute trajectoire ni absence d'interférence. Étudier branches d'assemblage, angle de transmission et jeu. Le pantographe transforme la géométrie par homothétie idéale.",
+            "en": "A four-bar obeys vector closure: a exp(iθ₂)+b exp(iθ₃)=d+c exp(iθ₄), with ground d on the real axis. Grashof compares shortest plus longest lengths with the other two; inversion and grounded link determine feasible motions. Illustrative example: 20, 40, 45, 50 mm give 70<85 mm; the criterion holds but does not guarantee every path or freedom from interference. Study assembly branches, transmission angle and backlash. A pantograph performs ideal geometric scaling."
+          },
+          "sources": [
+            {
+              "title": "Cornell — Four-bar linkage",
+              "url": "https://digital.library.cornell.edu/catalog/ss%3A29272037"
+            },
+            {
+              "title": "Cornell — Four-bar with parallelogram straight-line mechanism",
+              "url": "https://digital.library.cornell.edu/catalog/ss%3A372722"
+            },
+            {
+              "title": "Cornell — Spherical four-bar linkage",
+              "url": "https://dcp-production-container.library.cornell.edu/catalog/ss%3A372516"
+            },
+            {
+              "title": "Carnegie Mellon — Planar linkages",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-crank",
+          "title": {
+            "fr": "Conversion rotation–translation et guidages",
+            "en": "Rotary–linear conversion and guides"
+          },
+          "body": {
+            "fr": "Pour un mécanisme bielle-manivelle centré idéal, x=r cosθ+√(L²−r² sin²θ), r rayon, L longueur de bielle et L>r. La course totale est 2r; avec r=10 mm, L=40 mm, elle vaut 20 mm. La vitesse n'est pas constante à vitesse angulaire constante. Vis, crémaillère et coulisseau constituent d'autres conversions. Les guidages réels introduisent frottement, défauts d'alignement, déformation et usure. Applications: pompes d'atelier, tables de positionnement et automates d'exposition.",
+            "en": "For an ideal in-line slider-crank, x=r cosθ+√(L²−r² sin²θ), where r is crank radius and L>r is rod length. Stroke equals 2r; r=10 mm and L=40 mm give 20 mm. Linear velocity is not constant under constant angular velocity. Screws, rack-and-pinion and sliders provide other conversions. Real guides add friction, misalignment, deformation and wear. Applications: workshop pumps, positioning stages and exhibition automata."
+          },
+          "sources": [
+            {
+              "title": "Carnegie Mellon — Simple machines",
+              "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt2.html"
+            },
+            {
+              "title": "Carnegie Mellon — Planar linkages",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html"
+            },
+            {
+              "title": "Carnegie Mellon — Mechanism examples",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-gears",
+          "title": {
+            "fr": "Engrenages simples, composés et planétaires",
+            "en": "Simple, compound and planetary gears"
+          },
+          "body": {
+            "fr": "Deux roues extérieures idéales donnent ω₂/ω₁=−z₁/z₂; des roues de 20 et 60 dents donnent −1/3. Le couple idéal est multiplié par trois en valeur absolue, sans création d'énergie. Pour un train planétaire simple avec soleil s, couronne r et porte-satellites c, (ωs−ωc)/(ωr−ωc)=−zr/zs, lorsque le dénominateur est non nul. Distinguer rapports, inversion du sens, profils conjugués, jeu et rendement; ne pas confondre rapport cinématique et tenue mécanique. Le calcul astronomique antique illustre la composition de rapports.",
+            "en": "Two ideal external gears give ω₂/ω₁=−z₁/z₂; 20 and 60 teeth give −1/3. Ideal torque magnitude triples without creating energy. For a simple planetary train with sun s, ring r and carrier c, (ωs−ωc)/(ωr−ωc)=−zr/zs when the denominator is nonzero. Distinguish ratios, direction, conjugate profiles, backlash and efficiency; kinematic ratio is not load capacity. Ancient astronomical computation illustrates compounded ratios."
+          },
+          "sources": [
+            {
+              "title": "Cornell — Planetary gear with four-bar linkage",
+              "url": "https://dcp-production-container.library.cornell.edu/catalog/ss%3A29272001"
+            },
+            {
+              "title": "Carnegie Mellon — Gears",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html"
+            },
+            {
+              "title": "ASME — The Antikythera Mechanism",
+              "url": "https://www.asme.org/about-asme/engineering-history/landmarks/271-the-antikythera-mechanism"
+            },
+            {
+              "title": "Nature Astronomy — Our current knowledge of the Antikythera Mechanism",
+              "url": "https://www.nature.com/articles/s41550-017-0347-2"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-cams",
+          "title": {
+            "fr": "Cames, séquençage et mouvement intermittent",
+            "en": "Cams, sequencing and intermittent motion"
+          },
+          "body": {
+            "fr": "Une came encode une relation de déplacement s(θ); à vitesse angulaire constante ω, v=ω ds/dθ et a=ω² d²s/dθ². Les périodes d'avance, retour et repos constituent un programme géométrique. Les discontinuités de vitesse ou d'accélération dégradent le comportement dynamique; angle de pression, courbure, maintien du contact et usure doivent être vérifiés. Comparer cames, mécanismes intermittents, rochets et dispositifs horlogers sur des tâches de présentation ou d'indexation. Une came ne constitue pas une intelligence adaptative.",
+            "en": "A cam encodes displacement s(θ); for constant angular speed ω, v=ω ds/dθ and a=ω² d²s/dθ². Rise, return and dwell encode a geometric programme. Velocity or acceleration discontinuities degrade dynamics; pressure angle, curvature, contact retention and wear require checks. Compare cams, intermittent mechanisms, ratchets and clockwork in display or indexing tasks. A cam is not adaptive intelligence."
+          },
+          "sources": [
+            {
+              "title": "Cornell — Reuleaux digital collection",
+              "url": "https://dcp-production-container.library.cornell.edu/collections/kmoddl"
+            },
+            {
+              "title": "Carnegie Mellon — Cams",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html"
+            },
+            {
+              "title": "Carnegie Mellon — Mechanism examples",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html"
+            },
+            {
+              "title": "Met — The Elephant Clock, 1315, 57.51.23",
+              "url": "https://www.metmuseum.org/art/collection/search/451402"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-transmissions",
+          "title": {
+            "fr": "Courroies, chaînes, poulies et vis",
+            "en": "Belts, chains, pulleys and screws"
+          },
+          "body": {
+            "fr": "Pour deux poulies idéales sans glissement, ω₁R₁=ω₂R₂ en valeur absolue. La tension, la flexion, le glissement, l'effet polygonal des chaînes et le rendement distinguent les transmissions réelles du modèle. Une vis d'avance p déplace idéalement de p par tour, où p désigne l'avance totale et non nécessairement le pas d'un filet multiple. Un tour d'une vis d'avance 2 mm produit 2 mm de translation; la résolution nominale ne prédit pas la précision réelle. Choisir selon répétabilité, entretien, charge et encombrement.",
+            "en": "For ideal no-slip pulleys, ω₁R₁=ω₂R₂ in magnitude. Tension, bending, slip, chain polygonal action and efficiency distinguish real drives from the model. A screw of lead p advances p per revolution; lead is not necessarily the pitch of a multi-start thread. One revolution at 2 mm lead gives 2 mm translation; nominal resolution does not predict actual accuracy. Choose according to repeatability, maintenance, load and envelope."
+          },
+          "sources": [
+            {
+              "title": "Cornell — Reuleaux digital collection",
+              "url": "https://dcp-production-container.library.cornell.edu/collections/kmoddl"
+            },
+            {
+              "title": "Carnegie Mellon — Simple machines",
+              "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt2.html"
+            },
+            {
+              "title": "Carnegie Mellon — Machines and mechanisms",
+              "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt3.html"
+            },
+            {
+              "title": "Carnegie Mellon — Gears",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-flexures",
+          "title": {
+            "fr": "Mécanismes flexibles et topologie",
+            "en": "Compliant mechanisms and topology"
+          },
+          "body": {
+            "fr": "Une liaison flexible obtient le mouvement par déformation élastique plutôt que par glissement ou rotation d'un assemblage. Les modèles pseudo-rigides constituent une approximation, à comparer aux poutres et aux calculs non linéaires lorsque les déplacements sont importants. Les contraintes, la fatigue, la dérive thermique et les couplages hors axe limitent la plage utile. Applications: micropositionnement, bijouterie cinétique et instrumentation. Ne pas généraliser l'absence de jeu à une absence d'erreur.",
+            "en": "A flexure obtains motion through elastic deformation rather than sliding or rotation of assembled parts. Pseudo-rigid models approximate behaviour and should be compared with beam or nonlinear models for large deflections. Stress, fatigue, thermal drift and cross-axis coupling limit useful range. Applications: micropositioning, kinetic jewellery and instrumentation. Backlash-free does not mean error-free."
+          },
+          "sources": [
+            {
+              "title": "Lynch and Park — Modern Robotics, foundations",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/"
+            },
+            {
+              "title": "Ling et al. — Kinetostatic and Dynamic Modeling of Flexure-Based Compliant Mechanisms",
+              "url": "https://doi.org/10.1115/1.4045679"
+            }
+          ]
+        },
+        {
+          "id": "kinematic-inverse",
+          "title": {
+            "fr": "Cinématique inverse, singularités et synthèse",
+            "en": "Inverse kinematics, singularities and synthesis"
+          },
+          "body": {
+            "fr": "La cinématique directe donne x=f(q); la relation différentielle est ẋ=J(q)q̇. Une perte de rang par rapport au rang maximal accessible limite certains mouvements instantanés. Pour un bras plan à deux pivots, x=l₁ cos q₁+l₂ cos(q₁+q₂), y=l₁ sin q₁+l₂ sin(q₁+q₂); det J=l₁l₂ sin q₂. Les configurations q₂=0 ou π sont singulières. La synthèse inverse recherche les mécanismes satisfaisant une trajectoire et les contraintes de fabrication; vérifier branches, collisions, marges de singularité et erreurs mesurées. Le corpus propose un protocole, pas un solveur exécuté.",
+            "en": "Forward kinematics gives x=f(q); differential motion is ẋ=J(q)q̇. Rank loss relative to the maximum attainable rank restricts some instantaneous motions. For a planar two-revolute arm, x=l₁ cos q₁+l₂ cos(q₁+q₂), y=l₁ sin q₁+l₂ sin(q₁+q₂); det J=l₁l₂ sin q₂. Configurations q₂=0 or π are singular. Inverse synthesis seeks mechanisms satisfying trajectories and manufacturing constraints; check branches, collisions, singularity margins and measured errors. This corpus proposes a protocol, not an executed solver."
+          },
+          "sources": [
+            {
+              "title": "Carnegie Mellon — Kinematics of constrained rigid bodies",
+              "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html"
+            },
+            {
+              "title": "Lynch and Park — Modern Robotics, foundations",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/"
+            },
+            {
+              "title": "Lynch and Park — Degrees of freedom",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-2-degrees-of-freedom-of-a-robot/"
+            },
+            {
+              "title": "Lynch and Park — Singularities",
+              "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/"
+            },
+            {
+              "title": "MIT — Manipulation: Basic Pick and Place",
+              "url": "https://manipulation.csail.mit.edu/pick.html"
             }
           ]
         }
@@ -19738,6 +19982,344 @@
           "description": {
             "fr": "Notice, texte ou étude de référence pour la campagne 0; lecture intégrale non garantie.",
             "en": "Catalogue record, text or study for Campaign 0; full-text review not guaranteed."
+          }
+        },
+        {
+          "id": "kinematic-source-1",
+          "title": "Cornell — Reuleaux Collection",
+          "url": "https://www.duffield.cornell.edu/mae/reuleaux-collection/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Collection historique de modèles cinématiques.",
+            "en": "Historical collection of kinematic models."
+          }
+        },
+        {
+          "id": "kinematic-source-2",
+          "title": "Cornell — KMODDL",
+          "url": "https://engineering.library.cornell.edu/kmoddl/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Bibliothèque numérique pour l'étude et l'enseignement des mécanismes.",
+            "en": "Digital library for mechanism study and teaching."
+          }
+        },
+        {
+          "id": "kinematic-source-3",
+          "title": "ASME — Reuleaux Collection landmark",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/232-reuleaux-collection-of-kinematic-mechanisms-at",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice patrimoniale institutionnelle.",
+            "en": "Institutional engineering heritage record."
+          }
+        },
+        {
+          "id": "kinematic-source-4",
+          "title": "Cornell — Four-bar linkage",
+          "url": "https://digital.library.cornell.edu/catalog/ss%3A29272037",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Modèle de chaîne cinématique à quatre barres; notice indexée.",
+            "en": "Four-bar kinematic chain model; indexed record."
+          }
+        },
+        {
+          "id": "kinematic-source-5",
+          "title": "Cornell — Four-bar with parallelogram straight-line mechanism",
+          "url": "https://digital.library.cornell.edu/catalog/ss%3A372722",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Exemple de guidage et de copie géométrique.",
+            "en": "Example of guidance and geometric copying."
+          }
+        },
+        {
+          "id": "kinematic-source-6",
+          "title": "Cornell — Planetary gear with four-bar linkage",
+          "url": "https://dcp-production-container.library.cornell.edu/catalog/ss%3A29272001",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Modèle couplant engrenages et liaisons; notice indexée.",
+            "en": "Model coupling gears and links; indexed record."
+          }
+        },
+        {
+          "id": "kinematic-source-7",
+          "title": "Cornell — Spherical four-bar linkage",
+          "url": "https://dcp-production-container.library.cornell.edu/catalog/ss%3A372516",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Modèle spatial à axes concourants; notice indexée.",
+            "en": "Spatial model with intersecting axes; indexed record."
+          }
+        },
+        {
+          "id": "kinematic-source-8",
+          "title": "Cornell — Reuleaux digital collection",
+          "url": "https://dcp-production-container.library.cornell.edu/collections/kmoddl",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Catalogue des familles de mécanismes.",
+            "en": "Catalogue of mechanism families."
+          }
+        },
+        {
+          "id": "kinematic-source-9",
+          "title": "Carnegie Mellon — Simple machines",
+          "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt2.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Leviers, poulies, vis et hypothèses idéales.",
+            "en": "Levers, pulleys, screws and ideal assumptions."
+          }
+        },
+        {
+          "id": "kinematic-source-10",
+          "title": "Carnegie Mellon — Machines and mechanisms",
+          "url": "https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt3.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Chaînes, mécanismes et analyse cinématique.",
+            "en": "Chains, mechanisms and kinematic analysis."
+          }
+        },
+        {
+          "id": "kinematic-source-11",
+          "title": "Carnegie Mellon — Kinematics of constrained rigid bodies",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt4.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Liaisons et mobilité des solides.",
+            "en": "Joints and rigid-body mobility."
+          }
+        },
+        {
+          "id": "kinematic-source-12",
+          "title": "Carnegie Mellon — Planar linkages",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Quadrilatères articulés et critère de Grashof.",
+            "en": "Four-bar linkages and Grashof criterion."
+          }
+        },
+        {
+          "id": "kinematic-source-13",
+          "title": "Carnegie Mellon — Cams",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Profils de cames et lois de déplacement.",
+            "en": "Cam profiles and displacement laws."
+          }
+        },
+        {
+          "id": "kinematic-source-14",
+          "title": "Carnegie Mellon — Gears",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt7.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Cinématique des engrenages et profils conjugués.",
+            "en": "Gear kinematics and conjugate profiles."
+          }
+        },
+        {
+          "id": "kinematic-source-15",
+          "title": "Carnegie Mellon — Mechanism examples",
+          "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/examples.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Exemples pédagogiques de mécanismes.",
+            "en": "Educational mechanism examples."
+          }
+        },
+        {
+          "id": "kinematic-source-16",
+          "title": "Lynch and Park — Modern Robotics, foundations",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Espace des configurations et mouvements rigides.",
+            "en": "Configuration space and rigid-body motion."
+          }
+        },
+        {
+          "id": "kinematic-source-17",
+          "title": "Lynch and Park — Degrees of freedom",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/2-2-degrees-of-freedom-of-a-robot/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Formule de mobilité et contre-exemples.",
+            "en": "Mobility formula and counterexamples."
+          }
+        },
+        {
+          "id": "kinematic-source-18",
+          "title": "Lynch and Park — Singularities",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-3-singularities/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Rang jacobien et singularités.",
+            "en": "Jacobian rank and singularities."
+          }
+        },
+        {
+          "id": "kinematic-source-19",
+          "title": "MIT — Manipulation: Basic Pick and Place",
+          "url": "https://manipulation.csail.mit.edu/pick.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Cinématique inverse différentielle en manipulation.",
+            "en": "Differential inverse kinematics for manipulation."
+          }
+        },
+        {
+          "id": "kinematic-source-20",
+          "title": "Ling et al. — Kinetostatic and Dynamic Modeling of Flexure-Based Compliant Mechanisms",
+          "url": "https://doi.org/10.1115/1.4045679",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Revue des modèles de mécanismes flexibles.",
+            "en": "Review of flexure-based mechanism models."
+          }
+        },
+        {
+          "id": "kinematic-source-21",
+          "title": "ASME — The Antikythera Mechanism",
+          "url": "https://www.asme.org/about-asme/engineering-history/landmarks/271-the-antikythera-mechanism",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Patrimoine du calcul mécanique antique.",
+            "en": "Ancient mechanical computation heritage."
+          }
+        },
+        {
+          "id": "kinematic-source-22",
+          "title": "National Archaeological Museum — Antikythera science history",
+          "url": "https://antikythera-mechanism.namuseum.gr/en/science-historian/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Historique de l'étude et des reconstructions.",
+            "en": "History of investigation and reconstructions."
+          }
+        },
+        {
+          "id": "kinematic-source-23",
+          "title": "Nature Astronomy — Our current knowledge of the Antikythera Mechanism",
+          "url": "https://www.nature.com/articles/s41550-017-0347-2",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Synthèse des connaissances sur les trains d'engrenages.",
+            "en": "Overview of knowledge about the gear trains."
+          }
+        },
+        {
+          "id": "kinematic-source-24",
+          "title": "Met — The Elephant Clock, 1315, 57.51.23",
+          "url": "https://www.metmuseum.org/art/collection/search/451402",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Folio conservé, non la machine originale.",
+            "en": "Surviving folio, not the original machine."
+          }
+        },
+        {
+          "id": "kinematic-source-25",
+          "title": "Smithsonian — Water clock of the drummers, F1942.10",
+          "url": "https://www.si.edu/object/folio-kitab-fi-ma-arifat-al-hiyal-al-handisaya-book-knowledge-ingenious-mechanical-devices-automata%3Afsg_F1942.10",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Document manuscrit sur un mécanisme hydraulique.",
+            "en": "Manuscript record of a water-powered mechanism."
+          }
+        },
+        {
+          "id": "kinematic-source-26",
+          "title": "Routes of Translation: Connected Book Histories and al-Jazari’s Robotic Wonders",
+          "url": "https://doi.org/10.1080/02666030.2023.2287840",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Étude des transformations et circulations des manuscrits.",
+            "en": "Study of manuscript circulation and transformation."
           }
         }
       ]
