@@ -1,5 +1,5 @@
 {
-  "version": "0.2.12",
+  "version": "0.2.13",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19481,6 +19481,222 @@
           "url": "https://www.homofaber.com/en/artisans/marc-nucera-wood-sculpting-france",
           "status": "contemporary",
           "checked": "2026-12-04"
+        },
+        {
+          "name": "Jean Briac",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Sculpture et taille du marbre",
+            "en": "Marble carving and sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son travail du marbre à Barcelone et son expérience de la taille architecturale.",
+            "en": "Homo Faber documents his marble work in Barcelona and architectural carving experience."
+          },
+          "url": "https://www.homofaber.com/en/artisans/jean-briac-stone-sculpting-spain",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Massimiliano Pelletti",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Sculpture minérale et marbre",
+            "en": "Stone sculpture and marble"
+          },
+          "evidence": {
+            "fr": "Formation familiale en atelier à Pietrasanta ; intégration des irrégularités de la pierre selon Homo Faber.",
+            "en": "Family workshop training in Pietrasanta; incorporation of stone irregularities according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/massimilano-pelletti-wiry0q",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Andrian Melka",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Taille directe et sculpture sur pierre",
+            "en": "Direct carving and stone sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente la taille directe et l'emploi d'outils traditionnels et pneumatiques.",
+            "en": "Homo Faber documents direct carving and use of traditional and pneumatic tools."
+          },
+          "url": "https://www.homofaber.com/en/artisans/andrian-melka-stone-sculpting-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Edgar Ward",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Sculpture sur pierre et expérimentation numérique",
+            "en": "Stone carving and digital experimentation"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber consacré à la convergence entre taille traditionnelle et expérimentation numérique.",
+            "en": "Homo Faber profile covering traditional carving and digital experimentation."
+          },
+          "url": "https://www.homofaber.com/en/artisans/edgar_ward-stone_sculpting-london",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Brian Madden",
+          "country": {
+            "fr": "États-Unis",
+            "en": "United States"
+          },
+          "specialty": {
+            "fr": "Sculpture minérale et design",
+            "en": "Stone sculpture and design"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente ses sculptures à San Francisco, inspirées notamment de formes d'ondes sonores.",
+            "en": "Homo Faber presents his San Francisco sculptures, including forms inspired by sound waves."
+          },
+          "url": "https://www.homofaber.com/en/artisans/brian_madden-stone_sculpting-san_francisco_ca",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Helen O’Connell",
+          "country": {
+            "fr": "Irlande",
+            "en": "Ireland"
+          },
+          "specialty": {
+            "fr": "Sculpture sur pierre et marbre",
+            "en": "Stone and marble sculpture"
+          },
+          "evidence": {
+            "fr": "Parcours entre l'Irlande, les ateliers de Carrare et les carrières portugaises selon Homo Faber.",
+            "en": "Career spanning Ireland, Carrara workshops and Portuguese quarries according to Homo Faber."
+          },
+          "url": "https://www.homofaber.com/en/artisans/helen-oconnell-stone-sculpting-ireland",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Studio Omar Chakil",
+          "country": {
+            "fr": "Égypte",
+            "en": "Egypt"
+          },
+          "specialty": {
+            "fr": "Sculpture d'albâtre",
+            "en": "Alabaster sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente le travail avec les ateliers du Caire et les traditions de taille de l'albâtre.",
+            "en": "Homo Faber documents collaboration with Cairo workshops and alabaster carving traditions."
+          },
+          "url": "https://www.homofaber.com/en/artisans/studio_omar_chakil-stone_sculpting-cairo",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Seiwa Sato",
+          "country": {
+            "fr": "Japon",
+            "en": "Japan"
+          },
+          "specialty": {
+            "fr": "Sculpture traditionnelle sur pierre",
+            "en": "Traditional stone carving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Yamanashi, consacré à la continuité de la taille traditionnelle.",
+            "en": "Homo Faber profile in Yamanashi focusing on continuity of traditional stone carving."
+          },
+          "url": "https://www.homofaber.com/en/artisans/seiwa_sato-stone_sculpting-yamanashi-city",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Abdus Salaam",
+          "country": {
+            "fr": "Afrique du Sud",
+            "en": "South Africa"
+          },
+          "specialty": {
+            "fr": "Sculpture sur pierre",
+            "en": "Stone sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente son atelier au Cap et ses résidences en Afrique du Sud, en Italie et aux États-Unis.",
+            "en": "Homo Faber presents his Cape Town practice and residencies in South Africa, Italy and the USA."
+          },
+          "url": "https://www.homofaber.com/en/artisans/abdus_salaam-stone_carving-cape_town",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Anne-Marie Grimler",
+          "country": {
+            "fr": "Luxembourg",
+            "en": "Luxembourg"
+          },
+          "specialty": {
+            "fr": "Taille et polissage de la pierre",
+            "en": "Stone carving and polishing"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber à Livange, décrivant la maîtrise du geste, des outils et du poli.",
+            "en": "Homo Faber profile in Livange describing gesture, tools and polishing skills."
+          },
+          "url": "https://www.homofaber.com/en/artisans/anne-marie_grimler-stone_sculpting-livange",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Elsa Marceau",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Glyptique et sculpture lapidaire",
+            "en": "Glyptic art and gemstone carving"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son parcours lapidaire à Idar-Oberstein et ses pratiques d'intaille et de camée.",
+            "en": "Homo Faber documents her lapidary career in Idar-Oberstein and intaglio and cameo practice."
+          },
+          "url": "https://www.homofaber.com/en/artisans/elsa_marceau-lapidary-idar-oberstein",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Hermann & Luca Freymadl",
+          "country": {
+            "fr": "Allemagne",
+            "en": "Germany"
+          },
+          "specialty": {
+            "fr": "Taille de pierre et sculpture",
+            "en": "Stonemasonry and sculpture"
+          },
+          "evidence": {
+            "fr": "Homo Faber présente la transmission intergénérationnelle du métier à Gernsheim.",
+            "en": "Homo Faber presents intergenerational transmission of the craft in Gernsheim."
+          },
+          "url": "https://www.homofaber.com/en/artisans/hermann--luca-freymadl-0e11kn",
+          "status": "contemporary",
+          "checked": "2026-12-04"
         }
       ],
       "workshop": [
@@ -20110,6 +20326,452 @@
             {
               "title": "MPI-IS — SMPL body model",
               "url": "https://is.mpg.de/code/smpl"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-petrography",
+          "title": {
+            "fr": "Pétrographie : identifier le bloc avant la taille",
+            "en": "Petrography: identifying the block before carving"
+          },
+          "body": {
+            "fr": "Classer la roche par genèse, minéraux, taille des grains, texture, porosité et orientation des structures. Une appellation commerciale ne garantit pas une composition pétrographique. Une lame mince en lumière polarisée permet d'examiner assemblages minéraux, clivages et textures ; l'échantillon doit être représentatif. Atelier : établir une fiche de bloc avec origine, photographies orientées, observations et inconnues. L'examen visuel seul ne suffit pas à certifier la résistance.",
+            "en": "Classify the rock by genesis, minerals, grain size, texture, porosity and structural orientation. A trade name does not guarantee petrographic composition. Polarised-light thin sections reveal mineral assemblages, cleavage and texture; sampling must be representative. Workshop: record origin, oriented photographs, observations and unknowns. Visual inspection alone does not certify strength."
+          },
+          "sources": [
+            {
+              "title": "USGS — Collecting Rocks",
+              "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+            },
+            {
+              "title": "USGS — Dimension Stone",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information"
+            },
+            {
+              "title": "USGS — Geological glossary",
+              "url": "https://pubs.usgs.gov/gip/acidrain/glossary.html"
+            },
+            {
+              "title": "OpenLearn — Minerals in thin section",
+              "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+            },
+            {
+              "title": "ASTM C1721-22 — Petrographic examination",
+              "url": "https://store.astm.org/c1721-22.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-carbonates",
+          "title": {
+            "fr": "Marbres, calcaires et travertins",
+            "en": "Marbles, limestones and travertines"
+          },
+          "body": {
+            "fr": "Le marbre géologique est une roche métamorphique carbonatée recristallisée ; un calcaire peut conserver stratification, fossiles et ciment. Les travertins peuvent présenter des cavités et des bandes de dépôt. La taille des grains, les veines et les interfaces modifient l'arrachement et le poli. Comparer les faces et les orientations d'un lot, noter les cavités, conserver les données de provenance. Les carbonates réagissent aux acides ; aucun nettoyage acide ne doit être déduit du seul nom commercial.",
+            "en": "Geological marble is recrystallised metamorphic carbonate rock; limestone may preserve bedding, fossils and cement. Travertine may exhibit cavities and depositional bands. Grain size, veins and interfaces affect grain pull-out and finish. Compare faces and orientations within a batch, record cavities and retain provenance. Carbonates react with acids; a trade name alone never justifies acid cleaning."
+          },
+          "sources": [
+            {
+              "title": "USGS — Metamorphic rocks",
+              "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+            },
+            {
+              "title": "USGS — Geological glossary",
+              "url": "https://pubs.usgs.gov/gip/acidrain/glossary.html"
+            },
+            {
+              "title": "OpenLearn — Minerals in thin section",
+              "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for outdoor objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html"
+            },
+            {
+              "title": "Met — Stone of Hatshepsut",
+              "url": "https://www.metmuseum.org/art/collection/search/547672"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-alabaster",
+          "title": {
+            "fr": "Albâtres gypseux et calcitiques : nomenclature et comportement",
+            "en": "Gypsum and calcite alabasters: nomenclature and behaviour"
+          },
+          "body": {
+            "fr": "Distinguer l'albâtre gypseux, sulfate de calcium hydraté, des matériaux carbonatés historiquement nommés albâtre oriental ou égyptien. Le Met documente séparément un vase en gypse et un objet en travertin. Leur translucidité ne suffit pas à les identifier. Le gypse est sensible à l'eau et relativement tendre ; les carbonates ont d'autres réactions chimiques. Documenter composition et état avant toute intervention ; ne pas appliquer un protocole de conservation commun à ces deux familles.",
+            "en": "Distinguish gypsum alabaster, hydrated calcium sulfate, from carbonate materials historically called oriental or Egyptian alabaster. The Met separately records a gypsum jar and a travertine object. Translucency alone does not identify them. Gypsum is water-sensitive and relatively soft; carbonates have different chemical reactions. Document composition and condition before intervention; do not apply a shared conservation protocol to both families."
+          },
+          "sources": [
+            {
+              "title": "OpenLearn — Cleavage",
+              "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=9265&section=1.3.4"
+            },
+            {
+              "title": "GIA — Gem durability",
+              "url": "https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/"
+            },
+            {
+              "title": "Met — Cylinder jar, gypsum",
+              "url": "https://www.metmuseum.org/art/collection/search/568658"
+            },
+            {
+              "title": "Met — Stone of Hatshepsut",
+              "url": "https://www.metmuseum.org/art/collection/search/547672"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-sandstone",
+          "title": {
+            "fr": "Grès, quartzites, stratification et cimentation",
+            "en": "Sandstones, quartzites, bedding and cementation"
+          },
+          "body": {
+            "fr": "Un grès résulte de grains cimentés ; sa résistance dépend autant du ciment, des contacts et des pores que de la dureté des grains. Un quartzite métamorphique peut présenter une texture recristallisée distincte. La stratification influence certaines ruptures et pénétrations d'eau. Atelier : comparer des échantillons identifiés en distinguant orientation des lits, perte de grains et état de surface. Les poussières riches en quartz imposent des mesures de prévention spécifiques.",
+            "en": "Sandstone comprises cemented grains; strength depends on cement, contacts and pores as well as grain hardness. Metamorphic quartzite may exhibit a distinct recrystallised texture. Bedding influences some fracture and water penetration pathways. Workshop: compare identified specimens, distinguishing bedding orientation, grain loss and surface state. Quartz-rich dust requires specific exposure controls."
+          },
+          "sources": [
+            {
+              "title": "USGS — Collecting Rocks",
+              "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+            },
+            {
+              "title": "USGS — Metamorphic rocks",
+              "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+            },
+            {
+              "title": "OpenLearn — Minerals in thin section",
+              "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for outdoor objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html"
+            },
+            {
+              "title": "INRS — Silice cristalline",
+              "url": "https://www.inrs.fr/risques/silice-cristalline/ce-qu-il-faut-retenir.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-igneous-stone",
+          "title": {
+            "fr": "Granites, basaltes et roches volcaniques",
+            "en": "Granites, basalts and volcanic rocks"
+          },
+          "body": {
+            "fr": "Le granite est généralement une roche plutonique grenue ; le basalte est une roche volcanique généralement fine. Les roches volcaniques peuvent aussi contenir vésicules, verre et phénocristaux. Les interfaces entre phases et microfissures contrôlent en partie la réponse à l'usinage et au poli. La dureté de chaque minéral n'est pas celle du bloc entier. Documenter granulométrie, hétérogénéité, inclusions et texture, sans extrapoler des propriétés mécaniques à partir de la seule couleur.",
+            "en": "Granite is generally coarse-grained plutonic rock; basalt is generally fine-grained volcanic rock. Volcanic rocks may also contain vesicles, glass and phenocrysts. Phase boundaries and microcracks partly control machining and polishing behaviour. Individual mineral hardness is not whole-block hardness. Record grain size, heterogeneity, inclusions and texture without extrapolating mechanical properties from colour alone."
+          },
+          "sources": [
+            {
+              "title": "USGS — Collecting Rocks",
+              "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+            },
+            {
+              "title": "USGS — Igneous rocks",
+              "url": "https://www.usgs.gov/faqs/what-are-igneous-rocks"
+            },
+            {
+              "title": "USGS — Dimension Stone",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information"
+            },
+            {
+              "title": "OpenLearn — Minerals in thin section",
+              "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+            },
+            {
+              "title": "ASTM C1721-22 — Petrographic examination",
+              "url": "https://store.astm.org/c1721-22.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-cleavage",
+          "title": {
+            "fr": "Cristallographie, clivage et anisotropie des roches",
+            "en": "Crystallography, cleavage and rock anisotropy"
+          },
+          "body": {
+            "fr": "Le clivage est une séparation préférentielle liée à la structure cristalline ; la fracture conchoïdale du quartz illustre un autre mode. À l'échelle de la roche, foliation, litage, joints et veines peuvent dominer le comportement du polycristal. Ne pas confondre plan de clivage d'un grain et discontinuité du bloc. Atelier : relever les orientations sur plusieurs faces et confronter les observations pétrographiques ; les propriétés directionnelles exigent des essais orientés.",
+            "en": "Cleavage is preferential separation associated with crystal structure; quartz conchoidal fracture illustrates another mode. At rock scale, foliation, bedding, joints and veins may dominate polycrystalline behaviour. Do not confuse grain cleavage with block discontinuities. Workshop: record orientations on multiple faces and compare petrographic observations; directional properties require oriented tests."
+          },
+          "sources": [
+            {
+              "title": "USGS — Metamorphic rocks",
+              "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+            },
+            {
+              "title": "OpenLearn — Minerals in thin section",
+              "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+            },
+            {
+              "title": "OpenLearn — Cleavage",
+              "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=9265&section=1.3.4"
+            },
+            {
+              "title": "ASTM C1721-22 — Petrographic examination",
+              "url": "https://store.astm.org/c1721-22.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-fracture",
+          "title": {
+            "fr": "Mécanique de la rupture et concentrations de contraintes",
+            "en": "Fracture mechanics and stress concentration"
+          },
+          "body": {
+            "fr": "Dans un modèle élastique linéaire idéal, K_I = Y sigma sqrt(pi a), avec contrainte sigma, longueur caractéristique de fissure a et facteur géométrique Y. K_IC caractérise la ténacité en mode I sous conditions d'essai appropriées. Les roches hétérogènes, les zones de processus de rupture et les défauts multiples limitent ce modèle. Les sections minces et changements brusques de géométrie exigent une analyse des sollicitations et des défauts ; aucune valeur universelle de ténacité ne peut être assignée au marbre ou au granite.",
+            "en": "In an ideal linear elastic model, K_I = Y sigma sqrt(pi a), with stress sigma, characteristic crack length a and geometry factor Y. K_IC characterises mode I fracture toughness under appropriate test conditions. Heterogeneous rock, fracture process zones and multiple defects limit this model. Thin sections and abrupt geometry changes require assessment of loads and flaws; no universal toughness value can be assigned to marble or granite."
+          },
+          "sources": [
+            {
+              "title": "ASTM C1721-22 — Petrographic examination",
+              "url": "https://store.astm.org/c1721-22.html"
+            },
+            {
+              "title": "ASTM C170/C170M-24a — Compressive strength",
+              "url": "https://store.astm.org/c0170_c0170m-24a.html"
+            },
+            {
+              "title": "ASTM — Geotechnical engineering standards",
+              "url": "https://store.astm.org/products-services/standards-and-publications/standards/geotechnical-engineering-standards.html"
+            },
+            {
+              "title": "A. F. Bower — Linear elastic fracture mechanics",
+              "url": "https://solidmechanics.org/Text/Chapter9_3/Chapter9_3.htm"
+            },
+            {
+              "title": "GIA — Gem durability",
+              "url": "https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-stone-testing",
+          "title": {
+            "fr": "Caractérisation mécanique, porosité et absorption",
+            "en": "Mechanical characterisation, porosity and absorption"
+          },
+          "body": {
+            "fr": "Distinguer compression, flexion, traction indirecte, abrasion et absorption. Les notices ASTM C170, C880, C97, C1353 et C1721 identifient des familles d'essais distinctes ; C1353 vise notamment l'abrasion de surfaces soumises au trafic piéton et ne mesure pas directement l'aptitude à sculpter. Consigner orientation, humidité, géométrie, dispersion et édition normative. Les notices ne remplacent ni les procédures intégrales ni les essais sur le lot réel.",
+            "en": "Distinguish compression, flexure, indirect tension, abrasion and absorption. ASTM C170, C880, C97, C1353 and C1721 records identify distinct test families; C1353 concerns abrasion under foot traffic and does not directly measure sculptability. Record orientation, moisture, geometry, scatter and standard edition. Catalogue records replace neither full procedures nor tests on the actual batch."
+          },
+          "sources": [
+            {
+              "title": "USGS — Dimension Stone",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information"
+            },
+            {
+              "title": "ASTM C1721-22 — Petrographic examination",
+              "url": "https://store.astm.org/c1721-22.html"
+            },
+            {
+              "title": "ASTM C170/C170M-24a — Compressive strength",
+              "url": "https://store.astm.org/c0170_c0170m-24a.html"
+            },
+            {
+              "title": "ASTM — Geotechnical engineering standards",
+              "url": "https://store.astm.org/products-services/standards-and-publications/standards/geotechnical-engineering-standards.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-stone-tools",
+          "title": {
+            "fr": "Outils de taille, interaction outil-roche et traces",
+            "en": "Carving tools, tool-rock interaction and traces"
+          },
+          "body": {
+            "fr": "Pointe, gradine, ciseau et outils abrasifs produisent des traces différentes ; percussion et abrasion mobilisent des mécanismes distincts d'enlèvement. La réponse dépend de l'angle de contact, de la microstructure, de l'état de l'outil et du support. Les traces anciennes constituent des indices, rarement une identification unique du procédé. Atelier : constituer un référentiel photographique de surfaces réalisées avec des outils identifiés, consigner le matériau et les conditions, distinguer la trace de l'interprétation. Prévoir maîtrise des poussières et des projections.",
+            "en": "Points, toothed chisels, flat chisels and abrasive tools produce different traces; percussion and abrasion involve distinct removal mechanisms. Response depends on contact angle, microstructure, tool condition and support. Ancient marks are evidence, rarely a unique process identification. Workshop: create a photographic reference of surfaces made with identified tools, record material and conditions, distinguish marks from interpretation. Control dust and flying particles."
+          },
+          "sources": [
+            {
+              "title": "OpenLearn — Minerals in thin section",
+              "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+            },
+            {
+              "title": "A. F. Bower — Linear elastic fracture mechanics",
+              "url": "https://solidmechanics.org/Text/Chapter9_3/Chapter9_3.htm"
+            },
+            {
+              "title": "INRS — Silice cristalline",
+              "url": "https://www.inrs.fr/risques/silice-cristalline/ce-qu-il-faut-retenir.html"
+            },
+            {
+              "title": "Met — Hidden Secrets of Ancient Egyptian Technology",
+              "url": "https://www.metmuseum.org/perspectives/ancient-egyptian-technology"
+            },
+            {
+              "title": "Met — Fragment with working traces",
+              "url": "https://www.metmuseum.org/art/collection/search/550038"
+            },
+            {
+              "title": "Musée Rodin — Taille du marbre",
+              "url": "https://www.musee-rodin.fr/ressources/techniques/taille-du-marbre"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-stone-finishing",
+          "title": {
+            "fr": "Tribologie, abrasion, polissage et optique de surface",
+            "en": "Tribology, abrasion, polishing and surface optics"
+          },
+          "body": {
+            "fr": "Le poli dépend de la topographie à plusieurs échelles, des propriétés optiques des minéraux, des arrachements et des rayures résiduelles. Une surface brillante n'est pas nécessairement plane ni exempte de défauts. La granulométrie d'un abrasif ne définit pas seule le résultat : support, contamination et différences entre phases jouent aussi. Comparer des témoins sous éclairage constant et caractériser séparément rugosité, brillant et intégrité des arêtes. Les traces recherchées ne constituent pas automatiquement des défauts.",
+            "en": "Polish depends on multiscale topography, mineral optical properties, grain pull-out and residual scratches. A glossy surface is not necessarily flat or defect-free. Abrasive particle size alone does not determine results: backing, contamination and phase differences also matter. Compare witness samples under constant lighting and separately characterise roughness, gloss and edge integrity. Intentional marks are not automatically defects."
+          },
+          "sources": [
+            {
+              "title": "OpenLearn — Minerals in thin section",
+              "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/"
+            },
+            {
+              "title": "GIA — Gem durability",
+              "url": "https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/"
+            },
+            {
+              "title": "GIA — Gem cutting styles",
+              "url": "https://www.gia.edu/gia-news-research-value-factors-gem-cutting-styles-definitions"
+            },
+            {
+              "title": "GIA — Colored stone cut quality",
+              "url": "https://www.gia.edu/gia-news-research-colored-stone-cut-quality-what-to-look-for"
+            },
+            {
+              "title": "GIA — Michael Dyber's innovative gem carving",
+              "url": "https://www.gia.edu/gems-gemology/spring-2018-gemnews-michael-dybers-innovative-gem-carving"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-hardstone",
+          "title": {
+            "fr": "Sculpture lapidaire, jades et pierres ornementales",
+            "en": "Hardstone carving, jades and ornamental stones"
+          },
+          "body": {
+            "fr": "Distinguer dureté Mohs, ténacité et stabilité chimique ou thermique. Les jades jadéite et néphrite présentent des structures et propriétés distinctes ; leur ténacité n'est pas déduite d'une note Mohs. Agates, quartz, serpentinites et autres pierres ornementales doivent être identifiés avant comparaison. Cabochon, ronde-bosse, intaille et camée ont des objectifs géométriques différents. Les inclusions peuvent créer des effets optiques ou des discontinuités ; documenter les traitements et distinguer matière naturelle, assemblage et matériau stabilisé.",
+            "en": "Distinguish Mohs hardness, toughness and chemical or thermal stability. Jadeite and nephrite have distinct structures and properties; their toughness cannot be inferred from a Mohs number. Agates, quartz, serpentinites and other ornamental stones require identification before comparison. Cabochon, sculpture in the round, intaglio and cameo have different geometric aims. Inclusions may create optical effects or discontinuities; document treatments and distinguish natural material, assemblies and stabilised material."
+          },
+          "sources": [
+            {
+              "title": "OpenLearn — Cleavage",
+              "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=9265&section=1.3.4"
+            },
+            {
+              "title": "GIA — Gem durability",
+              "url": "https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/"
+            },
+            {
+              "title": "GIA — Jade quality factors",
+              "url": "https://www.gia.edu/jade-quality-factor"
+            },
+            {
+              "title": "GIA — Jade care and cleaning",
+              "url": "https://origin.prod.gia.edu/jade-care-cleaning"
+            },
+            {
+              "title": "GIA — Gem cutting styles",
+              "url": "https://www.gia.edu/gia-news-research-value-factors-gem-cutting-styles-definitions"
+            },
+            {
+              "title": "GIA — Optical effects of cabochons",
+              "url": "https://www.gia.edu/gia-news-research/optical-effects-phenomenal-cabochons"
+            },
+            {
+              "title": "GIA — Michael Dyber's innovative gem carving",
+              "url": "https://www.gia.edu/gems-gemology/spring-2018-gemnews-michael-dybers-innovative-gem-carving"
+            },
+            {
+              "title": "GIA — And Then Came the Fantasy Cut",
+              "url": "https://www.gia.edu/munsteiner-gem-cut"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-stone-weathering",
+          "title": {
+            "fr": "Altération physicochimique, sels et conservation",
+            "en": "Physicochemical weathering, salts and conservation"
+          },
+          "body": {
+            "fr": "Le glossaire ICOMOS distingue fissuration, détachement, perte de matière, changements chromatiques et colonisation biologique. Une efflorescence traduit un transport et une cristallisation de sels ; l'absence de dépôt visible n'exclut pas une cristallisation interne. Eau, cycles thermiques et chimie du milieu interagissent selon la porosité. Cartographier les formes d'altération, photographier à échelle fixe, documenter historique et environnement ; séparer description, diagnostic causal et décision de traitement.",
+            "en": "The ICOMOS glossary distinguishes cracking, detachment, material loss, colour change and biological colonisation. Efflorescence reflects salt transport and crystallisation; absence of visible deposits does not exclude internal crystallisation. Water, thermal cycles and environmental chemistry interact with porosity. Map deterioration patterns, photograph at fixed scale and document history and environment; separate description, causal diagnosis and treatment decisions."
+          },
+          "sources": [
+            {
+              "title": "ICOMOS-ISCS — Illustrated glossary on stone deterioration",
+              "url": "https://www.icomos.org/public/publications/monuments_and_sites/15/index.htm"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for outdoor objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html"
+            },
+            {
+              "title": "Canadian Conservation Institute — Archaeological collections",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/archaeological-collections.html"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-stone-metrology",
+          "title": {
+            "fr": "Métrologie 3D, contrôle des écarts et défauts internes",
+            "en": "3D metrology, deviation control and internal flaws"
+          },
+          "body": {
+            "fr": "La photogrammétrie SfM et le scanner laser mesurent principalement des surfaces accessibles. Définir repère, unités, étalons, points de contrôle indépendants, résolution et zones occultées. Un alignement optimisé peut masquer une déformation systématique ; comparer les écarts avec un protocole conservé. Un maillage externe ne certifie pas l'absence de fissures internes : les méthodes ultrasonores ou tomographiques exigent leur propre validation et calibration. Archiver les données brutes et les incertitudes.",
+            "en": "SfM photogrammetry and laser scanning mainly measure accessible surfaces. Define frame, units, scales, independent check points, resolution and occlusions. Optimised alignment may hide systematic deformation; compare deviations with a preserved protocol. An external mesh does not certify absence of internal cracks: ultrasonic or tomographic methods need separate validation and calibration. Archive raw data and uncertainties."
+          },
+          "sources": [
+            {
+              "title": "ASTM C1721-22 — Petrographic examination",
+              "url": "https://store.astm.org/c1721-22.html"
+            },
+            {
+              "title": "A. F. Bower — Linear elastic fracture mechanics",
+              "url": "https://solidmechanics.org/Text/Chapter9_3/Chapter9_3.htm"
+            },
+            {
+              "title": "Historic England — Photogrammetric applications",
+              "url": "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/"
+            },
+            {
+              "title": "Historic England — 3D laser scanning",
+              "url": "https://historicengland.org.uk/images-books/publications/3d-laser-scanning-heritage/"
+            },
+            {
+              "title": "Historic England — Geospatial survey specifications",
+              "url": "https://historicengland.org.uk/images-books/publications/geospatial-survey-specifications-cultural-heritage/"
+            }
+          ]
+        },
+        {
+          "id": "sculpture-stone-safety",
+          "title": {
+            "fr": "Hygiène industrielle : silice, manutention et atelier",
+            "en": "Industrial hygiene: silica, handling and workshop"
+          },
+          "body": {
+            "fr": "Le sciage, le meulage et la taille de roches contenant du quartz peuvent produire des poussières alvéolaires cancérogènes. Privilégier réduction des émissions, captage à la source ou travail humide approprié, nettoyage sans remise en suspension et évaluation de l'exposition ; la protection respiratoire complète les mesures collectives. La manutention des blocs impose supports et moyens de levage dimensionnés, avec séparation des personnes et charges suspendues. Les règles applicables dépendent du pays et de l'installation ; aucun atelier n'est certifié par cette notice.",
+            "en": "Sawing, grinding and carving quartz-bearing rock can generate carcinogenic respirable dust. Prioritise emission reduction, source extraction or appropriate wet methods, cleaning without resuspension and exposure assessment; respiratory protection complements collective measures. Handling blocks requires rated supports and lifting equipment, with people separated from suspended loads. Applicable rules depend on country and installation; no workshop is certified by this record."
+          },
+          "sources": [
+            {
+              "title": "INRS — Silice cristalline",
+              "url": "https://www.inrs.fr/risques/silice-cristalline/ce-qu-il-faut-retenir.html"
+            },
+            {
+              "title": "OSHA — Crystalline silica",
+              "url": "https://www.osha.gov/silica-crystalline"
             }
           ]
         }
@@ -20802,6 +21464,448 @@
           "description": {
             "fr": "Notice d'un dessin anatomique et de ses limites.",
             "en": "Record of an anatomical drawing and its limitations."
+          }
+        },
+        {
+          "id": "sculpture-mineral-1",
+          "title": "USGS — Collecting Rocks",
+          "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Classification des roches selon leur genèse.",
+            "en": "Rock classification by genesis."
+          }
+        },
+        {
+          "id": "sculpture-mineral-2",
+          "title": "USGS — Igneous rocks",
+          "url": "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Roches intrusives et extrusives.",
+            "en": "Intrusive and extrusive rocks."
+          }
+        },
+        {
+          "id": "sculpture-mineral-3",
+          "title": "USGS — Metamorphic rocks",
+          "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Recristallisation et foliation.",
+            "en": "Recrystallisation and foliation."
+          }
+        },
+        {
+          "id": "sculpture-mineral-4",
+          "title": "USGS — Dimension Stone",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Familles de pierres dimensionnelles.",
+            "en": "Dimension stone families."
+          }
+        },
+        {
+          "id": "sculpture-mineral-5",
+          "title": "USGS — Geological glossary",
+          "url": "https://pubs.usgs.gov/gip/acidrain/glossary.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Terminologie des roches et minéraux.",
+            "en": "Rock and mineral terminology."
+          }
+        },
+        {
+          "id": "sculpture-mineral-6",
+          "title": "OpenLearn — Minerals in thin section",
+          "url": "https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.3.2/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Identification microscopique et textures.",
+            "en": "Microscopic identification and textures."
+          }
+        },
+        {
+          "id": "sculpture-mineral-7",
+          "title": "OpenLearn — Cleavage",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=9265&section=1.3.4",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Clivage cristallin et fracture conchoïdale.",
+            "en": "Crystal cleavage and conchoidal fracture."
+          }
+        },
+        {
+          "id": "sculpture-mineral-8",
+          "title": "ASTM C1721-22 — Petrographic examination",
+          "url": "https://store.astm.org/c1721-22.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice de guide pétrographique ; texte intégral non consulté.",
+            "en": "Petrographic guide record; full text not consulted."
+          }
+        },
+        {
+          "id": "sculpture-mineral-9",
+          "title": "ASTM C170/C170M-24a — Compressive strength",
+          "url": "https://store.astm.org/c0170_c0170m-24a.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice d'essai de compression ; édition référencée.",
+            "en": "Compressive test record; referenced edition."
+          }
+        },
+        {
+          "id": "sculpture-mineral-10",
+          "title": "ASTM — Geotechnical engineering standards",
+          "url": "https://store.astm.org/products-services/standards-and-publications/standards/geotechnical-engineering-standards.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Catalogue des essais d'absorption, flexion et abrasion.",
+            "en": "Catalogue of absorption, flexural and abrasion tests."
+          }
+        },
+        {
+          "id": "sculpture-mineral-11",
+          "title": "A. F. Bower — Linear elastic fracture mechanics",
+          "url": "https://solidmechanics.org/Text/Chapter9_3/Chapter9_3.htm",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Modèle de fissuration élastique linéaire.",
+            "en": "Linear elastic crack model."
+          }
+        },
+        {
+          "id": "sculpture-mineral-12",
+          "title": "GIA — Gem durability",
+          "url": "https://4cs.gia.edu/en-us/blog/more-than-mohs-scale-gem-durability/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Dureté, ténacité et stabilité.",
+            "en": "Hardness, toughness and stability."
+          }
+        },
+        {
+          "id": "sculpture-mineral-13",
+          "title": "GIA — Jade quality factors",
+          "url": "https://www.gia.edu/jade-quality-factor",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Texture et ténacité des jades.",
+            "en": "Jade texture and toughness."
+          }
+        },
+        {
+          "id": "sculpture-mineral-14",
+          "title": "GIA — Jade care and cleaning",
+          "url": "https://origin.prod.gia.edu/jade-care-cleaning",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Comparaison de la jadéite et de la néphrite.",
+            "en": "Comparison of jadeite and nephrite."
+          }
+        },
+        {
+          "id": "sculpture-mineral-15",
+          "title": "GIA — Gem cutting styles",
+          "url": "https://www.gia.edu/gia-news-research-value-factors-gem-cutting-styles-definitions",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Typologie des tailles lapidaires.",
+            "en": "Lapidary cut typology."
+          }
+        },
+        {
+          "id": "sculpture-mineral-16",
+          "title": "GIA — Optical effects of cabochons",
+          "url": "https://www.gia.edu/gia-news-research/optical-effects-phenomenal-cabochons",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Relations entre inclusions, géométrie et effets optiques.",
+            "en": "Inclusions, geometry and optical effects."
+          }
+        },
+        {
+          "id": "sculpture-mineral-17",
+          "title": "GIA — Colored stone cut quality",
+          "url": "https://www.gia.edu/gia-news-research-colored-stone-cut-quality-what-to-look-for",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Inspection des surfaces et des défauts de taille.",
+            "en": "Inspection of surfaces and cutting defects."
+          }
+        },
+        {
+          "id": "sculpture-mineral-18",
+          "title": "GIA — Michael Dyber's innovative gem carving",
+          "url": "https://www.gia.edu/gems-gemology/spring-2018-gemnews-michael-dybers-innovative-gem-carving",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Étude contemporaine de sculpture lapidaire.",
+            "en": "Contemporary gem carving case study."
+          }
+        },
+        {
+          "id": "sculpture-mineral-19",
+          "title": "GIA — And Then Came the Fantasy Cut",
+          "url": "https://www.gia.edu/munsteiner-gem-cut",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Évolution de la taille créative.",
+            "en": "Development of creative gem cutting."
+          }
+        },
+        {
+          "id": "sculpture-mineral-20",
+          "title": "ICOMOS-ISCS — Illustrated glossary on stone deterioration",
+          "url": "https://www.icomos.org/public/publications/monuments_and_sites/15/index.htm",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Terminologie des formes d'altération.",
+            "en": "Terminology of deterioration patterns."
+          }
+        },
+        {
+          "id": "sculpture-mineral-21",
+          "title": "Canadian Conservation Institute — Caring for outdoor objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/outdoor-objects.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Eau, sels et conservation extérieure.",
+            "en": "Water, salts and outdoor conservation."
+          }
+        },
+        {
+          "id": "sculpture-mineral-22",
+          "title": "Canadian Conservation Institute — Archaeological collections",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/archaeological-collections.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Contamination saline et environnement de conservation.",
+            "en": "Salt contamination and conservation environment."
+          }
+        },
+        {
+          "id": "sculpture-mineral-23",
+          "title": "INRS — Silice cristalline",
+          "url": "https://www.inrs.fr/risques/silice-cristalline/ce-qu-il-faut-retenir.html",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Prévention professionnelle des poussières alvéolaires.",
+            "en": "Occupational prevention of respirable dust."
+          }
+        },
+        {
+          "id": "sculpture-mineral-24",
+          "title": "OSHA — Crystalline silica",
+          "url": "https://www.osha.gov/silica-crystalline",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Risques associés aux opérations sur la pierre.",
+            "en": "Risks of stone processing."
+          }
+        },
+        {
+          "id": "sculpture-mineral-25",
+          "title": "Historic England — Photogrammetric applications",
+          "url": "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Bonnes pratiques de photogrammétrie patrimoniale.",
+            "en": "Heritage photogrammetry good practice."
+          }
+        },
+        {
+          "id": "sculpture-mineral-26",
+          "title": "Historic England — 3D laser scanning",
+          "url": "https://historicengland.org.uk/images-books/publications/3d-laser-scanning-heritage/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Relevés laser tridimensionnels.",
+            "en": "Three-dimensional laser surveys."
+          }
+        },
+        {
+          "id": "sculpture-mineral-27",
+          "title": "Historic England — Geospatial survey specifications",
+          "url": "https://historicengland.org.uk/images-books/publications/geospatial-survey-specifications-cultural-heritage/",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Spécifications de mesure et contrôle.",
+            "en": "Measurement and control specifications."
+          }
+        },
+        {
+          "id": "sculpture-mineral-28",
+          "title": "Met — Hidden Secrets of Ancient Egyptian Technology",
+          "url": "https://www.metmuseum.org/perspectives/ancient-egyptian-technology",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Étude des abrasifs conservés sur un fragment d'Amarna.",
+            "en": "Study of abrasives preserved on an Amarna fragment."
+          }
+        },
+        {
+          "id": "sculpture-mineral-29",
+          "title": "Met — Fragment with working traces",
+          "url": "https://www.metmuseum.org/art/collection/search/550038",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Objet archéologique portant des traces de travail.",
+            "en": "Archaeological object bearing working traces."
+          }
+        },
+        {
+          "id": "sculpture-mineral-30",
+          "title": "Met — Cylinder jar, gypsum",
+          "url": "https://www.metmuseum.org/art/collection/search/568658",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice d'un vase en albâtre gypseux.",
+            "en": "Record of a gypsum alabaster vessel."
+          }
+        },
+        {
+          "id": "sculpture-mineral-31",
+          "title": "Met — Stone of Hatshepsut",
+          "url": "https://www.metmuseum.org/art/collection/search/547672",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Notice d'un objet en travertin dit albâtre égyptien.",
+            "en": "Record of travertine known as Egyptian alabaster."
+          }
+        },
+        {
+          "id": "sculpture-mineral-32",
+          "title": "Met — Michelangelo exhibition galleries",
+          "url": "https://www.metmuseum.org/exhibitions/listings/2017/michelangelo/exhibition-galleries",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "États de surface et œuvres inachevées.",
+            "en": "Surface treatment and unfinished works."
+          }
+        },
+        {
+          "id": "sculpture-mineral-34",
+          "title": "Met — Buddhist column",
+          "url": "https://www.metmuseum.org/art/collection/search/56187",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Sculpture de jade de l'époque Qing.",
+            "en": "Qing-period jade sculpture."
+          }
+        },
+        {
+          "id": "sculpture-mineral-35",
+          "title": "Met — Shellac specimen for jade carving",
+          "url": "https://www.metmuseum.org/art/collection/search/62089",
+          "kind": {
+            "fr": "Référence de campagne III",
+            "en": "Campaign III reference"
+          },
+          "description": {
+            "fr": "Témoin matériel des procédés lapidaires.",
+            "en": "Material evidence of lapidary processes."
           }
         }
       ]
