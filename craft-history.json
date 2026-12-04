@@ -1,5 +1,5 @@
 {
-  "version": "0.3.11",
+  "version": "0.3.12",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -5081,6 +5081,118 @@
         {
           "title": "Soft robotics: what's next in bioinspired design and applications of soft robots? (2026)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40939621/"
+        },
+        {
+          "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772"
+        },
+        {
+          "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+          "url": "https://doi.org/10.1146/ANNUREV-CONTROL-100819-063206"
+        },
+        {
+          "title": "Ross, Gordon and Bagnell — A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (2011)",
+          "url": "https://proceedings.mlr.press/v15/ross11a.html"
+        },
+        {
+          "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+          "url": "https://doi.org/10.1145/3559400.3562003"
+        },
+        {
+          "title": "Demo paper: Craft-inspired digital fabrication with a study of interactive robotic clay carving (2022)",
+          "url": "https://doi.org/10.1145/3559400.3565597"
+        },
+        {
+          "title": "Stylized robotic clay sculpting (2021)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0097849321000959"
+        },
+        {
+          "title": "Co-Blauw: An Experimental Human-Robot Co-creation Method for Ceramic Tile Painting (2026)",
+          "url": "https://research.tudelft.nl/en/publications/co-blauw-an-experimental-human-robot-co-creation-method-for-ceram-2/"
+        },
+        {
+          "title": "Human-Robot Interactive Skill Learning and Correction for Polishing (2024)",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10591435"
+        },
+        {
+          "title": "Few-Shot Learning of a Force-Based Industrial Cleaning Process using an Instrumented Tool (2025)",
+          "url": "https://doi.org/10.1016/j.ifacol.2025.10.147"
+        },
+        {
+          "title": "Learning from Demonstration for Robotic Deburring and Polishing: A Systematic Mapping Study (2026)",
+          "url": "https://www.mdpi.com/2504-4494/10/8/293"
+        },
+        {
+          "title": "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (2023)",
+          "url": "https://www.roboticsproceedings.org/rss19/p016.html"
+        },
+        {
+          "title": "Chi et al. — Diffusion policy: Visuomotor policy learning via action diffusion",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/02783649241273668"
+        },
+        {
+          "title": "Sparsh — Self-supervised touch representations for vision-based tactile sensing",
+          "url": "https://github.com/facebookresearch/sparsh"
+        },
+        {
+          "title": "AnyTouch — Learning Unified Static-Dynamic Representation across Multiple Visuo-tactile Sensors",
+          "url": "https://gewu-lab.github.io/AnyTouch/"
+        },
+        {
+          "title": "Rosetta Touch: a force-matched tactile dataset across sensors (2026)",
+          "url": "https://arxiv.org/abs/2611.41552"
+        },
+        {
+          "title": "Bongard, Zykov and Lipson — Resilient machines through continuous self-modeling (2006)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17110570/"
+        },
+        {
+          "title": "NIST — Using Full Pose Measurement for Serial Robot Calibration (2022)",
+          "url": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration"
+        },
+        {
+          "title": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+          "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2"
+        },
+        {
+          "title": "Hafner et al. — Mastering diverse control tasks through world models (2025)",
+          "url": "https://doi.org/10.1038/s41586-025-08744-2"
+        },
+        {
+          "title": "Tobin et al. — Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World (2017)",
+          "url": "https://arxiv.org/abs/1703.06907"
+        },
+        {
+          "title": "Peng et al. — Sim-to-Real Transfer of Robotic Control with Dynamics Randomization (2018)",
+          "url": "https://ieeexplore.ieee.org/document/8460528"
+        },
+        {
+          "title": "Robot Learning From Randomized Simulations: A Review (2022)",
+          "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2022.799893/full"
+        },
+        {
+          "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning (2023)",
+          "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html"
+        },
+        {
+          "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models (2024)",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10611477/footnotes"
+        },
+        {
+          "title": "Octo: An Open-Source Generalist Robot Policy (2024)",
+          "url": "https://roboticsconference.org/2024/program/papers/90/"
+        },
+        {
+          "title": "Gerkey and Matarić — A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems (2004)",
+          "url": "https://doi.org/10.1177/0278364904045564"
+        },
+        {
+          "title": "Brambilla et al. — Swarm robotics: a review from the swarm engineering perspective (2013)",
+          "url": "https://doi.org/10.1007/s11721-012-0075-2"
+        },
+        {
+          "title": "Meng et al. — Robotic Ultra-Long-Horizon Manipulation Skills via Human-Guided Lifelong Code Generation (2026)",
+          "url": "https://portal.fis.tum.de/en/publications/robotic-ultra-long-horizon-manipulation-skills-via-human-guided-l/"
         }
       ],
       "sections": [
@@ -5591,6 +5703,60 @@
             103,
             203,
             204
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIII. De la programmation par démonstration à l'apprentissage",
+            "en": "XXXIII. From programming by demonstration to learning"
+          },
+          "body": {
+            "fr": "Les synthèses de 2009 et 2020 documentent le développement de l'apprentissage à partir d'exemples humains. Le travail de Ross et al. (2011) formalise une difficulté des décisions séquentielles: les observations ultérieures dépendent du comportement précédent. La distinction entre reproduction de trajectoire, apprentissage de politique et correction contextualisée constitue un jalon méthodologique. Ce passage ne rend pas les automates programmés obsolètes pour les tâches stables.",
+            "en": "Surveys from 2009 and 2020 document learning from human examples. Ross et al. (2011) formalise a sequential decision difficulty: later observations depend on previous behaviour. Distinguishing trajectory reproduction, policy learning and contextual correction is a methodological milestone. This transition does not make programmed automata obsolete for stable tasks."
+          },
+          "refs": [
+            205,
+            206,
+            207
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIV. L'atelier artistique comme terrain de recherche robotique",
+            "en": "XXXIV. The artistic workshop as a robotics research setting"
+          },
+          "body": {
+            "fr": "Les travaux sur sculpture robotisée de l'argile (2021–2022), finition interactive (2024), nettoyage instrumenté (2025) et co-création de peinture Delft Blue (2026) illustrent des rapprochements distincts entre fabrication, perception et intervention humaine. L'article Co-Blauw est une contribution HRI Companion, non preuve de maîtrise générale de la peinture. Les résultats doivent être lus dans leurs conditions expérimentales; aucun lien historique direct n'est supposé avec les confréries antiques.",
+            "en": "Research on robotic clay sculpting (2021–2022), interactive finishing (2024), instrumented cleaning (2025) and Delft Blue painting co-creation (2026) illustrates distinct intersections of fabrication, perception and human intervention. Co-Blauw is an HRI Companion contribution, not evidence of general painting mastery. Results must be read within their experimental conditions; no direct historical link to ancient craft associations is presumed."
+          },
+          "refs": [
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXV. Auto-modélisation, simulation et apprentissage incarné",
+            "en": "XXXV. Self-modelling, simulation and embodied learning"
+          },
+          "body": {
+            "fr": "L'expérience de Bongard et al. (2006), les études de transfert simulation-réalité de 2017–2018 et les travaux Open X-Embodiment et Octo de 2024 documentent des développements distincts. L'article Dreamer de 2025 et les notices de 2026 prolongent l'étude des modèles internes et de l'apprentissage continu. Distinguer benchmark numérique, démonstration sur robot et usage durable en atelier. Aucune de ces étapes ne démontre à elle seule une intelligence incarnée générale ou une transmission intégrale du savoir artisanal.",
+            "en": "Bongard et al.'s 2006 experiment, sim-to-real studies from 2017–2018 and 2024 Open X-Embodiment and Octo work document distinct developments. The 2025 Dreamer paper and 2026 records extend study of internal models and continual learning. Distinguish digital benchmark, robot demonstration and durable workshop use. None alone demonstrates general embodied intelligence or complete craft-knowledge transfer."
+          },
+          "refs": [
+            220,
+            223,
+            224,
+            225,
+            227,
+            228,
+            229,
+            232
           ]
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "version": "0.2.8",
+  "version": "0.2.9",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–VI : origines, cinématique, horlogerie, énergie, commande, mécatronique et morphologies souples.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–VI: origins, kinematics, horology, energy, control, mechatronics and soft morphologies."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–VII : origines, cinématique, horlogerie, énergie, commande, mécatronique, morphologies souples et apprentissage incarné.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–VII: origins, kinematics, horology, energy, control, mechatronics, soft morphologies and embodied learning."
       },
       "heritage": [
         {
@@ -21336,6 +21336,358 @@
             {
               "title": "Soft robotics: what's next in bioinspired design and applications of soft robots? (2026)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/40939621/"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-craft-record",
+          "title": {
+            "fr": "Acquisition du geste artisanal et provenance",
+            "en": "Craft skill capture and provenance"
+          },
+          "body": {
+            "fr": "Une démonstration est un épisode documenté: intention, matériau et état initial, geste observé, résultat et appréciation du praticien. Les mesures de trajectoire, contact et évolution de surface sont complémentaires; une vidéo seule ne révèle pas les efforts ni les critères tactiles. Pour la peinture sur céramique, l'argile et le polissage d'éprouvettes, distinguer invariants de la tâche et variations stylistiques. Préserver consentement, attribution, droits d'usage, métadonnées et conditions de capture. Les sources 2022–2026 démontrent des tâches circonscrites; elles ne démontrent pas le transfert complet d'un métier. Aucun enregistrement d'artisan réalisé ici.",
+            "en": "A demonstration is a documented episode: intention, material and initial state, observed gesture, outcome and practitioner assessment. Trajectory, contact and surface evolution measurements are complementary; video alone does not reveal forces or tactile criteria. For ceramic painting, clay and polishing coupons, distinguish task invariants from stylistic variation. Preserve consent, attribution, usage rights, metadata and capture conditions. Sources from 2022–2026 demonstrate bounded tasks, not complete transfer of a craft. No artisan recordings made here."
+          },
+          "sources": [
+            {
+              "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772"
+            },
+            {
+              "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+              "url": "https://doi.org/10.1146/ANNUREV-CONTROL-100819-063206"
+            },
+            {
+              "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+              "url": "https://doi.org/10.1145/3559400.3562003"
+            },
+            {
+              "title": "Co-Blauw: An Experimental Human-Robot Co-creation Method for Ceramic Tile Painting (2026)",
+              "url": "https://research.tudelft.nl/en/publications/co-blauw-an-experimental-human-robot-co-creation-method-for-ceram-2/"
+            },
+            {
+              "title": "Human-Robot Interactive Skill Learning and Correction for Polishing (2024)",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10591435"
+            },
+            {
+              "title": "Few-Shot Learning of a Force-Based Industrial Cleaning Process using an Instrumented Tool (2025)",
+              "url": "https://doi.org/10.1016/j.ifacol.2025.10.147"
+            },
+            {
+              "title": "Learning from Demonstration for Robotic Deburring and Polishing: A Systematic Mapping Study (2026)",
+              "url": "https://www.mdpi.com/2504-4494/10/8/293"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-imitation",
+          "title": {
+            "fr": "Imitation, apprentissage supervisé et généralisation",
+            "en": "Imitation, supervised learning and generalisation"
+          },
+          "body": {
+            "fr": "L'apprentissage par imitation exploite des exemples associant observations et comportements. Les observations successives dépendent des actions précédentes, ce qui distingue une tâche séquentielle d'une classification indépendante. Les travaux de Ross et al. (2011), ALOHA (2023) et Diffusion Policy illustrent des familles de méthodes différentes. Comparer couverture des données, erreurs hors distribution, qualité des évaluations et dépendance au matériel. Une politique apprise sur une tâche de manipulation n'est pas une compétence universelle. Applications retenues: manipulation douce de textiles et objets non dangereux, peinture et présentation d'œuvres. Aucun entraînement de politique exécuté.",
+            "en": "Imitation learning uses examples associating observations and behaviour. Successive observations depend on previous actions, unlike independent classification. Ross et al. (2011), ALOHA (2023) and Diffusion Policy illustrate distinct method families. Compare data coverage, out-of-distribution errors, evaluation quality and hardware dependence. A learned manipulation policy is not a universal skill. Selected applications: gentle handling of textiles and harmless objects, painting and artwork display. No policy training performed."
+          },
+          "sources": [
+            {
+              "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772"
+            },
+            {
+              "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+              "url": "https://doi.org/10.1146/ANNUREV-CONTROL-100819-063206"
+            },
+            {
+              "title": "Ross, Gordon and Bagnell — A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (2011)",
+              "url": "https://proceedings.mlr.press/v15/ross11a.html"
+            },
+            {
+              "title": "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (2023)",
+              "url": "https://www.roboticsproceedings.org/rss19/p016.html"
+            },
+            {
+              "title": "Chi et al. — Diffusion policy: Visuomotor policy learning via action diffusion",
+              "url": "https://journals.sagepub.com/doi/full/10.1177/02783649241273668"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-multimodal",
+          "title": {
+            "fr": "Perception multimodale et contact avec la matière",
+            "en": "Multimodal perception and material contact"
+          },
+          "body": {
+            "fr": "Vision, toucher, proprioception et mesures de déformation renseignent des aspects distincts d'un processus. Une représentation tactile peut dépendre de l'élastomère, du capteur et de son état d'usure. Les projets Sparsh et AnyTouch étudient les représentations tactiles; Rosetta Touch est une prépublication récente sur mesures de contact appariées entre capteurs. Pour un support de verre ou une éprouvette de céramique, définir la grandeur à observer, la référence métrologique et les limites de généralisation. Les données manquantes doivent rester identifiables, non être interprétées comme absence de contact. Aucun capteur ni modèle testé.",
+            "en": "Vision, touch, proprioception and deformation measurements inform distinct aspects of a process. Tactile representations can depend on elastomer, sensor and wear state. Sparsh and AnyTouch investigate tactile representations; Rosetta Touch is a recent preprint on matched cross-sensor contact measurements. For a glass support or ceramic coupon, define the measurand, metrological reference and generalisation limits. Missing data must remain identifiable rather than be interpreted as absence of contact. No sensor or model tested."
+          },
+          "sources": [
+            {
+              "title": "Sparsh — Self-supervised touch representations for vision-based tactile sensing",
+              "url": "https://github.com/facebookresearch/sparsh"
+            },
+            {
+              "title": "AnyTouch — Learning Unified Static-Dynamic Representation across Multiple Visuo-tactile Sensors",
+              "url": "https://gewu-lab.github.io/AnyTouch/"
+            },
+            {
+              "title": "Rosetta Touch: a force-matched tactile dataset across sensors (2026)",
+              "url": "https://arxiv.org/abs/2611.41552"
+            },
+            {
+              "title": "NIST — Using Full Pose Measurement for Serial Robot Calibration (2022)",
+              "url": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-body-model",
+          "title": {
+            "fr": "Modèles internes du corps et auto-observation",
+            "en": "Internal body models and self-observation"
+          },
+          "body": {
+            "fr": "Un modèle interne peut représenter géométrie, propriétés mécaniques, état des capteurs et incertitudes. Un modèle appris ne constitue pas une anatomie exacte ni une représentation consciente. L'expérience de Bongard et al. (2006) illustre la possibilité d'inférer des propriétés de structure à partir de relations entre action et sensation dans un dispositif expérimental spécifique. L'étalonnage géométrique du NIST fournit une référence distincte fondée sur la mesure. Pour les instruments d'atelier, séparer dérive mesurée, erreur de modèle et hypothèse de dommage. Ne pas assimiler adaptation démontrée et aptitude universelle à poursuivre une tâche en cas de panne.",
+            "en": "An internal model may represent geometry, mechanical properties, sensor state and uncertainty. A learned model is neither exact anatomy nor conscious representation. Bongard et al. (2006) illustrate inference of structural properties from action–sensation relationships on a specific experimental device. NIST geometric calibration provides a distinct measurement-based reference. For workshop instruments distinguish measured drift, model error and damage hypotheses. Demonstrated adaptation is not universal ability to continue a task after failure."
+          },
+          "sources": [
+            {
+              "title": "Bongard, Zykov and Lipson — Resilient machines through continuous self-modeling (2006)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17110570/"
+            },
+            {
+              "title": "NIST — Using Full Pose Measurement for Serial Robot Calibration (2022)",
+              "url": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-reinforcement",
+          "title": {
+            "fr": "Apprentissage par renforcement et spécification des objectifs",
+            "en": "Reinforcement learning and objective specification"
+          },
+          "body": {
+            "fr": "L'apprentissage par renforcement étudie les décisions séquentielles et leurs conséquences. La récompense est une représentation partielle d'un objectif, non une garantie de qualité. Une œuvre peut satisfaire une métrique géométrique tout en étant jugée inadéquate par l'artisan. Distinguer critères de qualité, contraintes non négociables, mesures de coût et jugement esthétique. Comparer dans des environnements pédagogiques isolés les effets de spécifications différentes, sans déployer de politique apprise sur un équipement réel. Le manuel de Sutton et Barto expose les fondements; Dreamer illustre un autre axe, fondé sur les modèles du monde.",
+            "en": "Reinforcement learning studies sequential decisions and their consequences. A reward partially represents an objective, not guaranteed quality. Artwork may satisfy a geometric metric yet be judged unsuitable by a craft practitioner. Distinguish quality criteria, non-negotiable constraints, cost measurements and aesthetic judgement. Compare effects of different specifications in isolated educational environments without deploying learned policies on real equipment. Sutton and Barto cover the foundations; Dreamer illustrates a distinct world-model direction."
+          },
+          "sources": [
+            {
+              "title": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+              "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2"
+            },
+            {
+              "title": "Hafner et al. — Mastering diverse control tasks through world models (2025)",
+              "url": "https://doi.org/10.1038/s41586-025-08744-2"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-world-models",
+          "title": {
+            "fr": "Modèles du monde physique et prédiction",
+            "en": "Physical world models and prediction"
+          },
+          "body": {
+            "fr": "Un modèle du monde estime certaines conséquences possibles d'une action à partir d'observations et d'un état représenté. Les modèles physiques explicites et les modèles appris ont des hypothèses et des erreurs différentes. Dreamer (2025) démontre l'utilisation de modèles appris sur des ensembles de tâches; ses performances ne prouvent pas la compréhension exhaustive des matériaux artisanaux. Pour le modelage de l'argile, distinguer prédiction de forme, déformation irréversible, humidité et phénomènes non observés. Documenter horizon de validité, incertitude et écart entre prédiction et mesure; ne pas transformer une sortie plausible en résultat expérimental.",
+            "en": "A world model estimates some possible consequences of action from observations and represented state. Explicit physics models and learned models have different assumptions and errors. Dreamer (2025) demonstrates learned models across task sets; performance does not establish exhaustive understanding of craft materials. In clay modelling distinguish shape prediction, irreversible deformation, moisture and unobserved phenomena. Record validity horizon, uncertainty and prediction–measurement discrepancy; plausible output is not experimental evidence."
+          },
+          "sources": [
+            {
+              "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+              "url": "https://doi.org/10.1145/3559400.3562003"
+            },
+            {
+              "title": "Stylized robotic clay sculpting (2021)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0097849321000959"
+            },
+            {
+              "title": "Hafner et al. — Mastering diverse control tasks through world models (2025)",
+              "url": "https://doi.org/10.1038/s41586-025-08744-2"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-simreal",
+          "title": {
+            "fr": "Transfert simulation-réalité et limites de validité",
+            "en": "Simulation-to-reality transfer and validity limits"
+          },
+          "body": {
+            "fr": "Un simulateur est une approximation; le transfert dépend des phénomènes représentés et de leur domaine de validité. Les travaux de Tobin et Peng distinguent variations de rendu et de dynamique; la revue de 2022 expose les compromis. Les essais virtuels réduisent certains coûts de recherche sans supprimer la nécessité de comparer aux observations physiques. Pour les matériaux artisanaux, conserver distinction entre propriétés mesurées, estimées et supposées; documenter écart de géométrie, frottement, humidité et conditions de contact. Un résultat virtuel doit être identifié comme tel. Aucun simulateur ni transfert matériel exécuté.",
+            "en": "A simulator is an approximation; transfer depends on represented phenomena and validity domain. Tobin and Peng distinguish rendering and dynamics variations; the 2022 review covers trade-offs. Virtual tests reduce some research costs without removing comparison with physical observations. For craft materials distinguish measured, estimated and assumed properties; record discrepancies in geometry, friction, moisture and contact conditions. Virtual results must be identified as such. No simulator or hardware transfer performed."
+          },
+          "sources": [
+            {
+              "title": "Tobin et al. — Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World (2017)",
+              "url": "https://arxiv.org/abs/1703.06907"
+            },
+            {
+              "title": "Peng et al. — Sim-to-Real Transfer of Robotic Control with Dynamics Randomization (2018)",
+              "url": "https://ieeexplore.ieee.org/document/8460528"
+            },
+            {
+              "title": "Robot Learning From Randomized Simulations: A Review (2022)",
+              "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2022.799893/full"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-continual",
+          "title": {
+            "fr": "Apprentissage continu, mémoire et régression",
+            "en": "Continual learning, memory and regression"
+          },
+          "body": {
+            "fr": "L'acquisition de nouvelles tâches peut modifier les compétences déjà apprises, phénomène notamment décrit comme oubli catastrophique. LIBERO propose un benchmark de transfert de connaissances en manipulation. Les résultats d'un benchmark dépendent du protocole, des tâches et des critères de succès. Pour une bibliothèque de gestes, conserver versions, provenance, restrictions d'usage et résultats séparés par famille de tâches. Une nouvelle version doit être comparée aux anciennes sur des cas indépendants; aucune mise à jour autonome sur machine n'est présumée. La notice TUM de décembre 2026 documente une piste d'apprentissage guidé, sans extrapolation de ses performances.",
+            "en": "Learning new tasks can change previously learned skills, a phenomenon including catastrophic forgetting. LIBERO benchmarks knowledge transfer in manipulation. Benchmark results depend on protocol, tasks and success criteria. A craft-skill library should preserve versions, provenance, usage restrictions and results by task family. Compare new and previous versions on independent cases; no autonomous machine update is assumed. The December 2026 TUM record documents a guided-learning direction without extrapolating performance."
+          },
+          "sources": [
+            {
+              "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning (2023)",
+              "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html"
+            },
+            {
+              "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models (2024)",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10611477/footnotes"
+            },
+            {
+              "title": "Octo: An Open-Source Generalist Robot Policy (2024)",
+              "url": "https://roboticsconference.org/2024/program/papers/90/"
+            },
+            {
+              "title": "Meng et al. — Robotic Ultra-Long-Horizon Manipulation Skills via Human-Guided Lifelong Code Generation (2026)",
+              "url": "https://portal.fis.tum.de/en/publications/robotic-ultra-long-horizon-manipulation-skills-via-human-guided-l/"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-embodied-models",
+          "title": {
+            "fr": "Modèles généralistes incarnés et transfert entre morphologies",
+            "en": "Generalist embodied models and cross-morphology transfer"
+          },
+          "body": {
+            "fr": "Open X-Embodiment et Octo documentent des tentatives de mutualisation de données et de politiques entre robots. La standardisation des formats facilite la comparaison mais ne garantit ni compatibilité des actions ni équivalence des capteurs. Distinguer modèle vision-langage, politique d'action et contrôleur physique; leur intégration peut introduire des erreurs propres. Les architectures généralistes sont évaluées sur des tâches définies, non sur la totalité des métiers. Pour Lux Ferox, l'intérêt documentaire porte sur les ontologies des gestes, les repères, les unités, les licences et la comparabilité des observations. Aucun modèle téléchargé, ajusté ou exécuté.",
+            "en": "Open X-Embodiment and Octo document attempts to share data and policies across robots. Standardised formats aid comparison but guarantee neither action compatibility nor sensor equivalence. Distinguish vision-language model, action policy and physical controller; integration can introduce separate errors. Generalist architectures are assessed on defined tasks, not all crafts. Lux Ferox's documentary interest concerns gesture ontologies, frames, units, licences and observation comparability. No model downloaded, adapted or executed."
+          },
+          "sources": [
+            {
+              "title": "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (2023)",
+              "url": "https://www.roboticsproceedings.org/rss19/p016.html"
+            },
+            {
+              "title": "Chi et al. — Diffusion policy: Visuomotor policy learning via action diffusion",
+              "url": "https://journals.sagepub.com/doi/full/10.1177/02783649241273668"
+            },
+            {
+              "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models (2024)",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10611477/footnotes"
+            },
+            {
+              "title": "Octo: An Open-Source Generalist Robot Policy (2024)",
+              "url": "https://roboticsconference.org/2024/program/papers/90/"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-collective",
+          "title": {
+            "fr": "Intelligence distribuée et coordination collective",
+            "en": "Distributed intelligence and collective coordination"
+          },
+          "body": {
+            "fr": "Distinguer répartition de tâches, coordination de ressources, communication d'état et organisation collective. La taxonomie de Gerkey et Matarić et la revue de Brambilla et al. apportent un cadre historique et scientifique. Dans un atelier numérique, des agents documentaires peuvent répartir indexation, traduction, contrôle de provenance et revue de résultats. L'émergence d'un comportement collectif n'implique pas une compréhension partagée. Les applications physiques doivent être évaluées séparément des flux logiciels; aucune coordination de robots mobiles ou plateforme collective n'est implémentée ici.",
+            "en": "Distinguish task allocation, resource coordination, state communication and collective organisation. Gerkey and Matarić's taxonomy and Brambilla et al.'s review provide historical and scientific context. In a digital workshop, documentary agents can divide indexing, translation, provenance checking and result review. Emergent collective behaviour does not imply shared understanding. Physical applications require evaluation separate from software workflows; no mobile robot coordination or collective platform is implemented here."
+          },
+          "sources": [
+            {
+              "title": "Gerkey and Matarić — A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems (2004)",
+              "url": "https://doi.org/10.1177/0278364904045564"
+            },
+            {
+              "title": "Brambilla et al. — Swarm robotics: a review from the swarm engineering perspective (2013)",
+              "url": "https://doi.org/10.1007/s11721-012-0075-2"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-calibration",
+          "title": {
+            "fr": "Calibration, adaptation et qualité du geste",
+            "en": "Calibration, adaptation and gesture quality"
+          },
+          "body": {
+            "fr": "La calibration établit une relation entre indications et références sous conditions définies; l'adaptation change un modèle ou comportement. Ne pas confondre les deux. Les études de calibration géométrique et d'auto-modélisation montrent des possibilités distinctes. Dans un projet de sculpture cinétique ou de peinture sur céramique, documenter état de l'instrument, conditions de mesure, qualité de surface, régularité et appréciation artistique. Les déviations doivent pouvoir être examinées par un praticien. Toute validation physique reste à effectuer sur une tâche et un environnement spécifiés.",
+            "en": "Calibration establishes a relationship between indications and references under defined conditions; adaptation changes a model or behaviour. Do not conflate the two. Geometric calibration and self-modelling studies show distinct possibilities. In kinetic sculpture or ceramic painting projects, document instrument state, measurement conditions, surface quality, regularity and artistic assessment. Deviations must remain reviewable by a practitioner. Physical validation remains to be performed on a specified task and environment."
+          },
+          "sources": [
+            {
+              "title": "Co-Blauw: An Experimental Human-Robot Co-creation Method for Ceramic Tile Painting (2026)",
+              "url": "https://research.tudelft.nl/en/publications/co-blauw-an-experimental-human-robot-co-creation-method-for-ceram-2/"
+            },
+            {
+              "title": "Human-Robot Interactive Skill Learning and Correction for Polishing (2024)",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10591435"
+            },
+            {
+              "title": "Bongard, Zykov and Lipson — Resilient machines through continuous self-modeling (2006)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17110570/"
+            },
+            {
+              "title": "NIST — Using Full Pose Measurement for Serial Robot Calibration (2022)",
+              "url": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration"
+            }
+          ]
+        },
+        {
+          "id": "adaptive-tacit",
+          "title": {
+            "fr": "Formalisation du savoir tacite et corpus transmissible",
+            "en": "Formalising tacit knowledge and transferable corpora"
+          },
+          "body": {
+            "fr": "Le savoir tacite comprend des discriminations perceptives, des anticipations et des choix contextualisés difficiles à verbaliser. Un corpus de recherche doit distinguer observation brute, annotation, hypothèse sur le geste, règle explicitée et résultat vérifié. Pour l'argile, la peinture et la finition d'éprouvettes, conserver les variantes de matière, l'intention et le retour critique du praticien, sans présumer une recette universelle. Mesurer séparément fidélité géométrique, qualité de surface et appréciation esthétique. Une contribution artisanale doit rester attribuée et consentie; l'IA facilite l'analyse sans remplacer automatiquement l'expertise. Aucun corpus de démonstrations personnel ni compétence robotique acquise dans cette campagne.",
+            "en": "Tacit knowledge includes perceptual discriminations, anticipation and context-dependent choices difficult to verbalise. A research corpus should distinguish raw observation, annotation, gesture hypothesis, explicit rule and verified result. For clay, painting and finishing coupons, preserve material variation, intention and practitioner criticism without assuming a universal recipe. Assess geometric fidelity, surface quality and aesthetic judgement separately. Craft contributions must remain attributed and consensual; AI facilitates analysis without automatically replacing expertise. No personal demonstration corpus or robotic skill acquired in this campaign."
+          },
+          "sources": [
+            {
+              "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772"
+            },
+            {
+              "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+              "url": "https://doi.org/10.1146/ANNUREV-CONTROL-100819-063206"
+            },
+            {
+              "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+              "url": "https://doi.org/10.1145/3559400.3562003"
+            },
+            {
+              "title": "Demo paper: Craft-inspired digital fabrication with a study of interactive robotic clay carving (2022)",
+              "url": "https://doi.org/10.1145/3559400.3565597"
+            },
+            {
+              "title": "Stylized robotic clay sculpting (2021)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0097849321000959"
+            },
+            {
+              "title": "Co-Blauw: An Experimental Human-Robot Co-creation Method for Ceramic Tile Painting (2026)",
+              "url": "https://research.tudelft.nl/en/publications/co-blauw-an-experimental-human-robot-co-creation-method-for-ceram-2/"
+            },
+            {
+              "title": "Few-Shot Learning of a Force-Based Industrial Cleaning Process using an Instrumented Tool (2025)",
+              "url": "https://doi.org/10.1016/j.ifacol.2025.10.147"
+            },
+            {
+              "title": "Learning from Demonstration for Robotic Deburring and Polishing: A Systematic Mapping Study (2026)",
+              "url": "https://www.mdpi.com/2504-4494/10/8/293"
+            },
+            {
+              "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning (2023)",
+              "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html"
             }
           ]
         }
@@ -23991,6 +24343,370 @@
           "description": {
             "fr": "Feuille de route sur conception et applications.",
             "en": "Roadmap for design and applications."
+          }
+        },
+        {
+          "id": "adaptive-source-1",
+          "title": "Argall et al. — A survey of robot learning from demonstration (2009)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0921889008001772",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Taxonomie de l'apprentissage par démonstration.",
+            "en": "Taxonomy of learning from demonstration."
+          }
+        },
+        {
+          "id": "adaptive-source-2",
+          "title": "Recent Advances in Robot Learning from Demonstration (2020)",
+          "url": "https://doi.org/10.1146/ANNUREV-CONTROL-100819-063206",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Revue des représentations et méthodes d'apprentissage.",
+            "en": "Review of representations and learning methods."
+          }
+        },
+        {
+          "id": "adaptive-source-3",
+          "title": "Ross, Gordon and Bagnell — A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (2011)",
+          "url": "https://proceedings.mlr.press/v15/ross11a.html",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Dépendance séquentielle des observations et décalage de distribution.",
+            "en": "Sequential dependence of observations and distribution shift."
+          }
+        },
+        {
+          "id": "adaptive-source-4",
+          "title": "Craft-Inspired Digital Fabrication: A Study of Interactive Robotic Clay Carving (2022)",
+          "url": "https://doi.org/10.1145/3559400.3562003",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Étude de fabrication interactive sur argile.",
+            "en": "Interactive clay fabrication study."
+          }
+        },
+        {
+          "id": "adaptive-source-5",
+          "title": "Demo paper: Craft-inspired digital fabrication with a study of interactive robotic clay carving (2022)",
+          "url": "https://doi.org/10.1145/3559400.3565597",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Démonstration associée; distincte de l'article principal.",
+            "en": "Associated demonstration; distinct from the main paper."
+          }
+        },
+        {
+          "id": "adaptive-source-6",
+          "title": "Stylized robotic clay sculpting (2021)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0097849321000959",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Formalisation de styles et fabrication sculpturale.",
+            "en": "Formalisation of styles and sculptural fabrication."
+          }
+        },
+        {
+          "id": "adaptive-source-7",
+          "title": "Co-Blauw: An Experimental Human-Robot Co-creation Method for Ceramic Tile Painting (2026)",
+          "url": "https://research.tudelft.nl/en/publications/co-blauw-an-experimental-human-robot-co-creation-method-for-ceram-2/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Co-création de carreaux peints et apprentissage kinesthésique; communication HRI Companion.",
+            "en": "Co-creation of painted tiles and kinesthetic teaching; HRI Companion contribution."
+          }
+        },
+        {
+          "id": "adaptive-source-8",
+          "title": "Human-Robot Interactive Skill Learning and Correction for Polishing (2024)",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10591435",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Recherche sur apprentissage et correction en finition de surface.",
+            "en": "Research on learning and correction in surface finishing."
+          }
+        },
+        {
+          "id": "adaptive-source-9",
+          "title": "Few-Shot Learning of a Force-Based Industrial Cleaning Process using an Instrumented Tool (2025)",
+          "url": "https://doi.org/10.1016/j.ifacol.2025.10.147",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Captation de démonstrations de nettoyage de surface.",
+            "en": "Capture of surface-cleaning demonstrations."
+          }
+        },
+        {
+          "id": "adaptive-source-10",
+          "title": "Learning from Demonstration for Robotic Deburring and Polishing: A Systematic Mapping Study (2026)",
+          "url": "https://www.mdpi.com/2504-4494/10/8/293",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Cartographie bibliographique des procédés de finition; non validation de tous les résultats cités.",
+            "en": "Literature mapping of finishing processes; not validation of all cited results."
+          }
+        },
+        {
+          "id": "adaptive-source-11",
+          "title": "Zhao et al. — Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (2023)",
+          "url": "https://www.roboticsproceedings.org/rss19/p016.html",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Étude ALOHA sur la manipulation bimanuelle.",
+            "en": "ALOHA study of bimanual manipulation."
+          }
+        },
+        {
+          "id": "adaptive-source-12",
+          "title": "Chi et al. — Diffusion policy: Visuomotor policy learning via action diffusion",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/02783649241273668",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Version étendue de l'article de conférence 2023.",
+            "en": "Extended version of the 2023 conference paper."
+          }
+        },
+        {
+          "id": "adaptive-source-13",
+          "title": "Sparsh — Self-supervised touch representations for vision-based tactile sensing",
+          "url": "https://github.com/facebookresearch/sparsh",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Dépôt de recherche et données tactiles; version évolutive, non exécuté.",
+            "en": "Research repository and tactile data; moving version, not executed."
+          }
+        },
+        {
+          "id": "adaptive-source-14",
+          "title": "AnyTouch — Learning Unified Static-Dynamic Representation across Multiple Visuo-tactile Sensors",
+          "url": "https://gewu-lab.github.io/AnyTouch/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Projet de recherche sur représentations inter-capteurs.",
+            "en": "Research project on cross-sensor representations."
+          }
+        },
+        {
+          "id": "adaptive-source-15",
+          "title": "Rosetta Touch: a force-matched tactile dataset across sensors (2026)",
+          "url": "https://arxiv.org/abs/2611.41552",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Prépublication du 1er décembre 2026; données inter-capteurs, statut non évalué par les pairs non exclu.",
+            "en": "Preprint of 1 December 2026; cross-sensor data, peer review not established."
+          }
+        },
+        {
+          "id": "adaptive-source-16",
+          "title": "Bongard, Zykov and Lipson — Resilient machines through continuous self-modeling (2006)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17110570/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Étude de l'auto-modélisation sur un robot expérimental.",
+            "en": "Self-modelling study on an experimental robot."
+          }
+        },
+        {
+          "id": "adaptive-source-17",
+          "title": "NIST — Using Full Pose Measurement for Serial Robot Calibration (2022)",
+          "url": "https://www.nist.gov/publications/using-full-pose-measurement-serial-robot-calibration",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Étalonnage géométrique et repères de mesure.",
+            "en": "Geometric calibration and measurement frames."
+          }
+        },
+        {
+          "id": "adaptive-source-18",
+          "title": "Sutton and Barto — Reinforcement Learning: An Introduction, second edition (2018)",
+          "url": "https://mitpress.ublish.com/book/reinforcement-learning-an-introduction-2",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Fondements de l'apprentissage par renforcement; notice de l'éditeur.",
+            "en": "Reinforcement learning foundations; publisher record."
+          }
+        },
+        {
+          "id": "adaptive-source-19",
+          "title": "Hafner et al. — Mastering diverse control tasks through world models (2025)",
+          "url": "https://doi.org/10.1038/s41586-025-08744-2",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Article Dreamer sur modèles appris et prédiction.",
+            "en": "Dreamer paper on learned models and prediction."
+          }
+        },
+        {
+          "id": "adaptive-source-20",
+          "title": "Tobin et al. — Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World (2017)",
+          "url": "https://arxiv.org/abs/1703.06907",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Variation des paramètres visuels; prépublication du travail IROS.",
+            "en": "Variation of visual parameters; preprint of IROS work."
+          }
+        },
+        {
+          "id": "adaptive-source-21",
+          "title": "Peng et al. — Sim-to-Real Transfer of Robotic Control with Dynamics Randomization (2018)",
+          "url": "https://ieeexplore.ieee.org/document/8460528",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Étude de transfert pour manipulation d'objet.",
+            "en": "Transfer study for object manipulation."
+          }
+        },
+        {
+          "id": "adaptive-source-22",
+          "title": "Robot Learning From Randomized Simulations: A Review (2022)",
+          "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2022.799893/full",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Synthèse des limites et méthodes de transfert.",
+            "en": "Review of transfer methods and limitations."
+          }
+        },
+        {
+          "id": "adaptive-source-23",
+          "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning (2023)",
+          "url": "https://papers.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Benchmark de transfert et apprentissage continu en manipulation.",
+            "en": "Benchmark for transfer and continual manipulation learning."
+          }
+        },
+        {
+          "id": "adaptive-source-24",
+          "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models (2024)",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10611477/footnotes",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Données standardisées de manipulation et transfert entre robots.",
+            "en": "Standardised manipulation data and cross-robot transfer."
+          }
+        },
+        {
+          "id": "adaptive-source-25",
+          "title": "Octo: An Open-Source Generalist Robot Policy (2024)",
+          "url": "https://roboticsconference.org/2024/program/papers/90/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Politique robotique multi-tâches; généralité limitée aux évaluations publiées.",
+            "en": "Multitask robotic policy; generality bounded by published evaluations."
+          }
+        },
+        {
+          "id": "adaptive-source-26",
+          "title": "Gerkey and Matarić — A Formal Analysis and Taxonomy of Task Allocation in Multi-Robot Systems (2004)",
+          "url": "https://doi.org/10.1177/0278364904045564",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Taxonomie d'allocation de tâches; application au flux documentaire et à l'atelier.",
+            "en": "Task allocation taxonomy; application to documentary and workshop workflows."
+          }
+        },
+        {
+          "id": "adaptive-source-27",
+          "title": "Brambilla et al. — Swarm robotics: a review from the swarm engineering perspective (2013)",
+          "url": "https://doi.org/10.1007/s11721-012-0075-2",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Revue des comportements collectifs; contexte scientifique.",
+            "en": "Review of collective behaviours; scientific context."
+          }
+        },
+        {
+          "id": "adaptive-source-28",
+          "title": "Meng et al. — Robotic Ultra-Long-Horizon Manipulation Skills via Human-Guided Lifelong Code Generation (2026)",
+          "url": "https://portal.fis.tum.de/en/publications/robotic-ultra-long-horizon-manipulation-skills-via-human-guided-l/",
+          "kind": {
+            "fr": "Référence de campagne VII",
+            "en": "Campaign VII reference"
+          },
+          "description": {
+            "fr": "Notice institutionnelle d'article de décembre 2026 sur apprentissage guidé.",
+            "en": "Institutional record for December 2026 paper on guided learning."
           }
         }
       ]
