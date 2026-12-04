@@ -1,3 +1,4 @@
+import experimental_api
 """Public research and technology pages, provenance-aware static indexes."""
 from html import escape as h
 import json, hashlib, re
@@ -54,6 +55,7 @@ def make_public_index(out,r,idx,data):
     return public
 def manifest(out,version):
     names=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','llms.txt','technical-library/index.json']
+    names.extend(experimental_api.FILES)
     files=[]
     for name in names:
         b=(out/name).read_bytes()
@@ -89,6 +91,7 @@ def render(l,s,r,public,local,d):
         return filter_panel(l,parts,[(k,v[0 if fr else 1]) for k,v in labels.items()],"Type" if fr else "Type")
     if s=='ai/data':
         files=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','data-manifest.json','llms.txt']
+        files.extend(experimental_api.FILES)
         rows=''.join(f'<li><a href="{h(local(d,x))}">{h(x)}</a></li>' for x in files)
         msg=('Le portail expose des fichiers statiques en lecture seule. Le manifeste SHA-256 permet de comparer les octets téléchargés à ceux du registre publié ; il ne constitue pas une signature ni une attestation d’identité. Aucun MCP, modèle hébergé ou service d’exécution distant n’est disponible.' if fr else 'The portal exposes read-only static files. The SHA-256 manifest compares downloaded bytes with published records; it is neither a signature nor an identity attestation. No MCP, hosted model or remote execution service is available.')
         return f'<section class="section"><p class="scope-note">{h(msg)}</p><ul>{rows}</ul><h2>{"Vérification locale" if fr else "Local verification"}</h2><pre><code>sha256sum research.json</code></pre><p>{"Comparer le résultat au champ sha256 dans data-manifest.json." if fr else "Compare the result with the sha256 field in data-manifest.json."}</p></section>'
