@@ -11,6 +11,10 @@ def load(root,out):
     for e in data['experience']:
         assert e['end'] is None or e['end']>=e['start']
         assert all(e['role'][l] and all(x[l] for x in e['details']) for l in ('fr','en'))
+    for e in data['experience']:
+        if 'context' in e:
+            assert e['context']['status']=='institutional-context-not-employment-verification'
+            assert all(s['url'].startswith('https://') for s in e['context']['sources'])
     for skill in data['expertise']:
         assert set(skill['evidence'])<=ids
     (out/'craft-profile.json').write_bytes((root/'craft-profile.json').read_bytes())
@@ -29,10 +33,16 @@ def render(l,data,d,local):
     for e in data['experience']:
         details=''.join(f'<li>{h(x[l])}</li>' for x in e['details'])
         place=' · '+h(e['place']) if e['place'] else ''
-        body+=f'<li id="career-{h(e["id"])}"><span class="kicker">{h(period(l,e))}{place}</span><h3>{h(e["organization"])}</h3><p><strong>{h(e["role"][l])}</strong></p><ul>{details}</ul><p class="muted">{links(l,e["related"],d,local)}</p></li>'
-    body+='</ol><h2>'+('Domaines d’expertise' if fr else 'Areas of expertise')+'</h2><div class="grid">'
+        context=''
+        if e.get('context'):
+            c=e['context']
+            sources=' · '.join(f'<a href="{h(s["url"])}">{h(s["title"])}</a>' for s in c['sources'])
+            context=f'<div class="scope-note"><strong>{"Contexte institutionnel" if fr else "Institutional context"}</strong><p>{h(c["text"][l])}</p><p>{sources}</p></div>'
+        body+=f'<li id="career-{h(e["id"])}"><span class="kicker">{h(period(l,e))}{place}</span><h3>{h(e["organization"])}</h3><p><strong>{h(e["role"][l])}</strong></p><ul>{details}</ul>{context}<p class="muted">{links(l,e["related"],d,local)}</p></li>'
+    body+='</ol><p>'+h(data['editorial_policy'][l])+'</p><h2>'+('Domaines d’expertise' if fr else 'Areas of expertise')+'</h2><div class="grid">'
     for skill in data['expertise']:
         evidence=' · '.join(f'<a href="#career-{h(i)}">{h(next(e["organization"] for e in data["experience"] if e["id"]==i))}</a>' for i in skill['evidence'])
         body+=f'<article class="card"><h3>{h(skill["title"][l])}</h3><p>{h(skill["description"][l])}</p><p class="muted">{evidence}</p><p>{links(l,skill["related"],d,local)}</p></article>'
     body+=f'</div><h2>{"Formation et langues" if fr else "Education and languages"}</h2><p>{h(data["education"][l])}</p><p>{"Français" if fr else "French"} : {h(data["languages"][0]["level"][l])} · {"Anglais" if fr else "English"} : {h(data["languages"][1]["level"][l])}</p><h2>{"De l’atelier à la recherche" if fr else "From workshop to research"}</h2><p>{"La pratique artisanale et la médiation constituent le contexte de cette démarche documentaire et scientifique. Les ressources du portail permettent de distinguer réalisations personnelles, corpus de recherche et ouvrages." if fr else "Craft practice and heritage interpretation provide context for this documentary and scientific approach. Portal resources distinguish personal works, research collections and books."}</p><p><a href="{h(local(d,l+"/books/blood-to-spectacle"))}">{"Ouvrage sur le patrimoine artisanal" if fr else "Book on craft heritage"} ↗</a> · {links(l,["craft/works","notes","notes/lab"],d,local)}</p><p class="muted">{"Les pièces de collaborations confidentielles ne sont pas publiées. Cette chronologie ne constitue pas une attestation des employeurs ni une liste de prestations actuellement disponibles." if fr else "Confidential collaborative pieces are not published. This timeline is not employer certification or a list of currently available services."}</p><p><a href="{h(local(d,"craft-profile.json"))}">{"Notice publique structurée (JSON)" if fr else "Structured public profile (JSON)"} ↗</a></p><p><a class="button" href="{h(local(d,l+"/craft/gallery"))}">{"Galerie" if fr else "Portfolio"} ↗</a> <a class="button ghost" href="{h(local(d,l+"/craft/contact"))}">Contact ↗</a></p></section>'
+    body+=f'<section class="section"><h2>{"Patrimoine vivant et transmission" if fr else "Living heritage and transmission"}</h2><p><a class="button ghost" href="{h(local(d,l+"/craft/living-heritage"))}">{"Dossiers documentaires" if fr else "Documentary dossiers"} ↗</a></p></section>'
     return body
