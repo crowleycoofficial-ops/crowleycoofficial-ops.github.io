@@ -1,5 +1,5 @@
 {
-  "version": "0.3.9",
+  "version": "0.3.10",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4821,6 +4821,134 @@
         {
           "title": "Lugdunum — Ça me pompe l'eau",
           "url": "https://lugdunum.grandlyon.com/fr/un-musee-de-sites/lugdunum-en-10-secrets/ca-me-pompe-l-eau"
+        },
+        {
+          "title": "Royal Institution — Michael Faraday's electromagnetic rotation apparatus",
+          "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor"
+        },
+        {
+          "title": "KIT — The invention of the electric motor, 1800–1854",
+          "url": "https://www.eti.kit.edu/english/1376.php"
+        },
+        {
+          "title": "Science Museum — A small revolution: origins of the electric motor",
+          "url": "https://blog.sciencemuseum.org.uk/a-small-revolution-michael-faraday-and-the-origins-of-the-electric-motor/"
+        },
+        {
+          "title": "MIT OCW — Electric Machines, 6.685",
+          "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+        },
+        {
+          "title": "CHM — Invention of the Point-Contact Transistor",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+        },
+        {
+          "title": "CHM — Silicon Gate Technology Developed for ICs",
+          "url": "https://www.computerhistory.org/siliconengine/silicon-gate-technology-developed-for-ics/"
+        },
+        {
+          "title": "CHM — Microprocessor Integrates CPU Function onto a Single Chip",
+          "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+        },
+        {
+          "title": "CHM — Who Invented the Microprocessor?",
+          "url": "https://computerhistory.org/blog/who-invented-the-microprocessor/"
+        },
+        {
+          "title": "The Henry Ford — First Unimate Robot Ever Installed on an Assembly Line, 1961",
+          "url": "https://www.thehenryford.org/collections/explore/artifact/183434"
+        },
+        {
+          "title": "Computer History Museum — Timeline 1961",
+          "url": "https://www.computerhistory.org/timeline/1961/"
+        },
+        {
+          "title": "Review on piezoelectric actuators: materials, classifications, applications, and recent trends (2024)",
+          "url": "https://link.springer.com/article/10.1007/s11465-023-0772-0"
+        },
+        {
+          "title": "Multi-degree-of-freedom piezoelectric actuators (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0020740326000536"
+        },
+        {
+          "title": "Dielectric Elastomer-Based Actuators: A Modeling and Control Review for Non-Experts (2024)",
+          "url": "https://www.mdpi.com/2076-0825/13/4/151"
+        },
+        {
+          "title": "Advancing soft robotics: recent progress in dielectric elastomer and fluid actuators (2026)",
+          "url": "https://www.nature.com/articles/s44182-026-00074-3"
+        },
+        {
+          "title": "Analog Devices — University Program Online Teaching Materials",
+          "url": "https://developer.analog.com/docs/system-level/university/courses/tutorials/index.html"
+        },
+        {
+          "title": "AMD — FPGA Architecture, UG1291",
+          "url": "https://docs.amd.com/r/en-US/ug1291-viv/FPGA-Architecture"
+        },
+        {
+          "title": "Zephyr — Introduction",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+        },
+        {
+          "title": "Zephyr — Scheduling",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/kernel/services/scheduling/index.rst"
+        },
+        {
+          "title": "micro-ROS — Supported RTOSes",
+          "url": "https://micro.vulcanexus.org/docs/overview/rtos/"
+        },
+        {
+          "title": "Kalman — A New Approach to Linear Filtering and Prediction Problems (1960)",
+          "url": "https://doi.org/10.1115/1.3662552"
+        },
+        {
+          "title": "Gallego et al. — Event-Based Vision: A Survey (2022)",
+          "url": "https://doi.org/10.1109/TPAMI.2020.3008413"
+        },
+        {
+          "title": "Hardware, Algorithms, and Applications of the Neuromorphic Vision Sensor (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41095030/"
+        },
+        {
+          "title": "Event-Based Vision at the Edge: A Review (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42041830/"
+        },
+        {
+          "title": "Recent advances and challenges of tactile sensing for robotics (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963"
+        },
+        {
+          "title": "Flexible Electronics in Robotics Systems: From Devices to Applications (2026)",
+          "url": "https://doi.org/10.1002/smb2.70017"
+        },
+        {
+          "title": "Self-Powered Neuromorphic Touch Sensors Based on Triboelectric Devices (2026)",
+          "url": "https://doi.org/10.1002/smll.202511256"
+        },
+        {
+          "title": "Alterable Robotic Somatosensation (2026)",
+          "url": "https://doi.org/10.1002/adfm.202532030"
+        },
+        {
+          "title": "Flexible tactile sensors: Five core challenges and system-level integration bottlenecks (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1385894726071123"
+        },
+        {
+          "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
+          "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems"
+        },
+        {
+          "title": "Flexible tactile sensing systems (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S138589472603545X"
+        },
+        {
+          "title": "Flexible tactile sensors toward intelligent perception (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1385894726052885"
+        },
+        {
+          "title": "Intelligent Tactile Perception Revolution: Flexible FET-Based Tactile Sensors (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41486885/"
         }
       ],
       "sections": [
@@ -5212,6 +5340,72 @@
             135,
             136,
             137
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. De la rotation électromagnétique aux machines électriques",
+            "en": "XXVI. From electromagnetic rotation to electrical machines"
+          },
+          "body": {
+            "fr": "En 1821 Faraday démontre une rotation électromagnétique continue. L'appareil conservé à la Royal Institution est un jalon de la conversion électromécanique, distinct des moteurs industriels qui résultent de contributions ultérieures. Les archives de Karlsruhe et du Science Museum documentent la pluralité des inventeurs, les matériaux et les difficultés de conversion. Ne pas présenter l'expérience de laboratoire comme une machine de production déjà mature.",
+            "en": "In 1821 Faraday demonstrated continuous electromagnetic rotation. The Royal Institution apparatus is a milestone in electromechanical conversion, distinct from industrial motors arising from later contributions. Karlsruhe and Science Museum records document multiple inventors, materials and conversion difficulties. Do not present the laboratory demonstration as an already mature production machine."
+          },
+          "refs": [
+            140,
+            141,
+            142,
+            143
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. Transistor, intégration et microprocesseur",
+            "en": "XXVII. Transistor, integration and microprocessor"
+          },
+          "body": {
+            "fr": "Le transistor à contacts ponctuels démontré en décembre 1947, les progrès de l'intégration sur silicium et le microprocesseur Intel 4004 commercialisé en 1971 sont des jalons de la miniaturisation du calcul. Les architectures et procédés de fabrication proviennent de travaux collectifs. La notion de premier microprocesseur dépend des critères de définition; distinguer prototype, produit commercial, processeur monopuce et système complet. La miniaturisation rend possible une nouvelle distribution du calcul dans les machines.",
+            "en": "The point-contact transistor demonstrated in December 1947, advances in silicon integration and the Intel 4004 commercialised in 1971 mark computing miniaturisation. Architectures and fabrication processes arose from collective work. The notion of a first microprocessor depends on definitions; distinguish prototype, commercial product, single-chip processor and complete system. Miniaturisation enables a new distribution of computation within machines."
+          },
+          "refs": [
+            144,
+            145,
+            146,
+            147
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. Robotisation industrielle et émergence de la mécatronique",
+            "en": "XXVIII. Industrial robotics and emergence of mechatronics"
+          },
+          "body": {
+            "fr": "L'Unimate installé sur une chaîne de production en 1961 est documenté par The Henry Ford et le Computer History Museum. Il illustre l'automatisation industrielle programmable, non l'invention du mouvement artificiel ni une intelligence générale. La mécatronique rapproche mécaniques, électronique, informatique et commande; les contraintes de fabrication et de maintenance persistent. Les automates d'art et les robots industriels partagent certaines fonctions sans posséder nécessairement les mêmes finalités, architectures ou exigences.",
+            "en": "The Unimate installed on a production line in 1961 is documented by The Henry Ford and the Computer History Museum. It illustrates programmable industrial automation, not the invention of artificial motion or general intelligence. Mechatronics brings mechanics, electronics, computing and control together; fabrication and maintenance constraints persist. Art automata and industrial robots share certain functions without necessarily having identical purposes, architectures or requirements."
+          },
+          "refs": [
+            148,
+            149,
+            156,
+            168
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. Du capteur isolé à la perception distribuée",
+            "en": "XXIX. From isolated sensors to distributed perception"
+          },
+          "body": {
+            "fr": "L'estimation d'état formalisée par Kalman en 1960, les capteurs événementiels et les travaux récents sur peaux électroniques illustrent plusieurs étapes distinctes. Les revues de 2022–2026 montrent l'évolution des supports de perception et de calcul, mais aussi les difficultés d'intégration, de calibration et de passage du laboratoire à l'usage. La filiation avec le geste artisanal relève d'un programme de recherche: acquérir des observations, caractériser la matière et comparer les résultats, sans revendiquer une reproduction complète du système sensoriel humain.",
+            "en": "State estimation formalised by Kalman in 1960, event-based sensors and recent electronic-skin research illustrate distinct developments. Reviews from 2022–2026 show evolving sensing and computing substrates alongside integration, calibration and deployment difficulties. The connection with craft gestures is a research programme: acquire observations, characterise material and compare results without claiming a complete reproduction of human sensory systems."
+          },
+          "refs": [
+            159,
+            160,
+            162,
+            164,
+            165,
+            167
           ]
         }
       ]

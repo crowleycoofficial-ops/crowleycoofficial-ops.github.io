@@ -1,5 +1,5 @@
 {
-  "version": "0.2.6",
+  "version": "0.2.7",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–IV : origines, cinématique, horlogerie, énergie et commande.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–IV: origins, kinematics, horology, energy and control."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–V : origines, cinématique, horlogerie, énergie, commande et mécatronique.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–V: origins, kinematics, horology, energy, control and mechatronics."
       },
       "heritage": [
         {
@@ -19458,6 +19458,16 @@
           "institution": "Science Museum Group",
           "inventory": "1992-556",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "First Unimate Robot Ever Installed on an Assembly Line",
+          "creator": "Unimation",
+          "date": "1961",
+          "institution": "The Henry Ford",
+          "inventory": "183434 (catalogue record ID)",
+          "url": "https://www.thehenryford.org/collections/explore/artifact/183434",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
         }
@@ -20662,6 +20672,353 @@
             {
               "title": "Mechanical Metamaterials with Reprogrammable Sequential Deformation (2026)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/42554092/"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-conversion",
+          "title": {
+            "fr": "Électromagnétisme et conversion électromécanique",
+            "en": "Electromagnetism and electromechanical conversion"
+          },
+          "body": {
+            "fr": "Un moteur transforme une partie de la puissance électrique absorbée en puissance mécanique; un générateur réalise la conversion inverse. Pour une rotation, P_m=τω, où τ est le couple et ω la vitesse angulaire. En régime stationnaire, la différence entre puissance absorbée et utile comprend pertes électriques, magnétiques et mécaniques. Distinguer actionnement continu, transitoire et régénératif, sans supposer un rendement constant. Les expériences de Faraday en 1821 et les cours du MIT illustrent les principes historiques et leur formalisation.",
+            "en": "A motor converts part of the absorbed electrical power to mechanical power; a generator performs the reverse conversion. For rotation P_m=τω, where τ is torque and ω angular speed. At steady state the difference between input and useful power includes electrical, magnetic and mechanical losses. Distinguish continuous, transient and regenerative operation without assuming constant efficiency. Faraday's 1821 experiments and MIT courses illustrate historical principles and their formalisation."
+          },
+          "sources": [
+            {
+              "title": "Royal Institution — Michael Faraday's electromagnetic rotation apparatus",
+              "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor"
+            },
+            {
+              "title": "KIT — The invention of the electric motor, 1800–1854",
+              "url": "https://www.eti.kit.edu/english/1376.php"
+            },
+            {
+              "title": "Science Museum — A small revolution: origins of the electric motor",
+              "url": "https://blog.sciencemuseum.org.uk/a-small-revolution-michael-faraday-and-the-origins-of-the-electric-motor/"
+            },
+            {
+              "title": "MIT OCW — Electric Machines, 6.685",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-motors",
+          "title": {
+            "fr": "Familles de moteurs et interfaces mécaniques",
+            "en": "Motor families and mechanical interfaces"
+          },
+          "body": {
+            "fr": "Comparer moteurs à courant continu, synchrones à aimants permanents, asynchrones et pas à pas par principe de fonctionnement, comportement thermique, maintenance, précision et mode de commande. Distinguer moteur, transmission, guidage, capteur et charge. Un pas nominal ou une résolution de codeur ne démontre ni l'exactitude de position ni la répétabilité sous charge. L'analyse de sélection pour sculpture animée ou dispositif de présentation doit considérer l'environnement, la durée de service, les défaillances et l'interaction humaine. Aucun dimensionnement de machine particulière n'est revendiqué.",
+            "en": "Compare DC, permanent-magnet synchronous, induction and stepper motors by operating principle, thermal behaviour, maintenance, precision and control mode. Distinguish motor, transmission, guide, sensor and load. Nominal step or encoder resolution establishes neither position accuracy nor repeatability under load. Selection for animated sculpture or exhibition devices must consider environment, service duration, failures and human interaction. No specific machine sizing is claimed."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines, 6.685",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "The Henry Ford — First Unimate Robot Ever Installed on an Assembly Line, 1961",
+              "url": "https://www.thehenryford.org/collections/explore/artifact/183434"
+            },
+            {
+              "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
+              "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems"
+            },
+            {
+              "title": "MIT — Fully-actuated vs Underactuated Systems",
+              "url": "https://underactuated.mit.edu/intro.html"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-smart-actuation",
+          "title": {
+            "fr": "Actionneurs piézoélectriques et matériaux électroactifs",
+            "en": "Piezoelectric and electroactive actuators"
+          },
+          "body": {
+            "fr": "L'effet piézoélectrique inverse associe champ électrique et déformation; l'effet direct associe sollicitation mécanique et réponse électrique. Les élastomères diélectriques exploitent un autre mécanisme de couplage électromécanique. Comparer hystérésis, fluage, déformation, fréquence de réponse, vieillissement, isolation et intégration. Les revues 2024–2026 étudient micropositionnement, optique et robotique souple. Les résultats d'un matériau ou d'une géométrie ne se généralisent pas sans mesure. Les composants à tension élevée exigent équipements qualifiés; aucun circuit d'alimentation ni protocole de fabrication n'est fourni.",
+            "en": "Inverse piezoelectricity couples electric field and deformation; the direct effect couples mechanical stimulus to electrical response. Dielectric elastomers use a different electromechanical coupling. Compare hysteresis, creep, strain, response frequency, ageing, insulation and integration. Reviews from 2024–2026 cover micropositioning, optics and soft robotics. Results for one material or geometry do not generalise without measurement. High-voltage components require qualified equipment; no power circuit or fabrication procedure is supplied."
+          },
+          "sources": [
+            {
+              "title": "Review on piezoelectric actuators: materials, classifications, applications, and recent trends (2024)",
+              "url": "https://link.springer.com/article/10.1007/s11465-023-0772-0"
+            },
+            {
+              "title": "Multi-degree-of-freedom piezoelectric actuators (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0020740326000536"
+            },
+            {
+              "title": "Dielectric Elastomer-Based Actuators: A Modeling and Control Review for Non-Experts (2024)",
+              "url": "https://www.mdpi.com/2076-0825/13/4/151"
+            },
+            {
+              "title": "Advancing soft robotics: recent progress in dielectric elastomer and fluid actuators (2026)",
+              "url": "https://www.nature.com/articles/s44182-026-00074-3"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-signal-chain",
+          "title": {
+            "fr": "Électronique analogique, numérique et acquisition",
+            "en": "Analog and digital electronics and acquisition"
+          },
+          "body": {
+            "fr": "Une chaîne de mesure comprend transducteur, conditionnement, acquisition, représentation numérique et interprétation. L'échantillonnage d'un signal strictement limité à une bande B exige idéalement une fréquence supérieure à 2B pour la reconstruction; en pratique le filtrage anti-repliement, le bruit et les marges comptent. La quantification idéale d'un convertisseur N bits sur une plage V donne un pas nominal V/2^N; ce pas n'est pas l'incertitude. Documenter saturation, bande passante, dérive, étalonnage et unités. Exemple d'application: mesurer lentement la déformation d'une œuvre cinétique sans confondre variation réelle et bruit électronique.",
+            "en": "A measurement chain includes transducer, conditioning, acquisition, digital representation and interpretation. Sampling a strictly band-limited signal of bandwidth B ideally requires a rate above 2B for reconstruction; practical anti-alias filtering, noise and margins matter. Ideal N-bit quantisation over range V gives nominal step V/2^N; this is not uncertainty. Record saturation, bandwidth, drift, calibration and units. Example: slowly measuring deformation of kinetic artwork without confusing real variation and electronic noise."
+          },
+          "sources": [
+            {
+              "title": "CHM — Invention of the Point-Contact Transistor",
+              "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+            },
+            {
+              "title": "CHM — Silicon Gate Technology Developed for ICs",
+              "url": "https://www.computerhistory.org/siliconengine/silicon-gate-technology-developed-for-ics/"
+            },
+            {
+              "title": "Analog Devices — University Program Online Teaching Materials",
+              "url": "https://developer.analog.com/docs/system-level/university/courses/tutorials/index.html"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-embedded",
+          "title": {
+            "fr": "Microcontrôleurs, FPGA et architectures embarquées",
+            "en": "Microcontrollers, FPGAs and embedded architectures"
+          },
+          "body": {
+            "fr": "Un microcontrôleur associe généralement processeur, mémoire et périphériques; un FPGA offre des ressources logiques et des interconnexions configurables. Comparer flexibilité logicielle, parallélisme, consommation, latence, vérifiabilité et maintenabilité. La présence d'un FPGA ne garantit pas une latence faible au niveau du système. La documentation Zephyr, AMD et micro-ROS constitue une orientation documentaire, non un déploiement. Un automate d'art peut séparer interaction utilisateur, supervision et acquisition, avec interfaces typées et états documentés. Les versions et dépendances doivent être figées avant une validation reproductible.",
+            "en": "A microcontroller typically combines processor, memory and peripherals; an FPGA provides configurable logic resources and interconnects. Compare software flexibility, parallelism, consumption, latency, verifiability and maintainability. An FPGA does not guarantee low system-level latency. Zephyr, AMD and micro-ROS documentation is a reference, not a deployment. An art automaton can separate user interaction, supervision and acquisition using typed interfaces and documented states. Versions and dependencies must be pinned for reproducible validation."
+          },
+          "sources": [
+            {
+              "title": "CHM — Microprocessor Integrates CPU Function onto a Single Chip",
+              "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+            },
+            {
+              "title": "CHM — Who Invented the Microprocessor?",
+              "url": "https://computerhistory.org/blog/who-invented-the-microprocessor/"
+            },
+            {
+              "title": "AMD — FPGA Architecture, UG1291",
+              "url": "https://docs.amd.com/r/en-US/ug1291-viv/FPGA-Architecture"
+            },
+            {
+              "title": "Zephyr — Introduction",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+            },
+            {
+              "title": "micro-ROS — Supported RTOSes",
+              "url": "https://micro.vulcanexus.org/docs/overview/rtos/"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-sensing",
+          "title": {
+            "fr": "Proprioception, extéroception et métrologie",
+            "en": "Proprioception, exteroception and metrology"
+          },
+          "body": {
+            "fr": "La proprioception estime l'état propre de la machine: position, mouvement, effort ou température interne. L'extéroception renseigne l'environnement: contact, lumière, distance ou propriétés de surface. Certaines mesures combinent ces deux rôles. Codeurs, jauges, capteurs inertiels, capteurs tactiles et caméras ont des domaines de mesure différents. Définir grandeur, repère, calibration, incertitude, fréquence d'observation et conditions de validité. Pour la manipulation d'objets fragiles, la vision renseigne la géométrie tandis que le toucher renseigne le contact; aucune modalité ne garantit à elle seule une connaissance complète de la matière.",
+            "en": "Proprioception estimates the machine's own state: position, motion, effort or internal temperature. Exteroception informs on its surroundings: contact, light, distance or surface properties. Some measurements combine both roles. Encoders, strain gauges, inertial sensors, tactile sensors and cameras measure different domains. Define measurand, frame, calibration, uncertainty, observation rate and validity conditions. In fragile-object handling, vision informs geometry while touch informs contact; neither alone guarantees complete knowledge of the material."
+          },
+          "sources": [
+            {
+              "title": "Analog Devices — University Program Online Teaching Materials",
+              "url": "https://developer.analog.com/docs/system-level/university/courses/tutorials/index.html"
+            },
+            {
+              "title": "Gallego et al. — Event-Based Vision: A Survey (2022)",
+              "url": "https://doi.org/10.1109/TPAMI.2020.3008413"
+            },
+            {
+              "title": "Recent advances and challenges of tactile sensing for robotics (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963"
+            },
+            {
+              "title": "Alterable Robotic Somatosensation (2026)",
+              "url": "https://doi.org/10.1002/adfm.202532030"
+            },
+            {
+              "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
+              "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-fusion",
+          "title": {
+            "fr": "Fusion sensorielle et estimation d'état",
+            "en": "Sensor fusion and state estimation"
+          },
+          "body": {
+            "fr": "La fusion combine mesures et modèles avec leurs incertitudes. Le filtre de Kalman de 1960 fournit un cadre récursif pour les systèmes linéaires sous hypothèses statistiques; sous hypothèses gaussiennes appropriées, il estime la distribution conditionnelle. Les variantes non linéaires ne garantissent pas l'optimalité. Les biais partagés, les erreurs de synchronisation et les données manquantes doivent rester explicites. Une moyenne de deux mesures corrélées ne réduit pas nécessairement l'incertitude comme deux mesures indépendantes. Applications: suivi de dérive d'instrument, mesure de mouvement d'une sculpture, caractérisation du contact en atelier. Aucun filtre déployé ni performance instrumentale mesurée.",
+            "en": "Fusion combines measurements and models with their uncertainties. Kalman's 1960 filter provides a recursive framework for linear systems under statistical assumptions; with appropriate Gaussian assumptions it estimates the conditional distribution. Nonlinear variants do not guarantee optimality. Shared biases, timing errors and missing data must remain explicit. Averaging correlated measurements need not reduce uncertainty as independent measurements do. Applications: instrument drift monitoring, sculpture motion measurement and workshop contact characterisation. No deployed filter or measured instrumental performance."
+          },
+          "sources": [
+            {
+              "title": "Kalman — A New Approach to Linear Filtering and Prediction Problems (1960)",
+              "url": "https://doi.org/10.1115/1.3662552"
+            },
+            {
+              "title": "Recent advances and challenges of tactile sensing for robotics (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963"
+            },
+            {
+              "title": "Alterable Robotic Somatosensation (2026)",
+              "url": "https://doi.org/10.1002/adfm.202532030"
+            },
+            {
+              "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
+              "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-realtime",
+          "title": {
+            "fr": "Temps réel, communication et supervision distribuée",
+            "en": "Real time, communication and distributed supervision"
+          },
+          "body": {
+            "fr": "Le temps réel concerne le respect des échéances, non uniquement la vitesse moyenne. Distinguer latence, gigue, débit, horodatage, perte de données et désynchronisation. Les ordonnanceurs et intergiciels fournissent des mécanismes mais ne démontrent pas le respect des échéances de l'ensemble intégré. Définir comportement en cas de donnée périmée, indisponibilité, redémarrage ou incohérence; conserver un état de service clairement observable. Pour une installation artistique, documenter responsabilités locales et supervision, journaliser les écarts et valider sur matériel représentatif avant utilisation publique.",
+            "en": "Real time concerns meeting deadlines, not merely average speed. Distinguish latency, jitter, throughput, timestamps, data loss and desynchronisation. Schedulers and middleware provide mechanisms but do not prove deadlines for the integrated system. Define behaviour for stale data, unavailability, restart or inconsistency; retain an observable service state. For an artistic installation, document local responsibilities and supervision, log deviations and validate on representative hardware before public use."
+          },
+          "sources": [
+            {
+              "title": "AMD — FPGA Architecture, UG1291",
+              "url": "https://docs.amd.com/r/en-US/ug1291-viv/FPGA-Architecture"
+            },
+            {
+              "title": "Zephyr — Introduction",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+            },
+            {
+              "title": "Zephyr — Scheduling",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/kernel/services/scheduling/index.rst"
+            },
+            {
+              "title": "micro-ROS — Supported RTOSes",
+              "url": "https://micro.vulcanexus.org/docs/overview/rtos/"
+            },
+            {
+              "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
+              "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-electronic-skin",
+          "title": {
+            "fr": "Électronique souple et peau artificielle",
+            "en": "Flexible electronics and artificial skin"
+          },
+          "body": {
+            "fr": "Les peaux électroniques associent transduction, matériaux souples et intégration sur des surfaces déformables. Les principes résistifs, capacitifs, piézoélectriques, triboélectriques et à effet de champ ont des compromis différents. Examiner sensibilité, plage, résolution spatiale, dérive, hystérésis, fatigue, couplages et réparation. Une matrice de capteurs n'est pas une peau biologique complète. Les revues 2025–2026 mettent en évidence l'écart entre performance du composant et performance intégrée. Applications: interfaces haptiques, préhension délicate et suivi de déformation de matériaux souples.",
+            "en": "Electronic skins combine transduction, flexible materials and integration on deformable surfaces. Resistive, capacitive, piezoelectric, triboelectric and field-effect principles have different trade-offs. Examine sensitivity, range, spatial resolution, drift, hysteresis, fatigue, coupling and repair. A sensor array is not a complete biological skin. Reviews from 2025–2026 highlight the gap between component and integrated performance. Applications: haptic interfaces, delicate grasping and monitoring soft material deformation."
+          },
+          "sources": [
+            {
+              "title": "Recent advances and challenges of tactile sensing for robotics (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963"
+            },
+            {
+              "title": "Flexible Electronics in Robotics Systems: From Devices to Applications (2026)",
+              "url": "https://doi.org/10.1002/smb2.70017"
+            },
+            {
+              "title": "Self-Powered Neuromorphic Touch Sensors Based on Triboelectric Devices (2026)",
+              "url": "https://doi.org/10.1002/smll.202511256"
+            },
+            {
+              "title": "Alterable Robotic Somatosensation (2026)",
+              "url": "https://doi.org/10.1002/adfm.202532030"
+            },
+            {
+              "title": "Flexible tactile sensors: Five core challenges and system-level integration bottlenecks (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1385894726071123"
+            },
+            {
+              "title": "Flexible tactile sensing systems (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S138589472603545X"
+            },
+            {
+              "title": "Flexible tactile sensors toward intelligent perception (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1385894726052885"
+            },
+            {
+              "title": "Intelligent Tactile Perception Revolution: Flexible FET-Based Tactile Sensors (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41486885/"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-neuromorphic",
+          "title": {
+            "fr": "Systèmes neuromorphiques et perception événementielle",
+            "en": "Neuromorphic systems and event-based perception"
+          },
+          "body": {
+            "fr": "Un capteur visuel événementiel rapporte des variations locales plutôt que des images complètes à cadence fixe; la représentation, le bruit et les conditions d'éclairage diffèrent de la vision conventionnelle. Le calcul neuromorphique explore notamment des architectures événementielles et des réseaux impulsionnels. Les capteurs tactiles à calcul local étudiés en 2026 associent transduction et traitement de signaux. Comparer énergie totale, latence, qualité de mesure, robustesse et coût de traitement sur une tâche définie. Les analogies neuronales ne prouvent ni cognition générale ni conscience. Application documentaire: observation du mouvement et du contact dans les métiers d'art.",
+            "en": "An event-based vision sensor reports local changes rather than complete frames at a fixed rate; representation, noise and lighting conditions differ from conventional vision. Neuromorphic computing explores event-driven architectures and spiking networks. Tactile sensors with local computing studied in 2026 combine transduction and signal processing. Compare total energy, latency, measurement quality, robustness and processing cost on a defined task. Neural analogies establish neither general cognition nor consciousness. Documentary application: observing motion and contact in artistic crafts."
+          },
+          "sources": [
+            {
+              "title": "Gallego et al. — Event-Based Vision: A Survey (2022)",
+              "url": "https://doi.org/10.1109/TPAMI.2020.3008413"
+            },
+            {
+              "title": "Hardware, Algorithms, and Applications of the Neuromorphic Vision Sensor (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41095030/"
+            },
+            {
+              "title": "Event-Based Vision at the Edge: A Review (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42041830/"
+            },
+            {
+              "title": "Self-Powered Neuromorphic Touch Sensors Based on Triboelectric Devices (2026)",
+              "url": "https://doi.org/10.1002/smll.202511256"
+            }
+          ]
+        },
+        {
+          "id": "mechatronics-validation",
+          "title": {
+            "fr": "Intégration mécatronique, diagnostic et validation",
+            "en": "Mechatronic integration, diagnostics and validation"
+          },
+          "body": {
+            "fr": "Établir un contrat entre mécanique, alimentation, capteurs, calcul et actionnement: unités, repères, domaines de validité, interfaces, horodatage et états de défaut. Une matrice de validation pour dispositif d'exposition ou manipulation d'œuvre distingue inspection, mesure sur banc, simulation et essai intégré. Les métriques comprennent erreur de mesure, répétabilité, consommation, disponibilité et sécurité de contact. Le programme NIST sur manipulation et sécurité fournit un repère de méthodologie. Une simulation ou un test de code ne démontre pas à lui seul la sûreté d'une machine. Aucun montage ni essai de matériel n'est exécuté dans cette campagne.",
+            "en": "Establish a contract among mechanics, power, sensors, computing and actuation: units, frames, validity domains, interfaces, timestamps and fault states. A validation matrix for an exhibition device or artwork handling distinguishes inspection, bench measurement, simulation and integrated testing. Metrics include measurement error, repeatability, consumption, availability and contact safety. NIST's manipulation and contact safety programme provides methodological context. Simulation or code testing alone does not establish machine safety. No hardware assembly or test is performed in this campaign."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines, 6.685",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "Analog Devices — University Program Online Teaching Materials",
+              "url": "https://developer.analog.com/docs/system-level/university/courses/tutorials/index.html"
+            },
+            {
+              "title": "Zephyr — Introduction",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+            },
+            {
+              "title": "Flexible tactile sensors: Five core challenges and system-level integration bottlenecks (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1385894726071123"
+            },
+            {
+              "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
+              "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems"
             }
           ]
         }
@@ -22472,6 +22829,422 @@
           "description": {
             "fr": "Notice officielle de la pompe romaine du IIe siècle découverte en 1975.",
             "en": "Official record of the second-century Roman pump found in 1975."
+          }
+        },
+        {
+          "id": "mechatronics-source-1",
+          "title": "Royal Institution — Michael Faraday's electromagnetic rotation apparatus",
+          "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Appareil historique de 1821.",
+            "en": "Historical apparatus of 1821."
+          }
+        },
+        {
+          "id": "mechatronics-source-2",
+          "title": "KIT — The invention of the electric motor, 1800–1854",
+          "url": "https://www.eti.kit.edu/english/1376.php",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Chronologie des contributions à l'actionnement électrique.",
+            "en": "Chronology of contributions to electric actuation."
+          }
+        },
+        {
+          "id": "mechatronics-source-3",
+          "title": "Science Museum — A small revolution: origins of the electric motor",
+          "url": "https://blog.sciencemuseum.org.uk/a-small-revolution-michael-faraday-and-the-origins-of-the-electric-motor/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Contexte historique de la conversion électromécanique.",
+            "en": "Historical context of electromechanical conversion."
+          }
+        },
+        {
+          "id": "mechatronics-source-4",
+          "title": "MIT OCW — Electric Machines, 6.685",
+          "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Cours de James Kirtley sur les machines électriques.",
+            "en": "James Kirtley's course on electrical machines."
+          }
+        },
+        {
+          "id": "mechatronics-source-5",
+          "title": "CHM — Invention of the Point-Contact Transistor",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Histoire du transistor de 1947.",
+            "en": "History of the 1947 transistor."
+          }
+        },
+        {
+          "id": "mechatronics-source-6",
+          "title": "CHM — Silicon Gate Technology Developed for ICs",
+          "url": "https://www.computerhistory.org/siliconengine/silicon-gate-technology-developed-for-ics/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Histoire de l'intégration MOS.",
+            "en": "History of MOS integration."
+          }
+        },
+        {
+          "id": "mechatronics-source-7",
+          "title": "CHM — Microprocessor Integrates CPU Function onto a Single Chip",
+          "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Intel 4004, contexte industriel de 1971.",
+            "en": "Intel 4004, 1971 industrial context."
+          }
+        },
+        {
+          "id": "mechatronics-source-8",
+          "title": "CHM — Who Invented the Microprocessor?",
+          "url": "https://computerhistory.org/blog/who-invented-the-microprocessor/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Nuances historiographiques de la notion de microprocesseur.",
+            "en": "Historical nuances of the microprocessor concept."
+          }
+        },
+        {
+          "id": "mechatronics-source-9",
+          "title": "The Henry Ford — First Unimate Robot Ever Installed on an Assembly Line, 1961",
+          "url": "https://www.thehenryford.org/collections/explore/artifact/183434",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Notice patrimoniale du robot industriel.",
+            "en": "Industrial robot heritage record."
+          }
+        },
+        {
+          "id": "mechatronics-source-10",
+          "title": "Computer History Museum — Timeline 1961",
+          "url": "https://www.computerhistory.org/timeline/1961/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Contexte historique de la robotisation industrielle.",
+            "en": "Historical context of industrial robotics."
+          }
+        },
+        {
+          "id": "mechatronics-source-11",
+          "title": "Review on piezoelectric actuators: materials, classifications, applications, and recent trends (2024)",
+          "url": "https://link.springer.com/article/10.1007/s11465-023-0772-0",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue des mécanismes piézoélectriques.",
+            "en": "Review of piezoelectric mechanisms."
+          }
+        },
+        {
+          "id": "mechatronics-source-12",
+          "title": "Multi-degree-of-freedom piezoelectric actuators (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0020740326000536",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue des actionneurs de précision multiaxes.",
+            "en": "Review of multi-axis precision actuators."
+          }
+        },
+        {
+          "id": "mechatronics-source-13",
+          "title": "Dielectric Elastomer-Based Actuators: A Modeling and Control Review for Non-Experts (2024)",
+          "url": "https://www.mdpi.com/2076-0825/13/4/151",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Modèles et limites des élastomères diélectriques.",
+            "en": "Models and limitations of dielectric elastomers."
+          }
+        },
+        {
+          "id": "mechatronics-source-14",
+          "title": "Advancing soft robotics: recent progress in dielectric elastomer and fluid actuators (2026)",
+          "url": "https://www.nature.com/articles/s44182-026-00074-3",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue matériaux, actionnement et auto-détection.",
+            "en": "Review of materials, actuation and self-sensing."
+          }
+        },
+        {
+          "id": "mechatronics-source-15",
+          "title": "Analog Devices — University Program Online Teaching Materials",
+          "url": "https://developer.analog.com/docs/system-level/university/courses/tutorials/index.html",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Documentation pédagogique ADC, DAC et échantillonnage; source industrielle.",
+            "en": "ADC, DAC and sampling tutorials; industry source."
+          }
+        },
+        {
+          "id": "mechatronics-source-16",
+          "title": "AMD — FPGA Architecture, UG1291",
+          "url": "https://docs.amd.com/r/en-US/ug1291-viv/FPGA-Architecture",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Documentation fabricant de logique programmable.",
+            "en": "Vendor documentation on programmable logic."
+          }
+        },
+        {
+          "id": "mechatronics-source-17",
+          "title": "Zephyr — Introduction",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Documentation du système embarqué libre, branche évolutive.",
+            "en": "Open embedded OS documentation, moving branch."
+          }
+        },
+        {
+          "id": "mechatronics-source-18",
+          "title": "Zephyr — Scheduling",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/kernel/services/scheduling/index.rst",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Ordonnancement et priorités; référence logicielle non testée.",
+            "en": "Scheduling and priorities; untested software reference."
+          }
+        },
+        {
+          "id": "mechatronics-source-19",
+          "title": "micro-ROS — Supported RTOSes",
+          "url": "https://micro.vulcanexus.org/docs/overview/rtos/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Intégration de microcontrôleurs avec ROS 2.",
+            "en": "Microcontroller integration with ROS 2."
+          }
+        },
+        {
+          "id": "mechatronics-source-20",
+          "title": "Kalman — A New Approach to Linear Filtering and Prediction Problems (1960)",
+          "url": "https://doi.org/10.1115/1.3662552",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Publication fondatrice de l'estimation d'état.",
+            "en": "Foundational state-estimation publication."
+          }
+        },
+        {
+          "id": "mechatronics-source-21",
+          "title": "Gallego et al. — Event-Based Vision: A Survey (2022)",
+          "url": "https://doi.org/10.1109/TPAMI.2020.3008413",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Synthèse des capteurs visuels événementiels.",
+            "en": "Survey of event-based vision sensors."
+          }
+        },
+        {
+          "id": "mechatronics-source-22",
+          "title": "Hardware, Algorithms, and Applications of the Neuromorphic Vision Sensor (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41095030/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue des architectures et limites neuromorphiques.",
+            "en": "Review of neuromorphic architectures and limitations."
+          }
+        },
+        {
+          "id": "mechatronics-source-23",
+          "title": "Event-Based Vision at the Edge: A Review (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42041830/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue du traitement événementiel embarqué.",
+            "en": "Review of embedded event processing."
+          }
+        },
+        {
+          "id": "mechatronics-source-24",
+          "title": "Recent advances and challenges of tactile sensing for robotics (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2542529325000963",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Panorama des principes de transduction tactile.",
+            "en": "Overview of tactile transduction principles."
+          }
+        },
+        {
+          "id": "mechatronics-source-25",
+          "title": "Flexible Electronics in Robotics Systems: From Devices to Applications (2026)",
+          "url": "https://doi.org/10.1002/smb2.70017",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue de l'électronique souple intégrée à la robotique.",
+            "en": "Review of flexible electronics integrated with robotics."
+          }
+        },
+        {
+          "id": "mechatronics-source-26",
+          "title": "Self-Powered Neuromorphic Touch Sensors Based on Triboelectric Devices (2026)",
+          "url": "https://doi.org/10.1002/smll.202511256",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue des capteurs tactiles et du calcul local.",
+            "en": "Review of tactile sensors and local computing."
+          }
+        },
+        {
+          "id": "mechatronics-source-27",
+          "title": "Alterable Robotic Somatosensation (2026)",
+          "url": "https://doi.org/10.1002/adfm.202532030",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue de la perception somatique artificielle modulable.",
+            "en": "Review of tunable artificial somatosensation."
+          }
+        },
+        {
+          "id": "mechatronics-source-28",
+          "title": "Flexible tactile sensors: Five core challenges and system-level integration bottlenecks (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1385894726071123",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Arbitrages entre sensibilité, plage et intégration.",
+            "en": "Trade-offs among sensitivity, range and integration."
+          }
+        },
+        {
+          "id": "mechatronics-source-29",
+          "title": "NIST — Grasping, Manipulation, and Contact Safety Performance of Robotic Systems",
+          "url": "https://www.nist.gov/programs-projects/grasping-manipulation-and-contact-safety-performance-robotic-systems",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Métrologie de manipulation et de sécurité de contact.",
+            "en": "Manipulation and contact safety metrology."
+          }
+        },
+        {
+          "id": "mechatronics-source-31",
+          "title": "Flexible tactile sensing systems (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S138589472603545X",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue des matériaux, procédés et interfaces.",
+            "en": "Review of materials, fabrication and interfaces."
+          }
+        },
+        {
+          "id": "mechatronics-source-32",
+          "title": "Flexible tactile sensors toward intelligent perception (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1385894726052885",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Revue des architectures et performances des capteurs souples.",
+            "en": "Review of soft sensor architectures and performance."
+          }
+        },
+        {
+          "id": "mechatronics-source-33",
+          "title": "Intelligent Tactile Perception Revolution: Flexible FET-Based Tactile Sensors (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41486885/",
+          "kind": {
+            "fr": "Référence de campagne V",
+            "en": "Campaign V reference"
+          },
+          "description": {
+            "fr": "Transduction tactile à transistors à effet de champ.",
+            "en": "Field-effect transistor tactile transduction."
           }
         }
       ]
