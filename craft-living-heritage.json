@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "scope": {
+    "fr": "Dossiers documentaires sur les métiers, la transmission et le patrimoine vivant ; références institutionnelles et limites explicites.",
+    "en": "Documentary dossiers on crafts, transmission and living heritage; institutional references and explicit limitations."
+  },
+  "dossiers": [
+    {
+      "id": "LF-VIV-001",
+      "slug": "patrimoine-vivant",
+      "title": {
+        "fr": "Patrimoine vivant : du geste à la transmission",
+        "en": "Living heritage: from practice to transmission"
+      },
+      "summary": {
+        "fr": "Préserver les savoir-faire au-delà des objets conservés.",
+        "en": "Preserving skills beyond the objects retained."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Patrimoine immatériel",
+            "en": "Intangible heritage"
+          },
+          "text": {
+            "fr": "L’UNESCO distingue les objets produits des connaissances et compétences qui rendent leur production possible. Une collection d’objets constitue une source matérielle ; elle ne préserve pas à elle seule les gestes ni leur contexte.",
+            "en": "UNESCO distinguishes manufactured objects from the knowledge and skills enabling their production. An object collection is a material source; it does not alone preserve practices or their context."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Continuité",
+            "en": "Continuity"
+          },
+          "text": {
+            "fr": "La transmission repose sur les communautés et praticiens, ainsi que sur les occasions d’apprentissage. Documenter les conditions de pratique et les variations entre ateliers permet de conserver la diversité sans imposer un modèle unique.",
+            "en": "Transmission relies on communities and practitioners and opportunities to learn. Documenting practice conditions and workshop variation preserves diversity without imposing a single model."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Traditional craftsmanship",
+          "url": "https://ich.unesco.org/en/traditional-craftsmanship-00057"
+        },
+        {
+          "title": "UNESCO — Transmission",
+          "url": "https://ich.unesco.org/en/transmission-00078"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "craft/profile",
+        "craft/works"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-002",
+      "slug": "archeologie-experimentale",
+      "title": {
+        "fr": "Archéologie expérimentale et métiers traditionnels",
+        "en": "Experimental archaeology and traditional crafts"
+      },
+      "summary": {
+        "fr": "Distinguer reconstitution, expérimentation et preuve historique.",
+        "en": "Distinguishing reconstruction, experimentation and historical evidence."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Construire pour comprendre",
+            "en": "Building to understand"
+          },
+          "text": {
+            "fr": "Guédelon offre un exemple de construction mobilisant plusieurs métiers dans une démarche expérimentale. Les observations produites peuvent éclairer la faisabilité d’une hypothèse, sans prouver que chaque solution employée est historiquement attestée.",
+            "en": "Guédelon exemplifies construction involving multiple trades in an experimental approach. Observations may inform the feasibility of a hypothesis without proving that every solution used is historically documented."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Dossier d’observation",
+            "en": "Observation record"
+          },
+          "text": {
+            "fr": "Pour documenter une activité patrimoniale, distinguer les sources historiques, les choix de reconstitution, les observations et les incertitudes. Une difficulté rencontrée est une donnée utile, non une preuve automatique d’impossibilité historique.",
+            "en": "When documenting heritage activity, distinguish historical sources, reconstruction choices, observations and uncertainties. A difficulty encountered is useful evidence, not automatic proof of historical impossibility."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Guédelon — Site officiel",
+          "url": "https://www.guedelon.fr/"
+        },
+        {
+          "title": "Université de Poitiers — Guédelon : construire pour comprendre",
+          "url": "https://bu.univ-poitiers.fr/guedelon-construire-pour-comprendre/"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "research/methodology",
+        "craft/profile"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-003",
+      "slug": "pedagogie-metiers",
+      "title": {
+        "fr": "Pédagogie des métiers et apprentissage intergénérationnel",
+        "en": "Craft education and intergenerational learning"
+      },
+      "summary": {
+        "fr": "Observer, comprendre, pratiquer sous encadrement et recevoir un retour.",
+        "en": "Observing, understanding, practicing under supervision and receiving feedback."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Transmission accompagnée",
+            "en": "Guided transmission"
+          },
+          "text": {
+            "fr": "Le compagnonnage est inscrit par l’UNESCO comme modèle de transmission associant apprentissage professionnel et vie collective. Il illustre l’importance de la durée, du mentorat et des échanges entre praticiens, sans que cette référence implique une appartenance personnelle à un réseau.",
+            "en": "UNESCO lists Compagnonnage as a transmission model combining vocational learning and collective life. It illustrates the importance of duration, mentoring and exchange among practitioners, without implying personal membership."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Progression pédagogique",
+            "en": "Learning progression"
+          },
+          "text": {
+            "fr": "Un cadre pédagogique peut distinguer compréhension du vocabulaire, observation commentée, activités adaptées au niveau et retour sur les résultats. Les critères de progression doivent être explicites. Ce dossier présente une méthode générale, non une offre de formation certifiante.",
+            "en": "An educational framework can distinguish vocabulary, guided observation, level-appropriate activities and feedback. Progress criteria should be explicit. This dossier presents a general approach, not an accredited training offer."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Compagnonnage",
+          "url": "https://ich.unesco.org/en/RL/compagnonnage-network-for-on-the-job-transmission-of-knowledge-and-identities-00441"
+        },
+        {
+          "title": "UNESCO — Transmission",
+          "url": "https://ich.unesco.org/en/transmission-00078"
+        }
+      ],
+      "related": [
+        "craft/profile",
+        "craft/history"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    },
+    {
+      "id": "LF-VIV-004",
+      "slug": "matiere-science-innovation",
+      "title": {
+        "fr": "Artisanat, sciences des matériaux et innovation",
+        "en": "Craftsmanship, materials science and innovation"
+      },
+      "summary": {
+        "fr": "Relier observation de la matière, mesures et validation sans confondre analogie et preuve.",
+        "en": "Connecting material observation, measurement and validation without confusing analogy and proof."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Un patrimoine en évolution",
+            "en": "Evolving heritage"
+          },
+          "text": {
+            "fr": "Les ateliers de cathédrales documentés par l’UNESCO associent conservation, transmission et développement de connaissances. Les pratiques traditionnelles ne sont donc pas nécessairement figées ; leur évolution doit être documentée.",
+            "en": "Cathedral workshops documented by UNESCO combine preservation, transmission and knowledge development. Traditional practices are not necessarily static; their evolution should be documented."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mesurer et comparer",
+            "en": "Measuring and comparing"
+          },
+          "text": {
+            "fr": "Les observations qualitatives peuvent être rapprochées de mesures de dimensions, d’état de surface ou de conservation. Une comparaison exige une définition de la grandeur, une référence et une estimation d’incertitude. Les notes et le laboratoire Lux Ferox illustrent ces principes avec des exemples numériques explicitement synthétiques.",
+            "en": "Qualitative observations can be connected with measurements of dimensions, surface condition or preservation. Comparison requires a defined quantity, a reference and an uncertainty estimate. Lux Ferox notes and laboratory illustrate these principles with explicitly synthetic numerical examples."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO — Cathedral workshops and innovation",
+          "url": "https://ich.unesco.org/en/BSP/craft-techniques-and-customary-practices-of-cathedral-workshops-or-bauhutten-in-europe-know-how-transmission-development-of-knowledge-and-innovation-01558"
+        },
+        {
+          "title": "JCGM 100:2008 — GUM",
+          "url": "https://doi.org/10.59161/JCGM100-2008E"
+        }
+      ],
+      "related": [
+        "notes",
+        "notes/lab",
+        "craft/works",
+        "craft/precision-machining"
+      ],
+      "status": "editorial-synthesis",
+      "version": "1.0",
+      "updated": "2026-12-04"
+    }
+  ]
+}
