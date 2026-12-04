@@ -276,6 +276,20 @@
             "fr": "Cryptographie post-quantique : primitives et migration",
             "en": "Post-quantum cryptography: primitives and migration"
           }
+        },
+        {
+          "route": "notes/entropie-information",
+          "title": {
+            "fr": "Entropie de Shannon et information des agents",
+            "en": "Shannon entropy and agent information"
+          }
+        },
+        {
+          "route": "notes/identite-federation",
+          "title": {
+            "fr": "Identité numérique, authentification et fédération",
+            "en": "Digital identity, authentication and federation"
+          }
         }
       ],
       "related": [
@@ -494,6 +508,20 @@
             "fr": "Déclassification, lacunes et limites des sources",
             "en": "Declassification, gaps and source limitations"
           }
+        },
+        {
+          "route": "notes/calcul-guerre-froide",
+          "title": {
+            "fr": "Calcul électronique et institutions de la guerre froide",
+            "en": "Electronic computing and Cold War institutions"
+          }
+        },
+        {
+          "route": "notes/histoire-cryptologie-institutions",
+          "title": {
+            "fr": "Cryptologie et histoire institutionnelle du calcul",
+            "en": "Cryptology and the institutional history of computing"
+          }
         }
       ]
     },
@@ -618,6 +646,20 @@
             "fr": "UAP : comparer les rapports institutionnels",
             "en": "UAP: comparing institutional reports"
           }
+        },
+        {
+          "route": "notes/metrologie-incertitudes",
+          "title": {
+            "fr": "Métrologie : budget d’incertitude et résultats instrumentaux",
+            "en": "Metrology: uncertainty budgets and instrument results"
+          }
+        },
+        {
+          "route": "notes/echantillonnage-repliement",
+          "title": {
+            "fr": "Échantillonnage et repliement spectral",
+            "en": "Sampling and aliasing"
+          }
         }
       ]
     },
@@ -699,6 +741,20 @@
           "title": {
             "fr": "Cuirs et patrimoine : principes de conservation préventive",
             "en": "Leather and heritage: preventive conservation principles"
+          }
+        },
+        {
+          "route": "notes/collagene-anisotropie",
+          "title": {
+            "fr": "Collagène, anisotropie et mécanique des cuirs",
+            "en": "Collagen, anisotropy and leather mechanics"
+          }
+        },
+        {
+          "route": "notes/tribologie-interfaces",
+          "title": {
+            "fr": "Tribologie : frottement, usure et interfaces organiques",
+            "en": "Tribology: friction, wear and organic interfaces"
           }
         }
       ],
