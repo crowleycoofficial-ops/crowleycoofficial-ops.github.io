@@ -50,6 +50,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
  nav=''.join(f'<a {"aria-current=page" if s==x["slug"] or s.startswith(x["slug"]+"/") else ""} href="{h(link(l+"/"+x["slug"]))}">{h(x["title"][l])}</a>' for x in sections)
+ nav += f'<a href="{h(link(l+"/miners"))}">MINERS</a>'
  ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
  social=f'<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(here)}"><meta property="og:type" content="{"book" if s.startswith("books/") else ("article" if s.startswith("notes/") else "website")}"><meta property="og:site_name" content="Lux Ferox"><meta property="og:locale" content="{"fr_FR" if l=="fr" else "en_US"}"><meta name="twitter:card" content="{"summary_large_image" if share_image else "summary"}">'
  if share_image:
@@ -160,6 +161,11 @@ for l in langs:
 (out/'index.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox</title><link rel="canonical" href="{base}"><link rel="alternate" hreflang="fr" href="{url('fr')}"><link rel="alternate" hreflang="en" href="{url('en')}"><link rel="alternate" hreflang="x-default" href="{base}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway"><span class="kicker">INDEPENDENT WORKSHOP / 001</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la">{h(motto['la'])}</p><div class="actions"><a class="button" href="fr/">Français ↗</a><a class="button ghost" href="en/" lang="en">English ↗</a></div></main></body></html>''',encoding='utf-8')
 for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json','notes.json']:(out/f).write_bytes((root/f).read_bytes())
 (out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Digital laboratory results]('+base+'lab-results.json)\n- [Digital laboratory source]('+base+'lab-cases.py)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Portfolio heritage records]('+base+'craft-portfolio.json)\n- [Public professional profile]('+base+'craft-profile.json)\n- [Living heritage dossiers]('+base+'craft-living-heritage.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
+for l in langs:
+ (out/l/'miners').mkdir(parents=True,exist_ok=True)
+ source=(root/l/'miners'/'index.html').read_text(encoding='utf-8')
+ body=source.split('<main>',1)[1].split('</main>',1)[0]
+ page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
 craft_heritage.audit(out,heritage,urls,base)
 research_pages.manifest(out,idx['version'])
