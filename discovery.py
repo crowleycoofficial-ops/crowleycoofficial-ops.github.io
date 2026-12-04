@@ -2620,6 +2620,276 @@ def render_design(l,data,local,d):
     table=f'<table><thead><tr><th>n</th><th>g</th><th>F1</th><th>F2</th><th>{"Budget" if fr else "Budget"}</th></tr></thead><tbody>{cells}</tbody></table>'
     return f'<section class="section"><h2>{"Conception générative" if fr else "Generative design"}</h2><p>{h(registry["policy"][l])}</p>{"".join(rows)}<h3>{"Banc synthétique de Pareto" if fr else "Synthetic Pareto benchmark"}</h3><p>{len(b["candidates"])} {"configurations" if fr else "configurations"} · {b["feasible_count"]} {"admissibles" if fr else "feasible"} · {len(b["front"])} {"non dominées" if fr else "nondominated"}</p><p>F1 = n + 2g; F2 = 240/n + 24/g; n + 3g ≤ 40.</p>{table}</section>'
 
+
+# Campaign VII: industrial planning registry and bounded, synthetic scheduling benchmark.
+INDUSTRIAL_AXES=[
+  [
+    "procurement",
+    "Approvisionnement et qualification des fournisseurs",
+    "Procurement and supplier qualification",
+    "metalwork",
+    "civil-steel-supply",
+    "Identifier provenance, spécification, délai, qualification et alternatives; ne pas confondre catalogue et stock.",
+    "Identify provenance, specification, lead time, qualification and alternatives; distinguish catalogue from inventory."
+  ],
+  [
+    "inventory",
+    "Stocks, lots et consommation",
+    "Inventory, batches and consumption",
+    "electrical-electronics",
+    "electrical-electronics-viii-traceability",
+    "Séparer quantité physique, quantité réservée, état qualité et réception prévue.",
+    "Separate physical quantity, reserved quantity, quality status and planned receipts."
+  ],
+  [
+    "planning",
+    "Planification et capacité productive",
+    "Planning and production capacity",
+    "electrical-electronics",
+    "electrical-electronics-viii-scale",
+    "Décrire ressources limitées, précédences, calendriers, durées et incertitudes.",
+    "Describe limited resources, precedence, calendars, durations and uncertainties."
+  ],
+  [
+    "automation",
+    "Robotisation et contrôle des opérations",
+    "Robotics and operation control",
+    "electrical-electronics",
+    "electrical-electronics-viii-production",
+    "Documenter interfaces, état machine, supervision, contrôle et validation avant déploiement.",
+    "Document interfaces, machine state, supervision, inspection and validation before deployment."
+  ],
+  [
+    "energy",
+    "Disponibilité et budget énergétique",
+    "Energy availability and budget",
+    "glass-ceramics",
+    "glass-ceramics-supply-dependencies",
+    "Distinguer puissance disponible, énergie totale, profils temporels et mesures.",
+    "Distinguish available power, total energy, time profiles and measurements."
+  ],
+  [
+    "maintenance",
+    "Maintenance et disponibilité machine",
+    "Maintenance and equipment availability",
+    "glass-ceramics",
+    "glass-ceramics-predictive-maintenance",
+    "Représenter indisponibilité, intervention, pièces de remplacement et contrôle après maintenance.",
+    "Represent downtime, intervention, spare parts and post-maintenance verification."
+  ],
+  [
+    "economics",
+    "Coûts, financement et industrialisation",
+    "Costs, funding and industrialization",
+    "metalwork",
+    "workshop-economics",
+    "Séparer coûts fixes et variables, investissements, fonds de roulement et hypothèses; prévoir une analyse de sensibilité.",
+    "Separate fixed and variable costs, capital expenditure, working capital and assumptions; plan sensitivity analysis."
+  ],
+  [
+    "quality",
+    "Qualité et traçabilité",
+    "Quality and traceability",
+    "glass-ceramics",
+    "glass-ceramics-automated-quality",
+    "Associer lot, configuration, critères de réception, mesures et décision de conformité.",
+    "Associate batch, configuration, acceptance criteria, measurements and conformity decision."
+  ],
+  [
+    "logistics",
+    "Logistique et dépendances externes",
+    "Logistics and external dependencies",
+    "jewellery",
+    "industry-network",
+    "Modéliser délais, transport, sous-traitance, qualification et alternatives sans supposer disponibilité.",
+    "Model lead times, transport, outsourcing, qualification and alternatives without assuming availability."
+  ],
+  [
+    "resilience",
+    "Réemploi et continuité productive",
+    "Reuse and production continuity",
+    "electrical-electronics",
+    "electrical-electronics-viii-circularity",
+    "Distinguer récupération possible, réemploi qualifié, déchets et dépendance résiduelle.",
+    "Distinguish possible recovery, qualified reuse, waste and residual dependency."
+  ],
+  [
+    "obsolescence",
+    "Obsolescence et substitutions",
+    "Obsolescence and substitution",
+    "electrical-electronics",
+    "electrical-electronics-viii-obsolescence",
+    "Suivre références, révisions et risque d'arrêt; soumettre chaque remplacement aux contrats d'interface.",
+    "Track references, revisions and discontinuation risk; evaluate replacements against interface contracts."
+  ]
+]
+INDUSTRIAL_JOBS=[
+  [
+    "prepare-a",
+    "prep",
+    2,
+    2,
+    2,
+    3,
+    []
+  ],
+  [
+    "prepare-b",
+    "prep",
+    3,
+    2,
+    3,
+    4,
+    []
+  ],
+  [
+    "inspect-a",
+    "test",
+    2,
+    0,
+    2,
+    2,
+    [
+      "prepare-a"
+    ]
+  ],
+  [
+    "inspect-b",
+    "test",
+    2,
+    0,
+    2,
+    2,
+    [
+      "prepare-b"
+    ]
+  ],
+  [
+    "review",
+    "test",
+    1,
+    0,
+    1,
+    1,
+    [
+      "inspect-a",
+      "inspect-b"
+    ]
+  ]
+]
+INDUSTRIAL_SCENARIOS=[
+  [
+    "nominal",
+    3,
+    2,
+    10,
+    12
+  ],
+  [
+    "delayed",
+    6,
+    2,
+    10,
+    12
+  ],
+  [
+    "shortage",
+    3,
+    1,
+    10,
+    12
+  ],
+  [
+    "energy-limit",
+    3,
+    2,
+    9,
+    12
+  ]
+]
+
+def industrial_benchmark():
+    # Abstract workshop preparation/inspection jobs. All time, stock, energy and
+    # cost quantities are integer synthetic units, not operating specifications.
+    horizon=14
+    windows={'prep':[(4,5)],'test':[(6,7)]}
+    initial_stock=2
+    jobs=INDUSTRIAL_JOBS
+    total_energy=sum(j[4] for j in jobs)
+    total_cost=sum(j[5] for j in jobs)
+    def overlaps(a,b,c,d):
+        return a<d and c<b
+    def solve(scenario):
+        sid,arrival,quantity,energy_limit,cost_limit=scenario
+        count=0; best=None; best_key=None
+        def search(schedule):
+            nonlocal count,best,best_key
+            if len(schedule)==len(jobs):
+                count+=1
+                key=(max(r['end'] for r in schedule),sum(r['start'] for r in schedule),tuple(r['start'] for r in schedule))
+                if best_key is None or key<best_key:
+                    best_key=key; best=list(schedule)
+                return
+            ident,machine,duration,stock,energy,cost,parents=jobs[len(schedule)]
+            by_id={r['id']:r for r in schedule}
+            earliest=max([0]+[by_id[p]['end'] for p in parents])
+            for start in range(earliest,horizon-duration+1):
+                end=start+duration
+                if any(overlaps(start,end,a,b) for a,b in windows[machine]):continue
+                if any(r['machine']==machine and overlaps(start,end,r['start'],r['end']) for r in schedule):continue
+                next_schedule=schedule+[dict(id=ident,machine=machine,start=start,end=end,stock=stock)]
+                if any(sum(r['stock'] for r in next_schedule if r['start']<=x['start'])>initial_stock+(quantity if x['start']>=arrival else 0) for x in next_schedule):continue
+                search(next_schedule)
+        if total_energy<=energy_limit and total_cost<=cost_limit:
+            search([])
+        # Independent time-slot validation of the selected schedule.
+        if best is not None:
+            by_id={r['id']:r for r in best}
+            assert len(by_id)==len(jobs)
+            for ident,machine,duration,stock,energy,cost,parents in jobs:
+                r=by_id[ident]
+                assert r['machine']==machine and r['stock']==stock and r['end']-r['start']==duration
+                assert 0<=r['start']<r['end']<=horizon
+                assert all(by_id[p]['end']<=r['start'] for p in parents)
+            for tick in range(horizon+1):
+                for machine,maintenance in windows.items():
+                    active=sum(r['machine']==machine and r['start']<=tick<r['end'] for r in best)
+                    assert active<=1 and not (active and any(a<=tick<b for a,b in maintenance))
+                remaining=initial_stock+(quantity if tick>=arrival else 0)-sum(r['stock'] for r in best if r['start']<=tick)
+                assert remaining>=0
+            assert total_energy<=energy_limit and total_cost<=cost_limit
+        return dict(id=sid,receipt_time=arrival,receipt_quantity=quantity,energy_budget=energy_limit,cost_budget=cost_limit,required_energy=total_energy,required_cost=total_cost,feasible_schedules=count,makespan=best_key[0] if best_key is not None else None,schedule=best,status='feasible_within_model' if best is not None else 'infeasible_within_model')
+    results=[solve(s) for s in INDUSTRIAL_SCENARIOS]
+    assert results[0]['feasible_schedules']>0 and results[1]['feasible_schedules']>0
+    assert results[1]['makespan']>=results[0]['makespan']
+    assert results[2]['feasible_schedules']==0 and results[3]['feasible_schedules']==0
+    return dict(id='bounded-workshop-scheduling',method='exhaustive_integer_start_time_search',units='synthetic_integer_units',horizon=horizon,initial_stock=initial_stock,machine_capacity={'prep':1,'test':1},maintenance=windows,jobs=[dict(id=i,machine=m,duration=d,stock=s,energy=e,cost=c,predecessors=p) for i,m,d,s,e,c,p in jobs],results=results,status='synthetic_verification_passed',physical_validation='not_performed')
+
+def industrial_registry(catalog,production,library):
+    rows=[]; seen=set()
+    for ident,fr,en,t,d,df,de in INDUSTRIAL_AXES:
+        assert ident not in seen and (t,d) in catalog and catalog[t,d].get('sources')
+        assert fr.strip() and en.strip() and df.strip() and de.strip()
+        seen.add(ident)
+        rows.append(dict(id=ident,title={'fr':fr,'en':en},reference=dict(trade=t,dossier=d,route='craft/'+t,anchor='workshop-'+d),description={'fr':df,'en':de},status='documentary_plan'))
+    inventory=[dict(resource=r['id'],unit=r['unit'],physical_quantity=None,reserved_quantity=None,available_quantity=None,lot=None,location=None,quality_status='unknown',supplier=None,lead_time=None,receipt_date=None,unit_cost=None,currency=None,status='unknown') for r in production['resources']]
+    equipment=[dict(component=p['id'],availability='unknown',capacity=None,calendar=None,maintenance_plan=None,qualification='not_validated') for p in library['components']]
+    return dict(version='0.1.0',axes=rows,inventory=inventory,equipment_candidates=equipment,finance=dict(currency=None,fixed_cost=None,variable_cost=None,capital_expenditure=None,working_capital=None,funding_status='unknown',revenue=None),benchmark=industrial_benchmark(),policy={'fr':'L’inventaire et les capacités réels restent inconnus. Le banc d’ordonnancement est exhaustif sur un horizon discret fini et des valeurs synthétiques; il ne représente ni un atelier réel ni un devis. Aucune commande, acquisition, transaction ou commande machine n’est déclenchée.','en':'Actual inventory and capacities remain unknown. The scheduling benchmark is exhaustive over a finite discrete horizon with synthetic values; it represents neither a real workshop nor a quotation. No purchase, acquisition, transaction or machine control is triggered.'})
+
+def render_industrial(l,data,local,d):
+    fr=l=='fr'; registry=data['industrial_registry']; b=registry['benchmark']; rows=[]
+    for a in registry['axes']:
+        ref=a['reference']; href=h(local(d,l+'/'+ref['route'])+'#'+ref['anchor'])
+        rows.append(f'<article class="discovery-record"><h3><a href="{href}">{h(a["title"][l])}</a></h3><p>{h(a["description"][l])}</p></article>')
+    labels={'nominal':('Nominal','Nominal'),'delayed':('Livraison retardée','Delayed delivery'),'shortage':('Stock insuffisant','Insufficient stock'),'energy-limit':('Budget énergétique insuffisant','Insufficient energy budget')}
+    cells=[]
+    for r in b['results']:
+        label=labels[r['id']][0 if fr else 1]
+        duration=str(r['makespan']) if r['makespan'] is not None else '—'
+        cells.append(f'<tr><td>{h(label)}</td><td>{r["feasible_schedules"]}</td><td>{duration}</td></tr>')
+    table=f'<table><thead><tr><th>{"Scénario" if fr else "Scenario"}</th><th>{"Plans admissibles" if fr else "Feasible plans"}</th><th>{"Durée minimale" if fr else "Minimum makespan"}</th></tr></thead><tbody>{"".join(cells)}</tbody></table>'
+    return f'<section class="section"><h2>{"Industrialisation et continuité productive" if fr else "Industrialization and production continuity"}</h2><p>{h(registry["policy"][l])}</p>{"".join(rows)}<p>{len(registry["inventory"])} {"fiches de stock" if fr else "inventory records"} · {len(registry["equipment_candidates"])} {"familles de ressources candidates" if fr else "candidate resource families"}</p><h3>{"Banc synthétique d’ordonnancement" if fr else "Synthetic scheduling benchmark"}</h3>{table}</section>'
+
 def convergence(craft):
     catalog={(t['slug'],p['id']):p for t in craft['trades'] for p in t.get('workshop',[])}
     kinds={k:dict(title={'fr':f,'en':e},definition={'fr':df,'en':de}) for k,f,e,df,de in CONVERGENCE_TYPES}
@@ -2641,7 +2911,7 @@ def convergence(craft):
     production=production_graph(catalog,physical,nodes)
     library=component_library(catalog,production)
     simulation=simulation_registry(catalog,library)
-    return dict(version='0.6.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=library,simulation_registry=simulation,design_registry=design_registry(catalog,simulation),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV','V','VI') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
+    return dict(version='0.7.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=library,simulation_registry=simulation,design_registry=design_registry(catalog,simulation),industrial_registry=industrial_registry(catalog,production,library),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV','V','VI','VII') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
 
 def render_convergence(l,craft,idx,local,d):
     fr=l=='fr'; data=idx['convergence']; names={n['id']:n['title'][l] for n in data['nodes']}
@@ -2653,7 +2923,7 @@ def render_convergence(l,craft,idx,local,d):
         rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
     rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
     plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
-    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)+render_design(l,data,local,d)
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)+render_design(l,data,local,d)+render_industrial(l,data,local,d)
 
 def records(craft,history):
     result=[]
@@ -2679,7 +2949,7 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.14.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.15.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
