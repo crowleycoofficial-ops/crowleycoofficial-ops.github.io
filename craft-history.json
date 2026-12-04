@@ -1,5 +1,5 @@
 {
-  "version": "0.3.8",
+  "version": "0.3.9",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -4693,6 +4693,134 @@
         {
           "title": "Modelica.Fluid — Overview",
           "url": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpWSM/Modelica/Modelica.Fluid.UsersGuide.Overview.html"
+        },
+        {
+          "title": "Mathematical Association of America — Early Calculating Machines",
+          "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasures-early-calculating-machines"
+        },
+        {
+          "title": "Science Museum Group — Replica of Pascal's calculator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator"
+        },
+        {
+          "title": "IPSJ Computer Museum — Brief History",
+          "url": "https://museum.ipsj.or.jp/en/computer/dawn/history.html"
+        },
+        {
+          "title": "Science Museum Group — Jacquard Punched Cards",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910"
+        },
+        {
+          "title": "Computer History Museum — The Babbage Engine",
+          "url": "https://www.computerhistory.org/babbage/"
+        },
+        {
+          "title": "Computer History Museum — The Engines",
+          "url": "https://www.computerhistory.org/babbage/engines"
+        },
+        {
+          "title": "Computer History Museum — How it works",
+          "url": "https://www.computerhistory.org/babbage/howitworks"
+        },
+        {
+          "title": "Computer History Museum — A Brief History",
+          "url": "https://www.computerhistory.org/babbage/history"
+        },
+        {
+          "title": "Science Museum Group — Difference Engine No 2",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748"
+        },
+        {
+          "title": "Science Museum Group — Thomson tide predicting machine (1872)",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901"
+        },
+        {
+          "title": "Science Museum Group — Model to demonstrate combination of tidal constituents (1872)",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53906"
+        },
+        {
+          "title": "Maxwell — On Governors (1868)",
+          "url": "https://en.wikisource.org/wiki/On_Governors"
+        },
+        {
+          "title": "IEEE — Origin of Stability Analysis: On Governors (2016)",
+          "url": "https://xplorestaging.ieee.org/document/7569049"
+        },
+        {
+          "title": "Wiener — Cybernetics (1948; MIT Press edition 2019)",
+          "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/"
+        },
+        {
+          "title": "Shannon — A Mathematical Theory of Communication, part I (1948)",
+          "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+        },
+        {
+          "title": "Shannon — A Mathematical Theory of Communication, part II (1948)",
+          "url": "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x"
+        },
+        {
+          "title": "SFI Press — From the Analog to the Digital",
+          "url": "https://www.sfipress.org/09-shannon-1948"
+        },
+        {
+          "title": "Åström and Murray — Feedback Systems, second edition",
+          "url": "https://press.princeton.edu/books/hardcover/9780691193984/feedback-systems"
+        },
+        {
+          "title": "MIT — Underactuated Robotics",
+          "url": "https://underactuated.mit.edu/"
+        },
+        {
+          "title": "MIT — Fully-actuated vs Underactuated Systems",
+          "url": "https://underactuated.mit.edu/intro.html"
+        },
+        {
+          "title": "High-speed fluidic processing circuits (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990265/"
+        },
+        {
+          "title": "Programmable responsive metamaterials for mechanical computing and robotics (2024)",
+          "url": "https://www.nature.com/articles/s43588-024-00673-w"
+        },
+        {
+          "title": "Pneumatic coding blocks enable programmability (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661450/"
+        },
+        {
+          "title": "Vacuum fluidic circuits with logic control (2026)",
+          "url": "https://www.nature.com/articles/s41528-026-00581-1"
+        },
+        {
+          "title": "Hauser et al. — Towards a theoretical foundation for morphological computation (2011)",
+          "url": "https://doi.org/10.1007/s00422-012-0471-0"
+        },
+        {
+          "title": "Nakajima et al. — Information processing via physical soft body (2015)",
+          "url": "https://www.nature.com/articles/srep10487"
+        },
+        {
+          "title": "Tanaka et al. — Recent advances in physical reservoir computing (2019)",
+          "url": "https://doi.org/10.1016/j.neunet.2019.03.005"
+        },
+        {
+          "title": "Metamaterial robotics (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41259447/"
+        },
+        {
+          "title": "Embodying physical computing into soft robots (2026)",
+          "url": "https://www.nature.com/articles/s41467-026-70866-6"
+        },
+        {
+          "title": "Reprogrammable metamaterial robot with embodied versatile computation (2026)",
+          "url": "https://doi.org/10.1038/s41467-026-71368-1"
+        },
+        {
+          "title": "Mechanical Metamaterials with Reprogrammable Sequential Deformation (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42554092/"
+        },
+        {
+          "title": "Lugdunum — Ça me pompe l'eau",
+          "url": "https://lugdunum.grandlyon.com/fr/un-musee-de-sites/lugdunum-en-10-secrets/ca-me-pompe-l-eau"
         }
       ],
       "sections": [
@@ -5015,6 +5143,75 @@
             86,
             94,
             95
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Pascal, Leibniz et l'arithmétique matérialisée",
+            "en": "XXII. Pascal, Leibniz and embodied arithmetic"
+          },
+          "body": {
+            "fr": "La machine de Pascal date des années 1640; le modèle du Science Museum est une réplique fabriquée en 1926, non un original. Les projets de Leibniz étendent le calcul mécanique par roue à dents étagées et opérations répétées. Le fonctionnement historique ne doit pas être idéalisé: les difficultés de fabrication et de retenue distinguent principe mathématique et fiabilité réelle. L'étude des ateliers et des objets conservés est essentielle.",
+            "en": "Pascal's machine dates to the 1640s; the Science Museum model is a 1926 replica, not an original. Leibniz's projects extended mechanical computation through stepped drums and repeated operations. Historical operation should not be idealised: manufacturing and carry difficulties distinguish mathematical principle from actual reliability. Study of workshops and surviving objects is essential."
+          },
+          "refs": [
+            108,
+            109,
+            110
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. De Jacquard à Babbage: programmation et architecture",
+            "en": "XXIII. From Jacquard to Babbage: programming and architecture"
+          },
+          "body": {
+            "fr": "Les cartes de métier Jacquard matérialisent un motif reproductible. Babbage emprunte cette méthode pour son projet de machine analytique, distinct de la machine à différences. Le Science Museum a achevé la partie calculante de Difference Engine No 2 en 1991 et ajouté l'impression en 2002 d'après les plans de 1847–1849. L'objet 1992-556 est une construction moderne et non un original du XIXe siècle. Les contributions de Lovelace à l'exposition des possibilités de la machine analytique méritent un dossier spécifique ultérieur.",
+            "en": "Jacquard loom cards embody a reproducible pattern. Babbage borrowed this method for his analytical engine design, distinct from the difference engine. The Science Museum completed the calculating section of Difference Engine No 2 in 1991 and added printing in 2002 from 1847–1849 designs. Object 1992-556 is a modern construction, not a nineteenth-century original. Lovelace's contributions to explaining the analytical engine's possibilities merit a later dedicated dossier."
+          },
+          "refs": [
+            111,
+            112,
+            113,
+            115,
+            116
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. Calcul continu et régulateurs au XIXe siècle",
+            "en": "XXIV. Continuous computation and nineteenth-century governors"
+          },
+          "body": {
+            "fr": "Le prédicteur de marées de William Thomson (1872), développé avec l'instrumentier Alexander Légé, matérialise la sommation de composantes périodiques. Maxwell publie en 1868 On Governors, qui étudie les régulateurs sous l'angle des équations du mouvement et de leur stabilité. Ces deux cas illustrent des rôles différents des mathématiques matérialisées: calculer une sortie et réguler un processus. La pompe de Lugdunum, datée du IIe siècle et découverte en 1975, confirme par contraste l'ancienneté des machines fluidiques sans démontrer une continuité de commande automatique.",
+            "en": "William Thomson's 1872 tide predictor, developed with instrument maker Alexander Légé, embodies summation of periodic components. Maxwell published On Governors in 1868, studying governors through equations of motion and stability. These cases illustrate different roles of embodied mathematics: computing an output and regulating a process. The second-century Lugdunum pump, discovered in 1975, contrasts by establishing the antiquity of fluid machines without demonstrating continuity of automatic control."
+          },
+          "refs": [
+            117,
+            118,
+            119,
+            120,
+            139
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. De la cybernétique au calcul morphologique",
+            "en": "XXV. From cybernetics to morphological computation"
+          },
+          "body": {
+            "fr": "Les publications de Wiener et Shannon en 1948 constituent des jalons distincts et complémentaires. Le développement des modèles d'état et des méthodes de commande ne rend pas les propriétés matérielles accessoires. Les travaux de 2011 et 2015 sur les corps compliants, puis les publications sur métamatériaux et calcul physique de 2024–2026, illustrent une intégration croissante des fonctions de perception, action et calcul. Cette lecture comparative ne postule ni identité avec les automates historiques ni filiation universelle.",
+            "en": "Wiener's and Shannon's 1948 publications are distinct and complementary milestones. Development of state models and control methods does not make material properties irrelevant. Research in 2011 and 2015 on compliant bodies, followed by 2024–2026 publications on metamaterials and physical computing, illustrates increasing integration of sensing, actuation and computation. This comparative reading assumes neither identity with historical automata nor universal lineage."
+          },
+          "refs": [
+            121,
+            122,
+            123,
+            132,
+            133,
+            135,
+            136,
+            137
           ]
         }
       ]

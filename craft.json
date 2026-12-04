@@ -1,5 +1,5 @@
 {
-  "version": "0.2.5",
+  "version": "0.2.6",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -19337,8 +19337,8 @@
         "en": "Automata, mechanical arts and robotics"
       },
       "description": {
-        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–III: origines, cinématique, horlogerie et énergie.",
-        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–III: origins, kinematics, horology and energy."
+        "fr": "Archéologie mécanique, êtres artificiels, métiers de précision, transmission du geste et robotique contemporaine. Campagnes 0–IV : origines, cinématique, horlogerie, énergie et commande.",
+        "en": "Mechanical archaeology, artificial beings, precision crafts, skill transfer and contemporary robotics. Campaigns 0–IV: origins, kinematics, horology, energy and control."
       },
       "heritage": [
         {
@@ -19428,6 +19428,36 @@
           "institution": "Science Museum Group",
           "inventory": "1876-1267",
           "url": "https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Replica of Pascal's calculator",
+          "creator": "Ernest Rognon, after Blaise Pascal",
+          "date": "1926 (replica of 1642 design)",
+          "institution": "Science Museum Group",
+          "inventory": "1926-192",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Jacquard punched cards",
+          "creator": "Unknown maker",
+          "date": "1890–1910",
+          "institution": "Science Museum Group",
+          "inventory": "2002-432",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Babbage's Difference Engine No 2",
+          "creator": "Science Museum, after Charles Babbage",
+          "date": "1991–2002 (design 1847–1849)",
+          "institution": "Science Museum Group",
+          "inventory": "1992-556",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748",
           "rights": "Institutional record only / no image reproduced",
           "image": ""
         }
@@ -20334,6 +20364,304 @@
             {
               "title": "Modelica.Fluid — Overview",
               "url": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpWSM/Modelica/Modelica.Fluid.UsersGuide.Overview.html"
+            }
+          ]
+        },
+        {
+          "id": "control-analog-computing",
+          "title": {
+            "fr": "Calcul analogique mécanique et sommation harmonique",
+            "en": "Mechanical analog computing and harmonic summation"
+          },
+          "body": {
+            "fr": "Un calculateur analogique représente une variable par une grandeur physique continue. Le prédicteur de marées de Thomson et Légé combine des composantes périodiques; le modèle mathématique idéal est y(t)=Σ Aᵢ cos(ωᵢt+φᵢ). Les amplitudes et phases sont estimées à partir de mesures, non inventées par la machine. Le jeu, la friction et la dérive limitent la fidélité de la représentation. Comparer intégration, sommation, multiplication géométrique et échelles de lecture. Anticythère est un précédent distinct déjà documenté; aucune filiation directe n'est supposée.",
+            "en": "An analog computer represents a variable through a continuous physical quantity. Thomson and Légé's tide predictor combines periodic components; the ideal mathematical model is y(t)=Σ Aᵢ cos(ωᵢt+φᵢ). Amplitudes and phases are estimated from measurements, not invented by the machine. Backlash, friction and drift limit fidelity. Compare integration, summation, geometric multiplication and readout scales. Antikythera is a separately documented precedent; no direct lineage is assumed."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Thomson tide predicting machine (1872)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901"
+            },
+            {
+              "title": "Science Museum Group — Model to demonstrate combination of tidal constituents (1872)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53906"
+            },
+            {
+              "title": "IPSJ Computer Museum — Brief History",
+              "url": "https://museum.ipsj.or.jp/en/computer/dawn/history.html"
+            }
+          ]
+        },
+        {
+          "id": "control-discrete-arithmetic",
+          "title": {
+            "fr": "Arithmétique mécanique et différences finies",
+            "en": "Mechanical arithmetic and finite differences"
+          },
+          "body": {
+            "fr": "Distinguer représentation décimale discrète et calcul analogique continu. Les roues numériques, retenues et mécanismes de Leibniz matérialisent des opérations arithmétiques. La machine à différences de Babbage repose sur les différences finies: pour f(n)=n², les valeurs 0,1,4,9,16 donnent des différences premières 1,3,5,7 et des différences secondes constantes 2. Un registre conserve un état; une retenue propage une opération. Les limites comprennent erreurs d'assemblage, usure et synchronisation. Une machine à différences n'est pas un calculateur universel.",
+            "en": "Distinguish discrete decimal representation from continuous analog computation. Digit wheels, carries and Leibniz mechanisms embody arithmetic operations. Babbage's difference engine uses finite differences: for f(n)=n², values 0,1,4,9,16 yield first differences 1,3,5,7 and constant second differences 2. A register holds state; a carry propagates an operation. Limits include assembly error, wear and synchronisation. A difference engine is not a universal computer."
+          },
+          "sources": [
+            {
+              "title": "Mathematical Association of America — Early Calculating Machines",
+              "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasures-early-calculating-machines"
+            },
+            {
+              "title": "Science Museum Group — Replica of Pascal's calculator",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator"
+            },
+            {
+              "title": "IPSJ Computer Museum — Brief History",
+              "url": "https://museum.ipsj.or.jp/en/computer/dawn/history.html"
+            },
+            {
+              "title": "Computer History Museum — The Babbage Engine",
+              "url": "https://www.computerhistory.org/babbage/"
+            },
+            {
+              "title": "Computer History Museum — How it works",
+              "url": "https://www.computerhistory.org/babbage/howitworks"
+            },
+            {
+              "title": "Science Museum Group — Difference Engine No 2",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748"
+            }
+          ]
+        },
+        {
+          "id": "control-programmed-machines",
+          "title": {
+            "fr": "Programmation matérielle, cartes et architecture",
+            "en": "Physical programming, cards and architecture"
+          },
+          "body": {
+            "fr": "La carte perforée code une sélection; dans le métier Jacquard elle détermine les fils à lever pour former un motif. Le projet de machine analytique de Babbage réutilise le principe des cartes pour une architecture programmable comprenant magasin et moulin. Distinguer programme, données, mémoire, opération et sortie. Un motif textile séquentiel n'est pas à lui seul un programme généraliste; la machine analytique complète n'a pas été réalisée du vivant de Babbage. Applications: représentation des motifs, séquences artistiques et archivage de paramètres.",
+            "en": "A punched card encodes a selection; in a Jacquard loom it determines which threads rise to form a pattern. Babbage's analytical engine design reused cards for a programmable architecture including store and mill. Distinguish programme, data, memory, operation and output. A sequential textile pattern alone is not a general-purpose programme; the complete analytical engine was not built during Babbage's lifetime. Applications: pattern representation, artistic sequences and parameter archiving."
+          },
+          "sources": [
+            {
+              "title": "Science Museum Group — Jacquard Punched Cards",
+              "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910"
+            },
+            {
+              "title": "Computer History Museum — The Babbage Engine",
+              "url": "https://www.computerhistory.org/babbage/"
+            },
+            {
+              "title": "Computer History Museum — The Engines",
+              "url": "https://www.computerhistory.org/babbage/engines"
+            },
+            {
+              "title": "Computer History Museum — A Brief History",
+              "url": "https://www.computerhistory.org/babbage/history"
+            }
+          ]
+        },
+        {
+          "id": "control-logic",
+          "title": {
+            "fr": "Logique booléenne, états et calcul matériel",
+            "en": "Boolean logic, states and physical computing"
+          },
+          "body": {
+            "fr": "Une variable booléenne prend deux valeurs conventionnelles. ET, OU et NON décrivent des opérations abstraites indépendantes du support. Une machine à états finie associe état courant et entrée à un état suivant et éventuellement une sortie. Les états physiques doivent être distinguables et reproductibles malgré le bruit; une porte isolée ne garantit ni mémoire, ni calcul généraliste, ni passage à l'échelle. Shannon relie algèbre de commutation et circuits à relais en 1938; les recherches contemporaines étudient aussi la logique mécanique et fluidique. Exemple pédagogique: ET(1,0)=0; OU(1,0)=1.",
+            "en": "A Boolean variable has two conventional values. AND, OR and NOT describe abstract operations independent of substrate. A finite-state machine maps current state and input to next state and optionally output. Physical states must remain distinguishable and reproducible despite noise; an isolated gate guarantees neither memory, general-purpose computation nor scalability. Shannon linked switching algebra and relay circuits in 1938; contemporary research also investigates mechanical and fluidic logic. Teaching example: AND(1,0)=0; OR(1,0)=1."
+          },
+          "sources": [
+            {
+              "title": "SFI Press — From the Analog to the Digital",
+              "url": "https://www.sfipress.org/09-shannon-1948"
+            },
+            {
+              "title": "High-speed fluidic processing circuits (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990265/"
+            },
+            {
+              "title": "Programmable responsive metamaterials for mechanical computing and robotics (2024)",
+              "url": "https://www.nature.com/articles/s43588-024-00673-w"
+            },
+            {
+              "title": "Pneumatic coding blocks enable programmability (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661450/"
+            }
+          ]
+        },
+        {
+          "id": "control-feedback",
+          "title": {
+            "fr": "Servomécanismes, rétroaction et régulation",
+            "en": "Servomechanisms, feedback and regulation"
+          },
+          "body": {
+            "fr": "Une boucle fermée compare la grandeur observée à la référence et agit en fonction de l'écart. Distinguer régulation, poursuite, perturbation, bruit, actionneur et capteur. Maxwell analyse en 1868 les conditions dynamiques des régulateurs; un mécanisme autorégulé peut néanmoins osciller ou diverger. Exemple abstrait pour une exposition cinétique: un régulateur ramène une variable de position vers une référence, sous limites de vitesse et de débattement. La rétroaction négative n'est pas une garantie automatique de stabilité; délais, saturation et modèle réel importent.",
+            "en": "A closed loop compares measured output to reference and acts on error. Distinguish regulation, tracking, disturbance, noise, actuator and sensor. Maxwell analysed governor dynamics in 1868; self-regulating mechanisms may nevertheless oscillate or diverge. Abstract kinetic exhibition example: a regulator returns a position variable toward a reference, subject to motion limits. Negative feedback is not an automatic stability guarantee; delay, saturation and real dynamics matter."
+          },
+          "sources": [
+            {
+              "title": "Maxwell — On Governors (1868)",
+              "url": "https://en.wikisource.org/wiki/On_Governors"
+            },
+            {
+              "title": "IEEE — Origin of Stability Analysis: On Governors (2016)",
+              "url": "https://xplorestaging.ieee.org/document/7569049"
+            },
+            {
+              "title": "Wiener — Cybernetics (1948; MIT Press edition 2019)",
+              "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/"
+            },
+            {
+              "title": "Åström and Murray — Feedback Systems, second edition",
+              "url": "https://press.princeton.edu/books/hardcover/9780691193984/feedback-systems"
+            }
+          ]
+        },
+        {
+          "id": "control-dynamics",
+          "title": {
+            "fr": "Systèmes dynamiques, espace d'état et stabilité",
+            "en": "Dynamical systems, state space and stability"
+          },
+          "body": {
+            "fr": "Un modèle linéaire invariant s'écrit ẋ=Ax+Bu, y=Cx+Du, avec dimensions compatibles. Pour le système autonome continu ẋ=Ax, une matrice A dont toutes les valeurs propres ont une partie réelle strictement négative garantit la stabilité asymptotique de l'origine. Exemple scalaire ẋ=−ax, a>0, donne x(t)=x(0)e^(−at). La stabilité locale d'un modèle linéarisé ne garantit pas la stabilité globale d'un système non linéaire. Commandabilité, observabilité et estimation répondent à des questions distinctes. Les conditions de Lyapunov sont introduites conceptuellement.",
+            "en": "A linear time-invariant model is ẋ=Ax+Bu, y=Cx+Du with compatible dimensions. For continuous autonomous ẋ=Ax, all eigenvalues of A having strictly negative real parts guarantees asymptotic stability of the origin. Scalar example ẋ=−ax, a>0, gives x(t)=x(0)e^(−at). Local stability of a linearisation does not guarantee global stability of a nonlinear system. Controllability, observability and estimation address distinct questions. Lyapunov conditions are introduced conceptually."
+          },
+          "sources": [
+            {
+              "title": "Åström and Murray — Feedback Systems, second edition",
+              "url": "https://press.princeton.edu/books/hardcover/9780691193984/feedback-systems"
+            },
+            {
+              "title": "MIT — Underactuated Robotics",
+              "url": "https://underactuated.mit.edu/"
+            },
+            {
+              "title": "MIT — Fully-actuated vs Underactuated Systems",
+              "url": "https://underactuated.mit.edu/intro.html"
+            }
+          ]
+        },
+        {
+          "id": "control-adaptation",
+          "title": {
+            "fr": "Commande PID, robustesse et adaptation",
+            "en": "PID control, robustness and adaptation"
+          },
+          "body": {
+            "fr": "La commande PID combine termes proportionnel, intégral et dérivé de l'erreur. La dérivation amplifie potentiellement le bruit; l'intégration peut accumuler l'erreur sous saturation. Distinguer paramètres fixes, commande robuste, adaptation de paramètres et apprentissage. Une stratégie adaptative suppose des conditions d'identification, des limites explicites et une validation indépendante. Pour une machine de présentation d'œuvres, comparer qualitativement erreur stationnaire, dépassement, temps de réponse et consommation; aucun gain calculé pour un appareil réel ni mise en service n'est revendiqué. La stabilité nominale ne prouve pas la sûreté en interaction humaine.",
+            "en": "PID combines proportional, integral and derivative error terms. Differentiation may amplify noise; integration may accumulate error under saturation. Distinguish fixed parameters, robust control, parameter adaptation and learning. Adaptive strategies require identification conditions, explicit limits and independent validation. For an artwork display machine, compare steady-state error, overshoot, response time and energy qualitatively; no gains for a real device or commissioning are claimed. Nominal stability does not establish safety in human interaction."
+          },
+          "sources": [
+            {
+              "title": "Åström and Murray — Feedback Systems, second edition",
+              "url": "https://press.princeton.edu/books/hardcover/9780691193984/feedback-systems"
+            },
+            {
+              "title": "MIT — Underactuated Robotics",
+              "url": "https://underactuated.mit.edu/"
+            },
+            {
+              "title": "MIT — Fully-actuated vs Underactuated Systems",
+              "url": "https://underactuated.mit.edu/intro.html"
+            }
+          ]
+        },
+        {
+          "id": "control-information",
+          "title": {
+            "fr": "Cybernétique, information et communication",
+            "en": "Cybernetics, information and communication"
+          },
+          "body": {
+            "fr": "Wiener (1948) étudie commande et communication dans les machines et organismes; Shannon (1948) formalise la transmission des messages. Pour une variable discrète, H(X)=−Σ p(x)log₂p(x), en bits avec 0log0=0. Une variable binaire équiprobable a H=1 bit; une variable certaine H=0. L'entropie de Shannon n'est ni une mesure directe de signification ni une mesure de conscience; son rapport à la thermodynamique exige des hypothèses physiques. Relier capteurs, représentation, transmission, bruit et rétroaction sans confondre énergie et information.",
+            "en": "Wiener (1948) studies control and communication in machines and organisms; Shannon (1948) formalises message transmission. For a discrete variable H(X)=−Σ p(x)log₂p(x), in bits with 0log0=0. An equiprobable binary variable has H=1 bit; a certain variable H=0. Shannon entropy is neither a direct measure of meaning nor consciousness; its thermodynamic connection requires physical assumptions. Connect sensors, representation, transmission, noise and feedback without conflating energy and information."
+          },
+          "sources": [
+            {
+              "title": "Wiener — Cybernetics (1948; MIT Press edition 2019)",
+              "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/"
+            },
+            {
+              "title": "Shannon — A Mathematical Theory of Communication, part I (1948)",
+              "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+            },
+            {
+              "title": "Shannon — A Mathematical Theory of Communication, part II (1948)",
+              "url": "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x"
+            },
+            {
+              "title": "SFI Press — From the Analog to the Digital",
+              "url": "https://www.sfipress.org/09-shannon-1948"
+            }
+          ]
+        },
+        {
+          "id": "control-fluidic-computing",
+          "title": {
+            "fr": "Logique fluidique et commande incorporée",
+            "en": "Fluidic logic and embodied control"
+          },
+          "body": {
+            "fr": "Les travaux de 2024 et 2026 documentent des circuits fluidiques capables de traiter des signaux et d'assurer certaines commandes sans électronique embarquée. Étudier les fonctions démontrées: sélection d'états, oscillation, affichage haptique et régulation. Les limites incluent latence, pertes, variabilité, hystérésis, énergie auxiliaire et évolutivité. Une logique fluidique n'est pas automatiquement plus efficace qu'un microcontrôleur; comparer une tâche définie avec frontières énergétiques identiques. Les références sont documentaires, sans plan de dispositif pressurisé ni réalisation physique.",
+            "en": "Studies from 2024 and 2026 document fluidic circuits processing signals and providing certain control functions without onboard electronics. Study demonstrated functions: state selection, oscillation, haptic display and regulation. Limits include latency, losses, variability, hysteresis, auxiliary energy and scalability. Fluidic logic is not automatically more efficient than a microcontroller; compare a defined task using identical energy boundaries. References are documentary, with no pressurised-device plan or physical implementation."
+          },
+          "sources": [
+            {
+              "title": "High-speed fluidic processing circuits (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990265/"
+            },
+            {
+              "title": "Pneumatic coding blocks enable programmability (2024)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661450/"
+            },
+            {
+              "title": "Vacuum fluidic circuits with logic control (2026)",
+              "url": "https://www.nature.com/articles/s41528-026-00581-1"
+            }
+          ]
+        },
+        {
+          "id": "control-morphological-computing",
+          "title": {
+            "fr": "Calcul morphologique, réservoirs physiques et matière intelligente",
+            "en": "Morphological computation, physical reservoirs and intelligent matter"
+          },
+          "body": {
+            "fr": "La géométrie, l'élasticité et la dynamique d'un corps peuvent contribuer à une transformation de signaux ou simplifier une tâche de commande. Un réservoir physique exploite une dynamique riche, éventuellement non linéaire et dotée de mémoire, associée à une lecture entraînée. Distinguer réponse passive, calcul mesurable, reprogrammabilité et adaptation. Les modèles de Hauser et la démonstration de Nakajima sur un bras souple précèdent les métamatériaux programmables de 2024–2026. Pour Lux Ferox, comparer une tâche de manipulation d'objet fragile à commande centralisée ou morphologie compliante, mesurer erreur, énergie, répétabilité et généralisation. Aucun modèle ni banc n'a été exécuté; aucune conscience ni intelligence générale n'est inférée.",
+            "en": "Geometry, elasticity and body dynamics can contribute to signal transformation or simplify control. A physical reservoir exploits rich dynamics, potentially nonlinear with memory, coupled to a trained readout. Distinguish passive response, measurable computation, reprogrammability and adaptation. Hauser's models and Nakajima's soft-arm demonstration precede programmable metamaterials of 2024–2026. For Lux Ferox, compare fragile-object handling with centralised control or compliant morphology, measuring error, energy, repeatability and generalisation. No model or bench was run; neither consciousness nor general intelligence is inferred."
+          },
+          "sources": [
+            {
+              "title": "Programmable responsive metamaterials for mechanical computing and robotics (2024)",
+              "url": "https://www.nature.com/articles/s43588-024-00673-w"
+            },
+            {
+              "title": "Hauser et al. — Towards a theoretical foundation for morphological computation (2011)",
+              "url": "https://doi.org/10.1007/s00422-012-0471-0"
+            },
+            {
+              "title": "Nakajima et al. — Information processing via physical soft body (2015)",
+              "url": "https://www.nature.com/articles/srep10487"
+            },
+            {
+              "title": "Tanaka et al. — Recent advances in physical reservoir computing (2019)",
+              "url": "https://doi.org/10.1016/j.neunet.2019.03.005"
+            },
+            {
+              "title": "Metamaterial robotics (2025)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41259447/"
+            },
+            {
+              "title": "Embodying physical computing into soft robots (2026)",
+              "url": "https://www.nature.com/articles/s41467-026-70866-6"
+            },
+            {
+              "title": "Reprogrammable metamaterial robot with embodied versatile computation (2026)",
+              "url": "https://doi.org/10.1038/s41467-026-71368-1"
+            },
+            {
+              "title": "Mechanical Metamaterials with Reprogrammable Sequential Deformation (2026)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42554092/"
             }
           ]
         }
@@ -21728,6 +22056,422 @@
           "description": {
             "fr": "Modélisation unidimensionnelle thermo-fluidique.",
             "en": "One-dimensional thermo-fluid modelling."
+          }
+        },
+        {
+          "id": "control-source-1",
+          "title": "Mathematical Association of America — Early Calculating Machines",
+          "url": "https://old.maa.org/press/periodicals/convergence/mathematical-treasures-early-calculating-machines",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Pascaline et roue de Leibniz; synthèse historique.",
+            "en": "Pascaline and Leibniz stepped drum; historical overview."
+          }
+        },
+        {
+          "id": "control-source-2",
+          "title": "Science Museum Group — Replica of Pascal's calculator",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60769/replica-of-pascals-calculator",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Réplique de 1926, inventaire 1926-192.",
+            "en": "1926 replica, inventory 1926-192."
+          }
+        },
+        {
+          "id": "control-source-3",
+          "title": "IPSJ Computer Museum — Brief History",
+          "url": "https://museum.ipsj.or.jp/en/computer/dawn/history.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Chronologie des machines de calcul.",
+            "en": "Chronology of computing machines."
+          }
+        },
+        {
+          "id": "control-source-4",
+          "title": "Science Museum Group — Jacquard Punched Cards",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co503962/jacquard-punched-cards-1890-1910",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Cartes de métier, 1890–1910, 2002-432.",
+            "en": "Loom cards, 1890–1910, 2002-432."
+          }
+        },
+        {
+          "id": "control-source-5",
+          "title": "Computer History Museum — The Babbage Engine",
+          "url": "https://www.computerhistory.org/babbage/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Contexte des machines à différences et analytique.",
+            "en": "Context of difference and analytical engines."
+          }
+        },
+        {
+          "id": "control-source-6",
+          "title": "Computer History Museum — The Engines",
+          "url": "https://www.computerhistory.org/babbage/engines",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Distinction architecture spécialisée et architecture programmable.",
+            "en": "Distinguishes specialised and programmable architectures."
+          }
+        },
+        {
+          "id": "control-source-7",
+          "title": "Computer History Museum — How it works",
+          "url": "https://www.computerhistory.org/babbage/howitworks",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Méthode des différences finies.",
+            "en": "Finite difference method."
+          }
+        },
+        {
+          "id": "control-source-8",
+          "title": "Computer History Museum — A Brief History",
+          "url": "https://www.computerhistory.org/babbage/history",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Développement des projets de Babbage.",
+            "en": "Development of Babbage's projects."
+          }
+        },
+        {
+          "id": "control-source-9",
+          "title": "Science Museum Group — Difference Engine No 2",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62748",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Construction moderne d'après plans de 1847–1849, 1992-556.",
+            "en": "Modern construction from 1847–1849 designs, 1992-556."
+          }
+        },
+        {
+          "id": "control-source-10",
+          "title": "Science Museum Group — Thomson tide predicting machine (1872)",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53901",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Calculateur analogique de marées.",
+            "en": "Analog tide predictor."
+          }
+        },
+        {
+          "id": "control-source-11",
+          "title": "Science Museum Group — Model to demonstrate combination of tidal constituents (1872)",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co53906",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Modèle de sommation harmonique.",
+            "en": "Harmonic summation model."
+          }
+        },
+        {
+          "id": "control-source-12",
+          "title": "Maxwell — On Governors (1868)",
+          "url": "https://en.wikisource.org/wiki/On_Governors",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Transcription du texte historique, analyse dynamique de régulateurs.",
+            "en": "Historical text transcription, dynamical analysis of governors."
+          }
+        },
+        {
+          "id": "control-source-13",
+          "title": "IEEE — Origin of Stability Analysis: On Governors (2016)",
+          "url": "https://xplorestaging.ieee.org/document/7569049",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Étude historiographique de la stabilité.",
+            "en": "Historical study of stability."
+          }
+        },
+        {
+          "id": "control-source-14",
+          "title": "Wiener — Cybernetics (1948; MIT Press edition 2019)",
+          "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Commande et communication dans l'animal et la machine.",
+            "en": "Control and communication in animal and machine."
+          }
+        },
+        {
+          "id": "control-source-15",
+          "title": "Shannon — A Mathematical Theory of Communication, part I (1948)",
+          "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Mesure de l'information et communication.",
+            "en": "Information measure and communication."
+          }
+        },
+        {
+          "id": "control-source-16",
+          "title": "Shannon — A Mathematical Theory of Communication, part II (1948)",
+          "url": "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Suite du traité fondateur.",
+            "en": "Continuation of the foundational treatise."
+          }
+        },
+        {
+          "id": "control-source-17",
+          "title": "SFI Press — From the Analog to the Digital",
+          "url": "https://www.sfipress.org/09-shannon-1948",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Contexte de Shannon et des circuits de commutation.",
+            "en": "Context of Shannon and switching circuits."
+          }
+        },
+        {
+          "id": "control-source-18",
+          "title": "Åström and Murray — Feedback Systems, second edition",
+          "url": "https://press.princeton.edu/books/hardcover/9780691193984/feedback-systems",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Outils de modélisation, stabilité, PID et robustesse.",
+            "en": "Modelling, stability, PID and robustness."
+          }
+        },
+        {
+          "id": "control-source-19",
+          "title": "MIT — Underactuated Robotics",
+          "url": "https://underactuated.mit.edu/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Dynamique non linéaire et commande des systèmes mécaniques.",
+            "en": "Nonlinear dynamics and control of mechanical systems."
+          }
+        },
+        {
+          "id": "control-source-20",
+          "title": "MIT — Fully-actuated vs Underactuated Systems",
+          "url": "https://underactuated.mit.edu/intro.html",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Distinction entre actionnement complet et sous-actionnement.",
+            "en": "Distinction between full actuation and underactuation."
+          }
+        },
+        {
+          "id": "control-source-21",
+          "title": "High-speed fluidic processing circuits (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990265/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Démonstrations publiées de circuits fluidiques et commande haptique.",
+            "en": "Published demonstrations of fluidic circuits and haptic control."
+          }
+        },
+        {
+          "id": "control-source-22",
+          "title": "Programmable responsive metamaterials for mechanical computing and robotics (2024)",
+          "url": "https://www.nature.com/articles/s43588-024-00673-w",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Perspective sur la logique incorporée aux structures.",
+            "en": "Perspective on logic embodied in structures."
+          }
+        },
+        {
+          "id": "control-source-23",
+          "title": "Pneumatic coding blocks enable programmability (2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661450/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Programmabilité expérimentale de systèmes fluidiques souples.",
+            "en": "Experimental programmability of soft fluidic systems."
+          }
+        },
+        {
+          "id": "control-source-24",
+          "title": "Vacuum fluidic circuits with logic control (2026)",
+          "url": "https://www.nature.com/articles/s41528-026-00581-1",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Démonstrations de commande fluidique sans électronique embarquée.",
+            "en": "Demonstrations of fluidic control without onboard electronics."
+          }
+        },
+        {
+          "id": "control-source-25",
+          "title": "Hauser et al. — Towards a theoretical foundation for morphological computation (2011)",
+          "url": "https://doi.org/10.1007/s00422-012-0471-0",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Modèle théorique de la contribution computationnelle des corps souples.",
+            "en": "Theoretical model of compliant bodies' computational contribution."
+          }
+        },
+        {
+          "id": "control-source-26",
+          "title": "Nakajima et al. — Information processing via physical soft body (2015)",
+          "url": "https://www.nature.com/articles/srep10487",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Démonstration expérimentale d'un corps souple comme réservoir.",
+            "en": "Experimental demonstration of a soft body as a reservoir."
+          }
+        },
+        {
+          "id": "control-source-27",
+          "title": "Tanaka et al. — Recent advances in physical reservoir computing (2019)",
+          "url": "https://doi.org/10.1016/j.neunet.2019.03.005",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Revue des réservoirs physiques et de leurs limites.",
+            "en": "Review of physical reservoirs and their limitations."
+          }
+        },
+        {
+          "id": "control-source-28",
+          "title": "Metamaterial robotics (2025)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41259447/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Revue sur intégration de perception, actionnement et calcul.",
+            "en": "Review of integrated sensing, actuation and computation."
+          }
+        },
+        {
+          "id": "control-source-29",
+          "title": "Embodying physical computing into soft robots (2026)",
+          "url": "https://www.nature.com/articles/s41467-026-70866-6",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Perspective sur les catégories de calcul physique.",
+            "en": "Perspective on physical computing categories."
+          }
+        },
+        {
+          "id": "control-source-30",
+          "title": "Reprogrammable metamaterial robot with embodied versatile computation (2026)",
+          "url": "https://doi.org/10.1038/s41467-026-71368-1",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Prototype publié, sans extrapolation à l'intelligence générale.",
+            "en": "Published prototype, no extrapolation to general intelligence."
+          }
+        },
+        {
+          "id": "control-source-31",
+          "title": "Mechanical Metamaterials with Reprogrammable Sequential Deformation (2026)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42554092/",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Encodage analogique-numérique par déformation séquentielle.",
+            "en": "Analog-to-digital encoding via sequential deformation."
+          }
+        },
+        {
+          "id": "control-source-32",
+          "title": "Lugdunum — Ça me pompe l'eau",
+          "url": "https://lugdunum.grandlyon.com/fr/un-musee-de-sites/lugdunum-en-10-secrets/ca-me-pompe-l-eau",
+          "kind": {
+            "fr": "Référence de campagne IV",
+            "en": "Campaign IV reference"
+          },
+          "description": {
+            "fr": "Notice officielle de la pompe romaine du IIe siècle découverte en 1975.",
+            "en": "Official record of the second-century Roman pump found in 1975."
           }
         }
       ]
