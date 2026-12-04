@@ -258,6 +258,23 @@
       "metadata_source": {
         "fr": "Caractéristiques bibliographiques des quatre fiches Amazon communiquées par l’auteur.",
         "en": "Bibliographic details from the four Amazon listings supplied by the author."
+      },
+      "covers": {
+        "pack": "book-covers-daemon.zip",
+        "fr": {
+          "file": "daemon-fr.webp",
+          "sha256": "7e258d05cc4cd45fc53c90488f61ece05f5a9e9b6cab7e39f13e10635e83c1de",
+          "format": "kindle",
+          "width": 1570,
+          "height": 2048
+        },
+        "en": {
+          "file": "daemon-en.webp",
+          "sha256": "bc2b81ebc74b494da5abbc4f9a5b90ef7fecc3ba2ae58666bec6cacae309063e",
+          "format": "kindle",
+          "width": 1570,
+          "height": 2048
+        }
       }
     },
     {
