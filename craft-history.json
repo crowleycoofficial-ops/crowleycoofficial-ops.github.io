@@ -3367,6 +3367,34 @@
         {
           "title": "Sherry Guild, Institut canadien de conservation — Caring for paper objects",
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/paper-objects.html"
+        },
+        {
+          "title": "Metropolitan Museum of Art — The Printed Image in the West: Mezzotint",
+          "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-mezzotint"
+        },
+        {
+          "title": "Metropolitan Museum of Art — A View of the Vestibule of Santa Maria Maggiore at Rome, 67.797.6",
+          "url": "https://www.metmuseum.org/art/collection/search/360132"
+        },
+        {
+          "title": "Metropolitan Museum of Art — The Royal Academy of Arts, 62.600.685",
+          "url": "https://www.metmuseum.org/art/collection/search/359816"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Cameo Appearances",
+          "url": "https://www.metmuseum.org/de/essays/cameo-appearances"
+        },
+        {
+          "title": "Metropolitan Museum of Art — Antique Engraved Gems and Renaissance Collectors",
+          "url": "https://www.metmuseum.org/essays/antique-engraved-gems-and-renaissance-collectors"
+        },
+        {
+          "title": "V&A — How was it made? Guilloché enamelling",
+          "url": "https://www.vam.ac.uk/articles/how-was-it-made-guilloch%C3%A9-enamelling"
+        },
+        {
+          "title": "Heritage Crafts — Engine turned engraving",
+          "url": "https://heritagecrafts.org.uk/craft/engine-turned-engraving/"
         }
       ],
       "sections": [
@@ -3517,6 +3545,37 @@
           },
           "refs": [
             14
+          ]
+        },
+        {
+          "title": {
+            "fr": "XII. La manière noire : circulation des techniques et marché britannique",
+            "en": "XII. Mezzotint: technical circulation and the British market"
+          },
+          "body": {
+            "fr": "Les essais du Metropolitan Museum situent la manière noire au XVIIe siècle, puis sa diffusion en Angleterre et sa place dans le marché des images décoratives au XVIIIe siècle. La vue de Santa Maria Maggiore gravée par Georges François Blondel, inventaire 67.797.6, relie formation parisienne, Rome et apprentissage londonien. The Royal Academy of Arts de Richard Earlom, inventaire 62.600.685, reproduit une composition de Zoffany et permet d'étudier le transfert d'une peinture en estampe. La modulation des tons ne constitue pas uniquement une innovation esthétique : elle s'insère dans la division du travail entre peintres, graveurs, imprimeurs et éditeurs. Ces notices éclairent des trajectoires précises, sans établir une histoire exhaustive des ateliers.",
+            "en": "Metropolitan Museum essays locate mezzotint in the seventeenth century, followed by its diffusion in England and role in the eighteenth-century decorative print market. Georges François Blondel's view of Santa Maria Maggiore, accession 67.797.6, links Parisian training, Rome and London apprenticeship. Richard Earlom's The Royal Academy of Arts, accession 62.600.685, reproduces a composition by Zoffany and illustrates translation from painting to print. Tonal modulation was not solely an aesthetic innovation: it formed part of labour division among painters, engravers, printers and publishers. These records illuminate particular trajectories without establishing exhaustive workshop history."
+          },
+          "refs": [
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": {
+            "fr": "XIII. De la pierre gravée au guilloché : deux traditions de surface",
+            "en": "XIII. From engraved gems to guilloché: two surface traditions"
+          },
+          "body": {
+            "fr": "Les essais du Met consacrés aux gemmes gravées décrivent l'usage des intailles et camées dans l'Antiquité et leur redécouverte par les collectionneurs de la Renaissance. Ces objets documentent des relations entre travail lapidaire, bijou, collection et attribution. Le V&A décrit une autre tradition, celle du guillochage mécanique associé à l'émail translucide ; les outils et mouvements répétitifs produisent des réseaux décoratifs dont l'effet dépend de la lumière. Heritage Crafts précise la distinction avec le tournage ornemental à outil rotatif. Ces traditions ne constituent pas une filiation technique démontrée : elles permettent de comparer incision, abrasion et contrôle de la géométrie dans des métiers distincts.",
+            "en": "Met essays on engraved gems describe ancient intaglios and cameos and their rediscovery by Renaissance collectors. These objects document relationships among lapidary work, jewellery, collecting and attribution. The V&A describes another tradition, mechanical engine turning combined with translucent enamel; repetitive tools and movements produce decorative networks whose appearance depends on light. Heritage Crafts distinguishes it from ornamental turning using rotating cutters. These traditions do not establish a demonstrated technical lineage: they allow comparison of incision, abrasion and geometrical control across distinct crafts."
+          },
+          "refs": [
+            18,
+            19,
+            20,
+            21
           ]
         }
       ]

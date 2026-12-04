@@ -14602,6 +14602,36 @@
           "url": "https://www.metmuseum.org/art/collection/search/336228",
           "rights": "Public Domain / The Met Open Access",
           "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/336228/770914/main-image"
+        },
+        {
+          "title": "Self-Portrait Etching at a Window",
+          "creator": "Rembrandt van Rijn",
+          "date": "",
+          "institution": "The Metropolitan Museum of Art, New York",
+          "inventory": "20.46.12",
+          "url": "https://www.metmuseum.org/art/collection/search/369807",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
+        },
+        {
+          "title": "A View of the Vestibule of Santa Maria Maggiore at Rome",
+          "creator": "Georges François Blondel",
+          "date": "",
+          "institution": "The Metropolitan Museum of Art, New York",
+          "inventory": "67.797.6",
+          "url": "https://www.metmuseum.org/art/collection/search/360132",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
+        },
+        {
+          "title": "The Royal Academy of Arts",
+          "creator": "Richard Earlom, after Johann Zoffany",
+          "date": "",
+          "institution": "The Metropolitan Museum of Art, New York",
+          "inventory": "62.600.685",
+          "url": "https://www.metmuseum.org/art/collection/search/359816",
+          "rights": "Institutional record only / no image reproduced",
+          "image": null
         }
       ],
       "artisans": [
@@ -14622,6 +14652,739 @@
           "url": "https://www.homofaber.com/en/artisans/katharine-coleman-glass-engraving-united-kingdom",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Bertrand Dupré",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Impression en taille-douce",
+            "en": "Intaglio printmaking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : impression au burin, aquatinte et eau-forte.",
+            "en": "Homo Faber profile: engraving, aquatint and etching printing."
+          },
+          "url": "https://www.homofaber.com/en/artisans/bertrand_dupr%C3%A9-printmaking-saint-denis",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Louis Boursier",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Gravure sur bois et métal",
+            "en": "Wood and metal engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : formation à l'École Estienne et gravure de timbres.",
+            "en": "Homo Faber profile: École Estienne training and stamp engraving."
+          },
+          "url": "https://www.homofaber.com/en/artisans/louis-boursier-mylskd",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Thomas Brac de la Perrière",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Gravure ornementale",
+            "en": "Ornamental engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : formation à l'École Boulle, atelier ouvert en 2018.",
+            "en": "Homo Faber profile: École Boulle training, workshop opened in 2018."
+          },
+          "url": "https://www.homofaber.com/en/artisans/thomas-brac-de-la-perrire-engraving-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Didier Mutel",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Taille-douce",
+            "en": "Intaglio printmaking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : pratique et transmission en atelier.",
+            "en": "Homo Faber profile: workshop practice and teaching."
+          },
+          "url": "https://www.homofaber.com/en/artisans/mutel-didier-t5cfbo",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Philip Lawson Johnston",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : carrière débutée en 1971.",
+            "en": "Homo Faber profile: career began in 1971."
+          },
+          "url": "https://www.homofaber.com/en/artisans/philip-lawson-johnston-mi3qto",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Emanuelle Zufferey & Diego Micheloud",
+          "country": {
+            "fr": "Suisse",
+            "en": "Switzerland"
+          },
+          "specialty": {
+            "fr": "Gravure et arts du verre",
+            "en": "Glass engraving and glass arts"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber : atelier à Saxon.",
+            "en": "Homo Faber collective profile: workshop in Saxon."
+          },
+          "url": "https://www.homofaber.com/en/artisans/emanuelle-zufferey--diego-micheloud-k1sxya",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Vanessa Cavallaro",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : pratique à Altare.",
+            "en": "Homo Faber profile: practice in Altare."
+          },
+          "url": "https://www.homofaber.com/it/artisans/cavallaro-vanessa-q8bs5m",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Mara Cozzolino",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Xylographie japonaise mokuhanga",
+            "en": "Japanese mokuhanga woodblock printing"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : impression sur bois à base d'eau.",
+            "en": "Homo Faber profile: water-based woodblock printing."
+          },
+          "url": "https://www.homofaber.com/en/artisans/mara_cozzolino-printmaking-avigliana",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Pauline Roy",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Gravure sur verre",
+            "en": "Glass engraving"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : atelier à Rodez.",
+            "en": "Homo Faber profile: workshop in Rodez."
+          },
+          "url": "https://www.homofaber.com/en/artisans/pauline-roy-f6iiko",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Epona Smith",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Gravure manuelle sur métal",
+            "en": "Hand engraving on metal"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : ancienne graveuse chez Tiffany, atelier indépendant.",
+            "en": "Homo Faber profile: former Tiffany engraver, independent studio."
+          },
+          "url": "https://www.homofaber.com/en/artisans/homofaber-o2s1ko",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "engraving-process-taxonomy",
+          "title": {
+            "fr": "Typologie des procédés : incision, relief, creux et impression à plat",
+            "en": "Process taxonomy: incision, relief, intaglio and planographic printing"
+          },
+          "body": {
+            "fr": "Distinguer gravure directe sur objet, fabrication de matrice et impression. La taille d'épargne conserve les zones imprimantes en relief ; la taille-douce transfère l'encre retenue dans les creux ; la lithographie utilise des différences d'affinité de surface sans exiger d'incision. La sérigraphie est un procédé au pochoir, non une gravure. Le mot estampe désigne l'épreuve, non nécessairement le procédé de fabrication de sa matrice. Une image peut combiner plusieurs techniques. Documenter support, outil, mode de transfert, orientation, états et tirage ; ne pas déduire le procédé d'une reproduction numérique seule. Les classifications institutionnelles diffèrent parfois dans le regroupement des procédés.",
+            "en": "Distinguish direct object engraving, matrix making and printing. Relief printing preserves raised printing areas; intaglio transfers ink retained in recesses; lithography uses differences in surface affinity without requiring incision. Screenprinting is a stencil process, not engraving. A print is the impression, not necessarily the process that produced its matrix. An image may combine techniques. Record substrate, tool, transfer mode, orientation, states and edition; do not infer process from a digital reproduction alone. Institutional classifications sometimes differ in how processes are grouped."
+          },
+          "sources": [
+            {
+              "title": "V&A — What is print?",
+              "url": "https://www.vam.ac.uk/articles/what-is-print"
+            },
+            {
+              "title": "Ackland Art Museum — Printmaking Glossary",
+              "url": "https://ackland.org/education/printmaking-glossary/"
+            },
+            {
+              "title": "Istituto Centrale per la Grafica — Glossary of engraving techniques",
+              "url": "https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html"
+            },
+            {
+              "title": "McGill University — Osler Library Prints Collection: Printing Techniques",
+              "url": "https://digital.library.mcgill.ca/oslerprints/techniques.html"
+            }
+          ]
+        },
+        {
+          "id": "burin-cutting-mechanics",
+          "title": {
+            "fr": "Burin, incision et mécanique de coupe",
+            "en": "Burin, incision and cutting mechanics"
+          },
+          "body": {
+            "fr": "Le burin enlève un copeau en déformant localement la matière, tandis qu'une pointe peut déplacer davantage de matière sur les bords. La géométrie de l'arête, l'état de surface, la dureté relative outil-support et l'écrouissage influencent effort et qualité du trait. Les burins plats, onglets, échoppes et pointes ne produisent pas tous la même section. Un sillon en V idéal et symétrique de profondeur d et d'angle total θ a une largeur w = 2d tan(θ/2). Exemple fictif : d = 50 µm et θ = 90° donnent w = 100 µm. Ce modèle ignore arrondi, bavures, plasticité et orientation réelle de l'outil. Comparer des coupons décoratifs sous éclairage constant et mesurer largeur, profondeur et continuité. Les références du Getty et du Met documentent le geste et la personnalisation historique de l'outil.",
+            "en": "A burin removes a chip through local material deformation, whereas a point may displace more material along the edges. Edge geometry, surface state, relative tool-substrate hardness and work hardening influence cutting force and line quality. Flat, onglette and other gravers and points do not produce identical cross sections. An ideal symmetric V groove of depth d and included angle θ has width w = 2d tan(θ/2). Fictitious example: d = 50 µm and θ = 90° yield w = 100 µm. This model ignores rounding, burrs, plasticity and actual tool orientation. Compare decorative coupons under constant illumination and measure width, depth and continuity. Getty and Met references document the gesture and historic customization of the tool."
+          },
+          "sources": [
+            {
+              "title": "Getty — Artists’ Things: Burin",
+              "url": "https://www.getty.edu/publications/artists-things/things/burin/"
+            },
+            {
+              "title": "Metropolitan Museum of Art — Engraving",
+              "url": "https://www.metmuseum.org/ru/perspectives/materials-and-techniques-printmaking-engraving"
+            },
+            {
+              "title": "NIST — Surface Texture and Forensic Topography",
+              "url": "https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography"
+            }
+          ]
+        },
+        {
+          "id": "direct-intaglio",
+          "title": {
+            "fr": "Taille-douce directe : burin et pointe sèche",
+            "en": "Direct intaglio: engraving and drypoint"
+          },
+          "body": {
+            "fr": "L'incision au burin et la pointe sèche créent des matrices métalliques dont les zones creuses retiennent l'encre. La pointe sèche peut conserver des barbes qui modifient la texture et la densité optique de l'épreuve ; leur usure peut faire évoluer le rendu entre impressions. Les hachures et croisements structurent les valeurs, sans relation universelle entre profondeur de sillon et noir imprimé. Le transfert dépend aussi de l'encre, de l'essuyage, du papier, de la pression et de l'état de la matrice. Distinguer épreuve d'essai, état modifié et exemplaire d'un tirage. Les œuvres de Rembrandt combinent plusieurs procédés : une seule étiquette technique ne décrit pas nécessairement toute la matrice. Documenter les épreuves dans des conditions comparables.",
+            "en": "Burin engraving and drypoint create metal matrices whose recesses retain ink. Drypoint may retain burrs affecting impression texture and optical density; wear can alter appearance between impressions. Hatching and crosshatching structure tones without a universal relationship between groove depth and printed black. Transfer also depends on ink, wiping, paper, pressure and matrix state. Distinguish trial proof, changed state and impression within an edition. Rembrandt's works combine multiple processes: a single technique label may not describe the entire matrix. Document proofs under comparable conditions."
+          },
+          "sources": [
+            {
+              "title": "Metropolitan Museum of Art — Engraving",
+              "url": "https://www.metmuseum.org/ru/perspectives/materials-and-techniques-printmaking-engraving"
+            },
+            {
+              "title": "Metropolitan Museum of Art — The Printed Image in the West: Drypoint",
+              "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-drypoint"
+            },
+            {
+              "title": "Metropolitan Museum of Art — Self-Portrait Etching at a Window, 20.46.12",
+              "url": "https://www.metmuseum.org/art/collection/search/369807"
+            },
+            {
+              "title": "McGill University — Osler Library Prints Collection: Printing Techniques",
+              "url": "https://digital.library.mcgill.ca/oslerprints/techniques.html"
+            }
+          ]
+        },
+        {
+          "id": "etching-tonal-methods",
+          "title": {
+            "fr": "Eau-forte, aquatinte et manière noire",
+            "en": "Etching, aquatint and mezzotint"
+          },
+          "body": {
+            "fr": "L'eau-forte crée des creux par attaque chimique de zones sélectionnées ; l'aquatinte exploite une texture distribuée pour obtenir des tons. La manière noire, ou mezzotinte, est en revanche un procédé mécanique de préparation rugueuse et de modulation des zones imprimantes. Leurs effets peuvent coexister avec l'incision directe. Les dossiers du Met situent leur développement historique et leurs usages dans la reproduction ou la création originale. La morphologie des creux, les résidus de surface et l'usure influencent le transfert. La documentation technique doit distinguer mécanisme, contrôle de qualité et sécurité des produits chimiques ; les paramètres dépendent du substrat et des produits. Les ateliers utilisent des fiches de sécurité, ventilation et gestion des déchets adaptées. Aucune formulation ni expérience chimique n'est revendiquée.",
+            "en": "Etching creates recesses by chemical attack of selected areas; aquatint uses distributed texture to obtain tones. Mezzotint, by contrast, mechanically prepares a rough surface and modulates printing areas. These effects may coexist with direct incision. Met essays situate their historical development and use for reproduction or original art. Recess morphology, surface residues and wear influence transfer. Technical documentation distinguishes mechanism, quality control and chemical safety; parameters depend on substrate and products. Workshops use appropriate safety data sheets, ventilation and waste management. No formulation or chemical experiment is claimed."
+          },
+          "sources": [
+            {
+              "title": "Metropolitan Museum of Art — Etching",
+              "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-etching"
+            },
+            {
+              "title": "Metropolitan Museum of Art — The Printed Image in the West: Aquatint",
+              "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-aquatint"
+            },
+            {
+              "title": "Metropolitan Museum of Art — The Printed Image in the West: Mezzotint",
+              "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-mezzotint"
+            },
+            {
+              "title": "Istituto Centrale per la Grafica — Glossary of engraving techniques",
+              "url": "https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html"
+            }
+          ]
+        },
+        {
+          "id": "relief-wood-linoleum",
+          "title": {
+            "fr": "Xylographie, bois de bout et linogravure",
+            "en": "Woodcut, wood engraving and linocut"
+          },
+          "body": {
+            "fr": "Dans une matrice en relief, les zones conservées portent l'image imprimante. Le bois de fil et le bois de bout diffèrent par orientation anatomique et réponse à la coupe ; le linoléum offre une structure différente du bois, sans grain anatomique. La largeur des éléments conservés et la continuité des reliefs influencent leur tenue en impression. La gravure sur bois de bout ne doit pas être confondue avec la taille-douce métallique, malgré l'emploi possible de burins. Pour les compositions polychromes, le repérage relie les matrices successives et le support ; une erreur de registre modifie la composition. Mesurer les décalages et distinguer tirages d'essai et éditions. Les sources documentent aussi les traditions de gravure et d'impression japonaises, sans réduire la diversité des pratiques à un procédé européen.",
+            "en": "In relief matrices, preserved areas carry the printing image. Side grain and end grain differ in anatomical orientation and cutting response; linoleum has a structure distinct from wood, without anatomical grain. Width and continuity of remaining features influence durability during printing. End-grain wood engraving must not be confused with metal intaglio even when burins are used. In multicolour compositions, registration relates successive matrices to the substrate; misregistration changes the image. Measure offsets and distinguish trial proofs from editions. Sources also document Japanese carving and printing traditions without reducing their diversity to a European process."
+          },
+          "sources": [
+            {
+              "title": "Metropolitan Museum of Art — Woodcut",
+              "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut"
+            },
+            {
+              "title": "V&A — What is print?",
+              "url": "https://www.vam.ac.uk/articles/what-is-print"
+            },
+            {
+              "title": "Fondation William Cuendet & Atelier Saint-Prex — Techniques and media",
+              "url": "https://fondationcuendet.ch/en/collection/techniques-and-media/"
+            },
+            {
+              "title": "McGill University — Osler Library Prints Collection: Printing Techniques",
+              "url": "https://digital.library.mcgill.ca/oslerprints/techniques.html"
+            }
+          ]
+        },
+        {
+          "id": "ornamental-engraving-glyptics",
+          "title": {
+            "fr": "Gravure ornementale, guillochage et glyptique",
+            "en": "Ornamental engraving, engine turning and glyptics"
+          },
+          "body": {
+            "fr": "La gravure décorative modifie directement un objet ; le guillochage mécanique génère des réseaux répétitifs par mouvement relatif contrôlé entre pièce et outil. Le V&A documente le guilloché sous émail translucide, où les sillons influencent les reflets. Heritage Crafts distingue la gravure au tour à guillocher de procédés ornementaux à outil rotatif. La glyptique distingue intaille, motif en creux, et camée, motif en relief ; la structure et la dureté des pierres conditionnent le travail par abrasion. Sur verre, l'enlèvement de matière et les contraintes locales nécessitent une attention aux fissures. Comparer sous éclairages différents, mesurer la géométrie et documenter le support ; ne pas assimiler une imitation visuelle à la technique historique.",
+            "en": "Decorative engraving directly modifies an object; engine turning generates repetitive networks through controlled relative movement between workpiece and tool. The V&A documents guilloché under translucent enamel, where grooves influence reflections. Heritage Crafts distinguishes engine turning from ornamental processes using rotating tools. Glyptics distinguishes intaglio, a recessed motif, and cameo, a raised motif; stone structure and hardness condition abrasive working. On glass, material removal and local stresses require attention to cracks. Compare under different lighting, measure geometry and document the substrate; visual imitation does not establish historical technique."
+          },
+          "sources": [
+            {
+              "title": "V&A — How was it made? Guilloché enamelling",
+              "url": "https://www.vam.ac.uk/articles/how-was-it-made-guilloch%C3%A9-enamelling"
+            },
+            {
+              "title": "Heritage Crafts — Engine turned engraving",
+              "url": "https://heritagecrafts.org.uk/craft/engine-turned-engraving/"
+            },
+            {
+              "title": "Metropolitan Museum of Art — Cameo Appearances",
+              "url": "https://www.metmuseum.org/de/essays/cameo-appearances"
+            },
+            {
+              "title": "Metropolitan Museum of Art — Antique Engraved Gems and Renaissance Collectors",
+              "url": "https://www.metmuseum.org/essays/antique-engraved-gems-and-renaissance-collectors"
+            },
+            {
+              "title": "Canadian Conservation Institute — Caring for ceramic and glass objects",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/ceramics-glass-preventive-conservation.html"
+            }
+          ]
+        },
+        {
+          "id": "scrimshaw-material-culture",
+          "title": {
+            "fr": "Scrimshaw : dessin incisé, pointillage et supports",
+            "en": "Scrimshaw: incised drawing, stippling and substrates"
+          },
+          "body": {
+            "fr": "Le scrimshaw figuratif associe incisions et pointillage dont la densité et le contraste produisent des valeurs visuelles. Les collections maritimes documentent les supports historiques et des œuvres à différents stades d'achèvement ; elles ne constituent pas une autorisation d'acquérir ou de commercialiser des matières protégées. Pour la création contemporaine, distinguer supports minéraux, polymériques ou composites légalement disponibles et matières animales documentées, sans les confondre par leur aspect. Le pointillage n'est pas une identification de l'origine du matériau. Les recommandations de l'Institut canadien de conservation distinguent os, corne, ivoire et bois de cervidé ; leurs structures et altérations diffèrent. Évaluer les supports de pratique sur coupons, contraste, stabilité du remplissage et lisibilité. Conserver la provenance et la dénomination réelle du matériau ; aucun fournisseur de matière animale protégée n'est référencé ici.",
+            "en": "Pictorial scrimshaw combines incisions and stippling whose density and contrast produce visual tones. Maritime collections document historical substrates and works at different stages of completion; they do not authorize acquisition or trade in protected materials. For contemporary practice distinguish lawfully available mineral, polymer or composite substrates and documented animal materials without conflating them by appearance. Stippling does not identify material origin. Canadian Conservation Institute guidance distinguishes bone, horn, ivory and antler, whose structures and deterioration differ. Evaluate practice substrates on coupons for contrast, fill stability and legibility. Retain provenance and actual material designation; no supplier of protected animal material is referenced here."
+          },
+          "sources": [
+            {
+              "title": "Smithsonian National Museum of American History — Scrimshaw Sperm Whale’s Tooth",
+              "url": "https://americanhistory.si.edu/collections/object/nmah_309394"
+            },
+            {
+              "title": "Christchurch City Libraries — Craft snippets: Scrimshaw with Angus Milne",
+              "url": "https://my.christchurchcitylibraries.com/blogs/post/craft-snippets-scrimshaw-with-angus-milne/"
+            },
+            {
+              "title": "Canadian Conservation Institute — Care of Ivory, Bone, Horn and Antler",
+              "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html"
+            }
+          ]
+        },
+        {
+          "id": "engraving-metrology",
+          "title": {
+            "fr": "Métrologie des surfaces, optique et contrôle des matrices",
+            "en": "Surface metrology, optics and matrix inspection"
+          },
+          "body": {
+            "fr": "L'inspection peut associer macrophotographie, microscopie, profilométrie à palpeur et topographie optique tridimensionnelle. Le NIST distingue notamment confocal, variation de mise au point et interférométrie. La rugosité arithmétique Ra d'un profil filtré est la moyenne des valeurs absolues des écarts à sa ligne moyenne ; elle ne décrit pas seule largeur, profondeur, orientation ou espacement des sillons. Mesurer les reliefs intentionnels séparément de la rugosité de fond, documenter filtre, longueur, résolution, étalon et incertitude. Un palpeur peut ne pas atteindre le fond d'un sillon étroit et un instrument optique peut échouer sur des surfaces brillantes ou à forte pente. Pour une estampe, distinguer topographie de matrice et propriétés optiques de l'épreuve. Aucun profilomètre ni mesure de surface Lux Ferox n'a été exécuté.",
+            "en": "Inspection may combine macrophotography, microscopy, stylus profilometry and three-dimensional optical topography. NIST distinguishes confocal, focus variation and interferometric methods. Arithmetic roughness Ra of a filtered profile is the mean absolute deviation from its mean line; it alone does not describe groove width, depth, orientation or spacing. Measure intentional relief separately from background roughness and record filter, length, resolution, reference and uncertainty. A stylus may not reach the bottom of a narrow groove, and optical instruments may fail on reflective or steep surfaces. For prints, distinguish matrix topography from optical properties of impressions. No Lux Ferox profilometer or surface measurement was operated."
+          },
+          "sources": [
+            {
+              "title": "NIST — Surface Texture and Forensic Topography",
+              "url": "https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography"
+            },
+            {
+              "title": "NIST — Surface Roughness and Step Height Calibrations, Measurement Conditions and Sources of Uncertainty",
+              "url": "https://www.nist.gov/publications/nist-surface-roughness-and-step-height-calibrations-measurement-conditions-and-sources"
+            },
+            {
+              "title": "Ackland Art Museum — Printmaking Glossary",
+              "url": "https://ackland.org/education/printmaking-glossary/"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "print-taxonomy",
+          "title": "V&A — What is print?",
+          "url": "https://www.vam.ac.uk/articles/what-is-print",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Classification des procédés de reproduction et exemples.",
+            "en": "Classification of reproduction processes and examples."
+          }
+        },
+        {
+          "id": "print-glossary",
+          "title": "Ackland Art Museum — Printmaking Glossary",
+          "url": "https://ackland.org/education/printmaking-glossary/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Terminologie des matrices et procédés.",
+            "en": "Matrix and process terminology."
+          }
+        },
+        {
+          "id": "italian-engraving-glossary",
+          "title": "Istituto Centrale per la Grafica — Glossary of engraving techniques",
+          "url": "https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Typologie institutionnelle des procédés.",
+            "en": "Institutional process typology."
+          }
+        },
+        {
+          "id": "burin-getty",
+          "title": "Getty — Artists’ Things: Burin",
+          "url": "https://www.getty.edu/publications/artists-things/things/burin/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Histoire matérielle et personnalisation du burin.",
+            "en": "Material history and customization of the burin."
+          }
+        },
+        {
+          "id": "burin-met",
+          "title": "Metropolitan Museum of Art — Engraving",
+          "url": "https://www.metmuseum.org/ru/perspectives/materials-and-techniques-printmaking-engraving",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Incision directe et impression en creux.",
+            "en": "Direct incision and intaglio printing."
+          }
+        },
+        {
+          "id": "drypoint-met",
+          "title": "Metropolitan Museum of Art — The Printed Image in the West: Drypoint",
+          "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-drypoint",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Barbes, états de matrice et usure.",
+            "en": "Burrs, plate states and wear."
+          }
+        },
+        {
+          "id": "etching-met",
+          "title": "Metropolitan Museum of Art — Etching",
+          "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-etching",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Principe de la morsure et de la réserve.",
+            "en": "Principle of biting and resist."
+          }
+        },
+        {
+          "id": "aquatint-met",
+          "title": "Metropolitan Museum of Art — The Printed Image in the West: Aquatint",
+          "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-aquatint",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Histoire de la gravure en tons.",
+            "en": "History of tonal printmaking."
+          }
+        },
+        {
+          "id": "mezzotint-met",
+          "title": "Metropolitan Museum of Art — The Printed Image in the West: Mezzotint",
+          "url": "https://www.metmuseum.org/fr/essays/the-printed-image-in-the-west-mezzotint",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Manière noire, métiers et marché de l'estampe.",
+            "en": "Mezzotint, trades and print market."
+          }
+        },
+        {
+          "id": "woodcut-met",
+          "title": "Metropolitan Museum of Art — Woodcut",
+          "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Taille d'épargne sur bois.",
+            "en": "Relief printing on wood."
+          }
+        },
+        {
+          "id": "print-media",
+          "title": "Fondation William Cuendet & Atelier Saint-Prex — Techniques and media",
+          "url": "https://fondationcuendet.ch/en/collection/techniques-and-media/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Matrices, impression en relief, creux et à plat.",
+            "en": "Matrices, relief, intaglio and planographic printing."
+          }
+        },
+        {
+          "id": "print-identification",
+          "title": "McGill University — Osler Library Prints Collection: Printing Techniques",
+          "url": "https://digital.library.mcgill.ca/oslerprints/techniques.html",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Identification de procédés et associations de techniques.",
+            "en": "Process identification and combined techniques."
+          }
+        },
+        {
+          "id": "guilloche-va",
+          "title": "V&A — How was it made? Guilloché enamelling",
+          "url": "https://www.vam.ac.uk/articles/how-was-it-made-guilloch%C3%A9-enamelling",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Gravure mécanique et émail translucide.",
+            "en": "Mechanical engraving and translucent enamel."
+          }
+        },
+        {
+          "id": "engine-turning",
+          "title": "Heritage Crafts — Engine turned engraving",
+          "url": "https://heritagecrafts.org.uk/craft/engine-turned-engraving/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Machines à guillocher et distinction des procédés.",
+            "en": "Engine turning machines and process distinctions."
+          }
+        },
+        {
+          "id": "glyptic-met",
+          "title": "Metropolitan Museum of Art — Cameo Appearances",
+          "url": "https://www.metmuseum.org/de/essays/cameo-appearances",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Glyptique, intailles et camées.",
+            "en": "Glyptics, intaglios and cameos."
+          }
+        },
+        {
+          "id": "gem-collectors",
+          "title": "Metropolitan Museum of Art — Antique Engraved Gems and Renaissance Collectors",
+          "url": "https://www.metmuseum.org/essays/antique-engraved-gems-and-renaissance-collectors",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Collections et transmission de la glyptique.",
+            "en": "Collecting and transmission of glyptics."
+          }
+        },
+        {
+          "id": "scrimshaw-smithsonian",
+          "title": "Smithsonian National Museum of American History — Scrimshaw Sperm Whale’s Tooth",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_309394",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Notice patrimoniale, objet inachevé et décor maritime.",
+            "en": "Heritage record, unfinished object and maritime decoration."
+          }
+        },
+        {
+          "id": "scrimshaw-library",
+          "title": "Christchurch City Libraries — Craft snippets: Scrimshaw with Angus Milne",
+          "url": "https://my.christchurchcitylibraries.com/blogs/post/craft-snippets-scrimshaw-with-angus-milne/",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Témoignage de pratique, pointillage et provenance.",
+            "en": "Practitioner account, stippling and provenance."
+          }
+        },
+        {
+          "id": "bone-conservation",
+          "title": "Canadian Conservation Institute — Care of Ivory, Bone, Horn and Antler",
+          "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-ivory-bone-horn-antler.html",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Identification et conservation des matières historiques.",
+            "en": "Identification and conservation of historical materials."
+          }
+        },
+        {
+          "id": "glass-conservation",
+          "title": "Canadian Conservation Institute — Caring for ceramic and glass objects",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/ceramics-glass-preventive-conservation.html",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Altérations et conservation des supports vitreux.",
+            "en": "Deterioration and conservation of vitreous substrates."
+          }
+        },
+        {
+          "id": "surface-metrology",
+          "title": "NIST — Surface Texture and Forensic Topography",
+          "url": "https://www.nist.gov/programs-projects/surface-texture-and-forensic-topography",
+          "kind": {
+            "fr": "Métrologie et recherche",
+            "en": "Metrology and research"
+          },
+          "description": {
+            "fr": "Profilométrie mécanique et optique, topographie 3D.",
+            "en": "Mechanical and optical profilometry, 3D topography."
+          }
+        },
+        {
+          "id": "roughness-calibration",
+          "title": "NIST — Surface Roughness and Step Height Calibrations, Measurement Conditions and Sources of Uncertainty",
+          "url": "https://www.nist.gov/publications/nist-surface-roughness-and-step-height-calibrations-measurement-conditions-and-sources",
+          "kind": {
+            "fr": "Métrologie et recherche",
+            "en": "Metrology and research"
+          },
+          "description": {
+            "fr": "Paramètres de rugosité, étalonnage et incertitudes.",
+            "en": "Roughness parameters, calibration and uncertainties."
+          }
+        },
+        {
+          "id": "rembrandt-states",
+          "title": "Metropolitan Museum of Art — Self-Portrait Etching at a Window, 20.46.12",
+          "url": "https://www.metmuseum.org/art/collection/search/369807",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Combinaison d'eau-forte, pointe sèche et burin.",
+            "en": "Combined etching, drypoint and burin."
+          }
+        },
+        {
+          "id": "blondel-mezzotint",
+          "title": "Metropolitan Museum of Art — A View of the Vestibule of Santa Maria Maggiore at Rome, 67.797.6",
+          "url": "https://www.metmuseum.org/art/collection/search/360132",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Manière noire et circulation des savoir-faire.",
+            "en": "Mezzotint and circulation of craft knowledge."
+          }
+        },
+        {
+          "id": "earlom-mezzotint",
+          "title": "Metropolitan Museum of Art — The Royal Academy of Arts, 62.600.685",
+          "url": "https://www.metmuseum.org/art/collection/search/359816",
+          "kind": {
+            "fr": "Documentation technique et patrimoniale",
+            "en": "Technical and heritage documentation"
+          },
+          "description": {
+            "fr": "Estampe d'après Zoffany et marché de reproduction.",
+            "en": "Print after Zoffany and reproduction market."
+          }
         }
       ]
     },
