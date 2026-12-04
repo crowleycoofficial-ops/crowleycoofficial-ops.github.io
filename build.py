@@ -18,6 +18,7 @@ base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
 data=json.loads((root/'catalogue.json').read_text()); author=data['author']; langs=['fr','en']; urls=[]
 book_pages.publish_covers(root,out,data['books'])
+whip_editorial.publish_event_photo(root,out)
 notes=note_pages.load(root,data['books'])
 data['notes']=notes['notes']
 identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','alternateName':['Lux Ferox','WhipsFromChaos'],'sameAs':[x['url'] for x in author['links'] if x.get('sameAs')],'knowsAbout':['Blacksmithing','Saddlery','Jewellery polishing','Heritage interpretation','Numismatics','Independent AI research']}

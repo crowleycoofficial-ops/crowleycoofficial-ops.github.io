@@ -1,5 +1,15 @@
 """WhipsFromChaos editorial pages with distinct search intents."""
 from html import escape as h
+import base64, hashlib
+
+EVENT_PHOTO='assets/whipsfromchaos/fosse-aux-lions-photo.webp'
+def publish_event_photo(root,out):
+    photo=base64.b64decode((root/'event-photo.webp.b64').read_text().strip(),validate=True)
+    assert hashlib.sha256(photo).hexdigest()=='d3df42d9ff8408fda7a628ea2aa732d2fa82300a6fdce98c53afd7d16aac5aab'
+    target=out/EVENT_PHOTO
+    target.parent.mkdir(parents=True,exist_ok=True)
+    target.write_bytes(photo)
+
 PAGES=[
   {
     "slug": "craft/whipmaking/training",
@@ -192,6 +202,8 @@ def render(l,x,d,local):
     body=''.join(f'<section class="section"><h2>{h(s["title"][l])}</h2><p>{h(s["text"][l])}</p></section>' for s in x['sections'])
     if x['slug']=='craft/whipmaking/practice':
         body+=f'<section class="section"><h2>La Fosse aux Lions — Lyon AMHE, Écully</h2><p>{"François Mathieu rapporte être intervenu lors de La Fosse aux Lions, organisée par Lyon AMHE à Écully. Une affiche nominative et une transcription d’une annonce publique de Lyon AMHE, communiquées par l’auteur, présentent son atelier « Introduction au maniement du fouet » et le désignent comme fabricant. Ces pièces documentent l’annonce de l’intervention ; la publication originale, sa date et la réalisation effective restent à vérifier indépendamment." if fr else "François Mathieu reports having participated at La Fosse aux Lions, organized by Lyon AMHE in Écully. A named event poster and a transcription of a public Lyon AMHE announcement, supplied by the author, describe his introductory whip workshop and identify him as a maker. These records document the announced appearance; the original publication, its date and actual delivery remain to be independently verified."}</p><p><a href="https://www.lyonamhe.fr/">Lyon AMHE — {"site officiel" if fr else "official website"} ↗</a> · <a href="https://www.facebook.com/LyonAMHE">Lyon AMHE — Facebook ↗</a></p></section>'
+    if x['slug']=='craft/whipmaking/practice':
+        body+=f'<section class="section"><h2>{"Archives photographiques et audiovisuelles" if fr else "Photographic and audiovisual archives"}</h2><figure><img src="{h(local(d,EVENT_PHOTO))}" width="240" height="320" loading="lazy" alt="{"Photographie documentaire dans une salle de sport, avec matériel présenté sur une table" if fr else "Documentary photograph in a sports hall, with equipment displayed on a table"}"><figcaption>{"Photographie communiquée par l’auteur ; date et crédit photographique non établis." if fr else "Photograph supplied by the author; date and photographer credit not established."}</figcaption></figure><p>{"Le fonds communiqué comprend 21 séquences vidéo distinctes, d’une durée cumulée de 3 min 28 s environ, et une photographie. Les fichiers vidéo ne sont pas publiés sur cette page. L’inventaire technique des fichiers ne constitue pas une attestation indépendante de leur date ni de leur provenance." if fr else "The supplied archive contains 21 distinct video recordings totaling approximately 3 min 28 s, and one photograph. The video files are not published on this page. Technical inventory of the files does not independently establish their date or provenance."}</p></section>'
     links=''.join(f'<li><a href="{h(local(d,l+"/"+r))}">{h(LABELS[r][l])}</a></li>' for r in x['related'])
     return body+f'<section class="section"><h2>{"Ressources connexes" if fr else "Related resources"}</h2><ul>{links}</ul></section>'
 
