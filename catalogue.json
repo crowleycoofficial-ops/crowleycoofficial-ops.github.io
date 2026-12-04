@@ -14,8 +14,8 @@
       "https://github.com/crowleycoofficial-ops"
     ],
     "bio": {
-      "fr": "François Mathieu publie des ouvrages sur l’histoire du renseignement, les phénomènes aérospatiaux non identifiés et le patrimoine artisanal. Ses travaux sont présentés sous la signature Lux Ferox Research Collective.",
-      "en": "François Mathieu writes on intelligence history, unidentified aerospace phenomena and craft heritage. His research is presented under the name Lux Ferox Research Collective."
+      "fr": "François Mathieu publie des ouvrages sur l’histoire du renseignement, les phénomènes aérospatiaux non identifiés, le patrimoine artisanal et la cryptographie appliquée aux agents autonomes. Ses travaux sont présentés sous la signature Lux Ferox.",
+      "en": "François Mathieu writes on intelligence history, unidentified aerospace phenomena, craft heritage and cryptography for autonomous agents. His work is presented under the name Lux Ferox."
     },
     "links": [
       {
@@ -123,6 +123,77 @@
   },
   "books": [
     {
+      "slug": "daemon",
+      "title": {
+        "fr": "DÆMON",
+        "en": "DÆMON"
+      },
+      "subtitle": {
+        "fr": "Le Grimoire de la cryptographie autonome",
+        "en": "The Grimoire of Autonomous Cryptography"
+      },
+      "description": {
+        "fr": "Cryptographie, cybernétique et architectures de confiance à l’ère des agents autonomes.",
+        "en": "Cryptography, cybernetics and trust architectures in the age of autonomous agents."
+      },
+      "overview": {
+        "fr": "DÆMON explore les fondements de la confiance vérifiable lorsque des agents logiciels doivent agir, échanger et coopérer. La cryptographie y est abordée comme une infrastructure de contrôle et de vérification, au croisement de l’intelligence artificielle, de la cybernétique et du transhumanisme. L’ouvrage distingue les mécanismes spécifiés, les éléments expérimentaux et les limites de validation.",
+        "en": "DÆMON explores the foundations of verifiable trust when software agents act, exchange information and cooperate. Cryptography is approached as an infrastructure for control and verification at the intersection of artificial intelligence, cybernetics and transhumanism. The book distinguishes specified mechanisms, experimental elements and validation limits."
+      },
+      "themes": {
+        "fr": [
+          "Signatures et intégrité",
+          "Identité et confiance numérique",
+          "Agents autonomes",
+          "Cryptographie post-quantique",
+          "Vérification et limites"
+        ],
+        "en": [
+          "Signatures and integrity",
+          "Digital identity and trust",
+          "Autonomous agents",
+          "Post-quantum cryptography",
+          "Verification and limitations"
+        ]
+      },
+      "release": {
+        "date": "2026-12-04",
+        "format": {
+          "fr": "Broché et Kindle · publication confirmée par KDP",
+          "en": "Paperback and Kindle · publication confirmed by KDP"
+        }
+      },
+      "editions": {
+        "fr": {
+          "isbn": null,
+          "goodreads": []
+        },
+        "en": {
+          "isbn": null,
+          "goodreads": []
+        }
+      },
+      "unassigned_amazon": [
+        {
+          "asin": "B0HTTZWVPB",
+          "url": "https://www.amazon.com/dp/B0HTTZWVPB"
+        },
+        {
+          "asin": "B0HTTVY52L",
+          "url": "https://www.amazon.com/dp/B0HTTVY52L"
+        }
+      ],
+      "internal": [
+        {
+          "route": "technology",
+          "title": {
+            "fr": "Technologies et intelligence artificielle",
+            "en": "Technology and artificial intelligence"
+          }
+        }
+      ]
+    },
+    {
       "slug": "rocket-beast-complex",
       "title": {
         "fr": "La Fusée, la Bête et le Complexe",
@@ -138,15 +209,44 @@
           "goodreads": [
             "https://www.goodreads.com/book/show/255185191-la-fus-e-la-b-te-et-le-complexe",
             "https://www.goodreads.com/book/show/255186977-la-fus-e-la-b-te-et-le-complexe"
-          ]
+          ],
+          "asin": "B0H89YD9M9",
+          "amazon": "https://www.amazon.fr/dp/B0H89YD9M9"
         },
         "en": {
-          "isbn": null,
+          "isbn": "9798192082188",
           "goodreads": [
             "https://www.goodreads.com/book/show/256887995-the-rocket-the-beast-and-the-complex"
-          ]
+          ],
+          "asin": "B0HF7BHX4S",
+          "amazon": "https://www.amazon.com/dp/B0HF7BHX4S"
         }
-      }
+      },
+      "themes": {
+        "fr": [
+          "Histoire du renseignement",
+          "Institutions et géopolitique",
+          "Intelligence artificielle"
+        ],
+        "en": [
+          "Intelligence history",
+          "Institutions and geopolitics",
+          "Artificial intelligence"
+        ]
+      },
+      "overview": {
+        "fr": "Le livre propose une lecture historique et comparative des institutions du renseignement, de leurs transformations techniques et de la place croissante des systèmes d’intelligence artificielle. Il met en relation les structures de sécurité, les stratégies nationales et les architectures informationnelles.",
+        "en": "The book offers a historical and comparative reading of intelligence institutions, their technological transformations and the growing role of artificial intelligence. It connects security institutions, national strategies and information architectures."
+      },
+      "related": [
+        {
+          "title": {
+            "fr": "Présentation de l’ouvrage par l’auteur",
+            "en": "Author’s introduction to the book"
+          },
+          "url": "https://francoismathieu.substack.com/p/la-fusee-la-bete-et-le-complexe-la"
+        }
+      ]
     },
     {
       "slug": "agency-wars",
@@ -163,14 +263,34 @@
           "isbn": "9798193909408",
           "goodreads": [
             "https://www.goodreads.com/book/show/257259439-ovni"
-          ]
+          ],
+          "asin": "B0HG22DF45",
+          "amazon": "https://www.amazon.fr/dp/B0HG22DF45"
         },
         "en": {
-          "isbn": null,
+          "isbn": "9798194835669",
           "goodreads": [
             "https://www.goodreads.com/book/show/257318066-uaps-the-agency-wars"
-          ]
+          ],
+          "asin": "B0HGGMSH85",
+          "amazon": "https://www.amazon.com/dp/B0HGGMSH85"
         }
+      },
+      "themes": {
+        "fr": [
+          "Phénomènes aérospatiaux non identifiés",
+          "Renseignement et institutions",
+          "Témoignages et preuves"
+        ],
+        "en": [
+          "Unidentified aerospace phenomena",
+          "Intelligence and institutions",
+          "Testimony and evidence"
+        ]
+      },
+      "overview": {
+        "fr": "Une enquête documentaire sur les institutions qui recueillent, évaluent et communiquent les informations relatives aux OVNI/UAP. Le propos examine les rapports entre témoignages, qualité des preuves, secret institutionnel et interprétation, sans assimiler une observation inexpliquée à une origine démontrée.",
+        "en": "A documentary investigation of the institutions that collect, assess and communicate information about UFOs/UAPs. It examines testimony, evidence quality, institutional secrecy and interpretation, without treating an unexplained observation as proof of its origin."
       }
     },
     {
@@ -188,15 +308,44 @@
           "isbn": "9798190125627",
           "goodreads": [
             "https://www.goodreads.com/book/show/256293348-du-sang-au-spectacle"
-          ]
+          ],
+          "asin": "B0HCHSKQPP",
+          "amazon": "https://www.amazon.fr/dp/B0HCHSKQPP"
         },
         "en": {
-          "isbn": null,
+          "isbn": "9798190375145",
           "goodreads": [
             "https://www.goodreads.com/book/show/256363027-from-blood-to-spectacle"
-          ]
+          ],
+          "asin": "B0HCM7SYTS",
+          "amazon": "https://www.amazon.com/dp/B0HCM7SYTS"
         }
-      }
+      },
+      "themes": {
+        "fr": [
+          "Histoire matérielle",
+          "Artisanat du fouet",
+          "Patrimoine et spectacle"
+        ],
+        "en": [
+          "Material history",
+          "Whipmaking",
+          "Heritage and performance"
+        ]
+      },
+      "overview": {
+        "fr": "Une histoire culturelle et matérielle du fouet, de ses fonctions historiques aux traditions artisanales et aux pratiques de spectacle. L’ouvrage relie l’évolution des objets, des métiers et de leurs représentations à un patrimoine technique et culturel.",
+        "en": "A material and cultural history of the whip, from its historical functions to craft traditions and performance practices. The book connects the evolution of objects, trades and representations with their technical and cultural heritage."
+      },
+      "internal": [
+        {
+          "route": "craft/gallery/whipmaking",
+          "title": {
+            "fr": "Galerie des réalisations de l’atelier",
+            "en": "Workshop portfolio"
+          }
+        }
+      ]
     }
   ]
 }
