@@ -436,7 +436,20 @@
             "en": "Workshop portfolio"
           }
         }
-      ]
+      ],
+      "covers": {
+        "pack": "book-covers-blood-to-spectacle.zip",
+        "en": {
+          "file": "blood-to-spectacle-en.webp",
+          "sha256": "74ba5fe1c930d6c9642afd9a3a40f97027897127859adc18a2c5d722876def5e",
+          "width": 1280,
+          "height": 2048
+        }
+      },
+      "cover_note": {
+        "fr": "Couverture définitive de l’édition française à venir.",
+        "en": "Final French-edition cover forthcoming."
+      }
     }
   ]
 }
