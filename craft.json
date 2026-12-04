@@ -1,5 +1,5 @@
 {
-  "version": "0.2.25",
+  "version": "0.2.26",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -40220,6 +40220,916 @@
           "description": {
             "fr": "Cas d'usage en maintenance",
             "en": "Maintenance use cases"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "electrical-electronics",
+      "title": {
+        "fr": "Électrotechnique, électronique et informatique matérielle",
+        "en": "Electrical engineering, electronics and computer hardware"
+      },
+      "description": {
+        "fr": "Des champs électromagnétiques aux composants, aux ordinateurs, aux réseaux et à la culture technique informatique.",
+        "en": "From electromagnetic fields to components, computers, networks and technical computing culture."
+      },
+      "heritage": [
+        {
+          "title": "Original Daniell cell",
+          "creator": "Maker not specified in catalogue",
+          "date": "1836",
+          "institution": "Science Museum Group",
+          "inventory": "1949-295",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co6782/original-daniell-cell",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Point-contact transistor, type GET 2",
+          "creator": "Maker not specified in catalogue",
+          "date": "c. 1953",
+          "institution": "Science Museum Group",
+          "inventory": "1974-586",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co31669/point-contact-transistor-type-get-2-c-1953",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        },
+        {
+          "title": "Home made point-contact transistor",
+          "creator": "Maker not specified in catalogue",
+          "date": "1953",
+          "institution": "Science Museum Group",
+          "inventory": "1974-584",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co31667/home-made-point-contact-transistor-1953",
+          "rights": "Institutional record only / no image reproduced",
+          "image": ""
+        }
+      ],
+      "artisans": [
+        {
+          "name": "Michael Faraday",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Expérimentation électromagnétique",
+            "en": "Electromagnetic experimentation"
+          },
+          "evidence": {
+            "fr": "Notice historique du Science Museum Group, notamment les rotations électromagnétiques de 1821.",
+            "en": "Science Museum Group historical record, including electromagnetic rotations in 1821."
+          },
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp1072",
+          "status": "historical",
+          "checked": "2026-12-04"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "electrical-electronics-units",
+          "title": {
+            "fr": "Charge, courant, tension et unités",
+            "en": "Charge, current, voltage and units"
+          },
+          "body": {
+            "fr": "Distinguer charge, courant, différence de potentiel, résistance et énergie. Les unités SI et leurs conditions de mesure sont essentielles à la traçabilité. Dans un élément ohmique idéal, U=RI ; ce modèle ne décrit pas universellement les composants non linéaires.",
+            "en": "Distinguish charge, current, potential difference, resistance and energy. SI units and measurement conditions are essential to traceability. For an ideal ohmic element, V=IR; this model does not universally describe nonlinear components."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Physics II: Electricity and Magnetism",
+              "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+            },
+            {
+              "title": "All About Circuits — Direct Current",
+              "url": "https://www.allaboutcircuits.com/textbook/direct-current/"
+            },
+            {
+              "title": "NIST — SI Units: Electric Current",
+              "url": "https://www.nist.gov/pml/owm/si-units-electric-current"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-fields",
+          "title": {
+            "fr": "Champs électriques et magnétiques",
+            "en": "Electric and magnetic fields"
+          },
+          "body": {
+            "fr": "Étudier forces, flux, induction et énergie des champs. Distinguer modèle quasi statique et propagation électromagnétique. Les conducteurs, isolants et matériaux magnétiques répondent différemment aux champs ; les propriétés dépendent de la fréquence et de la température.",
+            "en": "Study forces, flux, induction and field energy. Distinguish quasi-static models from electromagnetic propagation. Conductors, insulators and magnetic materials respond differently to fields; properties depend on frequency and temperature."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Physics II: Electricity and Magnetism",
+              "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+            },
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-dc",
+          "title": {
+            "fr": "Circuits continus et lois de Kirchhoff",
+            "en": "DC circuits and Kirchhoff laws"
+          },
+          "body": {
+            "fr": "Les lois de conservation relient courants et tensions dans l'approximation des circuits localisés. Distinguer source idéale et réelle, charge et impédance interne. Les bilans de puissance doivent inclure les pertes et les limites des composants.",
+            "en": "Conservation laws relate currents and voltages in the lumped circuit approximation. Distinguish ideal and real sources, load and internal impedance. Power balances must include losses and component limits."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Circuits and Electronics",
+              "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+            },
+            {
+              "title": "All About Circuits — Direct Current",
+              "url": "https://www.allaboutcircuits.com/textbook/direct-current/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-ac",
+          "title": {
+            "fr": "Régime alternatif, phase et impédance",
+            "en": "AC operation, phase and impedance"
+          },
+          "body": {
+            "fr": "Pour un régime sinusoïdal linéaire, l'impédance complexe relie tension et courant. Distinguer valeurs efficaces, crêtes, puissance active et apparente. Les formes non sinusoïdales et éléments non linéaires demandent une analyse adaptée.",
+            "en": "For linear sinusoidal operation, complex impedance relates voltage and current. Distinguish RMS, peak, active and apparent power. Non-sinusoidal waveforms and nonlinear elements require suitable analysis."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Physics II: Electricity and Magnetism",
+              "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+            },
+            {
+              "title": "All About Circuits — Alternating Current",
+              "url": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-passives",
+          "title": {
+            "fr": "Résistances, condensateurs et inductances",
+            "en": "Resistors, capacitors and inductors"
+          },
+          "body": {
+            "fr": "Les modèles idéaux décrivent dissipation ou stockage d'énergie ; les composants réels présentent tolérances, pertes et parasites. Examiner les domaines de tension, courant, fréquence et température. Un composant déconnecté peut encore contenir de l'énergie.",
+            "en": "Ideal models describe dissipation or energy storage; real components exhibit tolerances, losses and parasitics. Examine voltage, current, frequency and temperature ranges. A disconnected component may retain energy."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Circuits and Electronics",
+              "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+            },
+            {
+              "title": "All About Circuits — Direct Current",
+              "url": "https://www.allaboutcircuits.com/textbook/direct-current/"
+            },
+            {
+              "title": "All About Circuits — Alternating Current",
+              "url": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-magnetic",
+          "title": {
+            "fr": "Induction, transformateurs et matériaux magnétiques",
+            "en": "Induction, transformers and magnetic materials"
+          },
+          "body": {
+            "fr": "La variation du flux magnétique induit une tension. Distinguer transformation idéale et pertes réelles, saturation et échauffement. Les matériaux de noyau et isolants constituent des liens avec la métallurgie et les céramiques techniques.",
+            "en": "Changing magnetic flux induces voltage. Distinguish ideal transformation from real losses, saturation and heating. Core materials and insulation connect with metallurgy and technical ceramics."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Physics II: Electricity and Magnetism",
+              "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+            },
+            {
+              "title": "All About Circuits — Alternating Current",
+              "url": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+            },
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-semiconductor",
+          "title": {
+            "fr": "Diodes, jonctions et transistors",
+            "en": "Diodes, junctions and transistors"
+          },
+          "body": {
+            "fr": "Distinguer jonction, conduction commandée et amplification. Les transistors bipolaires et à effet de champ ont des modèles distincts. Les paramètres électriques et thermiques d'une fiche technique ne sont valides que dans leurs conditions déclarées.",
+            "en": "Distinguish junctions, controlled conduction and amplification. Bipolar and field-effect transistors use distinct models. Datasheet electrical and thermal parameters are valid only under declared conditions."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Circuits and Electronics",
+              "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+            },
+            {
+              "title": "All About Circuits — Semiconductors",
+              "url": "https://www.allaboutcircuits.com/textbook/semiconductors/"
+            },
+            {
+              "title": "Computer History Museum — Silicon Engine timeline",
+              "url": "https://www.computerhistory.org/siliconengine/timeline/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-analog",
+          "title": {
+            "fr": "Électronique analogique et amplification",
+            "en": "Analog electronics and amplification"
+          },
+          "body": {
+            "fr": "Étudier gain, bande passante, impédances, bruit et saturation. Les modèles d'amplificateurs idéaux facilitent l'analyse mais masquent des limitations réelles. Comparer simulation et mesures sur des montages pédagogiques basse tension.",
+            "en": "Study gain, bandwidth, impedances, noise and saturation. Ideal amplifier models aid analysis but conceal real limitations. Compare simulation and measurements on low-voltage teaching circuits."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Circuits and Electronics",
+              "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+            },
+            {
+              "title": "All About Circuits — Semiconductors",
+              "url": "https://www.allaboutcircuits.com/textbook/semiconductors/"
+            },
+            {
+              "title": "Tektronix — ABCs of Probes",
+              "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-digital",
+          "title": {
+            "fr": "Logique combinatoire et séquentielle",
+            "en": "Combinational and sequential logic"
+          },
+          "body": {
+            "fr": "Distinguer fonctions booléennes, mémoire d'état et horloge. Les niveaux logiques physiques ont des marges et des délais ; le bit abstrait n'est pas une tension universelle. Relier portes, registres et machines à états aux architectures de calcul.",
+            "en": "Distinguish Boolean functions, state memory and clocking. Physical logic levels have margins and delays; an abstract bit is not a universal voltage. Connect gates, registers and state machines to computing architectures."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Circuits and Electronics",
+              "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+            },
+            {
+              "title": "All About Circuits — Digital Circuits",
+              "url": "https://www.allaboutcircuits.com/textbook/digi/"
+            },
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-power",
+          "title": {
+            "fr": "Introduction à l'électronique de puissance",
+            "en": "Introduction to power electronics"
+          },
+          "body": {
+            "fr": "Distinguer redressement, conversion continue et inversion selon la fonction énergétique. Rendement, pertes de commutation, isolation et refroidissement concernent le système complet. La qualification des équipements de puissance nécessite des compétences et moyens adaptés.",
+            "en": "Distinguish rectification, DC conversion and inversion by energy function. Efficiency, switching losses, insulation and cooling concern the complete system. Power equipment qualification requires appropriate expertise and facilities."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "Texas Instruments — Power Supply Design Seminar library",
+              "url": "https://www.ti.com/en-us/about-ti/events/power-supply-design-seminar/psds-library"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-electromechanical",
+          "title": {
+            "fr": "Moteurs et génératrices : principes",
+            "en": "Motors and generators: principles"
+          },
+          "body": {
+            "fr": "La conversion électromécanique relie champs, mouvement et énergie. Distinguer familles de machines, grandeurs nominales, comportement en charge et pertes. Les transmissions et guidages étudiés en mécanique de précision influencent le système assemblé.",
+            "en": "Electromechanical conversion connects fields, motion and energy. Distinguish machine families, ratings, loaded behaviour and losses. Transmissions and guides studied in precision engineering affect the assembled system."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Physics II: Electricity and Magnetism",
+              "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+            },
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-metrology",
+          "title": {
+            "fr": "Multimètre, oscilloscope et chaîne de mesure",
+            "en": "Multimeter, oscilloscope and measurement chain"
+          },
+          "body": {
+            "fr": "Distinguer grandeur mesurée, résolution, incertitude et charge introduite par l'instrument. Une sonde et un oscilloscope constituent ensemble un système de mesure. Vérifier leurs limites et ne pas assimiler un affichage précis à une mesure exacte.",
+            "en": "Distinguish measured quantity, resolution, uncertainty and instrument loading. A probe and oscilloscope form a measurement system together. Verify their limits and do not equate precise display with accurate measurement."
+          },
+          "sources": [
+            {
+              "title": "NIST — SI Units: Electric Current",
+              "url": "https://www.nist.gov/pml/owm/si-units-electric-current"
+            },
+            {
+              "title": "Tektronix — ABCs of Probes",
+              "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+            },
+            {
+              "title": "Tektronix — Evaluating Oscilloscopes",
+              "url": "https://www.tek.com/en/documents/primer/evaluating-oscilloscopes"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-emc",
+          "title": {
+            "fr": "Compatibilité électromagnétique et intégrité du signal",
+            "en": "Electromagnetic compatibility and signal integrity"
+          },
+          "body": {
+            "fr": "Distinguer émissions, immunité et intégrité du signal dans un circuit. Les fronts rapides, couplages et chemins de retour influencent le comportement. Évaluer les performances à l'échelle de la carte et du système ; la conformité nécessite des essais applicables.",
+            "en": "Distinguish emissions, immunity and signal integrity within a circuit. Fast edges, coupling and return paths affect behaviour. Evaluate board and system performance; conformity requires applicable tests."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Physics II: Electricity and Magnetism",
+              "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+            },
+            {
+              "title": "Tektronix — Evaluating Oscilloscopes",
+              "url": "https://www.tek.com/en/documents/primer/evaluating-oscilloscopes"
+            },
+            {
+              "title": "IEEE — Electromagnetic compatibility",
+              "url": "https://technav.ieee.org/topic/electromagnetic-compatibility/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-pcb",
+          "title": {
+            "fr": "Schémas, circuits imprimés et assemblage",
+            "en": "Schematics, printed circuit boards and assembly"
+          },
+          "body": {
+            "fr": "Séparer schéma fonctionnel, implantation, fabrication et vérification. La documentation KiCad constitue une base pour la conception ouverte. Examiner continuité, isolation, contraintes thermiques, identification des composants et traçabilité ; les procédés de soudure et de microassemblage seront approfondis.",
+            "en": "Separate functional schematic, layout, manufacturing and verification. KiCad documentation provides a basis for open design. Examine continuity, insulation, thermal constraints, component identification and traceability; soldering and microassembly will be expanded."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Circuits and Electronics",
+              "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+            },
+            {
+              "title": "IEEE — Electromagnetic compatibility",
+              "url": "https://technav.ieee.org/topic/electromagnetic-compatibility/"
+            },
+            {
+              "title": "KiCad — Documentation",
+              "url": "https://docs.kicad.org/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-safety",
+          "title": {
+            "fr": "Sécurité électrique et prévention",
+            "en": "Electrical safety and prevention"
+          },
+          "body": {
+            "fr": "Distinguer risques de choc, brûlure, arc et énergie résiduelle. Les travaux exposant à des dangers électriques exigent des compétences, protections et procédures adaptées. Les documents INRS concernent notamment le contexte professionnel français ; les ateliers pédagogiques privilégient les systèmes basse tension adaptés.",
+            "en": "Distinguish shock, burns, arc and residual energy hazards. Work involving electrical hazards requires suitable competence, safeguards and procedures. INRS documents concern French occupational contexts in particular; teaching workshops favour suitable low-voltage systems."
+          },
+          "sources": [
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            },
+            {
+              "title": "INRS — Habilitation électrique",
+              "url": "https://www.inrs.fr/risques/electriques/habilitation-electrique"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-roadmap-computing",
+          "title": {
+            "fr": "Programme documentaire : histoire du calcul et matériel informatique",
+            "en": "Documentary roadmap: computing history and hardware"
+          },
+          "body": {
+            "fr": "À approfondir : Pascaline, Babbage, relais, Zuse Z1–Z3, Harvard Mark I ; ENIAC, EDVAC, UNIVAC, IBM 701 ; TX-0, PDP-1, IBM 1401, PDP-8, PDP-11, VAX ; Intel 4004/8008/8080, MOS 6502, Z80, Motorola 6800/68000 ; IBM PC 5150, ISA/EISA/PCI/PCIe, chipsets, BIOS/UEFI, mémoire, stockage, x86, ARM, RISC-V. Ce dossier est un périmètre de recherche, non une chronologie vérifiée de chaque machine.",
+            "en": "To expand: Pascaline, Babbage, relays, Zuse Z1–Z3, Harvard Mark I; ENIAC, EDVAC, UNIVAC, IBM 701; TX-0, PDP-1, IBM 1401, PDP-8, PDP-11, VAX; Intel 4004/8008/8080, MOS 6502, Z80, Motorola 6800/68000; IBM PC 5150, ISA/EISA/PCI/PCIe, chipsets, BIOS/UEFI, memory, storage, x86, ARM, RISC-V. This is a research scope, not a verified chronology of every machine."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Computer History Museum — Silicon Engine timeline",
+              "url": "https://www.computerhistory.org/siliconengine/timeline/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-roadmap-networks",
+          "title": {
+            "fr": "Programme documentaire : réseaux et Internet",
+            "en": "Documentary roadmap: networks and Internet"
+          },
+          "body": {
+            "fr": "À approfondir : ARPANET, NPL, CYCLADES, Baran, Davies, Cerf et Kahn ; IPv4/IPv6, TCP/UDP, Ethernet, Token Ring, FDDI, Wi-Fi, fibre, modem, DSL, câble ; DNS, HTTP(S), SMTP, FTP, SSH ; BGP et OSPF pour le routage ; routeurs, commutateurs, serveurs racine, IXP, CDN, centres de données ; pare-feu, NAT, VPN, certificats et chiffrement de transport. Les couches et fonctions seront distinguées.",
+            "en": "To expand: ARPANET, NPL, CYCLADES, Baran, Davies, Cerf and Kahn; IPv4/IPv6, TCP/UDP, Ethernet, Token Ring, FDDI, Wi-Fi, fibre, modems, DSL, cable; DNS, HTTP(S), SMTP, FTP, SSH; BGP and OSPF for routing; routers, switches, root servers, IXPs, CDNs, data centres; firewalls, NAT, VPNs, certificates and transport encryption. Layers and functions will be distinguished."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Networking and the Web",
+              "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+            },
+            {
+              "title": "Internet Society — A Brief History of the Internet",
+              "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+            },
+            {
+              "title": "RFC 9293 — TCP",
+              "url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+            },
+            {
+              "title": "RFC 8200 — IPv6",
+              "url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-roadmap-hacker",
+          "title": {
+            "fr": "Programme documentaire : culture hacker et sécurité",
+            "en": "Documentary roadmap: hacker culture and security"
+          },
+          "body": {
+            "fr": "À approfondir : MIT TMRC, phone phreaking, Cap’n Crunch, Blue Box, Chaos Computer Club, 2600, Phrack, Legion of Doom, Masters of Deception ; histoire du reverse engineering, des débordements de tampon, de l'ingénierie sociale, du cracking et des warez ; assembleur, débogueurs, éditeurs hexadécimaux, analyseurs de protocoles et cadres d'exploitation ; CTF, bug bounty, red teaming et défense. Distinguer archives historiques, analyse conceptuelle et exercices sur systèmes autorisés.",
+            "en": "To expand: MIT TMRC, phone phreaking, Cap’n Crunch, Blue Box, Chaos Computer Club, 2600, Phrack, Legion of Doom, Masters of Deception; history of reverse engineering, buffer overflows, social engineering, cracking and warez; assembly, debuggers, hex editors, protocol analysers and exploit frameworks; CTFs, bug bounties, red teaming and defence. Distinguish historical archives, conceptual analysis and exercises on authorised systems."
+          },
+          "sources": [
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Computer History Museum — Networking and the Web",
+              "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+            },
+            {
+              "title": "MIT — TMRC history",
+              "url": "https://tmrc.mit.edu/old/history/index.html"
+            },
+            {
+              "title": "MIT — TMRC about hackers",
+              "url": "https://tmrc.mit.edu/old/hackers-ref.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-roadmap-homebrew",
+          "title": {
+            "fr": "Programme documentaire : interfaces et construction informatique",
+            "en": "Documentary roadmap: interfaces and computer construction"
+          },
+          "body": {
+            "fr": "À approfondir : S-100, ISA, VME, NuBus, SCSI, série/parallèle, USB, Thunderbolt ; Apple I/II, Altair, Sinclair, Amiga ; cartes homebrew, FPGA, reconstruction, modding et overclocking ; POST, diagnostic au multimètre, oscilloscope, analyseur logique et analyse protocolaire ; alimentation, CEM, intégrité des signaux, bobinage, stockage, fabrication de processeurs, mémoires et chipsets. Les interfaces seront documentées par génération et spécification.",
+            "en": "To expand: S-100, ISA, VME, NuBus, SCSI, serial/parallel, USB, Thunderbolt; Apple I/II, Altair, Sinclair, Amiga; homebrew boards, FPGA, reconstruction, modding and overclocking; POST, multimeter, oscilloscope, logic and protocol analysers; power supplies, EMC, signal integrity, windings, storage, manufacturing of processors, memory and chipsets. Interfaces will be documented by generation and specification."
+          },
+          "sources": [
+            {
+              "title": "Tektronix — ABCs of Probes",
+              "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+            },
+            {
+              "title": "Tektronix — Evaluating Oscilloscopes",
+              "url": "https://www.tek.com/en/documents/primer/evaluating-oscilloscopes"
+            },
+            {
+              "title": "KiCad — Documentation",
+              "url": "https://docs.kicad.org/"
+            },
+            {
+              "title": "Computer History Museum — Computers timeline",
+              "url": "https://www.computerhistory.org/timeline/computers/"
+            },
+            {
+              "title": "Computer History Museum — Silicon Engine timeline",
+              "url": "https://www.computerhistory.org/siliconengine/timeline/"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "electrical-electronics-foundation-1",
+          "title": "MIT OCW — Physics II: Electricity and Magnetism",
+          "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Électromagnétisme et forces.",
+            "en": "Electromagnetism and forces."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-2",
+          "title": "MIT OCW — Circuits and Electronics",
+          "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Modèles de circuits et électronique.",
+            "en": "Circuit models and electronics."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-3",
+          "title": "All About Circuits — Direct Current",
+          "url": "https://www.allaboutcircuits.com/textbook/direct-current/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Circuits continus.",
+            "en": "DC circuits."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-4",
+          "title": "All About Circuits — Alternating Current",
+          "url": "https://www.allaboutcircuits.com/textbook/alternating-current/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Régime alternatif et impédance.",
+            "en": "AC operation and impedance."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-5",
+          "title": "All About Circuits — Semiconductors",
+          "url": "https://www.allaboutcircuits.com/textbook/semiconductors/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Jonctions et transistors.",
+            "en": "Junctions and transistors."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-6",
+          "title": "All About Circuits — Digital Circuits",
+          "url": "https://www.allaboutcircuits.com/textbook/digi/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Logique numérique.",
+            "en": "Digital logic."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-7",
+          "title": "NIST — SI Units: Electric Current",
+          "url": "https://www.nist.gov/pml/owm/si-units-electric-current",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Unités électriques.",
+            "en": "Electrical units."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-8",
+          "title": "MIT OCW — Electric Machines",
+          "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Conversion électromécanique.",
+            "en": "Electromechanical conversion."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-9",
+          "title": "MIT OCW — Power Electronics",
+          "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Conversion et commande de puissance.",
+            "en": "Power conversion and control."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-10",
+          "title": "Texas Instruments — Power Supply Design Seminar library",
+          "url": "https://www.ti.com/en-us/about-ti/events/power-supply-design-seminar/psds-library",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Documentation industrielle sur les alimentations.",
+            "en": "Industrial power supply documentation."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-11",
+          "title": "Tektronix — ABCs of Probes",
+          "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Influence des sondes sur la mesure.",
+            "en": "Probe effects on measurement."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-12",
+          "title": "Tektronix — Evaluating Oscilloscopes",
+          "url": "https://www.tek.com/en/documents/primer/evaluating-oscilloscopes",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Bande passante et échantillonnage.",
+            "en": "Bandwidth and sampling."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-13",
+          "title": "INRS — Prévention du risque électrique",
+          "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Prévention professionnelle française.",
+            "en": "French occupational prevention."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-14",
+          "title": "INRS — Habilitation électrique",
+          "url": "https://www.inrs.fr/risques/electriques/habilitation-electrique",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Compétences et habilitations.",
+            "en": "Competence and authorisation."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-15",
+          "title": "IEEE — Electromagnetic compatibility",
+          "url": "https://technav.ieee.org/topic/electromagnetic-compatibility/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Émissions et immunité.",
+            "en": "Emissions and immunity."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-16",
+          "title": "KiCad — Documentation",
+          "url": "https://docs.kicad.org/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Schémas et circuits imprimés.",
+            "en": "Schematics and printed circuit boards."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-17",
+          "title": "Computer History Museum — Computers timeline",
+          "url": "https://www.computerhistory.org/timeline/computers/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Histoire des machines de calcul.",
+            "en": "History of computing machines."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-18",
+          "title": "Computer History Museum — Silicon Engine timeline",
+          "url": "https://www.computerhistory.org/siliconengine/timeline/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Chronologie des semi-conducteurs.",
+            "en": "Semiconductor chronology."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-19",
+          "title": "Computer History Museum — Networking and the Web",
+          "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Chronologie des réseaux.",
+            "en": "Networking chronology."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-20",
+          "title": "Internet Society — A Brief History of the Internet",
+          "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Histoire des réseaux interconnectés.",
+            "en": "History of interconnected networks."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-21",
+          "title": "RFC 9293 — TCP",
+          "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Spécification du transport TCP.",
+            "en": "TCP transport specification."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-22",
+          "title": "RFC 8200 — IPv6",
+          "url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Spécification IPv6.",
+            "en": "IPv6 specification."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-23",
+          "title": "MIT — TMRC history",
+          "url": "https://tmrc.mit.edu/old/history/index.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Témoignage institutionnel sur la culture hacker.",
+            "en": "Institutional account of hacker culture."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-24",
+          "title": "Science Museum Group — Original Daniell cell",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co6782/original-daniell-cell",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice 1949-295, 1836.",
+            "en": "Record 1949-295, 1836."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-25",
+          "title": "Science Museum Group — Point-contact transistor GET 2",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co31669/point-contact-transistor-type-get-2-c-1953",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice 1974-586, vers 1953.",
+            "en": "Record 1974-586, c.1953."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-26",
+          "title": "Science Museum Group — Home made point-contact transistor",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co31667/home-made-point-contact-transistor-1953",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice 1974-584, 1953.",
+            "en": "Record 1974-584, 1953."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-27",
+          "title": "Science Museum Group — Michael Faraday",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp1072",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Notice biographique et rotations électromagnétiques.",
+            "en": "Biographical record and electromagnetic rotations."
+          }
+        },
+        {
+          "id": "electrical-electronics-foundation-28",
+          "title": "MIT — TMRC about hackers",
+          "url": "https://tmrc.mit.edu/old/hackers-ref.html",
+          "kind": {
+            "fr": "Référence de campagne I",
+            "en": "Campaign I reference"
+          },
+          "description": {
+            "fr": "Usage historique du terme hacker.",
+            "en": "Historical usage of hacker."
           }
         }
       ]

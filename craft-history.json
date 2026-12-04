@@ -1,5 +1,5 @@
 {
-  "version": "0.3.28",
+  "version": "0.3.29",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9048,6 +9048,199 @@
             90,
             91,
             93
+          ]
+        }
+      ]
+    },
+    "electrical-electronics": {
+      "sources": [
+        {
+          "title": "MIT OCW — Physics II: Electricity and Magnetism",
+          "url": "https://ocw.mit.edu/courses/8-02sc-physics-ii-electricity-and-magnetism-fall-2010/"
+        },
+        {
+          "title": "MIT OCW — Circuits and Electronics",
+          "url": "https://www.ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+        },
+        {
+          "title": "All About Circuits — Direct Current",
+          "url": "https://www.allaboutcircuits.com/textbook/direct-current/"
+        },
+        {
+          "title": "All About Circuits — Alternating Current",
+          "url": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+        },
+        {
+          "title": "All About Circuits — Semiconductors",
+          "url": "https://www.allaboutcircuits.com/textbook/semiconductors/"
+        },
+        {
+          "title": "All About Circuits — Digital Circuits",
+          "url": "https://www.allaboutcircuits.com/textbook/digi/"
+        },
+        {
+          "title": "NIST — SI Units: Electric Current",
+          "url": "https://www.nist.gov/pml/owm/si-units-electric-current"
+        },
+        {
+          "title": "MIT OCW — Electric Machines",
+          "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+        },
+        {
+          "title": "MIT OCW — Power Electronics",
+          "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+        },
+        {
+          "title": "Texas Instruments — Power Supply Design Seminar library",
+          "url": "https://www.ti.com/en-us/about-ti/events/power-supply-design-seminar/psds-library"
+        },
+        {
+          "title": "Tektronix — ABCs of Probes",
+          "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+        },
+        {
+          "title": "Tektronix — Evaluating Oscilloscopes",
+          "url": "https://www.tek.com/en/documents/primer/evaluating-oscilloscopes"
+        },
+        {
+          "title": "INRS — Prévention du risque électrique",
+          "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+        },
+        {
+          "title": "INRS — Habilitation électrique",
+          "url": "https://www.inrs.fr/risques/electriques/habilitation-electrique"
+        },
+        {
+          "title": "IEEE — Electromagnetic compatibility",
+          "url": "https://technav.ieee.org/topic/electromagnetic-compatibility/"
+        },
+        {
+          "title": "KiCad — Documentation",
+          "url": "https://docs.kicad.org/"
+        },
+        {
+          "title": "Computer History Museum — Computers timeline",
+          "url": "https://www.computerhistory.org/timeline/computers/"
+        },
+        {
+          "title": "Computer History Museum — Silicon Engine timeline",
+          "url": "https://www.computerhistory.org/siliconengine/timeline/"
+        },
+        {
+          "title": "Computer History Museum — Networking and the Web",
+          "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+        },
+        {
+          "title": "Internet Society — A Brief History of the Internet",
+          "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+        },
+        {
+          "title": "RFC 9293 — TCP",
+          "url": "https://www.rfc-editor.org/rfc/rfc9293.html"
+        },
+        {
+          "title": "RFC 8200 — IPv6",
+          "url": "https://www.rfc-editor.org/rfc/rfc8200.html"
+        },
+        {
+          "title": "MIT — TMRC history",
+          "url": "https://tmrc.mit.edu/old/history/index.html"
+        },
+        {
+          "title": "Science Museum Group — Original Daniell cell",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co6782/original-daniell-cell"
+        },
+        {
+          "title": "Science Museum Group — Point-contact transistor GET 2",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co31669/point-contact-transistor-type-get-2-c-1953"
+        },
+        {
+          "title": "Science Museum Group — Home made point-contact transistor",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co31667/home-made-point-contact-transistor-1953"
+        },
+        {
+          "title": "Science Museum Group — Michael Faraday",
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp1072"
+        },
+        {
+          "title": "MIT — TMRC about hackers",
+          "url": "https://tmrc.mit.edu/old/hackers-ref.html"
+        }
+      ],
+      "sections": [
+        {
+          "title": {
+            "fr": "I. Londres : Faraday et la conversion électromagnétique",
+            "en": "I. London: Faraday and electromagnetic conversion"
+          },
+          "body": {
+            "fr": "La notice biographique de Michael Faraday documente ses recherches sur la rotation électromagnétique en 1821. Les cours modernes relient ces expériences aux champs et à la conversion électromécanique, sans réduire l'histoire des machines électriques à un seul inventeur.",
+            "en": "Michael Faraday's biographical record documents his 1821 electromagnetic rotation research. Modern courses connect these experiments with fields and electromechanical conversion without reducing the history of electrical machines to one inventor."
+          },
+          "refs": [
+            27,
+            1,
+            8
+          ]
+        },
+        {
+          "title": {
+            "fr": "II. La pile Daniell et les sources électriques",
+            "en": "II. The Daniell cell and electrical sources"
+          },
+          "body": {
+            "fr": "La pile Daniell de 1836 conservée au Science Museum Group témoigne de la matérialisation des sources électrochimiques. Leur comportement dépend des réactions, des interfaces et de la charge ; la source idéale demeure une abstraction.",
+            "en": "The 1836 Daniell cell held by the Science Museum Group illustrates material electrochemical sources. Their behaviour depends on reactions, interfaces and load; the ideal source remains an abstraction."
+          },
+          "refs": [
+            24,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "III. Du transistor expérimental au composant industriel",
+            "en": "III. From experimental transistor to industrial component"
+          },
+          "body": {
+            "fr": "Les deux transistors à contact ponctuel conservés par le Science Museum Group, dont un fabriqué artisanalement, documentent les expérimentations de 1953. La chronologie du Computer History Museum situe ces objets dans le développement plus large des semi-conducteurs.",
+            "en": "The two point-contact transistors held by the Science Museum Group, including a home-made example, document experimentation in 1953. The Computer History Museum timeline places them within broader semiconductor development."
+          },
+          "refs": [
+            25,
+            26,
+            18
+          ]
+        },
+        {
+          "title": {
+            "fr": "IV. Des circuits aux ordinateurs",
+            "en": "IV. From circuits to computers"
+          },
+          "body": {
+            "fr": "Les chronologies muséales distinguent machines mécaniques, électromécaniques, électroniques et intégrées. Les évolutions de la logique et des composants ont transformé les possibilités de calcul, sans constituer une succession parfaitement linéaire.",
+            "en": "Museum timelines distinguish mechanical, electromechanical, electronic and integrated machines. Changes in logic and components transformed computing capabilities without forming a perfectly linear succession."
+          },
+          "refs": [
+            17,
+            18,
+            6
+          ]
+        },
+        {
+          "title": {
+            "fr": "V. Des ordinateurs aux réseaux et communautés",
+            "en": "V. From computers to networks and communities"
+          },
+          "body": {
+            "fr": "L'Internet Society retrace les recherches sur les réseaux interconnectés. Les archives du Tech Model Railroad Club documentent également une culture historique de bricolage et d'exploration informatique. Ces sources ouvrent les futurs dossiers historiques et techniques.",
+            "en": "The Internet Society traces research into interconnected networks. Tech Model Railroad Club archives also document a historical culture of tinkering and computing exploration. These sources introduce future historical and technical dossiers."
+          },
+          "refs": [
+            19,
+            20,
+            23,
+            28
           ]
         }
       ]
