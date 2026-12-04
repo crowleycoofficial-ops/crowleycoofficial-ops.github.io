@@ -2794,6 +2794,38 @@
         {
           "title": "A Flexible Leather-Based Sensor via the Dual In Situ Growth of Conductive Materials for Human Motion Detection (2025)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40202454/"
+        },
+        {
+          "title": "Harvard Biodesign Lab — A Biologically Inspired Soft Exosuit for Walking Assistance (2015)",
+          "url": "https://biodesign.seas.harvard.edu/publications/biologically-inspired-soft-exosuit"
+        },
+        {
+          "title": "A biologically-inspired multi-joint soft exosuit that can reduce the energy cost of loaded walking (2016)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4864923/"
+        },
+        {
+          "title": "The Effect of Backpack Carriage on the Biomechanics of Walking: A Systematic Review and Preliminary Meta-Analysis (2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27705050/"
+        },
+        {
+          "title": "A leather coating with self-healing characteristics (2020)",
+          "url": "https://doi.org/10.1186/s42825-020-0018-4"
+        },
+        {
+          "title": "Strong, Water-Resistant, Self-Healing Waterborne Polyurethane Achieved by Rigid-Flexible Design and Dynamic Networks (2026)",
+          "url": "https://doi.org/10.1021/acsapm.6c00360"
+        },
+        {
+          "title": "Computational design of mechanical metamaterials (2024)",
+          "url": "https://doi.org/10.1038/s43588-024-00672-x"
+        },
+        {
+          "title": "Recent Advances in Wearable Electromechanical Sensors Based on Auxetic Textiles (2024)",
+          "url": "https://doi.org/10.1002/adfm.202409242"
+        },
+        {
+          "title": "Mechanical Metamaterials in Textiles: Fabrication Strategies, Applications, and Future Directions (2026)",
+          "url": "https://www.mdpi.com/2617-8699/19/3/251"
         }
       ],
       "sections": [
@@ -3242,6 +3274,38 @@
             70,
             71,
             72
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXII. Du portage traditionnel à l'assistance souple",
+            "en": "XXXII. From traditional load carriage to soft assistance"
+          },
+          "body": {
+            "fr": "Les études Harvard de 2015–2016 sur la marche assistée et la revue biomécanique du portage publiée en 2016 illustrent une évolution des méthodes de conception : les équipements portés deviennent objets d'évaluation instrumentée associant mouvement, effort et coût physiologique. Les travaux portent sur des populations, charges et dispositifs définis ; ils ne démontrent pas une succession linéaire entre sellerie traditionnelle et robotique. Les interfaces textiles transmettant les efforts rappellent l'importance de la géométrie des contacts, de la répartition des charges et de l'ajustement à l'utilisateur. La revue de portage documente également la variabilité des protocoles, qui limite les comparaisons directes.",
+            "en": "Harvard studies from 2015–2016 on assisted walking and the 2016 biomechanical load carriage review illustrate a change in design methods: wearable equipment becomes the subject of instrumented evaluation combining movement, effort and physiological cost. The studies concern defined populations, loads and devices; they do not demonstrate a linear lineage from traditional saddlery to robotics. Textile force-transmission interfaces highlight the importance of contact geometry, load distribution and user fit. The load carriage review also documents protocol variability limiting direct comparisons."
+          },
+          "refs": [
+            73,
+            74,
+            75
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXIII. De la finition protectrice à la matière architecturée",
+            "en": "XXXIII. From protective finishing to architected materials"
+          },
+          "body": {
+            "fr": "Les travaux de 2020 sur un revêtement autoréparant appliqué au cuir animal, puis les études de 2026 sur les réseaux polymériques dynamiques, documentent une évolution des fonctions de surface. Une autre direction est celle des propriétés obtenues par géométrie : les revues de 2024 sur la conception computationnelle et les textiles auxétiques décrivent cette approche, complétée en 2026 par des synthèses sur les métamatériaux textiles. Ces familles ne se confondent pas : une finition est une couche, une architecture est une organisation géométrique, et aucune ne change automatiquement la dénomination du substrat. Les publications constituent des repères de recherche, non une preuve d'adoption générale en maroquinerie.",
+            "en": "Research from 2020 on a self-healing coating applied to animal leather and 2026 studies on dynamic polymer networks document evolving surface functions. Another direction obtains properties through geometry: 2024 reviews on computational design and auxetic textiles describe this approach, supplemented in 2026 by reviews on textile metamaterials. These families are distinct: a finish is a layer, an architecture is geometrical organization, and neither automatically changes the substrate designation. Publications provide research milestones, not evidence of widespread leather goods adoption."
+          },
+          "refs": [
+            76,
+            77,
+            78,
+            79,
+            80
           ]
         }
       ]

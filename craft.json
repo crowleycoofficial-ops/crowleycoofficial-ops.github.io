@@ -10569,6 +10569,186 @@
           "url": "https://www.homofaber.com/en/objects/a1VTG000000kX102AE",
           "status": "contemporary",
           "checked": "2026-12-04"
+        },
+        {
+          "name": "Junsu Kim",
+          "country": {
+            "fr": "Corée du Sud",
+            "en": "South Korea"
+          },
+          "specialty": {
+            "fr": "Travail artistique du cuir",
+            "en": "Artistic leatherworking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Goyang ; carrière artisanale depuis 2013.",
+            "en": "Homo Faber profile, Goyang; craft career since 2013."
+          },
+          "url": "https://www.homofaber.com/en/artisans/junsu-kim-leatherworking-korea-republic-of",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Peter Smith",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Travail du cuir",
+            "en": "Leatherworking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Mitcham ; carrière depuis 2012.",
+            "en": "Homo Faber profile, Mitcham; career since 2012."
+          },
+          "url": "https://www.homofaber.com/en/artisans/peter_smith-leatherworking-mitcham",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Mary Wing To",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Techniques de sellerie et maroquinerie",
+            "en": "Saddlery techniques and leatherworking"
+          },
+          "evidence": {
+            "fr": "Homo Faber documente son apprentissage auprès du maître sellier et harnacheur des Royal Mews.",
+            "en": "Homo Faber documents her apprenticeship with the Royal Mews master saddler and harness maker."
+          },
+          "url": "https://www.homofaber.com/en/artisans/mary-wing-to-leatherworking-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Yusuf Osman",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Maroquinerie et enseignement",
+            "en": "Leather goods and teaching"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : carrière depuis 2014, enseignement depuis 2017.",
+            "en": "Homo Faber profile: career since 2014, teaching since 2017."
+          },
+          "url": "https://www.homofaber.com/en/artisans/yusuf-osman-leatherworking-united-kingdom",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Neil Macgregor & Valerie Michael",
+          "country": {
+            "fr": "Royaume-Uni",
+            "en": "United Kingdom"
+          },
+          "specialty": {
+            "fr": "Maroquinerie et transmission",
+            "en": "Leatherworking and teaching"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber, Tetbury ; activité depuis 1971, enseignement depuis 2000.",
+            "en": "Homo Faber collective profile, Tetbury; practice since 1971, teaching since 2000."
+          },
+          "url": "https://www.homofaber.com/it/artisans/neil_macgregor__valerie_michael-leatherworking-tetbury",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Rubén Darío Agudelo",
+          "country": {
+            "fr": "Colombie",
+            "en": "Colombia"
+          },
+          "specialty": {
+            "fr": "Carriels traditionnels de Jericó",
+            "en": "Traditional carriels of Jericó"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : guarnilero, spécialiste du carriel colombien.",
+            "en": "Homo Faber profile: guarnilero specializing in Colombian carriels."
+          },
+          "url": "https://www.homofaber.com/it/artisans/rubn-daro-agudelo-leatherworking-colombia",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Tomás López & Arancha Enríquez",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Sacs et sacs à dos",
+            "en": "Bags and backpacks"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber, San Sebastián ; création et fabrication de petites séries.",
+            "en": "Homo Faber collective profile, San Sebastián; design and small-batch manufacture."
+          },
+          "url": "https://www.homofaber.com/en/artisans/toms-lpez--arancha-enrquez-leatherworking-spain",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Peter Bubev",
+          "country": {
+            "fr": "Bulgarie",
+            "en": "Bulgaria"
+          },
+          "specialty": {
+            "fr": "Maroquinerie",
+            "en": "Leatherworking"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : Sintio Studio, Sofia.",
+            "en": "Homo Faber profile: Sintio Studio, Sofia."
+          },
+          "url": "https://www.homofaber.com/en/artisans/peter-bubev-leatherworking-bulgaria",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Judit Pinviczki",
+          "country": {
+            "fr": "Hongrie",
+            "en": "Hungary"
+          },
+          "specialty": {
+            "fr": "Assemblages et transmission du travail du cuir",
+            "en": "Leather assembly and teaching"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber, Budapest ; carrière depuis 1997 et enseignement depuis 2005.",
+            "en": "Homo Faber profile, Budapest; career since 1997 and teaching since 2005."
+          },
+          "url": "https://www.homofaber.com/en/artisans/pinviczki-judit-hxx396",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Pierre Roux",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Travail décoratif du cuir",
+            "en": "Decorative leatherworking"
+          },
+          "evidence": {
+            "fr": "Récit institutionnel Homo Faber Fellowship : maître artisan en Alsace, collaboration avec Cristina Alvarez Matallana.",
+            "en": "Homo Faber Fellowship institutional story: master artisan in Alsace, collaboration with Cristina Alvarez Matallana."
+          },
+          "url": "https://www.homofaber.com/en/nextgen/stories/cristina-pierre-leatherworking",
+          "status": "contemporary",
+          "checked": "2026-12-04"
         }
       ],
       "workshop": [
@@ -11783,6 +11963,242 @@
             {
               "title": "Generating electricity while walking with a medial-lateral oscillating load carriage device (2019)",
               "url": "https://pubmed.ncbi.nlm.nih.gov/31417695/"
+            }
+          ]
+        },
+        {
+          "id": "auxetic-flexible-structures",
+          "title": {
+            "fr": "Métamatériaux mécaniques souples et structures auxétiques",
+            "en": "Flexible mechanical metamaterials and auxetic structures"
+          },
+          "body": {
+            "fr": "Un métamatériau mécanique acquiert des propriétés effectives par son architecture et non uniquement par sa composition chimique. Une structure auxétique présente un coefficient de Poisson effectif négatif dans un domaine de sollicitation défini : ν = −εtrans/εlong. Exemple fictif : 5 % d'allongement longitudinal et 2 % d'expansion transversale donnent ν = −0,4. Les cellules rentrantes, unités rotatives, architectures tricotées et structures chirales répondent selon des mécanismes distincts. Les revues de 2024–2026 documentent des textiles auxétiques, capteurs et structures imprimées. Pour la maroquinerie, étudier d'abord des inserts non porteurs, soufflets ou doublures ; toute perforation du cuir animal peut réduire la section résistante. Une propriété effective mesurée dans un axe ne garantit ni isotropie ni tenue en fatigue. Comparer à un témoin de même masse, dimensions et matière, mesurer anisotropie, déformation résiduelle et répétabilité. Aucun échantillon n'a été fabriqué.",
+            "en": "Mechanical metamaterials acquire effective properties from architecture rather than chemical composition alone. An auxetic structure exhibits a negative effective Poisson ratio within a defined loading domain: ν = −εtrans/εlong. Fictitious example: 5% longitudinal elongation and 2% transverse expansion yield ν = −0.4. Reentrant cells, rotating units, knitted architectures and chiral structures use distinct mechanisms. Reviews from 2024–2026 document auxetic textiles, sensors and printed structures. For leather goods, first study non-load-bearing inserts, gussets or linings; perforating animal leather can reduce load-bearing section. An effective property measured along one axis guarantees neither isotropy nor fatigue resistance. Compare with controls of equal mass, dimensions and material, and measure anisotropy, residual strain and repeatability. No sample was fabricated."
+          },
+          "sources": [
+            {
+              "title": "A review on the auxetic mechanical metamaterials and their applications in the field of applied engineering (2024)",
+              "url": "https://doi.org/10.3389/fmats.2024.1453905"
+            },
+            {
+              "title": "Recent Advances in Wearable Electromechanical Sensors Based on Auxetic Textiles (2024)",
+              "url": "https://doi.org/10.1002/adfm.202409242"
+            },
+            {
+              "title": "Recent Advances of Auxetic Metamaterials in Smart Materials and Structural Systems (2025)",
+              "url": "https://doi.org/10.1002/adfm.202421746"
+            },
+            {
+              "title": "Recent Advances in Additively Manufactured Auxetic Metamaterials (2026)",
+              "url": "https://doi.org/10.1177/23297662261466733"
+            },
+            {
+              "title": "Mechanical Metamaterials in Textiles: Fabrication Strategies, Applications, and Future Directions (2026)",
+              "url": "https://www.mdpi.com/2617-8699/19/3/251"
+            }
+          ]
+        },
+        {
+          "id": "variable-stiffness-structures",
+          "title": {
+            "fr": "Matériaux et structures à rigidité variable",
+            "en": "Variable-stiffness materials and structures"
+          },
+          "body": {
+            "fr": "La rigidité variable peut provenir d'un changement d'état, d'une géométrie reconfigurable ou d'interactions entre couches. Le blocage par friction de couches (layer jamming) modifie leur capacité de glissement ; les systèmes magnétorhéologiques combinent réponse de matériau et champ externe. Pour une poutre homogène idéale en flexion, la rigidité EI dépend du module et de la géométrie ; doubler l'épaisseur d'une section rectangulaire à largeur fixe multiplie I par huit, sans que cela prédise le comportement d'un empilement réel. Les démonstrateurs de robotique ne valident pas une sangle de sécurité ou un équipement de monte. Comparer rapport de rigidité entre états, hystérésis, temps de réponse, énergie de maintien, bruit, usure et comportement sans alimentation. Applications conceptuelles : cloisons amovibles ou supports de forme non porteurs. Aucun système adaptatif n'a été construit.",
+            "en": "Variable stiffness may arise from state changes, reconfigurable geometry or layer interactions. Frictional layer jamming changes sliding capacity; magnetorheological systems combine material response and external fields. For an ideal homogeneous beam, bending rigidity EI depends on modulus and geometry; doubling rectangular thickness at constant width increases I eightfold without predicting actual stacked-layer behaviour. Robotics demonstrators do not validate safety straps or riding equipment. Compare stiffness ratio between states, hysteresis, response time, holding energy, noise, wear and unpowered behaviour. Conceptual applications include removable partitions or non-load-bearing form supports. No adaptive system was built."
+          },
+          "sources": [
+            {
+              "title": "A Review of Mechanisms to Vary the Stiffness of Laminar Jamming Structures and Their Applications in Robotics (2024)",
+              "url": "https://doi.org/10.3390/act13020064"
+            },
+            {
+              "title": "Layer Jamming of Magnetorheological Elastomers for Variable Stiffness in Soft Robots (2024)",
+              "url": "https://doi.org/10.1007/s11340-024-01031-7"
+            },
+            {
+              "title": "Rollable-based layer jamming device with variable stiffness for soft wearable applications (2025)",
+              "url": "https://doi.org/10.1177/02783649251376375"
+            },
+            {
+              "title": "A Review of Variable Stiffness in Continuum Robots: Mechanisms, Modeling and Control (2026)",
+              "url": "https://www.mdpi.com/2075-1702/14/5/572"
+            }
+          ]
+        },
+        {
+          "id": "self-healing-finishes",
+          "title": {
+            "fr": "Matériaux autoréparants et surfaces fonctionnelles",
+            "en": "Self-healing materials and functional surfaces"
+          },
+          "body": {
+            "fr": "Les réseaux polymériques à liaisons réversibles, les systèmes à capsules et les mécanismes de réparation activée par stimulus sont des familles distinctes. Les études de 2020 à 2026 portent notamment sur des finitions de polyuréthane appliquées à la surface du cuir animal. La fermeture d'une rayure du revêtement ne signifie pas régénération du réseau collagénique, réparation d'une couture ou restauration de résistance d'une peau déchirée. Définir la fonction récupérée et l'état de référence ; pour une propriété mécanique X, un indicateur simple η = Xaprès/Xinitial n'est pertinent qu'à protocole comparable. Distinguer récupération d'aspect, adhérence, résistance à l'abrasion et propriétés mécaniques. Documenter température, durée, cycles, migration de substances, vieillissement et compatibilité avec le substrat. Les résultats publiés concernent des formulations spécifiques ; aucune recette ni allégation de guérison universelle n'est établie.",
+            "en": "Reversible-bond polymer networks, capsule systems and stimulus-activated healing mechanisms are distinct families. Studies from 2020–2026 include polyurethane finishes applied to animal leather surfaces. Closing a coating scratch does not mean regenerating collagen networks, repairing seams or restoring strength to torn skin. Define the recovered function and reference state; for a mechanical property X, a simple indicator η = Xafter/Xinitial is meaningful only under comparable protocols. Distinguish appearance recovery, adhesion, abrasion resistance and mechanical properties. Document temperature, duration, cycles, substance migration, ageing and substrate compatibility. Published results concern specific formulations; no recipe or universal healing claim is established."
+          },
+          "sources": [
+            {
+              "title": "A leather coating with self-healing characteristics (2020)",
+              "url": "https://doi.org/10.1186/s42825-020-0018-4"
+            },
+            {
+              "title": "A review on room-temperature self-healing polyurethane: synthesis, self-healing mechanism and application (2022)",
+              "url": "https://doi.org/10.1186/s42825-022-00097-0"
+            },
+            {
+              "title": "Multifunctional waterborne polyurethane coating constructed by phloretin: Integrating high robustness, self-healing, UV resistance, and anticorrosion, applied to leather finish (2025)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0300944025003790"
+            },
+            {
+              "title": "Strong, Water-Resistant, Self-Healing Waterborne Polyurethane Achieved by Rigid-Flexible Design and Dynamic Networks (2026)",
+              "url": "https://doi.org/10.1021/acsapm.6c00360"
+            },
+            {
+              "title": "Transformative Advances in the Durability and Stimuli-Responsiveness of Intrinsic and Extrinsic Self-Healing Polymer Coatings: A Comprehensive Review (2026)",
+              "url": "https://doi.org/10.1002/pat.70535"
+            }
+          ]
+        },
+        {
+          "id": "biomimetic-generative-design",
+          "title": {
+            "fr": "Structures biomimétiques et conception générative",
+            "en": "Biomimetic structures and generative design"
+          },
+          "body": {
+            "fr": "La biomimétique étudie les relations architecture-fonction : empilements de la nacre, réseaux fibreux de la soie, hiérarchie de l'os. Reproduire une forme visuelle ne garantit pas reproduire son mécanisme. L'optimisation topologique recherche une distribution de matière satisfaisant objectifs et contraintes ; la conception inverse recherche des paramètres donnant une réponse cible. Les modèles génératifs peuvent proposer des géométries, mais leurs sorties exigent vérification de fabricabilité, connexions, épaisseur minimale, coût et comportement réel. Définir un problème multicritère : masse, souplesse, stabilité dimensionnelle, coût, démontage et durée de service. Comparer à un modèle simple de référence de même fonction. En maroquinerie, étudier des organisateurs, doublures structurées et gabarits ; conserver l'origine réelle de chaque matériau. Aucun algorithme génératif ni calcul d'optimisation n'a été exécuté.",
+            "en": "Biomimetics studies architecture-function relations: nacre stacking, silk fibre networks and bone hierarchy. Reproducing a visual form does not guarantee reproducing its mechanism. Topology optimization seeks material distributions satisfying objectives and constraints; inverse design seeks parameters producing a target response. Generative models may propose geometries, but outputs require checks of manufacturability, connectivity, minimum thickness, cost and real behaviour. Define a multiobjective problem: mass, flexibility, dimensional stability, cost, disassembly and service life. Compare against a simple baseline fulfilling the same function. Leather goods applications include organizers, structured linings and templates; preserve each material's actual origin. No generative algorithm or optimization computation was run."
+          },
+          "sources": [
+            {
+              "title": "Computational design of mechanical metamaterials (2024)",
+              "url": "https://doi.org/10.1038/s43588-024-00672-x"
+            },
+            {
+              "title": "Recent advances in modeling structure–property relations in biomimetic materials at the molecular and continuum scales (2025)",
+              "url": "https://doi.org/10.1111/jace.70241"
+            },
+            {
+              "title": "Deep Learning-Assisted Design of Mechanical Metamaterials (2025)",
+              "url": "https://doi.org/10.1002/aidi.202500084"
+            },
+            {
+              "title": "Hierarchical and Fractal-Inspired Mechanical Metamaterials: A Mechanics-Oriented Review of Multiscale Design, Strength, Deformation, and Energy Absorption (2026)",
+              "url": "https://www.mdpi.com/1996-1944/19/16/3432"
+            }
+          ]
+        },
+        {
+          "id": "soft-exosuit-load-ergonomics",
+          "title": {
+            "fr": "Exosquelettes souples et ergonomie du portage",
+            "en": "Soft exosuits and load carriage ergonomics"
+          },
+          "body": {
+            "fr": "La conception du portage distingue distribution des masses, géométrie des interfaces, pression locale, mouvements relatifs, amplitude articulaire et effort physiologique. Les exosuits utilisent des structures souples pour transmettre des efforts ; ils ne sont pas assimilables à de simples sacs ergonomiques. Les recherches Harvard de 2015–2016 étudient l'assistance à la marche chargée, avec des effectifs et conditions expérimentales définis. Les réductions de coût métabolique rapportées dépendent du témoin choisi, de la masse du système et du protocole ; elles ne garantissent pas un bénéfice individuel. Pour un équipement civil de portage, comparer à un sac conventionnel de charge équivalente, documenter masse totale, pression, gêne, stabilité, durée et facilité de retrait. Les matériaux souples ne garantissent pas l'absence de blessure. Toute assistance active exige une validation spécialisée ; aucun dispositif porté ni essai humain n'a été réalisé.",
+            "en": "Load carriage design distinguishes mass distribution, interface geometry, local pressure, relative movement, joint range and physiological effort. Exosuits use compliant structures to transmit forces; they are not equivalent to ergonomic backpacks. Harvard research from 2015–2016 examines loaded walking assistance in defined experimental conditions and sample sizes. Reported metabolic-cost reductions depend on baseline, system mass and protocol; they do not guarantee individual benefit. For civilian load carriage compare with a conventional bag of equivalent load, document total mass, pressure, discomfort, stability, duration and ease of removal. Compliant materials do not guarantee freedom from injury. Active assistance requires specialist validation; no wearable device or human trial was performed."
+          },
+          "sources": [
+            {
+              "title": "The Effect of Backpack Carriage on the Biomechanics of Walking: A Systematic Review and Preliminary Meta-Analysis (2016)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27705050/"
+            },
+            {
+              "title": "Harvard Biodesign Lab — A Biologically Inspired Soft Exosuit for Walking Assistance (2015)",
+              "url": "https://biodesign.seas.harvard.edu/publications/biologically-inspired-soft-exosuit"
+            },
+            {
+              "title": "A biologically-inspired multi-joint soft exosuit that can reduce the energy cost of loaded walking (2016)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4864923/"
+            },
+            {
+              "title": "Biomechanical and Physiological Evaluation of Multi-Joint Assistance With Soft Exosuits (2016)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/26849868/"
+            }
+          ]
+        },
+        {
+          "id": "wearable-multiphysics",
+          "title": {
+            "fr": "Simulation multiphysique des équipements augmentés",
+            "en": "Multiphysics simulation of augmented equipment"
+          },
+          "body": {
+            "fr": "Un équipement souple instrumenté peut coupler déformation, conduction électrique, échauffement, transfert d'humidité et interfaces de contact. Pour une résistance concentrée, P = I²R décrit la puissance Joule instantanée ; la température exige aussi capacité thermique, dissipation et conditions aux limites. En régime stationnaire linéaire simplifié, ΔT ≈ P Rth ; exemple fictif : 0,1 W et 20 K/W donnent 2 K, non une prédiction cutanée. Une simulation couplée peut utiliser lois constitutives, conduction thermique et électrique et conditions de contact ; choisir couplage selon sensibilité des propriétés et rétroactions. Documenter paramètres mesurés, incertitudes, maillage, convergence, scénarios humides et dégradés, et validation indépendante. Les documentations COMSOL décrivent des possibilités logicielles, non des résultats Lux Ferox. Aucun solveur multiphysique, jumeau numérique ou test thermique n'a été exécuté.",
+            "en": "Instrumented flexible equipment may couple deformation, electrical conduction, heating, moisture transport and contact interfaces. For a lumped resistor, P = I²R describes instantaneous Joule power; temperature also requires thermal capacity, dissipation and boundary conditions. In a simplified linear steady state, ΔT ≈ P Rth; fictitious example: 0.1 W and 20 K/W yield 2 K, not a skin-temperature prediction. Coupled simulation may use constitutive laws, heat and electrical conduction and contact conditions; select coupling according to property sensitivity and feedback. Document measured parameters, uncertainty, mesh, convergence, wet and degraded scenarios, and independent validation. COMSOL documentation describes software capabilities, not Lux Ferox results. No multiphysics solver, digital twin or thermal test was run."
+          },
+          "sources": [
+            {
+              "title": "Emerging thermal management strategies for flexible wearable device (2026)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2949821X26001833"
+            },
+            {
+              "title": "COMSOL 6.4 — Thermal–Electric–Structural Interaction",
+              "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.sme/sme_ug_modeling.05.165.html"
+            },
+            {
+              "title": "COMSOL 6.4 — Coupling to Electrical and Thermal Modeling",
+              "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.compmat/compmat_ug_modeling.3.45.html"
+            }
+          ]
+        },
+        {
+          "id": "leather-professional-ecosystem",
+          "title": {
+            "fr": "Réseaux internationaux : artisans, tanneries, fournisseurs et laboratoires",
+            "en": "International networks: artisans, tanneries, suppliers and laboratories"
+          },
+          "body": {
+            "fr": "Le répertoire distingue ateliers de fabrication, tanneries et mégisseries, fournisseurs de composants, laboratoires et organismes de formation. L'annuaire de la Fédération Française de la Tannerie Mégisserie identifie des établissements et partenaires ; les services du CSIR-CLRI en Inde et le répertoire SATRA complètent les références d'essai. Vérifier les coordonnées, spécialités, portées et dates de validité directement auprès des organismes. Les annuaires ne constituent ni classement ni endorsement, et n'établissent pas la disponibilité commerciale d'une matière. Un dossier de lot doit préciser espèce, procédé, composition, provenance déclarée, documents et méthodes d'essai. En présence de matériaux de substitution, nommer leur composition plutôt que reprendre une appellation commerciale contenant le mot cuir. Les fiches artisans s'appuient sur des profils publics de métier.",
+            "en": "The directory distinguishes manufacturing workshops, tanneries, component suppliers, laboratories and training organizations. The French tanning federation directory identifies establishments and partners; India's CSIR-CLRI services and SATRA directory complement testing references. Verify contacts, specialities, scopes and validity dates with the organizations. Directories are neither rankings nor endorsements, and do not establish commercial availability of materials. Batch records should state species, process, composition, declared provenance, documents and test methods. Substitute materials must be named by composition rather than commercial terms containing the word leather. Artisan profiles rely on public craft records."
+          },
+          "sources": [
+            {
+              "title": "Fédération Française de la Tannerie Mégisserie — Annuaire",
+              "url": "https://leatherfrance.com/annuaire"
+            },
+            {
+              "title": "Fédération Française de la Tannerie Mégisserie — Formation",
+              "url": "https://leatherfrance.com/formation"
+            },
+            {
+              "title": "Fédération Française de la Tannerie Mégisserie — Partenaires",
+              "url": "https://leatherfrance.com/partenaires"
+            },
+            {
+              "title": "CSIR — Central Leather Research Institute, laboratory services",
+              "url": "https://clri.org/DepartmentDetails.aspx?DP=441"
+            },
+            {
+              "title": "SATRA — Accredited Laboratories List",
+              "url": "https://satra.com/accreditation/accredited_labs.php"
+            },
+            {
+              "title": "SATRA — Approved Laboratory Programme and Support",
+              "url": "https://www.satra.com/solutions/satra-approved-laboratory"
+            }
+          ]
+        },
+        {
+          "id": "leather-corpus-validation",
+          "title": {
+            "fr": "Consolidation scientifique et validation des équipements",
+            "en": "Scientific consolidation and equipment validation"
+          },
+          "body": {
+            "fr": "La bibliothèque couvre les peaux animales, leur transformation, le patrimoine, la mécanique, les matériaux distincts, l'industrialisation et l'électronique. La progression documentaire ne constitue pas un niveau de maturité technique uniforme. Chaque projet dérivé doit relier exigences identifiées, sources, hypothèses, modèles, essais et résultats négatifs. Distinguer notice bibliographique, revue, étude expérimentale, annonce de fabricant, norme, calcul illustratif et mesure interne. La vérification contrôle la conformité à des exigences explicites ; la validation confronte un objet à son usage prévu. Les méthodes du manuel NASA sont adaptées ici comme référence d'organisation, sans revendication de certification. Prévoir témoins, lots indépendants, répétitions, critères d'acceptation et limites d'extrapolation. Un corpus documentaire terminé pour cette campagne reste révisable ; aucune qualification de produit ou validation historique exhaustive n'est revendiquée.",
+            "en": "The library covers animal skins, processing, heritage, mechanics, distinct materials, industrialization and electronics. Documentary progress does not imply uniform technological maturity. Each derived project must connect identified requirements, sources, assumptions, models, tests and negative results. Distinguish bibliographic record, review, experimental study, manufacturer announcement, standard, illustrative calculation and internal measurement. Verification checks compliance with explicit requirements; validation confronts an object with intended use. NASA handbook methods are adapted here as organizational references without claiming certification. Provide controls, independent batches, replicates, acceptance criteria and extrapolation limits. A documentary corpus completed for this campaign remains revisable; no product qualification or exhaustive historical validation is claimed."
+          },
+          "sources": [
+            {
+              "title": "NASA Systems Engineering Handbook — Product Realization",
+              "url": "https://www.nasa.gov/reference/5-0-product-realization/"
+            },
+            {
+              "title": "NASA Systems Engineering Handbook — Appendix",
+              "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/"
             }
           ]
         }
@@ -13723,6 +14139,435 @@
           "description": {
             "fr": "Étude de récupération sur charge oscillante et coût métabolique.",
             "en": "Study of oscillating-load harvesting and metabolic cost."
+          }
+        },
+        {
+          "id": "auxetic-mechanics",
+          "title": "A review on the auxetic mechanical metamaterials and their applications in the field of applied engineering (2024)",
+          "url": "https://doi.org/10.3389/fmats.2024.1453905",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Architectures auxétiques et comportement mécanique.",
+            "en": "Auxetic architectures and mechanics."
+          }
+        },
+        {
+          "id": "auxetic-textile-sensors",
+          "title": "Recent Advances in Wearable Electromechanical Sensors Based on Auxetic Textiles (2024)",
+          "url": "https://doi.org/10.1002/adfm.202409242",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Structures textiles et transduction électromécanique.",
+            "en": "Textile structures and electromechanical transduction."
+          }
+        },
+        {
+          "id": "auxetic-smart",
+          "title": "Recent Advances of Auxetic Metamaterials in Smart Materials and Structural Systems (2025)",
+          "url": "https://doi.org/10.1002/adfm.202421746",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Conception, fabrication et propriétés des architectures auxétiques.",
+            "en": "Design, manufacturing and properties of auxetic architectures."
+          }
+        },
+        {
+          "id": "auxetic-additive",
+          "title": "Recent Advances in Additively Manufactured Auxetic Metamaterials (2026)",
+          "url": "https://doi.org/10.1177/23297662261466733",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des procédés additifs, fatigue et fidélité géométrique.",
+            "en": "Review of additive processes, fatigue and geometrical fidelity."
+          }
+        },
+        {
+          "id": "textile-metamaterials",
+          "title": "Mechanical Metamaterials in Textiles: Fabrication Strategies, Applications, and Future Directions (2026)",
+          "url": "https://www.mdpi.com/2617-8699/19/3/251",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Tissage, tricotage, tressage et autres architectures.",
+            "en": "Weaving, knitting, braiding and other architectures."
+          }
+        },
+        {
+          "id": "laminar-jamming",
+          "title": "A Review of Mechanisms to Vary the Stiffness of Laminar Jamming Structures and Their Applications in Robotics (2024)",
+          "url": "https://doi.org/10.3390/act13020064",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Rigidité variable par interaction entre couches.",
+            "en": "Variable stiffness via interactions between layers."
+          }
+        },
+        {
+          "id": "magnetorheological-jamming",
+          "title": "Layer Jamming of Magnetorheological Elastomers for Variable Stiffness in Soft Robots (2024)",
+          "url": "https://doi.org/10.1007/s11340-024-01031-7",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude expérimentale de couches magnétorhéologiques.",
+            "en": "Experimental study of magnetorheological layers."
+          }
+        },
+        {
+          "id": "rollable-jamming",
+          "title": "Rollable-based layer jamming device with variable stiffness for soft wearable applications (2025)",
+          "url": "https://doi.org/10.1177/02783649251376375",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur enroulable pour dispositifs portables.",
+            "en": "Rollable demonstrator for wearable devices."
+          }
+        },
+        {
+          "id": "variable-stiffness-review",
+          "title": "A Review of Variable Stiffness in Continuum Robots: Mechanisms, Modeling and Control (2026)",
+          "url": "https://www.mdpi.com/2075-1702/14/5/572",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Mécanismes, modélisation et limites de commande.",
+            "en": "Mechanisms, modelling and control limitations."
+          }
+        },
+        {
+          "id": "self-healing-leather-finish",
+          "title": "A leather coating with self-healing characteristics (2020)",
+          "url": "https://doi.org/10.1186/s42825-020-0018-4",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Autoréparation du revêtement polymérique, non du derme.",
+            "en": "Polymer coating self-repair, not dermal regeneration."
+          }
+        },
+        {
+          "id": "self-healing-pu-review",
+          "title": "A review on room-temperature self-healing polyurethane: synthesis, self-healing mechanism and application (2022)",
+          "url": "https://doi.org/10.1186/s42825-022-00097-0",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Mécanismes et compromis de propriétés à température ambiante.",
+            "en": "Mechanisms and property trade-offs at room temperature."
+          }
+        },
+        {
+          "id": "self-healing-phloretin",
+          "title": "Multifunctional waterborne polyurethane coating constructed by phloretin: Integrating high robustness, self-healing, UV resistance, and anticorrosion, applied to leather finish (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0300944025003790",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Formulation expérimentale de finition ; titre original.",
+            "en": "Experimental finish formulation; original title."
+          }
+        },
+        {
+          "id": "self-healing-dynamic",
+          "title": "Strong, Water-Resistant, Self-Healing Waterborne Polyurethane Achieved by Rigid-Flexible Design and Dynamic Networks (2026)",
+          "url": "https://doi.org/10.1021/acsapm.6c00360",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstration de finition polymérique sur cuir animal.",
+            "en": "Polymer finish demonstration on animal leather."
+          }
+        },
+        {
+          "id": "self-healing-coatings-review",
+          "title": "Transformative Advances in the Durability and Stimuli-Responsiveness of Intrinsic and Extrinsic Self-Healing Polymer Coatings: A Comprehensive Review (2026)",
+          "url": "https://doi.org/10.1002/pat.70535",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue et limites de transposition industrielle.",
+            "en": "Review and industrial translation limits."
+          }
+        },
+        {
+          "id": "computational-metamaterials",
+          "title": "Computational design of mechanical metamaterials (2024)",
+          "url": "https://doi.org/10.1038/s43588-024-00672-x",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Optimisation topologique et conception assistée par apprentissage.",
+            "en": "Topology optimization and machine-learning-assisted design."
+          }
+        },
+        {
+          "id": "biomimetic-structure-models",
+          "title": "Recent advances in modeling structure–property relations in biomimetic materials at the molecular and continuum scales (2025)",
+          "url": "https://doi.org/10.1111/jace.70241",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Relations structure-propriété : nacre, soie et os.",
+            "en": "Structure-property relations: nacre, silk and bone."
+          }
+        },
+        {
+          "id": "deep-metamaterials",
+          "title": "Deep Learning-Assisted Design of Mechanical Metamaterials (2025)",
+          "url": "https://doi.org/10.1002/aidi.202500084",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Conception directe, inverse et générative.",
+            "en": "Forward, inverse and generative design."
+          }
+        },
+        {
+          "id": "hierarchical-metamaterials",
+          "title": "Hierarchical and Fractal-Inspired Mechanical Metamaterials: A Mechanics-Oriented Review of Multiscale Design, Strength, Deformation, and Energy Absorption (2026)",
+          "url": "https://www.mdpi.com/1996-1944/19/16/3432",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Hiérarchie, comparaisons de référence et fabricabilité.",
+            "en": "Hierarchy, baseline comparisons and manufacturability."
+          }
+        },
+        {
+          "id": "backpack-biomechanics",
+          "title": "The Effect of Backpack Carriage on the Biomechanics of Walking: A Systematic Review and Preliminary Meta-Analysis (2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27705050/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Hétérogénéité des protocoles de portage.",
+            "en": "Heterogeneity of load carriage protocols."
+          }
+        },
+        {
+          "id": "soft-exosuit-harvard",
+          "title": "Harvard Biodesign Lab — A Biologically Inspired Soft Exosuit for Walking Assistance (2015)",
+          "url": "https://biodesign.seas.harvard.edu/publications/biologically-inspired-soft-exosuit",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de recherche en assistance à la marche.",
+            "en": "Research demonstrator for walking assistance."
+          }
+        },
+        {
+          "id": "loaded-walking-exosuit",
+          "title": "A biologically-inspired multi-joint soft exosuit that can reduce the energy cost of loaded walking (2016)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4864923/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de marche chargée et comparaison de conditions expérimentales.",
+            "en": "Loaded walking study and comparison of experimental conditions."
+          }
+        },
+        {
+          "id": "multi-joint-exosuit",
+          "title": "Biomechanical and Physiological Evaluation of Multi-Joint Assistance With Soft Exosuits (2016)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26849868/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude sur huit sujets ; pas de généralisation clinique.",
+            "en": "Eight-subject study; no clinical generalization."
+          }
+        },
+        {
+          "id": "wearable-thermal-management",
+          "title": "Emerging thermal management strategies for flexible wearable device (2026)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2949821X26001833",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Gestion thermique des équipements électroniques souples.",
+            "en": "Thermal management of flexible electronics."
+          }
+        },
+        {
+          "id": "thermal-electric-structural",
+          "title": "COMSOL 6.4 — Thermal–Electric–Structural Interaction",
+          "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.sme/sme_ug_modeling.05.165.html",
+          "kind": {
+            "fr": "Documentation institutionnelle et technique",
+            "en": "Institutional and technical documentation"
+          },
+          "description": {
+            "fr": "Documentation de couplage électrothermomécanique.",
+            "en": "Electrothermomechanical coupling documentation."
+          }
+        },
+        {
+          "id": "layered-multiphysics",
+          "title": "COMSOL 6.4 — Coupling to Electrical and Thermal Modeling",
+          "url": "https://doc.comsol.com/6.4/doc/com.comsol.help.compmat/compmat_ug_modeling.3.45.html",
+          "kind": {
+            "fr": "Documentation institutionnelle et technique",
+            "en": "Institutional and technical documentation"
+          },
+          "description": {
+            "fr": "Modélisation de composites stratifiés ; documentation logicielle.",
+            "en": "Layered-composite modelling; software documentation."
+          }
+        },
+        {
+          "id": "nasa-verification-validation",
+          "title": "NASA Systems Engineering Handbook — Product Realization",
+          "url": "https://www.nasa.gov/reference/5-0-product-realization/",
+          "kind": {
+            "fr": "Documentation institutionnelle et technique",
+            "en": "Institutional and technical documentation"
+          },
+          "description": {
+            "fr": "Distinction vérification-validation et preuves objectives.",
+            "en": "Verification-validation distinction and objective evidence."
+          }
+        },
+        {
+          "id": "nasa-traceability-matrix",
+          "title": "NASA Systems Engineering Handbook — Appendix",
+          "url": "https://www.nasa.gov/reference/system-engineering-handbook-appendix/",
+          "kind": {
+            "fr": "Documentation institutionnelle et technique",
+            "en": "Institutional and technical documentation"
+          },
+          "description": {
+            "fr": "Matrices d'exigences et traçabilité ; adaptation méthodologique.",
+            "en": "Requirements matrices and traceability; methodological adaptation."
+          }
+        },
+        {
+          "id": "french-tanneries",
+          "title": "Fédération Française de la Tannerie Mégisserie — Annuaire",
+          "url": "https://leatherfrance.com/annuaire",
+          "kind": {
+            "fr": "Réseau professionnel et laboratoire",
+            "en": "Professional network and laboratory"
+          },
+          "description": {
+            "fr": "Annuaire institutionnel de tanneries et mégisseries françaises.",
+            "en": "Institutional directory of French tanneries and taweries."
+          }
+        },
+        {
+          "id": "tannery-training",
+          "title": "Fédération Française de la Tannerie Mégisserie — Formation",
+          "url": "https://leatherfrance.com/formation",
+          "kind": {
+            "fr": "Réseau professionnel et laboratoire",
+            "en": "Professional network and laboratory"
+          },
+          "description": {
+            "fr": "Métiers de transformation et formation continue.",
+            "en": "Processing trades and continuing education."
+          }
+        },
+        {
+          "id": "french-leather-partners",
+          "title": "Fédération Française de la Tannerie Mégisserie — Partenaires",
+          "url": "https://leatherfrance.com/partenaires",
+          "kind": {
+            "fr": "Réseau professionnel et laboratoire",
+            "en": "Professional network and laboratory"
+          },
+          "description": {
+            "fr": "Réseau d'organisations professionnelles.",
+            "en": "Professional organization network."
+          }
+        },
+        {
+          "id": "clri-lab",
+          "title": "CSIR — Central Leather Research Institute, laboratory services",
+          "url": "https://clri.org/DepartmentDetails.aspx?DP=441",
+          "kind": {
+            "fr": "Réseau professionnel et laboratoire",
+            "en": "Professional network and laboratory"
+          },
+          "description": {
+            "fr": "Laboratoire et services de caractérisation en Inde.",
+            "en": "Laboratory and characterization services in India."
+          }
+        },
+        {
+          "id": "satra-labs",
+          "title": "SATRA — Accredited Laboratories List",
+          "url": "https://satra.com/accreditation/accredited_labs.php",
+          "kind": {
+            "fr": "Réseau professionnel et laboratoire",
+            "en": "Professional network and laboratory"
+          },
+          "description": {
+            "fr": "Annuaire de laboratoires ; vérifier dates et périmètre.",
+            "en": "Laboratory directory; verify dates and scope."
+          }
+        },
+        {
+          "id": "satra-approval",
+          "title": "SATRA — Approved Laboratory Programme and Support",
+          "url": "https://www.satra.com/solutions/satra-approved-laboratory",
+          "kind": {
+            "fr": "Réseau professionnel et laboratoire",
+            "en": "Professional network and laboratory"
+          },
+          "description": {
+            "fr": "Programme de qualification des laboratoires.",
+            "en": "Laboratory approval programme."
           }
         }
       ]
