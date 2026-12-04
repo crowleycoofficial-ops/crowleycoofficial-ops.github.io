@@ -1,5 +1,5 @@
 {
-  "version": "0.2.32",
+  "version": "0.2.33",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -44408,6 +44408,683 @@
               "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
             }
           ]
+        },
+        {
+          "id": "electrical-electronics-viii-mcu",
+          "title": {
+            "fr": "Microcontrôleurs, SoC et systèmes embarqués",
+            "en": "Microcontrollers, SoCs and embedded systems"
+          },
+          "body": {
+            "fr": "Comparer MCU, SoC et processeur applicatif selon mémoire, périphériques, interruptions, DMA, énergie et contraintes temporelles. Documenter architecture, carte, révision, outils et micrologiciel ; une ISA commune ne garantit pas la compatibilité des périphériques.",
+            "en": "Compare MCUs, SoCs and application processors by memory, peripherals, interrupts, DMA, energy and timing constraints. Document architecture, board, revision, tools and firmware; a common ISA does not guarantee peripheral compatibility."
+          },
+          "sources": [
+            {
+              "title": "Arduino — UNO R3",
+              "url": "https://docs.arduino.cc/hardware/uno-rev3/"
+            },
+            {
+              "title": "Raspberry Pi — Getting started",
+              "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html"
+            },
+            {
+              "title": "RISC-V — Ratified Specifications Library",
+              "url": "https://docs.riscv.org/reference/home/"
+            },
+            {
+              "title": "Zephyr Project — Kernel and device architecture",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-rtos",
+          "title": {
+            "fr": "RTOS, ordonnancement et déterminisme",
+            "en": "RTOS, scheduling and determinism"
+          },
+          "body": {
+            "fr": "Distinguer temps réel dur et souple, échéance, latence, gigue et temps d'exécution maximal. Examiner priorités, exclusion mutuelle et inversion de priorité. Une moyenne rapide ne prouve pas le respect des échéances ; mesurer sous charges représentatives et consigner les dépassements.",
+            "en": "Distinguish hard and soft real time, deadlines, latency, jitter and worst-case execution time. Examine priorities, mutual exclusion and priority inversion. A fast average does not prove deadlines are met; measure representative loads and record overruns."
+          },
+          "sources": [
+            {
+              "title": "Zephyr Project — Kernel and device architecture",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+            },
+            {
+              "title": "FreeRTOS — Task scheduling",
+              "url": "https://developer.freertos.org/Documentation/02-Kernel/02-Kernel-features/01-Tasks-and-co-routines/04-Task-scheduling"
+            },
+            {
+              "title": "Zephyr — Twister test runner",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/develop/twister/index.rst"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-plc",
+          "title": {
+            "fr": "Automates programmables et IEC 61131-3",
+            "en": "Programmable logic controllers and IEC 61131-3"
+          },
+          "body": {
+            "fr": "Distinguer acquisition, exécution de programme et mise à jour des sorties, ainsi que tâches cycliques et événementielles. IEC 61131-3 édition 2025 spécifie des langages d'automates. Le transfert XML ne garantit pas portabilité comportementale ; les fonctions de sécurité nécessitent une qualification distincte.",
+            "en": "Distinguish input acquisition, program execution and output updates, and cyclic versus event tasks. IEC 61131-3 edition 2025 specifies PLC languages. XML exchange does not guarantee behavioral portability; safety functions require separate qualification."
+          },
+          "sources": [
+            {
+              "title": "PLCopen — IEC 61131-3",
+              "url": "https://www.plcopen.org/standards/logic/iec-61131-3/"
+            },
+            {
+              "title": "PLCopen — Status of IEC 61131-3 standard",
+              "url": "https://www.plcopen.org/standards/logic/iec-61131-3/status-iec-61131-3-standard/"
+            },
+            {
+              "title": "PLCopen — XML Exchange",
+              "url": "https://www.plcopen.org/standards/xml-echange/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-sensors",
+          "title": {
+            "fr": "Capteurs, conditionnement et acquisition",
+            "en": "Sensors, conditioning and acquisition"
+          },
+          "body": {
+            "fr": "Établir la chaîne grandeur-capteur-conditionnement-conversion-données. Comparer sensibilité, dérive, hystérésis, bande passante, bruit et incertitude. Adapter filtrage et échantillonnage au signal ; vérifier l'étalonnage sur références mesurables plutôt que déduire une précision de la résolution numérique.",
+            "en": "Establish the quantity-sensor-conditioning-conversion-data chain. Compare sensitivity, drift, hysteresis, bandwidth, noise and uncertainty. Match filtering and sampling to signals; verify calibration against measurable references rather than infer accuracy from digital resolution."
+          },
+          "sources": [
+            {
+              "title": "Analog Devices — AC and DC Data Acquisition Signal Chains Made Easy",
+              "url": "https://www.analog.com/en/resources/analog-dialogue/articles/ac-and-dc-data-acquisition-signal-chains-made-easy.html"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            },
+            {
+              "title": "Tektronix — Evaluating Oscilloscopes",
+              "url": "https://www.tek.com/en/documents/primer/evaluating-oscilloscopes"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-actuation",
+          "title": {
+            "fr": "Actionneurs, servocommandes et boucles de régulation",
+            "en": "Actuators, servo control and feedback loops"
+          },
+          "body": {
+            "fr": "Relier consigne, mesure, correcteur, convertisseur et charge mécanique. Étudier saturation, frottements, inertie, stabilité et échauffement. Définir états sûrs et limites de fonctionnement ; distinguer validation de la régulation et qualification de l'ensemble mécanique.",
+            "en": "Connect setpoint, measurement, controller, converter and mechanical load. Study saturation, friction, inertia, stability and heating. Define safe states and operating limits; distinguish control validation from qualification of the complete mechanical system."
+          },
+          "sources": [
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "MIT OCW — Power Electronics",
+              "url": "https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/"
+            },
+            {
+              "title": "OpenModelica — User Documentation",
+              "url": "https://openmodelica.org/useresresources/userdocumentation/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-bus",
+          "title": {
+            "fr": "CAN, Modbus et EtherCAT",
+            "en": "CAN, Modbus and EtherCAT"
+          },
+          "body": {
+            "fr": "CAN fournit une communication à trames avec arbitrage; Modbus spécifie des échanges applicatifs sur différents transports; EtherCAT exploite Ethernet pour l'automatisation. Comparer synchronisation, débit, topologie, diagnostic et exigences de cycle sans traiter ces technologies comme interchangeables.",
+            "en": "CAN provides frame-based communication with arbitration; Modbus specifies application exchanges over different transports; EtherCAT uses Ethernet for automation. Compare synchronization, throughput, topology, diagnostics and cycle requirements without treating them as interchangeable."
+          },
+          "sources": [
+            {
+              "title": "CAN in Automation — CAN knowledge",
+              "url": "https://www.can-cia.org/can-knowledge"
+            },
+            {
+              "title": "Modbus Organization — Specifications and Implementation Guides",
+              "url": "https://www.modbus.org/modbus-specifications"
+            },
+            {
+              "title": "EtherCAT Technology Group — Technology",
+              "url": "https://www.ethercat.org/en/technology.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-interop",
+          "title": {
+            "fr": "OPC UA et interopérabilité industrielle",
+            "en": "OPC UA and industrial interoperability"
+          },
+          "body": {
+            "fr": "Distinguer modèle d'information, services, transport et sécurité. OPC UA relie dispositifs, supervision et systèmes industriels; un format commun ne garantit ni sémantique commune ni respect des délais. Documenter profils, unités, états et versions.",
+            "en": "Distinguish information model, services, transport and security. OPC UA connects devices, monitoring and industrial systems; a common format guarantees neither shared semantics nor deadlines. Document profiles, units, states and versions."
+          },
+          "sources": [
+            {
+              "title": "OPC Foundation — OPC UA Part 1: Scope",
+              "url": "https://reference.opcfoundation.org/specs/OPC-10000-1/4.1"
+            },
+            {
+              "title": "PLCopen — XML Exchange",
+              "url": "https://www.plcopen.org/standards/xml-echange/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-pcb",
+          "title": {
+            "fr": "Circuits imprimés multicouches et conception pour fabrication",
+            "en": "Multilayer PCBs and design for manufacturing"
+          },
+          "body": {
+            "fr": "Définir empilement cuivre-diélectrique, vias, plans de retour, contraintes d'impédance et dégagements avec le fabricant. Vérifier schéma, empreintes, règles de conception, fichiers de fabrication et testabilité. Une vérification DRC ne valide pas à elle seule thermique, CEM ou fiabilité.",
+            "en": "Define copper-dielectric stackup, vias, return planes, impedance constraints and clearances with the manufacturer. Verify schematic, footprints, design rules, manufacturing files and testability. DRC alone does not validate thermal, EMC or reliability performance."
+          },
+          "sources": [
+            {
+              "title": "KiCad 9.0 — PCB Editor",
+              "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+            },
+            {
+              "title": "KiCad — Documentation",
+              "url": "https://docs.kicad.org/"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-assembly",
+          "title": {
+            "fr": "Soudure CMS, BGA et microassemblage",
+            "en": "SMT soldering, BGA and microassembly"
+          },
+          "body": {
+            "fr": "Distinguer dépôt de pâte, placement, refusion et inspection. Les joints BGA dissimulés exigent des méthodes d'inspection adaptées. Choisir procédés selon boîtiers, alliages, budget thermique et fiches techniques; prévenir ESD et fumées. La reprise ne doit pas masquer les dommages au substrat.",
+            "en": "Distinguish paste deposition, placement, reflow and inspection. Hidden BGA joints require suitable inspection methods. Select processes by packages, alloys, thermal budget and datasheets; prevent ESD and fume exposure. Rework must not conceal substrate damage."
+          },
+          "sources": [
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            },
+            {
+              "title": "NASA — Quality",
+              "url": "https://sma.nasa.gov/sma-disciplines/quality"
+            },
+            {
+              "title": "EOS/ESD Association — ESD Fundamentals",
+              "url": "https://www.esda.org/esd-overview/esd-fundamentals/"
+            },
+            {
+              "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+              "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-repair",
+          "title": {
+            "fr": "Stations de réparation et reconditionnement",
+            "en": "Repair stations and refurbishment"
+          },
+          "body": {
+            "fr": "Organiser poste ESD, microscope, instrumentation, documentation et pièces identifiées. Distinguer panne, cause racine et symptôme; relever état avant/après et critères d'acceptation. Les interventions sur énergie dangereuse nécessitent qualification et procédures adaptées.",
+            "en": "Organize ESD workstation, microscope, instruments, documentation and identified parts. Distinguish fault, root cause and symptom; record before/after state and acceptance criteria. Work involving hazardous energy requires appropriate qualification and procedures."
+          },
+          "sources": [
+            {
+              "title": "EOS/ESD Association — ESD Fundamentals",
+              "url": "https://www.esda.org/esd-overview/esd-fundamentals/"
+            },
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            },
+            {
+              "title": "INRS — Prévention du risque électrique",
+              "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html"
+            },
+            {
+              "title": "CHM — Computer Restorations",
+              "url": "https://computerhistory.org/restorations/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-test",
+          "title": {
+            "fr": "Bancs de test automatisés et HIL",
+            "en": "Automated test benches and hardware in the loop"
+          },
+          "body": {
+            "fr": "Séparer tests logiciels, essais sur cible, simulation avec matériel dans la boucle et qualification du produit. Définir stimuli bornés, références, incertitudes, critères de passage et journal des versions. Distinguer test de compilation et test de fonctionnement; préserver résultats bruts.",
+            "en": "Separate software tests, on-target tests, hardware-in-the-loop simulation and product qualification. Define bounded stimuli, references, uncertainty, pass criteria and version logs. Distinguish build tests from functional tests; retain raw results."
+          },
+          "sources": [
+            {
+              "title": "Zephyr — Twister test runner",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/develop/twister/index.rst"
+            },
+            {
+              "title": "OpenModelica — User Documentation",
+              "url": "https://openmodelica.org/useresresources/userdocumentation/"
+            },
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            },
+            {
+              "title": "NASA — Quality",
+              "url": "https://sma.nasa.gov/sma-disciplines/quality"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-replacement",
+          "title": {
+            "fr": "Fabrication de pièces de substitution et reconception",
+            "en": "Replacement part fabrication and redesign"
+          },
+          "body": {
+            "fr": "Reconstituer spécifications fonctionnelles et interfaces avant substitution. Comparer brochage, limites électriques, comportement thermique, temporisation et matériaux; documenter les écarts. Une carte adaptatrice ou un FPGA peut remplacer certaines fonctions, pas nécessairement reproduire toutes les propriétés d'un composant.",
+            "en": "Reconstruct functional specifications and interfaces before substitution. Compare pinout, electrical limits, thermal behavior, timing and materials; document discrepancies. An adapter board or FPGA can replace some functions without necessarily reproducing every component property."
+          },
+          "sources": [
+            {
+              "title": "KiCad 9.0 — PCB Editor",
+              "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+            },
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            },
+            {
+              "title": "IEC 62402:2019 — Obsolescence management",
+              "url": "https://webstore.iec.ch/en/publication/59531"
+            },
+            {
+              "title": "MIT OCW — Computation Structures",
+              "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-obsolescence",
+          "title": {
+            "fr": "Gestion de l'obsolescence et maintenabilité",
+            "en": "Obsolescence management and maintainability"
+          },
+          "body": {
+            "fr": "Maintenir nomenclature versionnée, statut de disponibilité, dépendances logicielles, alternatives qualifiées et documentation de maintenance. Distinguer remplacement à l'identique, équivalence et reconception. IEC 62402:2019 fournit un cadre de gestion; sa notice ne remplace pas le texte normatif.",
+            "en": "Maintain versioned bills of materials, availability status, software dependencies, qualified alternatives and maintenance documentation. Distinguish identical replacement, equivalence and redesign. IEC 62402:2019 provides a management framework; its catalogue entry does not replace the normative text."
+          },
+          "sources": [
+            {
+              "title": "IEC 62402:2019 — Obsolescence management",
+              "url": "https://webstore.iec.ch/en/publication/59531"
+            },
+            {
+              "title": "NIST SP 800-161 Rev.1 — Cybersecurity Supply Chain Risk Management",
+              "url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+            },
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-rugged",
+          "title": {
+            "fr": "Électronique durcie et environnements extrêmes",
+            "en": "Rugged electronics and extreme environments"
+          },
+          "body": {
+            "fr": "Pour les applications civiles et scientifiques, distinguer températures, humidité, poussières, vibrations, chocs et rayonnements. Examiner boîtiers, interfaces thermiques, isolants et qualification par environnement. La robustesse d'une pièce ne démontre pas celle du système; les données radiatives sont spécifiques aux conditions d'essai.",
+            "en": "For civilian and scientific applications, distinguish temperature, humidity, dust, vibration, shock and radiation. Examine enclosures, thermal interfaces, insulation and environmental qualification. Component robustness does not prove system robustness; radiation data depend on test conditions."
+          },
+          "sources": [
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            },
+            {
+              "title": "JPL — Radiation Effects Database",
+              "url": "https://www.jpl.nasa.gov/go/space-radiation/radiation-database/"
+            },
+            {
+              "title": "NASA — EEEE Parts",
+              "url": "https://sma.nasa.gov/sma-disciplines/eee-parts"
+            },
+            {
+              "title": "NASA — Quality",
+              "url": "https://sma.nasa.gov/sma-disciplines/quality"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-neuromorphic",
+          "title": {
+            "fr": "Informatique neuromorphique et calcul événementiel",
+            "en": "Neuromorphic computing and event-driven processing"
+          },
+          "body": {
+            "fr": "Étudier réseaux impulsionnels, événements asynchrones et rapprochement mémoire-calcul. Loihi et Hala Point sont des plateformes de recherche; comparer énergie, latence, qualité de résultat et coût d'encodage sur tâche et frontière système définies. Les performances déclarées par fabricant doivent être distinguées des mesures indépendantes.",
+            "en": "Study spiking networks, asynchronous events and proximity of memory and compute. Loihi and Hala Point are research platforms; compare energy, latency, result quality and encoding cost on defined tasks and system boundaries. Distinguish vendor claims from independent measurements."
+          },
+          "sources": [
+            {
+              "title": "Intel — Neuromorphic Computing",
+              "url": "https://www.intel.com/content/www/us/en/research/neuromorphic-computing.html"
+            },
+            {
+              "title": "Intel — Hala Point research system (2024)",
+              "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-builds-worlds-largest-neuromorphic-system.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-analog",
+          "title": {
+            "fr": "Calcul analogique contemporain et calcul en mémoire",
+            "en": "Contemporary analog and in-memory computing"
+          },
+          "body": {
+            "fr": "Le calcul analogique en mémoire exploite des propriétés physiques pour certaines opérations, notamment matricielles. Examiner variabilité, bruit, dérive, quantification et conversion analogique-numérique. Comparer précision et énergie système, y compris périphériques et corrections, sans généraliser les gains à tout calcul.",
+            "en": "Analog in-memory computing uses physical properties for selected operations, notably matrix operations. Examine variability, noise, drift, quantization and conversion. Compare precision and system energy including peripherals and corrections without generalizing gains to all computation."
+          },
+          "sources": [
+            {
+              "title": "IBM Research — Analog AI",
+              "url": "https://research.ibm.com/projects/analog-ai"
+            },
+            {
+              "title": "Analog Devices — AC and DC Data Acquisition Signal Chains Made Easy",
+              "url": "https://www.analog.com/en/resources/analog-dialogue/articles/ac-and-dc-data-acquisition-signal-chains-made-easy.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-photonic",
+          "title": {
+            "fr": "Calcul photonique et architectures hybrides",
+            "en": "Photonic computing and hybrid architectures"
+          },
+          "body": {
+            "fr": "Les circuits photoniques de recherche réalisent certaines transformations par propagation et interférences. Distinguer transmission optique et calcul; mesurer pertes, précision, stabilité et coût des conversions et commandes électroniques. Une démonstration matricielle ne constitue pas un ordinateur généraliste.",
+            "en": "Research photonic circuits perform selected transformations using propagation and interference. Distinguish optical transmission from computation; measure losses, precision, stability and electronic control and conversion costs. A matrix demonstration is not a general-purpose computer."
+          },
+          "sources": [
+            {
+              "title": "University of Cambridge — Photonic integrated circuit for matrix inversions and multiplications",
+              "url": "https://www.repository.cam.ac.uk/items/92105f66-10ff-4611-bffc-e7468e4760c7"
+            },
+            {
+              "title": "FOA — Fiber Optic Testing",
+              "url": "https://www.thefoa.org/tech/ref/basic/test.html"
+            },
+            {
+              "title": "Analog Devices — AC and DC Data Acquisition Signal Chains Made Easy",
+              "url": "https://www.analog.com/en/resources/analog-dialogue/articles/ac-and-dc-data-acquisition-signal-chains-made-easy.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-flexible",
+          "title": {
+            "fr": "Électronique flexible, imprimée et textile",
+            "en": "Flexible, printed and textile electronics"
+          },
+          "body": {
+            "fr": "Comparer substrats souples, encres conductrices, diélectriques et procédés d'impression; suivre adhérence, résistance de piste, flexion cyclique et vieillissement. Distinguer prototype imprimé et circuit qualifié. Les supports organiques ou textiles ne sont pas automatiquement des isolants de sécurité.",
+            "en": "Compare flexible substrates, conductive inks, dielectrics and printing methods; track adhesion, trace resistance, cyclic bending and aging. Distinguish printed prototype from qualified circuit. Organic or textile substrates are not automatically safety insulation."
+          },
+          "sources": [
+            {
+              "title": "OE-A — Roadmap for Flexible and Printed Electronics, 10th edition (2026)",
+              "url": "https://oe-a.org/oe-a-roadmap-for-flexible-and-printed-electronics-10th-ed-2026/"
+            },
+            {
+              "title": "KiCad 9.0 — PCB Editor",
+              "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+            },
+            {
+              "title": "EOS/ESD Association — ESD Fundamentals",
+              "url": "https://www.esda.org/esd-overview/esd-fundamentals/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-production",
+          "title": {
+            "fr": "Robotisation de l'assemblage électronique et contrôle qualité",
+            "en": "Robotic electronics assembly and quality control"
+          },
+          "body": {
+            "fr": "Décomposer alimentation de composants, placement, procédé thermique, inspection et test fonctionnel. Identifier goulets, rendement au premier passage, temps de cycle, changements de série et maintenance. Les résultats d'inspection optique et radiographique doivent être corrélés à des défauts et critères validés.",
+            "en": "Decompose component feeding, placement, thermal process, inspection and functional testing. Identify bottlenecks, first-pass yield, cycle time, changeovers and maintenance. Optical and X-ray inspection results must be correlated with validated defects and criteria."
+          },
+          "sources": [
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            },
+            {
+              "title": "NASA — Quality",
+              "url": "https://sma.nasa.gov/sma-disciplines/quality"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            },
+            {
+              "title": "KiCad 9.0 — PCB Editor",
+              "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-simulation",
+          "title": {
+            "fr": "Conception générative, optimisation et simulation multiphysique",
+            "en": "Generative design, optimization and multiphysics simulation"
+          },
+          "body": {
+            "fr": "Formaliser variables, contraintes de fabrication, objectifs électriques, mécaniques et thermiques. Coupler modèles et effectuer analyses de sensibilité; conserver hypothèses, paramètres, versions et cas de validation. Une géométrie optimisée n'est pas une pièce qualifiée; vérifier par mesures et itérations.",
+            "en": "Formalize variables, manufacturing constraints and electrical, mechanical and thermal objectives. Couple models and perform sensitivity analyses; retain assumptions, parameters, versions and validation cases. An optimized geometry is not a qualified part; verify through measurements and iterations."
+          },
+          "sources": [
+            {
+              "title": "OpenModelica — User Documentation",
+              "url": "https://openmodelica.org/useresresources/userdocumentation/"
+            },
+            {
+              "title": "KiCad 9.0 — PCB Editor",
+              "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-circularity",
+          "title": {
+            "fr": "Circularité, réemploi et récupération des ressources",
+            "en": "Circularity, reuse and resource recovery"
+          },
+          "body": {
+            "fr": "Prioriser diagnostic, réparation, réemploi vérifié et traitement spécialisé des déchets. Documenter flux, rendement de récupération, énergie, substances dangereuses et qualité des matières secondaires. Le démontage d'un équipement ne garantit pas récupération sûre ou rentable des métaux.",
+            "en": "Prioritize diagnosis, repair, verified reuse and specialist waste treatment. Document flows, recovery yield, energy, hazardous substances and secondary material quality. Disassembly does not guarantee safe or economic metal recovery."
+          },
+          "sources": [
+            {
+              "title": "ITU — Global E-waste Monitor 2024",
+              "url": "https://www.itu.int/pub/D-GEN-E_WASTE.01-2024"
+            },
+            {
+              "title": "USGS — Mineral Commodity Summaries",
+              "url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries/"
+            },
+            {
+              "title": "OSHA — Silicon Device Manufacturing",
+              "url": "https://www.osha.gov/semiconductors/silicon"
+            },
+            {
+              "title": "IEC 62402:2019 — Obsolescence management",
+              "url": "https://webstore.iec.ch/en/publication/59531"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-traceability",
+          "title": {
+            "fr": "Dossier de fabrication, traçabilité et gestion de configuration",
+            "en": "Manufacturing records, traceability and configuration management"
+          },
+          "body": {
+            "fr": "Associer exigences, schémas, CAO, nomenclature, versions firmware, paramètres de procédé, résultats de test et rapports de réparation. Identifier chaque variante et dépendance; contrôler changements et conserver preuves. Distinguer empreinte d'intégrité et qualification fonctionnelle.",
+            "en": "Link requirements, schematics, CAD, BOM, firmware versions, process parameters, test results and repair reports. Identify variants and dependencies; control changes and preserve evidence. Distinguish integrity hashes from functional qualification."
+          },
+          "sources": [
+            {
+              "title": "NIST SP 800-161 Rev.1 — Cybersecurity Supply Chain Risk Management",
+              "url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final"
+            },
+            {
+              "title": "NIST SP 800-218 — Secure Software Development Framework v1.1",
+              "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+            },
+            {
+              "title": "NIST SP 800-193 — Platform Firmware Resiliency Guidelines",
+              "url": "https://csrc.nist.gov/pubs/sp/800/193/final"
+            },
+            {
+              "title": "NASA — Quality",
+              "url": "https://sma.nasa.gov/sma-disciplines/quality"
+            },
+            {
+              "title": "OSHWA — Open Source Hardware FAQ",
+              "url": "https://oshwa.org/resources/open-source-hardware-faq/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-scale",
+          "title": {
+            "fr": "Du prototype à la série et autonomie industrielle",
+            "en": "From prototype to production and industrial autonomy"
+          },
+          "body": {
+            "fr": "Séparer faisabilité, prototype, présérie et production maîtrisée. Évaluer capacité, cadence, rendement, disponibilité des pièces, compétences, énergie et coût complet. Documenter points d'arrêt et critères de passage; le succès d'un exemplaire ne démontre pas la reproductibilité industrielle.",
+            "en": "Separate feasibility, prototype, pilot series and controlled production. Assess capacity, throughput, yield, part availability, skills, energy and lifecycle cost. Document gates and acceptance criteria; one successful unit does not establish industrial reproducibility."
+          },
+          "sources": [
+            {
+              "title": "NASA — Quality",
+              "url": "https://sma.nasa.gov/sma-disciplines/quality"
+            },
+            {
+              "title": "IEC 62402:2019 — Obsolescence management",
+              "url": "https://webstore.iec.ch/en/publication/59531"
+            },
+            {
+              "title": "NIST — CHIPS Metrology Program",
+              "url": "https://www.nist.gov/chips/research-development-programs/metrology-program"
+            },
+            {
+              "title": "Open Compute Project — Server",
+              "url": "https://www.opencompute.org/projects/server/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-convergence",
+          "title": {
+            "fr": "Convergence des dix corpus : du matériau à la machine",
+            "en": "Convergence of the ten corpora: material to machine"
+          },
+          "body": {
+            "fr": "Relier forge et métallurgie aux conducteurs et outillages; joaillerie au microassemblage; cuir et sellerie aux enveloppes et ergonomie non isolante; fouet au patrimoine des structures souples tressées et à leur comparaison mécanique; gravure au marquage et aux motifs; sculpture aux volumes et interfaces; automates et robotique à la commande; verre et céramique aux substrats et isolants qualifiés; mécanique de précision aux montages et guidages; électrotechnique au calcul, à l'énergie et aux communications. Chaque transfert exige spécification et essai propres.",
+            "en": "Connect metalwork to conductors and tooling; jewellery to microassembly; leatherwork and saddlery to non-insulating covers and ergonomics; whipmaking to heritage of flexible braided structures and mechanical comparison; engraving to marking and patterns; sculpture to volumes and interfaces; automata and robotics to control; glass and ceramics to substrates and qualified insulation; precision engineering to fixtures and guides; electrical engineering to computing, power and communications. Each transfer requires its own specification and test."
+          },
+          "sources": [
+            {
+              "title": "KiCad 9.0 — PCB Editor",
+              "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+            },
+            {
+              "title": "NIST — Metrology of Materials, Surfaces, and Processes for Hybrid Advanced Packaging",
+              "url": "https://www.nist.gov/programs-projects/metrology-materials-surfaces-and-processes-hybrid-advanced-packaging"
+            },
+            {
+              "title": "OpenModelica — User Documentation",
+              "url": "https://openmodelica.org/useresresources/userdocumentation/"
+            },
+            {
+              "title": "MIT OCW — Electric Machines",
+              "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/"
+            },
+            {
+              "title": "JPL — Component Engineering & Assurance",
+              "url": "https://parts.jpl.nasa.gov/"
+            }
+          ]
+        },
+        {
+          "id": "electrical-electronics-viii-demonstrator",
+          "title": {
+            "fr": "Programme de démonstrateur : station instrumentée réparable",
+            "en": "Demonstrator roadmap: repairable instrumented workstation"
+          },
+          "body": {
+            "fr": "Proposer une station de mesure et de contrôle basse tension pour atelier civil: capteurs, acquisition, contrôleur, interface réseau, boîtier, connecteurs remplaçables et journal d'essai. Livrables attendus: exigences, schémas, nomenclature, simulation, prototype, mesures et dossier de maintenance. Ce programme est une feuille de route, pas un prototype construit.",
+            "en": "Propose a low-voltage measurement and control station for civilian workshop use: sensors, acquisition, controller, network interface, enclosure, replaceable connectors and test log. Expected deliverables: requirements, schematics, BOM, simulation, prototype, measurements and maintenance records. This is a roadmap, not a built prototype."
+          },
+          "sources": [
+            {
+              "title": "Arduino — UNO R3",
+              "url": "https://docs.arduino.cc/hardware/uno-rev3/"
+            },
+            {
+              "title": "Analog Devices — AC and DC Data Acquisition Signal Chains Made Easy",
+              "url": "https://www.analog.com/en/resources/analog-dialogue/articles/ac-and-dc-data-acquisition-signal-chains-made-easy.html"
+            },
+            {
+              "title": "Zephyr Project — Kernel and device architecture",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst"
+            },
+            {
+              "title": "KiCad 9.0 — PCB Editor",
+              "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html"
+            },
+            {
+              "title": "Zephyr — Twister test runner",
+              "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/develop/twister/index.rst"
+            },
+            {
+              "title": "OpenModelica — User Documentation",
+              "url": "https://openmodelica.org/useresresources/userdocumentation/"
+            }
+          ]
         }
       ],
       "resources": [
@@ -46944,6 +47621,331 @@
           "description": {
             "fr": "Chronologie culturelle secondaire à recouper",
             "en": "Secondary cultural chronology requiring cross-checks"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-zephyr",
+          "title": "Zephyr Project — Kernel and device architecture",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/introduction/index.rst",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Noyau, pilotes et périphériques",
+            "en": "Kernel, drivers and peripherals"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-sched",
+          "title": "FreeRTOS — Task scheduling",
+          "url": "https://developer.freertos.org/Documentation/02-Kernel/02-Kernel-features/01-Tasks-and-co-routines/04-Task-scheduling",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Ordonnancement temps réel",
+            "en": "Real-time scheduling"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-twister",
+          "title": "Zephyr — Twister test runner",
+          "url": "https://github.com/zephyrproject-rtos/zephyr/blob/main/doc/develop/twister/index.rst",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Automatisation de tests multi-cibles",
+            "en": "Multi-target test automation"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-plc",
+          "title": "PLCopen — IEC 61131-3",
+          "url": "https://www.plcopen.org/standards/logic/iec-61131-3/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Langages des automates",
+            "en": "Controller languages"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-plc25",
+          "title": "PLCopen — Status of IEC 61131-3 standard",
+          "url": "https://www.plcopen.org/standards/logic/iec-61131-3/status-iec-61131-3-standard/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Quatrième édition de mai 2025",
+            "en": "Fourth edition of May 2025"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-plcxml",
+          "title": "PLCopen — XML Exchange",
+          "url": "https://www.plcopen.org/standards/xml-echange/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Échange de projets",
+            "en": "Project exchange"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-adc",
+          "title": "Analog Devices — AC and DC Data Acquisition Signal Chains Made Easy",
+          "url": "https://www.analog.com/en/resources/analog-dialogue/articles/ac-and-dc-data-acquisition-signal-chains-made-easy.html",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Acquisition analogique et conversion",
+            "en": "Analog acquisition and conversion"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-can",
+          "title": "CAN in Automation — CAN knowledge",
+          "url": "https://www.can-cia.org/can-knowledge",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Réseaux CAN et vocabulaire",
+            "en": "CAN networks and terminology"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-modbus",
+          "title": "Modbus Organization — Specifications and Implementation Guides",
+          "url": "https://www.modbus.org/modbus-specifications",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Spécifications Modbus",
+            "en": "Modbus specifications"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-ethercat",
+          "title": "EtherCAT Technology Group — Technology",
+          "url": "https://www.ethercat.org/en/technology.html",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Ethernet industriel et synchronisation",
+            "en": "Industrial Ethernet and synchronization"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-opc",
+          "title": "OPC Foundation — OPC UA Part 1: Scope",
+          "url": "https://reference.opcfoundation.org/specs/OPC-10000-1/4.1",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Interopérabilité et modèles d'information",
+            "en": "Interoperability and information models"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-pcb9",
+          "title": "KiCad 9.0 — PCB Editor",
+          "url": "https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Empilements, implantation et fabrication",
+            "en": "Stackup, layout and manufacturing"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-esd",
+          "title": "EOS/ESD Association — ESD Fundamentals",
+          "url": "https://www.esda.org/esd-overview/esd-fundamentals/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Prévention des décharges électrostatiques",
+            "en": "Electrostatic discharge prevention"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-obsol",
+          "title": "IEC 62402:2019 — Obsolescence management",
+          "url": "https://webstore.iec.ch/en/publication/59531",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Notice normative publique, texte intégral non consulté",
+            "en": "Public standard description, full text not consulted"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-jpl",
+          "title": "JPL — Component Engineering & Assurance",
+          "url": "https://parts.jpl.nasa.gov/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Qualification, inspection et essais",
+            "en": "Qualification, inspection and testing"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-rad",
+          "title": "JPL — Radiation Effects Database",
+          "url": "https://www.jpl.nasa.gov/go/space-radiation/radiation-database/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Données d'essais radiatifs",
+            "en": "Radiation test data"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-nasa",
+          "title": "NASA — EEEE Parts",
+          "url": "https://sma.nasa.gov/sma-disciplines/eee-parts",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Fiabilité des composants",
+            "en": "Component reliability"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-quality",
+          "title": "NASA — Quality",
+          "url": "https://sma.nasa.gov/sma-disciplines/quality",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Métrologie, qualité et méthodes d'inspection",
+            "en": "Metrology, quality and inspection methods"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-loihi",
+          "title": "Intel — Neuromorphic Computing",
+          "url": "https://www.intel.com/content/www/us/en/research/neuromorphic-computing.html",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Calcul événementiel Loihi",
+            "en": "Loihi event-driven computing"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-hala",
+          "title": "Intel — Hala Point research system (2024)",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-builds-worlds-largest-neuromorphic-system.html",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Annonce industrielle de système expérimental",
+            "en": "Industrial announcement of research system"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-analogai",
+          "title": "IBM Research — Analog AI",
+          "url": "https://research.ibm.com/projects/analog-ai",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Calcul analogique en mémoire",
+            "en": "Analog in-memory computing"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-photon",
+          "title": "University of Cambridge — Photonic integrated circuit for matrix inversions and multiplications",
+          "url": "https://www.repository.cam.ac.uk/items/92105f66-10ff-4611-bffc-e7468e4760c7",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Notice de recherche sur le calcul photonique",
+            "en": "Photonic computing research record"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-printed",
+          "title": "OE-A — Roadmap for Flexible and Printed Electronics, 10th edition (2026)",
+          "url": "https://oe-a.org/oe-a-roadmap-for-flexible-and-printed-electronics-10th-ed-2026/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Feuille de route industrielle 2026",
+            "en": "2026 industry roadmap"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-modelica",
+          "title": "OpenModelica — User Documentation",
+          "url": "https://openmodelica.org/useresresources/userdocumentation/",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Simulation et optimisation multiphysiques",
+            "en": "Multiphysics simulation and optimization"
+          }
+        },
+        {
+          "id": "electrical-electronics-viii-ref-waste",
+          "title": "ITU — Global E-waste Monitor 2024",
+          "url": "https://www.itu.int/pub/D-GEN-E_WASTE.01-2024",
+          "kind": {
+            "fr": "Référence de campagne VIII",
+            "en": "Campaign VIII reference"
+          },
+          "description": {
+            "fr": "Notice du rapport sur les déchets électroniques",
+            "en": "Electronic waste report record"
           }
         }
       ]
