@@ -2730,6 +2730,38 @@
         {
           "title": "Circular and scalable leather alternatives from fungal fruiting bodies (2026)",
           "url": "https://www.sciencedirect.com/science/article/pii/S2772397626000420"
+        },
+        {
+          "title": "A Variable Neighborhood Search Algorithm for the Leather Nesting Problem (2012)",
+          "url": "https://doi.org/10.1155/2012/254346"
+        },
+        {
+          "title": "Heuristic methods for the leather nesting problem in the automotive industry (2016)",
+          "url": "https://ideas.repec.org/a/ids/ijbexc/v9y2016i3p332-347.html"
+        },
+        {
+          "title": "ETH Zurich — Computational Pattern Making from 3D Garment Models (SIGGRAPH 2022)",
+          "url": "https://igl.ethz.ch/projects/computational-patternmaking/"
+        },
+        {
+          "title": "The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection (2021)",
+          "url": "https://link.springer.com/article/10.1007/s11263-020-01400-4"
+        },
+        {
+          "title": "A Systematic Review of Machine-Vision-Based Leather Surface Defect Inspection (2022)",
+          "url": "https://www.mdpi.com/2079-9292/11/15/2383"
+        },
+        {
+          "title": "Robotic Automation in Apparel Manufacturing: A Novel Approach to Fabric Handling and Sewing (2025)",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11163876"
+        },
+        {
+          "title": "ISO 23247-5:2026 — Digital thread for digital twin",
+          "url": "https://committee.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/08/74/87425.html"
+        },
+        {
+          "title": "ISO 23247-6:2026 — Digital twin composition",
+          "url": "https://www.iso.org/standard/87426.html"
         }
       ],
       "sections": [
@@ -3114,6 +3146,38 @@
             54,
             55,
             56
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. Du patron d'atelier au calcul géométrique",
+            "en": "XXVIII. From workshop patterns to geometric computation"
+          },
+          "body": {
+            "fr": "Le problème de placement des pièces sur les peaux a fait l'objet d'une étude algorithmique publiée en 2012 et de travaux sur l'industrie automobile en 2016. La géométrie irrégulière des peaux et leurs zones de qualité distinguent le problème d'une découpe sur rouleau uniforme. Les recherches de l'ETH Zurich en 2022 traitent un autre aspect du savoir-faire : la mise à plat de surfaces de vêtements en patrons tenant compte des contraintes de confection. Ces publications documentent deux familles de formalisation du métier, non une adoption uniforme de logiciels dans les ateliers de sellerie. Elles invitent à étudier les patrons, règles de coupe et décisions de qualité comme des objets de transmission technique.",
+            "en": "The problem of arranging parts on hides was addressed in an algorithmic study published in 2012 and automotive industry work in 2016. Irregular hide geometry and quality zones distinguish it from cutting uniform rolls. ETH Zurich research in 2022 addresses another aspect of craft knowledge: flattening garment surfaces into patterns accounting for sewing constraints. These publications document two families of formalization, not universal software adoption in saddlery workshops. They invite study of patterns, cutting rules and quality decisions as objects of technical transmission."
+          },
+          "refs": [
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. De la vision industrielle aux systèmes de production synchronisés",
+            "en": "XXIX. From industrial vision to synchronized production systems"
+          },
+          "body": {
+            "fr": "Le benchmark MVTec AD décrit dans la publication de 2021 et la revue de 2022 sur les défauts du cuir illustrent la construction d'évaluations reproductibles pour la vision industrielle. Les travaux de 2025 sur la couture robotisée de textiles explorent le passage de la perception à l'action sur des matières déformables. En 2026, les notices ISO 23247-5 et 23247-6 témoignent de l'évolution des cadres documentaires relatifs aux jumeaux numériques. Il s'agit d'une chronologie de publications et de normes, non d'une preuve qu'un atelier autonome de maroquinerie intègre déjà toutes ces fonctions.",
+            "en": "The MVTec AD benchmark described in the 2021 publication and the 2022 review of leather defects illustrate the development of reproducible industrial vision evaluations. Work from 2025 on robotic textile sewing explores the transition from perception to action on deformable materials. In 2026, ISO 23247-5 and 23247-6 records document the evolution of digital twin frameworks. This is a chronology of publications and standards, not proof that an autonomous leather goods workshop already integrates all these functions."
+          },
+          "refs": [
+            60,
+            61,
+            62,
+            63,
+            64
           ]
         }
       ]

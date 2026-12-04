@@ -11313,6 +11313,234 @@
               "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000021841515"
             }
           ]
+        },
+        {
+          "id": "leather-three-dimensional-capture",
+          "title": {
+            "fr": "Numérisation 3D, photogrammétrie et métrologie",
+            "en": "3D digitization, photogrammetry and metrology"
+          },
+          "body": {
+            "fr": "La photogrammétrie reconstruit la géométrie à partir de vues recouvrantes : estimation des poses et points par SfM, densification MVS, maillage et éventuellement texture. Le scanner à lumière structurée ou le laser fournit une autre voie de mesure. Une reconstruction monoculaire n'a pas d'échelle métrique absolue sans référence ; utiliser des dimensions étalons et contrôler des distances indépendantes. Les surfaces brillantes, uniformes, souples ou mobiles peuvent dégrader les correspondances. Conserver images brutes, unités, calibration, paramètres et zones non observées. Mesurer erreur quadratique RMSE = √(Σ ei²/n) sur points de contrôle indépendants, non sur les seuls points utilisés pour le recalage. Applications : archivage de sacs, relevé de matrices, étude de formes de selles. Un dos équin scanné à l'arrêt ne suffit pas à valider l'ajustement en mouvement ; la documentation SaddleScanner est commerciale. Aucun objet n'a été numérisé ici.",
+            "en": "Photogrammetry reconstructs geometry from overlapping views: pose and point estimation by SfM, MVS densification, meshing and optional texturing. Structured-light or laser scanning provides another measurement route. Monocular reconstruction has no absolute metric scale without a reference; use calibrated dimensions and check independent distances. Glossy, uniform, flexible or moving surfaces may degrade matching. Preserve raw images, units, calibration, parameters and unobserved areas. Measure RMSE = √(Σ ei²/n) on independent check points, not only registration points. Applications include bag archiving, die surveys and saddle shape studies. A stationary scan of a horse's back does not validate fit in motion; SaddleScanner documentation is commercial. No object was scanned here."
+          },
+          "sources": [
+            {
+              "title": "COLMAP — Structure-from-Motion and Multi-View Stereo",
+              "url": "https://colmap.github.io/index.html"
+            },
+            {
+              "title": "Historic England — Geospatial Survey Specifications for Cultural Heritage",
+              "url": "https://historicengland.org.uk/images-books/publications/geospatial-survey-specifications-cultural-heritage/"
+            },
+            {
+              "title": "Historic England — Geospatial Survey Techniques",
+              "url": "https://historicengland.org.uk/research/methods/terrestrial-remote-sensing/specialist-survey-techniques/"
+            },
+            {
+              "title": "SaddleScanner — 3D scanning your horse’s back: how it works",
+              "url": "https://saddlescanner.com/en/3d-scanning-horse-back/"
+            }
+          ]
+        },
+        {
+          "id": "parametric-leather-patterns",
+          "title": {
+            "fr": "Patronage paramétrique et conception assistée par ordinateur",
+            "en": "Parametric patternmaking and computer-aided design"
+          },
+          "body": {
+            "fr": "Un patron paramétrique encode dimensions, courbures, marges de couture, positions d'assemblage et relations entre pièces. Les contraintes géométriques peuvent propager une variation de largeur ou de profondeur aux pièces associées. La mise à plat d'une surface doublement courbée entraîne généralement des distorsions ou nécessite des découpes ; vérifier longueurs de couture, direction fibreuse, plis et épaisseur. Les recherches ETH Zurich de 2022 et NeuralTailor portent sur les vêtements ; leur transfert au cuir animal requiert caractérisation et essais propres. Un flux CAO doit distinguer contour fini, contour de coupe et lignes de couture, et exporter unités, révision, tolérances et repères. Exemple conceptuel : une famille de sacs à soufflet dérivée d'un modèle paramétrique, avec contrôle des interfaces avant découpe. Aucun patron industriel n'est fourni ni validé ici.",
+            "en": "A parametric pattern encodes dimensions, curves, seam allowances, assembly positions and relationships between pieces. Geometric constraints can propagate a width or depth change to related pieces. Flattening a doubly curved surface generally introduces distortion or requires cuts; check seam lengths, fibre direction, folds and thickness. ETH Zurich's 2022 work and NeuralTailor concern garments; transfer to animal leather requires specific characterization and testing. A CAD workflow distinguishes finished contour, cutting contour and seam lines and exports units, revision, tolerances and registration marks. Conceptual example: a family of gusseted bags derived from a parametric model with interface checks before cutting. No industrial pattern is supplied or validated here."
+          },
+          "sources": [
+            {
+              "title": "FreeCAD — Manual: Parametric objects",
+              "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Manual_Parametric_objects.md"
+            },
+            {
+              "title": "ETH Zurich — Computational Pattern Making from 3D Garment Models (SIGGRAPH 2022)",
+              "url": "https://igl.ethz.ch/projects/computational-patternmaking/"
+            },
+            {
+              "title": "KAIST — NeuralTailor: Reconstructing Sewing Pattern Structures from 3D Point Clouds of Garments (2022)",
+              "url": "https://lava.kaist.ac.kr/?page_id=6619"
+            }
+          ]
+        },
+        {
+          "id": "hide-nesting-optimization",
+          "title": {
+            "fr": "Optimisation algorithmique de la découpe des peaux",
+            "en": "Algorithmic optimization of hide cutting"
+          },
+          "body": {
+            "fr": "Le placement de pièces sur une peau est un problème géométrique de nesting irrégulier. Contraintes : inclusion dans le contour utile, absence de chevauchement, exclusion des défauts, compatibilité des zones de qualité, orientations autorisées et raccords visuels. Les polygones de non-chevauchement et d'inclusion facilitent le calcul de placements réalisables ; les heuristiques et recherches de voisinage explorent ensuite les solutions. Une fonction objectif peut combiner surface utilisée, valeur des pièces et rejets ; préciser la pondération et les contraintes impératives. Exemple fictif : passer de 65 % à 75 % sur 2 m² représente 0,20 m² de pièces utiles supplémentaires, sans preuve de gain industriel. Comparer plusieurs peaux non utilisées pour le réglage, temps de calcul, rendement accepté et défauts manqués. Les travaux de 2012 et 2016 documentent le problème réel de l'industrie automobile ; ils ne prouvent pas un rendement universel.",
+            "en": "Placing pieces on a hide is an irregular geometric nesting problem. Constraints include containment within the usable contour, no overlap, defect exclusion, quality-zone compatibility, allowed orientations and visual matching. No-fit and inner-fit polygons facilitate feasible-placement calculations; heuristics and neighbourhood searches explore solutions. An objective may combine used area, part value and rejects; state weights and hard constraints. Fictitious example: improving yield from 65% to 75% on 2 m² represents an additional 0.20 m² of useful parts, not evidence of industrial savings. Compare multiple hides withheld from tuning, computation time, accepted yield and missed defects. Research from 2012 and 2016 documents real automotive industry problems, not universal yields."
+          },
+          "sources": [
+            {
+              "title": "A Variable Neighborhood Search Algorithm for the Leather Nesting Problem (2012)",
+              "url": "https://doi.org/10.1155/2012/254346"
+            },
+            {
+              "title": "Heuristic methods for the leather nesting problem in the automotive industry (2016)",
+              "url": "https://ideas.repec.org/a/ids/ijbexc/v9y2016i3p332-347.html"
+            },
+            {
+              "title": "Algorithms for nesting with defects",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0166218X12001308"
+            }
+          ]
+        },
+        {
+          "id": "leather-finite-elements",
+          "title": {
+            "fr": "Simulation mécanique des matériaux souples et éléments finis",
+            "en": "Mechanical simulation of flexible materials and finite elements"
+          },
+          "body": {
+            "fr": "Le cuir animal possède une architecture fibreuse anisotrope et un comportement dépendant du temps et de l'humidité. Choisir une représentation selon la question : membrane, coque, solide ou modèle multi-échelle. Calibrer lois constitutives à partir d'essais de traction selon plusieurs orientations, flexion et relaxation ; ne pas supposer qu'un module scalaire décrit tout le comportement. Le projet Fraunhofer ITWM/FILK associe microtomographie, propriétés viscoélastiques mesurées des faisceaux et homogénéisation en vue d'un modèle éléments finis. Les études de composites de substitution sont traitées séparément, sans les nommer cuir dans le texte éditorial. Documenter maillage, contacts, conditions aux limites, incertitudes et convergence ; comparer prédictions à des essais non utilisés pour le calibrage. Applications conceptuelles : déformation de panneaux de sac, plis, contraintes autour d'une perforation. Une simulation colorée n'est pas une preuve de tenue en service. Aucun calcul éléments finis Lux Ferox n'a été exécuté.",
+            "en": "Animal leather has anisotropic fibrous architecture and time- and moisture-dependent behaviour. Choose a representation appropriate to the question: membrane, shell, solid or multiscale model. Calibrate constitutive laws with tensile tests in multiple directions, bending and relaxation; do not assume one scalar modulus describes everything. The Fraunhofer ITWM/FILK project combines microtomography, measured viscoelastic fibre-bundle properties and homogenization toward a finite-element model. Studies of substitute composites are treated separately without designating them leather in editorial prose. Document mesh, contacts, boundary conditions, uncertainties and convergence; compare predictions with tests not used for calibration. Conceptual applications include bag-panel deformation, folds and stress around a perforation. A coloured simulation is not evidence of service performance. Lux Ferox has performed no finite-element computation."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer ITWM — Simulation of Mechanical Leather Performance",
+              "url": "https://www.itwm.fraunhofer.de/en/departments/processes-materials/technical-textiles-nonwoven/aif-project-simulation-mechanical-leather-performance.html"
+            },
+            {
+              "title": "Constitutive Modeling of Fibrous Tissues with Non-Symmetric Fiber Dispersion: Application to Extension Behavior of Leather",
+              "url": "https://vprover.floc-conference.org/publications/preprint/lSVj"
+            },
+            {
+              "title": "Structure-based modeling of artificial leather used in sports with non-symmetric fiber distribution",
+              "url": "https://www.jstage.jst.go.jp/article/mej/12/1/12_24-00328/_article/-char/ja"
+            }
+          ]
+        },
+        {
+          "id": "additive-leather-tooling",
+          "title": {
+            "fr": "Fabrication additive des accessoires, gabarits et matrices",
+            "en": "Additive manufacturing of accessories, templates and dies"
+          },
+          "body": {
+            "fr": "La fabrication additive peut produire des gabarits de coupe, formes de moulage, matrices décoratives et accessoires non porteurs. Distinguer extrusion de matière, photopolymérisation et procédés sur lit de poudre ; leurs matériaux, précision, état de surface et post-traitements diffèrent. Pour les matrices, évaluer rigidité, déformation sous charge, usure, rugosité, compatibilité avec chaleur et humidité, et fidélité du motif. Les études citées portent principalement sur le formage de tôle : elles justifient une analogie méthodologique, pas une validation des matrices de maroquinerie. Les programmes du NIST documentent la qualification dimensionnelle et matière. Comparer prototypes imprimés et outillage conventionnel par nombre de cycles, dimensions mesurées et coût complet. Un accessoire porteur ou une pièce équestre exige une qualification adaptée à sa fonction ; aucune résistance admissible n'est déduite des essais sur tôle.",
+            "en": "Additive manufacturing can produce cutting templates, mould forms, decorative dies and non-load-bearing accessories. Distinguish material extrusion, photopolymerization and powder-bed processes; their materials, accuracy, surface finish and postprocessing differ. For dies evaluate stiffness, loaded deformation, wear, roughness, heat and moisture compatibility, and pattern fidelity. The cited studies primarily concern sheet metal forming: they support methodological analogy, not validation of leathercraft dies. NIST programmes document dimensional and material qualification. Compare printed prototypes and conventional tooling by cycle count, measured dimensions and full cost. Load-bearing or equestrian components require qualification for their function; allowable strength is not inferred from sheet metal tests."
+          },
+          "sources": [
+            {
+              "title": "Structural optimization of additively manufactured polymer tools for flexible sheet metal forming",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2212827121011240"
+            },
+            {
+              "title": "3D printed prototyping tools for flexible sheet metal drawing (2021)",
+              "url": "https://link.springer.com/article/10.1007/s00170-021-07312-y"
+            },
+            {
+              "title": "Polymer additive manufacturing tools for sheet metal forming: a combined simulation and experimental study",
+              "url": "https://www.nature.com/articles/s41598-025-30841-5"
+            },
+            {
+              "title": "NIST — Measurement Science for Additive Manufacturing Program",
+              "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program"
+            },
+            {
+              "title": "NIST — Additive Manufacturing Part Qualification",
+              "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification"
+            }
+          ]
+        },
+        {
+          "id": "leather-industrial-vision",
+          "title": {
+            "fr": "Vision industrielle et intelligence artificielle pour le contrôle qualité",
+            "en": "Industrial vision and AI for quality inspection"
+          },
+          "body": {
+            "fr": "Une chaîne de vision sépare acquisition calibrée, annotation, segmentation ou détection d'anomalies, décision de qualité et transfert vers le placement des patrons. Le grain naturel, les variations de teinte et les reflets peuvent être confondus avec des défauts ; définir les défauts selon l'usage de la pièce et le cahier des charges. MVTec AD comporte une catégorie cuir et fournit un benchmark, mais ses résultats ne représentent pas toutes les tanneries ou conditions d'éclairage. Séparer jeux d'entraînement et d'essai par peau et lot pour éviter la fuite de données. Mesurer précision TP/(TP+FP), rappel TP/(TP+FN), faux rejets, défauts manqués et latence ; distinguer métriques par pixel et par pièce. Exemple conceptuel : cartographie des défauts en coordonnées physiques transmise au moteur de nesting avec score d'incertitude et contrôle humain des cas ambigus. Aucun modèle n'a été entraîné.",
+            "en": "A vision pipeline separates calibrated acquisition, annotation, segmentation or anomaly detection, quality decision and transfer to pattern nesting. Natural grain, colour variation and reflections may be confused with defects; define defects according to part function and specification. MVTec AD includes a leather category and provides a benchmark, but its results do not represent all tanneries or lighting conditions. Split training and test sets by hide and batch to avoid leakage. Measure precision TP/(TP+FP), recall TP/(TP+FN), false rejects, missed defects and latency; distinguish pixel-level and part-level metrics. Conceptual example: a defect map in physical coordinates sent to the nesting engine with uncertainty scores and human review of ambiguous cases. No model was trained."
+          },
+          "sources": [
+            {
+              "title": "A Systematic Review of Machine-Vision-Based Leather Surface Defect Inspection (2022)",
+              "url": "https://www.mdpi.com/2079-9292/11/15/2383"
+            },
+            {
+              "title": "Machine Vision Inspection System for Detection of Leather Surface Defects",
+              "url": "https://journals.uc.edu/index.php/JALCA/article/view/1554"
+            },
+            {
+              "title": "MVTec AD — Industrial Anomaly Detection Dataset",
+              "url": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad"
+            },
+            {
+              "title": "The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection (2021)",
+              "url": "https://link.springer.com/article/10.1007/s11263-020-01400-4"
+            },
+            {
+              "title": "Leather surface defect inspection using a binary descriptor and dual channel transformer (2026)",
+              "url": "https://link.springer.com/article/10.1007/s10791-026-10572-5"
+            }
+          ]
+        },
+        {
+          "id": "robotic-leather-assembly",
+          "title": {
+            "fr": "Robotisation de la couture et de l'assemblage",
+            "en": "Robotic sewing and assembly"
+          },
+          "body": {
+            "fr": "Les pièces souples changent de forme durant la prise, le transport et la couture ; un robot conçu pour des pièces rigides ne dispose pas automatiquement des capacités requises. Une cellule conceptuelle associe perception du contour, estimation de l'état déformé, préhension, synchronisation avec la machine à coudre et retour d'effort ou de position. Les publications de 2025–2026 montrent des démonstrateurs sur textiles avec vision, manipulation bimanuelle et contrôle d'effort. Pour le cuir, prendre en compte épaisseur variable, frottement, perforation irréversible, rigidité en flexion et empilement de couches ; valider sur éprouvettes et pièces représentatives. Mesurer écart à la couture cible, défauts, reprises, débit, répétabilité et interventions opérateur. Les équipements physiques nécessitent protection et arrêt d'urgence appropriés. La robotisation documentée sur vêtements n'est pas une preuve de capacité à produire une selle complète. Aucun robot ni cellule n'a été configuré ici.",
+            "en": "Flexible pieces change shape during grasping, transfer and sewing; a robot designed for rigid parts does not automatically have the required capabilities. A conceptual cell combines contour perception, deformed-state estimation, grasping, synchronization with the sewing machine and force or position feedback. Publications from 2025–2026 show textile demonstrators with vision, bimanual manipulation and force control. For leather account for variable thickness, friction, irreversible perforation, bending stiffness and stacked layers; validate using coupons and representative parts. Measure deviation from target seam, defects, rework, throughput, repeatability and operator interventions. Physical equipment requires appropriate guarding and emergency stopping. Garment robotics is not proof of capacity to manufacture an entire saddle. No robot or cell was configured here."
+          },
+          "sources": [
+            {
+              "title": "Unfolding the Literature: A Review of Robotic Cloth Manipulation (2025)",
+              "url": "https://doi.org/10.1146/annurev-control-022723-033252"
+            },
+            {
+              "title": "Robotic Automation in Apparel Manufacturing: A Novel Approach to Fabric Handling and Sewing (2025)",
+              "url": "https://ieeexplore.ieee.org/abstract/document/11163876"
+            },
+            {
+              "title": "Fixture-Free Automated Sewing System Using Dual-Arm Manipulator and High-Speed Fabric Edge Detection (2025)",
+              "url": "https://hub.hku.hk/handle/10722/369849"
+            },
+            {
+              "title": "A Robotic sewing system for flexible fabric manipulation using computer vision, learning-based grasping and force control (2026)",
+              "url": "https://link.springer.com/article/10.1007/s41315-026-00590-3"
+            }
+          ]
+        },
+        {
+          "id": "leather-workshop-digital-twin",
+          "title": {
+            "fr": "Jumeaux numériques et fil numérique des ateliers",
+            "en": "Workshop digital twins and digital thread"
+          },
+          "body": {
+            "fr": "Le fil numérique relie versions de patrons, identification des lots, carte de défauts, placement, opérations, contrôle et résultats. Un modèle hors ligne de l'atelier est une simulation ; un jumeau numérique opérationnel synchronise l'état d'entités identifiées avec des données observées, selon une fréquence et une qualité explicites. Le programme NIST et les notices ISO 23247-5:2026 et 23247-6:2026 documentent fil numérique et composition de jumeaux ; le texte normatif intégral n'a pas été consulté et aucune conformité n'est revendiquée. Architecture conceptuelle : registre matière, CAO, nesting, file de production, télémétrie, inspection et modèle de flux. Pour une simulation à événements discrets, documenter arrivées, temps de cycle, pannes, reprises et distributions mesurées. Comparer débit, en-cours, temps de traversée, rendement matière et énergie par pièce acceptée. Vérifier les modèles, valider par observations indépendantes et quantifier les incertitudes avant de déduire une optimisation. Aucun jumeau connecté ni atelier autonome n'a été déployé.",
+            "en": "The digital thread connects pattern versions, batch identification, defect maps, nesting, operations, inspection and results. An offline workshop model is a simulation; an operational digital twin synchronizes the state of identified entities with observed data at explicit frequency and quality. NIST's programme and ISO 23247-5:2026 and 23247-6:2026 records document digital thread and twin composition; full normative texts were not consulted and no compliance is claimed. Conceptual architecture: material registry, CAD, nesting, production queue, telemetry, inspection and flow model. For discrete-event simulation document arrivals, cycle times, failures, rework and measured distributions. Compare throughput, work in progress, lead time, material yield and energy per accepted part. Verify models, validate using independent observations and quantify uncertainty before inferring optimization. No connected twin or autonomous workshop has been deployed."
+          },
+          "sources": [
+            {
+              "title": "NIST — Digital Twins for Advanced Manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing"
+            },
+            {
+              "title": "NIST — Credibility consideration for digital twins in manufacturing (2022)",
+              "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing"
+            },
+            {
+              "title": "ISO 23247-5:2026 — Digital thread for digital twin",
+              "url": "https://committee.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/08/74/87425.html"
+            },
+            {
+              "title": "ISO 23247-6:2026 — Digital twin composition",
+              "url": "https://www.iso.org/standard/87426.html"
+            }
+          ]
         }
       ],
       "resources": [
@@ -12419,6 +12647,409 @@
           "description": {
             "fr": "Valorisation des protéines ; perspectives et limites.",
             "en": "Protein valorization; prospects and limitations."
+          }
+        },
+        {
+          "id": "colmap",
+          "title": "COLMAP — Structure-from-Motion and Multi-View Stereo",
+          "url": "https://colmap.github.io/index.html",
+          "kind": {
+            "fr": "Documentation technique",
+            "en": "Technical documentation"
+          },
+          "description": {
+            "fr": "Logiciel ouvert de reconstruction photogrammétrique ; documentation.",
+            "en": "Open-source photogrammetric reconstruction software; documentation."
+          }
+        },
+        {
+          "id": "historic-survey",
+          "title": "Historic England — Geospatial Survey Specifications for Cultural Heritage",
+          "url": "https://historicengland.org.uk/images-books/publications/geospatial-survey-specifications-cultural-heritage/",
+          "kind": {
+            "fr": "Documentation technique",
+            "en": "Technical documentation"
+          },
+          "description": {
+            "fr": "Spécifications de relevé métrique et contrôle des données.",
+            "en": "Metric survey specifications and data checking."
+          }
+        },
+        {
+          "id": "historic-methods",
+          "title": "Historic England — Geospatial Survey Techniques",
+          "url": "https://historicengland.org.uk/research/methods/terrestrial-remote-sensing/specialist-survey-techniques/",
+          "kind": {
+            "fr": "Documentation technique",
+            "en": "Technical documentation"
+          },
+          "description": {
+            "fr": "Comparaison photogrammétrie, laser et techniques de relevé.",
+            "en": "Comparison of photogrammetry, laser and survey techniques."
+          }
+        },
+        {
+          "id": "saddle-scanning",
+          "title": "SaddleScanner — 3D scanning your horse’s back: how it works",
+          "url": "https://saddlescanner.com/en/3d-scanning-horse-back/",
+          "kind": {
+            "fr": "Documentation commerciale",
+            "en": "Commercial documentation"
+          },
+          "description": {
+            "fr": "Documentation commerciale ; géométrie statique, sans validation indépendante de l'ajustement.",
+            "en": "Commercial documentation; static geometry, not independent validation of fit."
+          }
+        },
+        {
+          "id": "freecad-parameters",
+          "title": "FreeCAD — Manual: Parametric objects",
+          "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Manual_Parametric_objects.md",
+          "kind": {
+            "fr": "Documentation technique",
+            "en": "Technical documentation"
+          },
+          "description": {
+            "fr": "Documentation de modélisation paramétrique et dépendances.",
+            "en": "Parametric modelling and dependency documentation."
+          }
+        },
+        {
+          "id": "eth-pattern",
+          "title": "ETH Zurich — Computational Pattern Making from 3D Garment Models (SIGGRAPH 2022)",
+          "url": "https://igl.ethz.ch/projects/computational-patternmaking/",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Décomposition et mise à plat de surfaces textiles ; transfert au cuir à valider.",
+            "en": "Textile surface decomposition and flattening; transfer to leather requires validation."
+          }
+        },
+        {
+          "id": "neural-tailor",
+          "title": "KAIST — NeuralTailor: Reconstructing Sewing Pattern Structures from 3D Point Clouds of Garments (2022)",
+          "url": "https://lava.kaist.ac.kr/?page_id=6619",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Inférence de patrons à partir de nuages de points ; étude sur vêtements.",
+            "en": "Pattern inference from point clouds; garment study."
+          }
+        },
+        {
+          "id": "nesting-vns",
+          "title": "A Variable Neighborhood Search Algorithm for the Leather Nesting Problem (2012)",
+          "url": "https://doi.org/10.1155/2012/254346",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Optimisation de placement sur peaux irrégulières et zones de qualité.",
+            "en": "Nesting optimization on irregular hides and quality zones."
+          }
+        },
+        {
+          "id": "nesting-heuristics",
+          "title": "Heuristic methods for the leather nesting problem in the automotive industry (2016)",
+          "url": "https://ideas.repec.org/a/ids/ijbexc/v9y2016i3p332-347.html",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Notice bibliographique sur les contraintes industrielles de placement.",
+            "en": "Bibliographic record on industrial nesting constraints."
+          }
+        },
+        {
+          "id": "nesting-defects",
+          "title": "Algorithms for nesting with defects",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0166218X12001308",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Algorithmes de placement en présence de défauts.",
+            "en": "Nesting algorithms accounting for defects."
+          }
+        },
+        {
+          "id": "fraunhofer-leather",
+          "title": "Fraunhofer ITWM — Simulation of Mechanical Leather Performance",
+          "url": "https://www.itwm.fraunhofer.de/en/departments/processes-materials/technical-textiles-nonwoven/aif-project-simulation-mechanical-leather-performance.html",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Projet Fraunhofer/FILK : microtomographie, viscoélasticité et éléments finis.",
+            "en": "Fraunhofer/FILK project: microtomography, viscoelasticity and finite elements."
+          }
+        },
+        {
+          "id": "fibrous-model",
+          "title": "Constitutive Modeling of Fibrous Tissues with Non-Symmetric Fiber Dispersion: Application to Extension Behavior of Leather",
+          "url": "https://vprover.floc-conference.org/publications/preprint/lSVj",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Notice de prépublication sur l'anisotropie ; ne pas assimiler à une validation industrielle.",
+            "en": "Preprint record on anisotropy; not industrial validation."
+          }
+        },
+        {
+          "id": "coated-textile-model",
+          "title": "Structure-based modeling of artificial leather used in sports with non-symmetric fiber distribution",
+          "url": "https://www.jstage.jst.go.jp/article/mej/12/1/12_24-00328/_article/-char/ja",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de matériau composite de substitution ; titre original conservé.",
+            "en": "Study of a substitute composite material; original title preserved."
+          }
+        },
+        {
+          "id": "polymer-tooling",
+          "title": "Structural optimization of additively manufactured polymer tools for flexible sheet metal forming",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2212827121011240",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude d'outillage polymérique pour tôle ; analogie, non essai sur cuir.",
+            "en": "Polymer tooling study for sheet metal; analogy, not a leather test."
+          }
+        },
+        {
+          "id": "printed-drawing-tools",
+          "title": "3D printed prototyping tools for flexible sheet metal drawing (2021)",
+          "url": "https://link.springer.com/article/10.1007/s00170-021-07312-y",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Prototypage de matrices imprimées et contrôle dimensionnel.",
+            "en": "Printed die prototyping and dimensional checking."
+          }
+        },
+        {
+          "id": "printed-tool-simulation",
+          "title": "Polymer additive manufacturing tools for sheet metal forming: a combined simulation and experimental study",
+          "url": "https://www.nature.com/articles/s41598-025-30841-5",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude combinant simulation et essais ; transfert au cuir non démontré.",
+            "en": "Combined simulation and experiments; transfer to leather not established."
+          }
+        },
+        {
+          "id": "nist-am-metrology",
+          "title": "NIST — Measurement Science for Additive Manufacturing Program",
+          "url": "https://www.nist.gov/programs-projects/measurement-science-additive-manufacturing-program",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Métrologie, caractérisation et qualification des procédés additifs.",
+            "en": "Metrology, characterization and qualification of additive processes."
+          }
+        },
+        {
+          "id": "nist-am-qualification",
+          "title": "NIST — Additive Manufacturing Part Qualification",
+          "url": "https://www.nist.gov/programs-projects/additive-manufacturing-part-qualification",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Qualification des pièces, éprouvettes et données de procédé.",
+            "en": "Part qualification, test coupons and process data."
+          }
+        },
+        {
+          "id": "vision-leather-review",
+          "title": "A Systematic Review of Machine-Vision-Based Leather Surface Defect Inspection (2022)",
+          "url": "https://www.mdpi.com/2079-9292/11/15/2383",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des techniques de vision et classification des défauts.",
+            "en": "Review of vision techniques and defect classification."
+          }
+        },
+        {
+          "id": "vision-leather-system",
+          "title": "Machine Vision Inspection System for Detection of Leather Surface Defects",
+          "url": "https://journals.uc.edu/index.php/JALCA/article/view/1554",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Étude de segmentation et inspection de surfaces de cuir.",
+            "en": "Study of segmentation and inspection of leather surfaces."
+          }
+        },
+        {
+          "id": "mvtec-ad",
+          "title": "MVTec AD — Industrial Anomaly Detection Dataset",
+          "url": "https://www.mvtec.com/research-teaching/datasets/mvtec-ad",
+          "kind": {
+            "fr": "Documentation technique",
+            "en": "Technical documentation"
+          },
+          "description": {
+            "fr": "Jeu de données de référence comprenant une catégorie cuir ; vérifier licence et conditions d'usage.",
+            "en": "Benchmark dataset including a leather category; check licence and usage terms."
+          }
+        },
+        {
+          "id": "mvtec-paper",
+          "title": "The MVTec Anomaly Detection Dataset: A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection (2021)",
+          "url": "https://link.springer.com/article/10.1007/s11263-020-01400-4",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Publication de référence du benchmark et de ses évaluations.",
+            "en": "Benchmark publication and evaluations."
+          }
+        },
+        {
+          "id": "vision-transformer",
+          "title": "Leather surface defect inspection using a binary descriptor and dual channel transformer (2026)",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10572-5",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Recherche récente sur l'inspection ; performances limitées aux données étudiées.",
+            "en": "Recent inspection research; performance limited to studied data."
+          }
+        },
+        {
+          "id": "robotic-cloth-review",
+          "title": "Unfolding the Literature: A Review of Robotic Cloth Manipulation (2025)",
+          "url": "https://doi.org/10.1146/annurev-control-022723-033252",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Revue des difficultés de manipulation d'objets déformables.",
+            "en": "Review of challenges in deformable-object manipulation."
+          }
+        },
+        {
+          "id": "robotic-sewing-case",
+          "title": "Robotic Automation in Apparel Manufacturing: A Novel Approach to Fabric Handling and Sewing (2025)",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11163876",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur de couture robotisée de textiles ; pas de validation sur sellerie.",
+            "en": "Textile robotic sewing demonstrator; not validated for saddlery."
+          }
+        },
+        {
+          "id": "dual-arm-sewing",
+          "title": "Fixture-Free Automated Sewing System Using Dual-Arm Manipulator and High-Speed Fabric Edge Detection (2025)",
+          "url": "https://hub.hku.hk/handle/10722/369849",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Plateforme expérimentale bimanuelle et détection de bords.",
+            "en": "Experimental bimanual platform and edge detection."
+          }
+        },
+        {
+          "id": "robotic-sewing-force",
+          "title": "A Robotic sewing system for flexible fabric manipulation using computer vision, learning-based grasping and force control (2026)",
+          "url": "https://link.springer.com/article/10.1007/s41315-026-00590-3",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Démonstrateur combinant vision, préhension et contrôle d'effort.",
+            "en": "Demonstrator combining vision, grasping and force control."
+          }
+        },
+        {
+          "id": "digital-twin-nist",
+          "title": "NIST — Digital Twins for Advanced Manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-twins-advanced-manufacturing",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Programme de recherche, testbed, interopérabilité et crédibilité.",
+            "en": "Research programme, testbed, interoperability and credibility."
+          }
+        },
+        {
+          "id": "digital-twin-credibility",
+          "title": "NIST — Credibility consideration for digital twins in manufacturing (2022)",
+          "url": "https://www.nist.gov/publications/credibility-consideration-digital-twins-manufacturing",
+          "kind": {
+            "fr": "Recherche et technologie",
+            "en": "Research and technology"
+          },
+          "description": {
+            "fr": "Vérification, validation et quantification des incertitudes.",
+            "en": "Verification, validation and uncertainty quantification."
+          }
+        },
+        {
+          "id": "digital-thread-iso",
+          "title": "ISO 23247-5:2026 — Digital thread for digital twin",
+          "url": "https://committee.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/08/74/87425.html",
+          "kind": {
+            "fr": "Notice normative",
+            "en": "Standard record"
+          },
+          "description": {
+            "fr": "Notice de norme sur le fil numérique ; texte normatif intégral non consulté.",
+            "en": "Standard record on digital thread; full normative text not consulted."
+          }
+        },
+        {
+          "id": "digital-composition-iso",
+          "title": "ISO 23247-6:2026 — Digital twin composition",
+          "url": "https://www.iso.org/standard/87426.html",
+          "kind": {
+            "fr": "Notice normative",
+            "en": "Standard record"
+          },
+          "description": {
+            "fr": "Notice de norme sur la composition de jumeaux ; texte intégral non consulté.",
+            "en": "Standard record on twin composition; full text not consulted."
           }
         }
       ]
