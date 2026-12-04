@@ -1,5 +1,5 @@
 {
-  "version": "0.2.21",
+  "version": "0.2.22",
   "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
@@ -34468,6 +34468,479 @@
               "url": "https://www.nist.gov/programs-projects/super-intelligence-additive-manufacturing"
             }
           ]
+        },
+        {
+          "id": "glass-ceramics-energy-storage",
+          "title": {
+            "fr": "Céramiques pour le stockage et la conversion énergétique",
+            "en": "Ceramics for energy storage and conversion"
+          },
+          "body": {
+            "fr": "Distinguer stockage thermique sensible, latent et conversion électrochimique. Pour un solide, Q=m∫cp(T)dT dans les limites du modèle. Mesurer capacité utile, pertes, cyclage et coût par énergie délivrée ; un matériau de stockage ne constitue pas une source d'énergie.",
+            "en": "Distinguish sensible and latent thermal storage from electrochemical conversion. For a solid, Q=m∫cp(T)dT within model limits. Measure useful capacity, losses, cycling and cost per delivered energy; storage material is not an energy source."
+          },
+          "sources": [
+            {
+              "title": "DOE — Solar thermal energy storage and heat transfer media",
+              "url": "https://www.energy.gov/cmei/systems/solar-thermal-energy-storage-and-heat-transfer-media"
+            },
+            {
+              "title": "RSC — Emerging processing guidelines for oxide solid electrolytes",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2025/cs/d5cs00358j"
+            },
+            {
+              "title": "DOE — Fuel cell basics",
+              "url": "https://www.energy.gov/cmei/fuels/fuel-cell-basics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-solid-state-batteries",
+          "title": {
+            "fr": "Batteries à électrolyte solide",
+            "en": "Solid-state batteries"
+          },
+          "body": {
+            "fr": "Distinguer familles d'électrolytes, interfaces et architecture de cellule. La conductivité ionique d'un coupon ne prédit pas la capacité, la durée de vie ou la sécurité du pack. Comparer les résultats à température et pression d'essai déclarées ; vérifier les dépendances en matières premières et les filières de recyclage.",
+            "en": "Distinguish electrolyte families, interfaces and cell architecture. Coupon ionic conductivity does not predict pack capacity, lifetime or safety. Compare results at declared test temperature and pressure; check raw-material dependencies and recycling routes."
+          },
+          "sources": [
+            {
+              "title": "RSC — Emerging processing guidelines for oxide solid electrolytes",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2025/cs/d5cs00358j"
+            },
+            {
+              "title": "Nature Energy — Recycling of solid-state batteries",
+              "url": "https://www.nature.com/articles/s41560-024-01463-4"
+            },
+            {
+              "title": "DOE — Critical minerals and materials program",
+              "url": "https://www.energy.gov/cmm/critical-minerals-and-materials-program"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-sofc",
+          "title": {
+            "fr": "Piles à combustible à oxyde solide (SOFC)",
+            "en": "Solid oxide fuel cells (SOFCs)"
+          },
+          "body": {
+            "fr": "Les SOFC convertissent l'énergie chimique en électricité via un électrolyte solide conducteur d'ions. Les auxiliaires, démarrages, cycles thermiques et dégradation conditionnent le bilan global. Comparer usage stationnaire et mobile ; comptabiliser l'énergie et les émissions de production du combustible.",
+            "en": "SOFCs convert chemical energy to electricity through an ion-conducting solid electrolyte. Auxiliaries, start-up, thermal cycles and degradation determine the system balance. Compare stationary and mobile use; account for fuel production energy and emissions."
+          },
+          "sources": [
+            {
+              "title": "DOE — Fuel cell basics",
+              "url": "https://www.energy.gov/cmei/fuels/fuel-cell-basics"
+            },
+            {
+              "title": "DOE — Types of fuel cells",
+              "url": "https://www.energy.gov/cmei/fuels/types-fuel-cells"
+            },
+            {
+              "title": "DOE — Comparison of fuel cell technologies",
+              "url": "https://www.energy.gov/cmei/fuels/comparison-fuel-cell-technologies"
+            },
+            {
+              "title": "DOE — Fuel cell systems",
+              "url": "https://www.energy.gov/cmei/fuels/fuel-cell-systems"
+            },
+            {
+              "title": "Recycling ceramics in solid oxide cells",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1463926225000597"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-membrane-filtration",
+          "title": {
+            "fr": "Membranes céramiques et filtration",
+            "en": "Ceramic membranes and filtration"
+          },
+          "body": {
+            "fr": "Séparer sélectivité, perméabilité, pression, encrassement et stabilité chimique. La taille nominale des pores ne suffit pas à prévoir la séparation d'un mélange réel. Mesurer qualité du filtrat, rendement, consommation énergétique et durée de service.",
+            "en": "Separate selectivity, permeability, pressure, fouling and chemical stability. Nominal pore size does not predict separation of a real mixture. Measure filtrate quality, yield, energy consumption and service life."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Porous ceramics in filtration",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/filter_ceramics_exhaust_gas_aftertreatment/porous_ceramics_infiltration.html"
+            },
+            {
+              "title": "Fraunhofer — Applied membrane technology",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/applied-membrane-technology.html"
+            },
+            {
+              "title": "Fraunhofer — Membrane characterization",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/special_analytical_services/membrane_characterization.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-process-water",
+          "title": {
+            "fr": "Boucles d'eau industrielle et séparation",
+            "en": "Industrial water loops and separation"
+          },
+          "body": {
+            "fr": "Cartographier prélèvements, effluents, réutilisation et concentrats. Une membrane sépare mais ne fait pas disparaître les contaminants ; définir les limites de réemploi et la destination des résidus. Mesurer volumes et qualité de l'eau à chaque étape.",
+            "en": "Map intake, effluent, reuse and concentrates. A membrane separates but does not eliminate contaminants; define reuse limits and residue destination. Measure water volumes and quality at each stage."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Applied membrane technology",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/applied-membrane-technology.html"
+            },
+            {
+              "title": "Fraunhofer — Industrial process water",
+              "url": "https://www.ikts.fraunhofer.de/en/business_division/water/industrial-process-water.html"
+            },
+            {
+              "title": "Fraunhofer — Membrane characterization",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/special_analytical_services/membrane_characterization.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-waste-heat",
+          "title": {
+            "fr": "Récupération de chaleur industrielle",
+            "en": "Industrial waste heat recovery"
+          },
+          "body": {
+            "fr": "Inventorier sources et besoins par niveau de température, durée et disponibilité. Distinguer récupération directe, stockage et conversion en électricité ; mesurer pertes et énergie auxiliaire. L'énergie disponible n'est pas entièrement convertible en travail utile.",
+            "en": "Inventory sources and demands by temperature level, duration and availability. Distinguish direct recovery, storage and electrical conversion; measure losses and auxiliary energy. Available energy is not entirely convertible to useful work."
+          },
+          "sources": [
+            {
+              "title": "DOE — Solar thermal energy storage and heat transfer media",
+              "url": "https://www.energy.gov/cmei/systems/solar-thermal-energy-storage-and-heat-transfer-media"
+            },
+            {
+              "title": "ORNL — Technology assessment on low-temperature waste heat recovery",
+              "url": "https://www.ornl.gov/publication/technology-assessment-low-temperature-waste-heat-recovery-industry"
+            },
+            {
+              "title": "ICG — TC09 Energy efficiency for glass production",
+              "url": "https://icglass.org/technical-committees/tc09-energy-efficiency-for-glass-production/"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-thermoelectric",
+          "title": {
+            "fr": "Matériaux thermoélectriques",
+            "en": "Thermoelectric materials"
+          },
+          "body": {
+            "fr": "L'effet Seebeck convertit une différence de température en tension. Le facteur de mérite ZT dépend du coefficient Seebeck, de la conductivité électrique, de la conductivité thermique et de la température. Comparer rendement net, interfaces et durée de vie du module ; ne pas assimiler ZT à un rendement système.",
+            "en": "The Seebeck effect converts a temperature difference into voltage. Figure of merit ZT depends on Seebeck coefficient, electrical conductivity, thermal conductivity and temperature. Compare net efficiency, interfaces and module lifetime; ZT is not system efficiency."
+          },
+          "sources": [
+            {
+              "title": "ORNL — Technology assessment on low-temperature waste heat recovery",
+              "url": "https://www.ornl.gov/publication/technology-assessment-low-temperature-waste-heat-recovery-industry"
+            },
+            {
+              "title": "ORNL — A novel thermoelectric system for enhancing power generation from waste heat",
+              "url": "https://www.ornl.gov/publication/novel-thermoelectric-system-enhancing-power-generation-waste-heat"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-automated-kilns",
+          "title": {
+            "fr": "Réfractaires et qualification des fours automatisés",
+            "en": "Refractories and qualification of automated furnaces"
+          },
+          "body": {
+            "fr": "Distinguer garnissage chaud, isolation, supports de cuisson et composants instrumentés. Évaluer compatibilité chimique, cycles, usure et pertes thermiques. La qualification d'un four comprend surveillance, arrêt sûr et maintenance des équipements auxiliaires ; aucune recette de four n'est validée ici.",
+            "en": "Distinguish hot lining, insulation, kiln furniture and instrumented components. Assess chemical compatibility, cycling, wear and heat losses. Furnace qualification includes monitoring, safe shutdown and auxiliary maintenance; no furnace design is validated here."
+          },
+          "sources": [
+            {
+              "title": "EU — Glass industry",
+              "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/related-industries/non-metallic-products-and-industries/glass_en?prefLang=bg"
+            },
+            {
+              "title": "EU — BAT reference document for manufacture of glass",
+              "url": "https://op.europa.eu/en/publication-detail/-/publication/ff8a3955-d0d0-46f5-8a15-4b638896cb56"
+            },
+            {
+              "title": "ICG — TC09 Energy efficiency for glass production",
+              "url": "https://icglass.org/technical-committees/tc09-energy-efficiency-for-glass-production/"
+            },
+            {
+              "title": "Fraunhofer — Processes and components",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components.html"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-robotic-finishing",
+          "title": {
+            "fr": "Usinage, rectification et rodage robotisés",
+            "en": "Robotic machining, grinding and lapping"
+          },
+          "body": {
+            "fr": "Les opérations avant et après consolidation présentent des compromis distincts de précision, productivité et endommagement. Évaluer état de surface, défauts sous-jacents, usure des outils et incertitude de mesure. Qualifier la cellule et le composant ; prévoir captage des poussières et protection des opérateurs.",
+            "en": "Operations before and after consolidation have different accuracy, productivity and damage tradeoffs. Assess surface finish, subsurface flaws, tool wear and measurement uncertainty. Qualify workcell and component; provide dust extraction and worker protection."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Precision grinding and lapping",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components/finishing/precision_grinding_lapping.html"
+            },
+            {
+              "title": "Fraunhofer — Pilot manufacturing of oxide ceramics",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/pilot_manufacturing.html"
+            },
+            {
+              "title": "Fraunhofer — Processes and components",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components.html"
+            },
+            {
+              "title": "NIST — Robotic systems for smart manufacturing",
+              "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-glass-automation",
+          "title": {
+            "fr": "Production automatisée du verre",
+            "en": "Automated glass production"
+          },
+          "body": {
+            "fr": "Le procédé float illustre la fabrication continue, distincte du verre soufflé ou moulé. Évaluer composition, homogénéité, qualité optique, défauts, rendement et consommation par produit conforme. Une ligne continue exige des stratégies de maintenance et de mise en sécurité adaptées.",
+            "en": "The float process illustrates continuous production, distinct from blown or cast glass. Assess composition, homogeneity, optical quality, defects, yield and consumption per conforming product. Continuous lines require appropriate maintenance and safe shutdown strategies."
+          },
+          "sources": [
+            {
+              "title": "EU — Glass industry",
+              "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/related-industries/non-metallic-products-and-industries/glass_en?prefLang=bg"
+            },
+            {
+              "title": "EU — BAT reference document for manufacture of glass",
+              "url": "https://op.europa.eu/en/publication-detail/-/publication/ff8a3955-d0d0-46f5-8a15-4b638896cb56"
+            },
+            {
+              "title": "National Glass Association — Float glass process",
+              "url": "https://www.glass.org/float-glass-process"
+            },
+            {
+              "title": "National Glass Association — Open letter on float manufacturing",
+              "url": "https://www.glass.org/open-letter-nicole-harris-nga-president-ceo"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-secondary-feedstocks",
+          "title": {
+            "fr": "Matières premières secondaires et circularité",
+            "en": "Secondary feedstocks and circularity"
+          },
+          "body": {
+            "fr": "Séparer calcin compatible, déchets céramiques, composants multicouches et résidus contaminés. Documenter composition, pureté, rendement de récupération et propriétés après réincorporation. Le taux de collecte ne constitue pas le taux de matière effectivement réutilisée.",
+            "en": "Separate compatible cullet, ceramic waste, multilayer components and contaminated residues. Document composition, purity, recovery yield and properties after reincorporation. Collection rate is not the fraction actually reused."
+          },
+          "sources": [
+            {
+              "title": "Nature Energy — Recycling of solid-state batteries",
+              "url": "https://www.nature.com/articles/s41560-024-01463-4"
+            },
+            {
+              "title": "EU — BAT reference document for manufacture of glass",
+              "url": "https://op.europa.eu/en/publication-detail/-/publication/ff8a3955-d0d0-46f5-8a15-4b638896cb56"
+            },
+            {
+              "title": "Recycling ceramics in solid oxide cells",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1463926225000597"
+            },
+            {
+              "title": "DOE — ASCEND recovery and recycling",
+              "url": "https://www.energy.gov/cmei/ammto/articles/does-office-critical-minerals-and-energy-innovation-launches-lab-led"
+            },
+            {
+              "title": "EU — EESC opinion on glass industry",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52021IE2384"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-supply-dependencies",
+          "title": {
+            "fr": "Cartographie des dépendances matérielles et énergétiques",
+            "en": "Mapping material and energy dependencies"
+          },
+          "body": {
+            "fr": "Pour chaque famille de composants, inventorier matière, énergie, eau, consommables, outillage, pièces de rechange, fournisseurs et compétences. Distinguer disponibilité commerciale, substituabilité vérifiée et production interne démontrée. Quantifier concentration et délai de remplacement si des données existent ; sinon indiquer inconnu.",
+            "en": "For each component family, inventory material, energy, water, consumables, tooling, spares, suppliers and skills. Distinguish commercial availability, verified substitutability and demonstrated in-house production. Quantify concentration and replacement lead time where data exist; otherwise mark unknown."
+          },
+          "sources": [
+            {
+              "title": "RSC — Emerging processing guidelines for oxide solid electrolytes",
+              "url": "https://pubs.rsc.org/en/content/articlehtml/2025/cs/d5cs00358j"
+            },
+            {
+              "title": "DOE — Critical minerals and materials program",
+              "url": "https://www.energy.gov/cmm/critical-minerals-and-materials-program"
+            },
+            {
+              "title": "DOE — ASCEND recovery and recycling",
+              "url": "https://www.energy.gov/cmei/ammto/articles/does-office-critical-minerals-and-energy-innovation-launches-lab-led"
+            },
+            {
+              "title": "NIST — Digital thread for manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-autonomous-workcell",
+          "title": {
+            "fr": "Qualification des chaînes de fabrication automatisées",
+            "en": "Qualification of automated manufacturing chains"
+          },
+          "body": {
+            "fr": "Définir tâche, conditions, exigences de qualité et limites de responsabilité. Mesurer réussite, répétabilité, temps de cycle, taux de rebut, incidents et interventions humaines. Tester perturbations représentatives et récupération sûre ; distinguer autonomie de tâche et autonomie de l'infrastructure.",
+            "en": "Define task, conditions, quality requirements and responsibility limits. Measure success, repeatability, cycle time, scrap, incidents and human interventions. Test representative disturbances and safe recovery; distinguish task autonomy from infrastructure autonomy."
+          },
+          "sources": [
+            {
+              "title": "NIST — Robotic systems for smart manufacturing",
+              "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program"
+            },
+            {
+              "title": "NIST — Performance assessment framework for robotic systems",
+              "url": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+            },
+            {
+              "title": "NIST — Benchmarking robotic assembly",
+              "url": "https://www.nist.gov/publications/benchmarking-protocols-evaluating-small-parts-robotic-assembly-systems"
+            },
+            {
+              "title": "NIST — Assembly performance metrics and test methods",
+              "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly"
+            },
+            {
+              "title": "NIST — Physical AI and data generation for robotics",
+              "url": "https://www.nist.gov/programs-projects/physical-ai-and-data-generation-robotics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-digital-thread",
+          "title": {
+            "fr": "Fil numérique et traçabilité des fabrications",
+            "en": "Digital thread and manufacturing traceability"
+          },
+          "body": {
+            "fr": "Relier spécification, lot matière, modèle, paramètres approuvés, mesures et décision de conformité. Conserver identifiants, versions, unités, incertitudes et origine. La présence d'un fichier numérique ne garantit ni interopérabilité ni justesse des données.",
+            "en": "Connect specification, material batch, model, approved parameters, measurements and conformity decision. Retain identifiers, versions, units, uncertainties and origin. A digital file alone guarantees neither interoperability nor data correctness."
+          },
+          "sources": [
+            {
+              "title": "NIST — Digital thread for manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            },
+            {
+              "title": "NIST — Robotic systems for smart manufacturing",
+              "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program"
+            },
+            {
+              "title": "NIST — Physical AI and data generation for robotics",
+              "url": "https://www.nist.gov/programs-projects/physical-ai-and-data-generation-robotics"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-cross-corpus",
+          "title": {
+            "fr": "Convergence des huit corpus artisanaux",
+            "en": "Convergence of the eight craft corpora"
+          },
+          "body": {
+            "fr": "Métallurgie (metalwork) : structures et outils ; fouet (whipmaking) : matériaux flexibles et contrôle du geste ; joaillerie (jewellery) : microassemblage ; sellerie-maroquinerie (leatherwork) : interfaces souples et assemblages ; gravure (engraving) : états de surface ; sculpture (sculpture) : géométrie volumétrique ; automates-robotique (automata-robotics) : mécatronique ; verrerie-céramique (glass-ceramics) : optique, isolation et fonctions matérielles. Ces correspondances sont des pistes de transfert à valider, non des capacités démontrées.",
+            "en": "Metalwork: structures and tools; whipmaking: flexible materials and motion control; jewellery: microassembly; leatherwork: flexible interfaces and assemblies; engraving: surface finish; sculpture: volumetric geometry; automata-robotics: mechatronics; glass-ceramics: optics, insulation and material functions. These correspondences are transfer hypotheses to validate, not demonstrated capabilities."
+          },
+          "sources": [
+            {
+              "title": "Fraunhofer — Processes and components",
+              "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components.html"
+            },
+            {
+              "title": "NIST — Digital thread for manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            },
+            {
+              "title": "NIST — Robotic systems for smart manufacturing",
+              "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-maturity-matrix",
+          "title": {
+            "fr": "Matrice de maturité et niveaux de preuve",
+            "en": "Maturity matrix and evidence levels"
+          },
+          "body": {
+            "fr": "Échelle interne de preuve, distincte de TRL/MRL : E0 concept ; E1 référence publiée ; E2 essai sur coupon documenté ; E3 composant qualifié ; E4 système testé dans un environnement représentatif ; E5 production répétée documentée. Affecter un niveau à une configuration et à une preuve, jamais à un matériau générique. Corpus Lux Ferox : E1 documentaire au plus, aucune réalisation physique revendiquée. Ne pas convertir ces niveaux en certification.",
+            "en": "Internal evidence scale, distinct from TRL/MRL: E0 concept; E1 published reference; E2 documented coupon test; E3 qualified component; E4 system tested in representative environment; E5 documented repeated production. Assign levels to a configuration and evidence, never a generic material. Lux Ferox corpus: at most documentary E1, no physical achievement claimed. Do not convert these levels into certification."
+          },
+          "sources": [
+            {
+              "title": "NIST — Robotic systems for smart manufacturing",
+              "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program"
+            },
+            {
+              "title": "NIST — Performance assessment framework for robotic systems",
+              "url": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+            },
+            {
+              "title": "NIST — Benchmarking robotic assembly",
+              "url": "https://www.nist.gov/publications/benchmarking-protocols-evaluating-small-parts-robotic-assembly-systems"
+            },
+            {
+              "title": "NIST — Assembly performance metrics and test methods",
+              "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly"
+            }
+          ]
+        },
+        {
+          "id": "glass-ceramics-final-audit",
+          "title": {
+            "fr": "Synthèse des six campagnes et critères de révision",
+            "en": "Six-campaign synthesis and revision criteria"
+          },
+          "body": {
+            "fr": "Relier I fondations, II optique, III thermostructure, IV adaptation et diagnostic, V microsystèmes, VI énergie et industrialisation. Distinguer intégrité structurelle du catalogue, pertinence bibliographique et validation physique. Revoir références non résolues, contradictions, unités et hypothèses ; suivre bilan matière, énergie, qualité, sécurité et maintenance avant toute revendication d'autonomie.",
+            "en": "Connect I foundations, II optics, III thermal structures, IV adaptation and diagnostics, V microsystems, VI energy and industrialisation. Distinguish catalogue structural integrity, bibliographic relevance and physical validation. Review unresolved references, contradictions, units and assumptions; track material, energy, quality, safety and maintenance before claiming autonomy."
+          },
+          "sources": [
+            {
+              "title": "EU — BAT reference document for manufacture of glass",
+              "url": "https://op.europa.eu/en/publication-detail/-/publication/ff8a3955-d0d0-46f5-8a15-4b638896cb56"
+            },
+            {
+              "title": "DOE — Critical minerals and materials program",
+              "url": "https://www.energy.gov/cmm/critical-minerals-and-materials-program"
+            },
+            {
+              "title": "NIST — Digital thread for manufacturing",
+              "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+            },
+            {
+              "title": "NIST — Robotic systems for smart manufacturing",
+              "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program"
+            },
+            {
+              "title": "NIST — Performance assessment framework for robotic systems",
+              "url": "https://www.nist.gov/programs-projects/performance-assessment-framework-robotic-systems"
+            }
+          ]
         }
       ],
       "resources": [
@@ -36692,6 +37165,396 @@
           "description": {
             "fr": "Données et modèles de fabrication",
             "en": "Manufacturing data and models"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-1",
+          "title": "DOE — Solar thermal energy storage and heat transfer media",
+          "url": "https://www.energy.gov/cmei/systems/solar-thermal-energy-storage-and-heat-transfer-media",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Stockage thermique et usages industriels",
+            "en": "Thermal storage and industrial uses"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-2",
+          "title": "RSC — Emerging processing guidelines for oxide solid electrolytes",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/cs/d5cs00358j",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Revue des électrolytes et interfaces",
+            "en": "Review of electrolytes and interfaces"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-3",
+          "title": "Nature Energy — Recycling of solid-state batteries",
+          "url": "https://www.nature.com/articles/s41560-024-01463-4",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Recyclage des batteries solides",
+            "en": "Solid-state battery recycling"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-4",
+          "title": "DOE — Fuel cell basics",
+          "url": "https://www.energy.gov/cmei/fuels/fuel-cell-basics",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Principes électrochimiques",
+            "en": "Electrochemical principles"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-5",
+          "title": "DOE — Types of fuel cells",
+          "url": "https://www.energy.gov/cmei/fuels/types-fuel-cells",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Comparaison des familles",
+            "en": "Comparison of families"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-6",
+          "title": "DOE — Comparison of fuel cell technologies",
+          "url": "https://www.energy.gov/cmei/fuels/comparison-fuel-cell-technologies",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Données comparatives et limites",
+            "en": "Comparative data and limits"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-7",
+          "title": "DOE — Fuel cell systems",
+          "url": "https://www.energy.gov/cmei/fuels/fuel-cell-systems",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Auxiliaires et intégration",
+            "en": "Auxiliaries and integration"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-8",
+          "title": "Fraunhofer — Porous ceramics in filtration",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/filter_ceramics_exhaust_gas_aftertreatment/porous_ceramics_infiltration.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Membranes et caractérisation",
+            "en": "Membranes and characterisation"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-9",
+          "title": "Fraunhofer — Applied membrane technology",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/applied-membrane-technology.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Procédés de séparation",
+            "en": "Separation processes"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-10",
+          "title": "Fraunhofer — Industrial process water",
+          "url": "https://www.ikts.fraunhofer.de/en/business_division/water/industrial-process-water.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Réutilisation des eaux industrielles",
+            "en": "Industrial water reuse"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-11",
+          "title": "Fraunhofer — Membrane characterization",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/special_analytical_services/membrane_characterization.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Bancs de caractérisation",
+            "en": "Characterisation test rigs"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-12",
+          "title": "ORNL — Technology assessment on low-temperature waste heat recovery",
+          "url": "https://www.ornl.gov/publication/technology-assessment-low-temperature-waste-heat-recovery-industry",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice du rapport sur la récupération thermique",
+            "en": "Report record on heat recovery"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-13",
+          "title": "ORNL — A novel thermoelectric system for enhancing power generation from waste heat",
+          "url": "https://www.ornl.gov/publication/novel-thermoelectric-system-enhancing-power-generation-waste-heat",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice d'étude thermoélectrique",
+            "en": "Thermoelectric study record"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-14",
+          "title": "EU — Glass industry",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/related-industries/non-metallic-products-and-industries/glass_en?prefLang=bg",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Énergie et industrie du verre",
+            "en": "Energy and glass industry"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-15",
+          "title": "EU — BAT reference document for manufacture of glass",
+          "url": "https://op.europa.eu/en/publication-detail/-/publication/ff8a3955-d0d0-46f5-8a15-4b638896cb56",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Notice BREF : ressources et émissions",
+            "en": "BREF record: resources and emissions"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-16",
+          "title": "ICG — TC09 Energy efficiency for glass production",
+          "url": "https://icglass.org/technical-committees/tc09-energy-efficiency-for-glass-production/",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Comparaison énergétique des procédés",
+            "en": "Energy comparison of processes"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-17",
+          "title": "National Glass Association — Float glass process",
+          "url": "https://www.glass.org/float-glass-process",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Procédé float",
+            "en": "Float process"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-18",
+          "title": "Fraunhofer — Precision grinding and lapping",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components/finishing/precision_grinding_lapping.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Rectification et rodage",
+            "en": "Grinding and lapping"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-19",
+          "title": "Fraunhofer — Pilot manufacturing of oxide ceramics",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/pilot_manufacturing.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Production pilote",
+            "en": "Pilot manufacturing"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-20",
+          "title": "Fraunhofer — Processes and components",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components.html",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Chaîne de fabrication",
+            "en": "Manufacturing chain"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-21",
+          "title": "Recycling ceramics in solid oxide cells",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1463926225000597",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Étude de réincorporation de matière",
+            "en": "Material reincorporation study"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-22",
+          "title": "DOE — Critical minerals and materials program",
+          "url": "https://www.energy.gov/cmm/critical-minerals-and-materials-program",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Dépendances et diversification",
+            "en": "Dependencies and diversification"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-23",
+          "title": "DOE — ASCEND recovery and recycling",
+          "url": "https://www.energy.gov/cmei/ammto/articles/does-office-critical-minerals-and-energy-innovation-launches-lab-led",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Programme de recherche sur matières critiques",
+            "en": "Critical-materials research programme"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-24",
+          "title": "EU — EESC opinion on glass industry",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52021IE2384",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Économie circulaire et transition industrielle",
+            "en": "Circular economy and industrial transition"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-25",
+          "title": "NIST — Digital thread for manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Interopérabilité et traçabilité",
+            "en": "Interoperability and traceability"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-26",
+          "title": "NIST — Robotic systems for smart manufacturing",
+          "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Qualification des cellules",
+            "en": "Workcell qualification"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-28",
+          "title": "NIST — Benchmarking robotic assembly",
+          "url": "https://www.nist.gov/publications/benchmarking-protocols-evaluating-small-parts-robotic-assembly-systems",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Protocoles de comparaison",
+            "en": "Benchmark protocols"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-29",
+          "title": "NIST — Assembly performance metrics and test methods",
+          "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Essais représentatifs",
+            "en": "Representative tests"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-30",
+          "title": "NIST — Physical AI and data generation for robotics",
+          "url": "https://www.nist.gov/programs-projects/physical-ai-and-data-generation-robotics",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Données, modèles et évaluation",
+            "en": "Data, models and evaluation"
+          }
+        },
+        {
+          "id": "glass-ceramics-convergence-31",
+          "title": "National Glass Association — Open letter on float manufacturing",
+          "url": "https://www.glass.org/open-letter-nicole-harris-nga-president-ceo",
+          "kind": {
+            "fr": "Référence de campagne VI",
+            "en": "Campaign VI reference"
+          },
+          "description": {
+            "fr": "Production continue et automatisation",
+            "en": "Continuous production and automation"
           }
         }
       ]

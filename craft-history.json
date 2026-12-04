@@ -1,5 +1,5 @@
 {
-  "version": "0.3.24",
+  "version": "0.3.25",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -7846,6 +7846,126 @@
         {
           "title": "NIST — Super intelligence for AM",
           "url": "https://www.nist.gov/programs-projects/super-intelligence-additive-manufacturing"
+        },
+        {
+          "title": "DOE — Solar thermal energy storage and heat transfer media",
+          "url": "https://www.energy.gov/cmei/systems/solar-thermal-energy-storage-and-heat-transfer-media"
+        },
+        {
+          "title": "RSC — Emerging processing guidelines for oxide solid electrolytes",
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2025/cs/d5cs00358j"
+        },
+        {
+          "title": "Nature Energy — Recycling of solid-state batteries",
+          "url": "https://www.nature.com/articles/s41560-024-01463-4"
+        },
+        {
+          "title": "DOE — Fuel cell basics",
+          "url": "https://www.energy.gov/cmei/fuels/fuel-cell-basics"
+        },
+        {
+          "title": "DOE — Types of fuel cells",
+          "url": "https://www.energy.gov/cmei/fuels/types-fuel-cells"
+        },
+        {
+          "title": "DOE — Comparison of fuel cell technologies",
+          "url": "https://www.energy.gov/cmei/fuels/comparison-fuel-cell-technologies"
+        },
+        {
+          "title": "DOE — Fuel cell systems",
+          "url": "https://www.energy.gov/cmei/fuels/fuel-cell-systems"
+        },
+        {
+          "title": "Fraunhofer — Porous ceramics in filtration",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/filter_ceramics_exhaust_gas_aftertreatment/porous_ceramics_infiltration.html"
+        },
+        {
+          "title": "Fraunhofer — Applied membrane technology",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/applied-membrane-technology.html"
+        },
+        {
+          "title": "Fraunhofer — Industrial process water",
+          "url": "https://www.ikts.fraunhofer.de/en/business_division/water/industrial-process-water.html"
+        },
+        {
+          "title": "Fraunhofer — Membrane characterization",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/environmental_process_engineering/circular_technologies_and_water/special_analytical_services/membrane_characterization.html"
+        },
+        {
+          "title": "ORNL — Technology assessment on low-temperature waste heat recovery",
+          "url": "https://www.ornl.gov/publication/technology-assessment-low-temperature-waste-heat-recovery-industry"
+        },
+        {
+          "title": "ORNL — A novel thermoelectric system for enhancing power generation from waste heat",
+          "url": "https://www.ornl.gov/publication/novel-thermoelectric-system-enhancing-power-generation-waste-heat"
+        },
+        {
+          "title": "EU — Glass industry",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/related-industries/non-metallic-products-and-industries/glass_en?prefLang=bg"
+        },
+        {
+          "title": "EU — BAT reference document for manufacture of glass",
+          "url": "https://op.europa.eu/en/publication-detail/-/publication/ff8a3955-d0d0-46f5-8a15-4b638896cb56"
+        },
+        {
+          "title": "ICG — TC09 Energy efficiency for glass production",
+          "url": "https://icglass.org/technical-committees/tc09-energy-efficiency-for-glass-production/"
+        },
+        {
+          "title": "National Glass Association — Float glass process",
+          "url": "https://www.glass.org/float-glass-process"
+        },
+        {
+          "title": "Fraunhofer — Precision grinding and lapping",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components/finishing/precision_grinding_lapping.html"
+        },
+        {
+          "title": "Fraunhofer — Pilot manufacturing of oxide ceramics",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/oxide_ceramics/pilot_manufacturing.html"
+        },
+        {
+          "title": "Fraunhofer — Processes and components",
+          "url": "https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/processes_and_components.html"
+        },
+        {
+          "title": "Recycling ceramics in solid oxide cells",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1463926225000597"
+        },
+        {
+          "title": "DOE — Critical minerals and materials program",
+          "url": "https://www.energy.gov/cmm/critical-minerals-and-materials-program"
+        },
+        {
+          "title": "DOE — ASCEND recovery and recycling",
+          "url": "https://www.energy.gov/cmei/ammto/articles/does-office-critical-minerals-and-energy-innovation-launches-lab-led"
+        },
+        {
+          "title": "EU — EESC opinion on glass industry",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52021IE2384"
+        },
+        {
+          "title": "NIST — Digital thread for manufacturing",
+          "url": "https://www.nist.gov/programs-projects/digital-thread-manufacturing"
+        },
+        {
+          "title": "NIST — Robotic systems for smart manufacturing",
+          "url": "https://www.nist.gov/programs-projects/robotic-systems-smart-manufacturing-program"
+        },
+        {
+          "title": "NIST — Benchmarking robotic assembly",
+          "url": "https://www.nist.gov/publications/benchmarking-protocols-evaluating-small-parts-robotic-assembly-systems"
+        },
+        {
+          "title": "NIST — Assembly performance metrics and test methods",
+          "url": "https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly"
+        },
+        {
+          "title": "NIST — Physical AI and data generation for robotics",
+          "url": "https://www.nist.gov/programs-projects/physical-ai-and-data-generation-robotics"
+        },
+        {
+          "title": "National Glass Association — Open letter on float manufacturing",
+          "url": "https://www.glass.org/open-letter-nicole-harris-nga-president-ceo"
         }
       ],
       "sections": [
@@ -8237,6 +8357,85 @@
             166,
             167,
             168
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. Les céramiques deviennent électrolytes",
+            "en": "XXVII. Ceramics become electrolytes"
+          },
+          "body": {
+            "fr": "Les piles à oxyde solide et les recherches sur les batteries solides illustrent la transformation de la céramique en milieu de transport ionique. Les interfaces et la fabrication restent des enjeux distincts de la conductivité intrinsèque.",
+            "en": "Solid oxide fuel cells and solid-state battery research illustrate ceramics as ion transport media. Interfaces and manufacturing remain distinct challenges from intrinsic conductivity."
+          },
+          "refs": [
+            173,
+            175,
+            176
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. Les membranes et les boucles industrielles",
+            "en": "XXVIII. Membranes and industrial loops"
+          },
+          "body": {
+            "fr": "Les plateformes de filtration céramique documentent le passage du matériau poreux au système de séparation et de réutilisation des fluides. La gestion des concentrats demeure nécessaire.",
+            "en": "Ceramic filtration platforms document the transition from porous material to separation and fluid reuse systems. Concentrate management remains necessary."
+          },
+          "refs": [
+            179,
+            180,
+            181
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. Du four à l'intégration énergétique",
+            "en": "XXIX. From furnace to energy integration"
+          },
+          "body": {
+            "fr": "La production continue de verre et les études sur l'efficacité énergétique montrent comment la fusion, les pertes et les matières recyclées influencent la consommation. Les technologies de récupération doivent être comparées dans leur contexte industriel.",
+            "en": "Continuous glass production and energy-efficiency studies show how melting, losses and recycled materials influence consumption. Recovery technologies must be compared in industrial context."
+          },
+          "refs": [
+            183,
+            186,
+            187,
+            188
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXX. De l'automatisation à la production traçable",
+            "en": "XXX. From automation to traceable production"
+          },
+          "body": {
+            "fr": "Les programmes de métrologie robotique et de fil numérique du NIST documentent la nécessité de relier performance mesurée, configuration et données de fabrication. L'automatisation n'établit pas à elle seule une autonomie industrielle.",
+            "en": "NIST robotics metrology and digital thread programmes document the need to link measured performance, configuration and manufacturing data. Automation alone does not establish industrial autonomy."
+          },
+          "refs": [
+            196,
+            197,
+            164,
+            200
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXXI. Synthèse : de l'artisanat aux systèmes matériels",
+            "en": "XXXI. Synthesis: from craft to material systems"
+          },
+          "body": {
+            "fr": "Les six campagnes relient les procédés traditionnels, la science des matériaux, la photonique, la mécatronique et les flux industriels. Cette synthèse éditoriale constitue une cartographie de connaissances et de pistes à vérifier, non la preuve d'une usine autonome.",
+            "en": "The six campaigns connect traditional processes, materials science, photonics, mechatronics and industrial flows. This editorial synthesis maps knowledge and hypotheses to verify, not proof of an autonomous factory."
+          },
+          "refs": [
+            186,
+            191,
+            193,
+            196,
+            197
           ]
         }
       ]
