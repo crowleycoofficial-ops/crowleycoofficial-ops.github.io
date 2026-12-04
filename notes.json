@@ -4114,6 +4114,573 @@
       "date": "2026-12-04",
       "version": "1.0",
       "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-057",
+      "slug": "validation-croisee-regression",
+      "book": "daemon",
+      "title": {
+        "fr": "Validation croisée et tests de régression",
+        "en": "Cross-checking and regression tests"
+      },
+      "description": {
+        "fr": "Comparer deux méthodes de calcul et détecter les régressions.",
+        "en": "Comparing two computational methods and detecting regressions."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Contrôles indépendants",
+            "en": "Independent checks"
+          },
+          "text": {
+            "fr": "Un calcul peut être contrôlé par une seconde méthode dont les hypothèses sont explicites. Le partage d'une même erreur entre deux implémentations reste possible. L'évaluation d'artefacts ACM distingue disponibilité et vérification indépendante des résultats.",
+            "en": "A calculation can be checked by a second method with explicit assumptions. Two implementations may still share an error. ACM artifact evaluation distinguishes availability and independent verification of results."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-017",
+            "en": "Case LF-LAB-017"
+          },
+          "text": {
+            "fr": "Pour les entiers de 1 à 20, la somme itérative et la formule n(n+1)/2 doivent toutes deux donner 210. Le banc calcule les deux valeurs et les compare à cette référence fixe.",
+            "en": "For integers 1 through 20, iterative summation and the formula n(n+1)/2 should both yield 210. The bench computes both values and compares them against this fixed reference."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Régression",
+            "en": "Regression"
+          },
+          "text": {
+            "fr": "Conserver les cas antérieurs et leurs critères de réussite lors d'une modification. Un changement voulu de comportement exige une justification et une nouvelle référence versionnée. La réussite de quelques cas ne garantit pas la correction générale d'un logiciel.",
+            "en": "Preserve prior cases and their success criteria during changes. Intentional behavior changes require justification and a new versioned reference. Passing a few cases does not establish general software correctness."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Calcul pédagogique ; aucune validation générale de DÆMON.",
+        "en": "Educational calculation; no general DÆMON validation."
+      },
+      "sources": [
+        {
+          "title": "ACM SIGIR — Artifact Badging",
+          "url": "https://sigir.org/general-information/acm-sigir-artifact-badging/"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-058",
+      "slug": "tracabilite-calcul-artefacts",
+      "book": "daemon",
+      "title": {
+        "fr": "Traçabilité computationnelle et intégrité des artefacts",
+        "en": "Computational traceability and artifact integrity"
+      },
+      "description": {
+        "fr": "Identifier exactement les entrées, les sorties et les versions utilisées.",
+        "en": "Identifying exact inputs, outputs and versions used."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Provenance",
+            "en": "Provenance"
+          },
+          "text": {
+            "fr": "Un rapport de calcul doit identifier son code, ses données, ses dépendances et ses résultats. La conservation d'une empreinte permet de comparer des octets, mais ne prouve pas l'identité de l'auteur ni l'exactitude scientifique.",
+            "en": "A computational report should identify its code, data, dependencies and results. Preserving a digest allows byte comparison but establishes neither authorship nor scientific accuracy."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-018",
+            "en": "Case LF-LAB-018"
+          },
+          "text": {
+            "fr": "Le banc compare les empreintes SHA-256 de deux suites d'octets fictives, abc et abd, puis recalcule celle d'abc. Il attend des empreintes différentes pour ces deux entrées et une empreinte identique lors du recalcul.",
+            "en": "The bench compares SHA-256 digests of two fictional byte strings, abc and abd, then recomputes the digest of abc. It expects different digests for these two inputs and an identical digest on recomputation."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Limites",
+            "en": "Limits"
+          },
+          "text": {
+            "fr": "Une divergence signale que les octets comparés ne correspondent pas à la référence. Une égalité d'empreintes est un indice d'intégrité sous les hypothèses de la fonction ; elle n'est pas une signature. Les rapports doivent conserver les conditions d'exécution.",
+            "en": "A mismatch signals that compared bytes do not match the reference. Digest equality is integrity evidence under the hash-function assumptions; it is not a signature. Reports must retain execution conditions."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Contrôle d'intégrité élémentaire ; pas d'audit cryptographique.",
+        "en": "Elementary integrity check; not a cryptographic audit."
+      },
+      "sources": [
+        {
+          "title": "ACM SIGIR — Artifact Badging",
+          "url": "https://sigir.org/general-information/acm-sigir-artifact-badging/"
+        },
+        {
+          "title": "Library of Congress — Data Integrity Management",
+          "url": "https://www.loc.gov/programs/digital-collections-management/inventory-and-custody/data-integrity-management/"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-059",
+      "slug": "synthese-bibliometrique-couverture",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Synthèse bibliométrique et couverture documentaire",
+        "en": "Bibliometric synthesis and documentary coverage"
+      },
+      "description": {
+        "fr": "Présenter des indicateurs accompagnés de leurs dénominateurs.",
+        "en": "Presenting indicators with their denominators."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Couverture",
+            "en": "Coverage"
+          },
+          "text": {
+            "fr": "Les métadonnées bibliographiques décrivent des objets documentaires et leurs relations. La présence d'un champ ne démontre ni sa validité ni l'exhaustivité du fonds. Le dénominateur doit correspondre à l'ensemble des notices retenues.",
+            "en": "Bibliographic metadata describe documentary objects and their relationships. Field presence establishes neither validity nor collection completeness. The denominator must correspond to the included records."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-019",
+            "en": "Case LF-LAB-019"
+          },
+          "text": {
+            "fr": "Quatre notices fictives présentent trois titres renseignés et deux dates renseignées. Les taux de présence attendus sont 3/4 et 1/2. Le banc distingue explicitement les champs absents des chaînes non vides.",
+            "en": "Four fictional records contain three populated titles and two populated dates. Expected presence rates are 3/4 and 1/2. The bench explicitly distinguishes missing fields from nonempty strings."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Publication",
+            "en": "Publication"
+          },
+          "text": {
+            "fr": "Présenter les effectifs bruts, la date d'extraction et les règles de sélection. Une comparaison de taux entre corpus hétérogènes demande une harmonisation préalable des définitions.",
+            "en": "Present raw counts, extraction dates and selection rules. Comparing rates across heterogeneous corpora requires prior harmonization of definitions."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Données fictives ; aucun indicateur d'institution réelle.",
+        "en": "Fictional data; no real institutional indicator."
+      },
+      "sources": [
+        {
+          "title": "DataCite — Connecting to Works",
+          "url": "https://support.datacite.org/docs/connecting-to-works"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-060",
+      "slug": "provenance-relations-documentaires",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Provenance et relations documentaires versionnées",
+        "en": "Provenance and versioned documentary relationships"
+      },
+      "description": {
+        "fr": "Distinguer source, version et relation déclarée.",
+        "en": "Distinguishing source, version and declared relation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Relations explicites",
+            "en": "Explicit relationships"
+          },
+          "text": {
+            "fr": "DataCite prévoit des identifiants liés et des types de relation pour connecter des productions de recherche. Une relation documentaire typée est distincte d'une inférence de causalité historique.",
+            "en": "DataCite provides related identifiers and relation types to connect research outputs. A typed documentary relationship differs from an inference of historical causality."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-020",
+            "en": "Case LF-LAB-020"
+          },
+          "text": {
+            "fr": "Trois références fictives comportent les couples (A,1), (A,2), (A,1). Le banc compte deux couples distincts et une répétition, sans fusionner les versions 1 et 2.",
+            "en": "Three fictional references contain pairs (A,1), (A,2), (A,1). The bench counts two distinct pairs and one repeat without merging versions 1 and 2."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Historique",
+            "en": "History"
+          },
+          "text": {
+            "fr": "Préserver les métadonnées antérieures et le motif des modifications. Une notice corrigée ne doit pas faire disparaître silencieusement les informations permettant de retrouver la version précédemment citée.",
+            "en": "Preserve earlier metadata and the reasons for changes. A corrected record should not silently remove information needed to retrieve the previously cited version."
+          },
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Schéma local simplifié ; aucune conformité DataCite ni attribution historique revendiquée.",
+        "en": "Simplified local schema; no DataCite compliance or historical attribution claimed."
+      },
+      "sources": [
+        {
+          "title": "DataCite — Connecting to Works",
+          "url": "https://support.datacite.org/docs/connecting-to-works"
+        },
+        {
+          "title": "DataCite — Track metadata provenance",
+          "url": "https://support.datacite.org/docs/tracking-provenance"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "library",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-061",
+      "slug": "robustesse-statistique-mediane",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Robustesse statistique et valeurs atypiques",
+        "en": "Statistical robustness and outliers"
+      },
+      "description": {
+        "fr": "Comparer des estimateurs sur un jeu de données contrôlé.",
+        "en": "Comparing estimators on a controlled dataset."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Sensibilité",
+            "en": "Sensitivity"
+          },
+          "text": {
+            "fr": "Une moyenne arithmétique dépend de toutes les valeurs ; la médiane dépend de leur ordre. Une valeur atypique peut modifier fortement la moyenne sans déplacer la médiane. Le choix d'un estimateur dépend de la question posée.",
+            "en": "An arithmetic mean depends on all values; the median depends on their ordering. An outlier may change the mean substantially without moving the median. Estimator choice depends on the research question."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-021",
+            "en": "Case LF-LAB-021"
+          },
+          "text": {
+            "fr": "Pour [1,2,3,4,5], moyenne et médiane valent 3. Remplacer 5 par 50 porte la moyenne à 12 tout en laissant la médiane à 3. Le banc compare les quatre résultats aux références.",
+            "en": "For [1,2,3,4,5], mean and median are both 3. Replacing 5 with 50 raises the mean to 12 while leaving the median at 3. The bench compares all four results with references."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Interprétation",
+            "en": "Interpretation"
+          },
+          "text": {
+            "fr": "Une observation atypique n'est pas nécessairement erronée. Documenter les conditions de mesure, les critères d'exclusion et l'effet des exclusions sur les résultats. Les hypothèses du modèle de mesure restent essentielles.",
+            "en": "An atypical observation is not necessarily erroneous. Document measurement conditions, exclusion criteria and effects on results. Measurement-model assumptions remain essential."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Exemple arithmétique fictif ; aucune classification d'événement UAP.",
+        "en": "Fictional arithmetic example; no UAP event classification."
+      },
+      "sources": [
+        {
+          "title": "JCGM 100:2008 — GUM",
+          "url": "https://doi.org/10.59161/JCGM100-2008E"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-062",
+      "slug": "biais-donnees-manquantes",
+      "book": "agency-wars",
+      "title": {
+        "fr": "Biais de données manquantes et limites de mesure",
+        "en": "Missing-data bias and measurement limitations"
+      },
+      "description": {
+        "fr": "Distinguer les données manquantes des valeurs numériques nulles.",
+        "en": "Distinguishing missing data from numeric zero."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Absence et valeur",
+            "en": "Absence and value"
+          },
+          "text": {
+            "fr": "Une absence de mesure ne doit pas être assimilée à zéro. Un indicateur de disponibilité et un indicateur de valeur répondent à des questions distinctes. Les limites instrumentales et les conditions d'acquisition doivent accompagner le résultat.",
+            "en": "A missing measurement must not be equated with zero. Availability and value indicators address distinct questions. Instrument limitations and acquisition conditions must accompany results."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-022",
+            "en": "Case LF-LAB-022"
+          },
+          "text": {
+            "fr": "Une série fictive [0,2,null,4] contient trois valeurs numériques dont un zéro. La moyenne des valeurs présentes vaut 2, la fraction de données manquantes 1/4. Le banc conserve explicitement le zéro et exclut uniquement l'absence du calcul de moyenne.",
+            "en": "A fictional series [0,2,null,4] contains three numeric values including one zero. The available-value mean is 2 and missing fraction is 1/4. The bench explicitly retains zero and excludes only missingness from the mean."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Conclusion limitée",
+            "en": "Limited conclusion"
+          },
+          "text": {
+            "fr": "La moyenne des valeurs présentes n'est pas nécessairement une estimation non biaisée de la moyenne de la population. Les mécanismes de données manquantes et l'incertitude doivent être examinés indépendamment.",
+            "en": "The available-value mean is not necessarily an unbiased estimate of the population mean. Missing-data mechanisms and uncertainty require independent examination."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Série fictive ; aucune estimation instrumentale réelle.",
+        "en": "Fictional series; no real instrumental estimate."
+      },
+      "sources": [
+        {
+          "title": "JCGM 100:2008 — GUM",
+          "url": "https://doi.org/10.59161/JCGM100-2008E"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-063",
+      "slug": "conservation-integrite-numerique",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Conservation numérique et contrôle d'intégrité",
+        "en": "Digital preservation and integrity checking"
+      },
+      "description": {
+        "fr": "Préserver les octets de référence indépendamment des dérivés.",
+        "en": "Preserving reference bytes independently of derivatives."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Original et dérivé",
+            "en": "Original and derivative"
+          },
+          "text": {
+            "fr": "La Library of Congress décrit la conservation au niveau des bits et la comparaison de métadonnées d'intégrité. Une copie de diffusion peut avoir un format différent de l'original ; ses caractéristiques et son lien au fichier source doivent être documentés.",
+            "en": "The Library of Congress describes bit-level preservation and comparison of fixity metadata. An access copy may differ in format from the original; its characteristics and relationship to the source file should be documented."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-023",
+            "en": "Case LF-LAB-023"
+          },
+          "text": {
+            "fr": "Le banc effectue un aller-retour en mémoire d'un petit texte Unicode fictif, encodé en UTF-8. Il contrôle l'égalité des octets après lecture et la correspondance avec le texte initial.",
+            "en": "The bench performs an in-memory round trip of a small fictional Unicode text encoded as UTF-8. It checks byte equality after reading and correspondence with the initial text."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Conservation durable",
+            "en": "Long-term preservation"
+          },
+          "text": {
+            "fr": "La fixité ne suffit pas à garantir la lisibilité future. Une politique de conservation doit aussi prendre en compte les formats, les métadonnées et les copies. Les opérations de migration doivent être distinguées des vérifications d'intégrité.",
+            "en": "Fixity alone does not ensure future readability. Preservation policy must also address formats, metadata and copies. Migration operations should be distinguished from integrity checks."
+          },
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Contrôle en mémoire ; aucune migration ou conservation de collection physique.",
+        "en": "In-memory check; no migration or physical collection preservation."
+      },
+      "sources": [
+        {
+          "title": "Library of Congress — Data Integrity Management",
+          "url": "https://www.loc.gov/programs/digital-collections-management/inventory-and-custody/data-integrity-management/"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "craft/gallery",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-064",
+      "slug": "archivage-scientifique-versions",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Archivage scientifique et documentation matérielle versionnée",
+        "en": "Scientific archiving and versioned material documentation"
+      },
+      "description": {
+        "fr": "Relier des descriptions successives à un identifiant stable.",
+        "en": "Linking successive descriptions to a stable identifier."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Historique des notices",
+            "en": "Record history"
+          },
+          "text": {
+            "fr": "Une description patrimoniale peut évoluer avec les observations et corrections. Conserver l'identifiant de l'objet documentaire et les versions de sa notice permet de citer un état précis, sans assimiler la modification d'un fichier à celle d'un objet physique.",
+            "en": "A heritage description may evolve with observations and corrections. Retaining the documentary object's identifier and record versions allows a precise state to be cited without equating a file change with a physical object change."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Cas LF-LAB-024",
+            "en": "Case LF-LAB-024"
+          },
+          "text": {
+            "fr": "Une archive fictive contient une notice v1 et une notice v2 du même identifiant P. Après sérialisation JSON et lecture, le banc vérifie que les deux versions sont conservées et que v1 reste récupérable avec sa valeur initiale.",
+            "en": "A fictional archive contains records v1 and v2 of identifier P. After JSON serialization and reading, the bench checks that both versions are retained and v1 remains retrievable with its initial value."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Intégration",
+            "en": "Integration"
+          },
+          "text": {
+            "fr": "Les notices, leurs références et les résultats de calcul doivent rester distincts mais reliés. Un registre versionné permet de vérifier les relations internes ; la validité historique et scientifique exige toujours l'examen des sources et, selon le cas, des mesures indépendantes.",
+            "en": "Records, references and computational results should remain distinct but linked. A versioned registry enables internal relationship checks; historical and scientific validity still requires source examination and, where appropriate, independent measurements."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        }
+      ],
+      "limits": {
+        "fr": "Archive synthétique locale ; aucune authentification d'objet ni archivage certifié.",
+        "en": "Local synthetic archive; no object authentication or certified archiving."
+      },
+      "sources": [
+        {
+          "title": "Library of Congress — Data Integrity Management",
+          "url": "https://www.loc.gov/programs/digital-collections-management/inventory-and-custody/data-integrity-management/"
+        },
+        {
+          "title": "DataCite — Connecting to Works",
+          "url": "https://support.datacite.org/docs/connecting-to-works"
+        }
+      ],
+      "related": [
+        "craft/history",
+        "research/methodology",
+        "notes/lab"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
     }
   ]
 }

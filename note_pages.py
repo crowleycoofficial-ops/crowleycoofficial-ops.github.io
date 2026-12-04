@@ -56,3 +56,36 @@ def render(l,n,b,data,d,local,url,base):
     body+=f'</ul><a class="button ghost" href="{h(local(d,l+"/notes"))}">{"Toutes les notes" if fr else "All notes"} ↗</a></article>'
     schema={'@type':'Article','@id':url(l,route)+'#article','headline':n['title'][l],'description':n['description'][l],'inLanguage':l,'url':url(l,route),'mainEntityOfPage':url(l,route),'datePublished':n['date'],'version':n['version'],'identifier':n['id'],'publisher':{'@type':'Organization','name':'Lux Ferox','url':base},'author':{'@type':'Organization','name':'Lux Ferox','url':base},'about':{'@id':url('fr',bookroute)+'#work'},'citation':[{'@type':'CreativeWork','name':s['title'],'url':s['url']} for s in n['sources']]}
     return body,schema
+
+def audit(out,data,books,report,public,corpus,urls,base):
+    """Check internal documentary relationships; not external reference availability."""
+    notes=data['notes']
+    by_id={n['id']:n for n in notes}
+    by_book={b['slug']:b for b in books}
+    assert len(notes)==len(by_id)
+    assert len(urls)==len(set(urls)), 'duplicate sitemap URL'
+    entries={p['id']:p for p in public['entries']}
+    passages={p['id']:p for p in corpus['passages']}
+    assert len(report['cases'])==report['total']==report['passed']
+    assert len({c['id'] for c in report['cases']})==report['total']
+    for n in notes:
+        route='notes/'+n['slug']
+        book=by_book[n['book']]
+        assert sum(x['route']==route for x in book['internal'])==1,n['id']
+        assert entries[n['id'].lower()]['route']==route,n['id']
+        for i,s in enumerate(n['sections'],1):
+            p=passages[n['id'].lower()+'-'+str(i)]
+            assert p['route']==route and p['anchor']=='part-'+str(i),n['id']
+            assert p['text']==s['text'],n['id']
+        for l in ('fr','en'):
+            here=base+l+'/'+route+'/'
+            assert here in urls,here
+            page=(out/l/route/'index.html').read_text(encoding='utf-8')
+            assert 'href="'+here+'"' in page and 'id="part-1"' in page,n['id']
+            for i in range(1,len(n['sources'])+1):
+                assert 'id="ref-'+str(i)+'"' in page,n['id']
+    for case in report['cases']:
+        n=by_id[case['note']]
+        assert 'notes/lab' in n['related'],case['id']
+        assert any(case['id'] in s['title'][l] for s in n['sections'] for l in ('fr','en')),case['id']
+    print(f'PASS: editorial audit — {len(notes)} notes, {2*len(notes)} bilingual pages, {sum(len(n["sections"]) for n in notes)} passages, {report["total"]} lab references.')

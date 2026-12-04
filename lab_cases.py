@@ -72,7 +72,28 @@ def run():
     check(15,{'x':[int(a) for a in x],'y':[int(b) for b in y]},[str(slope),str(intercept),[str(b-slope*a-intercept) for a,b in zip(x,y)]],['3','2',['0']*5])
     rh=[45,50,None,55,50]; valid=[v for v in rh if v is not None]
     check(16,rh,{'available':len(valid),'missing':rh.count(None),'mean':statistics.mean(valid),'range_pp':max(valid)-min(valid)},{'available':4,'missing':1,'mean':50,'range_pp':10})
-    report={'schema_version':'1.0','suite_version':'1.1','scope':'Educational deterministic calculations, synthetic inputs except standard hash vector; not physical measurements.','python_version':sys.version.split()[0],'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['status']=='PASS' for c in cases),'total':len(cases),'cases':cases}
+    # Campaign VIII: cross-checks, documentary robustness and preservation.
+    n=20
+    check(17,{'n':n},[sum(range(1,n+1)),n*(n+1)//2],[210,210])
+    a=b'abc'; b=b'abd'
+    ha=hashlib.sha256(a).hexdigest(); hb=hashlib.sha256(b).hexdigest()
+    check(18,{'ascii':['abc','abd']},[ha!=hb,ha==hashlib.sha256(a).hexdigest()],[True,True])
+    records=[{'title':'A','date':'2020'},{'title':'B','date':None},{'title':None,'date':'2021'},{'title':'D','date':None}]
+    check(19,records,[str(Q(sum(bool(r[k]) for r in records),len(records))) for k in ('title','date')],['3/4','1/2'])
+    refs=[('A',1),('A',2),('A',1)]
+    check(20,refs,[len(set(refs)),len(refs)-len(set(refs))],[2,1])
+    series=[[1,2,3,4,5],[1,2,3,4,50]]
+    check(21,series,[[statistics.mean(s),statistics.median(s)] for s in series],[[3,3],[12,3]])
+    samples=[0,2,None,4]; valid=[x for x in samples if x is not None]
+    check(22,samples,[len(valid),valid.count(0),statistics.mean(valid),str(Q(samples.count(None),len(samples)))],[3,1,2,'1/4'])
+    import io
+    text='Échantillon — α'; raw=text.encode('utf-8'); stream=io.BytesIO(raw)
+    restored=stream.read()
+    check(23,{'text':text,'encoding':'utf-8'},[restored==raw,restored.decode('utf-8')==text],[True,True])
+    archive=[{'id':'P','version':1,'value':'initial'},{'id':'P','version':2,'value':'revised'}]
+    restored=json.loads(json.dumps(archive,ensure_ascii=False))
+    check(24,archive,[[r['version'] for r in restored],next(r['value'] for r in restored if r['id']=='P' and r['version']==1)],[[1,2],'initial'])
+    report={'schema_version':'1.0','suite_version':'1.2','scope':'Educational deterministic calculations, synthetic inputs except standard hash vector; not physical measurements.','python_version':sys.version.split()[0],'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['status']=='PASS' for c in cases),'total':len(cases),'cases':cases}
     return report
 
 def publish(out):

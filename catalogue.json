@@ -360,6 +360,20 @@
             "fr": "Complexité empirique et validation arithmétique",
             "en": "Empirical complexity and arithmetic validation"
           }
+        },
+        {
+          "route": "notes/validation-croisee-regression",
+          "title": {
+            "fr": "Validation croisée et tests de régression",
+            "en": "Cross-checking and regression tests"
+          }
+        },
+        {
+          "route": "notes/tracabilite-calcul-artefacts",
+          "title": {
+            "fr": "Traçabilité computationnelle et intégrité des artefacts",
+            "en": "Computational traceability and artifact integrity"
+          }
         }
       ],
       "related": [
@@ -662,6 +676,20 @@
             "fr": "Visualisation des relations de citation",
             "en": "Visualization of citation relationships"
           }
+        },
+        {
+          "route": "notes/synthese-bibliometrique-couverture",
+          "title": {
+            "fr": "Synthèse bibliométrique et couverture documentaire",
+            "en": "Bibliometric synthesis and documentary coverage"
+          }
+        },
+        {
+          "route": "notes/provenance-relations-documentaires",
+          "title": {
+            "fr": "Provenance et relations documentaires versionnées",
+            "en": "Provenance and versioned documentary relationships"
+          }
         }
       ]
     },
@@ -870,6 +898,20 @@
             "fr": "Identité de Parseval et cohérence numérique",
             "en": "Parseval identity and numerical consistency"
           }
+        },
+        {
+          "route": "notes/robustesse-statistique-mediane",
+          "title": {
+            "fr": "Robustesse statistique et valeurs atypiques",
+            "en": "Statistical robustness and outliers"
+          }
+        },
+        {
+          "route": "notes/biais-donnees-manquantes",
+          "title": {
+            "fr": "Biais de données manquantes et limites de mesure",
+            "en": "Missing-data bias and measurement limitations"
+          }
         }
       ]
     },
@@ -1035,6 +1077,20 @@
           "title": {
             "fr": "Séries climatiques et conservation préventive",
             "en": "Climate series and preventive conservation"
+          }
+        },
+        {
+          "route": "notes/conservation-integrite-numerique",
+          "title": {
+            "fr": "Conservation numérique et contrôle d'intégrité",
+            "en": "Digital preservation and integrity checking"
+          }
+        },
+        {
+          "route": "notes/archivage-scientifique-versions",
+          "title": {
+            "fr": "Archivage scientifique et documentation matérielle versionnée",
+            "en": "Scientific archiving and versioned material documentation"
           }
         }
       ],
