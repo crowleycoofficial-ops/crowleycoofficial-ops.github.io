@@ -1,5 +1,5 @@
 {
-  "version": "0.3.32",
+  "version": "0.3.33",
   "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
@@ -9485,6 +9485,118 @@
         {
           "title": "IPSJ Computer Museum — Early Computers",
           "url": "https://museum.ipsj.or.jp/en/computer/dawn/"
+        },
+        {
+          "title": "Computer History Museum — Microprocessor integrates CPU function onto a single chip",
+          "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+        },
+        {
+          "title": "Computer History Museum — Second-generation microprocessors",
+          "url": "https://www.computerhistory.org/revolution/digital-logic/12/284"
+        },
+        {
+          "title": "Computer History Museum — Personal computers",
+          "url": "https://www.computerhistory.org/revolution/personal-computers/17/304"
+        },
+        {
+          "title": "IPSJ Computer Museum — Personal computers: brief history",
+          "url": "https://museum.ipsj.or.jp/en/computer/personal/history.html"
+        },
+        {
+          "title": "MIT OCW — Computation Structures",
+          "url": "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/"
+        },
+        {
+          "title": "Intel — Intel 64 and IA-32 software developer manuals",
+          "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html?wapkw=Manuals"
+        },
+        {
+          "title": "Arm — Cortex-M resources",
+          "url": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/cortex-m-resources"
+        },
+        {
+          "title": "RISC-V — Ratified Specifications Library",
+          "url": "https://docs.riscv.org/reference/home/"
+        },
+        {
+          "title": "OpenPOWER — Instruction Set Architecture",
+          "url": "https://openpowerfoundation.org/specifications/isa/"
+        },
+        {
+          "title": "SPARC International — Technical Documents",
+          "url": "https://sparc.org/technical-documents/"
+        },
+        {
+          "title": "PCI-SIG — Specifications",
+          "url": "https://pcisig.com/specifications"
+        },
+        {
+          "title": "JEDEC — Standards organization",
+          "url": "https://www.jedec.org/"
+        },
+        {
+          "title": "UEFI Forum — Specifications",
+          "url": "https://uefi.org/specifications"
+        },
+        {
+          "title": "coreboot — Documentation",
+          "url": "https://doc.coreboot.org/"
+        },
+        {
+          "title": "GHDL — Documentation",
+          "url": "https://ghdl.github.io/ghdl/"
+        },
+        {
+          "title": "Yosys — Introduction",
+          "url": "https://github.com/YosysHQ/yosys/blob/main/docs/source/introduction.rst"
+        },
+        {
+          "title": "nextpnr — Source and documentation",
+          "url": "https://github.com/YosysHQ/nextpnr"
+        },
+        {
+          "title": "Ben Eater — 8-bit computer schematics",
+          "url": "https://eater.net/8bit/schematics"
+        },
+        {
+          "title": "Ben Eater — Computer bus",
+          "url": "https://eater.net/8bit/bus"
+        },
+        {
+          "title": "Gigatron TTL microcomputer",
+          "url": "https://gigatronttl.eu/"
+        },
+        {
+          "title": "RC2014 Classic II",
+          "url": "https://rc2014.co.uk/rc2014-classic-ii/"
+        },
+        {
+          "title": "Open Compute Project — Server",
+          "url": "https://www.opencompute.org/projects/server/"
+        },
+        {
+          "title": "Arduino — UNO R3",
+          "url": "https://docs.arduino.cc/hardware/uno-rev3/"
+        },
+        {
+          "title": "Raspberry Pi — Getting started",
+          "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html"
+        },
+        {
+          "title": "MiSTer — Main repository and wiki",
+          "url": "https://github.com/MiSTer-devel/Main_MiSTer/"
+        },
+        {
+          "title": "Science Museum Group — Apple II micro computer, 1977",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co522713/apple-ii-micro-computer-1977"
+        },
+        {
+          "title": "Science Museum Group — Sinclair ZX 80 Microcomputer",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co62316"
+        },
+        {
+          "title": "Science Museum Group — IBM PC Model 5150 with printer",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co63961/ibm-pc-model-5150-with-printer-personal-computer"
         }
       ],
       "sections": [
@@ -9827,6 +9939,101 @@
             104,
             103,
             107
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIV. 1971–1974 : les premiers microprocesseurs",
+            "en": "XXIV. 1971–1974: early microprocessors"
+          },
+          "body": {
+            "fr": "Le 4004, puis le 8008 et le 8080 documentent l'intégration progressive des fonctions de calcul sur puce. Le système nécessite toujours des circuits associés. Les archives distinguent conception, réalisation et introduction commerciale.",
+            "en": "The 4004, then 8008 and 8080 document integration of computing functions onto a chip. The system still requires supporting circuitry. Archives distinguish design, implementation and commercial introduction."
+          },
+          "refs": [
+            109,
+            110
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXV. 1974–1979 : diversification des architectures",
+            "en": "XXV. 1974–1979: architecture diversification"
+          },
+          "body": {
+            "fr": "Les 6800, 6502, Z80 et 68000 illustrent différentes réponses à la demande de micro-ordinateurs. Les architectures et prix ouvrent des marchés distincts ; les archives japonaises montrent également des lignées locales.",
+            "en": "The 6800, 6502, Z80 and 68000 illustrate different responses to demand for microcomputers. Architectures and prices open distinct markets; Japanese archives also document local lines."
+          },
+          "refs": [
+            109,
+            110,
+            112
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVI. 1975–1985 : micro-informatique domestique",
+            "en": "XXVI. 1975–1985: home computing"
+          },
+          "body": {
+            "fr": "Altair, Apple, Commodore et Sinclair documentent différentes modalités de construction et diffusion. La machine Apple II de 1977 et le Sinclair ZX80 de 1980 sont des témoins matériels conservés au Science Museum Group.",
+            "en": "Altair, Apple, Commodore and Sinclair document different ways of building and distributing computers. The 1977 Apple II and 1980 Sinclair ZX80 are physical witnesses held by the Science Museum Group."
+          },
+          "refs": [
+            17,
+            134,
+            135,
+            111
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVII. 1981 : IBM PC et architecture extensible",
+            "en": "XXVII. 1981: IBM PC and expandable architecture"
+          },
+          "body": {
+            "fr": "L'IBM PC 5150 est introduit en 1981 ; l'exemplaire conservé, fabriqué à Greenock en 1983, comprend périphériques, supports et manuels. La distinction entre date de lancement et date de fabrication est conservée.",
+            "en": "IBM PC 5150 is introduced in 1981; the preserved unit made in Greenock in 1983 includes peripherals, media and manuals. Launch and manufacturing dates are distinguished."
+          },
+          "refs": [
+            136,
+            17
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXVIII. De la compatibilité à l'ouverture des ISA",
+            "en": "XXVIII. From compatibility to open ISAs"
+          },
+          "body": {
+            "fr": "Les manuels Intel, Arm, SPARC, Power et RISC-V permettent de comparer des contrats architecturaux sans supposer que toutes les implémentations sont ouvertes. L'ouverture de l'ISA ne garantit ni l'ouverture du micrologiciel ni celle de la fabrication.",
+            "en": "Intel, Arm, SPARC, Power and RISC-V manuals support comparison of architectural contracts without assuming all implementations are open. Open ISA does not guarantee open firmware or fabrication."
+          },
+          "refs": [
+            114,
+            115,
+            118,
+            117,
+            116
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIX. Le homebrew matériel et la logique programmable",
+            "en": "XXIX. Hardware homebrew and programmable logic"
+          },
+          "body": {
+            "fr": "Les projets Ben Eater, Gigatron et RC2014 perpétuent l'expérimentation sur circuits réels ; les outils GHDL, Yosys et nextpnr documentent une autre voie de réalisation. MiSTer illustre la reconstruction sur FPGA, distincte de la conservation des machines originales.",
+            "en": "Ben Eater, Gigatron and RC2014 projects continue experimentation on physical circuits; GHDL, Yosys and nextpnr document another implementation path. MiSTer illustrates FPGA recreation, distinct from preserving original machines."
+          },
+          "refs": [
+            126,
+            128,
+            129,
+            123,
+            124,
+            125,
+            133
           ]
         }
       ]
