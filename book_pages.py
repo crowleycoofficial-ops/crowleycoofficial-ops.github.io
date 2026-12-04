@@ -29,13 +29,16 @@ def publish_covers(root,out,books):
             continue
         if pack.stat().st_size>10_000_000:
             raise ValueError('Cover pack exceeds size limit')
-        expected={spec[lang]['file'] for lang in ('fr','en')}
+        languages=[lang for lang in ('fr','en') if lang in spec]
+        if not languages:
+            raise ValueError('Cover pack has no languages')
+        expected={spec[lang]['file'] for lang in languages}
         with ZipFile(pack) as archive:
             entries=archive.infolist()
             if len(entries)!=len(expected) or {i.filename for i in entries}!=expected or sum(i.file_size for i in entries)>10_000_000:
                 raise ValueError('Unexpected cover pack inventory')
             images={}
-            for lang in ('fr','en'):
+            for lang in languages:
                 item=spec[lang]; name=item['file']
                 if not re.fullmatch(r'[a-z0-9-]+[.]webp',name):
                     raise ValueError('Invalid cover filename')
@@ -60,8 +63,9 @@ def cover_markup(l,book,lang,d,local):
     name=book['title'][lang]
     if book.get('subtitle'):
         name+=' — '+book['subtitle'][lang]
-    label=('Couverture Kindle : ' if l=='fr' else 'Kindle cover: ')+name
-    return f'<figure style="margin:0 0 1rem"><img src="{src}" alt="{h(label)}" width="1570" height="2048" loading="lazy" decoding="async" style="display:block;width:100%;max-width:320px;height:auto;margin-inline:auto;object-fit:contain"></figure>'
+    item=book['covers'][lang]
+    label=(('Couverture Kindle : ' if l=='fr' else 'Kindle cover: ') if item.get('format')=='kindle' else ('Couverture : ' if l=='fr' else 'Cover: '))+name
+    return f'<figure style="margin:0 0 1rem"><img src="{src}" alt="{h(label)}" width="{int(item["width"])}" height="{int(item["height"])}" loading="lazy" decoding="async" style="display:block;width:100%;max-width:320px;height:auto;margin-inline:auto;object-fit:contain"></figure>'
 
 def render_catalogue(l,books,d,local):
     fr=l=='fr'; cards=[]
@@ -127,7 +131,8 @@ def render_book(l,b,d,local,url,identity):
             size=str(e['file_size_mb']).replace('.',',') if fr else str(e['file_size_mb'])
             details+=f'<p>{size} {"Mo" if fr else "MB"} · {"Lecteur d’écran pris en charge" if fr else "Screen reader supported"}</p>'
         cover=''
-        if fmt=='kindle':
+        cover_format=b.get('covers',{}).get(el,{}).get('format')
+        if el in b.get('_published_covers',{}) and (fmt==cover_format if cover_format else not fmt):
             cover=cover_markup(l,b,el,d,local)
             path=b.get('_published_covers',{}).get(el)
             if path:
@@ -141,6 +146,8 @@ def render_book(l,b,d,local,url,identity):
             assert re.fullmatch(r'[A-Z0-9]{10}',a['asin'])
             body+=f'<a class="button" href="{h(a["url"])}">Amazon · {h(a["asin"])} ↗</a>'
         body+='</div>'
+    if b.get('cover_note'):
+        body+=f'<p class="muted">{h(b["cover_note"][l])}</p>'
     if b.get('metadata_source'):
         body+=f'<p class="muted">{h(b["metadata_source"][l])}</p>'
     body+='</section>'
