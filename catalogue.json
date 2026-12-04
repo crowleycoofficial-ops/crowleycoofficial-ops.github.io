@@ -262,6 +262,20 @@
             "fr": "Publications et recherche indépendante",
             "en": "Publications and independent research"
           }
+        },
+        {
+          "route": "notes/canonicalisation-signatures",
+          "title": {
+            "fr": "Canonicalisation, signature et intégrité des données",
+            "en": "Canonicalization, signatures and data integrity"
+          }
+        },
+        {
+          "route": "notes/transition-post-quantique",
+          "title": {
+            "fr": "Cryptographie post-quantique : primitives et migration",
+            "en": "Post-quantum cryptography: primitives and migration"
+          }
         }
       ],
       "related": [
@@ -466,6 +480,20 @@
             "fr": "Publications et recherche indépendante",
             "en": "Publications and independent research"
           }
+        },
+        {
+          "route": "notes/archives-renseignement",
+          "title": {
+            "fr": "Archives du renseignement : institutions et provenance",
+            "en": "Intelligence archives: institutions and provenance"
+          }
+        },
+        {
+          "route": "notes/declassification-lacunes",
+          "title": {
+            "fr": "Déclassification, lacunes et limites des sources",
+            "en": "Declassification, gaps and source limitations"
+          }
         }
       ]
     },
@@ -576,6 +604,20 @@
             "fr": "Publications et recherche indépendante",
             "en": "Publications and independent research"
           }
+        },
+        {
+          "route": "notes/uap-qualite-donnees",
+          "title": {
+            "fr": "UAP : qualité des données et limites de l’identification",
+            "en": "UAP: data quality and limits of identification"
+          }
+        },
+        {
+          "route": "notes/uap-rapports-institutionnels",
+          "title": {
+            "fr": "UAP : comparer les rapports institutionnels",
+            "en": "UAP: comparing institutional reports"
+          }
         }
       ]
     },
@@ -643,6 +685,20 @@
           "title": {
             "fr": "Publications et recherche indépendante",
             "en": "Publications and independent research"
+          }
+        },
+        {
+          "route": "notes/documentation-fouets-patrimoine",
+          "title": {
+            "fr": "Le fouet comme objet de patrimoine : documentation et provenance",
+            "en": "The whip as a heritage object: documentation and provenance"
+          }
+        },
+        {
+          "route": "notes/conservation-cuirs",
+          "title": {
+            "fr": "Cuirs et patrimoine : principes de conservation préventive",
+            "en": "Leather and heritage: preventive conservation principles"
           }
         }
       ],

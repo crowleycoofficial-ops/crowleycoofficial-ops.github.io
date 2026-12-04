@@ -27,6 +27,9 @@ def write_corpus(out,craft,history,research,data):
         add(f'method-{i}','method',p['title'],p['body'],'research/methodology',f'method-{i}',[dict(title='Public repository index',url=research['source'])])
     for p in data['books']:
         add('book-'+p['slug'],'book',p['title'],p['description'],'books/'+p['slug'],context={'fr':'Notice de catalogue, pas le texte du livre','en':'Catalogue description, not the book text'})
+    for n in data.get('notes',[]):
+        for i,s in enumerate(n['sections'],1):
+            add(n['id'].lower()+'-'+str(i),'note',s['title'],s['text'],'notes/'+n['slug'],'part-'+str(i),[n['sources'][j-1] for j in s['refs']],status={'fr':'Synthèse éditoriale','en':'Editorial synthesis'},context=n['title'])
     assert len({p['id'] for p in passages})==len(passages)
     payload=dict(schema_version='1.0',corpus_version=history['version'],mode='extractive',passages=passages)
     (out/'assistant-corpus.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -37,7 +40,7 @@ def render(l,local,d):
     title='Assistant documentaire' if fr else 'Documentary assistant'
     examples=['Que documente le dossier Carter 333 ?','Comment la taillanderie de Sheffield était-elle organisée ?','Quelle est la portée de la borne de Landauer dans AGI Lux Ferox ?','Que sait-on du Sutra du Diamant ?'] if fr else ['What does Carter file 333 document?','How was the Sheffield tool industry organised?','What is the scope of the Landauer bound in AGI Lux Ferox?','What is known about the Diamond Sutra?']
     chips=''.join(f'<button type="button" class="button ghost" data-example="{h(x)}">{h(x)}</button>' for x in examples)
-    labels=[('','Tous les domaines' if fr else 'All domains'),('history','Histoire des métiers' if fr else 'Craft history'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)')]
+    labels=[('','Tous les domaines' if fr else 'All domains'),('history','Histoire des métiers' if fr else 'Craft history'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)'),('note','Notes éditoriales' if fr else 'Editorial notes')]
     opts=''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in labels)
     note='Mode documentaire extractif : recherche classée et extraits textuels exacts, sans modèle génératif. Corpus public uniquement. Les sources citées sont celles du dossier ; elles ne sont pas consultées en direct.' if fr else 'Extractive documentary mode: ranked retrieval and exact text excerpts, without a generative model. Public corpus only. Cited sources come from the dossier; they are not retrieved live.'
     return f'''<section class="section assistant-shell" data-assistant data-corpus="{h(local(d,'assistant-corpus.json'))}" data-manifest="{h(local(d,'data-manifest.json'))}" data-root="{h(local(d,l))}">

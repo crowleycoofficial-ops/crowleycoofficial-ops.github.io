@@ -1,0 +1,604 @@
+{
+  "schema_version": "1.0",
+  "publisher": "Lux Ferox",
+  "scope": {
+    "fr": "Notes de synthèse éditoriale originales, non extraites des ouvrages et sans évaluation par les pairs revendiquée.",
+    "en": "Original editorial synthesis notes, not book excerpts and not claimed to be peer reviewed."
+  },
+  "notes": [
+    {
+      "id": "LF-NOT-001",
+      "slug": "canonicalisation-signatures",
+      "book": "daemon",
+      "title": {
+        "fr": "Canonicalisation, signature et intégrité des données",
+        "en": "Canonicalization, signatures and data integrity"
+      },
+      "description": {
+        "fr": "Pourquoi une donnée signée exige une représentation définie et une interprétation contrôlée.",
+        "en": "Why signed data requires a defined representation and controlled interpretation."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "L’objet signé",
+            "en": "The signed object"
+          },
+          "text": {
+            "fr": "Deux documents JSON peuvent exprimer les mêmes valeurs tout en présentant des octets différents : ordre des propriétés, espaces ou représentation numérique. Le RFC 8785 définit JCS pour obtenir une représentation déterministe dans son domaine d’application. Le RFC 8032 décrit EdDSA, une famille de signatures numériques. Les deux fonctions répondent à des problèmes distincts.",
+            "en": "Two JSON documents may express the same values but have different bytes: property order, whitespace or numeric representation. RFC 8785 specifies JCS for deterministic representation within its domain. RFC 8032 describes EdDSA digital signatures. These functions solve distinct problems."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Portée d’une preuve cryptographique",
+            "en": "Scope of cryptographic evidence"
+          },
+          "text": {
+            "fr": "Une signature valide atteste une relation entre un message, une signature et une clé publique selon un algorithme donné. La confiance accordée à cette clé et la vérité d’une assertion signée restent des questions indépendantes. La politique de traitement des entrées doit également être documentée : JCS ne réalise pas de normalisation Unicode implicite.",
+            "en": "A valid signature establishes a relationship between a message, signature and public key under a given algorithm. Trust in that key and the truth of a signed assertion remain separate questions. Input-handling policy must also be documented: JCS does not implicitly normalize Unicode."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Lecture critique d’une architecture",
+            "en": "Critical reading of an architecture"
+          },
+          "text": {
+            "fr": "Une analyse de conception doit distinguer format de données, identité, autorisation et règles d’interprétation. Un résultat de vérification ne suffit pas à démontrer que l’action représentée est légitime. Une documentation robuste indique les hypothèses, les entrées rejetées et les conditions dans lesquelles la conclusion cesse d’être valide.",
+            "en": "A design review should distinguish data format, identity, authorization and interpretation rules. A verification result alone cannot establish that the represented action is legitimate. Robust documentation identifies assumptions, rejected inputs and conditions under which the conclusion no longer holds."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Note conceptuelle ; aucun audit de sécurité ni résultat expérimental du système DÆMON n’est présenté ici.",
+        "en": "Conceptual note; no security audit or experimental result for the DÆMON system is presented."
+      },
+      "sources": [
+        {
+          "title": "RFC 8785 — JSON Canonicalization Scheme",
+          "url": "https://www.rfc-editor.org/rfc/rfc8785.html"
+        },
+        {
+          "title": "RFC 8032 — EdDSA",
+          "url": "https://www.rfc-editor.org/info/rfc8032/"
+        }
+      ],
+      "related": [
+        "technology/daemon",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-002",
+      "slug": "transition-post-quantique",
+      "book": "daemon",
+      "title": {
+        "fr": "Cryptographie post-quantique : primitives et migration",
+        "en": "Post-quantum cryptography: primitives and migration"
+      },
+      "description": {
+        "fr": "Distinguer encapsulation de clé, signatures et transition d’architecture.",
+        "en": "Distinguishing key encapsulation, signatures and architectural transition."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Trois familles normalisées",
+            "en": "Three standardized algorithms"
+          },
+          "text": {
+            "fr": "Le NIST a publié en août 2024 les FIPS 203, 204 et 205. ML-KEM sert à établir un secret partagé par encapsulation ; ML-DSA et SLH-DSA sont des mécanismes de signature. Un KEM n’est donc pas une signature, et son usage ne remplace pas l’authentification.",
+            "en": "NIST published FIPS 203, 204 and 205 in August 2024. ML-KEM establishes a shared secret through encapsulation; ML-DSA and SLH-DSA are signature schemes. A KEM is not a signature and does not replace authentication."
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "La migration comme problème de système",
+            "en": "Migration as a systems problem"
+          },
+          "text": {
+            "fr": "La transition ne concerne pas seulement les algorithmes. Les inventaires de dépendances, les formats de clés et de certificats, les contraintes mémoire, la compatibilité des protocoles et les procédures de mise à jour font partie du périmètre. Une architecture doit pouvoir expliquer quelles données et quelles opérations dépendent de chaque primitive.",
+            "en": "Migration involves more than algorithms. Dependency inventories, key and certificate formats, memory constraints, protocol compatibility and update procedures are part of the scope. An architecture should explain which data and operations depend on each primitive."
+          },
+          "refs": [
+            4
+          ]
+        },
+        {
+          "title": {
+            "fr": "Critères de comparaison",
+            "en": "Comparison criteria"
+          },
+          "text": {
+            "fr": "Pour comparer deux solutions, il faut préciser le modèle de menace, le contexte d’utilisation et les métriques retenues : taille des objets cryptographiques, latence, consommation et interopérabilité. Les résultats d’un banc d’essai ne constituent pas une preuve générale de sécurité.",
+            "en": "Comparing solutions requires a defined threat model, deployment context and metrics: cryptographic object sizes, latency, resource consumption and interoperability. Benchmark results are not a general security proof."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Présentation des normes et enjeux de conception, sans prétention de conformité certifiée ni de sécurité absolue.",
+        "en": "Overview of standards and design issues, without claims of certified compliance or absolute security."
+      },
+      "sources": [
+        {
+          "title": "NIST FIPS 203 — ML-KEM",
+          "url": "https://csrc.nist.gov/pubs/fips/203/final"
+        },
+        {
+          "title": "NIST FIPS 204 — ML-DSA",
+          "url": "https://csrc.nist.gov/pubs/fips/204/final"
+        },
+        {
+          "title": "NIST FIPS 205 — SLH-DSA",
+          "url": "https://csrc.nist.gov/pubs/fips/205/final"
+        },
+        {
+          "title": "NIST — Post-Quantum Cryptography project",
+          "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+        }
+      ],
+      "related": [
+        "technology/daemon"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-003",
+      "slug": "archives-renseignement",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Archives du renseignement : institutions et provenance",
+        "en": "Intelligence archives: institutions and provenance"
+      },
+      "description": {
+        "fr": "Lire les documents historiques à partir de leur contexte de production et de conservation.",
+        "en": "Reading historical records in their production and custody context."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Le fonds avant le document",
+            "en": "The collection before the document"
+          },
+          "text": {
+            "fr": "Les National Archives américaines présentent les fonds du renseignement par organismes et ensembles documentaires. Une pièce isolée ne suffit pas à restituer le mandat de son producteur : son classement, sa date et les relations avec les autres pièces renseignent sur sa fonction initiale.",
+            "en": "The US National Archives describe intelligence records by agency and collection. An isolated document cannot reconstruct the mandate of its creator: classification within the collection, date and relationships with other records help establish its original function."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Une archive n’est pas un échantillon neutre",
+            "en": "An archive is not a neutral sample"
+          },
+          "text": {
+            "fr": "Les règles de conservation et de déclassification influencent le corpus accessible. La salle de lecture FOIA de la CIA constitue une autre voie de consultation, mais une collection publiée ne peut être présumée exhaustive. Les différences de couverture documentaire doivent être signalées avant toute comparaison d’institutions.",
+            "en": "Retention and declassification rules shape the available corpus. The CIA FOIA Reading Room offers another route to records, but a released collection cannot be assumed exhaustive. Differences in documentary coverage should be stated before comparing institutions."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Notice minimale",
+            "en": "Minimum record"
+          },
+          "text": {
+            "fr": "Pour une étude comparative, conserver le producteur, le destinataire lorsqu’il est connu, la date du document, le fonds, la cote, le lien et la date de consultation. Séparer le résumé du document de l’interprétation proposée évite de transformer une hypothèse historique en donnée primaire.",
+            "en": "For comparative research, retain the creator, recipient when known, document date, collection, reference number, link and access date. Separating a document summary from its interpretation prevents a historical hypothesis from becoming primary data."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Méthode documentaire générale ; les collections citées ne représentent pas la totalité du renseignement mondial.",
+        "en": "General documentary method; these collections do not represent the entirety of global intelligence."
+      },
+      "sources": [
+        {
+          "title": "NARA — The Intelligence Community",
+          "url": "https://www.archives.gov/research/intelligence"
+        },
+        {
+          "title": "CIA — FOIA Electronic Reading Room",
+          "url": "https://www.cia.gov/readingroom/"
+        }
+      ],
+      "related": [
+        "research/methodology",
+        "library"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-004",
+      "slug": "declassification-lacunes",
+      "book": "rocket-beast-complex",
+      "title": {
+        "fr": "Déclassification, lacunes et limites des sources",
+        "en": "Declassification, gaps and source limitations"
+      },
+      "description": {
+        "fr": "Comment interpréter les absences dans un corpus d’archives publiques.",
+        "en": "How to interpret absences in a public archival corpus."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Plusieurs étapes distinctes",
+            "en": "Several distinct stages"
+          },
+          "text": {
+            "fr": "Le National Declassification Center distingue le traitement de documents classifiés et leur mise à disposition. Les listes de dossiers traités peuvent encore signaler des restrictions ou la nécessité d’examens complémentaires. Déclassification et accès effectif ne sont donc pas synonymes.",
+            "en": "The National Declassification Center distinguishes processing classified records from public availability. Lists of processed records may still indicate restrictions or further reviews. Declassification and effective access are therefore not synonyms."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Traiter les silences",
+            "en": "Handling gaps"
+          },
+          "text": {
+            "fr": "Un résultat de recherche négatif peut correspondre à un document non conservé, non numérisé, mal indexé, restreint ou absent du fonds interrogé. Il faut décrire le périmètre et les limites de recherche avant d’attribuer une signification historique à une absence.",
+            "en": "A negative search result may reflect a record that was not retained, digitized or indexed correctly, is restricted or is absent from the queried collection. Define the search scope and limitations before assigning historical significance to an absence."
+          },
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "title": {
+            "fr": "Une comparaison vérifiable",
+            "en": "A verifiable comparison"
+          },
+          "text": {
+            "fr": "Les chronologies gagnent à distinguer date de l’événement, date de rédaction, date de déclassification et date de publication. Les contradictions apparentes doivent être confrontées à ces temporalités, aux versions des documents et aux mandats des organismes concernés.",
+            "en": "Chronologies should distinguish event date, drafting date, declassification date and publication date. Apparent contradictions should be assessed against these timeframes, document versions and the mandates of the organizations involved."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "L’absence d’un document accessible ne démontre ni l’existence d’un programme secret ni son inexistence.",
+        "en": "The absence of an accessible record establishes neither the existence nor the nonexistence of a secret program."
+      },
+      "sources": [
+        {
+          "title": "NARA — About the National Declassification Center",
+          "url": "https://www.archives.gov/declassification/ndc/about-ndc"
+        },
+        {
+          "title": "NARA — NDC Release Lists",
+          "url": "https://www.archives.gov/declassification/ndc/release-lists"
+        },
+        {
+          "title": "NARA — Declassified Records",
+          "url": "https://www.archives.gov/research/declassification.html"
+        }
+      ],
+      "related": [
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-005",
+      "slug": "uap-qualite-donnees",
+      "book": "agency-wars",
+      "title": {
+        "fr": "UAP : qualité des données et limites de l’identification",
+        "en": "UAP: data quality and limits of identification"
+      },
+      "description": {
+        "fr": "Distinguer observation inexpliquée, mesure et attribution d’origine.",
+        "en": "Distinguishing an unexplained observation, measurement and attribution of origin."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Le constat scientifique",
+            "en": "The scientific finding"
+          },
+          "text": {
+            "fr": "En septembre 2023, le groupe d’étude indépendant de la NASA a publié des recommandations relatives aux données et aux méthodes de recherche sur les UAP. La NASA souligne que la rareté des observations de qualité suffisante limite les conclusions scientifiques sur la nature de ces événements.",
+            "en": "In September 2023, NASA’s independent study team published recommendations on UAP data and research methods. NASA emphasizes that limited high-quality observations constrain scientific conclusions about the nature of these events."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Une mesure possède un contexte",
+            "en": "Measurements have context"
+          },
+          "text": {
+            "fr": "Un signal instrumental ne peut être interprété sans connaître les conditions de mesure, les limites du capteur et les transformations apportées aux données. Une vidéo recompressée et un enregistrement original n’offrent pas nécessairement les mêmes informations. La provenance et l’indépendance des observations doivent être distinguées.",
+            "en": "An instrument signal cannot be interpreted without knowledge of measurement conditions, sensor limitations and transformations applied to the data. A recompressed video and an original recording may not contain the same information. Provenance and independence of observations are distinct properties."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Conclusion proportionnée",
+            "en": "Proportionate conclusions"
+          },
+          "text": {
+            "fr": "Une qualification d’inexpliqué peut être la conséquence d’informations insuffisantes ; elle ne permet pas à elle seule d’inférer une origine. Une fiche documentaire devrait rendre explicites les hypothèses évaluées, les données manquantes et les observations qui permettraient de réviser la conclusion.",
+            "en": "An unexplained classification may result from insufficient information; it does not by itself establish origin. A documentary record should make explicit the hypotheses assessed, missing data and observations that could revise the conclusion."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Aucun cas individuel ni attribution d’origine n’est validé par cette note.",
+        "en": "No individual case or attribution of origin is validated by this note."
+      },
+      "sources": [
+        {
+          "title": "NASA — UAP independent study overview",
+          "url": "https://science.nasa.gov/uap/"
+        },
+        {
+          "title": "NASA — UAP FAQs",
+          "url": "https://science.nasa.gov/uap/faqs/"
+        }
+      ],
+      "related": [
+        "technology/skywatch",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-006",
+      "slug": "uap-rapports-institutionnels",
+      "book": "agency-wars",
+      "title": {
+        "fr": "UAP : comparer les rapports institutionnels",
+        "en": "UAP: comparing institutional reports"
+      },
+      "description": {
+        "fr": "Évaluer la portée d’un rapport sans confondre mandat, source et preuve.",
+        "en": "Assessing the scope of a report without conflating mandate, source and evidence."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Des documents de nature différente",
+            "en": "Documents of different kinds"
+          },
+          "text": {
+            "fr": "Les travaux de la NASA et les produits publics de l’AARO ont des objets distincts. La NASA présente son étude indépendante de 2023 sous l’angle scientifique ; l’AARO publie notamment des rapports historiques et des rapports annuels. Ces catégories ne peuvent pas être comparées sans préciser leurs objectifs et leurs périodes.",
+            "en": "NASA’s work and AARO’s public products have different purposes. NASA presents its 2023 independent study from a scientific perspective; AARO publishes historical and annual reports among other products. These categories cannot be compared without specifying objectives and periods."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Construire une grille de lecture",
+            "en": "Building a reading framework"
+          },
+          "text": {
+            "fr": "Pour chaque document, identifier l’organisme émetteur, la date, le mandat annoncé, le périmètre, la nature des données et les critères de conclusion. Séparer les constats directement étayés par les éléments publiés des assertions institutionnelles dont les données sous-jacentes ne sont pas accessibles.",
+            "en": "For each document, identify the issuing body, date, stated mandate, scope, data types and conclusion criteria. Separate findings directly supported by published evidence from institutional assertions whose underlying data are unavailable."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "Désaccord et vérification",
+            "en": "Disagreement and verification"
+          },
+          "text": {
+            "fr": "Un désaccord entre documents peut provenir de différences de vocabulaire, de corpus ou d’échelle temporelle. La critique doit viser des propositions précises et indiquer les éléments qui pourraient les confirmer ou les contredire, plutôt que présumer la fiabilité ou la mauvaise foi d’une organisation entière.",
+            "en": "Disagreement between documents may arise from differences in vocabulary, corpus or time scale. Criticism should address specific propositions and identify evidence that could support or contradict them, rather than presume the reliability or bad faith of an entire organization."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Cette note compare les catégories de publications ; elle ne constitue pas un audit exhaustif des rapports ni une conclusion sur les UAP.",
+        "en": "This note compares publication categories; it is not an exhaustive audit of reports or a conclusion about UAPs."
+      },
+      "sources": [
+        {
+          "title": "NASA — UAP study overview",
+          "url": "https://science.nasa.gov/uap/"
+        },
+        {
+          "title": "AARO — Congressional/Press Products",
+          "url": "https://www.aaro.mil/Congressional-Press-Products/"
+        }
+      ],
+      "related": [
+        "technology/skywatch",
+        "research/methodology"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-007",
+      "slug": "documentation-fouets-patrimoine",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Le fouet comme objet de patrimoine : documentation et provenance",
+        "en": "The whip as a heritage object: documentation and provenance"
+      },
+      "description": {
+        "fr": "Décrire un objet artisanal sans confondre sa matérialité et ses usages historiques.",
+        "en": "Documenting a crafted object without conflating material properties and historical uses."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Une notice évolutive",
+            "en": "An evolving record"
+          },
+          "text": {
+            "fr": "Le CIDOC de l’ICOM définit la documentation muséale comme une activité de production et de conservation de connaissances liées aux collections. La provenance et l’historique d’un objet peuvent évoluer à mesure que de nouveaux éléments sont disponibles.",
+            "en": "ICOM’s CIDOC defines museum documentation as the production and preservation of knowledge relating to collections. Provenance and object history can evolve as new evidence becomes available."
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "title": {
+            "fr": "Distinguer description et attribution",
+            "en": "Distinguishing description and attribution"
+          },
+          "text": {
+            "fr": "Pour un objet en matières organiques et composites, une notice peut séparer matériaux observés, dimensions, état, marques, contexte d’acquisition et attributions. Les usages historiques proposés doivent être reliés à des sources plutôt que déduits automatiquement de la forme ou du nom de l’objet.",
+            "en": "For an object made of organic and composite materials, a record can separate observed materials, dimensions, condition, marks, acquisition context and attributions. Proposed historical uses should be linked to sources rather than inferred automatically from object shape or name."
+          },
+          "refs": []
+        },
+        {
+          "title": {
+            "fr": "L’atelier comme documentation contemporaine",
+            "en": "The workshop as contemporary documentation"
+          },
+          "text": {
+            "fr": "Les photographies de réalisations contemporaines fournissent des traces matérielles d’un métier vivant. Leur date, leur auteur et leurs conditions de publication doivent rester distincts des données concernant des objets conservés dans les musées. Une ressemblance visuelle ne démontre pas une filiation historique.",
+            "en": "Photographs of contemporary craftwork provide material evidence of a living trade. Their date, creator and publication conditions should remain distinct from records of museum objects. Visual similarity does not demonstrate historical continuity."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Cadre de documentation ; pas d’authentification d’une pièce ni de protocole de fabrication ou d’usage.",
+        "en": "Documentation framework; not an authentication of any object or a manufacturing or use protocol."
+      },
+      "sources": [
+        {
+          "title": "ICOM CIDOC — Museum Documentation Definition",
+          "url": "https://icom-documentation.mini.icom.museum/standards/museum-documentation-definition/"
+        }
+      ],
+      "related": [
+        "craft/whipmaking",
+        "craft/gallery/whipmaking"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    },
+    {
+      "id": "LF-NOT-008",
+      "slug": "conservation-cuirs",
+      "book": "blood-to-spectacle",
+      "title": {
+        "fr": "Cuirs et patrimoine : principes de conservation préventive",
+        "en": "Leather and heritage: preventive conservation principles"
+      },
+      "description": {
+        "fr": "Comprendre les enjeux de conservation des objets organiques dans les collections.",
+        "en": "Understanding conservation issues for organic objects in collections."
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "La diversité des matériaux",
+            "en": "Material diversity"
+          },
+          "text": {
+            "fr": "L’Institut canadien de conservation publie des ressources distinctes pour les cuirs, peaux et fourrures. La nature du matériau et les traitements qu’il a subis modifient sa sensibilité aux conditions environnementales. Les objets composites présentent également des interactions entre matériaux.",
+            "en": "The Canadian Conservation Institute publishes resources for leather, skin and fur. Material type and prior treatment affect sensitivity to environmental conditions. Composite objects also present interactions between materials."
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Observer avant d’intervenir",
+            "en": "Observe before intervening"
+          },
+          "text": {
+            "fr": "La conservation préventive repose sur l’identification des risques et la documentation de l’état. Des photographies datées, des descriptions des altérations visibles et des informations sur le stockage constituent des données utiles pour suivre l’évolution d’un objet sans intervention invasive.",
+            "en": "Preventive conservation involves risk identification and condition documentation. Dated photographs, descriptions of visible deterioration and storage information are useful for monitoring changes without invasive treatment."
+          },
+          "refs": [
+            2
+          ]
+        },
+        {
+          "title": {
+            "fr": "Distinguer entretien et conservation",
+            "en": "Distinguishing maintenance from conservation"
+          },
+          "text": {
+            "fr": "Un objet contemporain destiné à un usage et une pièce patrimoniale fragile n’ont pas nécessairement les mêmes objectifs de traitement. Un produit d’entretien ou une méthode acceptable pour le premier peut être inadapté au second. Une décision de restauration exige une évaluation spécifique.",
+            "en": "A contemporary working object and a fragile heritage piece do not necessarily have the same treatment objectives. A care product or method acceptable for the former may be inappropriate for the latter. Restoration requires a case-specific assessment."
+          },
+          "refs": []
+        }
+      ],
+      "limits": {
+        "fr": "Orientation documentaire générale ; aucune prescription de restauration pour un objet particulier.",
+        "en": "General documentary orientation; no restoration prescription for a particular object."
+      },
+      "sources": [
+        {
+          "title": "Canadian Conservation Institute — Leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/care-objects/leather-skin-fur.html"
+        },
+        {
+          "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+        }
+      ],
+      "related": [
+        "craft/leatherwork",
+        "craft/history"
+      ],
+      "date": "2026-12-04",
+      "version": "1.0",
+      "status": "editorial-synthesis"
+    }
+  ]
+}
