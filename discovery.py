@@ -2436,6 +2436,190 @@ def render_simulation(l,data,local,d):
         cases.append(f'<article class="card"><h3>{h(b["id"])}</h3><p>Euler · {r["steps"]} {"pas" if fr else "steps"}</p><p>{"Erreur absolue" if fr else "Absolute error"}: {r["absolute_error"]:.6g}</p><p>{"Ordre observé" if fr else "Observed order"}: {b["observed_orders"][-1]:.4f}</p><p>{"Test synthétique réussi" if fr else "Synthetic test passed"}</p></article>')
     return f'<section class="section"><h2>{"Simulation et validation" if fr else "Simulation and validation"}</h2><p>{h(registry["policy"][l])}</p>{"".join(rows)}<h3>{"Vérification numérique synthétique" if fr else "Synthetic numerical verification"}</h3><div class="grid">{"".join(cases)}</div></section>'
 
+
+# Campaign VI: design methods and a reproducible synthetic Pareto benchmark.
+DESIGN_METHODS=[
+  [
+    "parametric",
+    "Conception paramétrique",
+    "Parametric design",
+    "leatherwork",
+    "parametric-leather-patterns",
+    [
+      "solid"
+    ],
+    "Variables géométriques, unités, domaine admissible et contraintes.",
+    "Geometric variables, units, admissible domain and constraints."
+  ],
+  [
+    "topology",
+    "Optimisation topologique",
+    "Topology optimization",
+    "jewellery",
+    "topology-generative",
+    [
+      "solid",
+      "numerical"
+    ],
+    "Fonction objectif, contraintes physiques, discrétisation et fabricabilité.",
+    "Objective, physical constraints, discretization and manufacturability."
+  ],
+  [
+    "evolutionary",
+    "Algorithmes évolutionnaires",
+    "Evolutionary algorithms",
+    "electrical-electronics",
+    "electrical-electronics-viii-simulation",
+    [
+      "numerical"
+    ],
+    "Population, opérateurs, budget de calcul et reproductibilité.",
+    "Population, operators, compute budget and reproducibility."
+  ],
+  [
+    "bayesian",
+    "Optimisation bayésienne",
+    "Bayesian optimization",
+    "electrical-electronics",
+    "electrical-electronics-viii-simulation",
+    [
+      "numerical",
+      "validation"
+    ],
+    "Modèle de substitution, incertitude et sélection des évaluations.",
+    "Surrogate model, uncertainty and selection of evaluations."
+  ],
+  [
+    "pareto",
+    "Optimisation multicritère et Pareto",
+    "Multiobjective and Pareto optimization",
+    "sculpture",
+    "sculpture-generative-topology",
+    [
+      "solid",
+      "numerical"
+    ],
+    "Objectifs distincts, dominance et compromis explicites.",
+    "Separate objectives, dominance and explicit trade-offs."
+  ],
+  [
+    "constraints",
+    "Satisfaction de contraintes",
+    "Constraint satisfaction",
+    "precision-machining",
+    "precision-machining-tolerance-stack",
+    [
+      "validation"
+    ],
+    "Contraintes dures séparées des préférences; données inconnues non validées.",
+    "Hard constraints separate from preferences; unknown data not validated."
+  ],
+  [
+    "biomimetic",
+    "Biomimétisme fonctionnel",
+    "Functional biomimetics",
+    "leatherwork",
+    "biomimetic-generative-design",
+    [
+      "solid",
+      "constitutive"
+    ],
+    "Abstraction du mécanisme, comparaison et essais indépendants.",
+    "Mechanism abstraction, comparison and independent tests."
+  ],
+  [
+    "metamaterials",
+    "Métamatériaux et structures cellulaires",
+    "Metamaterials and cellular structures",
+    "glass-ceramics",
+    "glass-ceramics-mechanical-metamaterials",
+    [
+      "solid",
+      "constitutive"
+    ],
+    "Propriétés effectives, échelle, fabricabilité et qualification.",
+    "Effective properties, scale, manufacturability and qualification."
+  ],
+  [
+    "codesign",
+    "Co-optimisation morphologie–commande",
+    "Morphology and control co-design",
+    "automata-robotics",
+    "soft-codesign",
+    [
+      "robot",
+      "solid"
+    ],
+    "Variables mécaniques et de commande évaluées conjointement.",
+    "Mechanical and control variables evaluated jointly."
+  ],
+  [
+    "inverse",
+    "Conception inverse de surfaces",
+    "Inverse surface design",
+    "engraving",
+    "inverse-generative-surface-design",
+    [
+      "constitutive",
+      "numerical"
+    ],
+    "Propriété cible, modèle direct, contraintes et vérification expérimentale.",
+    "Target property, forward model, constraints and experimental verification."
+  ]
+]
+
+def pareto_dominates(a,b):
+    # All objectives are minimized; equal objective vectors do not dominate.
+    assert len(a)==len(b) and a
+    return all(x<=y for x,y in zip(a,b)) and any(x<y for x,y in zip(a,b))
+
+def design_benchmark():
+    # Abstract integer allocation exercise, not a physical acquisition model.
+    # Both objectives and budget are synthetic scores without physical units.
+    rows=[]
+    for n in (4,8,12,16,20,24):
+        for g in (1,2,3,4,6,8):
+            violations=[]
+            if n%g:violations.append('divisibility')
+            if n+3*g>40:violations.append('budget')
+            scores=[n+2*g,240//n+24//g]
+            rows.append(dict(id=f'n{n}-g{g}',variables=dict(n=n,g=g),budget=n+3*g,objectives=scores,violations=violations,feasible=not violations))
+    feasible=[r for r in rows if r['feasible']]
+    front=sorted((r for r in feasible if not any(pareto_dominates(q['objectives'],r['objectives']) for q in feasible)),key=lambda r:(r['objectives'],r['variables']['n'],r['variables']['g']))
+    assert len(rows)==36 and feasible and front
+    assert not pareto_dominates([1,2],[1,2])
+    assert pareto_dominates([1,2],[1,3]) and not pareto_dominates([1,3],[2,2])
+    # Independent two-dimensional sweep verifies the exhaustive dominance filter.
+    best=None; sweep=[]
+    for x in sorted({r['objectives'][0] for r in feasible}):
+        group=[r for r in feasible if r['objectives'][0]==x]
+        low=min(r['objectives'][1] for r in group)
+        if best is None or low<best:
+            sweep.extend(r['id'] for r in group if r['objectives'][1]==low)
+            best=low
+    assert set(sweep)=={r['id'] for r in front}
+    assert all(r['feasible'] for r in front)
+    return dict(id='synthetic-allocation',method='exhaustive_discrete_search',variables={'n':[4,8,12,16,20,24],'g':[1,2,3,4,6,8]},constraints=['n modulo g = 0','n + 3*g <= 40'],objective_definitions=['n + 2*g','240/n + 24/g'],objective_direction='minimize',units='dimensionless_synthetic_scores',candidates=rows,feasible_count=len(feasible),rejected_count=len(rows)-len(feasible),pareto_ids=[r['id'] for r in front],front=front,status='synthetic_verification_passed',physical_validation='not_performed')
+
+def design_registry(catalog,simulation):
+    models={m['id'] for m in simulation['models']}
+    methods=[]; seen=set()
+    for ident,fr,en,t,d,refs,df,de in DESIGN_METHODS:
+        assert ident not in seen and (t,d) in catalog and catalog[t,d].get('sources')
+        assert set(refs)<=models and fr.strip() and en.strip() and df.strip() and de.strip()
+        seen.add(ident)
+        methods.append(dict(id=ident,title={'fr':fr,'en':en},reference=dict(trade=t,dossier=d,route='craft/'+t,anchor='workshop-'+d),simulation_models=refs,description={'fr':df,'en':de},status='documentary_method',physical_validation='not_performed'))
+    return dict(version='0.1.0',methods=methods,benchmark=design_benchmark(),policy={'fr':'Le banc utilise des scores entiers synthétiques et une recherche exhaustive. Les autres méthodes restent documentaires. Une solution non dominée ne démontre ni fabricabilité ni performance réelle. Les contraintes inconnues ne sont pas déclarées satisfaites.','en':'The benchmark uses synthetic integer scores and exhaustive search. Other methods remain documentary. Nondominance establishes neither manufacturability nor actual performance. Unknown constraints are not declared satisfied.'})
+
+def render_design(l,data,local,d):
+    fr=l=='fr'; registry=data['design_registry']; b=registry['benchmark']; rows=[]
+    for m in registry['methods']:
+        ref=m['reference']; href=h(local(d,l+'/'+ref['route'])+'#'+ref['anchor'])
+        rows.append(f'<article class="discovery-record"><h3><a href="{href}">{h(m["title"][l])}</a></h3><p>{h(m["description"][l])}</p><p class="muted">{"Méthode documentée" if fr else "Documented method"}</p></article>')
+    cells=''.join(f'<tr><td>{r["variables"]["n"]}</td><td>{r["variables"]["g"]}</td><td>{r["objectives"][0]}</td><td>{r["objectives"][1]}</td><td>{r["budget"]}</td></tr>' for r in b['front'])
+    table=f'<table><thead><tr><th>n</th><th>g</th><th>F1</th><th>F2</th><th>{"Budget" if fr else "Budget"}</th></tr></thead><tbody>{cells}</tbody></table>'
+    return f'<section class="section"><h2>{"Conception générative" if fr else "Generative design"}</h2><p>{h(registry["policy"][l])}</p>{"".join(rows)}<h3>{"Banc synthétique de Pareto" if fr else "Synthetic Pareto benchmark"}</h3><p>{len(b["candidates"])} {"configurations" if fr else "configurations"} · {b["feasible_count"]} {"admissibles" if fr else "feasible"} · {len(b["front"])} {"non dominées" if fr else "nondominated"}</p><p>F1 = n + 2g; F2 = 240/n + 24/g; n + 3g ≤ 40.</p>{table}</section>'
+
 def convergence(craft):
     catalog={(t['slug'],p['id']):p for t in craft['trades'] for p in t.get('workshop',[])}
     kinds={k:dict(title={'fr':f,'en':e},definition={'fr':df,'en':de}) for k,f,e,df,de in CONVERGENCE_TYPES}
@@ -2456,7 +2640,8 @@ def convergence(craft):
     physical=physical_graph(catalog)
     production=production_graph(catalog,physical,nodes)
     library=component_library(catalog,production)
-    return dict(version='0.5.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=library,simulation_registry=simulation_registry(catalog,library),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV','V') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
+    simulation=simulation_registry(catalog,library)
+    return dict(version='0.6.0',corpus_version=craft['version'],physical_graph=physical,production_graph=production,component_library=library,simulation_registry=simulation,design_registry=design_registry(catalog,simulation),types=kinds,nodes=nodes,edges=edges,roadmap=[dict(campaign=i,title={'fr':f,'en':e},status='documented' if i in ('I','II','III','IV','V','VI') else 'planned') for i,f,e in CONVERGENCE_ROADMAP],evidence_policy={'fr':'Un dossier documenté ne constitue ni une compétence démontrée ni une compatibilité qualifiée. Les liens sont des rapprochements éditoriaux à évaluer dans un contexte précis.','en':'A documented dossier is neither demonstrated competency nor qualified compatibility. Links are editorial associations to be evaluated in a specific context.'})
 
 def render_convergence(l,craft,idx,local,d):
     fr=l=='fr'; data=idx['convergence']; names={n['id']:n['title'][l] for n in data['nodes']}
@@ -2468,7 +2653,7 @@ def render_convergence(l,craft,idx,local,d):
         rows.append(f'<article class="discovery-record" id="competency-{h(n["id"])}"><span class="kicker">{h(trades[ref["trade"]])} · {h(kinds[n["kind"]]["title"][l])}</span><h3><a href="{href}">{h(n["title"][l])}</a></h3><p>{n["source_count"]} {"références dans le dossier" if fr else "references in the dossier"} · {"documenté, non qualifié" if fr else "documented, not qualified"}</p></article>')
     rels=''.join(f'<p><a href="#competency-{h(e["source"])}">{h(names[e["source"]])}</a> → <a href="#competency-{h(e["target"])}">{h(names[e["target"]])}</a> · {h(e["rationale"][l])}</p>' for e in data['edges'])
     plan=''.join(f'<li>{h(p["campaign"])} · {h(p["title"][l])} · {("documenté" if fr else "documented") if p["status"]=="documented" else ("prévu" if fr else "planned")}</li>' for p in data['roadmap'])
-    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)
+    return hub(l,local,d)+f'<section class="section"><p>{h(data["evidence_policy"][l])}</p><p><a href="{h(local(d,"discovery.json"))}">JSON · convergence v{h(data["version"])}</a></p><h2>{"Classes de compétences" if fr else "Competency classes"}</h2><div class="grid">{types}</div><h2>{"Compétences documentées" if fr else "Documented competencies"} ({len(rows)})</h2>{"".join(rows)}<h2>{"Relations à évaluer" if fr else "Relationships to evaluate"} ({len(data["edges"])})</h2>{rels}<h2>{"Programme des campagnes" if fr else "Campaign roadmap"}</h2><ol>{plan}</ol></section>'+render_physical(l,data,local,d)+render_production(l,data,local,d)+render_components(l,data,local,d)+render_simulation(l,data,local,d)+render_design(l,data,local,d)
 
 def records(craft,history):
     result=[]
@@ -2494,7 +2679,7 @@ def landmarks(history):
         out.append(dict(trade=slug,anchor=f'history-{slug}-{i}',title=p['title'],date={'fr':fr,'en':en},sort_year=year,place=place,country=country,region=region,lat=lat,lon=lon,precision='approximate regional marker'))
     return out
 def write_index(out,craft,history):
-    payload=dict(version='0.13.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
+    payload=dict(version='0.14.0',corpus_version=history['version'],convergence=convergence(craft),records=records(craft,history),landmarks=landmarks(history),relations=[dict(a=a,b=b,label={'fr':fr,'en':en}) for a,b,fr,en in RELATIONS])
     (out/'discovery.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     return payload
 def hub(l,local,d):
