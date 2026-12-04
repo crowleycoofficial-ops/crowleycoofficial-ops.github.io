@@ -290,6 +290,20 @@
             "fr": "Identité numérique, authentification et fédération",
             "en": "Digital identity, authentication and federation"
           }
+        },
+        {
+          "route": "notes/vecteurs-tests-reproductibilite",
+          "title": {
+            "fr": "Vecteurs de test et reproductibilité logicielle",
+            "en": "Test vectors and software reproducibility"
+          }
+        },
+        {
+          "route": "notes/verification-formelle-distribuee",
+          "title": {
+            "fr": "Vérification formelle des systèmes distribués",
+            "en": "Formal verification of distributed systems"
+          }
         }
       ],
       "related": [
@@ -522,6 +536,20 @@
             "fr": "Cryptologie et histoire institutionnelle du calcul",
             "en": "Cryptology and the institutional history of computing"
           }
+        },
+        {
+          "route": "notes/archives-analyse-quantitative",
+          "title": {
+            "fr": "Analyse quantitative des fonds d’archives",
+            "en": "Quantitative analysis of archival collections"
+          }
+        },
+        {
+          "route": "notes/chronologies-graphes-institutionnels",
+          "title": {
+            "fr": "Chronologies technologiques et graphes institutionnels",
+            "en": "Technology timelines and institutional graphs"
+          }
         }
       ]
     },
@@ -660,6 +688,20 @@
             "fr": "Échantillonnage et repliement spectral",
             "en": "Sampling and aliasing"
           }
+        },
+        {
+          "route": "notes/optique-resolution-instrumentale",
+          "title": {
+            "fr": "Optique instrumentale et résolution des images",
+            "en": "Instrumental optics and image resolution"
+          }
+        },
+        {
+          "route": "notes/statistiques-hypotheses-refutabilite",
+          "title": {
+            "fr": "Statistiques, hypothèses concurrentes et réfutabilité",
+            "en": "Statistics, competing hypotheses and falsifiability"
+          }
         }
       ]
     },
@@ -755,6 +797,20 @@
           "title": {
             "fr": "Tribologie : frottement, usure et interfaces organiques",
             "en": "Tribology: friction, wear and organic interfaces"
+          }
+        },
+        {
+          "route": "notes/microscopie-conservation",
+          "title": {
+            "fr": "Microscopie et caractérisation non destructive du patrimoine",
+            "en": "Microscopy and nondestructive heritage characterization"
+          }
+        },
+        {
+          "route": "notes/viscoelasticite-vieillissement",
+          "title": {
+            "fr": "Viscoélasticité et vieillissement des matériaux organiques",
+            "en": "Viscoelasticity and aging of organic materials"
           }
         }
       ],
