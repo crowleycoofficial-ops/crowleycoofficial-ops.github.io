@@ -1,5 +1,6 @@
 import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
 import craft_pages
+import book_pages
 import discovery
 import research_pages
 import assistant_pages
@@ -48,7 +49,7 @@ for l in langs:
  for x in sections:
   s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
   if s=='books':
-   books=[dict(b,slug='books/'+b['slug']) for b in data['books']]; body+=f'<section class="section"><label for="filter">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="filter" type="search" placeholder="Title / titre" data-filter>{cards(l,books,d)}<p class="muted">{"DÆMON : en préparation, fiche à venir." if fr else "DÆMON: in preparation, listing forthcoming."}</p></section>'
+   body+=book_pages.render_catalogue(l,data['books'],d,local)
   elif s=='library':body+=technical_library.render(l,local,d)+library_pages.render(l,library_index,craft,local,d)
   elif s=='ai':
    body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('Assistant documentaire extractif disponible. MCP et modèle génératif non connectés. Aucun envoi de question.' if fr else 'Extractive documentary assistant available. MCP and generative model not connected. Questions are not transmitted.')+'</p></section>'
@@ -89,13 +90,10 @@ for l in langs:
    p=next(p for p in research['projects'] if s.endswith('/'+p['id'])); title=p['name']; desc=p['description'][l]
   page(l,s,title,desc,intro(l,title,desc)+research_pages.render(l,s,research,public_index,local,d),[person])
  for b in data['books']:
-  s='books/'+b['slug']; workid=url('fr',s)+'#work'; eds=[]; body=intro(l,b['title'][l],b['description'][l])+'<section class="section grid">'
-  for el,e in b['editions'].items():
-   isbn=e['isbn']; record={'@type':'Book','@id':url(el,s)+'#edition','name':b['title'][el],'inLanguage':el,'author':{'@id':identity},'url':url(el,s),'exampleOfWork':{'@id':workid}}
-   if isbn:
-    assert len(isbn)==13 and isbn.isdigit() and sum(int(c)*(1 if i%2==0 else 3) for i,c in enumerate(isbn))%10==0; record['isbn']=isbn
-   eds.append(record); body+=f'<article class="card"><span class="kicker">{el.upper()}</span><h2>{h(b["title"][el])}</h2><p>{"ISBN-13 : "+h(isbn) if isbn else ("ISBN à confirmer" if fr else "ISBN pending confirmation")}</p><a href="{h(e["goodreads"][0])}">Goodreads ↗</a>'+ (f' · <a href="https://www.amazon.fr/s?k={h(isbn)}">Amazon ↗</a>' if isbn else '')+'</article>'
-  body+='</section>';page(l,s,b['title'][l],b['description'][l],body,[person,{'@type':'Book','@id':workid,'name':b['title']['fr'],'alternateName':b['title']['en'],'author':{'@id':identity},'workExample':eds}])
+  s='books/'+b['slug']; d=out/l/s
+  body, schema=book_pages.render_book(l,b,d,local,url,identity)
+  title=b['title'][l]+(' — '+b['subtitle'][l] if b.get('subtitle') else '')
+  page(l,s,title,b['description'][l],intro(l,title,b['description'][l])+body,[person,schema])
 (out/'index.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox</title><link rel="canonical" href="{base}"><link rel="alternate" hreflang="fr" href="{url('fr')}"><link rel="alternate" hreflang="en" href="{url('en')}"><link rel="alternate" hreflang="x-default" href="{base}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway"><span class="kicker">INDEPENDENT WORKSHOP / 001</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la">{h(motto['la'])}</p><div class="actions"><a class="button" href="fr/">Français ↗</a><a class="button ghost" href="en/" lang="en">English ↗</a></div></main></body></html>''',encoding='utf-8')
 for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json']:(out/f).write_bytes((root/f).read_bytes())
 (out/'llms.txt').write_text('# Lux Ferox\n\nIndependent workshop. Public metadata only.\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
