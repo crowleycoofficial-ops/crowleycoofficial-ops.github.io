@@ -1,6 +1,6 @@
 {
   "version": "0.3.4",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "status": {
     "fr": "Dossiers en cours d'approfondissement. Les synthèses ne constituent pas des articles évalués par les pairs ; les références indiquent les sources mobilisées, et les hypothèses restent distinguées des attestations.",
     "en": "Dossiers under development. These syntheses are not peer-reviewed articles; references identify sources used, and hypotheses are distinguished from attestations."
@@ -2634,6 +2634,34 @@
         {
           "title": "Barclay, Dignard et Selwyn, Institut canadien de conservation — Caring for metal objects",
           "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html"
+        },
+        {
+          "title": "Historic England — Two former leather goods works, Wisemore, listing 1495986",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1495986"
+        },
+        {
+          "title": "Walsall Council — Museum collections and resources",
+          "url": "https://go.walsall.gov.uk/museums-libraries-and-galleries/walsall-leather-museum/museum-collections-and-resources"
+        },
+        {
+          "title": "D. Mills — The history of leather making in Walsall with particular reference to saddlery (1996)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11618341/"
+        },
+        {
+          "title": "IULTCS — IUC-IUF-IUP Leather Test Methods Commissions",
+          "url": "https://iultcs.org/iuc-iuf-iup-leather-test-methods-commissions/"
+        },
+        {
+          "title": "ISO 2418:2023 — Leather: position and preparation of specimens for testing",
+          "url": "https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A2418%3Aed-4%3Av1%3Aen"
+        },
+        {
+          "title": "Collagen fibril alignment and deformation during tensile strain of leather (2012)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22233427/"
+        },
+        {
+          "title": "Collagen orientation and leather strength for selected mammals (2013)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23298142/"
         }
       ],
       "sections": [
@@ -2922,6 +2950,37 @@
           "refs": [
             16,
             32
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXII. Walsall : de la bouclerie à la filière du cuir",
+            "en": "XXII. Walsall: from saddlers' metalwork to the leather industry"
+          },
+          "body": {
+            "fr": "La notice Historic England des deux ateliers de Wisemore, datés de 1891, rattache les bâtiments à la phase d'expansion du travail du cuir à Walsall. La production de pièces métalliques équestres avait précédé cette spécialisation et constitue une composante de la filière. Les collections municipales conservent aussi des archives de fabricants, des catalogues et des témoignages. Ces sources permettent d'étudier les relations entre fournisseurs, selliers et maroquiniers ; elles ne suffisent pas à reconstituer chaque procédé ni les conditions de travail de chaque atelier.",
+            "en": "Historic England's record of the two Wisemore workshops, dating from 1891, connects the buildings to the expansion of leatherworking in Walsall. Equestrian metal fittings preceded this specialization and formed part of its supply chain. Municipal collections also preserve manufacturers' archives, catalogues and oral histories. These sources illuminate relationships between suppliers, saddlers and leather goods makers; they do not reconstruct every process or each workshop's working conditions."
+          },
+          "refs": [
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "title": {
+            "fr": "XXIII. Du savoir empirique à la caractérisation du cuir",
+            "en": "XXIII. From empirical skill to leather characterization"
+          },
+          "body": {
+            "fr": "Les commissions IULTCS élaborent des méthodes d'essai chimiques, physiques et de solidité. La notice ISO 2418:2023 documente la préparation et la position des éprouvettes, condition essentielle pour comparer un matériau variable. Les études de diffusion des rayons X de 2012 et 2013 explorent les relations entre collagène et propriétés mécaniques. La caractérisation instrumentale ne remplace pas le choix du matériau par l'artisan : elle permet de formuler des hypothèses mesurables, de comparer les lots et de documenter les limites d'un usage.",
+            "en": "IULTCS commissions develop chemical, physical and fastness test methods. ISO 2418:2023 documents specimen preparation and position, essential when comparing a variable material. X-ray scattering studies from 2012 and 2013 explore relationships between collagen and mechanical properties. Instrumental characterization does not replace the artisan's material selection: it enables measurable hypotheses, batch comparison and documentation of application limits."
+          },
+          "refs": [
+            36,
+            37,
+            38,
+            39
           ]
         }
       ]

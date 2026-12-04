@@ -1,6 +1,6 @@
 {
   "version": "0.2.1",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "selectionPolicy": {
     "fr": "Sélection éditoriale ouverte, sans classement ni parrainage. Les mentions de reconnaissance doivent être documentées. Les notices historiques sont distinctes des profils contemporains. Les images exigent une source et des droits identifiés.",
     "en": "Open editorial selection, without ranking or sponsorship. Recognition claims require a source. Historical records are distinct from contemporary profiles. Images require identified provenance and rights."
@@ -10215,6 +10215,699 @@
           "url": "https://www.homofaber.com/en/artisans/pere_pons_andreu-saddlery-ciutadella",
           "status": "contemporary",
           "checked": "2026-12-03"
+        },
+        {
+          "name": "Hélène Pierucci",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sellerie, maroquinerie et gainage",
+            "en": "Saddlery, leather goods and leather covering"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : atelier ouvert en 2016, transmission de la couture manuelle.",
+            "en": "Homo Faber profile: workshop opened in 2016, teaches hand sewing."
+          },
+          "url": "https://www.homofaber.com/it/artisans/pierucci-hlne-ucz2yr",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Sébastien Lepeu",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Maroquinerie fine et savoir-faire sellier",
+            "en": "Fine leather goods and saddlery skills"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : sacs et petite maroquinerie.",
+            "en": "Homo Faber profile: bags and small leather goods."
+          },
+          "url": "https://www.homofaber.com/en/artisans/sbastien-lepeu-leatherworking-france",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Victor Mailhan",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Sellerie camarguaise et restauration",
+            "en": "Camargue saddlery and restoration"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : atelier ouvert en 2011 à Fourques.",
+            "en": "Homo Faber profile: workshop opened in 2011 in Fourques."
+          },
+          "url": "https://2022.homofaber.com/en/discover/discover-mailhan-victor",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Selleria Gianetti",
+          "country": {
+            "fr": "Italie",
+            "en": "Italy"
+          },
+          "specialty": {
+            "fr": "Sellerie et harnachement",
+            "en": "Saddlery and horse tack"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber : atelier de Saronno, selles et brides.",
+            "en": "Homo Faber collective profile: Saronno workshop, saddles and bridles."
+          },
+          "url": "https://www.homofaber.com/en/artisans/homofaber-clguat",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Álvaro Cuitiño Fragapani",
+          "country": {
+            "fr": "Argentine",
+            "en": "Argentina"
+          },
+          "specialty": {
+            "fr": "Sellerie et tradition gaucho",
+            "en": "Saddlery and gaucho tradition"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : Talabartería Lapacho, ouverte en 2007.",
+            "en": "Homo Faber profile: Talabartería Lapacho, opened in 2007."
+          },
+          "url": "https://www.homofaber.com/it/artisans/%C3%A1lvaro_cuiti%C3%B1o_fragapani-saddlery-mendoza",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Belmar",
+          "country": {
+            "fr": "Maroc",
+            "en": "Morocco"
+          },
+          "specialty": {
+            "fr": "Maroquinerie",
+            "en": "Leather goods"
+          },
+          "evidence": {
+            "fr": "Profil collectif Homo Faber : atelier fondé en 1975 à Fès.",
+            "en": "Homo Faber collective profile: workshop founded in 1975 in Fez."
+          },
+          "url": "https://www.homofaber.com/en/artisans/belmar-leatherworking-fez",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Ezequiel Franchi Gil",
+          "country": {
+            "fr": "Espagne",
+            "en": "Spain"
+          },
+          "specialty": {
+            "fr": "Sacs et tressage décoratif du cuir",
+            "en": "Bags and decorative leather braiding"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : atelier Raíces Nómadas à Ribadeo.",
+            "en": "Homo Faber profile: Raíces Nómadas workshop in Ribadeo."
+          },
+          "url": "https://www.homofaber.com/it/artisans/ezequiel-franchi-gil-isangj",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        },
+        {
+          "name": "Sofia Shazak",
+          "country": {
+            "fr": "France",
+            "en": "France"
+          },
+          "specialty": {
+            "fr": "Cuir moulé et techniques sellières",
+            "en": "Moulded leather and saddlery techniques"
+          },
+          "evidence": {
+            "fr": "Profil Homo Faber : pratique et transmission du cuir moulé.",
+            "en": "Homo Faber profile: practice and teaching of moulded leather."
+          },
+          "url": "https://www.homofaber.com/it/artisans/sofia-haccoun-zakabloukowa-shazak-tp1ska",
+          "status": "contemporary",
+          "checked": "2026-12-04"
+        }
+      ],
+      "workshop": [
+        {
+          "id": "leather-collagen",
+          "title": {
+            "fr": "Science du cuir : collagène et architecture fibreuse",
+            "en": "Leather science: collagen and fibrous architecture"
+          },
+          "body": {
+            "fr": "Le cuir est un matériau biologique hiérarchique dont les fibrilles de collagène s'organisent en fibres et faisceaux. L'orientation et la densité varient selon l'espèce, la région de la peau et les traitements. La fleur est une surface structurée, non un film indépendant ; une croûte provient d'une division de l'épaisseur. La diffusion des rayons X aux petits angles permet d'étudier l'orientation fibrillaire. Les travaux cités relient celle-ci à la résistance à la déchirure, sans fournir une loi universelle de classement des cuirs. Cartographier les zones de coupe, le sens de prélèvement et les défauts avant d'associer une peau à un usage. Comparer les échantillons conditionnés plutôt que généraliser à partir du nom commercial.",
+            "en": "Leather is a hierarchical biological material whose collagen fibrils form fibres and bundles. Orientation and density vary with species, hide region and processing. The grain is a structured surface, not an independent film; split leather results from dividing the thickness. Small-angle X-ray scattering can characterize fibril orientation. The cited studies relate orientation to tear strength without establishing a universal ranking of leathers. Map cutting regions, sampling direction and defects before selecting a hide for an application. Compare conditioned specimens rather than generalizing from trade names."
+          },
+          "sources": [
+            {
+              "title": "Collagen orientation and leather strength for selected mammals (2013)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23298142/"
+            },
+            {
+              "title": "Collagen fibril alignment and deformation during tensile strain of leather (2012)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/22233427/"
+            },
+            {
+              "title": "Mapping Tear Strength and Collagen Fibril Orientation in Bovine, Ovine and Cervine Hides and Skins",
+              "url": "https://journals.uc.edu/index.php/JALCA/article/view/3784"
+            },
+            {
+              "title": "A small angle X-ray scattering study of the structure and development of looseness in bovine hides and leather",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27405472/"
+            }
+          ]
+        },
+        {
+          "id": "leather-tanning",
+          "title": {
+            "fr": "Tannage, retannage et finition",
+            "en": "Tanning, retanning and finishing"
+          },
+          "body": {
+            "fr": "Le tannage stabilise le réseau collagénique ; tannins végétaux, sels de chrome(III) et autres agents n'agissent pas tous par les mêmes interactions. La préparation, le retannage, la lubrification interne, la teinture, le séchage et la finition modulent le toucher, la tenue et la durabilité. Un cuir au tannage végétal n'est pas nécessairement plus résistant ou moins polluant qu'un autre : comparer formulation, consommation de ressources, effluents, propriétés et durée d'usage. La température de rétraction hydrothermique renseigne sur la stabilité du collagène dans un protocole donné. Le BREF européen de 2013 décrit la filière industrielle ; il ne remplace ni les fiches de sécurité ni une vérification des exigences actuelles. Les articles expérimentaux ne sont pas des recettes d'atelier validées.",
+            "en": "Tanning stabilizes the collagen network; vegetable tannins, chromium(III) salts and other agents do not act through identical interactions. Preparation, retanning, internal lubrication, dyeing, drying and finishing modify handle, shape retention and durability. Vegetable-tanned leather is not necessarily stronger or less polluting: compare formulation, resource use, effluents, properties and service life. Hydrothermal shrinkage temperature provides information on collagen stability under a defined protocol. The 2013 European BREF describes industrial processes; it does not replace safety data sheets or verification of current requirements. Experimental papers are not validated workshop recipes."
+          },
+          "sources": [
+            {
+              "title": "Tanning Chemicals’ Influence in Leather Tensile and Tear Strength Review",
+              "url": "https://journals.uc.edu/index.php/JALCA/article/view/4185"
+            },
+            {
+              "title": "European Commission — Best available techniques reference document for the tanning of hides and skins (2013)",
+              "url": "https://op.europa.eu/en/publication-detail/-/publication/c9c39631-f89f-4bff-a154-fa82f8f8b569"
+            },
+            {
+              "title": "Efficient Triazine Derivatives for Collagenous Materials Stabilization (2021)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200008/"
+            }
+          ]
+        },
+        {
+          "id": "leather-mechanics",
+          "title": {
+            "fr": "Traction, déchirure, flexion et fatigue",
+            "en": "Tension, tearing, bending and fatigue"
+          },
+          "body": {
+            "fr": "Pour une éprouvette rectangulaire uniforme, la contrainte nominale vaut σ = F/(bt), avec b la largeur et t l'épaisseur ; la déformation nominale vaut ε = ΔL/L₀. Exemple illustratif : 200 N sur 10 mm × 2 mm donnent 10 MPa, sans prédire la rupture réelle. Le cuir peut être anisotrope, non linéaire et sensible à l'humidité. La déchirure, la résistance au passage du point, la flexion répétée, l'abrasion et la tenue de la fleur demandent des essais distincts. ISO 3376 concerne la traction, ISO 3377 la déchirure et ISO 5402-1 la flexion par flexomètre ; vérifier les éditions et les conditions du protocole. Documenter épaisseur, orientation, conditionnement, vitesse, répétitions et dispersion. Une valeur moyenne ne constitue pas une charge admissible pour une selle ou un assemblage porteur.",
+            "en": "For a uniform rectangular specimen, nominal stress is σ = F/(bt), where b is width and t thickness; nominal strain is ε = ΔL/L₀. Illustrative example: 200 N over 10 mm × 2 mm gives 10 MPa without predicting actual failure. Leather may be anisotropic, nonlinear and moisture-sensitive. Tearing, stitch tear, repeated flexing, abrasion and grain integrity require separate tests. ISO 3376 concerns tension, ISO 3377 tearing and ISO 5402-1 flexometer testing; verify editions and protocol conditions. Record thickness, direction, conditioning, speed, replicates and dispersion. A mean value is not an allowable load for a saddle or load-bearing assembly."
+          },
+          "sources": [
+            {
+              "title": "IULTCS — IUC-IUF-IUP Leather Test Methods Commissions",
+              "url": "https://iultcs.org/iuc-iuf-iup-leather-test-methods-commissions/"
+            },
+            {
+              "title": "IULTCS — New IULTCS ISO-EN Leather Test Methods April 2024",
+              "url": "https://iultcs.org/new-iultcs-iso-en-leather-test-methods-april-2024/"
+            },
+            {
+              "title": "CTC — Physical tests and analyses for leather",
+              "url": "https://www.ctcgroupe.com/en/our-expertises/raw-hide-tannery/analysis-and-testing/physical-tests-and-analyses-for-leather-586-1.html"
+            },
+            {
+              "title": "FILK — IULTCS Standards",
+              "url": "https://www.filkfreiberg.de/en/testing-certification/accredited-test-laboratory/tests-by-publisher/iultcs"
+            },
+            {
+              "title": "ISO 2418:2023 — Leather: position and preparation of specimens for testing",
+              "url": "https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A2418%3Aed-4%3Av1%3Aen"
+            },
+            {
+              "title": "Mapping Tear Strength and Collagen Fibril Orientation in Bovine, Ovine and Cervine Hides and Skins",
+              "url": "https://journals.uc.edu/index.php/JALCA/article/view/3784"
+            }
+          ]
+        },
+        {
+          "id": "leather-tools-patterns",
+          "title": {
+            "fr": "Outillage, patronage, coupe et parage",
+            "en": "Tools, patternmaking, cutting and skiving"
+          },
+          "body": {
+            "fr": "Le patronage traduit la géométrie finale en pièces planes en tenant compte des épaisseurs, plis, retours, coutures et renforts. Les couteaux demi-lune, emporte-pièces, abat-carres, alênes, pareuses et machines à refendre assurent des fonctions distinctes. Le parage réduit localement l'épaisseur ; un retrait excessif peut fragiliser les zones sollicitées. Comparer les patrons sur carton ou matériau d'essai, identifier le sens de coupe, prévoir des éprouvettes de pli et conserver une version cotée. Le choix du procédé dépend du volume de production, de la répétabilité, de l'accès à la pièce et de la réparabilité. Le dossier V&A documente plusieurs ateliers ; leurs pratiques ne sont pas un standard unique.",
+            "en": "Patternmaking translates final geometry into flat pieces while accounting for thickness, folds, turned edges, seams and reinforcement. Round knives, punches, edge bevelers, awls, skivers and splitting machines perform different functions. Skiving reduces local thickness; excessive removal can weaken stressed regions. Compare patterns on card or test material, mark cutting direction, prepare fold coupons and retain a dimensioned version. Process selection depends on production volume, repeatability, access and repairability. The V&A dossier documents several workshops; their practices are not a single universal standard."
+          },
+          "sources": [
+            {
+              "title": "V&A — Making bags",
+              "url": "https://www.vam.ac.uk/articles/making-bags"
+            },
+            {
+              "title": "CTC — Physical tests and analyses for leather",
+              "url": "https://www.ctcgroupe.com/en/our-expertises/raw-hide-tannery/analysis-and-testing/physical-tests-and-analyses-for-leather-586-1.html"
+            },
+            {
+              "title": "Mapping Tear Strength and Collagen Fibril Orientation in Bovine, Ovine and Cervine Hides and Skins",
+              "url": "https://journals.uc.edu/index.php/JALCA/article/view/3784"
+            }
+          ]
+        },
+        {
+          "id": "leather-seams",
+          "title": {
+            "fr": "Couture sellier, assemblages et résistance des joints",
+            "en": "Saddle stitching, assembly and seam strength"
+          },
+          "body": {
+            "fr": "La couture sellier manuelle utilise deux aiguilles traversant les mêmes perforations ; la couture machine peut utiliser d'autres architectures, notamment le point noué. Ni l'une ni l'autre n'est universellement supérieure. Le diamètre du fil, les perforations, le pas, la distance au bord et la géométrie du joint influencent la rupture par fil, arrachement ou déchirure du cuir. L'efficacité de couture peut être définie comme η = F_joint/F_témoin pour des éprouvettes comparables ; elle dépend du protocole. Une densité excessive peut créer une ligne de perforations fragilisante. Les études sur cuirs vêtement et tiges de chaussures ne sont pas transposables directement aux sanglons ou aux sacs porteurs. Comparer les éprouvettes par lots et documenter le mode de rupture, plutôt que déduire une résistance à partir du seul nombre de points.",
+            "en": "Hand saddle stitching uses two needles through the same holes; machine sewing may use different architectures, including lockstitch. Neither is universally superior. Thread diameter, perforations, pitch, edge distance and joint geometry affect failure through thread breakage, pull-out or leather tearing. Seam efficiency can be defined as η = F_joint/F_control for comparable specimens; it depends on protocol. Excessive stitch density may create a weakening perforation line. Garment and shoe-upper studies do not directly transfer to girth straps or load-bearing bags. Compare batches of coupons and record failure mode rather than inferring strength from stitch count alone."
+          },
+          "sources": [
+            {
+              "title": "A quantitative assessment of seam strength and efficiency across various seam types in shoe upper leathers (2025)",
+              "url": "https://journals.sagepub.com/doi/10.1177/00405175251375362"
+            },
+            {
+              "title": "Studies on Influence of Stitch Density and Stitch Type on Seam Properties of Garment Leathers",
+              "url": "https://journals.sagepub.com/doi/10.14504/ajr.1.6.2"
+            },
+            {
+              "title": "IULTCS — IUC-IUF-IUP Leather Test Methods Commissions",
+              "url": "https://iultcs.org/iuc-iuf-iup-leather-test-methods-commissions/"
+            }
+          ]
+        },
+        {
+          "id": "leather-goods-architecture",
+          "title": {
+            "fr": "Architecture des sacs, doublures et renforts",
+            "en": "Bag architecture, linings and reinforcements"
+          },
+          "body": {
+            "fr": "Un sac est un assemblage de panneaux, soufflets, fonds, poignées, doublures et fermetures. Les charges passent des points de prise vers les attaches, coutures et panneaux ; les zones de transition concentrent souvent les déformations. Une doublure protège et organise l'intérieur mais ne doit pas être considérée porteuse sans justification. Les renforts et colles modifient la rigidité, la fatigue et la possibilité de démontage. Distinguer une tranche brute polie, une tranche peinte et un bord rembordé ; évaluer abrasion, flexion et adhésion. Établir un prototype avec une nomenclature et vérifier accès, volume utile, comportement en charge et réparabilité. La qualité perçue d'une finition ne prouve pas la solidité interne.",
+            "en": "A bag assembles panels, gussets, bases, handles, linings and closures. Loads pass from grips through attachments, seams and panels; transitions often concentrate deformation. A lining protects and organizes the interior but is not assumed load-bearing without justification. Reinforcements and adhesives alter stiffness, fatigue and disassembly. Distinguish burnished raw edges, painted edges and turned edges; evaluate abrasion, flexing and adhesion. Make a prototype with a bill of materials and check access, usable volume, loaded behaviour and repairability. Perceived finish quality does not prove internal strength."
+          },
+          "sources": [
+            {
+              "title": "V&A — Making bags",
+              "url": "https://www.vam.ac.uk/articles/making-bags"
+            },
+            {
+              "title": "A quantitative assessment of seam strength and efficiency across various seam types in shoe upper leathers (2025)",
+              "url": "https://journals.sagepub.com/doi/10.1177/00405175251375362"
+            },
+            {
+              "title": "CTC — Leather goods and gloves safety testing",
+              "url": "https://www.ctcgroupe.com/en/our-expertises/leather-goods-glove-making/analysis-and-testing/leather-goods-safety-642-1.html"
+            }
+          ]
+        },
+        {
+          "id": "saddle-biomechanics",
+          "title": {
+            "fr": "Sellerie équestre : arçon, appuis et biomécanique",
+            "en": "Equestrian saddlery: tree, support and biomechanics"
+          },
+          "body": {
+            "fr": "Une selle est une interface mécanique entre cheval et cavalier. Arçon, panneaux, matelassure, gouttière et sanglage participent à la répartition des efforts. La pression moyenne idéale p = F/A ne décrit ni les pics locaux ni les charges dynamiques ; exemple fictif : 600 N répartis uniformément sur 0,06 m² donnent 10 kPa. Les tapis de pression, la cinématique et l'observation du mouvement apportent des informations complémentaires, avec limites de calibration et de répétabilité. Les études de largeur d'arçon et de tapis montrent l'importance du contexte cheval-cavalier-allure ; aucun seuil unique n'est proposé ici. L'ajustement doit être contrôlé individuellement en statique et en mouvement par une personne compétente, avec réévaluation lorsque la morphologie ou l'usage évolue. Un prototype non évalué ne doit pas être utilisé comme équipement de monte.",
+            "en": "A saddle is a mechanical interface between horse and rider. Tree, panels, padding, channel and girthing contribute to load distribution. Ideal mean pressure p = F/A describes neither local peaks nor dynamic loads; fictitious example: 600 N spread uniformly across 0.06 m² gives 10 kPa. Pressure mats, kinematics and motion observation provide complementary information with calibration and repeatability limitations. Tree-width and pad studies show the importance of horse-rider-gait context; no universal threshold is proposed here. Fit should be assessed individually at rest and in motion by a qualified person and reassessed as morphology or use changes. An unevaluated prototype should not be used as riding equipment."
+          },
+          "sources": [
+            {
+              "title": "The Effect of Tree Width on Thoracolumbar and Limb Kinematics, Saddle Pressure Distribution, and Thoracolumbar Dimensions in Sports Horses in Trot and Canter (2019)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827167/"
+            },
+            {
+              "title": "Review of pressure mat studies of saddle fitting to the horse’s back (2020)",
+              "url": "https://www.tandfonline.com/doi/full/10.1080/10255842.2020.1714912"
+            },
+            {
+              "title": "Feel the Force: Prevalence of Subjectively Assessed Saddle Fit Problems in Swiss Riding Horses (2021)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33781419/"
+            },
+            {
+              "title": "Effect of a Half Pad on Pressure Distribution in Sitting Trot and Canter Beneath a Saddle Fitted to Industry Guidelines (2021)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/33349411/"
+            }
+          ]
+        },
+        {
+          "id": "leather-aging-repair",
+          "title": {
+            "fr": "Vieillissement, entretien, conservation et réparation",
+            "en": "Ageing, care, conservation and repair"
+          },
+          "body": {
+            "fr": "La lumière, l'humidité, les polluants, les cycles mécaniques et les migrations de substances peuvent modifier le cuir, les fils, les colles et les pièces métalliques. La pourriture rouge de certains cuirs végétaux est une dégradation chimique, non nécessairement une attaque biologique. Distinguer entretien d'un article moderne, réparation fonctionnelle et conservation d'un objet historique ; les objectifs et interventions diffèrent. Éviter les applications indiscriminées d'huiles et produits de nettoyage sur les collections. Documenter l'état initial, les matériaux, les zones sollicitées et les modifications ; préférer des interventions compatibles et contrôlées. Une pièce équestre réparée exige une évaluation fonctionnelle adaptée. Les méthodes de conservation muséale ne sont pas des protocoles de remise en service.",
+            "en": "Light, humidity, pollutants, mechanical cycling and substance migration can change leather, threads, adhesives and metal fittings. Red rot in some vegetable-tanned leather is chemical degradation, not necessarily biological attack. Distinguish care of modern goods, functional repair and conservation of historical objects; goals and interventions differ. Avoid indiscriminate application of oils and cleaning products to collections. Document initial condition, materials, stressed areas and modifications; prefer compatible, controlled interventions. Repaired equestrian equipment requires suitable functional assessment. Museum conservation methods are not return-to-service protocols."
+          },
+          "sources": [
+            {
+              "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+              "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+            },
+            {
+              "title": "CTC — Leather goods and gloves safety testing",
+              "url": "https://www.ctcgroupe.com/en/our-expertises/leather-goods-glove-making/analysis-and-testing/leather-goods-safety-642-1.html"
+            },
+            {
+              "title": "CTC — Physical tests and analyses for leather",
+              "url": "https://www.ctcgroupe.com/en/our-expertises/raw-hide-tannery/analysis-and-testing/physical-tests-and-analyses-for-leather-586-1.html"
+            }
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "id": "collagen-orientation",
+          "title": "Collagen orientation and leather strength for selected mammals (2013)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23298142/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Orientation fibrillaire et résistance à la déchirure.",
+            "en": "Fibril orientation and tear strength."
+          }
+        },
+        {
+          "id": "collagen-deformation",
+          "title": "Collagen fibril alignment and deformation during tensile strain of leather (2012)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22233427/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Diffusion des rayons X aux petits angles sous traction.",
+            "en": "Small-angle X-ray scattering under tensile strain."
+          }
+        },
+        {
+          "id": "hide-mapping",
+          "title": "Mapping Tear Strength and Collagen Fibril Orientation in Bovine, Ovine and Cervine Hides and Skins",
+          "url": "https://journals.uc.edu/index.php/JALCA/article/view/3784",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Variabilité spatiale des propriétés.",
+            "en": "Spatial variability of properties."
+          }
+        },
+        {
+          "id": "leather-looseness",
+          "title": "A small angle X-ray scattering study of the structure and development of looseness in bovine hides and leather",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27405472/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Évolution de la microstructure au cours du traitement.",
+            "en": "Microstructural evolution during processing."
+          }
+        },
+        {
+          "id": "tanning-strength",
+          "title": "Tanning Chemicals’ Influence in Leather Tensile and Tear Strength Review",
+          "url": "https://journals.uc.edu/index.php/JALCA/article/view/4185",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Revue des effets mécaniques du tannage.",
+            "en": "Review of tanning effects on mechanics."
+          }
+        },
+        {
+          "id": "tanning-bref",
+          "title": "European Commission — Best available techniques reference document for the tanning of hides and skins (2013)",
+          "url": "https://op.europa.eu/en/publication-detail/-/publication/c9c39631-f89f-4bff-a154-fa82f8f8b569",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Chaîne industrielle et impacts environnementaux ; référence historique de 2013.",
+            "en": "Industrial process chain and environmental impacts; 2013 reference."
+          }
+        },
+        {
+          "id": "collagen-stabilization",
+          "title": "Efficient Triazine Derivatives for Collagenous Materials Stabilization (2021)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200008/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Étude expérimentale de stabilisation et propriétés mécaniques.",
+            "en": "Experimental stabilization and mechanical properties."
+          }
+        },
+        {
+          "id": "iultcs-tests",
+          "title": "IULTCS — IUC-IUF-IUP Leather Test Methods Commissions",
+          "url": "https://iultcs.org/iuc-iuf-iup-leather-test-methods-commissions/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Commissions de méthodes chimiques, physiques et de solidité.",
+            "en": "Chemical, physical and fastness test commissions."
+          }
+        },
+        {
+          "id": "iultcs-methods",
+          "title": "IULTCS — New IULTCS ISO-EN Leather Test Methods April 2024",
+          "url": "https://iultcs.org/new-iultcs-iso-en-leather-test-methods-april-2024/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Index des méthodes de 2024 ; vérifier édition en vigueur.",
+            "en": "2024 method index; verify current edition."
+          }
+        },
+        {
+          "id": "ctc-physical",
+          "title": "CTC — Physical tests and analyses for leather",
+          "url": "https://www.ctcgroupe.com/en/our-expertises/raw-hide-tannery/analysis-and-testing/physical-tests-and-analyses-for-leather-586-1.html",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Essais physiques et conditionnement des éprouvettes.",
+            "en": "Physical tests and specimen conditioning."
+          }
+        },
+        {
+          "id": "filk-testing",
+          "title": "FILK — IULTCS Standards",
+          "url": "https://www.filkfreiberg.de/en/testing-certification/accredited-test-laboratory/tests-by-publisher/iultcs",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Catalogue des essais de laboratoire.",
+            "en": "Laboratory test catalogue."
+          }
+        },
+        {
+          "id": "bag-making",
+          "title": "V&A — Making bags",
+          "url": "https://www.vam.ac.uk/articles/making-bags",
+          "kind": {
+            "fr": "Patrimoine et archives",
+            "en": "Heritage and archives"
+          },
+          "description": {
+            "fr": "Patronage, coupe, assemblage et ateliers documentés.",
+            "en": "Patternmaking, cutting, assembly and documented workshops."
+          }
+        },
+        {
+          "id": "seam-efficiency",
+          "title": "A quantitative assessment of seam strength and efficiency across various seam types in shoe upper leathers (2025)",
+          "url": "https://journals.sagepub.com/doi/10.1177/00405175251375362",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Comparaison expérimentale de coutures de tiges de chaussures.",
+            "en": "Experimental comparison of shoe-upper seams."
+          }
+        },
+        {
+          "id": "stitch-density",
+          "title": "Studies on Influence of Stitch Density and Stitch Type on Seam Properties of Garment Leathers",
+          "url": "https://journals.sagepub.com/doi/10.14504/ajr.1.6.2",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Influence du type et de la densité de point en cuir vêtement.",
+            "en": "Effects of stitch type and density in garment leather."
+          }
+        },
+        {
+          "id": "saddle-tree-width",
+          "title": "The Effect of Tree Width on Thoracolumbar and Limb Kinematics, Saddle Pressure Distribution, and Thoracolumbar Dimensions in Sports Horses in Trot and Canter (2019)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6827167/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Étude instrumentée de largeur d'arçon.",
+            "en": "Instrumented study of saddle tree width."
+          }
+        },
+        {
+          "id": "saddle-pressure-review",
+          "title": "Review of pressure mat studies of saddle fitting to the horse’s back (2020)",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/10255842.2020.1714912",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Revue des mesures de pression sous la selle.",
+            "en": "Review of saddle pressure measurements."
+          }
+        },
+        {
+          "id": "saddle-fit-assessment",
+          "title": "Feel the Force: Prevalence of Subjectively Assessed Saddle Fit Problems in Swiss Riding Horses (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33781419/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Comparaison des évaluations et mesures de pression.",
+            "en": "Comparison of assessments and pressure measurements."
+          }
+        },
+        {
+          "id": "saddle-pads",
+          "title": "Effect of a Half Pad on Pressure Distribution in Sitting Trot and Canter Beneath a Saddle Fitted to Industry Guidelines (2021)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33349411/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Influence de tapis et conditions de mouvement.",
+            "en": "Pad effects and movement conditions."
+          }
+        },
+        {
+          "id": "leather-conservation",
+          "title": "Canadian Conservation Institute — Caring for leather, skin and fur",
+          "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Conservation préventive, dégradation et stockage.",
+            "en": "Preventive conservation, deterioration and storage."
+          }
+        },
+        {
+          "id": "leather-safety",
+          "title": "CTC — Leather goods and gloves safety testing",
+          "url": "https://www.ctcgroupe.com/en/our-expertises/leather-goods-glove-making/analysis-and-testing/leather-goods-safety-642-1.html",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Analyses des produits finis et accessoires.",
+            "en": "Testing finished goods and accessories."
+          }
+        },
+        {
+          "id": "leather-research",
+          "title": "IULTCS — Leather Sites: Research",
+          "url": "https://iultcs.org/leather-sites/leather-sites-research/",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Annuaire international de centres de recherche.",
+            "en": "International research centre directory."
+          }
+        },
+        {
+          "id": "walsall-collections",
+          "title": "Walsall Council — Museum collections and resources",
+          "url": "https://go.walsall.gov.uk/museums-libraries-and-galleries/walsall-leather-museum/museum-collections-and-resources",
+          "kind": {
+            "fr": "Patrimoine et archives",
+            "en": "Heritage and archives"
+          },
+          "description": {
+            "fr": "Archives, catalogues et bibliographie des métiers du cuir.",
+            "en": "Archives, catalogues and leathercraft bibliography."
+          }
+        },
+        {
+          "id": "walsall-factories",
+          "title": "Historic England — Two former leather goods works, Wisemore, listing 1495986",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1495986",
+          "kind": {
+            "fr": "Patrimoine et archives",
+            "en": "Heritage and archives"
+          },
+          "description": {
+            "fr": "Notice des ateliers de 1891 et de la filière métal-cuir.",
+            "en": "Record of 1891 workshops and metal-leather industry."
+          }
+        },
+        {
+          "id": "walsall-history",
+          "title": "D. Mills — The history of leather making in Walsall with particular reference to saddlery (1996)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11618341/",
+          "kind": {
+            "fr": "Patrimoine et archives",
+            "en": "Heritage and archives"
+          },
+          "description": {
+            "fr": "Notice bibliographique d'un article historique ; texte intégral non examiné.",
+            "en": "Bibliographic record of a historical article; full text not examined."
+          }
+        },
+        {
+          "id": "iso-sampling",
+          "title": "ISO 2418:2023 — Leather: position and preparation of specimens for testing",
+          "url": "https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A2418%3Aed-4%3Av1%3Aen",
+          "kind": {
+            "fr": "Documentation scientifique et technique",
+            "en": "Scientific and technical reference"
+          },
+          "description": {
+            "fr": "Notice de norme relative au prélèvement et à la préparation.",
+            "en": "Standard record on sampling and preparation."
+          }
         }
       ]
     },
