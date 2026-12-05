@@ -166,7 +166,9 @@ function cacheChassis(renderer,scene,camera,canvas,fixed,eye,material){
    ' vec3 solid=mix(texture2D(baseColor,vUV).rgb,texture2D(litColor,vUV).rgb,voice);',
    ' vec3 local=texture2D(eyeColor,vUV).rgb;',
    ' gl_FragColor=vec4(b<a?local:solid,1.0);',
+   ' if(a<1.0||b<1.0){',
    ' #include <tonemapping_fragment>',
+   ' }',
    ' #include <colorspace_fragment>',
    '}'
   ].join('\n')});
