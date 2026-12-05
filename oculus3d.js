@@ -52,16 +52,16 @@
    float pigment=clamp(.48+.22*fibers+.16*wide+.18*(noise(vec2(ang*90.,t*42.))-.5),0.,1.);
    vec3 iris=mix(vec3(.13,.065,.037),vec3(.72,.49,.25),pigment);
    iris=mix(iris,vec3(.11,.065,.05),smoothstep(.83,1.,t)*.85);
-   float collar=exp(-pow((t-.53-.027*sin(ang*13.)-.019*sin(ang*27.))*48.,2.));
+   float collar=exp(-pow(abs((t-.53-.027*sin(ang*13.)-.019*sin(ang*27.))*48.),2.));
    iris*=1.-.39*collar;
-   float ring=exp(-pow((t-.77-.02*sin(ang*17.))*51.,2.));
+   float ring=exp(-pow(abs((t-.77-.02*sin(ang*17.))*51.),2.));
    iris*=1.-.27*ring;
    float pupilMask=1.-smoothstep(pupil-.004,pupil+.004,rad);
    iris=mix(iris,vec3(.018,.012,.009),pupilMask);
    float circuits=0.;
-   circuits+=exp(-pow((t-.91)*175.,2.))*step(.15,sin(ang*16.));
-   circuits+=exp(-pow((t-.68)*150.,2.))*step(.15,sin(ang*9.));
-   circuits+=exp(-pow((t-.48)*135.,2.))*step(.0,sin(ang*6.));
+   circuits+=exp(-pow(abs((t-.91)*175.),2.))*step(.15,sin(ang*16.));
+   circuits+=exp(-pow(abs((t-.68)*150.),2.))*step(.15,sin(ang*9.));
+   circuits+=exp(-pow(abs((t-.48)*135.),2.))*step(.0,sin(ang*6.));
    iris=mix(iris,vec3(.20,.75,.91),clamp(circuits*cyber*.87,0.,1.));
    col=mix(col,iris,1.-smoothstep(irisRadius-.005,irisRadius+.005,rad));
   }
