@@ -774,3 +774,7 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 .oculus-dialogue a{color:#BCEFFF;text-decoration:underline;overflow-wrap:anywhere;}
 .oculus-dialogue button:disabled{opacity:.55;cursor:default;}
 @media print{.oculus-dialogue{display:none!important;}}
+
+/* PERSONA: terminal identity, no fabricated telemetry. */
+[data-oculus-answer]>p{border-left:2px solid #477C9D;padding:.55rem .75rem;background:#111E28;color:#D2E5EF;}
+.oculus-dialogue[data-oculus-state="unknown"] [data-oculus-answer]>p{border-left-color:#B28A6B;}
