@@ -1,0 +1,781 @@
+{
+  "schema_version": "1.0",
+  "campaign": "OBSERVATORIUM II — FONTES",
+  "updated": "2026-12-05",
+  "categories": [
+    {
+      "id": "ai",
+      "fr": "Intelligence artificielle",
+      "en": "Artificial intelligence"
+    },
+    {
+      "id": "science",
+      "fr": "Science",
+      "en": "Science"
+    },
+    {
+      "id": "intelligence",
+      "fr": "Renseignement",
+      "en": "Intelligence"
+    },
+    {
+      "id": "geopolitics",
+      "fr": "Géopolitique",
+      "en": "Geopolitics"
+    },
+    {
+      "id": "defense-industry",
+      "fr": "Complexe militaro-industriel",
+      "en": "Defense industry"
+    },
+    {
+      "id": "robotics",
+      "fr": "Robotique",
+      "en": "Robotics"
+    },
+    {
+      "id": "transhumanism",
+      "fr": "Transhumanisme",
+      "en": "Transhumanism"
+    },
+    {
+      "id": "cybernetics",
+      "fr": "Cybernétique",
+      "en": "Cybernetics"
+    },
+    {
+      "id": "industry",
+      "fr": "Industrie et artisanat",
+      "en": "Industry and crafts"
+    },
+    {
+      "id": "energy-space",
+      "fr": "Énergie et espace",
+      "en": "Energy and space"
+    },
+    {
+      "id": "cognitive-warfare",
+      "fr": "Guerre cognitive",
+      "en": "Cognitive warfare"
+    },
+    {
+      "id": "economics",
+      "fr": "Économie technologique",
+      "en": "Technology economics"
+    }
+  ],
+  "sources": [
+    {
+      "id": "crossref",
+      "name": "Crossref",
+      "kind": "bibliography",
+      "access": "api",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api",
+      "categories": [
+        "science",
+        "ai",
+        "industry",
+        "economics"
+      ],
+      "description": {
+        "fr": "Documentation REST publique",
+        "en": "Public REST documentation"
+      },
+      "document_status": "documentation_checked",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "kind": "bibliography",
+      "access": "api",
+      "url": "https://docs.openalex.org/",
+      "categories": [
+        "science",
+        "ai",
+        "robotics",
+        "economics"
+      ],
+      "description": {
+        "fr": "Métadonnées bibliographiques",
+        "en": "Bibliographic metadata"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "zenodo",
+      "name": "Zenodo",
+      "kind": "repository",
+      "access": "api",
+      "url": "https://developers.zenodo.org/",
+      "categories": [
+        "science",
+        "ai",
+        "industry"
+      ],
+      "description": {
+        "fr": "Dépôts et métadonnées de recherche",
+        "en": "Research deposits and metadata"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "kind": "repository",
+      "access": "api",
+      "url": "https://info.arxiv.org/help/api/index.html",
+      "categories": [
+        "science",
+        "ai",
+        "robotics",
+        "cybernetics"
+      ],
+      "description": {
+        "fr": "Prépublications, non assimilées à une validation par les pairs",
+        "en": "Preprints, not equivalent to peer review"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "europe-pmc",
+      "name": "Europe PMC",
+      "kind": "bibliography",
+      "access": "api",
+      "url": "https://europepmc.org/RestfulWebService",
+      "categories": [
+        "science",
+        "transhumanism"
+      ],
+      "description": {
+        "fr": "Littérature biomédicale",
+        "en": "Biomedical literature"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "pubmed",
+      "name": "PubMed",
+      "kind": "bibliography",
+      "access": "manual",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "categories": [
+        "science",
+        "transhumanism"
+      ],
+      "description": {
+        "fr": "Index biomédical",
+        "en": "Biomedical index"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "doaj",
+      "name": "DOAJ",
+      "kind": "bibliography",
+      "access": "manual",
+      "url": "https://doaj.org/",
+      "categories": [
+        "science"
+      ],
+      "description": {
+        "fr": "Répertoire de revues en accès ouvert",
+        "en": "Open-access journal directory"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "nist",
+      "name": "NIST",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.nist.gov/",
+      "categories": [
+        "ai",
+        "cybernetics",
+        "industry",
+        "robotics"
+      ],
+      "description": {
+        "fr": "Normes, méthodes et métrologie",
+        "en": "Standards, methods and metrology"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "oecd-ai",
+      "name": "OECD AI Policy Observatory",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://oecd.ai/",
+      "categories": [
+        "ai",
+        "economics",
+        "geopolitics"
+      ],
+      "description": {
+        "fr": "Politiques publiques et indicateurs",
+        "en": "Public policy and indicators"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "eur-lex",
+      "name": "EUR-Lex",
+      "kind": "legal",
+      "access": "rss",
+      "url": "https://eur-lex.europa.eu/content/help/search/predefined-rss.html",
+      "categories": [
+        "geopolitics",
+        "ai",
+        "intelligence",
+        "economics"
+      ],
+      "description": {
+        "fr": "Documentation RSS du droit européen",
+        "en": "EU legal RSS documentation"
+      },
+      "document_status": "documentation_checked",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "federal-register",
+      "name": "Federal Register",
+      "kind": "legal",
+      "access": "manual",
+      "url": "https://www.federalregister.gov/",
+      "categories": [
+        "geopolitics",
+        "ai",
+        "intelligence"
+      ],
+      "description": {
+        "fr": "Textes réglementaires publics",
+        "en": "Public regulatory documents"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "gao",
+      "name": "U.S. Government Accountability Office",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.gao.gov/",
+      "categories": [
+        "intelligence",
+        "defense-industry",
+        "economics"
+      ],
+      "description": {
+        "fr": "Audits publics et contrôle institutionnel",
+        "en": "Public audits and institutional oversight"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "cour-comptes",
+      "name": "Cour des comptes",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.ccomptes.fr/",
+      "categories": [
+        "intelligence",
+        "defense-industry",
+        "economics"
+      ],
+      "description": {
+        "fr": "Rapports publics et comptes",
+        "en": "Public reports and accounts"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "sipri",
+      "name": "SIPRI",
+      "kind": "research",
+      "access": "manual",
+      "url": "https://www.sipri.org/",
+      "categories": [
+        "defense-industry",
+        "geopolitics"
+      ],
+      "description": {
+        "fr": "Recherche sur les dépenses et politiques de défense",
+        "en": "Research on defense spending and policy"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "un",
+      "name": "United Nations",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.un.org/",
+      "categories": [
+        "geopolitics",
+        "energy-space"
+      ],
+      "description": {
+        "fr": "Documents et rapports publics internationaux",
+        "en": "International public documents and reports"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "unesco",
+      "name": "UNESCO",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.unesco.org/",
+      "categories": [
+        "cognitive-warfare",
+        "science",
+        "ai"
+      ],
+      "description": {
+        "fr": "Éducation, information et éthique scientifique",
+        "en": "Education, information and science ethics"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "council-europe",
+      "name": "Council of Europe",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.coe.int/",
+      "categories": [
+        "cognitive-warfare",
+        "geopolitics",
+        "ai"
+      ],
+      "description": {
+        "fr": "Droits, médias et politiques publiques",
+        "en": "Rights, media and public policy"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "cern",
+      "name": "CERN",
+      "kind": "research",
+      "access": "manual",
+      "url": "https://home.cern/",
+      "categories": [
+        "science",
+        "industry",
+        "energy-space"
+      ],
+      "description": {
+        "fr": "Physique et ingénierie scientifique",
+        "en": "Physics and scientific engineering"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "nasa",
+      "name": "NASA",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://science.nasa.gov/",
+      "categories": [
+        "science",
+        "energy-space",
+        "robotics"
+      ],
+      "description": {
+        "fr": "Recherche spatiale publique",
+        "en": "Public space research"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "esa",
+      "name": "ESA",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.esa.int/",
+      "categories": [
+        "science",
+        "energy-space",
+        "robotics"
+      ],
+      "description": {
+        "fr": "Science et exploration spatiale",
+        "en": "Science and space exploration"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "iea",
+      "name": "International Energy Agency",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.iea.org/",
+      "categories": [
+        "energy-space",
+        "economics",
+        "industry"
+      ],
+      "description": {
+        "fr": "Statistiques et analyses énergétiques",
+        "en": "Energy statistics and analysis"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "iaea",
+      "name": "IAEA",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.iaea.org/",
+      "categories": [
+        "energy-space",
+        "science"
+      ],
+      "description": {
+        "fr": "Énergie et sûreté nucléaires civiles",
+        "en": "Civil nuclear energy and safety"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "wipo",
+      "name": "WIPO",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.wipo.int/",
+      "categories": [
+        "industry",
+        "economics",
+        "robotics"
+      ],
+      "description": {
+        "fr": "Propriété intellectuelle et statistiques publiques",
+        "en": "Intellectual property and public statistics"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "epo",
+      "name": "European Patent Office",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.epo.org/",
+      "categories": [
+        "industry",
+        "economics",
+        "robotics"
+      ],
+      "description": {
+        "fr": "Publications et services de brevets",
+        "en": "Patent publications and services"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "eurostat",
+      "name": "Eurostat",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://ec.europa.eu/eurostat/",
+      "categories": [
+        "economics",
+        "industry",
+        "energy-space"
+      ],
+      "description": {
+        "fr": "Statistiques européennes",
+        "en": "European statistics"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "insee",
+      "name": "INSEE",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.insee.fr/",
+      "categories": [
+        "economics",
+        "industry"
+      ],
+      "description": {
+        "fr": "Statistiques publiques françaises",
+        "en": "French official statistics"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "inria",
+      "name": "Inria",
+      "kind": "research",
+      "access": "manual",
+      "url": "https://www.inria.fr/",
+      "categories": [
+        "ai",
+        "robotics",
+        "cybernetics"
+      ],
+      "description": {
+        "fr": "Recherche informatique",
+        "en": "Computer science research"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "cnrs",
+      "name": "CNRS",
+      "kind": "research",
+      "access": "manual",
+      "url": "https://www.cnrs.fr/",
+      "categories": [
+        "science",
+        "industry",
+        "transhumanism"
+      ],
+      "description": {
+        "fr": "Recherche scientifique publique",
+        "en": "Public scientific research"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "who",
+      "name": "World Health Organization",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://www.who.int/",
+      "categories": [
+        "science",
+        "transhumanism"
+      ],
+      "description": {
+        "fr": "Santé et évaluation des preuves",
+        "en": "Health and evidence assessment"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "retraction-watch",
+      "name": "Retraction Watch",
+      "kind": "research",
+      "access": "manual",
+      "url": "https://retractionwatch.com/",
+      "categories": [
+        "science",
+        "ai"
+      ],
+      "description": {
+        "fr": "Corrections et rétractations à vérifier auprès des éditeurs",
+        "en": "Corrections and retractions to verify with publishers"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "ietf",
+      "name": "IETF",
+      "kind": "standards",
+      "access": "manual",
+      "url": "https://www.ietf.org/",
+      "categories": [
+        "cybernetics",
+        "industry"
+      ],
+      "description": {
+        "fr": "Standards Internet",
+        "en": "Internet standards"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "w3c",
+      "name": "W3C",
+      "kind": "standards",
+      "access": "manual",
+      "url": "https://www.w3.org/",
+      "categories": [
+        "cybernetics",
+        "ai"
+      ],
+      "description": {
+        "fr": "Standards du Web",
+        "en": "Web standards"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "bipm",
+      "name": "BIPM",
+      "kind": "standards",
+      "access": "manual",
+      "url": "https://www.bipm.org/",
+      "categories": [
+        "science",
+        "industry",
+        "robotics"
+      ],
+      "description": {
+        "fr": "Unités et métrologie",
+        "en": "Units and metrology"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "ifra",
+      "name": "International Federation of Robotics",
+      "kind": "industry",
+      "access": "manual",
+      "url": "https://ifr.org/",
+      "categories": [
+        "robotics",
+        "industry",
+        "economics"
+      ],
+      "description": {
+        "fr": "Statistiques industrielles et rapports sectoriels",
+        "en": "Industry statistics and sector reports"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "europeana",
+      "name": "Europeana",
+      "kind": "repository",
+      "access": "manual",
+      "url": "https://www.europeana.eu/",
+      "categories": [
+        "industry",
+        "science"
+      ],
+      "description": {
+        "fr": "Collections culturelles et techniques",
+        "en": "Cultural and technical collections"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    },
+    {
+      "id": "worldbank",
+      "name": "World Bank",
+      "kind": "institution",
+      "access": "manual",
+      "url": "https://data.worldbank.org/",
+      "categories": [
+        "economics",
+        "geopolitics",
+        "energy-space"
+      ],
+      "description": {
+        "fr": "Indicateurs macroéconomiques publics",
+        "en": "Public macroeconomic indicators"
+      },
+      "document_status": "catalogued",
+      "connector_status": "not_tested",
+      "scope": "public_documents",
+      "checked_on": null
+    }
+  ]
+}

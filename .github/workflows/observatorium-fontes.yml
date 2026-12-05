@@ -1,0 +1,19 @@
+name: Observatorium FONTES
+on:
+  pull_request:
+    paths:
+      - 'data/observatorium/**'
+      - 'scripts/*observatorium_sources.py'
+      - 'fr/news/**'
+      - 'en/news/**'
+      - '.github/workflows/observatorium-fontes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_observatorium_sources.py
+      - run: python3 scripts/test_observatorium_sources.py
