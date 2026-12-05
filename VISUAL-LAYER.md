@@ -214,3 +214,27 @@ manquantes et l'exclusion des autres cas. Le script de calcul distribué
 reste exécutable seul : le module de présentation n'est importé que par
 la fonction de rendu HTML. Contrôle du navigateur et des formats
 d'impression requis avant publication.
+
+
+## Campagne VIII — INTEGRATIO
+
+Les trois motifs de brossage SVG ont été externalisés sans changement de
+leur géométrie, pour réduire le CSS et permettre leur mise en cache.
+La taille source du CSS passe de 71 348 à 53 164 caractères (environ -25 %).
+Cela ne représente pas une mesure de trafic réseau ni de vitesse de rendu.
+Corrections de débordement des titres, positionnement des flèches des
+vignettes et consolidation de la palette d'impression.
+
+`integratio.py` contrôle les 28 SVG produits (10 textures, 6 gravures,
+9 études biomorphiques, 3 motifs de brossage), les références locales du
+CSS, le budget de 2 Mo de ces ressources, les ancres CODEX, les liens
+directs MUSEUM et les quatre visualisations SCIENTIA dans chaque langue.
+Ces contrôles s'ajoutent aux audits existants du générateur : liens
+relatifs, données structurées, référencement et provenance.
+
+La validation statique ne certifie pas la qualité visuelle. Avant
+validation esthétique finale, inspecter l'accueil, les livres, les
+galeries, les folios et le laboratoire sur écran étroit et large ; tester
+la visionneuse au clavier et l'impression. Les captures doivent venir du
+site réellement rendu, pas de maquettes de substitution. Les sources et
+les fichiers publiés ne sont pas modifiés par l'audit.
