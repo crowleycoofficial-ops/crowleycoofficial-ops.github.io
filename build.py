@@ -256,6 +256,7 @@ subprocess.run([sys.executable,str(root/'artifex'/'critica'/'qualify.py'),str(ex
 subprocess.run([sys.executable,str(root/'artifex'/'dialectica'/'build_cases.py'),str(expansio_dir/'memory'),str(critica_dir),str(out/'dialectica')],check=True)
 subprocess.run([sys.executable,str(root/'artifex'/'episteme'/'ledger.py'),str(expansio_dir/'memory'),str(out/'dialectica'),str(out/'episteme')],check=True)
 subprocess.run([sys.executable,str(root/'artifex'/'logica'/'logic.py'),str(out/'episteme'),str(out/'logica')],check=True)
+subprocess.run([sys.executable,str(root/'artifex'/'inferentia'/'infer.py'),str(out/'logica'),str(out/'inferentia')],check=True)
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):

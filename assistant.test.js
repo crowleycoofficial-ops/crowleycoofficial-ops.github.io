@@ -316,3 +316,15 @@ test('LOGICA publishes exhaustive formal comparisons and explicit unknowns',()=>
  assert.equal(r.kleene.find(c=>c.assignment.P===.5&&c.assignment.Q===.5).not_P,.5);
  for(const l of ['fr','en'])for(const c of r.cases)assert.ok(fs.readFileSync('site/logica/'+l+'.html','utf8').includes(c.id));
 });
+
+test('INFERENTIA exact educational results and LOGICA provenance',()=>{
+ const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+ const raw=fs.readFileSync('site/inferentia/report.json'),r=JSON.parse(raw),m=JSON.parse(fs.readFileSync('site/inferentia/manifest.json','utf8'));
+ assert.equal(hash(raw),m.sha256);assert.equal(raw.length,m.bytes);
+ assert.equal(hash(fs.readFileSync('site/logica/report.json')),r.logica_sha256);
+ assert.equal(r.logica_sha256,m.logica_sha256);assert.equal(r.cases.length,7);assert.equal(r.promotion,'none');
+ assert.equal(r.cases[3].result.posterior_A,'3/4');
+ assert.deepEqual(r.cases[4].result,{with_replacement:'9/10',without_replacement:'1'});
+ assert.deepEqual(r.cases[5].result,['27/10','33/10']);
+ for(const lang of ['fr','en'])for(const c of r.cases)assert.ok(fs.readFileSync('site/inferentia/'+lang+'.html','utf8').includes(c.id));
+});

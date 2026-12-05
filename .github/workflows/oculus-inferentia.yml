@@ -1,0 +1,37 @@
+name: OCULUS XXVI INFERENTIA exercises
+on:
+  pull_request:
+    paths:
+      - 'artifex/inferentia/**'
+      - '.github/workflows/oculus-inferentia.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exercises:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s artifex/inferentia -v
+      - name: Reproduce reviewed inputs and exact arithmetic
+        run: |
+          python3 artifex/memoria/build_index.py memoria
+          python3 artifex/semantica/build_graph.py memoria semantica
+          python3 artifex/expansio/build_snapshot.py memoria semantica expansio
+          python3 artifex/convergentia/exchange.py convergentia
+          python3 artifex/critica/qualify.py expansio/memory convergentia critica
+          python3 artifex/dialectica/build_cases.py expansio/memory critica dialectica
+          python3 artifex/episteme/ledger.py expansio/memory dialectica episteme
+          python3 artifex/logica/logic.py episteme logica
+          python3 artifex/inferentia/infer.py logica inferentia-output
+          python3 artifex/inferentia/infer.py logica inferentia-replay
+          diff -r inferentia-output inferentia-replay
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-inferentia-report
+          path: inferentia-output/
+          retention-days: 7
+          if-no-files-found: error
