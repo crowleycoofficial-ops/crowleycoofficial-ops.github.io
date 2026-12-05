@@ -1,4 +1,5 @@
 """Bilingual editorial catalogue; identifiers are never inferred from unknown editions."""
+import museum_ui
 import re
 import hashlib
 from zipfile import ZipFile
@@ -65,7 +66,8 @@ def cover_markup(l,book,lang,d,local):
         name+=' — '+book['subtitle'][lang]
     item=book['covers'][lang]
     label=(('Couverture Kindle : ' if l=='fr' else 'Kindle cover: ') if item.get('format')=='kindle' else ('Couverture : ' if l=='fr' else 'Cover: '))+name
-    return f'<figure class="book-cover"><img src="{src}" alt="{h(label)}" width="{int(item["width"])}" height="{int(item["height"])}" loading="lazy" decoding="async"></figure>'
+    image=f'<img src="{src}" alt="{h(label)}" width="{int(item["width"])}" height="{int(item["height"])}" loading="lazy" decoding="async">'
+    return '<figure class="book-cover museum-book-display">'+image+'</figure>'
 
 def render_catalogue(l,books,d,local):
     fr=l=='fr'; cards=[]
