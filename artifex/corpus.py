@@ -142,7 +142,7 @@ limbus=np.clip((t-.82)/.18,0,1)
 iris=np.stack([.12+.55*fib,.055+.35*fib,.025+.18*fib],axis=-1)
 iris*=((1-.36*collar)*(1-.67*limbus))[:,:,None]
 rgb=np.where((theta<.37)[:,:,None],iris,scl)
-rgb=np.where((theta<.135)[:,:,None],np.array([.008,.007,.006]),rgb)
+# Pupil is a separate polar cap with a genuine dilation morph target.
 rgb=np.clip(rgb,0,1).astype(np.float32)
 im=bpy.data.images.new("OCULUS organic ocular albedo",width=W,height=H,alpha=True)
 rgba=np.concatenate([rgb,np.ones((H,W,1),dtype=np.float32)],axis=-1)
@@ -156,6 +156,34 @@ def globe(u,v,r=1.):
     a=2*math.pi*u;t=math.pi*v
     return (r*math.sin(t)*math.cos(a),-r*math.cos(t),r*math.sin(t)*math.sin(a))
 o=surface("Organic globe",globe,128,80,eye_mat,flip=True);o.parent=pivot
+pupil_mat=material("Pupil / optical absorption",(.003,.004,.006),0.,.16)
+def pupil_surface(u,v,max_angle):
+    return globe(u,v*max_angle/math.pi,1.003)
+pupil=surface("PUPIL_APERTURE",lambda u,v:pupil_surface(u,v,.105),96,16,pupil_mat,flip=True)
+pupil.parent=pivot
+pupil.shape_key_add(name="Basis")
+dilate=pupil.shape_key_add(name="Dilate")
+for j in range(17):
+    for i in range(97):dilate.data[j*97+i].co=pupil_surface(i/96,j/16,.235)
+dilate.value=.23
+
+# Packed eyelid albedo with shallow anatomical creases and fine grain.
+# Original procedural texture, independent of external source images.
+lw,lh=1024,512
+U=np.linspace(0,1,lw,dtype=np.float32)[None,:]
+V=np.linspace(0,1,lh,dtype=np.float32)[:,None]
+grain=rng.random((lh,lw),dtype=np.float32)
+folds=np.zeros((lh,lw),dtype=np.float32)
+for i in range(7):
+    c=.16+i*.115+.022*np.sin(U*7+i*.8)
+    folds+=np.exp(-((V-c)/.012)**2)*(.6+.4*np.sin(np.pi*U))
+pores=np.maximum(0,np.sin(U*1730)*np.sin(V*990))**8
+tone=1-.18*np.minimum(1,folds)-.085*pores-.055*grain+.075*np.exp(-((V-.055)/.09)**2)
+skin=np.stack([.28*tone,.116*tone,.083*tone,np.ones_like(tone)],axis=-1).astype(np.float32)
+lid_image=bpy.data.images.new("OCULUS eyelid albedo",width=lw,height=lh,alpha=True)
+lid_image.pixels.foreach_set(skin.ravel());lid_image.update();lid_image.pack()
+flesh=image_material("Living eyelid / detailed tissue",lid_image,0,.43)
+flesh.node_tree.nodes.get("Principled BSDF").inputs["Subsurface Weight"].default_value=.06
 
 # Secondary bionic assembly: separate optical geometry, not an overlay decal.
 cyber=bpy.data.objects.new("BIONIC_ASSEMBLY",None);bpy.context.collection.objects.link(cyber);cyber.parent=pivot
@@ -235,17 +263,18 @@ n,kind=struct.unpack_from("<I4s",raw,12)
 assert kind==b"JSON"
 doc=json.loads(raw[20:20+n])
 names={node.get("name"):node for node in doc["nodes"]}
-for name in ("OPTICAL_PIVOT","BIONIC_ASSEMBLY","Organic globe","Upper lid","Lower lid","Monolithic pyramidal chassis"):
+for name in ("OPTICAL_PIVOT","BIONIC_ASSEMBLY","Organic globe","PUPIL_APERTURE","Upper lid","Lower lid","Monolithic pyramidal chassis"):
     assert name in names,name
 for name in ("Upper lid","Lower lid"):
     m=doc["meshes"][names[name]["mesh"]]
     assert any(p.get("targets") for p in m["primitives"]),name
     assert m.get('weights',[0.0])==[0.0],(name,m.get('weights'))
-assert doc.get("images") and all("bufferView" in image for image in doc["images"])
+assert len(doc.get("images",[]))>=2 and all("bufferView" in image for image in doc["images"])
+assert any(p.get("targets") for p in doc["meshes"][names["PUPIL_APERTURE"]["mesh"]]["primitives"])
 records=[]
 for path in sorted(OUT.iterdir()):
     if path.is_file() and path.suffix in (".png",".glb",".blend"):
         records.append({"file":path.name,"bytes":path.stat().st_size,"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
 assert len(records)==4
-(OUT/"manifest.json").write_text(json.dumps({"generator":"CORPUS I","blender":bpy.app.version_string,"records":records,"limitations":["Original procedural concept sculpture, not a scan or photorealism certification.","Bionic preview adds separate optics; full tissue-to-metal morph is not yet implemented.","Web integration and articulation tests pending."]},indent=2))
+(OUT/"manifest.json").write_text(json.dumps({"generator":"CORPUS III / BIOMORPHOSIS","blender":bpy.app.version_string,"records":records,"limitations":["Original procedural concept sculpture, not a scan or photorealism certification.","Bionic preview adds separate optics; full tissue-to-metal morph is not yet implemented.","Web integration and articulation tests pending."]},indent=2))
 print("PASS: CORPUS exported model, editable scene and two studio renders.")
