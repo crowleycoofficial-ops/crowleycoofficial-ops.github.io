@@ -33,6 +33,7 @@ jobs:
           github-token: ${{ github.token }}
           repository: ${{ github.repository }}
           path: disciplina-input
+          merge-multiple: true
       - name: Install pinned CPU dependencies
         run: |
           python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.6.0'
