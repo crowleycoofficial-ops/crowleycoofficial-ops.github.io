@@ -1,7 +1,7 @@
 name: OCULUS MASTER browser review
 on:
   push:
-    branches: [oculus-master-animation, oculus-master-apex-fluidity, oculus-master-lumen]
+    branches: [oculus-master-animation, oculus-master-apex-fluidity, oculus-master-lumen, oculus-apex-textured]
     paths: ['oculus-master.part*','artifex/assemble_master.py','artifex/oculus-master.js','artifex/master-review.html','.github/workflows/oculus-master.yml']
   workflow_dispatch:
   workflow_call:
@@ -56,8 +56,12 @@ jobs:
               const counts=await p.evaluate(()=>window.masterEngine.inspect());
               if(counts.sourceTriangles!==1990932||counts.staticTriangles!==1985879||counts.movingTriangles!==5053||counts.movingVertices!==3935)throw Error('Partition mismatch '+JSON.stringify(counts));
               if(!counts.luminousPixels)throw Error('Missing emission mask');
+              if(!counts.apexSharesMaterial||counts.apexSourceFaces<1000||counts.apexTriangles<1000||counts.apexTriangles>50000)throw Error('Missing textured corner clone');
+              console.log('APEX_TEXTURE_PASS',JSON.stringify({sourceFaces:counts.apexSourceFaces,triangles:counts.apexTriangles,sharedPBR:counts.apexSharesMaterial}));
               console.log('MASTER_PARTITION',JSON.stringify(counts));
               const base=await c.screenshot({path:'master-output/01-neutral.png'});
+              const box=await c.boundingBox();
+              await p.screenshot({path:'master-output/10-apex-detail.png',clip:{x:box.x+box.width*.37,y:box.y,width:box.width*.26,height:box.height*.22}});
               for(const [name,args] of [['02-look-x',[53,0,31,0]],['03-look-y',[0,-53,31,0]],['04-pupil',[0,0,43,0]],['07-voice-light',[0,0,31,0,0,1]]]){
                 await p.evaluate(args=>window.masterEngine.draw(...args),args);
                 const shot=await c.screenshot({path:'master-output/'+name+'.png'});
