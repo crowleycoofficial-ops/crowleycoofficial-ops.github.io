@@ -80,11 +80,19 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const globe=panel.querySelector('[data-oculus-globe]'),upper=panel.querySelector('[data-oculus-upper]'),lower=panel.querySelector('[data-oculus-lower]'),cyber=panel.querySelector('[data-oculus-cyber]');
  if(!svg||!iris||!pupil||!toggle||!globe||!upper||!lower||!cyber||!svg.createSVGPoint)continue;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
- const engine=window.Oculus3D?.mount(panel);let meshEngine=null;
+ const terminal=panel.dataset.opticalTerminal==='true';
+ const engine=terminal?null:window.Oculus3D?.mount(panel);let meshEngine=null;
  const fr=document.documentElement.lang==='fr';
  let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
  const active=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
  const draw=(blink=0,micro=0)=>{
+  if(terminal){
+   globe.setAttribute('transform','translate('+(x*.42).toFixed(2)+' '+(y*.42).toFixed(2)+')');
+   pupil.setAttribute('r',(r+micro).toFixed(2));cyber.setAttribute('opacity',Math.min(1,.55+.25*m+.2*voicePulse).toFixed(3));
+   upper.setAttribute('transform','translate(0 '+(-112*(1-blink)).toFixed(2)+')');
+   lower.setAttribute('transform','translate(0 '+(112*(1-blink)).toFixed(2)+')');
+   return;
+  }
   if(meshEngine?.isReady()&&meshEngine.draw(x,y,r+micro,m,blink,voicePulse))return;
   if(engine)engine.draw(x,y,r+micro,m,blink,voicePulse);
   const gx=x*.30,gy=y*.30;
