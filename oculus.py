@@ -93,11 +93,14 @@ def render(l,motto=None):
       '<circle cx="360" cy="241" r="38" fill="none" stroke="#55C7E7" stroke-width="1.5"/>',
       '<path d="M360 167v19M360 296v19M286 241h19M415 241h19" stroke="#BCEFFF" stroke-width="2"/>',
       '</g></g></g>',
+      '<foreignObject class="oculus-webgl" x="140" y="110" width="440" height="260" pointer-events="none"><canvas xmlns="http://www.w3.org/1999/xhtml" data-oculus-canvas="" width="660" height="390" style="display:block;width:440px;height:260px"></canvas></foreignObject>',
       '<rect x="151" y="130" width="420" height="220" fill="url(#oculus-lid)" pointer-events="none"/>',
+      '<g data-oculus-optics="">',
       '<rect x="151" y="130" width="420" height="220" fill="url(#oculus-glass)" pointer-events="none"/>',
       '<path d="M253 190Q311 144 391 164Q330 150 270 204Z" fill="#E8DCC0" opacity=".16"/>',
       '<ellipse cx="333" cy="211" rx="13" ry="6" fill="#F0E5D2" opacity=".8" transform="rotate(-27 333 211)"/>',
       '<ellipse cx="349" cy="218" rx="4" ry="2" fill="#E8DCC0" opacity=".55"/>',
+      '</g>',
       '<path d="M180 248Q354 346 533 259" fill="none" stroke="#C08B66" stroke-width="1.6" opacity=".62"/>',
       '<path data-oculus-upper="" d="M157 242C248 125 460 124 563 242L563 104H157Z" fill="url(#oculus-frame)" stroke="#8F8468" stroke-width="2"/>',
       '<path data-oculus-lower="" d="M157 242C256 342 462 338 563 242L563 368H157Z" fill="url(#oculus-frame)" stroke="#65351E" stroke-width="2"/>',
@@ -111,7 +114,7 @@ def render(l,motto=None):
       '<path d="M154 250C253 357 467 354 567 250" fill="none" stroke="#3A1E10" stroke-width="9"/>',
       '<path d="M160 252C259 347 465 346 559 252" fill="none" stroke="#C08B66" stroke-width="1.8" opacity=".76"/>',
       '<rect width="720" height="510" filter="url(#oculus-grain)" opacity=".055" pointer-events="none"/>',
-      '<text x="26" y="33" fill="#B28A6B" font-size="12" font-family="monospace" letter-spacing="3">OCULUS / III</text>',
+      '<text x="26" y="33" fill="#B28A6B" font-size="12" font-family="monospace" letter-spacing="3">OCULUS / IV</text>',
       '<text x="360" y="476" text-anchor="middle" fill="#CFC2A3" font-family="Georgia,serif" font-size="17" letter-spacing="5">INTELLIGENTIA ARTIFICIALIS</text>',
       '</svg>',
       '<figcaption class="oculus-caption"><span>OCULUS · AGI / SINGULARITAS</span>',
@@ -131,7 +134,7 @@ def selftest():
         root=ET.fromstring(svg)
         assert len([e for e in root.iter() if "data-oculus-iris" in e.attrib])==1
         assert len([e for e in root.iter() if "data-oculus-pupil" in e.attrib])==1
-        for marker in ("data-oculus-globe","data-oculus-upper","data-oculus-lower","data-oculus-cyber"):
+        for marker in ("data-oculus-globe","data-oculus-upper","data-oculus-lower","data-oculus-cyber","data-oculus-canvas"):
             assert len([e for e in root.iter() if marker in e.attrib])==1,marker
         assert html==render(l)
         assert "data-oculus-toggle" in html
