@@ -12,7 +12,7 @@
 header{border-bottom-color:#594835}.brand{font-family:Georgia,serif;letter-spacing:.13em}
 .intro{padding:clamp(2.4rem,6vw,5rem) 0 2.4rem}.intro h1{font-size:clamp(2.4rem,5vw,4.7rem)}
 .discovery-nav{gap:.5rem}.discovery-nav a{background:var(--panel);border-bottom:2px solid var(--line);font-size:.92rem;padding:.7rem 1rem}
-.discovery-nav a[aria-current]{background:#342a20;border-bottom-color:var(--gold);text-decoration:none}
+.discovery-nav a[aria-current]{border-bottom-color:var(--gold);text-decoration:none}
 .discovery-controls{align-items:flex-end;border-top:2px solid var(--gold);padding:1.2rem}
 .discovery-controls button{cursor:pointer;min-height:44px;font:inherit}.discovery-controls select:focus-visible,button:focus-visible,svg a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .discovery-collections>div:last-child{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.3rem}
