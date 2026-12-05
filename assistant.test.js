@@ -227,3 +227,28 @@ test('CONVERGENTIA exchange retains metadata provenance and excludes evidence pr
  const expanded=JSON.parse(fs.readFileSync('site/expansio/memory/cards.json','utf8'));
  assert.equal(baseline.cards.length,36);assert.equal(expanded.cards.length,54);
 });
+
+test('CRITICA separates metadata and reviewed educational material without claiming scientific validation',()=>{
+ const crypto=require('node:crypto'),raw=fs.readFileSync('site/critica/report.json'),r=JSON.parse(raw);
+ const m=JSON.parse(fs.readFileSync('site/critica/manifest.json','utf8'));
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),m.sha256);
+ assert.equal(raw.length,m.bytes);
+ assert.deepEqual(r.inputs,m.inputs);
+ const memory=fs.readFileSync('site/expansio/memory/cards.json'),exchange=fs.readFileSync('site/convergentia/exchange.json');
+ assert.equal(crypto.createHash('sha256').update(memory).digest('hex'),r.inputs.memory_sha256);
+ assert.equal(crypto.createHash('sha256').update(exchange).digest('hex'),r.inputs.exchange_sha256);
+ assert.equal(r.documents.length,18);assert.equal(r.collectors.length,10);
+ assert.equal(r.counts.external_publications_reviewed,0);assert.equal(r.counts.physical_experiments_verified,0);
+ assert.equal(r.promotion,'none');
+ const cards=JSON.parse(memory).cards;
+ assert.equal(r.documents.flatMap(d=>d.cards).length,54);
+ for(const d of r.documents){
+  assert.equal(d.disposition,'educational-reference');
+  assert.equal(d.review,'unknown');assert.equal(d.correction,'unknown');
+  assert.equal(d.reproduction,'synthetic-reproduced');
+  assert.ok(d.flags.includes('not-physical-evidence'));
+  for(const id of d.cards)assert.ok(cards.some(c=>c.id===id&&c.document===d.id));
+ }
+ assert.ok(r.collectors.every(c=>c.disposition==='metadata-only'&&c.reproduction==='not-assessed'));
+ assert.equal(r.collectors.reduce((a,c)=>a+c.source_total,0),73);
+});
