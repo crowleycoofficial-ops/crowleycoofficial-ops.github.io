@@ -57,7 +57,7 @@ def main():
                     records.append({"file":target.name,"lang":lang,"kind":kind,"index":i,"text":text,"seconds":duration,"sha256":digest(target)})
     assert len(records)==sum(len(pool) for lang in bank.values() for pool in lang.values())
     (out/"manifest.json").write_text(json.dumps({"voice":"ABYSS SIREN","model":"hexgrad/Kokoro-82M","model_sha256":digest(model),"voices_sha256":digest(voices),"records":records},ensure_ascii=False,indent=2),encoding="utf-8")
-    (out/"README.txt").write_text("Kokoro-82M: Apache 2.0; kokoro-onnx: MIT. Voices ff_siwis and af_heart. Source information: https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md . Audition only; review attribution and sound before deployment.\n",encoding="utf-8")
+    (out/"README.txt").write_text("Kokoro-82M: Apache 2.0; kokoro-onnx: MIT. Voices ff_siwis and af_heart. Source information: https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md . French training data: The SIWIS French Speech Synthesis Database (2017), Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner and Alexandros Lazaridis, University of Edinburgh; https://datashare.ed.ac.uk/handle/10283/2353 ; CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . The speech was synthesized and electronically processed for the fictional OCULUS character.\n",encoding="utf-8")
     print(f"PASS: {len(records)} SIREN clips; {sum(r['seconds'] for r in records):.1f} seconds.")
 if __name__=="__main__":
     main()
