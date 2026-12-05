@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observatorium source registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "campaign",
+    "updated",
+    "categories",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "campaign": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "fr",
+          "en"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "ai",
+              "science",
+              "intelligence",
+              "geopolitics",
+              "defense-industry",
+              "robotics",
+              "transhumanism",
+              "cybernetics",
+              "industry",
+              "energy-space",
+              "cognitive-warfare",
+              "economics"
+            ]
+          },
+          "fr": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "access",
+          "url",
+          "categories",
+          "description",
+          "document_status",
+          "connector_status",
+          "scope",
+          "checked_on"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "bibliography",
+              "repository",
+              "institution",
+              "legal",
+              "research",
+              "standards",
+              "industry"
+            ]
+          },
+          "access": {
+            "enum": [
+              "manual",
+              "api",
+              "rss"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "categories": {
+            "type": "array",
+            "uniqueItems": true,
+            "minItems": 1,
+            "items": {
+              "enum": [
+                "ai",
+                "science",
+                "intelligence",
+                "geopolitics",
+                "defense-industry",
+                "robotics",
+                "transhumanism",
+                "cybernetics",
+                "industry",
+                "energy-space",
+                "cognitive-warfare",
+                "economics"
+              ]
+            }
+          },
+          "description": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fr",
+              "en"
+            ],
+            "properties": {
+              "fr": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "document_status": {
+            "enum": [
+              "catalogued",
+              "documentation_checked"
+            ]
+          },
+          "connector_status": {
+            "const": "not_tested"
+          },
+          "scope": {
+            "const": "public_documents"
+          },
+          "checked_on": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "document_status": {
+                  "const": "documentation_checked"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "checked_on": {
+                  "type": "string",
+                  "format": "date"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "checked_on": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
