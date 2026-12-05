@@ -62,12 +62,13 @@ jobs:
           if [[ ! -f "$memory/seed.json" ]]; then args=(--seed "$RUNNER_TEMP/memoria-seed/batch.json"); fi
           python3 scripts/observatorium_memoria.py --memory "$memory" "${args[@]}"
           python3 scripts/observatorium_memoria.py --memory "$memory" --verify-only
+          python3 scripts/observatorium_speculum.py --memory "$memory"
       - name: Persist only on the dedicated memory branch
         shell: bash
         run: |
           set -euo pipefail
           memory="$RUNNER_TEMP/observatorium-memory"
-          git -C "$memory" add -- seed.json daily index.json latest.json
+          git -C "$memory" add -- seed.json daily index.json latest.json speculum.json
           if git -C "$memory" diff --cached --quiet; then exit 0; fi
           git -C "$memory" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Archive civil scientific metadata $(date -u +%F)"
           git -C "$memory" push origin HEAD:refs/heads/observatorium-memory
