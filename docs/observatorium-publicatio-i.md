@@ -1,0 +1,5 @@
+# PUBLICATIO I — documentary note release candidate
+
+PR 125 merged with four green workflows. Run 47554027300 reproduced the real acquisition ledger exactly; ANALYTICA dossier cabd02b633b3b9a68a2971e21e54a7dee694780950bab49725005ed17e9328d0 contains 3 unreviewed claims. The publisher abstract, bibliographic metadata and Zenodo file listing were rechecked. The deposit is CC BY 4.0; the note is an original summary and redistributes no files. The full article and workbook have not been independently evaluated. No scientific certification or authenticated human review is asserted.
+
+This PR prepares an explicitly labelled abstract-based documentary brief in FR/EN, using the existing static portal path. It is not a release of an EDITORIA-approved dossier, and no editorial attestation was fabricated. Human review of this PR remains required before merging the new article. Existing inaugural article and RSS entries are preserved. Deployment must still be verified independently; a successful build is not sufficient. No new collection or automation.
