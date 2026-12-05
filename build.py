@@ -19,6 +19,8 @@ import anatomia
 import codex
 import museum_ui
 import scientia
+import finishes
+import integratio
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -59,6 +61,7 @@ for asset in ['style.css','forge.svg','app.js','atlas-land.svg','assistant-engin
 materia.publish(out)
 ornamentum.publish(out)
 anatomia.publish(out)
+finishes.publish(out)
 codex.selftest()
 museum_ui.selftest()
 scientia.selftest()
@@ -231,3 +234,5 @@ for f in out.rglob('*.html'):
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
   if not link.startswith(('https://','#')):assert (f.parent/link.split('#',1)[0]).exists(),(f,link)
 print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN checksums.')
+
+integratio.audit(out)
