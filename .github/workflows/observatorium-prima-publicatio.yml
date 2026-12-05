@@ -1,0 +1,46 @@
+name: Observatorium PRIMA PUBLICATIO
+on:
+  pull_request:
+    paths:
+      - 'docs/observatorium/prima-publicatio*'
+      - '.github/workflows/observatorium-prima-publicatio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay-real-batch:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: observatorium-live-science-review
+          run-id: 47551516483
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prima-input
+      - name: Replay original acquisition and build review-only dossier
+        run: |
+          set -eu
+          python3 scripts/observatorium_verificatio.py "$RUNNER_TEMP/prima-input/batch.json" --output "$RUNNER_TEMP/prima-ledger.json"
+          python3 - <<'PY'
+          import json,os,pathlib
+          p=pathlib.Path(os.environ["RUNNER_TEMP"])
+          actual=json.loads((p/"prima-ledger.json").read_text())
+          original=json.loads((p/"prima-input/ledger.json").read_text())
+          assert actual==original
+          assert actual["ledger_sha256"]=="7de81f9cca675b6053ac19767048f41e1f93ca25c581e2f635d213a298942b97"
+          print("PASS: original scientific ledger replayed exactly")
+          PY
+          python3 scripts/observatorium_analytica.py --ledger "$RUNNER_TEMP/prima-ledger.json" --draft docs/observatorium/prima-publicatio-draft.json --output "$RUNNER_TEMP/prima-dossier.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prima-publicatio-review-only
+          path: |
+            ${{ runner.temp }}/prima-dossier.json
+            docs/observatorium/prima-publicatio.md
+          retention-days: 7
+          if-no-files-found: error

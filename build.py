@@ -21,6 +21,7 @@ import museum_ui
 import scientia
 import finishes
 import integratio
+import observatorium_pages
 import oculus
 import shutil
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
@@ -60,6 +61,7 @@ for verification in root.glob('google*.html'):
   (out/verification.name).write_bytes(verification.read_bytes())
 for asset in ['style.css','forge.svg','oculus3d.js','oculus-guide.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js']:(out/asset).write_bytes((root/asset).read_bytes())
 (out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
+urls.extend(observatorium_pages.publish(root,out,base))
 materia.publish(out)
 ornamentum.publish(out)
 anatomia.publish(out)
@@ -74,6 +76,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
  folio=codex.folio(l,s)
  nav=''.join(f'<a {"aria-current=page" if s==x["slug"] or s.startswith(x["slug"]+"/") else ""} href="{h(link(l+"/"+x["slug"]))}">{h(x["title"][l])}</a>' for x in sections)
  nav += f'<a href="{h(link(l+"/miners"))}">MINERS</a>'
+ nav += f'<a href="{h(link(l+"/news"))}">{"Actualités" if l=="fr" else "News"}</a>'
  ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
  social=f'<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(here)}"><meta property="og:type" content="{"book" if s.startswith("books/") else ("article" if s.startswith("notes/") else "website")}"><meta property="og:site_name" content="Lux Ferox"><meta property="og:locale" content="{"fr_FR" if l=="fr" else "en_US"}"><meta name="twitter:card" content="{"summary_large_image" if share_image else "summary"}">'
  if share_image:
