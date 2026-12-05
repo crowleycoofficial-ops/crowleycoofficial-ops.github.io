@@ -4,3 +4,61 @@
 - Museum additions: six Metropolitan Museum of Art records, all with museum-supplied Public Domain images; image URLs remain externally hosted. No fabricated reconstructions.
 - Seven-node craft relationship graph links to dossiers, with textual equivalent. Relations are editorial thematic links, not proven historical transmission.
 - Accessible local filters and reset. No remote map service, analytics or model calls.
+
+
+## SANCTUM — protocole permanent de finition des matières
+
+Référentiel de direction artistique fourni par l'auteur le 5 décembre 2026.
+Les codes hexadécimaux sont des approximations numériques inspirées des peintures
+de figurines Citadel, et non des mesures ou des correspondances officielles.
+
+### Ordre de composition obligatoire
+
+1. **Base** : poser le pigment sombre.
+2. **Shade** : assombrir les creux et conserver la profondeur.
+3. **Layer** : restaurer le pigment des surfaces surélevées, sans recouvrir les creux.
+4. **Drybrush** : ajouter des marques clairsemées de brossage à sec sur les reliefs.
+5. **Edge highlight** : éclaircir seulement les segments d'arêtes exposés.
+6. **Weathering / verdigris** : déposer la patine finale dans les creux pertinents,
+   sans masquer les éclaircissements.
+
+**Le drybrush ne remplace jamais le layer.** Chaque opération reste une couche
+distincte. Une correction de finition ne doit pas supprimer les couches précédentes.
+
+| Matière | Base | Shade | Layer | Drybrush | Edge |
+|---|---|---|---|---|---|
+| Or | #3A1E10 | #1F1008 | #6B4A1F | #A97E2F | #D9B45A |
+| Fer | #33302C | #1A1917 | #524B40 | #7A7E80 | #C0C4C6 |
+| Bronze | #4A2E1A | #2A1A0E | #684425 | #8A5A2E | #C08A4A |
+
+Le vert-de-gris #7FA99A est réservé à la finition des alliages cuivreux.
+Les valeurs intermédiaires de layer sont des choix numériques de conception.
+L'or vise une dominante de masse sombre (environ 70 %), du pigment sur les
+reliefs (environ 25 %) et quelques arêtes claires (environ 5 %). Ces proportions
+sont une intention artistique, pas une mesure de couverture pixel par pixel.
+
+### Mise en œuvre
+
+Les classes `.or-brosse`, `.fer-brosse`, `.bronze-brosse` et
+`.cuivre-verdigris` composent des fonds CSS à couches indépendantes.
+La première image CSS se trouve au-dessus des suivantes : le code liste donc
+les couches dans l'ordre visuel inverse, sans inverser la séquence de fabrication.
+Le brossage est un motif SVG transparent et localisé, l'arête une bande
+discontinue d'un pixel, les lavis et le layer des zones de pigment distinctes.
+Le grain final reste translucide.
+
+Les boutons principaux, secondaires, le sélecteur de langue et les cartouches
+techniques utilisent ces finitions. La patine verte est opt-in, jamais généralisée.
+Le survol ne doit pas réinitialiser le fond multicouche. Les règles d'impression
+demeurent distinctes. Ne jamais appliquer de texture opaque sur les textes,
+de filtre sur les photographies d'archives, ni de finition chromée ou de lueur
+jaune saturée.
+
+### Critères d'acceptation
+
+- Le layer reste visible entre les zones ombrées et les marques de drybrush.
+- Les accents métalliques sont localisés ; aucune surface entière n'est argentée
+  ou dorée de manière uniforme.
+- L'état de survol conserve toutes les couches.
+- Les légendes, liens, états de focus, contenus et images documentaires restent lisibles.
+- Vérification visuelle sur navigateur aux formats mobile et bureau, en plus de la CI.
