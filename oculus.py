@@ -149,6 +149,8 @@ def render(l,motto=None):
       'Bibliothèque' if l=="fr" else 'Library',
       '</a></p><p><a href="../cognitio/#',l,'">',
       'COGNITIO / Laboratoire neuronal local' if l=="fr" else 'COGNITIO / Local neural laboratory',
+      '</a></p><p><a href="../memoria/#',l,'">',
+      'MEMORIA / Interroger les sources scientifiques' if l=="fr" else 'MEMORIA / Explore scientific sources',
       '</a></p></section></figure>']
     return "".join(parts)
 

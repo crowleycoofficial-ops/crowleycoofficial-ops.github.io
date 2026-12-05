@@ -101,3 +101,23 @@ test('OCULUS easter eggs remain bilingual and separate from documentary links',(
   assert.ok(guide.answer(records,'42',lang,guide.createSession()).text.startsWith('42.'));
  }
 });
+
+test('MEMORIA reviewed evidence, source routes and bilingual retrieval',()=>{
+ const engine=require('./artifex/memoria/engine.js');
+ const crypto=require('node:crypto');
+ const body=fs.readFileSync('site/memoria/cards.json'),manifest=JSON.parse(fs.readFileSync('site/memoria/manifest.json','utf8'));
+ assert.equal(crypto.createHash('sha256').update(body).digest('hex'),manifest.sha256);
+ assert.equal(body.length,manifest.bytes);
+ const cards=engine.validate(JSON.parse(body));
+ assert.equal(new Set(cards.map(c=>c.document)).size,12);
+ for(const c of cards)for(const lang of ['fr','en']){
+  const [route,anchor]=c.path.split('#');
+  const html=fs.readFileSync('site/'+lang+'/'+route+'index.html','utf8');
+  assert.ok(html.includes('id="'+anchor+'"'),c.id);
+ }
+ for(const [lang,q,id] of [['fr','médiane moyenne valeurs atypiques','LF-NOT-061'],['en','median mean outliers','LF-NOT-061'],['fr','données manquantes zéro','LF-NOT-062'],['en','missing data zero','LF-NOT-062'],['fr','calibration affine pente','LF-NOT-055'],['en','affine calibration slope','LF-NOT-055']]){
+  assert.ok(engine.search(cards,q,lang).some(c=>c.document===id),q);
+ }
+ for(const q of ['xyzzy plover','The Economist 2027','<script>alert(1)</script>',''])assert.deepEqual(engine.search(cards,q),[]);
+ assert.throws(()=>engine.validate({schema:'oculus.memoria.v1',cards:[]}));
+});
