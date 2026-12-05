@@ -684,3 +684,38 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
  @media(max-width:560px) {.museum-lightbox-image {max-height:60dvh;}.museum-exhibit .museum-image-link img {max-height:350px;}}
 }
 @media print {.museum-enlarge,.museum-lightbox {display:none!important;}.museum-exhibit img,.museum-book-display img {filter:none!important;}}
+
+
+/* SCIENTIA — quiet data field, decorative frame only. */
+.scientia-evidence {width:100%;min-width:0;margin:1.2rem 0;}
+.scientia-note {font:400 .78rem/1.55 var(--annotation,monospace);color:var(--muted);}
+.scientia-figure {margin:1rem 0;padding:clamp(.65rem,2vw,1.3rem);border:1px solid var(--edge);}
+.scientia-figure figcaption {font:500 1.05rem/1.5 var(--reading,serif);color:var(--ink);padding:0 0 .75rem;}
+.scientia-plot {display:block;width:100%;height:auto;max-width:760px;background:#171613;color:#E8DCC0;}
+.scientia-gridlines {fill:none;stroke:#8F8468;stroke-opacity:.35;stroke-width:.7;}
+.scientia-axis {fill:none;stroke:#CFC2A3;stroke-width:1;}
+.scientia-tick,.scientia-axis-label,.scientia-bars text {font:11px system-ui,sans-serif;fill:currentColor;}
+.scientia-bars rect {fill:#A77B55;stroke:#CFC2A3;stroke-width:.6;}
+.scientia-table-wrap {overflow-x:auto;max-width:100%;margin-top:.8rem;}
+.scientia-table {display:table;width:100%;border-collapse:collapse;font:400 .85rem/1.5 var(--annotation,monospace);font-variant-numeric:tabular-nums;}
+.scientia-table th,.scientia-table td {padding:.6rem .7rem;border:1px solid var(--edge);text-align:left;}
+.scientia-table thead th {color:var(--ink);background:var(--panel);}
+@media screen {
+ .scientia-figure {background:#171613;}
+ .atlas-grid,.knowledge-graph {background:#191714;background-image:none;}
+ .graticule {stroke:#8F8468;opacity:.5;}
+ .graph-nodes text {font-family:system-ui,sans-serif;fill:#E8DCC0;}
+ .graph-nodes rect {fill:#33302C;stroke:#B28A6B;}
+ .graph-edges line {stroke:#A89B80;opacity:.82;}
+ .discovery-record,.assistant-turn {border-color:#554638;}
+ .discovery-controls,.assistant-toolbar {background-image:linear-gradient(145deg,#191714C0,#0F0E0CC0),var(--texture-fer);}
+ .research-metrics strong {color:var(--os-base);font-variant-numeric:tabular-nums;}
+ .discovery-record h2 {text-transform:none;letter-spacing:normal;}
+}
+@media print {
+ .scientia-plot {background:white;color:#111;}
+ .scientia-axis {stroke:#111;}
+ .scientia-gridlines {stroke:#888;}
+ .scientia-bars rect {fill:#aaa;stroke:#111;}
+ .scientia-figure {break-inside:avoid;}
+}
