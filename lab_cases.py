@@ -106,6 +106,7 @@ def publish(out):
     return report
 
 def render(l,report,notes,d,local):
+    import scientia
     fr=l=='fr'
     scope='Calculs déterministes à visée pédagogique. Données fictives sauf le vecteur SHA-256 de référence. Aucun résultat expérimental physique.' if fr else 'Deterministic educational calculations. Synthetic data except the reference SHA-256 vector. No physical experimental results.'
     body=f'<p class="scope-note">{h(scope)}</p><p><strong>{report["passed"]}/{report["total"]} PASS</strong> · Python {h(report["python_version"])} · v{h(report["suite_version"])}</p>'
@@ -118,6 +119,7 @@ def render(l,report,notes,d,local):
         if 'raw_magnitudes' in c or 'raw_spectral_sum_normalized' in c:
             raw={k:v for k,v in c.items() if k.startswith('raw_') or k=='absolute_tolerance'}
             body+=f'<h3>{"Valeurs brutes et tolérance" if fr else "Raw values and tolerance"}</h3><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{h(json.dumps(raw,ensure_ascii=False))}</pre>'
+        body+=scientia.render(l,c)
         body+='</article>'
     return body
 

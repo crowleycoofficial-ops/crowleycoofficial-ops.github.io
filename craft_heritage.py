@@ -1,4 +1,5 @@
 """Documentary portfolio notices derived from existing bilingual captions, not object authentication."""
+import museum_ui
 import hashlib
 import json
 from html import escape as h
@@ -60,7 +61,10 @@ def render(l,r,d,local):
     fr=l=='fr'; slug=r['category']; gallery=l+'/craft/gallery/'+slug
     body=f'<section class="section"><p class="kicker">{h(r["id"])} · v{h(r["version"])}</p><p class="scope-note">{"Notice photographique : les légendes sont reproduites sans extrapolation. Plusieurs images portant le même libellé ne sont pas nécessairement des vues d’une même pièce." if fr else "Photographic record: existing captions are reproduced without extrapolation. Images with identical captions are not necessarily views of the same object."}</p><h2>{"Description documentée" if fr else "Documented description"}</h2><p>{h(r["description"][l])}</p><div class="museum-grid">'
     for i,a in enumerate(r['photos']):
-        body+=f'<figure class="museum-card"><img src="{h(local(d,a["path"]))}" alt="{h(r["title"][l])}" width="{a["width"]}" height="{a["height"]}" loading="{"eager" if i==0 else "lazy"}" decoding="async"><figcaption><p>{h(a["credit"])} · {h(a["rights"][l])}</p><a href="{h(local(d,gallery))}#{h(a["gallery_anchor"])}">{"Photographie dans la galerie" if fr else "Photograph in gallery"} ↗</a><details><summary>{"Provenance numérique" if fr else "Digital provenance"}</summary><p>{h(a["file"])}</p><p>SHA-256: <code>{h(a["source_sha256"])}</code></p></details></figcaption></figure>'
+        photo=f'<img src="{h(local(d,a["path"]))}" alt="{h(r["title"][l])}" width="{a["width"]}" height="{a["height"]}" loading="{"eager" if i==0 else "lazy"}" decoding="async">'
+        art=museum_ui.enabled(slug)
+        if art: photo=museum_ui.mount(l,photo,local(d,a["path"]))
+        body+=f'<figure class="museum-card{(" museum-exhibit" if art else "")}">{photo}<figcaption><p>{h(a["credit"])} · {h(a["rights"][l])}</p><a href="{h(local(d,gallery))}#{h(a["gallery_anchor"])}">{"Photographie dans la galerie" if fr else "Photograph in gallery"} ↗</a><details><summary>{"Provenance numérique" if fr else "Digital provenance"}</summary><p>{h(a["file"])}</p><p>SHA-256: <code>{h(a["source_sha256"])}</code></p></details></figcaption></figure>'
     body+='</div>'
     body+=f'<h2>{"Informations à compléter" if fr else "Information to complete"}</h2><p>{"Les matériaux et procédés ne sont attestés que lorsqu’ils sont explicitement nommés dans la description. Les champs structurés restent non renseignés en l’absence de validation distincte. Date de fabrication, dimensions, cahier des charges et identité du commanditaire ne sont pas déduits des images." if fr else "Materials and processes are attested only when explicitly named in the description. Structured fields remain empty pending separate validation. Creation date, dimensions, brief and client identity are not inferred from images."}</p>'
     body+=f'<h2>{"Contexte et ressources" if fr else "Context and resources"}</h2><p><a href="{h(local(d,gallery))}">{"Galerie de la discipline" if fr else "Discipline gallery"} ↗</a></p>'

@@ -13,6 +13,14 @@ import research_pages
 import assistant_pages
 import library_pages
 import technical_library
+import materia
+import ornamentum
+import anatomia
+import codex
+import museum_ui
+import scientia
+import finishes
+import integratio
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -49,9 +57,19 @@ for verification in root.glob('google*.html'):
   assert verification.read_text().strip()=='google-site-verification: '+verification.name
   (out/verification.name).write_bytes(verification.read_bytes())
 for asset in ['style.css','forge.svg','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js']:(out/asset).write_bytes((root/asset).read_bytes())
+(out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
+materia.publish(out)
+ornamentum.publish(out)
+anatomia.publish(out)
+finishes.publish(out)
+codex.selftest()
+museum_ui.selftest()
+scientia.selftest()
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
+ body=codex.reading(l,s,body)
+ folio=codex.folio(l,s)
  nav=''.join(f'<a {"aria-current=page" if s==x["slug"] or s.startswith(x["slug"]+"/") else ""} href="{h(link(l+"/"+x["slug"]))}">{h(x["title"][l])}</a>' for x in sections)
  nav += f'<a href="{h(link(l+"/miners"))}">MINERS</a>'
  ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
@@ -59,7 +77,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">Contact atelier</a><a href="{link(l+"/about")}">{"Réseaux" if l=="fr" else "Links"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>PROTOTYPE · v{h(idx["version"])}</small></footer>'
- (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a><nav aria-label="Navigation">{nav}</nav><a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{body}</main>{footer}</body></html>''',encoding='utf-8')
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a><nav aria-label="Navigation">{nav}</nav><a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
 def external_links(l,groups):
  fr=l=='fr'
  items=[x for x in author['links'] if x['group'] in groups]
@@ -67,11 +85,17 @@ def external_links(l,groups):
 def external_section(l,groups,title):
  return f'<section class="section"><h2>{h(title)}</h2>{external_links(l,groups)}</section>'
 def intro(l,title,desc):return f'<section class="intro"><span class="kicker">LUX FEROX / {"PORTAIL" if l=="fr" else "PORTAL"}</span><h1>{h(title)}</h1><p>{h(desc)}</p></section>'
-def cards(l,items,dir):return '<div class="grid">'+''.join(f'<article class="card"><span class="kicker">{h(x.get("code","FR / EN"))}</span><h2><a href="{h(local(dir,l+"/"+x["slug"]))}">{h(x["title"][l])}</a></h2><p>{h(x["description"][l])}</p><span class="arrow" aria-hidden="true">↗</span></article>' for x in items)+'</div>'
+def cards(l,items,dir):
+ parts=[]
+ for x in items:
+  art=anatomia.illustration(x["slug"])
+  plate=f'<img class="anatomia-vignette" src="{h(local(dir,art))}" alt="" width="360" height="320" loading="lazy" decoding="async">' if art else ''
+  parts.append(f'<article class="card{(" anatomia-card" if art else "")}">{plate}<div class="card-copy"><span class="kicker">{h(x.get("code","FR / EN"))}</span><h2><a href="{h(local(dir,l+"/"+x["slug"]))}">{h(x["title"][l])}</a></h2><p>{h(x["description"][l])}</p></div><span class="arrow" aria-hidden="true">↗</span></article>')
+ return '<div class="grid">'+''.join(parts)+'</div>'
 for l in langs:
  fr=l=='fr'; d=out/l; label='français' if fr else 'English'; subtitle=config['subtitle'][l]
  hero=f'''<section class="hero"><div class="hero-copy"><span class="kicker"><span class="pulse"></span>{'ATELIER INDÉPENDANT' if fr else 'INDEPENDENT WORKSHOP'} / 001</span><h1>LUX<br>FEROX<span class="dot">.</span></h1><p class="subtitle">{h(subtitle)}</p><div class="motto"><p lang="la">{h(motto['la'])}</p><p>{h(motto[l])}</p></div><div class="actions"><a class="button" href="{local(d,l+'/books')}">{'Explorer les ouvrages' if fr else 'Explore the books'} ↗</a><a class="button ghost" href="{local(d,l+'/ai')}">{'Interface machine' if fr else 'Machine interface'} ↗</a></div></div><div class="hero-art"><img src="{local(d,'forge.svg')}" alt=""><div class="art-label">LF / FORGE SYSTEM <span>01</span></div></div></section>'''
- page(l,'','Lux Ferox',subtitle,hero+f'<section class="section"><span class="kicker">01 / {"EXPLORATION" if fr else "EXPLORE"}</span><h2>{"Les pôles de la forge" if fr else "The forge domains"}</h2>{cards(l,sections,d)}</section>',[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
+ page(l,'','Lux Ferox',subtitle,hero+f'<section class="section"><span class="kicker">01 / {"EXPLORATION" if fr else "EXPLORE"}</span><h2>{"Les pôles de la forge" if fr else "The forge domains"}</h2><p class="anatomia-note">{"Vignettes : études biomorphiques imaginaires, sans valeur de planche scientifique." if fr else "Vignettes: fictional biomorphic studies, not scientific plates."}</p>{cards(l,sections,d)}</section>',[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
  for x in sections:
   s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
   if s=='books':
@@ -210,3 +234,5 @@ for f in out.rglob('*.html'):
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
   if not link.startswith(('https://','#')):assert (f.parent/link.split('#',1)[0]).exists(),(f,link)
 print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN checksums.')
+
+integratio.audit(out)

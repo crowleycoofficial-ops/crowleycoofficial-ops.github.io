@@ -37,3 +37,38 @@ for(const scope of document.querySelectorAll('[data-portfolio]')){
  const update=()=>{let n=0;const words=normalize(input.value).split(/\s+/).filter(Boolean);for(const [e,t] of records){e.hidden=!words.every(w=>t.includes(w));if(!e.hidden)n++;}count.textContent=n+(document.documentElement.lang==='fr'?' photographies':' photographs');};
  input.addEventListener('input',update);update();
 }
+
+
+// MUSEUM: progressive enhancement. The href remains a working fallback.
+// Only explicitly mounted documentary art images are included.
+{
+ const triggers=[...document.querySelectorAll('a[data-museum-image]')];
+ if(triggers.length && typeof HTMLDialogElement!=='undefined' && typeof HTMLDialogElement.prototype.showModal==='function'){
+  const fr=document.documentElement.lang==='fr';
+  const dialog=document.createElement('dialog');
+  dialog.className='museum-lightbox';
+  dialog.setAttribute('aria-label',fr?'Photographie agrandie':'Enlarged photograph');
+  const controls=document.createElement('div');controls.className='museum-lightbox-controls';
+  const original=document.createElement('a');original.className='button ghost';original.textContent=fr?'Ouvrir le fichier':'Open image file';
+  const close=document.createElement('button');close.type='button';close.className='button ghost';close.textContent=fr?'Fermer':'Close';
+  controls.append(original,close);
+  const image=document.createElement('img');image.className='museum-lightbox-image';
+  const caption=document.createElement('p');caption.className='museum-lightbox-caption';
+  dialog.append(controls,image,caption);document.body.append(dialog);
+  let opener=null;
+  for(const a of triggers){
+   a.addEventListener('click',event=>{
+    if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    const source=a.querySelector('img');if(!source)return;
+    image.src=a.href;image.alt=source.alt;
+    caption.textContent=source.alt;
+    original.href=a.href;
+    try{dialog.showModal();}catch{return;}
+    event.preventDefault();opener=a;close.focus();
+   });
+  }
+  close.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
+  dialog.addEventListener('close',()=>{image.removeAttribute('src');if(opener)opener.focus();opener=null;});
+ }
+}

@@ -1,4 +1,5 @@
 """Bilingual editorial catalogue; identifiers are never inferred from unknown editions."""
+import museum_ui
 import re
 import hashlib
 from zipfile import ZipFile
@@ -65,7 +66,8 @@ def cover_markup(l,book,lang,d,local):
         name+=' — '+book['subtitle'][lang]
     item=book['covers'][lang]
     label=(('Couverture Kindle : ' if l=='fr' else 'Kindle cover: ') if item.get('format')=='kindle' else ('Couverture : ' if l=='fr' else 'Cover: '))+name
-    return f'<figure style="margin:0 0 1rem"><img src="{src}" alt="{h(label)}" width="{int(item["width"])}" height="{int(item["height"])}" loading="lazy" decoding="async" style="display:block;width:100%;max-width:320px;height:auto;margin-inline:auto;object-fit:contain"></figure>'
+    image=f'<img src="{src}" alt="{h(label)}" width="{int(item["width"])}" height="{int(item["height"])}" loading="lazy" decoding="async">'
+    return '<figure class="book-cover museum-book-display">'+image+'</figure>'
 
 def render_catalogue(l,books,d,local):
     fr=l=='fr'; cards=[]
@@ -76,8 +78,8 @@ def render_catalogue(l,books,d,local):
         themes=' · '.join(b.get('themes',{}).get(l,[]))
         label=(('Publication · ' if fr else 'Published · ')+display_date(l,b['release']['date'])) if b.get('release') else 'FR / EN'
         cover=cover_markup(l,b,l,d,local)
-        cards.append(f'<article class="card">{cover}<span class="kicker">{h(label)}</span><h2><a href="{target}">{h(name)}</a></h2><p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p><a class="button ghost" href="{target}">{"Découvrir le livre" if fr else "Explore the book"} ↗</a></article>')
-    return f'<section class="section"><h2>{"Catalogue éditorial" if fr else "Editorial catalogue"}</h2><p>{len(books)} {"ouvrages · éditions françaises et anglaises" if fr else "works · French and English editions"}</p><label for="filter">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="filter" type="search" placeholder="{"Titre ou thème" if fr else "Title or subject"}" data-filter><div class="grid">{"".join(cards)}</div></section>'
+        cards.append(f'<article class="card book-card">{cover}<span class="kicker">{h(label)}</span><h2><a href="{target}">{h(name)}</a></h2><p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p><a class="button ghost" href="{target}">{"Découvrir le livre" if fr else "Explore the book"} ↗</a></article>')
+    return f'<section class="section"><h2>{"Catalogue éditorial" if fr else "Editorial catalogue"}</h2><p>{len(books)} {"ouvrages · éditions françaises et anglaises" if fr else "works · French and English editions"}</p><label for="filter">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="filter" type="search" placeholder="{"Titre ou thème" if fr else "Title or subject"}" data-filter><div class="grid book-grid">{"".join(cards)}</div></section>'
 
 def render_book(l,b,d,local,url,identity):
     fr=l=='fr'; s='books/'+b['slug']; workid=url('fr',s)+'#work'
@@ -146,7 +148,7 @@ def render_book(l,b,d,local,url,identity):
             if path:
                 record['image']=url('fr').removesuffix('fr/')+path
         eds.append(record)
-        body+=f'<article class="card">{cover}<span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3>{h(name)}</h3>{details}<div class="actions">{"".join(links)}</div></article>'
+        body+=f'<article class="card edition-card">{cover}<span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3>{h(name)}</h3>{details}<div class="actions">{"".join(links)}</div></article>'
     body+='</div>'
     if b.get('unassigned_amazon'):
         body+=f'<h3>{"Brochés : fiches Amazon confirmées par KDP" if fr else "Paperbacks: Amazon listings confirmed by KDP"}</h3><p class="muted">'+('Les deux liens sont confirmés ; leur correspondance avec les langues et les ISBN reste à vérifier. Les fiches Kindle ne sont pas encore référencées ici.' if fr else 'Both links are confirmed; their language and ISBN mapping remains to be verified. Kindle listing identifiers are not yet included.')+'</p><div class="actions">'
