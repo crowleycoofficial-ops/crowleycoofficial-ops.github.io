@@ -71,3 +71,18 @@ test('OCULUS V browser shader, morph and blink',t=>{
  test('OCULUS guide uses real bilingual bibliographic titles and links',()=>{for(const lang of ['fr','en']){const records=guide.catalogue(source,lang);assert.equal(records.length,source.books.length);const q=lang==='fr'?'Quels ouvrages sont disponibles ?':'Which books are available?';assert.deepEqual(guide.answer(records,q,lang).links,records);assert.ok(guide.answer(records,'DÆMON',lang).links.some(x=>x.path==='books/daemon/'));assert.equal(guide.answer(records,'xyzzy plover',lang).links.length,0);assert.ok(guide.answer(records,lang==='fr'?'Bibliothèque':'Library',lang).links.some(x=>x.path==='library/'));}});
  test('OCULUS guide rejects invalid catalogue paths',()=>assert.throws(()=>guide.catalogue({books:[{title:{fr:'test'},slug:'../x'}]},'fr')));
 }
+
+test('OCULUS PERSONA varies dialogue while retaining factual links and local session boundaries',()=>{
+ const guide=require('./oculus-guide.js'),source=JSON.parse(fs.readFileSync('site/catalogue.json','utf8'));
+ for(const lang of ['fr','en']){
+  const records=guide.catalogue(source,lang),session=guide.createSession(),hello=lang==='fr'?'Salut':'Hello';
+  const first=guide.answer(records,hello,lang,session),second=guide.answer(records,hello,lang,session);
+  assert.equal(first.state,'greeting');assert.notEqual(first.text,second.text);
+  assert.equal(guide.answer(records,lang==='fr'?'Qui es-tu ?':'Who are you?',lang,session).state,'identity');
+  const book=guide.answer(records,'DÆMON',lang,session);
+  assert.equal(book.state,'book');assert.ok(book.links.some(x=>x.path==='books/daemon/'));
+  assert.deepEqual(guide.answer(records,lang==='fr'?'Encore':'Again',lang,session).links,book.links);
+  assert.equal(guide.answer(records,'xyzzy plover',lang,session).state,'unknown');
+  assert.equal(guide.answer(records,lang==='fr'?'Encore':'Again',lang,guide.createSession()).links.length,0);
+ }
+});
