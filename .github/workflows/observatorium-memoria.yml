@@ -72,3 +72,11 @@ jobs:
           if git -C "$memory" diff --cached --quiet; then exit 0; fi
           git -C "$memory" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Archive civil scientific metadata $(date -u +%F)"
           git -C "$memory" push origin HEAD:refs/heads/observatorium-memory
+      - name: Prepare editorial reading packets
+        run: python3 scripts/observatorium_redactio.py --memory "$RUNNER_TEMP/observatorium-memory" --output "$RUNNER_TEMP/redactio"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: observatorium-redactio-review
+          path: ${{ runner.temp }}/redactio/
+          retention-days: 30
+          if-no-files-found: error
