@@ -5,6 +5,7 @@ sculpture, not a manually authored model or a reconstruction of Lilith.
 import bpy,math,sys,json,hashlib
 from pathlib import Path
 from mathutils import Vector
+import struct
 import numpy as np
 args=sys.argv[sys.argv.index("--")+1:]
 source,out=map(lambda x:Path(x).resolve(),args)
@@ -52,7 +53,7 @@ def bake_lid(name):
     assert (counts>0).all()
     coords/=counts[:,None]
     u,v=coords.T
-    envelope=np.sin(np.pi*u)**1.35
+    envelope=np.maximum(0,np.sin(np.pi*np.clip(u,0,1)))**1.35
     # Deliberately shaped rim + two asymmetric creases. No tiled wood pattern.
     rim=.017*np.exp(-((v-.065)/.038)**2)
     crease1=-.010*np.exp(-((v-(.22+.045*np.sin(4*u+1.1)))/.025)**2)
@@ -110,6 +111,19 @@ for o in scene.objects:
 bpy.ops.export_scene.gltf(filepath=str(out/"sculptura-candidate.glb"),export_format="GLB",
     use_selection=True,export_cameras=False,export_lights=False,export_animations=False)
 # Inspect the actual exported GLB, not the high-poly source. Fresh scene.
+raw=(out/"sculptura-candidate.glb").read_bytes()
+magic,version,length=struct.unpack_from("<4sII",raw,0)
+assert magic==b"glTF" and version==2 and length==len(raw)<15_000_000
+n,kind=struct.unpack_from("<I4s",raw,12)
+assert kind==b"JSON"
+doc=json.loads(raw[20:20+n])
+named={o.get("name"):o for o in doc["nodes"]}
+for name in ("Upper lid","Lower lid","PUPIL_APERTURE"):
+    mesh=doc["meshes"][named[name]["mesh"]]
+    assert any(p.get("targets") for p in mesh["primitives"]),name
+assert all("HIGH" not in name for name in named if name)
+assert "Mechanical iris half shell" in named
+assert all("uri" not in buf for buf in doc["buffers"])
 bpy.ops.object.select_all(action="DESELECT")
 for o in list(scene.objects):bpy.data.objects.remove(o,do_unlink=True)
 bpy.ops.import_scene.gltf(filepath=str(out/"sculptura-candidate.glb"))
