@@ -253,6 +253,7 @@ critica_dir=out/'critica'; critica_dir.mkdir(exist_ok=True)
 for name in ('index.html','ui.js'):
  shutil.copyfile(root/'artifex'/'critica'/name,critica_dir/name)
 subprocess.run([sys.executable,str(root/'artifex'/'critica'/'qualify.py'),str(expansio_dir/'memory'),str(out/'convergentia'),str(critica_dir)],check=True)
+subprocess.run([sys.executable,str(root/'artifex'/'dialectica'/'build_cases.py'),str(expansio_dir/'memory'),str(critica_dir),str(out/'dialectica')],check=True)
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
