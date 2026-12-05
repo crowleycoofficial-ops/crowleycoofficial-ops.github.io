@@ -400,7 +400,14 @@ test('OCULUS console answers the reported status question and preserves educatio
  }
  assert.equal(C.respond('xyzzy plover','fr',r,m.cards),null);
  for(const lang of ['fr','en']){
-  const page=fs.readFileSync('site/'+lang+'/index.html','utf8');assert.ok(page.includes('data-optical-terminal="true"'));assert.ok(page.includes('oculus-pyramid'));
+  const page=fs.readFileSync('site/'+lang+'/index.html','utf8');assert.ok(page.includes('data-optical-terminal="true"'));assert.ok(page.includes('data-oculus-loading'));assert.ok(!page.includes('oculus-pyramid'));assert.ok(!page.includes('data-oculus-fallback'));assert.ok(!page.includes('data-oculus-canvas'));assert.ok(!page.includes('oculus3d.js'));
   assert.ok(page.includes('data-oculus-model'));assert.ok(page.includes('data-rendering="3d"'));assert.ok(page.includes('oculus-console.js'));
  }
+});
+
+test('MASTER-only publication excludes obsolete public renderer',()=>{
+ assert.equal(fs.existsSync('site/oculus3d.js'),false);
+ const app=fs.readFileSync('site/app.js','utf8');
+ assert.ok(app.includes('../master/oculus-master.js'));
+ assert.ok(!app.includes('Oculus3D'));assert.ok(!app.includes('oculus-anima.js'));
 });
