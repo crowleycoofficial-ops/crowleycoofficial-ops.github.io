@@ -1,0 +1,74 @@
+name: Observatorium PERSISTENTIA
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_persistentia.py'
+      - '.github/workflows/observatorium-persistentia.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/observatorium-persistentia.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: observatorium-persistentia-${{ github.event_name == 'pull_request' && github.run_id || 'archive' }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - run: |
+          python3 scripts/observatorium_persistentia.py build --pontius data/observatorium/empirica-pontius-v1.json --norris data/observatorium/generalisatio-norris-v1.json --source-commit "$GITHUB_SHA" --output "$RUNNER_TEMP/snapshot"
+          python3 scripts/observatorium_persistentia.py verify "$RUNNER_TEMP/snapshot" --recompute
+          python3 scripts/observatorium_persistentia.py restore "$RUNNER_TEMP/snapshot" --output "$RUNNER_TEMP/restored"
+          diff -r "$RUNNER_TEMP/snapshot" "$RUNNER_TEMP/restored"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: persistentia-verified-snapshot
+          path: ${{ runner.temp }}/snapshot/
+          retention-days: 30
+  persist:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: persistentia-verified-snapshot
+          path: ${{ runner.temp }}/snapshot
+      - name: Append verified snapshot without force push
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/scientific-archive"
+          script="$GITHUB_WORKSPACE/scripts/observatorium_persistentia.py"
+          python3 "$script" verify "$RUNNER_TEMP/snapshot"
+          git ls-remote --heads origin refs/heads/observatorium-science-archive > "$RUNNER_TEMP/science-ref"
+          if test -s "$RUNNER_TEMP/science-ref"; then
+            git fetch --no-tags origin refs/heads/observatorium-science-archive
+            git worktree add --detach "$archive" FETCH_HEAD
+            python3 "$script" verify-archive "$archive/snapshots"
+          else
+            git worktree add --detach "$archive" HEAD
+            git -C "$archive" switch --orphan observatorium-science-archive
+            mkdir "$archive/snapshots"
+          fi
+          target="$archive/snapshots/$GITHUB_SHA"
+          if test -e "$target"; then
+            diff -r "$target" "$RUNNER_TEMP/snapshot"
+          else
+            python3 "$script" restore "$RUNNER_TEMP/snapshot" --output "$target"
+          fi
+          python3 "$script" verify-archive "$archive/snapshots"
+          git -C "$archive" add -- snapshots
+          if git -C "$archive" diff --cached --quiet; then exit 0; fi
+          git -C "$archive" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Archive scientific snapshot $GITHUB_SHA"
+          git -C "$archive" push origin HEAD:refs/heads/observatorium-science-archive

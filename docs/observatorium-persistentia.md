@@ -1,0 +1,13 @@
+# PERSISTENTIA — durable scientific snapshots
+
+EXPERIMENTATIO PR 156 merged following five successful workflows, 276 tests, 12 exact/structural checks and 580000 synthetic draws. This release adds an 11-file snapshot: 2 observed NIST input datasets, 3 evidence reports, journal and index, 3 derived reports (DIALECTICA, INVENTIO, EXPERIMENTATIO) and manifest. Full report hashes, byte lengths, raw SHA-256, source commit and runtime. Rebuild uses the fixed benchmark chain; exact recomputation checked within the same runtime in CI, byte-exact restore to a new directory, no overwrite. Archive verification checks known paths, no symlinks, size limits, report and journal linkages. Does not verify every historical benchmark separately (e.g. EXPERIMENTUM and ROBUSTITAS standalone reports), nor independently establish authenticity or scientific validity.
+
+Dedicated public Git branch observatorium-science-archive, snapshots/<source commit SHA>/, main push on workflow change or manual dispatch, not daily (documentary MEMORIA PERPETUA remains separate). PR jobs read-only, main persistence job contents write, serialized runs, existing archive verified before append, no force push, same source snapshot must be byte-identical or fails. Missing branch bootstraps a new archive; deletion cannot be detected without independent anchoring. 64 snapshots maximum, each 24 MB total and 8 MB/file; no automatic deletion/rotation. Source commit is workflow-declared, not independently signed. Git branch and history persist beyond 30-day artifacts but are not immutable or an offsite backup; repo deletion, permissions, history rewrites remain risks. No autonomous evidence ingestion, automatic publication, external system integration or operational research. Only fixed public civil scientific benchmark data; generated states require review. Twelve tests, 288 cumulative expected.
+
+Commands:
+- Build: python3 scripts/observatorium_persistentia.py build --pontius data/observatorium/empirica-pontius-v1.json --norris data/observatorium/generalisatio-norris-v1.json --source-commit "$(git rev-parse HEAD)" --output /tmp/snapshot
+- Verify: python3 scripts/observatorium_persistentia.py verify /tmp/snapshot
+- Same-runtime recompute (using matching source checkout): python3 scripts/observatorium_persistentia.py verify /tmp/snapshot --recompute
+- Restore: python3 scripts/observatorium_persistentia.py restore /tmp/snapshot --output /tmp/restored
+
+Final planned campaign: CONSUMMATIO — end-to-end acceptance, verify archive branch and public portal, operating documentation, disclose outstanding limitations; no expansion of scope.
