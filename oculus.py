@@ -161,6 +161,8 @@ def render(l,motto=None):
       'CRITICA / Qualification des sources' if l=="fr" else 'CRITICA / Source qualification',
       '</a></p><p><a href="../dialectica/',l,'.html">',
       'DIALECTICA / Confronter les hypothèses' if l=="fr" else 'DIALECTICA / Compare hypotheses',
+      '</a></p><p><a href="../episteme/',l,'.html">',
+      'EPISTEME / Historique des connaissances' if l=="fr" else 'EPISTEME / Knowledge revision history',
       '</a></p></section></figure>']
     return "".join(parts)
 
