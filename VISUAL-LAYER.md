@@ -164,3 +164,26 @@ ornements et sommaires sont masqués à l'impression. Les colonnes de lecture
 préservent les substrats et finitions SANCTUM. Aucun changement de route,
 de contenu documentaire ou d'indexation des moteurs de recherche.
 La CI ne remplace pas l'inspection visuelle en navigateur.
+
+
+## Campagne VI — MUSEUM
+
+Scénographie des galeries artistiques sélectionnées : joaillerie, sculpture,
+peinture, gravure et numismatique. Les photographies gardent leurs attributs,
+leurs fichiers et leurs ancres de provenance. Le cadre utilise MATERIA ;
+le champ photographique est neutre, sans filtre, mélange chromatique ou
+recadrage volontaire. Les cartels existants sont conservés sans extrapolation.
+
+Le module `museum_ui.py` produit un lien direct vers l'image publiée, utilisable
+sans JavaScript. `app.js` améliore ce lien avec un dialogue natif, fermeture
+clavier, bouton Fermer et restitution du focus. La taille disponible s'adapte
+à la fenêtre ; l'image publiée n'est pas remplacée par un fichier supposé
+être de résolution supérieure. Les couvertures de livres reçoivent un
+présentoir neutre sans filtre. Les galeries de pratique martiale ne sont pas
+modifiées spécifiquement.
+
+Le générateur exécute un autotest de préservation du balisage image et du
+lien de repli. La grille asymétrique s'applique aux galeries sélectionnées
+sur grand écran. Les liens, crédits, identifiants, légendes, empreintes et
+métadonnées existants demeurent inchangés. La validation navigateur reste
+nécessaire pour le dialogue, le clavier, les proportions et la scénographie.
