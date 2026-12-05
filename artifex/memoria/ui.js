@@ -9,7 +9,7 @@ put('examples',tr('Exemples : moyenne médiane ; données manquantes zéro ; cal
 put('principle',tr('Une couverture est une invitation à lire, pas une preuve. Un extrait ne remplace pas le document complet.','A cover invites reading; it is not evidence. An excerpt is no substitute for the full document.'));
 function node(tag,text){const e=document.createElement(tag);e.textContent=text;return e;}
 $('graph').href='../semantica/#'+lang;
-let cards=[];
+let cards=[],prepared=null;
 (async()=>{
  try{
   const [a,b]=await Promise.all([fetch('cards.json'),fetch('manifest.json')]);
@@ -18,12 +18,13 @@ let cards=[];
   const sha=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
   if(m.schema!=='oculus.memoria.manifest.v1'||m.sha256!==sha||m.bytes!==bytes.byteLength)throw Error('Integrity');
   cards=Memoria.validate(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)));
+  prepared=Memoria.prepare(cards,lang);
   $('ask').disabled=false;put('status',tr('36 extraits bilingues vérifiés · 12 documents','36 verified bilingual excerpts · 12 documents'));
  }catch{put('status',tr('Index indisponible ou intégrité non vérifiée.','Index unavailable or integrity not verified.'));}
 })();
 $('search').addEventListener('submit',e=>{
  e.preventDefault();const out=$('results');out.replaceChildren();
- const matches=Memoria.search(cards,$('question').value,lang);
+ const matches=prepared?prepared($('question').value):[];
  if(!matches.length){out.append(node('p',tr('Aucun extrait suffisamment pertinent. Je ne peux pas conclure sur ce sujet à partir de cet index.','No sufficiently relevant excerpt. I cannot draw a conclusion on this topic from this index.')));return;}
  for(const c of matches){
   const card=node('article','');
