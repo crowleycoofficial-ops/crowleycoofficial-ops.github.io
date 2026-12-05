@@ -64,3 +64,10 @@ test('OCULUS V browser shader, morph and blink',t=>{
   assert.ok(html.includes('<pre id="result">OCULUS_RENDER_PASS</pre>'),html.match(/<pre id="result">[^<]*<\/pre>/)?.[0]||'No render result');
  }finally{fs.rmSync(dir,{recursive:true,force:true});}
 });
+
+{
+ const guide=require('./oculus-guide.js');
+ const source=JSON.parse(fs.readFileSync('site/catalogue.json','utf8'));
+ test('OCULUS guide uses real bilingual bibliographic titles and links',()=>{for(const lang of ['fr','en']){const records=guide.catalogue(source,lang);assert.equal(records.length,source.books.length);const q=lang==='fr'?'Quels ouvrages sont disponibles ?':'Which books are available?';assert.deepEqual(guide.answer(records,q,lang).links,records);assert.ok(guide.answer(records,'DÆMON',lang).links.some(x=>x.path==='books/daemon/'));assert.equal(guide.answer(records,'xyzzy plover',lang).links.length,0);assert.ok(guide.answer(records,lang==='fr'?'Bibliothèque':'Library',lang).links.some(x=>x.path==='library/'));}});
+ test('OCULUS guide rejects invalid catalogue paths',()=>assert.throws(()=>guide.catalogue({books:[{title:{fr:'test'},slug:'../x'}]},'fr')));
+}
