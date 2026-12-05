@@ -205,8 +205,8 @@ PAGES=[
       "en": "Whipmaking education: transmitting craft knowledge"
     },
     "description": {
-      "fr": "François Mathieu, artisan whipmaker et formateur : culture des matériaux, patrimoine du cuir et transmission des connaissances.",
-      "en": "François Mathieu, whipmaker and educator: material culture, leather heritage and knowledge transmission."
+      "fr": "WhipsFromChaos : ressources sur le patrimoine du fouet, l’histoire des métiers, les cuirs, la conservation et la transmission culturelle.",
+      "en": "WhipsFromChaos: educational resources on whip heritage, craft history, leather, conservation and cultural interpretation."
     },
     "sections": [
       {
@@ -225,8 +225,8 @@ PAGES=[
           "en": "Educational resources"
         },
         "text": {
-          "fr": "Les dossiers sur les cuirs, la conservation, la terminologie des objets et le patrimoine vivant constituent des ressources de culture technique. Du sang au spectacle fournit un contexte historique et artisanal complémentaire.",
-          "en": "Dossiers on leather, conservation, object terminology and living heritage provide resources for technical literacy. From Blood to Spectacle supplies complementary historical and craft context."
+          "fr": "Les dossiers sur les cuirs, la conservation, la terminologie des objets et le patrimoine vivant constituent des ressources de culture technique. Du sang au spectacle fournit un contexte historique et artisanal complémentaire. Ces ressources permettent de contextualiser les objets historiques, les collections et les ateliers de médiation patrimoniale, sans constituer un programme de formation pratique.",
+          "en": "Dossiers on leather, conservation, object terminology and living heritage provide resources for technical literacy. From Blood to Spectacle supplies complementary historical and craft context. These resources contextualize historical objects, collections and heritage interpretation workshops; they do not constitute a practical training syllabus."
         }
       },
       {
@@ -235,8 +235,8 @@ PAGES=[
           "en": "Professional context"
         },
         "text": {
-          "fr": "L’activité de transmission est déclarée par l’auteur. Durée, tarifs, prérequis, dates et lieux ne sont pas publiés à ce stade. Aucun accueil du public au domicile ni certification professionnelle n’est annoncé.",
-          "en": "The teaching activity is self-reported by the author. Duration, fees, prerequisites, dates and venues are not published at this stage. No public home access or professional accreditation is advertised."
+          "fr": "L’activité de transmission est déclarée par l’auteur. Cette page documentaire ne constitue ni un calendrier de stages ni une annonce d’inscription. Durée, tarifs, prérequis, dates et lieux ne sont pas publiés. Aucun accueil du public au domicile ni certification professionnelle n’est annoncé.",
+          "en": "The teaching activity is self-reported by the author. This documentary page is neither a workshop calendar nor a registration announcement. Duration, fees, prerequisites, dates and venues are not published. No public home access or professional accreditation is advertised."
         }
       }
     ],
