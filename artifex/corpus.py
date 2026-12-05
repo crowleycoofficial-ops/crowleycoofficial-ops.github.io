@@ -90,7 +90,7 @@ cyan=material("Cold cyan inlay",(.015,.16,.28),.40,.26)
 p=cyan.node_tree.nodes.get("Principled BSDF")
 p.inputs["Emission Color"].default_value=(.018,.42,.8,1)
 p.inputs["Emission Strength"].default_value=1.6
-flesh=material("Living eyelid / warm tissue",(.25,.095,.07),.0,.38)
+flesh=material("Living eyelid / warm tissue",(.18,.075,.055),.0,.43)
 flesh.node_tree.nodes.get("Principled BSDF").inputs["Subsurface Weight"].default_value=.08
 wet=material("Lid wet line",(.38,.16,.11),.0,.24)
 
@@ -177,7 +177,7 @@ for upper in (True,False):
         env=max(0.,1-(x/.98)**2)**.64
         edge=(.36 if upper else -.29)*env+.025*x
         if closed:edge=-.045*env+.025*x
-        outer=(.66 if upper else -.55)*env
+        outer=sign*.96*math.sqrt(max(.02,1.055**2-x*x))
         z=edge*(1-v)+outer*v
         radius=1.055+.012*math.sin(math.pi*v)
         y=-math.sqrt(max(.018,radius*radius-x*x-z*z))
@@ -185,6 +185,7 @@ for upper in (True,False):
     o=surface("Upper lid" if upper else "Lower lid",lambda u,v:lid(u,v),96,20,flesh,flip=not upper)
     o.shape_key_add(name="Basis")
     key=o.shape_key_add(name="Close")
+    key.value=0.0
     for j in range(21):
         for i in range(97):key.data[j*97+i].co=lid(i/96,j/20,True)
     # Separate metallic flank protectors, leaving the central skin exposed.
@@ -210,8 +211,8 @@ for name,loc,energy,size,color in [
     bpy.ops.object.light_add(type="AREA",location=loc);l=bpy.context.object;l.name=name;l.data.energy=energy;l.data.shape="DISK";l.data.size=size;l.data.color=color;aim(l,(0,0,0))
 scene.world.use_nodes=True
 scene.world.node_tree.nodes.get("Background").inputs["Color"].default_value=(.055,.065,.09,1)
-scene.world.node_tree.nodes.get("Background").inputs["Strength"].default_value=.65
-scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=24
+scene.world.node_tree.nodes.get("Background").inputs["Strength"].default_value=.45
+scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=48
 scene.cycles.use_denoising=True
 scene.render.resolution_x=960;scene.render.resolution_y=720;scene.render.resolution_percentage=100
 scene.render.image_settings.file_format="PNG"
@@ -239,6 +240,7 @@ for name in ("OPTICAL_PIVOT","BIONIC_ASSEMBLY","Organic globe","Upper lid","Lowe
 for name in ("Upper lid","Lower lid"):
     m=doc["meshes"][names[name]["mesh"]]
     assert any(p.get("targets") for p in m["primitives"]),name
+    assert m.get('weights')==[0.0],(name,m.get('weights'))
 assert doc.get("images") and all("bufferView" in image for image in doc["images"])
 records=[]
 for path in sorted(OUT.iterdir()):
