@@ -159,6 +159,8 @@ def render(l,motto=None):
       'EXPANSIO / Corpus augmenté et observatoire MINERS' if l=="fr" else 'EXPANSIO / Expanded corpus and MINERS observatory',
       '</a></p><p><a href="../critica/#',l,'">',
       'CRITICA / Qualification des sources' if l=="fr" else 'CRITICA / Source qualification',
+      '</a></p><p><a href="../dialectica/',l,'.html">',
+      'DIALECTICA / Confronter les hypothèses' if l=="fr" else 'DIALECTICA / Compare hypotheses',
       '</a></p></section></figure>']
     return "".join(parts)
 
