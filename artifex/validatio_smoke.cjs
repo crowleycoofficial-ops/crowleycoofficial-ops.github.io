@@ -61,6 +61,30 @@ const base='http://127.0.0.1:8768/';
    checks.push(lang+':'+route);
   }
  }
+ // Home console: the PR build does not contain generated audio, so the
+ // voice manifest is intentionally stubbed; no audio behavior is certified.
+ await page.route('**/vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
+ for(const lang of ['fr','en']){
+  await visit(lang+'/');
+  const panel=page.locator('[data-oculus]');
+  await panel.locator('[data-oculus-form] button').waitFor();
+  await page.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
+  assert.equal(await panel.getAttribute('data-optical-terminal'),'true');
+  assert.equal(await panel.locator('[data-oculus-model]').count(),0);
+  const input=panel.locator('#oculus-question'),answer=panel.locator('[data-oculus-answer]');
+  await input.fill(lang==='fr'?'les labs fonctionne ?':'Do the labs work?');
+  await panel.locator('[data-oculus-form] button').click();
+  await answer.locator('a').waitFor();
+  assert.ok((await answer.textContent()).includes('54'));
+  assert.ok((await answer.textContent()).includes('22'));
+  await input.fill(lang==='fr'?'données manquantes zéro':'missing data zero');
+  await panel.locator('[data-oculus-form] button').click();
+  await answer.locator('article').first().waitFor();
+  assert.equal(await answer.locator('article').count(),3);
+  assert.equal(await panel.locator('[data-oculus-read-answer]').isHidden(),true);
+  checks.push(lang+':home-console');
+ }
+ assert.ok(!requests.some(r=>/\/anima\/|\/runtime\/|\.onnx(?:$|\?)/.test(r.url)));
  // Alter a single byte in a response while keeping the original manifest.
  // The UI must fail closed instead of displaying unverified passages.
  await page.route('**/memoria/cards.json',async route=>{
