@@ -153,6 +153,8 @@ def render(l,motto=None):
       'MEMORIA / Interroger les sources scientifiques' if l=="fr" else 'MEMORIA / Explore scientific sources',
       '</a></p><p><a href="../semantica/#',l,'">',
       'SEMANTICA / Explorer les concepts' if l=="fr" else 'SEMANTICA / Explore concepts',
+      '</a></p><p><a href="../synthesis/#',l,'">',
+      'SYNTHESIS / Dialogue documentaire sourcé' if l=="fr" else 'SYNTHESIS / Evidence-based dialogue',
       '</a></p></section></figure>']
     return "".join(parts)
 

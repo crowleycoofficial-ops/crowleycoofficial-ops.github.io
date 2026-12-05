@@ -155,3 +155,34 @@ test('SEMANTICA graph integrity, typed edges and bilingual alias resolution',()=
  const dangling=structuredClone(graph);dangling.edges[0].to='nonexistent';
  assert.throws(()=>engine.validate(dangling,mem.cards));
 });
+
+test('SYNTHESIS source-locked composition and constrained neural proposal',()=>{
+ const engine=require('./artifex/synthesis/engine.js');
+ const cards=JSON.parse(fs.readFileSync('site/memoria/cards.json','utf8')).cards;
+ const graph=JSON.parse(fs.readFileSync('site/semantica/graph.json','utf8'));
+ const map=new Map(cards.map(c=>[c.id,c]));
+ for(const [lang,q,id] of [['fr','médiane moyenne valeurs atypiques','LF-NOT-061'],['en','median mean outliers','LF-NOT-061'],['fr','données manquantes zéro','LF-NOT-062'],['en','missing data zero','LF-NOT-062'],['fr','calibration affine pente','LF-NOT-055'],['en','affine calibration slope','LF-NOT-055']]){
+  const r=engine.compose(cards,graph,q,lang);
+  assert.equal(r.status,'evidence');assert.ok(r.evidence.some(c=>c.document===id));
+  for(const c of r.evidence)assert.equal(c,map.get(c.id));
+  assert.equal(new Set(r.evidence.map(c=>c.id)).size,r.evidence.length);
+ }
+ for(const [lang,q] of [['fr','absence de mesure'],['en','missing measurement']]){
+  const r=engine.compose(cards,graph,q,lang);
+  assert.ok(r.concepts.includes('missing'));
+  assert.ok(r.relations.some(e=>e.type==='distinct-from'&&e.to==='zero'));
+  for(const e of r.relations)assert.equal(e.source,map.get(e.evidence));
+  const before=r.evidence.map(c=>c.id);
+  if(before.length>1){
+   const ranked=engine.select(r,'2');
+   assert.equal(ranked.accepted,true);assert.equal(ranked.result.evidence[0].id,before[1]);
+   assert.deepEqual(ranked.result.evidence.map(c=>c.id).sort(),[...before].sort());
+   assert.deepEqual(r.evidence.map(c=>c.id),before);
+  }
+  for(const invalid of ['0','6','1.','I choose 2','<script>','LF-NOT-999','1 2',''])assert.deepEqual(engine.select(r,invalid),{result:r,accepted:false});
+ }
+ for(const q of ['xyzzy plover','The Economist 2027','recette de risotto','<script>alert(1)</script>','']){
+  const r=engine.compose(cards,graph,q);
+  assert.equal(r.status,'abstain');assert.deepEqual(r.evidence,[]);assert.equal(engine.select(r,'1').accepted,false);
+ }
+});
