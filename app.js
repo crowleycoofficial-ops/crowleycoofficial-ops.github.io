@@ -145,10 +145,10 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   };
   const stop=()=>{if(!utterance)return;const old=utterance;utterance=null;old.onend=null;old.onerror=null;old.onstart=null;synth.cancel();finish(fr?'Lecture arrêtée.':'Speech stopped.');};
   speakButton.hidden=false;
-  speakButton.addEventListener('click',()=>{
-   if(utterance){stop();return;}
+  const welcome=fr?'Bienvenue dans Lux Ferox. Ici convergent les sciences, les arts, la recherche et les techniques. Explorez la bibliothèque, les ateliers et le laboratoire numérique.':'Welcome to Lux Ferox. Science, art, research and craftsmanship converge here. Explore the library, the workshops and the digital laboratory.';
+  const speak=message=>{
+   if(utterance)stop();
    const lang=fr?'fr-FR':'en-US';
-   const message=fr?'Bienvenue dans Lux Ferox. Ici convergent les sciences, les arts, la recherche et les techniques. Explorez la bibliothèque, les ateliers et le laboratoire numérique.':'Welcome to Lux Ferox. Science, art, research and craftsmanship converge here. Explore the library, the workshops and the digital laboratory.';
    const u=new SpeechSynthesisUtterance(message);u.lang=lang;u.rate=.88;u.pitch=.86;
    const voices=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lang.slice(0,2)));
    const local=voices.find(v=>v.localService&&v.lang.toLowerCase()===lang.toLowerCase())||voices.find(v=>v.localService);
@@ -159,7 +159,9 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
    u.onend=()=>{if(utterance===u)finish(message);};
    u.onerror=()=>{if(utterance===u)finish(fr?'Synthèse vocale indisponible sur cet appareil.':'Speech synthesis unavailable on this device.');};
    try{synth.speak(u);}catch{finish(fr?'Synthèse vocale indisponible.':'Speech synthesis unavailable.');}
-  });
+  };
+  speakButton.addEventListener('click',()=>{if(utterance)stop();else speak(welcome);});
+  panel.addEventListener('oculus-read',e=>{if(typeof e.detail?.text==='string'&&e.detail.text.length<=2000)speak(e.detail.text);});
   window.addEventListener('pagehide',stop);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
  }
