@@ -756,3 +756,9 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 .oculus-webgl-ready .oculus-webgl{visibility:visible;}
 .oculus-webgl-ready [data-oculus-fallback]{visibility:hidden;}
 @media print{.oculus-webgl-ready .oculus-webgl{visibility:hidden;}.oculus-webgl-ready [data-oculus-fallback]{visibility:visible;}}
+
+/* OCULUS VI: restrained cybernetic controls within the central SANCTUM palette. */
+.oculus-voice-status{margin:0;padding:.6rem .8rem;font-size:.86rem;color:#BCEFFF;background:#101A23;border-top:1px solid #293F52;}
+.oculus-toggle[data-oculus-speak]{background:#121C26;border-color:#416B88;color:#BCEFFF;}
+.oculus-toggle[data-oculus-speak]:hover{border-color:#00A8E8;color:#E5FAFF;}
+@media print{.oculus-voice-status{display:none!important;}}
