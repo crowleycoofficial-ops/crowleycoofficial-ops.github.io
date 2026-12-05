@@ -1,7 +1,7 @@
 name: OCULUS MASTER browser review
 on:
   push:
-    branches: [oculus-master-animation, oculus-master-apex-fluidity]
+    branches: [oculus-master-animation, oculus-master-apex-fluidity, oculus-master-lumen]
     paths: ['oculus-master.part*','artifex/assemble_master.py','artifex/oculus-master.js','artifex/master-review.html','.github/workflows/oculus-master.yml']
   workflow_dispatch:
   workflow_call:
@@ -55,14 +55,18 @@ jobs:
               const c=p.locator('canvas');
               const counts=await p.evaluate(()=>window.masterEngine.inspect());
               if(counts.sourceTriangles!==1990932||counts.staticTriangles!==1985879||counts.movingTriangles!==5053||counts.movingVertices!==3935)throw Error('Partition mismatch '+JSON.stringify(counts));
+              if(!counts.luminousPixels)throw Error('Missing emission mask');
               console.log('MASTER_PARTITION',JSON.stringify(counts));
               const base=await c.screenshot({path:'master-output/01-neutral.png'});
-              for(const [name,args] of [['02-look-x',[53,0,31,0]],['03-look-y',[0,-53,31,0]],['04-pupil',[0,0,43,0]]]){
+              for(const [name,args] of [['02-look-x',[53,0,31,0]],['03-look-y',[0,-53,31,0]],['04-pupil',[0,0,43,0]],['07-voice-light',[0,0,31,0,0,1]]]){
                 await p.evaluate(args=>window.masterEngine.draw(...args),args);
                 const shot=await c.screenshot({path:'master-output/'+name+'.png'});
                 if(base.equals(shot))throw Error('No visible change: '+name);
               }
+              const emission=await p.evaluate(()=>window.masterEngine.inspect().emissiveIntensity);
+              if(Math.abs(emission-2.18)>1e-6)throw Error('Voice gain');
               await p.evaluate(()=>window.masterEngine.draw(0,0,31,0));
+              if(Math.abs(await p.evaluate(()=>window.masterEngine.inspect().emissiveIntensity)-.08)>1e-6)throw Error('Emission not reset');
               const restored=await c.screenshot({path:'master-output/05-restored.png'});
               if(!restored.equals(base))throw Error('Restored neutral differs');
               await c.hover({position:{x:650,y:200}});
