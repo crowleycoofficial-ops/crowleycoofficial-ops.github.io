@@ -104,6 +104,19 @@ jobs:
               console.log('MASTER_DRAW_CPU_MS',JSON.stringify(samples));
               const finalCounts=await p.evaluate(()=>window.masterEngine.inspect());
               if(finalCounts.staticPasses!==2||finalCounts.localTriangles!==5053)throw Error('Chassis redrawn');
+              // ADAPTATIO: explicit scale changes are deterministic in review mode.
+              for(const [scale,w,h] of [[.8,576,408],[.6,432,306],[1,720,510]]){
+                const result=await p.evaluate(({scale})=>{
+                  if(!window.masterEngine.setRenderScale(scale))throw Error('Scale switch failed');
+                  window.masterEngine.draw(0,0,31,0);
+                  return window.masterEngine.inspect();
+                },{scale});
+                if(result.renderScale!==scale||result.renderWidth!==w||result.renderHeight!==h||result.cacheWidth!==w||result.cacheHeight!==h||result.staticPasses!==2||result.sourceTriangles!==1990932||result.localTriangles!==5053)throw Error('ADAPTATIO mismatch '+JSON.stringify(result));
+                await c.screenshot({path:'master-output/adaptatio-'+w+'.png'});
+                console.log('ADAPTATIO_PASS',JSON.stringify({scale,w,h,transitions:result.adaptiveTransitions}));
+              }
+              const restoredNative=await c.screenshot();
+              if(!restoredNative.equals(base))throw Error('Native appearance not restored');
               if(errors.length)throw Error(errors.join(';'));
               console.log('MASTER_BROWSER_PASS');
             }finally{await browser.close();}
