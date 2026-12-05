@@ -241,6 +241,9 @@ semantica_dir=out/'semantica'; semantica_dir.mkdir(exist_ok=True)
 for name in ('index.html','engine.js','ui.js'):
  shutil.copyfile(root/'artifex'/'semantica'/name,semantica_dir/name)
 subprocess.run([sys.executable,str(root/'artifex'/'semantica'/'build_graph.py'),str(memoria_dir),str(semantica_dir)],check=True)
+synthesis_dir=out/'synthesis'; synthesis_dir.mkdir(exist_ok=True)
+for name in ('index.html','engine.js','ui.js'):
+ shutil.copyfile(root/'artifex'/'synthesis'/name,synthesis_dir/name)
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
