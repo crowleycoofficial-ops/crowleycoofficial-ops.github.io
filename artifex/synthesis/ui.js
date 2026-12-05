@@ -11,7 +11,7 @@ put('rank',tr('Tester le classement neuronal','Test neural ranking'));put('stop'
 put('back',tr('Retour à OCULUS','Back to OCULUS'));$('back').href='../'+lang+'/';$('persona').href='../cognitio/#'+lang;
 if(expanded)put('intro',tr('18 notes scientifiques sélectionnées et 54 passages bilingues, avec relations sourcées. Le classement neuronal reste réservé au corpus de référence.','18 selected scientific notes and 54 bilingual passages with sourced relationships. Neural ranking remains restricted to the reference corpus.'));
 if($('expansion'))$('expansion').href='../expansio/#'+lang;
-let cards,graph,current=null,worker=null,ready=false,busy=false,epoch=0,timer;
+let cards,graph,prepared=null,current=null,worker=null,ready=false,busy=false,epoch=0,timer;
 async function verified(file,manifest){
  const [a,b]=await Promise.all([fetch(file),fetch(manifest)]);if(!a.ok||!b.ok)throw Error('HTTP');
  const bytes=await a.arrayBuffer(),m=await b.json();
@@ -44,11 +44,11 @@ function stop(msg){
  try{
   const [m,g]=await Promise.all(expanded?[verified('memory/cards.json','memory/manifest.json'),verified('graph/graph.json','graph/manifest.json')]:[verified('../memoria/cards.json','../memoria/manifest.json'),verified('../semantica/graph.json','../semantica/manifest.json')]);
   if(m.m.schema!==(expanded?'oculus.memoria.manifest.v2':'oculus.memoria.manifest.v1')||g.m.schema!=='oculus.semantica.manifest.v1'||g.data.memoria_sha256!==m.sha||g.m.memoria_sha256!==m.sha)throw Error('Version mismatch');
-  cards=Memoria.validate(m.data);graph=Semantica.validate(g.data,cards);
+  cards=Memoria.validate(m.data);graph=Semantica.validate(g.data,cards);prepared=Memoria.prepare(cards,lang);
   $('ask').disabled=false;put('status',tr('Sources et graphe vérifiés. Recherche locale prête.','Verified sources and graph. Local search ready.'));controls();
  }catch{put('status',tr('Sources non vérifiées : recherche désactivée.','Sources not verified: search disabled.'));}
 })();
-$('search').addEventListener('submit',e=>{e.preventDefault();if(!cards||!graph)return;epoch++;current=Synthesis.compose(cards,graph,$('query').value,lang);render(current);controls();});
+$('search').addEventListener('submit',e=>{e.preventDefault();if(!prepared||!cards||!graph)return;epoch++;current=Synthesis.compose(cards,graph,$('query').value,lang,prepared);render(current);controls();});
 $('load').addEventListener('click',()=>{
  if(expanded||worker||!cards)return;
  try{
