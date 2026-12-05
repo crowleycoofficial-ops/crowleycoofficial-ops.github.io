@@ -1,0 +1,29 @@
+name: Observatorium EXPERIMENTUM
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_experimentum.py'
+      - 'data/observatorium/experimentum-*.json'
+      - '.github/workflows/observatorium-experimentum.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - run: python3 scripts/observatorium_experimentum.py --dataset data/observatorium/experimentum-metrology-v1.json --output "$RUNNER_TEMP/experimentum"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: experimentum-metrology-benchmark
+          path: ${{ runner.temp }}/experimentum/
+          retention-days: 30
+          if-no-files-found: warn

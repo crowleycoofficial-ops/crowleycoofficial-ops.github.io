@@ -1,0 +1,79 @@
+{
+  "schema": "observatorium.experimentum.dataset.v1",
+  "origin": "synthetic_reference_cases",
+  "unit": "arbitrary_consistent_unit",
+  "cases": [
+    {
+      "id": "independent",
+      "x": "10",
+      "z": "4",
+      "ux": "0.3",
+      "uz": "0.4",
+      "a": "1",
+      "b": "1",
+      "rho": "0",
+      "expected_mean": "14",
+      "expected_variance": "0.25"
+    },
+    {
+      "id": "positive-correlation",
+      "x": "10",
+      "z": "4",
+      "ux": "0.3",
+      "uz": "0.4",
+      "a": "1",
+      "b": "1",
+      "rho": "0.5",
+      "expected_mean": "14",
+      "expected_variance": "0.37"
+    },
+    {
+      "id": "negative-correlation",
+      "x": "10",
+      "z": "4",
+      "ux": "0.3",
+      "uz": "0.4",
+      "a": "1",
+      "b": "1",
+      "rho": "-0.5",
+      "expected_mean": "14",
+      "expected_variance": "0.13"
+    },
+    {
+      "id": "weighted-difference",
+      "x": "10",
+      "z": "4",
+      "ux": "0.3",
+      "uz": "0.4",
+      "a": "2",
+      "b": "-1",
+      "rho": "0.5",
+      "expected_mean": "16",
+      "expected_variance": "0.28"
+    },
+    {
+      "id": "perfect-cancellation",
+      "x": "10",
+      "z": "4",
+      "ux": "0.3",
+      "uz": "0.3",
+      "a": "1",
+      "b": "-1",
+      "rho": "1",
+      "expected_mean": "6",
+      "expected_variance": "0"
+    },
+    {
+      "id": "zero-uncertainty",
+      "x": "10",
+      "z": "4",
+      "ux": "0",
+      "uz": "0",
+      "a": "1",
+      "b": "1",
+      "rho": "0",
+      "expected_mean": "14",
+      "expected_variance": "0"
+    }
+  ]
+}
