@@ -493,3 +493,85 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
     color:var(--suie);
   }
 }
+
+
+/* ORNAMENTUM — reliefs ciselés, sans recouvrir le contenu.
+   Les SVG contiennent les six étapes de finition dans l'ordre de fabrication.
+   Les ornements sont décoratifs; aucun symbole historique n'est revendiqué. */
+@media screen {
+  :root {
+    --orn-angle:url("assets/ornamentum/ferrure-angle.svg");
+    --orn-frise:url("assets/ornamentum/frise-acanthe.svg");
+    --orn-separateur:url("assets/ornamentum/separateur-cisele.svg");
+    --orn-sceau:url("assets/ornamentum/sceau-vegetal.svg");
+    --orn-cartouche:url("assets/ornamentum/cartouche-anatomique.svg");
+    --orn-lettrine:url("assets/ornamentum/lettrine-filigrane.svg");
+  }
+  /* Pseudo-elements occupy reserved space or sit behind non-interactive borders. */
+  .hero-art,.history-toc,.library-record {position:relative;}
+  .hero-art::before,.history-toc::before,.library-record::before {
+    content:"";
+    position:absolute;
+    inset:0 auto auto 0;
+    width:clamp(34px,6vw,72px);
+    height:clamp(34px,6vw,72px);
+    background:var(--orn-angle) left top/contain no-repeat;
+    pointer-events:none;
+    opacity:.8;
+  }
+  /* Keep the decorative corner off the actual photograph/illustration area. */
+  .hero-art {padding:clamp(9px,1.3vw,16px);}
+  .hero-art::before {width:12px;height:12px;}
+  .history-toc,.library-record {padding-top:2rem;}
+  .history-toc::before,.library-record::before {width:26px;height:26px;}
+  .intro::after {
+    height:20px;
+    bottom:-10px;
+    width:min(240px,55%);
+    background:var(--orn-separateur) left center/100% 100% no-repeat;
+  }
+  .hero + .section {position:relative;padding-top:clamp(3rem,5vw,5rem);}
+  .hero + .section::before {
+    content:"";position:absolute;top:.3rem;left:0;
+    width:min(360px,75%);height:34px;
+    background:var(--orn-frise) left center/contain no-repeat;
+    pointer-events:none;opacity:.85;
+  }
+  footer {position:relative;padding-top:3rem;}
+  footer::before {
+    content:"";position:absolute;left:var(--gutter,1rem);top:.35rem;
+    width:min(260px,65%);height:25px;
+    background:var(--orn-frise) left center/contain no-repeat;
+    pointer-events:none;
+  }
+  .history-part > h3,.library-record > h3 {
+    padding-bottom:.75rem;
+    background:var(--orn-separateur) left bottom/min(200px,70%) 13px no-repeat;
+  }
+  /* Decorative lead-in reserved for long-form articles, never for UI labels. */
+  .history-part > p:first-of-type::first-letter {
+    float:left;
+    font-family:var(--heading);
+    font-size:2.9em;
+    line-height:1;
+    color:var(--os-base);
+    margin:.08em .14em 0 0;
+    padding:.10em .12em .12em .16em;
+    background:var(--orn-lettrine) left top/100% 100% no-repeat;
+  }
+  .orn-sceau,.orn-cartouche,.orn-frise,.orn-separateur,.orn-angle,.orn-lettrine {
+    display:block;pointer-events:none;background-repeat:no-repeat;background-size:contain;
+  }
+  .orn-sceau {width:56px;height:62px;background-image:var(--orn-sceau);}
+  .orn-cartouche {height:42px;width:min(245px,100%);background-image:var(--orn-cartouche);}
+  .orn-frise {height:34px;width:min(360px,100%);background-image:var(--orn-frise);}
+  .orn-separateur {height:20px;width:min(240px,100%);background-image:var(--orn-separateur);}
+  .orn-angle {width:72px;height:72px;background-image:var(--orn-angle);}
+  .orn-lettrine {width:52px;height:60px;background-image:var(--orn-lettrine);}
+  @media(max-width:560px) {
+    .hero + .section {padding-top:3rem;}
+    .hero + .section::before {height:25px;}
+    .history-part > p:first-of-type::first-letter {font-size:2.4em;}
+    .intro::after {width:140px;}
+  }
+}
