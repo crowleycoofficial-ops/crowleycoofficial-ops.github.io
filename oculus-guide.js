@@ -81,7 +81,8 @@
  function answer(records,q,lang,session=null){
   const fr=lang==='fr',t=norm(q),all=words(t),terms=all.filter(x=>!stop.has(x));
   const result=(kind,links=[])=>{
-   const value={text:persona(lang,kind,session),links,state:kind};
+   const text=persona(lang,kind,session),index=lines[lang][kind].indexOf(text);
+   const value={text,links,state:kind,clip:lang+'-'+kind+'-'+String(index+1).padStart(2,'0')+'.mp3'};
    if(session&&links.length)session.last=links.map(x=>({...x}));
    return value;
   };
@@ -140,12 +141,13 @@
    el.dataset.oculusState=last.state;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
-   read.hidden=typeof root.SpeechSynthesisUtterance!=='function'||!root.speechSynthesis;
+   read.hidden=el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
   });
+  el.closest('[data-oculus]').addEventListener('oculus-voice-ready',()=>{if(last)read.hidden=false;});
   read.addEventListener('click',()=>{
    if(!last)return;
    const panel=el.closest('[data-oculus]');
-   panel.dispatchEvent(new CustomEvent('oculus-read',{detail:{text:last.text+' '+last.links.map(x=>x.title).join('. ')}}));
+   panel.dispatchEvent(new CustomEvent('oculus-read',{detail:{text:last.text,clip:last.clip}}));
   });
  }
  for(const el of document.querySelectorAll('[data-oculus-dialogue]'))mount(el);
