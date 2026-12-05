@@ -62,3 +62,32 @@ jaune saturée.
 - L'état de survol conserve toutes les couches.
 - Les légendes, liens, états de focus, contenus et images documentaires restent lisibles.
 - Vérification visuelle sur navigateur aux formats mobile et bureau, en plus de la CI.
+
+
+## Campagne II — MATERIA
+
+Le module `materia.py` produit dix tuiles SVG originales de 256 × 256 :
+suie (dépôts), fer-forge (creux et martelage), acier (stries et rayures),
+bronze (pigment restauré et patine), or-ancien (pigment sombre et marques
+discontinues), cuir (pores et plis), parchemin (fibres), os (porosité),
+pierre (inclusions et fissures), membrane (réseau abstrait).
+
+Les tuiles sont générées avec des graines déterministes et publiées par
+`build.py` dans `site/assets/materia/`. Aucun fichier distant ni image
+photographique n'est utilisé. Les formes proches des bords sont répétées
+pour faciliter le raccord. Les tuiles sont validées comme XML, limitées
+en taille et ne contiennent ni script ni image externe.
+
+Les classes `materia-surface materia-<nom>` permettent d'utiliser un substrat
+sur des blocs décoratifs. Noms disponibles : suie, fer, acier, bronze, or, cuir,
+parchemin, os, pierre, membrane. Les surfaces claires sont réservées aux
+supports explicitement identifiés. Ne pas combiner ces classes avec les
+boutons métalliques à six couches. Ne pas superposer sur les photographies
+documentaires.
+
+Application initiale : suie pour le fond, fer pour le cadre, cuir pour les
+cartes et la lecture, pierre pour les présentoirs. Les six autres tuiles
+restent disponibles pour les prochaines compositions. Ces études sont
+procédurales, et ne constituent pas des scans physiques de matériaux.
+La CI contrôle la génération, non la qualité picturale ni les raccords
+perçus ; une inspection navigateur reste nécessaire.
