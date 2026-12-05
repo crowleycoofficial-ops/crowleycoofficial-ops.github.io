@@ -1,0 +1,9 @@
+# OBSERVATORIUM — OPERATIO (réception, pas une neuvième campagne)
+
+PERENNITAS : PR 123 fusionnée, quatre workflows réussis. Journal du job 145761677984 : 108 tests réussis, validation de 36 sources et 12 catégories. Version candidate v1.0-rc1. La recette opérationnelle reste ouverte.
+
+Lancer le workflow Observatorium OPERATIO (déclenché sur cette PR et disponible ensuite manuellement). Trois jobs distincts : vérification hors réseau, essai réel de Crossref/Zenodo/Europe PMC sur le seul thème scientifique civil de la métrologie, et vérification HTTP de huit routes publiques FR/EN. Maximum 30 notices par acquisition, limites existantes d'ACQUISITIO. Le test exige au moins une notice par source, enregistre les erreurs et conserve les lots et le registre pour revue. Résultats accessibles dans les logs et artefacts Actions pendant sept jours ; aucun résultat n'est automatiquement publié ou écrit dans main. Pas de cron, pas de liaison à des dépôts privés, pas d'acquisition sur des personnes ou des systèmes militaires.
+
+Les tests de site exigent HTTP 200 et marqueur attendu, sans prétendre certifier le rendu graphique, l'accessibilité complète ou la fraîcheur de toutes les pages. Un échec pendant un déploiement exige un nouvel essai. Les résultats réseau ne sont pas déclarés avant exécution observée.
+
+Pour terminer la recette : vérifier les résultats de ce workflow, télécharger les lots si valides, sélectionner une publication scientifique civile, lire et contrôler la source, préparer un dossier et ses deux versions linguistiques, valider manuellement les droits et réserves, puis proposer une PR éditoriale. Tester une sauvegarde dans un stockage choisi. L'interconnexion effective avec MINERS et OCULUS demeure non certifiée ; ne pas revendiquer une synchronisation active. Aucune publication automatique ni authentification de la vérité scientifique ne sont revendiquées.
