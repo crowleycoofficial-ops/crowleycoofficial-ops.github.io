@@ -11,7 +11,7 @@ from pathlib import Path
 from mathutils import Vector
 import numpy as np
 
-OUT=Path(sys.argv[sys.argv.index("--")+1])
+OUT=Path(sys.argv[sys.argv.index("--")+1]).resolve()
 OUT.mkdir(parents=True,exist_ok=True)
 bpy.ops.object.select_all(action="SELECT")
 bpy.ops.object.delete(use_global=False)
@@ -67,12 +67,13 @@ def ring(name,r,minor,y,mat):
         location=(0,y,0),rotation=(math.pi/2,0,0),major_radius=r,minor_radius=minor)
     o=bpy.context.object;o.name=name;return smooth(assign(o,mat))
 
-def surface(name,fun,nu,nv,mat):
+def surface(name,fun,nu,nv,mat,flip=False):
     verts=[fun(i/nu,j/nv) for j in range(nv+1) for i in range(nu+1)]
     faces=[]
     for j in range(nv):
         for i in range(nu):
             k=j*(nu+1)+i;faces.append((k,k+1,k+nu+2,k+nu+1))
+    if flip:faces=[tuple(reversed(f)) for f in faces]
     o=mesh(name,verts,faces,mat)
     uv=o.data.uv_layers.new(name="UVMap")
     for p in o.data.polygons:
@@ -93,10 +94,10 @@ flesh=material("Living eyelid / warm tissue",(.25,.095,.07),.0,.38)
 flesh.node_tree.nodes.get("Principled BSDF").inputs["Subsurface Weight"].default_value=.08
 wet=material("Lid wet line",(.38,.16,.11),.0,.24)
 
-# Square-based pyramid, viewed obliquely: real planar faces and bevels.
+# Rectangular-based pyramid, viewed obliquely: real planar faces and bevels.
 # Rear depth chosen to prevent collision with the rotating eyeball.
 v=[(-2.28,.94,-1.62),(2.28,.94,-1.62),(2.28,2.0,-1.62),(-2.28,2.0,-1.62),(0,1.32,2.02)]
-base=mesh("Monolithic pyramidal chassis",v,[(0,1,2,3),(0,4,1),(1,4,2),(2,4,3),(3,4,0)],gun)
+base=mesh("Monolithic pyramidal chassis",v,[(3,2,1,0),(1,4,0),(2,4,1),(3,4,2),(0,4,3)],gun)
 bevel(base,.105,5)
 # Separate inset faceted armor rather than flat brick pattern.
 for side in [-1,1]:
@@ -111,7 +112,7 @@ for side in [-1,1]:
 # An orbital cassette mounted in front of the chassis, with explicit depth.
 for rad,depth,thick,mat in [(1.26,.17,.10,gun),(1.18,.05,.058,steel),(1.10,-.04,.047,dark)]:
     o=ring("Orbital housing %.2f"%rad,rad,thick,depth,mat)
-    o.scale.z=.66 # elliptical aperture in world vertical coordinate
+    o.scale.y=.66 # local Y maps to world Z after the torus rotation
 for sign in [-1,1]:
     for j in range(3):
         z=-.51+j*.22
@@ -154,7 +155,7 @@ pivot=bpy.data.objects.new("OPTICAL_PIVOT",None);bpy.context.collection.objects.
 def globe(u,v,r=1.):
     a=2*math.pi*u;t=math.pi*v
     return (r*math.sin(t)*math.cos(a),-r*math.cos(t),r*math.sin(t)*math.sin(a))
-o=surface("Organic globe",globe,128,80,eye_mat);o.parent=pivot
+o=surface("Organic globe",globe,128,80,eye_mat,flip=True);o.parent=pivot
 
 # Secondary bionic assembly: separate optical geometry, not an overlay decal.
 cyber=bpy.data.objects.new("BIONIC_ASSEMBLY",None);bpy.context.collection.objects.link(cyber);cyber.parent=pivot
@@ -181,7 +182,7 @@ for upper in (True,False):
         radius=1.055+.012*math.sin(math.pi*v)
         y=-math.sqrt(max(.018,radius*radius-x*x-z*z))
         return x,y,z
-    o=surface("Upper lid" if upper else "Lower lid",lambda u,v:lid(u,v),96,20,flesh)
+    o=surface("Upper lid" if upper else "Lower lid",lambda u,v:lid(u,v),96,20,flesh,flip=not upper)
     o.shape_key_add(name="Basis")
     key=o.shape_key_add(name="Close")
     for j in range(21):
@@ -207,7 +208,9 @@ for name,loc,energy,size,color in [
     ("Warm rim",(-3,2,3),650,2.8,(1.,.55,.29)),
     ("Top",(.5,1,5),300,2.0,(.69,.81,1.))]:
     bpy.ops.object.light_add(type="AREA",location=loc);l=bpy.context.object;l.name=name;l.data.energy=energy;l.data.shape="DISK";l.data.size=size;l.data.color=color;aim(l,(0,0,0))
-scene.world.color=(.055,.065,.09)
+scene.world.use_nodes=True
+scene.world.node_tree.nodes.get("Background").inputs["Color"].default_value=(.055,.065,.09,1)
+scene.world.node_tree.nodes.get("Background").inputs["Strength"].default_value=.65
 scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=24
 scene.cycles.use_denoising=True
 scene.render.resolution_x=960;scene.render.resolution_y=720;scene.render.resolution_percentage=100
@@ -222,6 +225,21 @@ cyber.scale=(1,1,1)
 pivot.rotation_euler.z=.12
 scene.render.filepath=str(OUT/"oculus-bionic-optic.png")
 bpy.ops.render.render(write_still=True)
+# Validate actual binary glTF container and exported named animation controls.
+import struct
+raw=(OUT/"oculus-corpus.glb").read_bytes()
+magic,version,length=struct.unpack_from("<4sII",raw,0)
+assert magic==b"glTF" and version==2 and length==len(raw)
+n,kind=struct.unpack_from("<I4s",raw,12)
+assert kind==b"JSON"
+doc=json.loads(raw[20:20+n])
+names={node.get("name"):node for node in doc["nodes"]}
+for name in ("OPTICAL_PIVOT","BIONIC_ASSEMBLY","Organic globe","Upper lid","Lower lid","Monolithic pyramidal chassis"):
+    assert name in names,name
+for name in ("Upper lid","Lower lid"):
+    m=doc["meshes"][names[name]["mesh"]]
+    assert any(p.get("targets") for p in m["primitives"]),name
+assert doc.get("images") and all("bufferView" in image for image in doc["images"])
 records=[]
 for path in sorted(OUT.iterdir()):
     if path.is_file() and path.suffix in (".png",".glb",".blend"):
