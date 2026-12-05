@@ -803,3 +803,8 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 
 /* Display lettering only; the conversation stays readable. */
 .oculus-display-letter{font-family:'UnifrakturMaguntia','Old English Text MT',Georgia,serif;letter-spacing:1.1px;}
+
+/* MATERIALIA: reserve blackletter for display, not body copy. */
+.hero:has(.oculus-terminal) h1{font-family:'UnifrakturMaguntia','Old English Text MT',Georgia,serif;font-weight:400;letter-spacing:.015em;line-height:1.04;font-size:clamp(3.2rem,7.2vw,7.2rem);}
+@media(max-width:560px){.hero:has(.oculus-terminal) h1{font-size:clamp(3rem,13vw,5rem);}}
+.oculus-display-letter{letter-spacing:.6px;}
