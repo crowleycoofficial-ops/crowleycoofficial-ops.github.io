@@ -121,3 +121,37 @@ test('MEMORIA reviewed evidence, source routes and bilingual retrieval',()=>{
  for(const q of ['xyzzy plover','The Economist 2027','<script>alert(1)</script>',''])assert.deepEqual(engine.search(cards,q),[]);
  assert.throws(()=>engine.validate({schema:'oculus.memoria.v1',cards:[]}));
 });
+
+test('SEMANTICA graph integrity, typed edges and bilingual alias resolution',()=>{
+ const engine=require('./artifex/semantica/engine.js');
+ const crypto=require('node:crypto');
+ const raw=fs.readFileSync('site/semantica/graph.json');
+ const manifest=JSON.parse(fs.readFileSync('site/semantica/manifest.json','utf8'));
+ const memRaw=fs.readFileSync('site/memoria/cards.json');
+ const mem=JSON.parse(memRaw),graph=JSON.parse(raw);
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),manifest.sha256);
+ assert.equal(raw.length,manifest.bytes);
+ assert.equal(crypto.createHash('sha256').update(memRaw).digest('hex'),graph.memoria_sha256);
+ assert.equal(graph.memoria_sha256,manifest.memoria_sha256);
+ assert.equal(engine.validate(graph,mem.cards),graph);
+ assert.equal(graph.nodes.length,16);
+ assert.equal(graph.edges.length,11);
+ for(const n of graph.nodes)for(const lang of ['fr','en']){
+  for(const name of [n.label[lang],...n.aliases[lang]])assert.ok(engine.find(graph,name,lang).some(x=>x.id===n.id),name);
+  assert.equal(engine.neighborhood(graph,n.id).node.id,n.id);
+ }
+ for(const [lang,q,id] of [['fr','médiane','median'],['fr','étalonnage','calibration'],['en','missing measurement','missing'],['en','zero','zero'],['fr','complétude','coverage'],['en','digital preservation','integrity']]){
+  assert.equal(engine.find(graph,q,lang)[0]?.id,id,q);
+ }
+ for(const q of ['xyzzy plover','The Economist 2027','<script>alert(1)</script>',''])assert.deepEqual(engine.find(graph,q),[]);
+ assert.equal(engine.neighborhood(graph,'nonexistent'),null);
+ const missing=engine.neighborhood(graph,'missing');
+ assert.ok(missing.edges.some(e=>e.from==='missing'&&e.to==='zero'&&e.type==='distinct-from'));
+ assert.ok(missing.edges.every(e=>e.from==='missing'||e.to==='missing'));
+ const corrupt=structuredClone(graph);corrupt.edges[0].evidence='invented';
+ assert.throws(()=>engine.validate(corrupt,mem.cards));
+ const causal=structuredClone(graph);causal.edges[0].type='causes';
+ assert.throws(()=>engine.validate(causal,mem.cards));
+ const dangling=structuredClone(graph);dangling.edges[0].to='nonexistent';
+ assert.throws(()=>engine.validate(dangling,mem.cards));
+});
