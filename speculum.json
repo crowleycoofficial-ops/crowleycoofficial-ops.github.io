@@ -4,7 +4,7 @@
   "capacity_days": 366,
   "document_ids": 145,
   "documents_with_notice_flags": 0,
-  "generated_at": "2026-12-05T20:26:49+00:00",
+  "generated_at": "2026-12-05T20:38:54+00:00",
   "history": [
     {
       "cumulative_ids": 145,
@@ -130,5 +130,5 @@
   "schema": "observatorium.speculum.v1",
   "scope": "civil_scientific_metadata",
   "seed_document_ids": 30,
-  "snapshot_sha256": "c0e94afa570e65e546ab4d6c3ea4654b085ec6fe255cf4b7e17218600f283e98"
+  "snapshot_sha256": "7779561e2c686fa0b3c4412bb7cbd31d5820f747603f38a12c730d85c1771798"
 }
