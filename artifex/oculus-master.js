@@ -57,6 +57,32 @@ function apex(){
  return group;
 }
 
+const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t);};
+function lightMask(mat){
+ const source=mat.map;
+ if(!source?.image)throw Error('Master albedo missing');
+ const c=document.createElement('canvas');c.width=c.height=1024;
+ const ctx=c.getContext('2d',{willReadFrequently:true});
+ if(!ctx)throw Error('Mask canvas');
+ ctx.drawImage(source.image,0,0,c.width,c.height);
+ const data=ctx.getImageData(0,0,c.width,c.height),p=data.data;
+ let lit=0;
+ for(let i=0;i<p.length;i+=4){
+  const r=p[i]/255,g=p[i+1]/255,b=p[i+2]/255;
+  const strength=smooth(.32,.68,g)*smooth(.035,.18,g-r)*smooth(.06,.22,b-r)*smooth(.82,.98,b/Math.max(.001,g));
+  const v=Math.round(255*strength);
+  p[i]=p[i+1]=p[i+2]=v;p[i+3]=255;if(v>30)lit++;
+ }
+ if(lit<20||lit>c.width*c.height*.025)throw Error('Unexpected luminous texture coverage');
+ ctx.putImageData(data,0,0);
+ const tex=new THREE.CanvasTexture(c);
+ tex.flipY=source.flipY;tex.channel=source.channel;tex.wrapS=source.wrapS;tex.wrapT=source.wrapT;
+ tex.offset.copy(source.offset);tex.repeat.copy(source.repeat);tex.rotation=source.rotation;tex.center.copy(source.center);
+ tex.colorSpace=THREE.NoColorSpace;
+ mat.emissiveMap=tex;mat.emissive.set(0x86dfff);mat.emissiveIntensity=.08;mat.needsUpdate=true;
+ return lit;
+}
+
 export async function mount(panel){
  const canvas=panel.querySelector('[data-oculus-model]');
  const renderer=new THREE.WebGLRenderer({canvas,antialias:false,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
@@ -76,6 +102,7 @@ export async function mount(panel){
   if(parts.length!==1)throw Error('Master morph mesh missing');
   const source=parts[0],dict=source.morphTargetDictionary;
   for(const name of ['Pupille','Micro_regard_X','Micro_regard_Y'])if(!Number.isInteger(dict[name]))throw Error('Morph missing: '+name);
+  const luminousPixels=lightMask(source.material);
   const rig=isolateMorphs(source),mesh=rig.eye;
   asset.scene.add(apex());
   const bounds=new THREE.Box3().setFromObject(asset.scene),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());
@@ -90,11 +117,12 @@ export async function mount(panel){
    mesh.morphTargetInfluences[dict.Pupille]=clamp((r-31)/12,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_X]=clamp(x/53,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_Y]=clamp(-y/53,-1,1);
+   mesh.material.emissiveIntensity=.08+clamp(v,0,1)*2.1;
    renderer.render(scene,camera);return true;
   }
   ready=true;draw(0,0,31,0);
   panel.classList.add('oculus-model-ready');
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,isReady:()=>ready,inspect:()=>rig.counts};
+  return {draw,isReady:()=>ready,inspect:()=>({...rig.counts,luminousPixels,emissiveIntensity:mesh.material.emissiveIntensity})};
  }catch(e){renderer.dispose();env.dispose();throw e}
 }
