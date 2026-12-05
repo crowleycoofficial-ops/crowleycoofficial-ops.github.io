@@ -1,0 +1,73 @@
+name: Observatorium MEMORIA PERPETUA
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium*.py'
+      - '.github/workflows/observatorium-memoria.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/observatorium-memoria.yml'
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: observatorium-memoria-${{ github.event_name == 'pull_request' && github.run_id || 'state' }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+  collect:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: verify
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover persistent memory branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          memory="$RUNNER_TEMP/observatorium-memory"
+          git ls-remote --heads origin refs/heads/observatorium-memory > "$RUNNER_TEMP/memory-ref"
+          if [[ -s "$RUNNER_TEMP/memory-ref" ]]; then
+            git fetch --no-tags origin refs/heads/observatorium-memory
+            git worktree add --detach "$memory" FETCH_HEAD
+            test -s "$memory/seed.json"
+            test -s "$memory/index.json"
+          else
+            git worktree add --detach "$memory" HEAD
+            git -C "$memory" switch --orphan observatorium-memory
+            gh run download 47551516483 --repo "$GITHUB_REPOSITORY" --name observatorium-live-science-review --dir "$RUNNER_TEMP/memoria-seed"
+            test -s "$RUNNER_TEMP/memoria-seed/batch.json"
+          fi
+      - name: Collect and verify civil scientific metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          memory="$RUNNER_TEMP/observatorium-memory"
+          args=()
+          if [[ ! -f "$memory/seed.json" ]]; then args=(--seed "$RUNNER_TEMP/memoria-seed/batch.json"); fi
+          python3 scripts/observatorium_memoria.py --memory "$memory" "${args[@]}"
+          python3 scripts/observatorium_memoria.py --memory "$memory" --verify-only
+      - name: Persist only on the dedicated memory branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          memory="$RUNNER_TEMP/observatorium-memory"
+          git -C "$memory" add -- seed.json daily index.json latest.json
+          if git -C "$memory" diff --cached --quiet; then exit 0; fi
+          git -C "$memory" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Archive civil scientific metadata $(date -u +%F)"
+          git -C "$memory" push origin HEAD:refs/heads/observatorium-memory
