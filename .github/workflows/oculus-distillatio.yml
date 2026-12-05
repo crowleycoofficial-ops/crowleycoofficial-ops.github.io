@@ -1,0 +1,32 @@
+name: OCULUS XIII DISTILLATIO corpus
+on:
+  pull_request:
+    paths:
+      - 'artifex/distillatio/**'
+      - '.github/workflows/oculus-distillatio.yml'
+      - 'lab_cases.py'
+      - 'notes.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Reproduce selected laboratory calculations and construct corpus
+        run: python3 artifex/distillatio/build_dataset.py distillatio-output
+      - name: Check repeatability
+        run: |
+          python3 artifex/distillatio/build_dataset.py distillatio-replay
+          diff -r distillatio-output distillatio-replay
+          cp artifex/distillatio/README.md distillatio-output/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-distillatio-corpus
+          path: distillatio-output/
+          if-no-files-found: error
+          retention-days: 7
