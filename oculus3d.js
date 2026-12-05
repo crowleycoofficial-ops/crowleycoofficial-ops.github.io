@@ -1,4 +1,4 @@
-/* OCULUS IV: local WebGL sphere ray casting. No external dependencies. */
+/* OCULUS V: analytic 3D scene, pyramid, eye and articulated shell. No external dependencies. */
 (function(root){
  'use strict';
  const R=227, DEPTH=650, MAX_SLOPE=.36;
@@ -22,14 +22,81 @@
  uniform vec3 gaze;
  uniform float pupil;
  uniform float cyber;
+ uniform float blink;
  const float R=227.;
  float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
  float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),f.x),f.y);}
+ const vec3 LIGHT=vec3(-.386,.544,.746);
+ float morph(float u){return smoothstep(u-.17,u+.17,cyber*1.34-.17);}
+ vec3 metal(vec3 base,vec3 n,float rough){
+  vec3 H=normalize(LIGHT+vec3(0.,0.,1.));
+  return base*(.28+.72*max(dot(n,LIGHT),0.))+vec3(.75,.62,.44)*pow(max(dot(n,H),0.),mix(110.,14.,rough))*.4;
+ }
+ void face(vec2 p,vec3 A,vec3 B,vec3 C,inout float depth,inout vec3 col){
+  vec3 N=cross(B-A,C-A);
+  if(abs(N.z)<.00001)return;
+  float z=A.z-dot(N.xy,p-A.xy)/N.z;
+  if(z<=depth)return;
+  vec3 P=vec3(p,z),v=B-A,w=C-A,d=P-A;
+  float vv=dot(v,v),ww=dot(w,w),vw=dot(v,w),den=vv*ww-vw*vw;
+  float u=(ww*dot(v,d)-vw*dot(w,d))/den;
+  float t=(vv*dot(w,d)-vw*dot(v,d))/den;
+  float edge=min(min(u,t),1.-u-t);
+  if(edge<0.)return;
+  vec3 n=normalize(N*sign(N.z));
+  vec3 h=normalize(B-A),up=normalize(cross(n,h));
+  vec2 st=vec2(dot(P,h),dot(P,up));
+  vec2 m=vec2(st.x*4.8,st.y*10.);
+  m.x+=mod(floor(m.y),2.)*.5;
+  vec2 cell=floor(m),tile=fract(m);
+  float e=min(min(tile.x,1.-tile.x),min(tile.y,1.-tile.y));
+  float grit=noise(st*117.)*.55+noise(st*43.)*.45;
+  vec3 stone=mix(vec3(.30,.23,.17),vec3(.65,.56,.43),.20+.50*hash(cell)+.30*grit);
+  float joint=smoothstep(.018,.055,e);
+  stone=mix(vec3(.10,.075,.059),stone,joint);
+  stone*=1.+.22*(1.-smoothstep(.035,.075,tile.y))-.27*(1.-smoothstep(.035,.075,1.-tile.y));
+  vec3 bevel=normalize(mix(n,normalize(vec3(p.x*.22,p.y*.16,1.)),1.-smoothstep(0.,.025,edge)));
+  col=metal(stone,bevel,.83);
+  if(edge<.013)col=mix(col,vec3(.63,.51,.34)*(.45+.55*max(dot(n,LIGHT),0.)),.72);
+  depth=z;
+ }
  void main(){
   vec2 uv=gl_FragCoord.xy/resolution;
-  vec2 p=(uv*vec2(440.,260.)-vec2(220.,129.))/R;
+  vec2 p=(uv*vec2(720.,510.)-vec2(360.,269.))/R;
+  float depth=-100.;
+  vec3 back=mix(vec3(.035,.029,.024),vec3(.12,.10,.079),max(0.,1.-length(p)*.65));
+  back*=.92+.08*noise(p*170.);
+  vec3 scene=back;
+  vec3 A=vec3(-.045,.94,-.66),B=vec3(-1.36,-.84,-.74),C=vec3(.22,-.91,-.10),D=vec3(1.39,-.73,-.84),E=vec3(.05,-.56,-1.64);
+  face(p,A,B,E,depth,scene);face(p,A,E,D,depth,scene);
+  face(p,A,B,C,depth,scene);face(p,A,C,D,depth,scene);
+  face(p,B,C,D,depth,scene);face(p,B,D,E,depth,scene);
+  // Eye socket and shell are concentric curved surfaces, trimmed by lid boundaries.
+  float ux=abs(p.x)/.985;
+  float envelope=pow(max(0.,1.-ux*ux),.70);
+  float outerTop=.56*envelope,outerBottom=-.48*envelope;
+  if(ux>=1.||p.y>outerTop||p.y<outerBottom){gl_FragColor=vec4(scene,1.);return;}
   float rr=dot(p,p);
-  if(rr>=1.){gl_FragColor=vec4(0.);return;}
+  float top=mix(.405*envelope,-.016*envelope,blink);
+  float bottom=mix(-.335*envelope,-.016*envelope,blink);
+  float shellZ=sqrt(max(0.,1.075*1.075-rr));
+  vec3 shellNormal=normalize(vec3(p,shellZ));
+  bool isLid=p.y>=top||p.y<=bottom;
+  if(isLid){
+   float seam=min(abs(p.y-top),abs(p.y-bottom));
+   float band=atan(p.y,p.x+1.25)*25.;
+   float ribs=1.-smoothstep(.05,.13,abs(sin(band*3.+p.x*16.)));
+   float grooves=1.-smoothstep(.012,.036,abs(fract(p.x*7.+.5)-.5));
+   float wear=noise(p*98.)*.58+noise(p*240.)*.42;
+   vec3 shell=mix(vec3(.105,.080,.063),vec3(.39,.29,.19),.20+.65*wear);
+   shell*=1.-.40*ribs-.20*grooves;
+   shell=mix(shell,vec3(.56,.44,.28),1.-smoothstep(.007,.032,seam));
+   vec3 outc=metal(shell,shellNormal,.48);
+   float piv=length(vec2(abs(p.x)-.865,p.y+.005));
+   if(piv<.055){outc=metal(mix(vec3(.12,.09,.07),vec3(.61,.45,.25),smoothstep(.015,.026,piv)),shellNormal,.27);}
+   gl_FragColor=vec4(outc,1.);return;
+  }
+  if(rr>=1.){gl_FragColor=vec4(scene,1.);return;}
   // Exact orthographic ray/sphere intersection, in world coordinates.
   vec3 n=vec3(p,sqrt(1.-rr));
   // Orthonormal basis: minimal rotation taking the original optical axis to gaze.
@@ -44,6 +111,16 @@
   float branches=1.-smoothstep(.025,.075,abs(sin(ang*29.+noise(q.xy*19.)*7.-rad*15.)));
   float vascular=(veins*.26+branches*.09)*smoothstep(.36,.79,rad);
   vec3 col=mix(ivory,vec3(.40,.10,.09),vascular);
+  // A travelling boundary replaces biological tissue by curved alloy panels.
+  float phase=morph((q.x+1.)*.5);
+  vec2 panelUV=vec2(ang*3.82,rad*9.);
+  vec2 grid=fract(panelUV);
+  float joint=1.-smoothstep(.025,.065,min(min(grid.x,1.-grid.x),min(grid.y,1.-grid.y)));
+  vec3 alloy=mix(vec3(.11,.15,.17),vec3(.46,.51,.53),.24+.54*tissue);
+  alloy*=1.-.67*joint;
+  float etched=(1.-smoothstep(.015,.055,abs(grid.x-.5)))*step(.18,grid.y)*step(grid.y,.82);
+  alloy+=vec3(.03,.24,.31)*etched*.65;
+  col=mix(col,alloy,phase);
   float irisRadius=.374;
   if(q.z>0.){
    float t=clamp(rad/irisRadius,0.,1.);
@@ -62,10 +139,15 @@
    circuits+=exp(-pow(abs((t-.91)*175.),2.))*step(.15,sin(ang*16.));
    circuits+=exp(-pow(abs((t-.68)*150.),2.))*step(.15,sin(ang*9.));
    circuits+=exp(-pow(abs((t-.48)*135.),2.))*step(.0,sin(ang*6.));
-   iris=mix(iris,vec3(.20,.75,.91),clamp(circuits*cyber*.87,0.,1.));
+   float blades=sin(ang*12.+t*4.);
+   vec3 mechanical=mix(vec3(.055,.078,.092),vec3(.33,.40,.44),.47+.31*blades);
+   mechanical*=1.-.60*(1.-smoothstep(.03,.10,abs(blades)));
+   mechanical=mix(mechanical,vec3(.018,.026,.032),pupilMask);
+   mechanical+=vec3(.10,.62,.80)*circuits*(1.-pupilMask)*.68;
+   iris=mix(iris,mechanical,phase);
    col=mix(col,iris,1.-smoothstep(irisRadius-.005,irisRadius+.005,rad));
   }
-  vec3 light=normalize(vec3(-.44,.62,.9));
+  vec3 light=normalize(LIGHT);
   float diffuse=.44+.56*max(dot(n,light),0.);
   float rim=pow(1.-n.z,2.);
   col=col*diffuse*(1.-.34*rim);
@@ -74,6 +156,28 @@
   float spec=pow(max(dot(n,halfv),0.),160.);
   float sheen=pow(max(dot(n,halfv),0.),22.);
   col+=vec3(.99,.91,.77)*(spec*.82+sheen*.11);
+  // A separate protruding optical assembly intersects the same camera rays.
+  // Its plane is fixed to the rotating globe, not the screen.
+  float capZ=(1.018-dot(p,gaze.xy))/gaze.z;
+  vec3 cap=vec3(p,capZ);
+  vec2 lens=vec2(dot(cap,ex),dot(cap,ey));
+  float lr=length(lens),la=atan(lens.y,lens.x);
+  float capPhase=morph((lens.x+1.)*.5);
+  if(lr<.382&&capZ>n.z&&capPhase>.001){
+   float ringOuter=smoothstep(.295,.32,lr);
+   float ridge=1.-smoothstep(.002,.011,abs(lr-.354));
+   float facets=.54+.29*sin(la*16.+lr*19.);
+   vec3 lensCol=mix(vec3(.012,.027,.039),vec3(.24,.30,.34),ringOuter*.9+(.1+.1*facets)*(1.-ringOuter));
+   lensCol+=vec3(.31,.44,.49)*ridge*.44;
+   float segments=(1.-smoothstep(.002,.006,abs(lr-.331)))*step(.17,sin(la*16.));
+   lensCol+=vec3(.05,.63,.94)*segments;
+   float lensGlow=exp(-pow(abs((lr-.19)*36.),2.));
+   lensCol+=vec3(.045,.31,.52)*lensGlow;
+   lensCol=mix(lensCol,vec3(.009,.014,.021),1.-smoothstep(pupil-.004,pupil+.004,lr));
+   vec3 lensN=normalize(gaze+ex*lens.x*.95+ey*lens.y*.95);
+   lensCol=metal(lensCol,lensN,.15)+vec3(.09,.17,.22)*pow(max(dot(lensN,halfv),0.),75.);
+   col=mix(col,lensCol,capPhase);
+  }
   gl_FragColor=vec4(clamp(col,0.,1.),1.);
  }
 `;
@@ -97,14 +201,14 @@
    buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
    gl.useProgram(program);
    const loc=gl.getAttribLocation(program,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
-   uniforms=Object.fromEntries(['resolution','gaze','pupil','cyber'].map(k=>[k,gl.getUniformLocation(program,k)]));
+   uniforms=Object.fromEntries(['resolution','gaze','pupil','cyber','blink'].map(k=>[k,gl.getUniformLocation(program,k)]));
    gl.viewport(0,0,canvas.width,canvas.height);gl.uniform2f(uniforms.resolution,canvas.width,canvas.height);
   }
   let ready=false;
-  function draw(x,y,r,m){
+  function draw(x,y,r,m,b=0){
    if(!ready||gl.isContextLost())return;
    const d=direction(x,y);
-   gl.uniform3f(uniforms.gaze,...d);gl.uniform1f(uniforms.pupil,r/R);gl.uniform1f(uniforms.cyber,m);
+   gl.uniform3f(uniforms.gaze,...d);gl.uniform1f(uniforms.pupil,r/R);gl.uniform1f(uniforms.cyber,m);gl.uniform1f(uniforms.blink,b);
    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
   }
   try{init();ready=true;draw(0,0,31,0);panel.classList.add('oculus-webgl-ready');}
