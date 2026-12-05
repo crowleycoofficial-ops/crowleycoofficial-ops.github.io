@@ -139,8 +139,12 @@ jobs:
           overwrite: true
           retention-days: 7
           if-no-files-found: error
+  prepare-master:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/oculus-master.yml
   deploy:
-    needs: [prepare-vox, prepare-corpus]
+    needs: [prepare-vox, prepare-corpus, prepare-master]
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -177,6 +181,17 @@ jobs:
           name: anima-${{ github.run_id }}
           path: site/anima
       - run: python3 artifex/verify_anima.py site/anima
+      - uses: actions/download-artifact@v4
+        with:
+          name: oculus-master-review
+          path: master-review
+      - name: Publish exactly the verified master model and browser bundle
+        run: |
+          set -euo pipefail
+          echo "89d3a28bb9c06821005eb084ff6df34a06dcb905a35f9c08684db19c5a77e068  master-review/oculus-master.glb" | sha256sum -c -
+          mkdir -p site/master
+          cp master-review/oculus-master.glb master-review/oculus-master.js master-review/THREE-LICENSE.txt site/master/
+          test "$(stat -c %s site/master/oculus-master.glb)" = 84985048
       - name: Prepare optional COGNITIO runtime
         run: bash artifex/prepare_cognitio.sh
       - name: Test documentary retrieval
