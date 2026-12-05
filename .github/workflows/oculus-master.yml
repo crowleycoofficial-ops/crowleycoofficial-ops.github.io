@@ -1,7 +1,7 @@
 name: OCULUS MASTER browser review
 on:
   push:
-    branches: [oculus-master-animation, oculus-master-apex-fluidity, oculus-master-lumen, oculus-apex-textured]
+    branches: [oculus-master-animation, oculus-master-apex-fluidity, oculus-master-lumen, oculus-apex-textured, oculus-master-fluiditas-ii]
     paths: ['oculus-master.part*','artifex/assemble_master.py','artifex/oculus-master.js','artifex/master-review.html','.github/workflows/oculus-master.yml']
   workflow_dispatch:
   workflow_call:
@@ -30,6 +30,9 @@ jobs:
         if: steps.input.outputs.ready == 'true'
         run: |
           python3 artifex/assemble_master.py . master-output
+          gzip -n -6 -c master-output/oculus-master.glb > master-output/oculus-master.glb.gz
+          gzip -dc master-output/oculus-master.glb.gz | cmp - master-output/oculus-master.glb
+          stat -c '%n %s bytes' master-output/oculus-master.glb*
           npm install --prefix .master-deps --ignore-scripts --no-audit --no-fund --save-exact three@0.180.0 esbuild@0.25.0 playwright-core@1.56.1
           NODE_PATH="$PWD/.master-deps/node_modules" .master-deps/node_modules/.bin/esbuild artifex/oculus-master.js --bundle --format=esm --minify --outfile=master-output/oculus-master.js
           cp artifex/master-review.html master-output/index.html
@@ -59,6 +62,18 @@ jobs:
               if(!counts.apexSharesMaterial||counts.apexSourceFaces<1000||counts.apexTriangles<1000||counts.apexTriangles>50000)throw Error('Missing textured corner clone');
               console.log('APEX_TEXTURE_PASS',JSON.stringify({sourceFaces:counts.apexSourceFaces,triangles:counts.apexTriangles,sharedPBR:counts.apexSharesMaterial}));
               console.log('MASTER_PARTITION',JSON.stringify(counts));
+              if(counts.transport!=='gzip'||counts.renderMode!=='cached-3d'||counts.staticPasses!==2||counts.localTriangles!==5053)throw Error('Cache/transport mismatch '+JSON.stringify(counts));
+              const comparison=await p.evaluate(()=>{
+                const canvas=document.querySelector('canvas'),gl=canvas.getContext('webgl2');
+                const pixels=()=>{const p=new Uint8Array(canvas.width*canvas.height*4);gl.readPixels(0,0,canvas.width,canvas.height,gl.RGBA,gl.UNSIGNED_BYTE,p);return p;};
+                const cached=pixels();window.masterEngine.reference();const direct=pixels();
+                let changed=0,sum=0;
+                for(let i=0;i<direct.length;i+=4){const d=Math.max(...[0,1,2].map(j=>Math.abs(direct[i+j]-cached[i+j])));sum+=d;if(d>8)changed++;}
+                window.masterEngine.draw(0,0,31,0);
+                return {fraction:changed/(direct.length/4),mean:sum/(direct.length/4)};
+              });
+              console.log('MASTER_CACHE_EQUIVALENCE',JSON.stringify(comparison));
+              if(comparison.fraction>.01||comparison.mean>1)throw Error('Cached appearance differs');
               const base=await c.screenshot({path:'master-output/01-neutral.png'});
               const box=await c.boundingBox();
               await p.screenshot({path:'master-output/10-apex-detail.png',clip:{x:box.x+box.width*.37,y:box.y,width:box.width*.26,height:box.height*.22}});
@@ -78,6 +93,8 @@ jobs:
               if(pointer.equals(base))throw Error('Pointer not responding');
               const samples=await p.evaluate(()=>{const a=[];for(let i=0;i<30;i++){const t=performance.now();window.masterEngine.draw(42*Math.sin(i/4),12*Math.cos(i/4),31,0);a.push(performance.now()-t)}return a});
               console.log('MASTER_DRAW_CPU_MS',JSON.stringify(samples));
+              const finalCounts=await p.evaluate(()=>window.masterEngine.inspect());
+              if(finalCounts.staticPasses!==2||finalCounts.localTriangles!==5053)throw Error('Chassis redrawn');
               if(errors.length)throw Error(errors.join(';'));
               console.log('MASTER_BROWSER_PASS');
             }finally{await browser.close();}
