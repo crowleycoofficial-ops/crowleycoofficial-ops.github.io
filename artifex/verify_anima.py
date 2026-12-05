@@ -19,7 +19,7 @@ for name in ("Upper lid","Lower lid"):
     assert mesh.get("weights",[0])==[0]
     assert any(q.get("targets") for q in mesh["primitives"])
 assert any(q.get("targets") for q in doc["meshes"][nodes["PUPIL_APERTURE"]["mesh"]]["primitives"])
-assert len(doc["images"])>=2 and all("bufferView" in im for im in doc["images"])
+assert len(doc["images"])>=3 and all("bufferView" in im for im in doc["images"])
 assert all("uri" not in buf for buf in doc["buffers"])
 assert (p/"oculus-anima.js").stat().st_size<2_000_000
 assert (p/"THREE-LICENSE.txt").is_file()
