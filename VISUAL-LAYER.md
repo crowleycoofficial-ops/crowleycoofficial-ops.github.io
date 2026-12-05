@@ -117,3 +117,27 @@ ne remplace les textures MATERIA ou les couches des boutons métalliques.
 Les styles sont limités à l'écran ; les éléments décoratifs n'interceptent
 pas les interactions. Vérifier visuellement les lettrines, espacements
 et détails de relief aux différentes résolutions avant publication.
+
+
+## Campagne IV — ANATOMIA
+
+Neuf études vectorielles biomorphiques originales, produites par `anatomia.py` :
+osteologia, myologia, articulatio, tegumentum, membrana, machina, reticulum,
+vestigium et radix. Il s'agit de créations décoratives imaginaires, sans
+valeur de représentation anatomique vérifiée, de modèle médical ou de plan
+d'ingénierie. Aucun dessin documentaire ou original de l'auteur n'est modifié.
+
+Chaque silhouette est dessinée séparément ; les traits, fibres, cavités et
+annotations sont propres à chaque composition. Les six groupes SVG SANCTUM
+sont ordonnés et contrôlés. Les hachures de brossage sont masquées dans la
+silhouette, les éclaircissements discontinus et le vieillissement localisé.
+Les fichiers sont déterministes, validés en XML et publiés localement dans
+`site/assets/anatomia/`.
+
+Application : vignettes décoratives sur les domaines éditoriaux, scientifiques
+et documentaires de l'accueil FR/EN, dans une colonne réservée, sans modifier
+leurs titres ni leurs liens. Une mention bilingue distingue ces études des
+planches scientifiques. Les autres motifs restent disponibles. Les vignettes
+sont masquées à l'impression et ne sont pas annoncées comme contenu par les
+lecteurs d'écran. Contrôler le rendu réel, la lisibilité et la composition
+aux résolutions bureau et mobile avant fusion.
