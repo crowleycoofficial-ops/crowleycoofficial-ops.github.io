@@ -7,6 +7,7 @@ const fs=require('node:fs');
 const base='http://127.0.0.1:8768/';
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+ try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
  const requests=[],errors=[],failures=[],checks=[];
  ctx.on('request',r=>requests.push({url:r.url(),method:r.method()}));
