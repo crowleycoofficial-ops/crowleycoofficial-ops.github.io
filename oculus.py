@@ -163,6 +163,8 @@ def render(l,motto=None):
       'DIALECTICA / Confronter les hypothèses' if l=="fr" else 'DIALECTICA / Compare hypotheses',
       '</a></p><p><a href="../episteme/',l,'.html">',
       'EPISTEME / Historique des connaissances' if l=="fr" else 'EPISTEME / Knowledge revision history',
+      '</a></p><p><a href="../logica/',l,'.html">',
+      'LOGICA / Vérifier les raisonnements' if l=="fr" else 'LOGICA / Verify reasoning',
       '</a></p></section></figure>']
     return "".join(parts)
 
