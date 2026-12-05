@@ -28,14 +28,14 @@ export async function mount(panel){
   environment=pmrem.fromScene(room,.06);
   room.dispose?.();pmrem.dispose();
   scene.environment=environment.texture;
-  scene.environmentIntensity=.48;
+  scene.environmentIntensity=.22;
   function lamp(rgb,intensity,pos){
    const l=new THREE.DirectionalLight(rgb,intensity);
    l.position.set(...pos);scene.add(l);
   }
-  lamp(0xd5e7ff,2.5,[-3,5,4]);
-  lamp(0x719fce,.38,[4,1,3]);
-  lamp(0xe4b078,1.35,[-3,3,-2]);
+  lamp(0xffe2bd,2.8,[-3,5,4]);
+  lamp(0x719fce,.22,[4,1,3]);
+  lamp(0x93d8ff,2.0,[3,3,-2]);
   const gltf=await new GLTFLoader().loadAsync(new URL('oculus-corpus.glb',import.meta.url).href);
   model=gltf.scene;scene.add(model);
   const named=n=>{
@@ -82,16 +82,16 @@ export async function mount(panel){
    for(const {o,idx} of morphs)o.morphTargetInfluences[idx]=b;
    for(const {o,idx} of apertures)o.morphTargetInfluences[idx]=clamp((r-23)/30,0,1);
    // Retract protruding optical parts during lid closure to avoid clipping.
-   const exposed=(.78+.22*ease(.25,1,m))*(1-b);
+   const exposed=1-b;
    cyber.visible=exposed>.015;
    cyber.scale.setScalar(Math.max(.001,exposed));
    for(const {m:mat,base,rough,metal:initial,globe:eye} of changing){
-    const phase=(eye?ease(.05,.70,m):ease(.35,1,m))*.45;
+    const phase=0; // Preserve the material separation; never blend the sclera into metal.
     mat.color.copy(base).lerp(eye?darkMetal:metal,phase);
     mat.metalness=THREE.MathUtils.lerp(initial,eye?.68:.88,phase);
     mat.roughness=THREE.MathUtils.lerp(rough,eye?.21:.28,phase);
    }
-   for(const mat of emitters)mat.emissiveIntensity=1.25+v*2.7;
+   for(const mat of emitters)mat.emissiveIntensity=.9+m*1.6+v*2.7;
    renderer.render(scene,camera);
    return true;
   };

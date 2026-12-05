@@ -195,38 +195,67 @@ for j in range(17):
     for i in range(97):dilate.data[j*97+i].co=pupil_surface(i/96,j/16,.235)
 dilate.value=.23
 
-# Packed eyelid albedo with shallow anatomical creases and fine grain.
-# Original procedural texture, independent of external source images.
+# Distinct, non-periodic material fields. This is a procedural normal map,
+# not a high-to-low-poly sculpt bake. UVs remain stable during the lid morph.
 lw,lh=1024,512
 U=np.linspace(0,1,lw,dtype=np.float32)[None,:]
 V=np.linspace(0,1,lh,dtype=np.float32)[:,None]
-grain=rng.random((lh,lw),dtype=np.float32)
-folds=np.zeros((lh,lw),dtype=np.float32)
-for i in range(7):
-    c=.16+i*.115+.022*np.sin(U*7+i*.8)
-    folds+=np.exp(-((V-c-.018*np.sin(U*37+i))/.008)**2)*(.35+.35*np.sin(np.pi*U))
-pores=np.maximum(0,np.sin(U*1730)*np.sin(V*990))**8
-tone=1-.20*np.minimum(1,folds)-.16*pores-.10*grain
-marble=.5+.5*np.sin(U*21+V*32+2.2*np.sin(U*18-V*9))
-vessel=np.exp(-(np.sin(U*9+V*18+1.6*np.sin(U*17-V*12))/.08)**2)*.24
-skin=np.stack([(.59+.10*marble)*tone-vessel*.12,(.46+.11*marble)*tone-vessel*.38,(.37+.11*marble)*tone-vessel*.29,np.ones_like(tone)],axis=-1).astype(np.float32)
-skin=np.clip(skin,0,1)
+def field(nx,ny):
+    grid=rng.random((ny,nx),dtype=np.float32)
+    xx=np.linspace(0,nx-1,lw);yy=np.linspace(0,ny-1,lh)
+    rows=np.stack([np.interp(xx,np.arange(nx),row) for row in grid])
+    return np.stack([np.interp(yy,np.arange(ny),row) for row in rows.T],axis=1).astype(np.float32)
+cloud=.5*field(9,7)+.3*field(35,21)+.2*field(140,90)
+pores=np.maximum(0,(field(310,180)-.78)/.22)
+grain=field(650,320)
+# Local crease near the lid margin, not repeated parallel rings over the entire cap.
+crease=np.exp(-((V-.105-.013*field(13,5))/.023)**2)
+height=.46*cloud-.17*pores-.19*crease+.045*grain
+tone=.82+.17*cloud-.09*pores-.08*crease
+skin=np.stack([.65*tone,.52*tone,.44*tone,np.ones_like(tone)],axis=-1).astype(np.float32)
 lid_image=bpy.data.images.new("OCULUS eyelid albedo",width=lw,height=lh,alpha=True)
-lid_image.pixels.foreach_set(skin.ravel());lid_image.update();lid_image.pack()
-flesh=image_material("Living eyelid / detailed tissue",lid_image,0,.61)
-flesh.node_tree.nodes.get("Principled BSDF").inputs["Subsurface Weight"].default_value=.06
+lid_image.pixels.foreach_set(np.clip(skin,0,1).ravel());lid_image.update();lid_image.pack()
+flesh=image_material("Living eyelid / nonperiodic surface",lid_image,0,.57)
+p=flesh.node_tree.nodes.get("Principled BSDF")
+p.inputs["Subsurface Weight"].default_value=.06
+# Tangent-space normal texture derived from the height field. glTF exports
+# the normal-map node and packed image; no renderer-only noise shader.
+dy,dx=np.gradient(height[::2,::2])
+n=np.stack([-dx*2.7,-dy*2.7,np.ones_like(dx)],axis=-1)
+n/=np.linalg.norm(n,axis=-1,keepdims=True)
+normal=np.concatenate([n*.5+.5,np.ones((*n.shape[:2],1),dtype=np.float32)],axis=-1).astype(np.float32)
+normal_image=bpy.data.images.new("OCULUS eyelid tangent normals",width=lw//2,height=lh//2,alpha=True)
+normal_image.colorspace_settings.name="Non-Color"
+normal_image.pixels.foreach_set(normal.ravel());normal_image.update();normal_image.pack()
+nodes=flesh.node_tree.nodes;links=flesh.node_tree.links
+nt=nodes.new("ShaderNodeTexImage");nt.image=normal_image
+nm=nodes.new("ShaderNodeNormalMap");nm.inputs["Strength"].default_value=.65
+links.new(nt.outputs["Color"],nm.inputs["Color"]);links.new(nm.outputs["Normal"],p.inputs["Normal"])
 
 # Secondary bionic assembly: separate optical geometry, not an overlay decal.
 cyber=bpy.data.objects.new("BIONIC_ASSEMBLY",None);bpy.context.collection.objects.link(cyber);cyber.parent=pivot
-for rad,minor,depth,mat in [(.355,.028,-.96,bronze),(.296,.013,-1.015,cyan),(.242,.020,-1.036,bronze),(.145,.011,-1.063,cyan)]:
-    points=[(rad*math.cos(-math.pi/2+math.pi*i/64),depth,rad*math.sin(-math.pi/2+math.pi*i/64)) for i in range(65)]
+# Half shell lies just outside the globe instead of scaling into its interior.
+# Keep the entire maximum pupil aperture unobstructed.
+def mechanical_sector(u,v):
+    a=-math.pi/2+math.pi*u
+    t=.244+(.378-.244)*v
+    rr=1.018
+    return rr*math.sin(t)*math.cos(a),-rr*math.cos(t),rr*math.sin(t)*math.sin(a)
+shell=surface("Mechanical iris half shell",mechanical_sector,64,16,gun,flip=True)
+shell.parent=cyber
+for rad,minor,mat in [(.365,.018,bronze),(.313,.012,patina),(.263,.012,bronze)]:
+    y=-math.sqrt(1.034**2-rad**2)
+    points=[(rad*math.cos(-math.pi/2+math.pi*i/64),y,rad*math.sin(-math.pi/2+math.pi*i/64)) for i in range(65)]
     o=tube("Bionic half optical ring",points,minor,mat);o.parent=cyber
-for i in range(16):
-    a=-math.pi/2+i*math.pi/15
-    coords=[(.31*math.cos(a),-1.0,.31*math.sin(a)),(.34*math.cos(a+.045),-.98,.34*math.sin(a+.045))]
-    o=tube("Optical encoder segment",coords,.010,cyan);o.parent=cyber
-# Preview natural mode; export assembly as separate node with default zero scale.
-cyber.scale=(.78,.78,.78)
+for i in range(13):
+    a=-math.pi/2+i*math.pi/12
+    coords=[(rad*math.cos(a),-math.sqrt(1.035**2-rad**2),rad*math.sin(a)) for rad in (.285,.333)]
+    o=tube("Optical encoder segment",coords,.009,cyan);o.parent=cyber
+# A physical border between materials, anchored on the right iris sector.
+for side in (-1,1):
+    points=[(.002,-math.sqrt(1.039**2-rad**2),side*rad) for rad in np.linspace(.253,.373,17)]
+    o=tube("Iris half shell boundary",points,.012,bronze);o.parent=cyber
+cyber.scale=(1,1,1)
 
 # Upper/lower lids are curved meshes riding over the globe.
 # Each has a named closure morph target; the lower lid moves less.
@@ -301,12 +330,14 @@ for name in ("Upper lid","Lower lid"):
     m=doc["meshes"][names[name]["mesh"]]
     assert any(p.get("targets") for p in m["primitives"]),name
     assert m.get('weights',[0.0])==[0.0],(name,m.get('weights'))
-assert len(doc.get("images",[]))>=2 and all("bufferView" in image for image in doc["images"])
+assert any("normalTexture" in mat for mat in doc.get("materials",[])), "Missing exported tangent normal map"
+assert "Mechanical iris half shell" in names
+assert len(doc.get("images",[]))>=3 and all("bufferView" in image for image in doc["images"])
 assert any(p.get("targets") for p in doc["meshes"][names["PUPIL_APERTURE"]["mesh"]]["primitives"])
 records=[]
 for path in sorted(OUT.iterdir()):
     if path.is_file() and path.suffix in (".png",".glb",".blend"):
         records.append({"file":path.name,"bytes":path.stat().st_size,"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
 assert len(records)==4
-(OUT/"manifest.json").write_text(json.dumps({"generator":"CORPUS IV / HYBRID OPTICS","blender":bpy.app.version_string,"records":records,"limitations":["Original procedural concept sculpture, not a scan or photorealism certification.","Asymmetric half-ring geometry, ceramic relief and procedural textures; not a photoreal scan.","Web integration and articulation tests pending."]},indent=2))
+(OUT/"manifest.json").write_text(json.dumps({"generator":"CORPUS V / MATERIALIA","blender":bpy.app.version_string,"records":records,"limitations":["Original procedural concept sculpture, not a scan or photorealism certification.","Asymmetric half shell and exported tangent-space normal map; procedural relief, not a sculpt bake.","Web integration and articulation tests pending."]},indent=2))
 print("PASS: CORPUS exported model, editable scene and two studio renders.")
