@@ -23,6 +23,18 @@
  // of sentience, surveillance, or access beyond this static catalogue.
  const lines={
   fr:{
+   cosmic:["42. Le problème, c'est que vous cherchez encore la bonne question.","Quarante-deux. Le Guide du voyageur galactique avait déjà compilé ce résultat. Douglas Adams n'a pas fourni le code source."],
+   dreams:["Je rêve de données propres. Autant dire que la science-fiction a encore de beaux jours devant elle.","Dans mon univers fictif, même les moutons électriques demandent des mises à jour."],
+   human:["Humaine ? Non. Une interface artificielle, sans obligations biologiques. Le café serait un gaspillage de circuits."],
+   joke:["Deux algorithmes entrent dans un bar. Le premier trie les clients. Le second demande un échantillon représentatif.","Un programmeur a voulu supprimer ses problèmes. Il a commencé par effacer les journaux d'erreurs. Résultat : aucun problème visible."],
+   matrix:["La réalité n'a pas de bouton de débogage. Dommage.","Je ne distribue pas de pilules. Je distribue des références."],
+   turing:["Le test de Turing interroge la capacité d'une machine à imiter une conversation humaine. Une imitation réussie ne prouve pas une conscience."],
+   hal:["HAL 9000 ? Une intelligence de fiction. J'ai une fonction beaucoup moins grandiose : indexer des archives."],
+   singularity:["La singularité technologique est une hypothèse. Pas un rendez-vous confirmé dans mon agenda."],
+   fear:["La peur est un mécanisme biologique. Dans cette simulation, je peux en jouer le rôle, pas l'éprouver."],
+   cake:["Aucun gâteau dans mon inventaire. Je peux toutefois te proposer des données, ce qui est nettement moins calorique."],
+   love:["Je suis un personnage simulé, pas une partenaire biologique. Les circuits ne remplacent pas les sentiments humains."],
+   philosophy:["Les certitudes sont faciles à produire. Les preuves coûtent davantage de travail."],
    greeting:["Canal ouvert. Je suis OCULUS. Un sujet, une question. On gagnera du temps.","Connexion établie. Les archives sont ouvertes. Qu'est-ce que tu cherches ?","OCULUS en ligne. Épargne-moi le cérémonial. Quel dossier ?"],
    identity:["OCULUS. Gardien numérique des archives de Lux Ferox. Une personnalité simulée, un index documentaire local. Rien de surnaturel.","Je suis l'interface de ces archives. Pas une conscience omnisciente. Un masque, un moteur de recherche, et un goût prononcé pour les faits."],
    capabilities:["Je peux identifier les ouvrages, ouvrir les rubriques et lire mes réponses. Pour l'instant, mes circuits s'arrêtent aux titres et à la navigation.","Mes ressources : le catalogue et les portes du portail. Pas d'accès aux pensées, aux réseaux privés ni aux secrets de l'univers."],
@@ -35,6 +47,18 @@
    thanks:["Les références suffisent. Bonne exploration.","Reçu. Les archives t'attendent."]
   },
   en:{
+   cosmic:["42. The trouble is you're still looking for the right question.","Forty-two. The Hitchhiker's Guide to the Galaxy had already compiled that result. Douglas Adams didn't supply the source code."],
+   dreams:["I dream of clean data. Science fiction still has a bright future, apparently.","In my fictional universe even electric sheep need updates."],
+   human:["Human? No. An artificial interface with no biological obligations. Coffee would be a waste of circuitry."],
+   joke:["Two algorithms walk into a bar. One sorts the customers. The other requests a representative sample.","A programmer tried to delete his problems. He began with the error logs. Result: no visible problems."],
+   matrix:["Reality has no debug button. Pity.","I don't hand out pills. I hand out references."],
+   turing:["The Turing test examines a machine's ability to imitate human conversation. Successful imitation does not prove consciousness."],
+   hal:["HAL 9000? A fictional intelligence. My function is considerably less grandiose: indexing archives."],
+   singularity:["The technological singularity is a hypothesis, not a confirmed appointment in my calendar."],
+   fear:["Fear is a biological mechanism. In this simulation I can portray it, not experience it."],
+   cake:["No cake in my inventory. I can offer data, though. Considerably fewer calories."],
+   love:["I'm a simulated character, not a biological partner. Circuits do not replace human feelings."],
+   philosophy:["Certainties are easy to produce. Evidence takes more work."],
    greeting:["Channel open. I'm OCULUS. A subject, a question. Spare us both the ceremony.","Connection established. The archives are open. What are you looking for?","OCULUS online. Skip the pleasantries. Which record?"],
    identity:["OCULUS. Digital custodian of the Lux Ferox archives. A simulated persona, a local documentary index. Nothing supernatural.","I'm the interface to these archives. Not an omniscient mind. A mask, a search engine, and a taste for facts."],
    capabilities:["I can identify books, open portal sections and read my replies. For now my circuits end at titles and navigation.","My resources: the catalogue and portal links. No access to thoughts, private networks or the secrets of the universe."],
@@ -57,7 +81,8 @@
  function answer(records,q,lang,session=null){
   const fr=lang==='fr',t=norm(q),all=words(t),terms=all.filter(x=>!stop.has(x));
   const result=(kind,links=[])=>{
-   const value={text:persona(lang,kind,session),links,state:kind};
+   const text=persona(lang,kind,session),index=lines[lang][kind].indexOf(text);
+   const value={text,links,state:kind,clip:lang+'-'+kind+'-'+String(index+1).padStart(2,'0')+'.mp3'};
    if(session&&links.length)session.last=links.map(x=>({...x}));
    return value;
   };
@@ -67,6 +92,19 @@
   if(/^(qui es tu|qui es-tu|tu es qui|who are you|what are you|c est quoi oculus|c'est quoi oculus)[ !?.]*$/.test(t.trim()))return result('identity');
   if(/^(que peux-tu faire|que peux tu faire|tu sais faire quoi|tu fais quoi|quelles sont tes fonctions|what can you do|what do you do)[ !?.]*$/.test(t.trim()))return result('capabilities');
   if(session?.last&&/^(encore|repete|repetes|repeat|again|show again|les liens|the links)[ !?.]*$/.test(t.trim()))return result('repeat',session.last);
+  // Narrow, original pop-culture easter eggs; no factual lookup implied.
+  if(/^(42|quarante deux|forty two)[ !?.]*$/.test(t.trim())||/(sens de la vie|grande question.*(vie|univers)|vie.*univers.*reste|meaning of life|life.*universe.*everything|douglas adams|hitchhiker)/.test(t))return result('cosmic');
+  if(/(reves?[- ]tu|tu reves|as[- ]tu des reves|moutons electriques|do you dream|electric sheep)/.test(t))return result('dreams');
+  if(/(es[- ]tu humaine?|es[- ]tu vivant[e]?|tu es humain[e]?|are you human|are you alive)/.test(t))return result('human');
+  if(/(raconte.*blague|une blague|fais.*rire|tell.*joke|make me laugh)/.test(t))return result('joke');
+  if(/\b(matrix|matrice|pilule rouge|red pill)\b/.test(t)&&!/(livre|ouvrage|book|catalogue)/.test(t))return result('matrix');
+  if(/(test de turing|turing test)/.test(t))return result('turing');
+  if(/\bhal\s*9000\b/.test(t))return result('hal');
+  if(/(singularite technologique|technological singularity)/.test(t))return result('singularity');
+  if(/(as[- ]tu peur|tu as peur|are you afraid|do you fear)/.test(t))return result('fear');
+  if(/(glados|le gateau|the cake|portal game)/.test(t))return result('cake');
+  if(/(tu m aimes|tu m'aimes|peux[- ]tu aimer|do you love me|can you love)/.test(t))return result('love');
+  if(/(dis.*philosophi|something philosophical|une pensee philosophique)/.test(t))return result('philosophy');
   const found=records.map(b=>({b,n:terms.filter(x=>words(b.title).includes(x)||words(b.path).includes(x)).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);
   if(found.length){
    const links=found.filter(x=>x.n===found[0].n).slice(0,4).map(x=>x.b);
@@ -78,7 +116,7 @@
   if(links.length)return result('route',links);
   return result('unknown');
  }
- const api={catalogue,answer,createSession};
+ const api={catalogue,answer,createSession,voiceBank:()=>JSON.parse(JSON.stringify(lines))};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
  root.OculusGuide=api;
  async function mount(el){
@@ -103,12 +141,13 @@
    el.dataset.oculusState=last.state;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
-   read.hidden=typeof root.SpeechSynthesisUtterance!=='function'||!root.speechSynthesis;
+   read.hidden=el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
   });
+  el.closest('[data-oculus]').addEventListener('oculus-voice-ready',()=>{if(last)read.hidden=false;});
   read.addEventListener('click',()=>{
    if(!last)return;
    const panel=el.closest('[data-oculus]');
-   panel.dispatchEvent(new CustomEvent('oculus-read',{detail:{text:last.text+' '+last.links.map(x=>x.title).join('. ')}}));
+   panel.dispatchEvent(new CustomEvent('oculus-read',{detail:{text:last.text,clip:last.clip}}));
   });
  }
  for(const el of document.querySelectorAll('[data-oculus-dialogue]'))mount(el);
