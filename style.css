@@ -191,3 +191,70 @@ footer small {flex-basis:100%;font-size:.72rem;letter-spacing:.06em;}
   .history-toc {position:static;}
   a {color:#111;text-decoration:underline;}
 }
+
+
+/* SANCTUM — biomechanical manuscript / dark material culture.
+   Visual reference: author's Lillith concept sheet; not a reproduction.
+   Texture is generated in CSS; no external asset or personal image is embedded. */
+:root {
+  --bg:#171411; --panel:#211b18; --surface:#2d2420;
+  --ink:#eee2ce; --muted:#c0ae98; --gold:#c8a47a;
+  --red:#b35f50; --line:#5b453b; --bone:#d9c7aa;
+  --rust:#8c4035; --heading:Georgia,"Times New Roman",serif;
+}
+body {
+  background-color:var(--bg);
+  background-image:radial-gradient(ellipse at 18% 0%,#4a2d222b,transparent 58rem),repeating-linear-gradient(113deg,#ccb18d04 0px,#ccb18d04 1px,transparent 1px,transparent 6px);
+}
+header {border-bottom:1px solid #765044;position:relative;}
+.brand {font-size:1.35rem;letter-spacing:.24em;color:var(--bone);font-weight:600;}
+.mark {color:var(--red);}
+header nav {border-color:#5b453b;}
+header nav a[aria-current] {border-color:var(--red);color:var(--bone);}
+.lang {border:1px solid #765044;border-radius:0;color:var(--bone);}
+h1,h2 {font-weight:500;letter-spacing:.005em;}
+.hero {position:relative;align-items:center;}
+.hero h1 {font-weight:500;letter-spacing:-.025em;font-size:clamp(4rem,8.7vw,8.4rem);text-shadow:0 2px 0 #0009;}
+.hero .subtitle {color:var(--bone);}
+.dot {color:var(--red);}
+.pulse {background:var(--red);}
+.kicker {font:500 .72rem/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.14em;color:var(--gold);}
+.motto {border-color:var(--rust);}
+.hero-art {background:#171411;border:1px solid #79584a;box-shadow:0 12px 45px #0005,inset 0 0 0 5px #1a1512;}
+.hero-art img {max-height:640px;}
+.art-label {background:#211814;border-color:#79584a;color:var(--bone);font-family:ui-monospace,monospace;}
+.intro {position:relative;border-bottom:1px solid #79584a;}
+.intro:after {content:"";position:absolute;bottom:-2px;left:0;width:80px;height:3px;background:var(--rust);}
+.intro h1 {color:var(--bone);max-width:28ch;}
+.section>h2 {color:var(--bone);}
+.section+.section {border-top:1px solid #5b453b;}
+.card {
+  border-radius:0;border-color:#5b453b;
+  background:linear-gradient(135deg,#2c231e80,transparent 70%),var(--panel);
+  box-shadow:inset 0 0 0 3px #17141140;
+  position:relative;
+}
+.card:before {display:block;position:absolute;top:-1px;left:-1px;content:"";width:20px;height:20px;border-left:1px solid var(--red);border-top:1px solid var(--red);background:transparent;pointer-events:none;}
+.card h2 a,.card h3 a {color:var(--bone);}
+.card h2 a:hover,.card h3 a:hover {color:#ffe8b6;}
+.button {border-radius:0;background:#d3b38b;color:#211814;border-color:#d3b38b;}
+.button.ghost {border-color:#886657;color:var(--bone);}
+.button.ghost:hover {background:#3a2821;color:#f5e1c4;}
+.button:hover {background:#efd5ad;color:#211814;}
+.museum-card {border-radius:0;background:#241d18;border-color:#6a5142;}
+.museum-card img,.heritage-notices img {background:#cbb99c;}
+.museum-card figcaption {border-top:1px solid #6a5142;}
+.museum-card strong {color:var(--bone);}
+.book-cover {background:#15110f;border-color:#6a5142;}
+.history-toc,.discovery-controls,.assistant-toolbar,.library-record,.scope-note,.research-metrics div {border-radius:0;}
+.history-toc {background:#241c17;border-color:#745849;}
+.history-part h3 {color:var(--bone);}
+.scope-note {border-left-color:var(--rust);}
+input,select,textarea {border-radius:0;}
+footer {border-color:#765044;}
+footer strong {font-family:var(--heading);letter-spacing:.18em;color:var(--bone);}
+@media print {
+  body {background:white;}
+  h1,h2,.intro h1,.section>h2,.history-part h3,.museum-card strong,.card h2 a,.card h3 a {color:#111;}
+  .card,.museum-card,.history-toc {background:white;box-shadow:none;}
+}
