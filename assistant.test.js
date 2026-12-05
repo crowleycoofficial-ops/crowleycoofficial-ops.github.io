@@ -400,7 +400,7 @@ test('OCULUS console answers the reported status question and preserves educatio
  }
  assert.equal(C.respond('xyzzy plover','fr',r,m.cards),null);
  for(const lang of ['fr','en']){
-  const page=fs.readFileSync('site/'+lang+'/index.html','utf8');assert.ok(page.includes('data-optical-terminal="true"'));assert.ok(!page.includes('oculus-pyramid'));
-  assert.ok(!page.includes('data-oculus-model'));assert.ok(page.includes('oculus-console.js'));
+  const page=fs.readFileSync('site/'+lang+'/index.html','utf8');assert.ok(page.includes('data-optical-terminal="true"'));assert.ok(page.includes('oculus-pyramid'));
+  assert.ok(page.includes('data-oculus-model'));assert.ok(page.includes('data-rendering="3d"'));assert.ok(page.includes('oculus-console.js'));
  }
 });
