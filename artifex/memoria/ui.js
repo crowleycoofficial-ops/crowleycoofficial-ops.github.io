@@ -8,6 +8,7 @@ put('back',tr('Retour à OCULUS','Back to OCULUS'));$('back').href='../'+lang+'/
 put('examples',tr('Exemples : moyenne médiane ; données manquantes zéro ; calibration affine.','Examples: mean median; missing data zero; affine calibration.'));
 put('principle',tr('Une couverture est une invitation à lire, pas une preuve. Un extrait ne remplace pas le document complet.','A cover invites reading; it is not evidence. An excerpt is no substitute for the full document.'));
 function node(tag,text){const e=document.createElement(tag);e.textContent=text;return e;}
+$('graph').href='../semantica/#'+lang;
 let cards=[];
 (async()=>{
  try{

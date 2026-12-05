@@ -151,6 +151,8 @@ def render(l,motto=None):
       'COGNITIO / Laboratoire neuronal local' if l=="fr" else 'COGNITIO / Local neural laboratory',
       '</a></p><p><a href="../memoria/#',l,'">',
       'MEMORIA / Interroger les sources scientifiques' if l=="fr" else 'MEMORIA / Explore scientific sources',
+      '</a></p><p><a href="../semantica/#',l,'">',
+      'SEMANTICA / Explorer les concepts' if l=="fr" else 'SEMANTICA / Explore concepts',
       '</a></p></section></figure>']
     return "".join(parts)
 
