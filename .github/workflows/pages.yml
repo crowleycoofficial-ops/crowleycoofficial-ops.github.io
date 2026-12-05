@@ -128,6 +128,7 @@ jobs:
               const result=await page.locator('#result').textContent();
               console.log(result);
               if(!/^ANIMA_PASS [0-9,]+$/.test(result))throw Error(result);
+              await page.locator('canvas').screenshot({path:'anima-output/oculus-webgl-preview.png'});
             }finally{await browser.close();}
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
