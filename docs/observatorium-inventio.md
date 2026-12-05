@@ -1,0 +1,11 @@
+# INVENTIO — scoped research questions
+
+DIALECTICA PR 153 merged after five workflows and 252 tests, 13 checks, 14 argument transitions. This release inventories five unavailable argument routes and uses three authored research-question templates bound to journal events. It does not autonomously discover new hypotheses or turn every unsupported conclusion into a candidate. Historical gaps in the toy causal sequence remain explicitly historical.
+
+Finite-model mutual information I(H;O) = H(H) - E[H(H|O)], exact rational prior/likelihood/posterior probabilities, base-2 floating entropy. Equal illustrative prior weights are not empirical confidence. Two observationally equivalent toy SCMs are compared under additional synthetic observation versus a stipulated intervention, evaluated only in the mathematical model. Two illustrative Bernoulli point rates (1%,10%) are compared over hypothetical counts of 1,10,30 independent trials. No observation is invented, no actual experiment executed, and no posterior presented as a truth score. Counts differ in cost; no cost-adjusted optimization or cross-task ranking. Only a genuinely zero likelihood rules out a candidate in its specified model; posterior probabilities are conditional on model set and prior. No exhaustive model space or real-world applicability.
+
+Third task addresses observed NIST benchmark calibration capacity. Minimum groups for finite conformal rank at level L% = ceil(100/(100-L))-1. Additional groups calculated per existing fold, not recommended as a guarantee of statistical coverage or a new data collection design. No likelihood for empirical coverage, no EIG assigned. Candidate issues not exclusive. No data acquisition, new experiment, external intervention, individual profiling, deployment or publication.
+
+12 exact/structural checks and 12 new tests, 264 cumulative expected. Output includes source reports, journal, five unavailable routes, three tasks, report and manifest hashes. Artifacts retained 30 days, source reproducible in Git. No permanent program manager, automatic research execution, literature novelty search or independent scientific review.
+
+Run: python3 scripts/observatorium_inventio.py --pontius data/observatorium/empirica-pontius-v1.json --norris data/observatorium/generalisatio-norris-v1.json --output /tmp/inventio
