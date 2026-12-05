@@ -17,6 +17,15 @@ EVENT_CLIPS = [
   ],
   [
     "02",
+    "fosse-aux-lions-02.mp4",
+    "6041b03cf0b84c942d52e6a561f0d89bb0d6ab3fd661478a9799d275a431aab0",
+    640,
+    368,
+    "Démonstration en binôme — vue d’ensemble",
+    "Paired demonstration — wide view"
+  ],
+  [
+    "02",
     "fosse-aux-lions-03.mp4",
     "9dc5910502f700d0df99a5a40afd435da42fee2d5f34339f795de13b8a59f88d",
     368,
@@ -32,6 +41,24 @@ EVENT_CLIPS = [
     640,
     "Démonstration individuelle",
     "Individual demonstration"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-06.mp4",
+    "a2c212ae94055006b49d9c17a911765f733a18257ec2eaa4e83cdf3c16d5521f",
+    640,
+    368,
+    "Rencontre AMHE — démonstration en binôme",
+    "HEMA event — paired demonstration"
+  ],
+  [
+    "01",
+    "fosse-aux-lions-09.mp4",
+    "3b9c8d42d1a0fc02c3ddc65977fd7ded42e48e514179f356dfddb3c0859f6da9",
+    368,
+    640,
+    "Séquence individuelle de la rencontre",
+    "Individual event footage"
   ],
   [
     "01",
@@ -160,7 +187,7 @@ def render_event_clips(l,d,local):
         caption=h(caption_fr if fr else caption_en)
         cards.append(f'<figure class="card"><video controls playsinline preload="none" width="{w}" height="{ht}" style="display:block;width:100%;height:auto;max-height:420px;aspect-ratio:{w}/{ht};background:#111" aria-label="{caption}"><source src="{path}" type="video/mp4">{"Vidéo MP4" if fr else "MP4 video"}</video><figcaption>{caption}</figcaption></figure>')
     title="Galerie vidéo — La Fosse aux Lions" if fr else "Video gallery — La Fosse aux Lions"
-    intro="Démonstrations publiques et vues de la rencontre AMHE à Écully. L’enseignement pratique se déroule en présentiel." if fr else "Public demonstrations and views of the HEMA event in Écully. Practical teaching takes place in person."
+    intro="Démonstrations publiques, individuelles et en binôme, et vues de la rencontre AMHE à Écully. L’enseignement pratique se déroule en présentiel." if fr else "Public solo and paired demonstrations and views of the HEMA event in Écully. Practical teaching takes place in person."
     return f'<section class="section" id="videos"><h2>{title}</h2><p>{intro}</p><p>{len(cards)} {"vidéos" if fr else "videos"}</p><div class="grid">'+''.join(cards)+'</div></section>'
 
 def publish_event_photo(root,out):
