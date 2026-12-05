@@ -14,6 +14,7 @@ import assistant_pages
 import library_pages
 import technical_library
 import materia
+import ornamentum
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -51,6 +52,7 @@ for verification in root.glob('google*.html'):
   (out/verification.name).write_bytes(verification.read_bytes())
 for asset in ['style.css','forge.svg','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js']:(out/asset).write_bytes((root/asset).read_bytes())
 materia.publish(out)
+ornamentum.publish(out)
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
