@@ -43,7 +43,7 @@ def render(l):
         x=cx+side*r.uniform(130,210)
         y=r.uniform(164,320)
         parts.append(f'<path d="M{x:.1f} {y:.1f}Q{cx+side*100:.1f} {y+r.uniform(-35,35):.1f} {cx+side*r.uniform(61,95):.1f} {cy+r.uniform(-40,40):.1f}" fill="none" stroke="#571114" stroke-width=".7" opacity=".38"/>')
-    parts+=['<g data-oculus-iris>','<circle cx="360" cy="241" r="85" fill="url(#oculus-iris)" stroke="#191714" stroke-width="4"/>']
+    parts+=['<g data-oculus-iris="">','<circle cx="360" cy="241" r="85" fill="url(#oculus-iris)" stroke="#191714" stroke-width="4"/>']
     for i in range(190):
         t=2*pi*i/190
         a=r.uniform(38,57); b=r.uniform(65,83); twist=r.uniform(-.1,.1)
