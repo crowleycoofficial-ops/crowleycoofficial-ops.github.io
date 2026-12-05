@@ -778,3 +778,9 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 /* PERSONA: terminal identity, no fabricated telemetry. */
 [data-oculus-answer]>p{border-left:2px solid #477C9D;padding:.55rem .75rem;background:#111E28;color:#D2E5EF;}
 .oculus-dialogue[data-oculus-state="unknown"] [data-oculus-answer]>p{border-left-color:#B28A6B;}
+
+/* ANIMA: WebGL2 model layer is only revealed after successful render. */
+.oculus-model{visibility:hidden;pointer-events:none;}
+.oculus-model-ready .oculus-model{visibility:visible;}
+.oculus-model-ready .oculus-webgl,.oculus-model-ready [data-oculus-fallback]{visibility:hidden;}
+@media print{.oculus-model-ready .oculus-model{visibility:hidden;}.oculus-model-ready [data-oculus-fallback]{visibility:visible;}}

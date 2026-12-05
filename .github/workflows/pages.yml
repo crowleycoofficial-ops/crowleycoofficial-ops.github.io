@@ -72,8 +72,70 @@ jobs:
           path: vox-siren/
           retention-days: 7
           if-no-files-found: error
+  prepare-corpus:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        id: corpus
+        with:
+          path: anima-output
+          key: anima-v1-${{ runner.os }}-${{ hashFiles('artifex/corpus.py', 'artifex/oculus-anima.js', 'artifex/verify_anima.py', '.github/workflows/pages.yml') }}
+      - name: Install Blender and local renderer toolchain
+        if: steps.corpus.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends blender python3-numpy
+          npm install --prefix .anima-deps --no-audit --no-fund --save-exact three@0.180.0 esbuild@0.25.0
+      - name: Export CORPUS and bundle Three.js
+        if: steps.corpus.outputs.cache-hit != 'true'
+        run: |
+          blender -b --factory-startup --threads 2 --python-exit-code 1 --python artifex/corpus.py -- corpus-output
+          mkdir -p anima-output
+          cp corpus-output/oculus-corpus.glb corpus-output/manifest.json anima-output/
+          cp .anima-deps/node_modules/three/LICENSE anima-output/THREE-LICENSE.txt
+          NODE_PATH="$PWD/.anima-deps/node_modules" .anima-deps/node_modules/.bin/esbuild artifex/oculus-anima.js --bundle --format=esm --minify --outfile=anima-output/oculus-anima.js
+      - name: Verify local assets
+        run: python3 artifex/verify_anima.py anima-output
+      - name: Browser render test
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp artifex/anima-smoke.html anima-output/smoke.html
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory anima-output > /tmp/anima-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true; rm -f anima-output/smoke.html' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/smoke.html >/dev/null && break; sleep 1; done
+          chrome=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
+          npm install --prefix .anima-test --no-audit --no-fund --save-exact playwright-core@1.56.1
+          CHROME_PATH="$chrome" node - <<'JS'
+          const {chromium}=require('./.anima-test/node_modules/playwright-core');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+            try {
+              const page=await browser.newPage();
+              page.on('pageerror',err=>console.error('PAGE ERROR',err));
+              await page.goto('http://127.0.0.1:8765/smoke.html');
+              await page.waitForFunction(()=>document.querySelector('#result').textContent!=='PENDING',{},{timeout:90000});
+              const result=await page.locator('#result').textContent();
+              console.log(result);
+              if(!/^ANIMA_PASS [0-9,]+$/.test(result))throw Error(result);
+            }finally{await browser.close();}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: anima-${{ github.run_id }}-${{ github.run_attempt }}
+          path: anima-output/
+          retention-days: 7
+          if-no-files-found: error
   deploy:
-    needs: prepare-vox
+    needs: [prepare-vox, prepare-corpus]
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -105,6 +167,11 @@ jobs:
           name: vox-siren-${{ github.run_id }}-${{ github.run_attempt }}
           path: site/vox
       - run: python3 artifex/verify_vox.py site/vox
+      - uses: actions/download-artifact@v4
+        with:
+          name: anima-${{ github.run_id }}-${{ github.run_attempt }}
+          path: site/anima
+      - run: python3 artifex/verify_anima.py site/anima
       - name: Test documentary retrieval
         run: node --test assistant.test.js
       - uses: actions/upload-pages-artifact@v5

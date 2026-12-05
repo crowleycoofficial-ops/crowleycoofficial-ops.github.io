@@ -80,11 +80,12 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const globe=panel.querySelector('[data-oculus-globe]'),upper=panel.querySelector('[data-oculus-upper]'),lower=panel.querySelector('[data-oculus-lower]'),cyber=panel.querySelector('[data-oculus-cyber]');
  if(!svg||!iris||!pupil||!toggle||!globe||!upper||!lower||!cyber||!svg.createSVGPoint)continue;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
- const engine=window.Oculus3D?.mount(panel);
+ const engine=window.Oculus3D?.mount(panel);let meshEngine=null;
  const fr=document.documentElement.lang==='fr';
  let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
  const active=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
  const draw=(blink=0,micro=0)=>{
+  if(meshEngine?.isReady()&&meshEngine.draw(x,y,r+micro,m,blink,voicePulse))return;
   if(engine)engine.draw(x,y,r+micro,m,blink,voicePulse);
   const gx=x*.30,gy=y*.30;
   globe.setAttribute('transform','translate('+gx.toFixed(2)+' '+gy.toFixed(2)+') rotate('+(-x*.095).toFixed(2)+' 360 241)');
@@ -199,4 +200,5 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   })();
  }
  sync();
+ if(panel.querySelector('[data-oculus-model]'))import(new URL('../anima/oculus-anima.js',location.href).href).then(api=>api.mount(panel)).then(result=>{meshEngine=result;draw();}).catch(()=>{});
 }
