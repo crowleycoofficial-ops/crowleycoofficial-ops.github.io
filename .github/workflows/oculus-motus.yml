@@ -1,0 +1,17 @@
+name: OCULUS MOTUS timing tests
+on:
+  pull_request:
+    paths: ['app.js','artifex/motus.test.cjs','.github/workflows/oculus-motus.yml']
+  push:
+    branches: [main]
+    paths: ['app.js','artifex/motus.test.cjs','.github/workflows/oculus-motus.yml']
+permissions:
+  contents: read
+jobs:
+  timing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: node --check app.js && node --test artifex/motus.test.cjs
