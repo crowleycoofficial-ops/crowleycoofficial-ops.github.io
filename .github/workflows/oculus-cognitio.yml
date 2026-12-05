@@ -1,0 +1,32 @@
+name: OCULUS XII COGNITIO local inference
+on:
+  pull_request:
+    paths:
+      - 'artifex/cognitio/**'
+      - 'artifex/prepare_cognitio.sh'
+      - 'artifex/cognitio_smoke.cjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build standalone pilot
+        run: |
+          mkdir -p site/cognitio
+          cp artifex/cognitio/* site/cognitio/
+          bash artifex/prepare_cognitio.sh
+          npm install --prefix .cognitio-test --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.56.1
+      - name: Real browser inference
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8767 --bind 127.0.0.1 --directory site >/tmp/cognitio-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..15}; do curl -fsS http://127.0.0.1:8767/cognitio/ >/dev/null && break; sleep 1; done
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" node artifex/cognitio_smoke.cjs

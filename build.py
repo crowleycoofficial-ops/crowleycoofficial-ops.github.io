@@ -22,6 +22,7 @@ import scientia
 import finishes
 import integratio
 import oculus
+import shutil
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -230,6 +231,7 @@ print('PASS: bilingual craft enquiry and project indexing checks.')
 assert all(u in urls for u in gallery_images)
 print(f'PASS: {sum(map(len,gallery_images.values()))} image sitemap associations.')
 ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
+shutil.copytree(root/'artifex'/'cognitio',out/'cognitio',dirs_exist_ok=True)
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
