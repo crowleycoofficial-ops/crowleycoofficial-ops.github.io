@@ -1,0 +1,31 @@
+name: OCULUS XXI CONVERGENTIA contract
+on:
+  pull_request:
+    paths:
+      - 'artifex/convergentia/**'
+      - '.github/workflows/oculus-convergentia.yml'
+      - 'artifex/expansio/observatory.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Verify exchange contract and negative cases
+        run: python3 -m unittest discover -s artifex/convergentia -v
+      - name: Generate and replay immutable exchange
+        run: |
+          python3 artifex/convergentia/exchange.py convergentia-output
+          python3 artifex/convergentia/exchange.py convergentia-replay
+          diff -r convergentia-output convergentia-replay
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-convergentia-exchange
+          path: convergentia-output/
+          retention-days: 7
+          if-no-files-found: error
