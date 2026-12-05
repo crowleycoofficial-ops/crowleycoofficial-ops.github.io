@@ -186,3 +186,24 @@ test('SYNTHESIS source-locked composition and constrained neural proposal',()=>{
   assert.equal(r.status,'abstain');assert.deepEqual(r.evidence,[]);assert.equal(engine.select(r,'1').accepted,false);
  }
 });
+
+test('EXPANSIO preserves baseline and validates expanded sources and concepts',()=>{
+ const M=require('./artifex/memoria/engine.js'),S=require('./artifex/semantica/engine.js'),Y=require('./artifex/synthesis/engine.js'),crypto=require('node:crypto');
+ const base=JSON.parse(fs.readFileSync('site/memoria/cards.json','utf8')),raw=fs.readFileSync('site/expansio/memory/cards.json'),m=JSON.parse(fs.readFileSync('site/expansio/memory/manifest.json','utf8'));
+ const expanded=JSON.parse(raw),cards=M.validate(expanded),graph=JSON.parse(fs.readFileSync('site/expansio/graph/graph.json','utf8'));
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),m.sha256);
+ assert.deepEqual(cards.slice(0,36),base.cards);
+ assert.equal(cards.length,54);assert.equal(new Set(cards.map(c=>c.document)).size,18);
+ assert.equal(S.validate(graph,cards),graph);assert.equal(graph.nodes.length,22);assert.equal(graph.edges.length,17);
+ assert.equal(graph.memoria_sha256,m.sha256);
+ for(const c of cards)for(const lang of ['fr','en']){
+  const [route,anchor]=c.path.split('#');assert.ok(fs.readFileSync('site/'+lang+'/'+route+'index.html','utf8').includes('id="'+anchor+'"'),c.id);
+ }
+ for(const [lang,q,id] of [['fr','identifiant stable','LF-NOT-044'],['en','stable identifier','LF-NOT-044'],['fr','comptage des opérations','LF-NOT-049'],['en','operation count','LF-NOT-049'],['fr','boucles imbriquées','LF-NOT-050'],['en','nested loops','LF-NOT-050'],['fr','tests de régression','LF-NOT-057'],['en','regression tests','LF-NOT-057'],['fr','traçabilité computationnelle','LF-NOT-058'],['en','computational traceability','LF-NOT-058'],['fr','provenance relations documentaires versions','LF-NOT-060'],['en','provenance documentary relations versions','LF-NOT-060']]){
+  assert.ok(Y.compose(cards,graph,q,lang).evidence.some(c=>c.document===id),q);
+ }
+ const snapshot=JSON.parse(fs.readFileSync('site/expansio/miners.json','utf8'));
+ assert.equal(snapshot.sources.reduce((a,s)=>a+s.total,0),73);
+ assert.equal(snapshot.sources.filter(s=>s.status==='ok').length,9);
+ assert.equal(Y.compose(cards,graph,'xyzzy plover','fr').status,'abstain');
+});

@@ -155,6 +155,8 @@ def render(l,motto=None):
       'SEMANTICA / Explorer les concepts' if l=="fr" else 'SEMANTICA / Explore concepts',
       '</a></p><p><a href="../synthesis/#',l,'">',
       'SYNTHESIS / Dialogue documentaire sourcé' if l=="fr" else 'SYNTHESIS / Evidence-based dialogue',
+      '</a></p><p><a href="../expansio/#',l,'">',
+      'EXPANSIO / Corpus augmenté et observatoire MINERS' if l=="fr" else 'EXPANSIO / Expanded corpus and MINERS observatory',
       '</a></p></section></figure>']
     return "".join(parts)
 

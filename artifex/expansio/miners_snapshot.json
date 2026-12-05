@@ -1,0 +1,62 @@
+{
+  "schema": "oculus.miners.observatory.v1",
+  "commit": "8ac27a70a70f23e0bede10a5849353b856046a8b",
+  "source_blob": "45c53eb74b664752c0af328b6a31af28058e8627",
+  "source_url": "https://github.com/crowleycoofficial-ops/Lux-Ferox-MINERS/blob/8ac27a70a70f23e0bede10a5849353b856046a8b/observatory/latest.json",
+  "collected_at": "2026-12-05T14:11:19.362062+00:00",
+  "run_id": "47529083764",
+  "total": 73,
+  "sources": [
+    {
+      "source": "crossref",
+      "status": "ok",
+      "total": 9
+    },
+    {
+      "source": "openalex",
+      "status": "ok",
+      "total": 9
+    },
+    {
+      "source": "zenodo",
+      "status": "ok",
+      "total": 9
+    },
+    {
+      "source": "arxiv",
+      "status": "ok",
+      "total": 9
+    },
+    {
+      "source": "hal",
+      "status": "ok",
+      "total": 5
+    },
+    {
+      "source": "europepmc",
+      "status": "TimeoutError",
+      "total": 6
+    },
+    {
+      "source": "github",
+      "status": "ok",
+      "total": 9
+    },
+    {
+      "source": "internetarchive",
+      "status": "ok",
+      "total": 9
+    },
+    {
+      "source": "softwareheritage",
+      "status": "ok",
+      "total": 1
+    },
+    {
+      "source": "nasa",
+      "status": "ok",
+      "total": 7
+    }
+  ],
+  "scope": "Public source-local metadata counters, not deduplicated publications or validated claims. Pinned snapshot, not live status."
+}

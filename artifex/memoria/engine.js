@@ -5,7 +5,8 @@ const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 const stop=new Set('les des une qui que quel quelle quels quelles est sont dans pour avec sur par aux du de le la un et en ce ces se comment pourquoi peut peux faire savoir the and what which how does are for with from about this that can you is of to in a an on'.split(' '));
 const terms=s=>[...new Set((normalize(s).match(/[a-z0-9]+/g)||[]).filter(t=>t.length>=3&&!stop.has(t)))];
 function validate(payload){
- if(payload?.schema!=='oculus.memoria.v1'||!Array.isArray(payload.cards)||payload.cards.length!==36)throw Error('Invalid memory schema');
+ const count=payload?.schema==='oculus.memoria.v1'?36:payload?.schema==='oculus.memoria.v2'?54:0;
+ if(!count||!Array.isArray(payload.cards)||payload.cards.length!==count)throw Error('Invalid memory schema');
  const ids=new Set();
  for(const c of payload.cards){
   if(!/^LF-NOT-\d{3}-\d{2}$/.test(c.id)||ids.has(c.id)||!/^notes\/[a-z0-9-]+\/#part-[123]$/.test(c.path)||c.status!=='editorial-synthesis'||c.calculation_status!=='reproduced-synthetic')throw Error('Invalid card');

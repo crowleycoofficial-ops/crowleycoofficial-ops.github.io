@@ -1,5 +1,6 @@
 const lang=location.hash==='#en'?'en':'fr',fr=lang==='fr',tr=(a,b)=>fr?a:b;
 document.documentElement.lang=lang;
+const expanded=document.documentElement.dataset.edition==='expanded';
 const $=id=>document.getElementById(id);
 function el(tag,text){const n=document.createElement(tag);n.textContent=text;return n;}
 function put(id,t){$(id).textContent=t;}
@@ -8,6 +9,8 @@ put('label',tr('Question scientifique','Scientific question'));put('ask',tr('Che
 put('load',tr('Activer Qwen (facultatif, environ 520 Mo)','Activate Qwen (optional, about 520 MB)'));
 put('rank',tr('Tester le classement neuronal','Test neural ranking'));put('stop',tr('Arrêter Qwen','Stop Qwen'));
 put('back',tr('Retour à OCULUS','Back to OCULUS'));$('back').href='../'+lang+'/';$('persona').href='../cognitio/#'+lang;
+if(expanded)put('intro',tr('18 notes scientifiques sélectionnées et 54 passages bilingues, avec relations sourcées. Le classement neuronal reste réservé au corpus de référence.','18 selected scientific notes and 54 bilingual passages with sourced relationships. Neural ranking remains restricted to the reference corpus.'));
+if($('expansion'))$('expansion').href='../expansio/#'+lang;
 let cards,graph,current=null,worker=null,ready=false,busy=false,epoch=0,timer;
 async function verified(file,manifest){
  const [a,b]=await Promise.all([fetch(file),fetch(manifest)]);if(!a.ok||!b.ok)throw Error('HTTP');
@@ -30,7 +33,7 @@ function render(result){
  }
 }
 function controls(){
- $('load').disabled=!cards||!!worker;$('stop').disabled=!worker;
+ $('load').disabled=expanded||!cards||!!worker;$('stop').disabled=!worker;
  $('rank').disabled=!ready||busy||current?.status!=='evidence'||current.evidence.length<2;
 }
 function stop(msg){
@@ -39,15 +42,15 @@ function stop(msg){
 }
 (async()=>{
  try{
-  const [m,g]=await Promise.all([verified('../memoria/cards.json','../memoria/manifest.json'),verified('../semantica/graph.json','../semantica/manifest.json')]);
-  if(m.m.schema!=='oculus.memoria.manifest.v1'||g.m.schema!=='oculus.semantica.manifest.v1'||g.data.memoria_sha256!==m.sha||g.m.memoria_sha256!==m.sha)throw Error('Version mismatch');
+  const [m,g]=await Promise.all(expanded?[verified('memory/cards.json','memory/manifest.json'),verified('graph/graph.json','graph/manifest.json')]:[verified('../memoria/cards.json','../memoria/manifest.json'),verified('../semantica/graph.json','../semantica/manifest.json')]);
+  if(m.m.schema!==(expanded?'oculus.memoria.manifest.v2':'oculus.memoria.manifest.v1')||g.m.schema!=='oculus.semantica.manifest.v1'||g.data.memoria_sha256!==m.sha||g.m.memoria_sha256!==m.sha)throw Error('Version mismatch');
   cards=Memoria.validate(m.data);graph=Semantica.validate(g.data,cards);
   $('ask').disabled=false;put('status',tr('Sources et graphe vérifiés. Recherche locale prête.','Verified sources and graph. Local search ready.'));controls();
  }catch{put('status',tr('Sources non vérifiées : recherche désactivée.','Sources not verified: search disabled.'));}
 })();
 $('search').addEventListener('submit',e=>{e.preventDefault();if(!cards||!graph)return;epoch++;current=Synthesis.compose(cards,graph,$('query').value,lang);render(current);controls();});
 $('load').addEventListener('click',()=>{
- if(worker||!cards)return;
+ if(expanded||worker||!cards)return;
  try{
   worker=new Worker('../cognitio/synthesis-worker.js',{type:'module'});const active=worker;
   put('neural',tr('Chargement du modèle…','Loading model…'));
@@ -66,7 +69,7 @@ $('load').addEventListener('click',()=>{
  }catch(e){stop(e.message);}
 });
 $('rank').addEventListener('click',()=>{
- if(!worker||!ready||busy||current?.status!=='evidence')return;
+ if(expanded||!worker||!ready||busy||current?.status!=='evidence')return;
  busy=true;controls();put('neural',tr('Classement local…','Local ranking…'));
  // Only IDs of already verified educational excerpts; no free-form user prompt.
  worker.postMessage({type:'rank',lang,ids:current.evidence.map(c=>c.id),epoch});
