@@ -57,7 +57,7 @@ idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
 assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data)
 library_index=library_pages.build_index(out,data,research,history)
-technical_library.build(root,out)
+research['published_pdf_hashes'] = technical_library.build(root,out)
 # Preserve the exact Google Search Console verification file in every Pages build.
 for verification in root.glob('google*.html'):
  if re.fullmatch(r'google[0-9a-f]+[.]html',verification.name):

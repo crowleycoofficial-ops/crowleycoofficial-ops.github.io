@@ -35,6 +35,10 @@ class ArchiveTests(unittest.TestCase):
         shutil.copyfile(Path(lib.__file__).parent/'technical-library.js', self.root/'technical-library.js')
     def index(self):
         return json.loads((self.out/lib.ASSET/'index.json').read_text())
+    def approve(self, path, **extra):
+        meta = dict(author='Fixture author', provenance='Synthetic test fixture', license='Test permission', publication_status='approved', approved_sha256=lib.sha(path))
+        meta.update(extra)
+        path.with_suffix('.pdf.json').write_text(json.dumps(meta))
     def test_empty(self):
         lib.build(self.root,self.out)
         self.assertEqual(self.index()['originals'],0)
@@ -42,7 +46,8 @@ class ArchiveTests(unittest.TestCase):
     def test_duplicate_and_pages(self):
         a=self.source/'example.pdf';pdf_fixture(a)
         b=self.source/'alias.pdf';shutil.copyfile(a,b)
-        (a.with_suffix('.pdf.json')).write_text('{"title":"Materials","version":"2","work_id":"materials"}')
+        self.approve(a, title='Materials', version='2', work_id='materials')
+        self.approve(b)
         before=a.read_bytes();digest=lib.sha(a)
         lib.build(self.root,self.out)
         index=self.index()
@@ -68,8 +73,36 @@ class ArchiveTests(unittest.TestCase):
             lib.build(self.root,self.out)
     def test_unreadable_original_retained(self):
         p=self.source/'broken.pdf';p.write_bytes(b'%PDF-1.4\nbroken')
+        self.approve(p)
         lib.build(self.root,self.out)
         self.assertEqual(self.index()['entries'][0]['status'],'extraction_failed')
         self.assertEqual((self.out/lib.ASSET/lib.sha(p)/'original.pdf').read_bytes(),p.read_bytes())
+
+    def test_unapproved_and_mismatched_hash_not_published(self):
+        p=self.source/'pending.pdf';pdf_fixture(p)
+        digest=lib.sha(p)
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+        self.assertFalse((self.out/lib.ASSET/digest).exists())
+        self.approve(p, approved_sha256='0'*64)
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+        self.assertTrue(p.exists())
+    def test_missing_rights_not_published(self):
+        p=self.source/'missing.pdf';pdf_fixture(p)
+        self.approve(p, license='')
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+    @unittest.skipUnless(shutil.which('pdfinfo') and shutil.which('pdftotext'),'Poppler required')
+    def test_revocation_removes_derivatives(self):
+        p=self.source/'revoked.pdf';pdf_fixture(p)
+        self.approve(p)
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],1)
+        self.approve(p, publication_status='pending')
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+        self.assertFalse((self.out/lib.ASSET/lib.sha(p)).exists())
+        self.assertTrue(p.exists())
 
 if __name__=='__main__': unittest.main()
