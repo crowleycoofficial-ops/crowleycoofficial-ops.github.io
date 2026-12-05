@@ -59,12 +59,6 @@ for verification in root.glob('google*.html'):
   assert verification.read_text().strip()=='google-site-verification: '+verification.name
   (out/verification.name).write_bytes(verification.read_bytes())
 for asset in ['style.css','forge.svg','oculus3d.js','oculus-guide.js','oculus-console.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js']:(out/asset).write_bytes((root/asset).read_bytes())
-if (root/'oculus-art.png').is_file():
- from PIL import Image
- with Image.open(root/'oculus-art.png') as art:
-  assert art.format=='PNG' and art.width>=720 and art.height>=400
-  art.verify()
- shutil.copyfile(root/'oculus-art.png',out/'oculus-art.png')
 (out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
 materia.publish(out)
 ornamentum.publish(out)
