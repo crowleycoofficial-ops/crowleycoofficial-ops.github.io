@@ -1,0 +1,33 @@
+name: Observatorium CONSUMMATIO
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_consummatio.py'
+      - '.github/workflows/observatorium-consummatio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - name: Read existing persistent branches without writing
+        run: |
+          git fetch --no-tags origin refs/heads/observatorium-memory
+          git worktree add --detach "$RUNNER_TEMP/memory" FETCH_HEAD
+          git fetch --no-tags origin refs/heads/observatorium-science-archive
+          git worktree add --detach "$RUNNER_TEMP/science" FETCH_HEAD
+      - name: Acceptance check
+        run: python3 scripts/observatorium_consummatio.py --root "$GITHUB_WORKSPACE" --memory "$RUNNER_TEMP/memory" --science "$RUNNER_TEMP/science" --output "$RUNNER_TEMP/consummatio"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: consummatio-acceptance
+          path: ${{ runner.temp }}/consummatio/
+          retention-days: 30
+          if-no-files-found: warn
