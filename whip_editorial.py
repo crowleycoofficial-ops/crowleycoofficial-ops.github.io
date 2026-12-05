@@ -205,8 +205,8 @@ PAGES=[
       "en": "Whipmaking education: transmitting craft knowledge"
     },
     "description": {
-      "fr": "François Mathieu, artisan whipmaker et formateur : culture des matériaux, patrimoine du cuir et transmission des connaissances.",
-      "en": "François Mathieu, whipmaker and educator: material culture, leather heritage and knowledge transmission."
+      "fr": "WhipsFromChaos : ateliers de sellerie et couture du cuir sur demande, patrimoine du fouet, histoire des métiers et transmission culturelle.",
+      "en": "WhipsFromChaos: on-request saddlery and leather sewing workshops, whip heritage, craft history and cultural interpretation."
     },
     "sections": [
       {
@@ -225,8 +225,8 @@ PAGES=[
           "en": "Educational resources"
         },
         "text": {
-          "fr": "Les dossiers sur les cuirs, la conservation, la terminologie des objets et le patrimoine vivant constituent des ressources de culture technique. Du sang au spectacle fournit un contexte historique et artisanal complémentaire.",
-          "en": "Dossiers on leather, conservation, object terminology and living heritage provide resources for technical literacy. From Blood to Spectacle supplies complementary historical and craft context."
+          "fr": "Les dossiers sur les cuirs, la conservation, la terminologie des objets et le patrimoine vivant constituent des ressources de culture technique. Du sang au spectacle fournit un contexte historique et artisanal complémentaire. Ces ressources permettent de contextualiser les objets historiques, les collections et les ateliers de médiation patrimoniale, sans constituer un programme de formation pratique.",
+          "en": "Dossiers on leather, conservation, object terminology and living heritage provide resources for technical literacy. From Blood to Spectacle supplies complementary historical and craft context. These resources contextualize historical objects, collections and heritage interpretation workshops; they do not constitute a practical training syllabus."
         }
       },
       {
@@ -235,8 +235,8 @@ PAGES=[
           "en": "Professional context"
         },
         "text": {
-          "fr": "L’activité de transmission est déclarée par l’auteur. Durée, tarifs, prérequis, dates et lieux ne sont pas publiés à ce stade. Aucun accueil du public au domicile ni certification professionnelle n’est annoncé.",
-          "en": "The teaching activity is self-reported by the author. Duration, fees, prerequisites, dates and venues are not published at this stage. No public home access or professional accreditation is advertised."
+          "fr": "Les ateliers de sellerie, de couture du cuir et de médiation patrimoniale sont proposés sur demande, en déplacement. Le thème, le public, le lieu, les dates, la durée et les conditions sont définis lors d’un échange préalable. Il n’existe pas de calendrier fixe ni de tarif standard publié. Aucun accueil du public au domicile ni certification professionnelle n’est annoncé.",
+          "en": "Saddlery, leather sewing and heritage interpretation workshops are arranged on request at an agreed venue. The topic, audience, venue, dates, duration and terms are discussed beforehand. No fixed calendar or standard rate is published. No public home access or professional accreditation is advertised."
         }
       }
     ],
@@ -392,6 +392,8 @@ def render(l,x,d,local):
     if x['slug']=='craft/whipmaking/practice':
         body+=f'<section class="section"><h2>{"La rencontre en images" if fr else "The event in pictures"}</h2><figure><img src="{h(local(d,EVENT_PHOTO))}" width="240" height="320" loading="lazy" alt="{"Photographie documentaire dans une salle de sport, avec matériel présenté sur une table" if fr else "Documentary photograph in a sports hall, with equipment displayed on a table"}"><figcaption>{"Photographie communiquée par l’auteur ; date et crédit photographique non établis." if fr else "Photograph supplied by the author; date and photographer credit not established."}</figcaption></figure><p>{"La galerie présente une sélection de vidéos originales de la rencontre et une photographie. Le corpus réunit des témoignages audiovisuels du patrimoine martial vivant. Date exacte et crédit photographique restent à confirmer." if fr else "The gallery presents a selection of original footage from the event and one photograph. These audiovisual records document living martial heritage. Exact date and photographer credit remain unconfirmed."}</p></section>'
         body+=render_event_clips(l,d,local)
+    if x['slug']=='craft/whipmaking/training':
+        body+=f'<section class="section"><h2>{"Ateliers artisanaux sur demande" if fr else "Craft workshops on request"}</h2><p>{"Pour un atelier de couture du cuir, de sellerie ou une intervention de médiation culturelle, précisez votre projet et le public concerné." if fr else "For a leather sewing or saddlery workshop, or a cultural interpretation session, describe your project and intended audience."}</p><a class="button" href="{h(local(d,l+"/craft/contact"))}">{"Demander un devis" if fr else "Request a quote"} ↗</a></section>'
     links=''.join(f'<li><a href="{h(local(d,l+"/"+r))}">{h(LABELS[r][l])}</a></li>' for r in x['related'])
     return body+f'<section class="section"><h2>{"Ressources connexes" if fr else "Related resources"}</h2><ul>{links}</ul></section>'
 
