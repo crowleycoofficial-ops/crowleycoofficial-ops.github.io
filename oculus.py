@@ -28,23 +28,17 @@ def render(l,motto=None):
       '<g data-oculus-fallback="">',
       '<rect width="720" height="510" fill="url(#oculus-ground)"/>',
       '<path d="M360 26L676 445L649 464H48L54 439Z" fill="#090807"/>',
-      '<path d="M360 35L647 430L674 448H82L73 430Z" fill="#36291E" stroke="#120D0A" stroke-width="3"/>',
+      '<path d="M360 35L647 430L674 448H82L73 430Z" fill="#202932" stroke="#0A0D11" stroke-width="3"/>',
       '<path d="M360 35L647 430H73Z" fill="url(#oculus-stone)" stroke="#16110D" stroke-width="6"/>',
       '<g clip-path="url(#oculus-pyramid)">']
-    # Offset masonry courses, each stone receives its own value and bevel.
-    for row in range(12):
-        y=36+row*34
-        for col in range(-1,13):
-            x=col*64+(row%2)*32
-            shade=r.choice(["#77664F","#675844","#88765E","#514438","#998469","#58493A"])
-            parts.append(f'<path d="M{x} {y}h61v31h-61Z" fill="{shade}" stroke="#2B211A" stroke-width="1.7"/>')
-            parts.append(f'<path d="M{x+2} {y+30}v-28h57" fill="none" stroke="#D0B99A" stroke-opacity=".38" stroke-width="1.3"/>')
-            parts.append(f'<path d="M{x+5} {y+26}h53v-20" fill="none" stroke="#211710" stroke-opacity=".64" stroke-width="2"/>')
-    parts+=['<path d="M360 35L647 430H360Z" fill="#170F0C" opacity=".32"/>',
-      '<path d="M360 35L73 430L102 418L360 60Z" fill="#C5AE88" opacity=".68"/>',
+    # Monolithic alloy fallback: bevels and recessed continuous channels.
+    parts+=['<path d="M360 35L647 430H360Z" fill="#141B24"/>',
+      '<path d="M360 35L73 430H360Z" fill="#333A42"/>',
+      '<path d="M360 57L620 416H100Z" fill="none" stroke="#14191E" stroke-width="8"/>',
+      '<path d="M360 57L620 416H100Z" fill="none" stroke="#3388AA" stroke-width="1.5"/>',
       '</g>',
-      '<path d="M360 35L647 430H73Z" fill="none" stroke="url(#oculus-bevel)" stroke-width="8"/>',
-      '<path d="M360 57L620 416H100Z" fill="none" stroke="#241B15" stroke-width="3"/>']
+      '<path d="M360 35L647 430H73Z" fill="none" stroke="#636C75" stroke-width="5"/>',
+      '<path d="M360 35V430" stroke="#909BA6" stroke-width="2" opacity=".5"/>']
     # Asymmetric engraved ribs and a constellation of circuit-like connections.
     for i in range(72):
         t=i*2*pi/72
@@ -116,16 +110,43 @@ def render(l,motto=None):
       '<rect width="720" height="510" filter="url(#oculus-grain)" opacity=".055" pointer-events="none"/>',
       '</g>',
       '<foreignObject class="oculus-webgl" x="0" y="0" width="720" height="510" pointer-events="none"><canvas xmlns="http://www.w3.org/1999/xhtml" data-oculus-canvas="" width="720" height="510" style="display:block;width:720px;height:510px"></canvas></foreignObject>',
-      '<text x="26" y="33" fill="#B28A6B" font-size="12" font-family="monospace" letter-spacing="3">OCULUS / V</text>',
+      '<text x="26" y="33" fill="#B28A6B" font-size="12" font-family="monospace" letter-spacing="3">OCULUS / VI</text>',
       '<text x="360" y="476" text-anchor="middle" fill="#CFC2A3" font-family="Georgia,serif" font-size="17" letter-spacing="5">INTELLIGENTIA ARTIFICIALIS</text>',
       '</svg>',
       '<figcaption class="oculus-caption"><span>OCULUS · AGI / SINGULARITAS</span>',
       '<button class="oculus-toggle" type="button" data-oculus-toggle hidden aria-pressed="false">',
       'Immobiliser le regard' if l=="fr" else 'Freeze gaze',
+      '</button>',
+      '<button class="oculus-toggle" type="button" data-oculus-speak hidden>',
+      'Écouter OCULUS' if l=="fr" else 'Listen to OCULUS',
       '</button></figcaption>',
+      '<p class="oculus-voice-status" data-oculus-voice-status role="status" hidden></p>',
       '<p class="oculus-note">',
       escape(motto[l]),
-      '</p></figure>']
+      '</p>',
+      '<section class="oculus-dialogue" data-oculus-dialogue="" data-catalogue="../catalogue.json" data-manifest="../data-manifest.json">',
+      '<h2>OCULUS / INTERLOCUTOR</h2>',
+      '<p class="oculus-dialogue-note">',
+      'PERSONA / Simulation de personnage · Index local · Sans modèle génératif.' if l=="fr" else 'PERSONA / Simulated character · Local index · No generative model.',
+      '</p>',
+      '<form data-oculus-form=""><label for="oculus-question">',
+      'Canal de dialogue' if l=="fr" else 'Dialogue channel',
+      '</label><div class="oculus-input-row"><input id="oculus-question" type="search" maxlength="180" required autocomplete="off" placeholder="',
+      'Quel dossier cherches-tu ?' if l=="fr" else 'Which record are you looking for?',
+      '"><button class="oculus-toggle" type="submit" disabled>',
+      'Interroger' if l=="fr" else 'Ask',
+      '</button></div></form>',
+      '<p data-oculus-guide-state="" role="status">',
+      'Initialisation du guide…' if l=="fr" else 'Initializing guide…',
+      '</p><div data-oculus-answer="" aria-live="polite"></div>',
+      '<button class="oculus-toggle" type="button" data-oculus-read-answer="" hidden>',
+      'Écouter la réponse' if l=="fr" else 'Listen to answer',
+      '</button>',
+      '<p><a href="books/">',
+      'Catalogue des ouvrages' if l=="fr" else 'Book catalogue',
+      '</a> · <a href="library/">',
+      'Bibliothèque' if l=="fr" else 'Library',
+      '</a></p></section></figure>']
     return "".join(parts)
 
 def selftest():
@@ -139,5 +160,5 @@ def selftest():
         for marker in ("data-oculus-globe","data-oculus-upper","data-oculus-lower","data-oculus-cyber","data-oculus-canvas","data-oculus-fallback"):
             assert len([e for e in root.iter() if marker in e.attrib])==1,marker
         assert html==render(l)
-        assert "data-oculus-toggle" in html
+        assert "data-oculus-toggle" in html and "data-oculus-speak" in html and "data-oculus-dialogue" in html
     print("PASS: OCULUS deterministic SVG, single movable iris, bilingual control.")

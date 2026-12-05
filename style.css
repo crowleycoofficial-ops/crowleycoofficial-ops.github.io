@@ -756,3 +756,25 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 .oculus-webgl-ready .oculus-webgl{visibility:visible;}
 .oculus-webgl-ready [data-oculus-fallback]{visibility:hidden;}
 @media print{.oculus-webgl-ready .oculus-webgl{visibility:hidden;}.oculus-webgl-ready [data-oculus-fallback]{visibility:visible;}}
+
+/* OCULUS VI: restrained cybernetic controls within the central SANCTUM palette. */
+.oculus-voice-status{margin:0;padding:.6rem .8rem;font-size:.86rem;color:#BCEFFF;background:#101A23;border-top:1px solid #293F52;}
+.oculus-toggle[data-oculus-speak]{background:#121C26;border-color:#416B88;color:#BCEFFF;}
+.oculus-toggle[data-oculus-speak]:hover{border-color:#00A8E8;color:#E5FAFF;}
+@media print{.oculus-voice-status{display:none!important;}}
+
+/* OCULUS INTERLOCUTOR */
+.oculus-dialogue{padding:1rem;background:#0D141C;border-top:1px solid #304658;color:#D2E5EF;}
+.oculus-dialogue h2{font:500 1rem/1.5 monospace;letter-spacing:.08em;color:#BCEFFF;margin:.1rem 0 .65rem;}
+.oculus-dialogue p,.oculus-dialogue label{font-size:.87rem;line-height:1.55;}
+.oculus-dialogue-note,[data-oculus-guide-state]{color:#9BB8C8;}
+.oculus-input-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+.oculus-input-row input{flex:1;min-width:0;width:100%;margin:0;color:#E5FAFF;background:#101A23;border-color:#416B88;}
+.oculus-input-row button{background:#121C26;color:#BCEFFF;border-color:#416B88;}
+.oculus-dialogue a{color:#BCEFFF;text-decoration:underline;overflow-wrap:anywhere;}
+.oculus-dialogue button:disabled{opacity:.55;cursor:default;}
+@media print{.oculus-dialogue{display:none!important;}}
+
+/* PERSONA: terminal identity, no fabricated telemetry. */
+[data-oculus-answer]>p{border-left:2px solid #477C9D;padding:.55rem .75rem;background:#111E28;color:#D2E5EF;}
+.oculus-dialogue[data-oculus-state="unknown"] [data-oculus-answer]>p{border-left-color:#B28A6B;}
