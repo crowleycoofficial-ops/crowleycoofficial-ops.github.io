@@ -141,3 +141,26 @@ planches scientifiques. Les autres motifs restent disponibles. Les vignettes
 sont masquées à l'impression et ne sont pas annoncées comme contenu par les
 lecteurs d'écran. Contrôler le rendu réel, la lisibilité et la composition
 aux résolutions bureau et mobile avant fusion.
+
+
+## Campagne V — CODEX
+
+`codex.py` produit des repères de chapitre et de folio à partir des routes
+existantes, sans inventer de pagination imprimée. Le sommaire de lecture
+statique est limité aux pages éditoriales d'index books, notes et about.
+Il apparaît lorsqu'au moins deux titres de section de premier niveau
+sont disponibles. Les titres internes aux cartes et les fiches
+individuelles ne sont pas indexés.
+
+Les ancres existantes sont conservées ; les nouvelles ancres sont
+déterministes et contrôlées contre les identifiants présents. Le texte,
+les liens, les citations et les métadonnées de la page ne sont pas réécrits.
+Le sommaire fonctionne sans JavaScript. Un autotest vérifie les ancres,
+les entités HTML et les exclusions de routes.
+
+Sur grand écran, la marge de lecture est latérale et reste visible au
+défilement ; sur écran étroit, le sommaire précède le texte. Les repères,
+ornements et sommaires sont masqués à l'impression. Les colonnes de lecture
+préservent les substrats et finitions SANCTUM. Aucun changement de route,
+de contenu documentaire ou d'indexation des moteurs de recherche.
+La CI ne remplace pas l'inspection visuelle en navigateur.
