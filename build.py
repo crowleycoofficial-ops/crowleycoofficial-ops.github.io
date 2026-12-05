@@ -17,6 +17,7 @@ import materia
 import ornamentum
 import anatomia
 import codex
+import museum_ui
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -57,6 +58,7 @@ materia.publish(out)
 ornamentum.publish(out)
 anatomia.publish(out)
 codex.selftest()
+museum_ui.selftest()
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
