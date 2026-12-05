@@ -23,4 +23,4 @@ Périmètre fermé : huit campagnes, I à VIII. Cible : observatoire bilingue st
 
 ## État initial
 
-I : PR 111 fusionnée, CI réussie ; disponibilité du site à vérifier séparément. II : PR 113 fusionnée, CI réussie. III : PR 115 fusionnée, CI réussie ; essai réseau réel à confirmer. IV : PR 118 fusionnée, CI réussie. V : PR 119 fusionnée, CI réussie. VI : générateur éditorial bilingue en prépublication livré sur branche ; CI et publication réelle à confirmer. VII–VIII : planifiées.
+I : PR 111 fusionnée, CI réussie ; disponibilité du site à vérifier séparément. II : PR 113 fusionnée, CI réussie. III : PR 115 fusionnée, CI réussie ; essai réseau réel à confirmer. IV : PR 118 fusionnée, CI réussie. V : PR 119 fusionnée, CI réussie. VI : PR 120 fusionnée, CI réussie ; publication réelle à confirmer. VII : contrat d’échange de références scientifiques hors réseau livré sur branche ; CI à confirmer, intégration externe non certifiée. VIII : planifiée.

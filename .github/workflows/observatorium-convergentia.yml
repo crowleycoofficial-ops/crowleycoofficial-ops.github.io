@@ -1,0 +1,20 @@
+name: Observatorium CONVERGENTIA
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_*.py'
+      - 'docs/observatorium-convergentia.md'
+      - '.github/workflows/observatorium-convergentia.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_observatorium_acquisitio.py
+      - run: python3 scripts/test_observatorium_verificatio.py
+      - run: python3 scripts/test_observatorium_analytica.py
+      - run: python3 scripts/test_observatorium_editoria.py
+      - run: python3 scripts/test_observatorium_convergentia.py
