@@ -18,6 +18,7 @@ import ornamentum
 import anatomia
 import codex
 import museum_ui
+import scientia
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -54,11 +55,13 @@ for verification in root.glob('google*.html'):
   assert verification.read_text().strip()=='google-site-verification: '+verification.name
   (out/verification.name).write_bytes(verification.read_bytes())
 for asset in ['style.css','forge.svg','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js']:(out/asset).write_bytes((root/asset).read_bytes())
+(out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
 materia.publish(out)
 ornamentum.publish(out)
 anatomia.publish(out)
 codex.selftest()
 museum_ui.selftest()
+scientia.selftest()
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
