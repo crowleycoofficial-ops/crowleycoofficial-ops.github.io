@@ -252,3 +252,22 @@ test('CRITICA separates metadata and reviewed educational material without claim
  assert.ok(r.collectors.every(c=>c.disposition==='metadata-only'&&c.reproduction==='not-assessed'));
  assert.equal(r.collectors.reduce((a,c)=>a+c.source_total,0),73);
 });
+
+test('DIALECTICA preserves sources and unresolved predictions',()=>{
+ const crypto=require('node:crypto'),raw=fs.readFileSync('site/dialectica/report.json'),r=JSON.parse(raw);
+ const m=JSON.parse(fs.readFileSync('site/dialectica/manifest.json','utf8'));
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),m.sha256);
+ assert.equal(raw.length,m.bytes);assert.deepEqual(r.inputs,m.inputs);
+ const memory=fs.readFileSync('site/expansio/memory/cards.json'),critica=fs.readFileSync('site/critica/report.json');
+ assert.equal(crypto.createHash('sha256').update(memory).digest('hex'),r.inputs.memory_sha256);
+ assert.equal(crypto.createHash('sha256').update(critica).digest('hex'),r.inputs.critica_sha256);
+ const cards=JSON.parse(memory).cards;
+ assert.equal(r.cases.length,4);assert.equal(r.promotion,'none');
+ assert.equal(r.cases[3].comparison_observation,null);
+ assert.deepEqual(r.cases[3].hypotheses.map(h=>h.prediction),['17','18']);
+ for(const c of r.cases)for(const id of c.evidence)assert.ok(cards.some(v=>v.id===id&&v.document===c.document));
+ for(const lang of ['fr','en']){
+  const page=fs.readFileSync('site/dialectica/'+lang+'.html','utf8');
+  for(const c of r.cases)for(const id of c.evidence)assert.ok(page.includes(id));
+ }
+});
