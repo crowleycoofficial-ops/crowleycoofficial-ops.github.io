@@ -1,0 +1,25 @@
+name: Observatorium CAUSALITAS
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_causalitas.py'
+      - '.github/workflows/observatorium-causalitas.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - run: python3 scripts/observatorium_causalitas.py --output "$RUNNER_TEMP/causalitas"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: causalitas-synthetic-benchmark
+          path: ${{ runner.temp }}/causalitas/
+          retention-days: 30
+          if-no-files-found: warn
