@@ -69,10 +69,9 @@ const base='http://127.0.0.1:8768/';
  }
  // Home console: the PR build does not contain generated audio, so the
  // voice manifest is intentionally stubbed; no audio behavior is certified.
- // This standalone audit builds HTML, not the Blender artifact. Explicitly
- // exercise fallback here; the Pages prepare-corpus job tests the real GLB.
+ // This standalone audit deliberately blocks the MASTER asset. The neutral
+ // unavailable state must preserve the dialogue without a legacy renderer.
  await ctx.route(base+'master/oculus-master.js',r=>r.abort());
- await ctx.route(base+'anima/oculus-anima.js',r=>r.abort());
  await ctx.route(base+'vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
  for(const lang of ['fr','en']){
   await visit(lang+'/');
@@ -82,6 +81,10 @@ const base='http://127.0.0.1:8768/';
   assert.equal(await panel.getAttribute('data-optical-terminal'),'true');
   assert.equal(await panel.locator('[data-oculus-model]').count(),1);
   assert.equal(await panel.getAttribute('data-rendering'),'3d');
+  await page.waitForFunction(()=>document.querySelector('[data-oculus]').dataset.oculusRenderer==='unavailable');
+  assert.equal(await panel.locator('[data-oculus-fallback],[data-oculus-canvas]').count(),0);
+  assert.equal(await panel.locator('[data-oculus-loading]').isVisible(),true);
+  assert.equal(await panel.locator('[data-oculus-toggle]').isHidden(),true);
   const input=panel.locator('#oculus-question'),answer=panel.locator('[data-oculus-answer]');
   await input.fill(lang==='fr'?'les labs fonctionne ?':'Do the labs work?');
   await panel.locator('[data-oculus-form] button').click();
@@ -95,7 +98,7 @@ const base='http://127.0.0.1:8768/';
   assert.equal(await panel.locator('[data-oculus-read-answer]').isHidden(),true);
   checks.push(lang+':home-console');
  }
- assert.ok(!requests.some(r=>/\/runtime\/|\.onnx(?:$|\?)/.test(r.url)));
+ assert.ok(!requests.some(r=>/\/runtime\/|\.onnx(?:$|\?)|\/anima\/|\/oculus3d\.js/.test(r.url)));
  // Alter a single byte in a response while keeping the original manifest.
  // The UI must fail closed instead of displaying unverified passages.
  await page.route('**/memoria/cards.json',async route=>{
@@ -122,7 +125,7 @@ const base='http://127.0.0.1:8768/';
  assert.deepEqual(errors,[]);
  assert.deepEqual(failures,[]);
  assert.deepEqual(requests.filter(r=>!r.url.startsWith(base)&&!blockedFonts.includes(r.url)||r.method!=='GET'),[]);
- const result={schema:'oculus.validatio.browser.v1',browser:browser.version(),viewport:[390,844],checks,request_count:requests.length,external_requests:requests.filter(r=>!r.url.startsWith(base)).length,blocked_font_requests:blockedFonts.length,external_requests_allowed:0,page_errors:0,http_errors:0,scope:'Local educational interfaces and SVG fallback; GLB is tested separately by Pages prepare-corpus. No neural inference, audio or visual-quality certification.'};
+ const result={schema:'oculus.validatio.browser.v1',browser:browser.version(),viewport:[390,844],checks,request_count:requests.length,external_requests:requests.filter(r=>!r.url.startsWith(base)).length,blocked_font_requests:blockedFonts.length,external_requests_allowed:0,page_errors:0,http_errors:0,scope:'Local educational interfaces and neutral MASTER-unavailable state; real GLB is tested separately by Pages prepare-master. No neural inference, audio or visual-quality certification.'};
  fs.mkdirSync('validatio-output',{recursive:true});fs.writeFileSync('validatio-output/browser.json',JSON.stringify(result,null,2)+'\n');
  console.log('VALIDATIO_BROWSER_PASS',JSON.stringify(result));
  }finally{await browser.close();}

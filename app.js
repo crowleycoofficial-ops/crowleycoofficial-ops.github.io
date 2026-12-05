@@ -76,57 +76,51 @@ for(const scope of document.querySelectorAll('[data-portfolio]')){
 
 // OCULUS VI: shared 3D scene, optical axis, mechanical blink and optional speech.
 for(const panel of document.querySelectorAll('[data-oculus]')){
- const svg=panel.querySelector('svg'),iris=panel.querySelector('[data-oculus-iris]'),pupil=panel.querySelector('[data-oculus-pupil]'),toggle=panel.querySelector('[data-oculus-toggle]');
- const globe=panel.querySelector('[data-oculus-globe]'),upper=panel.querySelector('[data-oculus-upper]'),lower=panel.querySelector('[data-oculus-lower]'),cyber=panel.querySelector('[data-oculus-cyber]');
- if(!svg||!iris||!pupil||!toggle||!globe||!upper||!lower||!cyber||!svg.createSVGPoint)continue;
+ const svg=panel.querySelector('svg'),toggle=panel.querySelector('[data-oculus-toggle]');
+ const canvas=panel.querySelector('[data-oculus-model]');
+ const label=panel.querySelector('[data-oculus-render-status]'),loading=panel.querySelector('[data-oculus-loading-text]');
+ if(!svg||!canvas||!toggle||!svg.createSVGPoint)continue;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
- let engine=null,meshEngine=null; // No second GPU renderer while the master loads.
+ let meshEngine=null;
  const fr=document.documentElement.lang==='fr';
- let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
- const gazeActive=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
- const active=()=>!motion.matches&&visible&&!document.hidden&&(gazeActive()||speaking);
- const draw=(blink=0,micro=0)=>{
-  if(meshEngine?.isReady()&&meshEngine.draw(x,y,r+micro,m,blink,voicePulse))return;
-  if(engine)engine.draw(x,y,r+micro,m,blink,voicePulse);
-  const gx=x*.30,gy=y*.30;
-  globe.setAttribute('transform','translate('+gx.toFixed(2)+' '+gy.toFixed(2)+') rotate('+(-x*.095).toFixed(2)+' 360 241)');
-  // Foreshortening approximates globe rotation, not a physical 3D model.
-  iris.setAttribute('transform','translate('+(x-gx).toFixed(2)+' '+(y-gy).toFixed(2)+') translate(360 241) scale('+(1-Math.abs(x)*.0027).toFixed(3)+' '+(1-Math.abs(y)*.003).toFixed(3)+') translate(-360 -241)');
-  pupil.setAttribute('r',(r+micro).toFixed(2));cyber.setAttribute('opacity',m.toFixed(3));
-  const top1=125+117*blink,top2=124+118*blink,bot1=342-100*blink,bot2=338-96*blink;
-  upper.setAttribute('d','M157 242C248 '+top1.toFixed(2)+' 460 '+top2.toFixed(2)+' 563 242L563 104H157Z');
-  lower.setAttribute('d','M157 242C256 '+bot1.toFixed(2)+' 462 '+bot2.toFixed(2)+' 563 242L563 368H157Z');
+ let paused=false,visible=true,frame=0,last=0,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
+ const gazeActive=()=>!!meshEngine?.isReady()&&!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
+ const active=()=>!!meshEngine?.isReady()&&!motion.matches&&visible&&!document.hidden&&(gazeActive()||speaking);
+ const state=(kind,text)=>{
+  panel.dataset.oculusRenderer=kind;
+  if(label)label.textContent=text;
+  if(loading)loading.textContent=text;
  };
- const cancel=()=>{if(frame)cancelAnimationFrame(frame);if(timer)clearTimeout(timer);frame=timer=0;last=0;blinkStart=-1;};
+ const failed=()=>{
+  panel.classList.remove('oculus-model-ready');
+  state('unavailable',fr?'Modèle 3D indisponible. Actualise la page.':'3D model unavailable. Reload the page.');
+  toggle.hidden=true;
+ };
+ const draw=()=>{
+  if(meshEngine?.isReady())meshEngine.draw(x,y,r,m,0,voicePulse);
+ };
+ const cancel=()=>{if(frame)cancelAnimationFrame(frame);frame=0;last=0;};
  const reset=()=>{cancel();x=y=tx=ty=m=tm=voicePulse=0;r=tr=31;draw();};
  const kick=()=>{if(!frame&&active())frame=requestAnimationFrame(paint);};
- const schedule=()=>{if(timer)clearTimeout(timer);timer=0;if(gazeActive())timer=setTimeout(()=>{timer=0;if(gazeActive()){blinkStart=performance.now();kick();}},3200+Math.random()*4900);};
  function paint(t){
   if(!active()){reset();return;}
   const delta=last?Math.min(t-last,50):16;last=t;
   const gain=1-Math.exp(-delta/72);
   x+=(tx-x)*gain;y+=(ty-y)*gain;r+=(tr-r)*gain*.72;m+=(tm-m)*gain*.28;
   voicePulse=speaking?voicePulse*.64+voiceLevel()*.36:0;
-  let blink=0,micro=0;
-  if(blinkStart>=0){
-   const elapsed=Math.max(0,t-blinkStart);
-   if(elapsed<120)blink=Math.sin(elapsed/120*Math.PI/2);
-   else if(elapsed<300)blink=Math.cos((elapsed-120)/180*Math.PI/2);
-   if(elapsed<500)micro=-1.25*Math.sin(elapsed/500*Math.PI);
-   else{blinkStart=-1;schedule();}
-  }
-  if(!speaking&&blinkStart<0&&Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();return;}
-  draw(blink,micro);frame=requestAnimationFrame(paint);
+  if(!speaking&&Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();return;}
+  draw();frame=requestAnimationFrame(paint);
  }
- const sync=()=>{const enabled=!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}else schedule();};
+ const sync=()=>{const enabled=!!meshEngine?.isReady()&&!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}};
  toggle.addEventListener('click',()=>{paused=!paused;sync();});
  const move=e=>{
   if(!gazeActive()||e.pointerType!=='mouse')return;
   const matrix=svg.getScreenCTM();if(!matrix)return;
   const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;
   let q;try{q=p.matrixTransform(matrix.inverse());}catch{return;}
-  const dx=q.x-360,dy=q.y-241,dist=Math.hypot(dx,dy),amplitude=Math.min(53,dist*.19);
-  if(window.Oculus3D){[tx,ty]=window.Oculus3D.aim(dx,dy);}else{tx=dist?dx/dist*amplitude:0;ty=dist?dy/dist*amplitude*.47:0;}
+  const dx=q.x-360,dy=q.y-241,dist=Math.hypot(dx,dy);
+  const scale=Math.min(1,234/(dist||1)),X=dx*scale,Y=dy*scale,L=Math.hypot(X,Y,650);
+  tx=227*X/L;ty=227*Y/L;
   tr=31+4*Math.max(0,1-dist/220);tm=speaking?1:Math.max(0,Math.min(1,(190-dist)/125));kick();
  };
  const center=()=>{tx=ty=0;tm=speaking?1:0;tr=31;kick();};
@@ -201,15 +195,12 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   })();
  }
  sync();
- if(panel.querySelector('[data-oculus-model]')){
-  const label=panel.querySelector('[data-oculus-render-status]');
-  const state=(kind,text)=>{panel.dataset.oculusRenderer=kind;if(label)label.textContent=text;};
-  state('loading',fr?'Chargement de la sculpture 3D…':'Loading the 3D sculpture…');
-  const load=path=>import(new URL(path,location.href).href).then(api=>api.mount(panel));
-  load('../master/oculus-master.js').then(result=>{
-   meshEngine=result;state('master',fr?'OCULUS · MASTER 3D':'OCULUS · MASTER 3D');draw();
-  }).catch(()=>load('../anima/oculus-anima.js').then(result=>{
-   meshEngine=result;state('fallback',fr?'OCULUS · ancien modèle de secours':'OCULUS · legacy fallback');draw();
-  }).catch(()=>{engine=window.Oculus3D?.mount(panel);state('fallback',fr?'OCULUS · rendu de secours':'OCULUS · fallback rendering');draw();}));
- }
+ state('loading',fr?'Chargement de la sculpture 3D…':'Loading the 3D sculpture…');
+ canvas.addEventListener('webglcontextlost',()=>{cancel();failed();});
+ import(new URL('../master/oculus-master.js',location.href).href).then(api=>api.mount(panel)).then(result=>{
+  if(!result?.isReady())throw Error('Master not ready');
+  meshEngine=result;
+  state('master','OCULUS · MASTER 3D');
+  sync();draw();
+ }).catch(()=>{cancel();failed();});
 }

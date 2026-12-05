@@ -34,36 +34,7 @@ test('query is plain text, no markup or evaluation',()=>{
  assert.doesNotThrow(()=>search(fr,'<script>alert(1)</script>'));
 });
 
-// OCULUS IV: mathematical gaze checks, independent of the browser renderer.
-{
- const oculusTest=require('node:test');
- const oculusAssert=require('node:assert/strict');
- const {aim,direction,R,DEPTH,MAX_SLOPE}=require('./oculus3d.js');
- oculusTest('OCULUS neutral optical axis',()=>{oculusAssert.deepEqual(aim(0,0),[0,0]);const d=direction(0,0);oculusAssert.ok(Math.abs(d[2]-1)<1e-12);});
- oculusTest('OCULUS pole intersects virtual pointer line',()=>{for(const [x,y] of [[50,20],[-130,90],[0,-100]]){const d=direction(...aim(x,y));oculusAssert.ok(Math.abs(d[0]/d[2]*DEPTH-x)<1e-9);oculusAssert.ok(Math.abs(-d[1]/d[2]*DEPTH-y)<1e-9);oculusAssert.ok(Math.abs(Math.hypot(...d)-1)<1e-12);}});
- oculusTest('OCULUS preserves angular limit and direction at extreme pointer positions',()=>{const d=direction(...aim(10000,-9000));oculusAssert.ok(d[0]>0&&d[1]>0&&d[2]>0);oculusAssert.ok(Math.abs(Math.hypot(d[0],d[1])/d[2]-MAX_SLOPE)<1e-12);});
-}
-
-// OCULUS V: optional real WebGL smoke test on runners with Chromium installed.
-// The SVG fallback remains available on clients without WebGL.
-test('OCULUS V browser shader, morph and blink',t=>{
- const {execFileSync}=require('node:child_process');
- const os=require('node:os'),path=require('node:path');
- let chrome=null;
- for(const bin of ['google-chrome','chromium','chromium-browser','google-chrome-stable']){
-  try{execFileSync(bin,['--version'],{stdio:'ignore',timeout:10000});chrome=bin;break;}catch{}
- }
- if(!chrome){t.skip('Chromium unavailable; shader not tested');return;}
- const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lf-oculus-'));
- try{
-  const renderer=fs.readFileSync('oculus3d.js','utf8');
-  const harness='<!doctype html><meta charset="utf-8"><div id="panel"><canvas data-oculus-canvas width="360" height="255"></canvas></div><pre id="result">PENDING</pre><script>'+renderer+'</script><script>'+
-  'try{const p=document.querySelector("#panel"),engine=Oculus3D.mount(p);if(!engine)throw Error("WebGL init failed");const gl=p.querySelector("canvas").getContext("webgl");function pixels(){let a=new Uint8Array(360*255*4);gl.readPixels(0,0,360,255,gl.RGBA,gl.UNSIGNED_BYTE,a);if(gl.getError()!==gl.NO_ERROR)throw Error("WebGL readback");return a;}function diff(a,b){let n=0;for(let i=0;i<a.length;i+=4)if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>12)n++;return n;}engine.draw(0,0,31,0,0);let natural=pixels();engine.draw(0,0,31,1,0);let cyber=pixels();engine.draw(0,0,31,1,1);let closed=pixels();if(diff(natural,cyber)<100||diff(cyber,closed)<100)throw Error("Scene states insufficiently distinct");document.querySelector("#result").textContent="OCULUS_RENDER_PASS";}catch(e){document.querySelector("#result").textContent="OCULUS_RENDER_FAIL: "+e.message;}</script>';
-  const file=path.join(dir,'test.html');fs.writeFileSync(file,harness);
-  const html=execFileSync(chrome,['--headless','--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--user-data-dir='+path.join(dir,'profile'),'--dump-dom','file://'+file],{encoding:'utf8',timeout:60000,maxBuffer:2_000_000,stdio:['ignore','pipe','pipe']});
-  assert.ok(html.includes('<pre id="result">OCULUS_RENDER_PASS</pre>'),html.match(/<pre id="result">[^<]*<\/pre>/)?.[0]||'No render result');
- }finally{fs.rmSync(dir,{recursive:true,force:true});}
-});
+// Legacy OCULUS IV/V shader retained in repository history; MASTER has its own real browser review.
 
 {
  const guide=require('./oculus-guide.js');
@@ -400,7 +371,14 @@ test('OCULUS console answers the reported status question and preserves educatio
  }
  assert.equal(C.respond('xyzzy plover','fr',r,m.cards),null);
  for(const lang of ['fr','en']){
-  const page=fs.readFileSync('site/'+lang+'/index.html','utf8');assert.ok(page.includes('data-optical-terminal="true"'));assert.ok(page.includes('oculus-pyramid'));
+  const page=fs.readFileSync('site/'+lang+'/index.html','utf8');assert.ok(page.includes('data-optical-terminal="true"'));assert.ok(page.includes('data-oculus-loading'));assert.ok(!page.includes('oculus-pyramid'));assert.ok(!page.includes('data-oculus-fallback'));assert.ok(!page.includes('data-oculus-canvas'));assert.ok(!page.includes('oculus3d.js'));
   assert.ok(page.includes('data-oculus-model'));assert.ok(page.includes('data-rendering="3d"'));assert.ok(page.includes('oculus-console.js'));
  }
+});
+
+test('MASTER-only publication excludes obsolete public renderer',()=>{
+ assert.equal(fs.existsSync('site/oculus3d.js'),false);
+ const app=fs.readFileSync('site/app.js','utf8');
+ assert.ok(app.includes('../master/oculus-master.js'));
+ assert.ok(!app.includes('Oculus3D'));assert.ok(!app.includes('oculus-anima.js'));
 });
