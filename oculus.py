@@ -147,7 +147,11 @@ def render(l,motto=None):
       'Catalogue des ouvrages' if l=="fr" else 'Book catalogue',
       '</a> · <a href="library/">',
       'Bibliothèque' if l=="fr" else 'Library',
-      '</a></p><p><a href="../cognitio/#',l,'">',
+      '</a></p><p><a href="../orchestratio/',l,'.html">',
+      'ORCHESTRATIO / Centre documentaire et scientifique' if l=="fr" else 'ORCHESTRATIO / Scientific and documentary centre',
+      '</a></p><details><summary>',
+      'Accès direct aux laboratoires' if l=="fr" else 'Direct laboratory links',
+      '</summary><p><a href="../cognitio/#',l,'">',
       'COGNITIO / Laboratoire neuronal local' if l=="fr" else 'COGNITIO / Local neural laboratory',
       '</a></p><p><a href="../memoria/#',l,'">',
       'MEMORIA / Interroger les sources scientifiques' if l=="fr" else 'MEMORIA / Explore scientific sources',
@@ -167,7 +171,7 @@ def render(l,motto=None):
       'LOGICA / Vérifier les raisonnements' if l=="fr" else 'LOGICA / Verify reasoning',
       '</a></p><p><a href="../inferentia/',l,'.html">',
       'INFERENTIA / Laboratoire de raisonnement' if l=="fr" else 'INFERENTIA / Reasoning laboratory',
-      '</a></p></section></figure>']
+      '</a></p></details></section></figure>']
     return "".join(parts)
 
 def selftest():

@@ -328,3 +328,25 @@ test('INFERENTIA exact educational results and LOGICA provenance',()=>{
  assert.deepEqual(r.cases[5].result,['27/10','33/10']);
  for(const lang of ['fr','en'])for(const c of r.cases)assert.ok(fs.readFileSync('site/inferentia/'+lang+'.html','utf8').includes(c.id));
 });
+
+test('ORCHESTRATIO static directory verifies release reports and dependency digests',()=>{
+ const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+ const raw=fs.readFileSync('site/orchestratio/release.json'),r=JSON.parse(raw);
+ const m=JSON.parse(fs.readFileSync('site/orchestratio/manifest.json','utf8'));
+ assert.equal(hash(raw),m.sha256);assert.equal(raw.length,m.bytes);
+ assert.deepEqual(r.counts,{reports:10,dependencies:10,destinations:11});
+ assert.equal(r.promotion,'none');
+ const digests=new Map();
+ for(const x of r.reports){
+  const b=fs.readFileSync('site/'+x.path);
+  assert.equal(hash(b),x.sha256);assert.equal(b.length,x.bytes);
+  assert.equal(JSON.parse(b).schema,x.schema);digests.set(x.id,x.sha256);
+ }
+ for(const x of r.dependencies){assert.ok(digests.has(x.consumer));assert.equal(x.sha256,digests.get(x.producer));}
+ for(const lang of ['fr','en']){
+  const page=fs.readFileSync('site/orchestratio/'+lang+'.html','utf8');
+  assert.ok(page.includes('INFERENTIA'));assert.ok(page.includes('COGNITIO'));
+  assert.ok(!page.includes('<script'));
+  assert.ok(fs.readFileSync('site/'+lang+'/index.html','utf8').includes('../orchestratio/'+lang+'.html'));
+ }
+});
