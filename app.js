@@ -200,5 +200,15 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   })();
  }
  sync();
- if(panel.querySelector('[data-oculus-model]'))import(new URL('../anima/oculus-anima.js',location.href).href).then(api=>api.mount(panel)).then(result=>{meshEngine=result;draw();}).catch(()=>{});
+ if(panel.querySelector('[data-oculus-model]')){
+  const label=panel.querySelector('[data-oculus-render-status]');
+  const state=(kind,text)=>{panel.dataset.oculusRenderer=kind;if(label)label.textContent=text;};
+  state('loading',fr?'Chargement de la sculpture 3D…':'Loading the 3D sculpture…');
+  const load=path=>import(new URL(path,location.href).href).then(api=>api.mount(panel));
+  load('../master/oculus-master.js').then(result=>{
+   meshEngine=result;state('master',fr?'OCULUS · MASTER 3D':'OCULUS · MASTER 3D');draw();
+  }).catch(()=>load('../anima/oculus-anima.js').then(result=>{
+   meshEngine=result;state('fallback',fr?'OCULUS · ancien modèle de secours':'OCULUS · legacy fallback');draw();
+  }).catch(()=>state('fallback',fr?'OCULUS · rendu de secours':'OCULUS · fallback rendering')));
+ }
 }

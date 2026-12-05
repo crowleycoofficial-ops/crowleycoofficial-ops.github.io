@@ -1,0 +1,72 @@
+name: OCULUS MASTER browser review
+on:
+  push:
+    branches: [oculus-master-animation]
+    paths: ['oculus-master.part*','artifex/assemble_master.py','artifex/oculus-master.js','artifex/master-review.html','.github/workflows/oculus-master.yml']
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Require all four upload parts
+        id: input
+        run: |
+          for i in 01 02 03 04; do
+            if ! test -f "oculus-master.part$i"; then
+              echo "ready=false" >> "$GITHUB_OUTPUT"
+              echo "::error::Missing required master upload part $i"
+              exit 1
+            fi
+          done
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+      - name: Assemble and bundle
+        if: steps.input.outputs.ready == 'true'
+        run: |
+          python3 artifex/assemble_master.py . master-output
+          npm install --prefix .master-deps --ignore-scripts --no-audit --no-fund --save-exact three@0.180.0 esbuild@0.25.0 playwright-core@1.56.1
+          NODE_PATH="$PWD/.master-deps/node_modules" .master-deps/node_modules/.bin/esbuild artifex/oculus-master.js --bundle --format=esm --minify --outfile=master-output/oculus-master.js
+          cp artifex/master-review.html master-output/index.html
+          cp .master-deps/node_modules/three/LICENSE master-output/THREE-LICENSE.txt
+      - name: Test real WebGL model and morphs
+        if: steps.input.outputs.ready == 'true'
+        run: |
+          python3 -m http.server 8769 --bind 127.0.0.1 --directory master-output >/tmp/master-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8769/ >/dev/null && break; sleep 1; done
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" node - <<'JS'
+          const {chromium}=require('./.master-deps/node_modules/playwright-core');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+            try{
+              const p=await browser.newPage({viewport:{width:1000,height:800}});
+              const errors=[];p.on('pageerror',e=>errors.push(String(e)));
+              await p.goto('http://127.0.0.1:8769/');
+              await p.waitForFunction(()=>document.querySelector('#status').textContent.startsWith('MASTER_'),{},{timeout:120000});
+              if(await p.locator('#status').textContent()!=='MASTER_READY')throw Error(await p.locator('#status').textContent());
+              const c=p.locator('canvas');
+              const base=await c.screenshot({path:'master-output/01-neutral.png'});
+              for(const [name,args] of [['02-look-x',[53,0,31,0]],['03-look-y',[0,-53,31,0]],['04-pupil',[0,0,43,0]]]){
+                await p.evaluate(args=>window.masterEngine.draw(...args),args);
+                const shot=await c.screenshot({path:'master-output/'+name+'.png'});
+                if(base.equals(shot))throw Error('No visible change: '+name);
+              }
+              if(errors.length)throw Error(errors.join(';'));
+              console.log('MASTER_BROWSER_PASS');
+            }finally{await browser.close();}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: steps.input.outputs.ready == 'true'
+        with:
+          name: oculus-master-review
+          path: master-output/
+          retention-days: 7
+          if-no-files-found: error

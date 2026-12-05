@@ -71,6 +71,7 @@ const base='http://127.0.0.1:8768/';
  // voice manifest is intentionally stubbed; no audio behavior is certified.
  // This standalone audit builds HTML, not the Blender artifact. Explicitly
  // exercise fallback here; the Pages prepare-corpus job tests the real GLB.
+ await ctx.route(base+'master/oculus-master.js',r=>r.abort());
  await ctx.route(base+'anima/oculus-anima.js',r=>r.abort());
  await ctx.route(base+'vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
  for(const lang of ['fr','en']){

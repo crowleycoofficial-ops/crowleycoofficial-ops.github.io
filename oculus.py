@@ -114,7 +114,7 @@ def render(l,motto=None):
       '<text class="oculus-display-letter" x="26" y="33" fill="#F0EEE8" font-size="22">OCULUS / X</text>',
       '<rect x="0" y="510" width="720" height="55" fill="#08090B"/><text class="oculus-display-letter" x="360" y="529" text-anchor="middle" fill="#F0EEE8" font-size="16">NI PRIÈRE, NI LIMITE.</text><text class="oculus-display-letter" x="360" y="550" text-anchor="middle" fill="#F0EEE8" font-size="15">NOUS FORGEONS LES DIEUX QUE MARS REDOUTE.</text>',
       '</svg>',
-      '<figcaption class="oculus-caption"><span>OCULUS · ANIMA</span>',
+      '<figcaption class="oculus-caption"><span data-oculus-render-status="" role="status">OCULUS · ANIMA</span>',
       '<button class="oculus-toggle" type="button" data-oculus-toggle hidden aria-pressed="false">',
       'Immobiliser le regard' if l=="fr" else 'Freeze gaze',
       '</button>',
