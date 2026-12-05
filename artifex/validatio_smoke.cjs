@@ -69,7 +69,7 @@ const base='http://127.0.0.1:8768/';
  }
  // Home console: the PR build does not contain generated audio, so the
  // voice manifest is intentionally stubbed; no audio behavior is certified.
- await page.route('**/vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
+ await ctx.route(base+'vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
  for(const lang of ['fr','en']){
   await visit(lang+'/');
   const panel=page.locator('[data-oculus]');
