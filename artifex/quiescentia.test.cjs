@@ -15,7 +15,8 @@ test('optical viewport lazy mount, idle, sleep, resident wake and page lifecycle
  const doc={...events(),hidden:false,documentElement:{...events(),lang:'fr'},querySelector:()=>null,querySelectorAll:s=>s==='[data-oculus]'?[panel]:[]};
  const win={...events(),innerWidth:1000,innerHeight:800,matchMedia:q=>({...events(),matches:q.includes('pointer')})};
  const engine={isReady:()=>true,draw(){draws++;return true}};
- const ctx={document:doc,window:win,performance:{now:()=>now},requestAnimationFrame:f=>{queue.set(++id,f);return id},cancelAnimationFrame:i=>queue.delete(i),IntersectionObserver:class{constructor(f){observer=f}observe(el){observed=el}},loadMock:async()=>({mount:async()=>{mounts++;return engine}})};
+ const timers=new Map();let timerId=0;
+ const ctx={setTimeout:f=>{timers.set(++timerId,f);return timerId},clearTimeout:i=>timers.delete(i),document:doc,window:win,performance:{now:()=>now},requestAnimationFrame:f=>{queue.set(++id,f);return id},cancelAnimationFrame:i=>queue.delete(i),IntersectionObserver:class{constructor(f){observer=f}observe(el){observed=el}},loadMock:async()=>({mount:async()=>{mounts++;return engine}})};
  vm.runInNewContext(source.replace(expr,'loadMock()'),ctx);
  const flush=()=>new Promise(setImmediate);
  const show=v=>{onscreen=v;observer([{isIntersecting:v,intersectionRatio:v?1:0}])};
@@ -32,4 +33,8 @@ test('optical viewport lazy mount, idle, sleep, resident wake and page lifecycle
  win.fire('pagehide');assert.equal(panel.dataset.oculusPower,'HIBERNATIO');win.fire('pageshow');assert.equal(panel.dataset.oculusPower,'VIGILIA');assert.equal(mounts,1);
  win.fire('pointermove',{pointerType:'mouse',clientX:650,clientY:100});for(let i=0;i<240;i++)tick();
  assert.equal(queue.size,0);assert.equal(panel.dataset.oculusPower,'VIGILIA');
+ assert.equal(timers.size,1);
+ const [timer,callback]=[...timers.entries()][0];timers.delete(timer);callback();assert.equal(queue.size,1);
+ for(let i=0;i<20;i++)tick();assert.equal(queue.size,0);assert.equal(timers.size,1);
+ show(false);assert.equal(timers.size,0);assert.equal(queue.size,0);
 });
