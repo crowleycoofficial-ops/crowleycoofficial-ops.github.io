@@ -9,7 +9,7 @@ const nameOf=s=>String(s||'').replace(/[\s_]+/g,' ').toLowerCase();
 export async function mount(panel){
  const canvas=panel.querySelector('[data-oculus-model]');
  if(!canvas)throw Error('Missing model canvas');
- const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'low-power'});
+ const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
  renderer.setPixelRatio(1);
  renderer.setSize(canvas.width,canvas.height,false);
  renderer.outputColorSpace=THREE.SRGBColorSpace;
@@ -43,7 +43,9 @@ export async function mount(panel){
    if(!match)throw Error('Missing GLB node: '+n);return match;
   };
   const pivot=named('OPTICAL_PIVOT'),cyber=named('BIONIC_ASSEMBLY');
-  const upper=named('Upper lid'),lower=named('Lower lid'),globe=named('Organic globe');
+  const upper=named('Upper lid'),lower=named('Lower lid'),globe=named('Organic globe'),pupil=named('PUPIL_APERTURE');
+  const apertures=[];pupil.traverse(o=>{if(o.isMesh&&o.morphTargetInfluences?.length)apertures.push({o,idx:o.morphTargetDictionary?.Dilate??0});});
+  if(!apertures.length)throw Error('Pupil dilation morph missing');
   const morphs=[upper,lower].flatMap(root=>{
    const out=[];root.traverse(o=>{
     if(o.isMesh&&o.morphTargetInfluences?.length){
@@ -52,6 +54,7 @@ export async function mount(panel){
    });if(!out.length)throw Error('Lid morph missing');return out;
   });
   const changing=[],emitters=new Set();
+  const ease=(a,b,t)=>THREE.MathUtils.smoothstep(t,a,b);
   for(const root of [upper,lower,globe])root.traverse(o=>{
    if(!o.isMesh)return;
    const mats=Array.isArray(o.material)?o.material:[o.material];
@@ -77,14 +80,16 @@ export async function mount(panel){
    target.set(dx,dy,Math.sqrt(Math.max(.01,1-dx*dx-dy*dy))).normalize();
    pivot.quaternion.setFromUnitVectors(from,target);
    for(const {o,idx} of morphs)o.morphTargetInfluences[idx]=b;
+   for(const {o,idx} of apertures)o.morphTargetInfluences[idx]=clamp((r-23)/30,0,1);
    // Retract protruding optical parts during lid closure to avoid clipping.
-   const exposed=m*(1-b);
+   const exposed=ease(.25,1,m)*(1-b);
    cyber.visible=exposed>.015;
    cyber.scale.setScalar(Math.max(.001,exposed));
    for(const {m:mat,base,rough,metal:initial,globe:eye} of changing){
-    mat.color.copy(base).lerp(eye?darkMetal:metal,m);
-    mat.metalness=THREE.MathUtils.lerp(initial,eye?.68:.88,m);
-    mat.roughness=THREE.MathUtils.lerp(rough,eye?.21:.28,m);
+    const phase=eye?ease(.05,.70,m):ease(.35,1,m);
+    mat.color.copy(base).lerp(eye?darkMetal:metal,phase);
+    mat.metalness=THREE.MathUtils.lerp(initial,eye?.68:.88,phase);
+    mat.roughness=THREE.MathUtils.lerp(rough,eye?.21:.28,phase);
    }
    for(const mat of emitters)mat.emissiveIntensity=1.25+v*2.7;
    renderer.render(scene,camera);
