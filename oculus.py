@@ -3,14 +3,14 @@ from html import escape
 import json
 from pathlib import Path
 
-def render(l,motto=None):
+def render(l,motto=None,preview=True):
     if motto is None:
         motto=json.loads(Path(__file__).with_name('portal.json').read_text(encoding='utf-8'))['motto']
     parts=['<figure class="oculus-panel oculus-terminal" data-oculus data-optical-terminal="true" data-rendering="3d">',
       '<svg class="oculus-art" viewBox="0 0 720 565" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">',
       '<rect width="720" height="510" fill="#030405"/>',
       '<g class="oculus-loading" data-oculus-loading="">',
-      '<image data-oculus-preview="" href="../master/oculus-preview.jpg" x="0" y="0" width="720" height="510" preserveAspectRatio="xMidYMid meet"/>',
+      '<image data-oculus-preview="" href="../master/oculus-preview.jpg" x="0" y="0" width="720" height="510" preserveAspectRatio="xMidYMid meet"/>' if preview else '',
       '<rect x="16" y="466" width="688" height="34" rx="4" fill="#030405" fill-opacity="0.88"/>',
       '<text x="360" y="488" text-anchor="middle" fill="#b5c7d0" font-family="system-ui,sans-serif" font-size="16" data-oculus-loading-text="">',
       'Chargement du modèle 3D…' if l=="fr" else 'Loading the 3D model…',
@@ -74,6 +74,7 @@ def selftest():
         assert preview.get('href')=='../master/oculus-preview.jpg'
         assert preview.get('width')=='720' and preview.get('height')=='510'
         assert any(preview in list(e) for e in root.iter() if 'data-oculus-loading' in e.attrib)
+        assert 'data-oculus-preview' not in render(l,preview=False)
         assert html==render(l)
         assert "data-oculus-model" in svg and 'data-rendering="3d"' in html
         assert "INTELLIGENTIA ARTIFICIALIS" not in svg
