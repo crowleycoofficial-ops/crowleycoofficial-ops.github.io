@@ -36,7 +36,7 @@ $('load').addEventListener('click',()=>{
    if(worker!==current)return;
    if(d.type==='progress'){$('progress').value=Math.min(100,Math.max(0,d.value));set('status',d.file+' · '+Math.round(d.value)+' %');}
    else if(d.type==='ready'){clearTimer();state('ready');status('COGNITIO opérationnel / CPU local','COGNITIO online / local CPU');}
-   else if(d.type==='answer'){clearTimer();set('answer',d.text);set('metrics',d.seconds.toFixed(1)+' s · 0 '+tr('token facturé','billed tokens'));state('ready');status('Canal ouvert','Channel open');}
+   else if(d.type==='answer'){clearTimer();set('answer',d.text);$('answer').dataset.source=d.source;set('metrics',d.seconds.toFixed(1)+' s · 0 '+tr('token facturé','billed tokens')+' · '+(d.source==='generated'?tr('Réplique générée localement','Locally generated line'):tr('Réplique scénarisée de secours','Scripted fallback')));state('ready');status('Canal ouvert','Channel open');}
    else if(d.type==='error')fail(d.message);
   };
   worker.postMessage({type:'load'});
