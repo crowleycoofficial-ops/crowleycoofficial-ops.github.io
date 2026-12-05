@@ -4,6 +4,7 @@ on:
     branches: [oculus-master-animation]
     paths: ['oculus-master.part*','artifex/assemble_master.py','artifex/oculus-master.js','artifex/master-review.html','.github/workflows/oculus-master.yml']
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
 jobs:
@@ -20,8 +21,8 @@ jobs:
           for i in 01 02 03 04; do
             if ! test -f "oculus-master.part$i"; then
               echo "ready=false" >> "$GITHUB_OUTPUT"
-              echo "::notice::Awaiting complete master upload"
-              exit 0
+              echo "::error::Missing required master upload part $i"
+              exit 1
             fi
           done
           echo "ready=true" >> "$GITHUB_OUTPUT"
