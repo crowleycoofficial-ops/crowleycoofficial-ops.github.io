@@ -207,3 +207,23 @@ test('EXPANSIO preserves baseline and validates expanded sources and concepts',(
  assert.equal(snapshot.sources.filter(s=>s.status==='ok').length,9);
  assert.equal(Y.compose(cards,graph,'xyzzy plover','fr').status,'abstain');
 });
+
+test('CONVERGENTIA exchange retains metadata provenance and excludes evidence promotion',()=>{
+ const crypto=require('node:crypto');
+ const raw=fs.readFileSync('site/convergentia/exchange.json'),x=JSON.parse(raw);
+ const m=JSON.parse(fs.readFileSync('site/convergentia/manifest.json','utf8'));
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),m.sha256);
+ assert.equal(raw.length,m.bytes);
+ assert.equal(x.source.commit,m.upstream_commit);
+ assert.equal(x.source.git_blob_sha1,m.upstream_git_blob_sha1);
+ assert.equal(x.source.raw_sha256,m.upstream_raw_sha256);
+ assert.equal(x.record_kind,'aggregate-metadata');assert.equal(x.promotion,'not-evidence-or-training');
+ assert.equal(x.total,73);assert.equal(x.successful_sources,9);
+ assert.equal(x.sources.reduce((a,s)=>a+s.total,0),x.total);
+ const timeout=x.sources.find(s=>s.source==='europepmc');
+ assert.equal(timeout.received,null);assert.equal(timeout.total,6);
+ for(const s of x.sources)assert.deepEqual(Object.keys(s).sort(),['added','http','received','response_sha256','source','status','total'].sort());
+ const baseline=JSON.parse(fs.readFileSync('site/memoria/cards.json','utf8'));
+ const expanded=JSON.parse(fs.readFileSync('site/expansio/memory/cards.json','utf8'));
+ assert.equal(baseline.cards.length,36);assert.equal(expanded.cards.length,54);
+});
