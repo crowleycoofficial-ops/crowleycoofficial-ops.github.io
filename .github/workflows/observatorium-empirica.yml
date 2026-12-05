@@ -1,0 +1,26 @@
+name: Observatorium EMPIRICA
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_empirica.py'
+      - 'data/observatorium/empirica-*.json'
+      - '.github/workflows/observatorium-empirica.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - run: python3 scripts/observatorium_empirica.py --dataset data/observatorium/empirica-pontius-v1.json --output "$RUNNER_TEMP/empirica"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: empirica-pontius-benchmark
+          path: ${{ runner.temp }}/empirica/
+          retention-days: 30
+          if-no-files-found: warn
