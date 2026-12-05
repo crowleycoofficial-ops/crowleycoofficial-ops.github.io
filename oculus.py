@@ -149,6 +149,8 @@ def render(l,motto=None):
       'Bibliothèque' if l=="fr" else 'Library',
       '</a></p><p><a href="../orchestratio/',l,'.html">',
       'ORCHESTRATIO / Centre documentaire et scientifique' if l=="fr" else 'ORCHESTRATIO / Scientific and documentary centre',
+      '</a></p><p><a href="../consummatio/',l,'.html">',
+      'OCULUS v1.0 / Inventaire et limites' if l=="fr" else 'OCULUS v1.0 / Inventory and limitations',
       '</a></p><details><summary>',
       'Accès direct aux laboratoires' if l=="fr" else 'Direct laboratory links',
       '</summary><p><a href="../cognitio/#',l,'">',

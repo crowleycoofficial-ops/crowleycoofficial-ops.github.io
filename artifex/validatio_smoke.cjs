@@ -1,0 +1,80 @@
+/* VALIDATIO: real Chromium navigation of existing educational modules, offline model path.
+   No live collection, neural download or external publication examination. */
+'use strict';
+const {chromium}=require('../.validatio-test/node_modules/playwright-core');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const base='http://127.0.0.1:8768/';
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+ try{
+ const ctx=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
+ const requests=[],errors=[],failures=[],checks=[];
+ ctx.on('request',r=>requests.push({url:r.url(),method:r.method()}));
+ ctx.on('response',r=>{if(r.status()>=400&&!r.url().endsWith('/favicon.ico'))failures.push(r.url()+' '+r.status());});
+ await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+ const page=await ctx.newPage();page.on('pageerror',e=>errors.push(String(e)));
+ async function visit(route){
+  const res=await page.goto(base+route);assert.ok(res?.ok(),route);
+ }
+ async function ready(){await page.waitForFunction(()=>!document.querySelector('#ask').disabled);}
+ async function query(input,q,expected){
+  await page.locator(input).fill(q);await page.locator('#ask').click();
+  assert.ok((await page.locator('#results').textContent()).includes(expected),q);
+ }
+ for(const lang of ['fr','en']){
+  const fr=lang==='fr';
+  await visit('orchestratio/'+lang+'.html');
+  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+  assert.equal(await page.locator('article').count(),11);
+  const links=await page.locator('article a').evaluateAll(ns=>ns.map(n=>n.href));
+  for(const url of links){
+   assert.ok(url.startsWith(base));
+   const res=await ctx.request.get(url.split('#')[0]);assert.ok(res.ok(),url);
+  }
+  checks.push(lang+':directory-11-routes');
+  await visit('memoria/#'+lang);await page.reload();await ready();
+  await query('#question',fr?'données manquantes zéro':'missing data zero','LF-NOT-062');
+  checks.push(lang+':memoria');
+  await visit('semantica/#'+lang);await page.reload();await ready();
+  await page.locator('#query').fill(fr?'absence de mesure':'missing measurement');await page.locator('#ask').click();
+  assert.equal(await page.locator('#choose').inputValue(),'missing');
+  assert.ok(await page.locator('#results a').count()>0);
+  checks.push(lang+':semantica');
+  await visit('synthesis/#'+lang);await page.reload();await ready();
+  await query('#query',fr?'absence de mesure':'missing measurement','LF-NOT-062');
+  assert.equal(await page.locator('#rank').isDisabled(),true);
+  await query('#query','xyzzy plover',fr?'Impossible de conclure':'No conclusion');
+  checks.push(lang+':synthesis-abstention');
+  await visit('expansio/#'+lang);await page.reload();await ready();
+  await query('#query',fr?'identifiant stable':'stable identifier','LF-NOT-044');
+  assert.equal(await page.locator('#load').isDisabled(),true);
+  await page.waitForFunction(()=>document.querySelector('#miner-status').textContent.includes('73'));
+  checks.push(lang+':expansio-observatory');
+  await visit('critica/#'+lang);await page.reload();
+  await page.waitForFunction(()=>document.querySelector('#results').querySelectorAll('details').length===18);
+  checks.push(lang+':critica');
+  for(const [route,n] of [['dialectica',4],['episteme',5],['logica',8],['inferentia',7]]){
+   await visit(route+'/'+lang+'.html');
+   assert.equal(await page.locator('html').getAttribute('lang'),lang);
+   assert.equal(await page.locator('article').count(),n);
+   checks.push(lang+':'+route);
+  }
+ }
+ // Alter a single byte in a response while keeping the original manifest.
+ // The UI must fail closed instead of displaying unverified passages.
+ await page.route('**/memoria/cards.json',async route=>{
+  const res=await route.fetch();const body=await res.text();
+  await route.fulfill({response:res,body:body+' '});
+ });
+ await visit('memoria/#fr');await page.reload();
+ await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('intégrité non vérifiée'));
+ assert.equal(await page.locator('#ask').isDisabled(),true);
+ checks.push('tampered-memory-rejected');
+ assert.deepEqual(errors,[]);assert.deepEqual(failures,[]);
+ assert.ok(requests.every(r=>r.url.startsWith(base)&&r.method==='GET'));
+ const result={schema:'oculus.validatio.browser.v1',browser:browser.version(),viewport:[390,844],checks,request_count:requests.length,external_requests:0,page_errors:0,http_errors:0,scope:'Local educational module navigation and interactions; no neural inference, audio or visual-quality certification.'};
+ fs.mkdirSync('validatio-output',{recursive:true});fs.writeFileSync('validatio-output/browser.json',JSON.stringify(result,null,2)+'\n');
+ console.log('VALIDATIO_BROWSER_PASS',JSON.stringify(result));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1)});

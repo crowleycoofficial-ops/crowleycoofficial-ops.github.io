@@ -369,3 +369,20 @@ test('OPTIMIZATIO prepared search preserves source identity and ranking',()=>{
   }
  }
 });
+
+test('CONSUMMATIO identifies version and rechecks existing report bytes',()=>{
+ const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+ const raw=fs.readFileSync('site/consummatio/release.json'),r=JSON.parse(raw);
+ const m=JSON.parse(fs.readFileSync('site/consummatio/manifest.json','utf8'));
+ assert.equal(r.version,'1.0.0');assert.equal(r.status,'build-inventory-only');
+ assert.equal(m.sha256,hash(raw));assert.equal(m.bytes,raw.length);
+ assert.equal(r.reports.length,11);assert.equal(r.dependencies.length,10);
+ assert.equal(r.promotion,'none');
+ assert.equal(r.directory_sha256,hash(fs.readFileSync('site/orchestratio/release.json')));
+ for(const x of r.reports){const b=fs.readFileSync('site/'+x.path);assert.equal(hash(b),x.sha256);assert.equal(b.length,x.bytes);}
+ assert.deepEqual(r.counts,{reference_passages:36,expanded_passages:54,expanded_concepts:22,expanded_relations:17,dialectica_cases:4,episteme_claims:5,episteme_events:10,logica_cases:8,inferentia_cases:7,metadata_count:73});
+ for(const lang of ['fr','en']){
+  assert.ok(fs.readFileSync('site/consummatio/'+lang+'.html','utf8').includes('OCULUS v1.0.0'));
+  assert.ok(fs.readFileSync('site/'+lang+'/index.html','utf8').includes('../consummatio/'+lang+'.html'));
+ }
+});
