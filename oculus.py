@@ -9,10 +9,12 @@ def render(l):
       '<svg class="oculus-art" viewBox="0 0 720 510" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">',
       '<defs>',
       '<radialGradient id="oculus-ground"><stop stop-color="#33302C"/><stop offset="1" stop-color="#0F0E0C"/></radialGradient>',
-      '<linearGradient id="oculus-frame" x2="0.8" y2="1"><stop stop-color="#8F8468"/><stop offset=".18" stop-color="#33302C"/><stop offset=".52" stop-color="#191714"/><stop offset=".82" stop-color="#65351E"/><stop offset="1" stop-color="#0F0E0C"/></linearGradient>',
-      '<radialGradient id="oculus-sclera"><stop stop-color="#E8DCC0"/><stop offset=".65" stop-color="#B28A6B"/><stop offset="1" stop-color="#571114"/></radialGradient>',
-      '<radialGradient id="oculus-iris"><stop stop-color="#0F0E0C"/><stop offset=".33" stop-color="#2E0809"/><stop offset=".52" stop-color="#A97E2F"/><stop offset=".83" stop-color="#65351E"/><stop offset="1" stop-color="#191714"/></radialGradient>',
-      '<clipPath id="oculus-aperture"><path d="M157 242Q360 92 563 242Q360 390 157 242Z"/></clipPath>',
+      '<linearGradient id="oculus-frame" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#8F8468"/><stop offset=".18" stop-color="#33302C"/><stop offset=".52" stop-color="#191714"/><stop offset=".82" stop-color="#65351E"/><stop offset="1" stop-color="#0F0E0C"/></linearGradient>',
+      '<radialGradient id="oculus-sclera" cx="47%" cy="37%" r="62%"><stop stop-color="#E8DCC0"/><stop offset=".42" stop-color="#D2C6AD"/><stop offset=".72" stop-color="#917E67"/><stop offset=".9" stop-color="#54352E"/><stop offset="1" stop-color="#231210"/></radialGradient>',
+      '<radialGradient id="oculus-iris"><stop stop-color="#080706"/><stop offset=".37" stop-color="#32160F"/><stop offset=".48" stop-color="#8F5933"/><stop offset=".6" stop-color="#C3995E"/><stop offset=".74" stop-color="#80614B"/><stop offset=".91" stop-color="#3D2D24"/><stop offset="1" stop-color="#100D0C"/></radialGradient>',
+      '<linearGradient id="oculus-lid" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#100D0C" stop-opacity=".97"/><stop offset=".23" stop-color="#3A1E10" stop-opacity=".7"/><stop offset=".53" stop-color="#3A1E10" stop-opacity="0"/><stop offset=".8" stop-color="#3A1E10" stop-opacity=".1"/><stop offset="1" stop-color="#160B09" stop-opacity=".85"/></linearGradient>',
+      '<radialGradient id="oculus-glass" cx="34%" cy="20%" r="80%"><stop stop-color="#E8DCC0" stop-opacity=".16"/><stop offset=".48" stop-color="#E8DCC0" stop-opacity="0"/><stop offset="1" stop-color="#080706" stop-opacity=".25"/></radialGradient>',
+      '<clipPath id="oculus-aperture"><path d="M157 242C248 125 460 124 563 242C462 338 256 342 157 242Z"/></clipPath>',
       '<filter id="oculus-grain"><feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" seed="41" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>',
       '</defs>',
       '<rect width="720" height="510" fill="url(#oculus-ground)"/>',
@@ -44,16 +46,36 @@ def render(l):
         y=r.uniform(164,320)
         parts.append(f'<path d="M{x:.1f} {y:.1f}Q{cx+side*100:.1f} {y+r.uniform(-35,35):.1f} {cx+side*r.uniform(61,95):.1f} {cy+r.uniform(-40,40):.1f}" fill="none" stroke="#571114" stroke-width=".7" opacity=".38"/>')
     parts+=['<g data-oculus-iris="">','<circle cx="360" cy="241" r="85" fill="url(#oculus-iris)" stroke="#191714" stroke-width="4"/>']
-    for i in range(190):
-        t=2*pi*i/190
-        a=r.uniform(38,57); b=r.uniform(65,83); twist=r.uniform(-.1,.1)
+    # Radial fibres have dark troughs and broken pigment highlights.
+    for i in range(384):
+        t=2*pi*i/384
+        a=r.uniform(29,60); b=r.uniform(65,83); twist=r.uniform(-.22,.22)
         parts.append(f'<path d="M{cx+a*cos(t):.2f} {cy+a*sin(t):.2f}Q{cx+66*cos(t+twist):.2f} {cy+66*sin(t+twist):.2f} {cx+b*cos(t):.2f} {cy+b*sin(t):.2f}" fill="none" stroke="{["#D9B45A","#571114","#B28A6B","#33302C","#E8DCC0"][i%5]}" stroke-width="{r.uniform(.35,1.3):.2f}" opacity="{r.uniform(.2,.8):.2f}"/>')
-    parts+=['<circle cx="360" cy="241" r="35" fill="#080706" stroke="#2E0809" stroke-width="3"/>',
-      '<ellipse cx="339" cy="219" rx="8" ry="3" fill="#E8DCC0" opacity=".72" transform="rotate(-32 339 219)"/>',
-      '</g></g>',
-      '<path d="M157 242Q360 92 563 242Q360 390 157 242Z" fill="none" stroke="#191714" stroke-width="5"/>',
-      '<rect width="720" height="510" filter="url(#oculus-grain)" opacity=".07" pointer-events="none"/>',
-      '<text x="26" y="33" fill="#B28A6B" font-size="12" font-family="monospace" letter-spacing="3">OCULUS / I</text>',
+    # An irregular collarette and interrupted contraction furrows.
+    for j in range(3):
+        points=[]
+        for i in range(97):
+            t=2*pi*i/96
+            radius=44+j*12+2.6*sin(11*t+j)+1.8*sin(19*t-j)
+            points.append(f'{cx+radius*cos(t):.2f},{cy+radius*sin(t):.2f}')
+        parts.append(f'<polygon points="{" ".join(points)}" fill="none" stroke="#160F0C" stroke-width="{1.3-j*.2}" opacity=".72" stroke-dasharray="4 2 11 3"/>')
+    parts+=['<circle cx="360" cy="241" r="83" fill="none" stroke="#160E0B" stroke-width="5" opacity=".75"/>',
+      '<circle data-oculus-pupil="" cx="360" cy="241" r="31" fill="#080706" stroke="#2E0809" stroke-width="2"/>',
+      '</g>',
+      '<rect x="151" y="130" width="420" height="220" fill="url(#oculus-lid)" pointer-events="none"/>',
+      '<rect x="151" y="130" width="420" height="220" fill="url(#oculus-glass)" pointer-events="none"/>',
+      '<path d="M253 190Q311 144 391 164Q330 150 270 204Z" fill="#E8DCC0" opacity=".16"/>',
+      '<ellipse cx="333" cy="211" rx="13" ry="6" fill="#F0E5D2" opacity=".8" transform="rotate(-27 333 211)"/>',
+      '<ellipse cx="349" cy="218" rx="4" ry="2" fill="#E8DCC0" opacity=".55"/>',
+      '<path d="M180 248Q354 346 533 259" fill="none" stroke="#C08B66" stroke-width="1.6" opacity=".62"/>',
+      '</g>',
+      '<path d="M157 242C248 125 460 124 563 242C462 338 256 342 157 242Z" fill="none" stroke="#191714" stroke-width="5"/>',
+      '<path d="M145 237C240 111 469 110 576 237" fill="none" stroke="#080706" stroke-width="11" stroke-linecap="round"/>',
+      '<path d="M146 235C240 117 468 116 574 235" fill="none" stroke="#B28A6B" stroke-width="2.4" opacity=".73"/>',
+      '<path d="M154 250C253 357 467 354 567 250" fill="none" stroke="#3A1E10" stroke-width="9"/>',
+      '<path d="M160 252C259 347 465 346 559 252" fill="none" stroke="#C08B66" stroke-width="1.8" opacity=".76"/>',
+      '<rect width="720" height="510" filter="url(#oculus-grain)" opacity=".055" pointer-events="none"/>',
+      '<text x="26" y="33" fill="#B28A6B" font-size="12" font-family="monospace" letter-spacing="3">OCULUS / II</text>',
       '<text x="360" y="476" text-anchor="middle" fill="#CFC2A3" font-family="Georgia,serif" font-size="17" letter-spacing="5">INTELLIGENTIA ARTIFICIALIS</text>',
       '</svg>',
       '<figcaption class="oculus-caption"><span>OCULUS · AGI / SINGULARITAS</span>',
@@ -72,6 +94,7 @@ def selftest():
         svg=html[html.index("<svg"):html.index("</svg>")+6]
         root=ET.fromstring(svg)
         assert len([e for e in root.iter() if "data-oculus-iris" in e.attrib])==1
+        assert len([e for e in root.iter() if "data-oculus-pupil" in e.attrib])==1
         assert html==render(l)
         assert "data-oculus-toggle" in html
     print("PASS: OCULUS deterministic SVG, single movable iris, bilingual control.")
