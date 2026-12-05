@@ -147,6 +147,8 @@ def render(l,motto=None):
       'Catalogue des ouvrages' if l=="fr" else 'Book catalogue',
       '</a> · <a href="library/">',
       'Bibliothèque' if l=="fr" else 'Library',
+      '</a></p><p><a href="../cognitio/#',l,'">',
+      'COGNITIO / Laboratoire neuronal local' if l=="fr" else 'COGNITIO / Local neural laboratory',
       '</a></p></section></figure>']
     return "".join(parts)
 
