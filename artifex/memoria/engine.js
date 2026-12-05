@@ -27,7 +27,35 @@ function search(cards,query,lang='fr',limit=3){
  }).filter(x=>x.hits>=Math.min(2,q.length)&&x.hits/q.length>=.45).sort((a,b)=>b.score-a.score||b.hits-a.hits||a.c.id.localeCompare(b.c.id));
  return ranked.slice(0,Math.min(5,Math.max(1,limit))).map(x=>x.c);
 }
-const api={validate,search,terms};
+// Prepared index for the fixed, verified educational snapshot and one language.
+// No query cache, persistence, expansion of the corpus or ranking changes.
+// Rebuild after replacing the snapshot; source objects remain the originals.
+function prepare(cards,lang='fr'){
+ if(!Array.isArray(cards)||![36,54].includes(cards.length)||!['fr','en'].includes(lang))throw Error('Prepared snapshot');
+ const postings=new Map();
+ function add(term,i,weight){
+  let list=postings.get(term);
+  if(!list){list=new Map();postings.set(term,list);}
+  list.set(i,(list.get(i)||0)+weight);
+ }
+ cards.forEach((c,i)=>{
+  for(const t of terms(c.title[lang]+' '+c.heading[lang]+' '+c.keywords[lang]))add(t,i,3);
+  for(const t of terms(c.text[lang]))add(t,i,1);
+ });
+ return function preparedSearch(query,limit=3){
+  if(typeof query!=='string'||query.length>240)return [];
+  const q=terms(query);if(!q.length)return [];
+  const hits=new Map();
+  for(const t of q)for(const [i,weight] of postings.get(t)||[]){
+   let r=hits.get(i);if(!r){r={c:cards[i],score:0,hits:0};hits.set(i,r);}
+   r.score+=weight;r.hits++;
+  }
+  return [...hits.values()].filter(x=>x.hits>=Math.min(2,q.length)&&x.hits/q.length>=.45)
+   .sort((a,b)=>b.score-a.score||b.hits-a.hits||a.c.id.localeCompare(b.c.id))
+   .slice(0,Math.min(5,Math.max(1,limit))).map(x=>x.c);
+ };
+}
+const api={validate,search,terms,prepare};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 else root.Memoria=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
