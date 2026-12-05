@@ -1,0 +1,31 @@
+name: Observatorium REDACTIO
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_redactio.py'
+      - '.github/workflows/observatorium-redactio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - name: Replay pinned first real scientific archive
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/observatorium-memory
+          git worktree add --detach "$RUNNER_TEMP/redactio-memory" dfbe47da4fce57c303cee6981ac093d40fe2b694
+          python3 scripts/observatorium_redactio.py --memory "$RUNNER_TEMP/redactio-memory" --output "$RUNNER_TEMP/redactio-real"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        with:
+          name: redactio-real-review-packets
+          path: ${{ runner.temp }}/redactio-real/
+          retention-days: 30
+          if-no-files-found: error
