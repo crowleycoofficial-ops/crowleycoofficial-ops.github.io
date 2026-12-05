@@ -752,10 +752,6 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 @media print{.oculus-toggle{display:none!important}.oculus-note,.oculus-caption{color:#111;}}
 
 /* OCULUS V: replace the complete painted scene only when WebGL is ready. */
-.oculus-webgl{visibility:hidden;pointer-events:none;}
-.oculus-webgl-ready .oculus-webgl{visibility:visible;}
-.oculus-webgl-ready [data-oculus-fallback]{visibility:hidden;}
-@media print{.oculus-webgl-ready .oculus-webgl{visibility:hidden;}.oculus-webgl-ready [data-oculus-fallback]{visibility:visible;}}
 
 /* OCULUS VI: restrained cybernetic controls within the central SANCTUM palette. */
 .oculus-voice-status{margin:0;padding:.6rem .8rem;font-size:.86rem;color:#BCEFFF;background:#101A23;border-top:1px solid #293F52;}
@@ -782,8 +778,6 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 /* ANIMA: WebGL2 model layer is only revealed after successful render. */
 .oculus-model{visibility:hidden;pointer-events:none;}
 .oculus-model-ready .oculus-model{visibility:visible;}
-.oculus-model-ready .oculus-webgl,.oculus-model-ready [data-oculus-fallback]{visibility:hidden;}
-@media print{.oculus-model-ready .oculus-model{visibility:hidden;}.oculus-model-ready [data-oculus-fallback]{visibility:visible;}}
 
 /* OCULUS v1.1: compact optical terminal, no legacy model overlay. */
 .hero:has(.oculus-terminal){align-items:start;}
@@ -807,3 +801,7 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 /* MASTER: gothic title, readable monumental capitals for the motto. */
 .oculus-display-letter{font-family:'Pirata One',Georgia,serif;letter-spacing:1.5px;}
 .oculus-motto-letter{font-family:Cinzel,Georgia,serif;font-weight:600;letter-spacing:.65px;}
+
+/* MASTER only: a neutral loading panel, never the retired eye. */
+.oculus-model-ready [data-oculus-loading]{visibility:hidden;}
+@media print{.oculus-model-ready .oculus-model{visibility:hidden;}.oculus-model-ready [data-oculus-loading]{visibility:visible;}}
