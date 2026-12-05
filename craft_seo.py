@@ -1,4 +1,5 @@
 """Portfolio publishing and documentary craft SEO. Original assets remain byte-identical."""
+import museum_ui
 import hashlib,io,re,unicodedata
 from html import escape as h
 from PIL import Image,ImageOps
@@ -76,7 +77,10 @@ def portfolio(l,t,d,local):
     for i,a in enumerate(items):
         m=a['_seo']; title=h(a['title'][l])
         detail=f'<p><a href="{h(local(d,l+"/"+a["_heritage_route"]))}">{"Fiche documentaire" if fr else "Documentary record"} ↗</a></p>' if a.get('_heritage_route') else ''
-        figures.append(f'<figure class="museum-card" id="{h(m["anchor"])}" data-portfolio-record>{image_markup(l,a,d,local,i==0)}<figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p><p class="muted">{h(a["credit"])} · {h(a["rights"][l])}</p>{detail}</figcaption></figure>')
+        photo=image_markup(l,a,d,local,i==0)
+        art=museum_ui.enabled(t["slug"])
+        if art: photo=museum_ui.mount(l,photo,local(d,m["path"]))
+        figures.append(f'<figure class="museum-card{(" museum-exhibit" if art else "")}" id="{h(m["anchor"])}" data-portfolio-record>{photo}<figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p><p class="muted">{h(a["credit"])} · {h(a["rights"][l])}</p>{detail}</figcaption></figure>')
     title='Réalisations documentées' if fr else 'Documented works'
     label='Filtrer les légendes' if fr else 'Filter captions'
     return f'<section class="section" data-portfolio><h2>{title}</h2><p>{"Les légendes décrivent les éléments documentés ; les matériaux et procédés non confirmés ne sont pas attribués." if fr else "Captions describe documented features; unconfirmed materials and processes are not attributed."}</p><label for="portfolio-query">{label}</label><input id="portfolio-query" type="search" data-portfolio-query><p role="status" data-portfolio-count>{len(items)}</p><div class="museum-grid">{"".join(figures)}</div></section>'
