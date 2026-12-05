@@ -182,6 +182,8 @@ function cacheChassis(renderer,scene,camera,canvas,fixed,eye,material){
   material.emissiveIntensity=2.18;renderTo(high);staticPasses++;
   const gl=renderer.getContext();
   if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Incomplete cache target');
+ }catch(e){
+  low.dispose();high.dispose();moving.dispose();shader.dispose();quad.children[0].geometry.dispose();throw e;
  }finally{
   renderer.setRenderTarget(null);eye.visible=true;material.emissiveIntensity=.08;
  }
@@ -192,12 +194,15 @@ function cacheChassis(renderer,scene,camera,canvas,fixed,eye,material){
    finally{renderer.setRenderTarget(null);fixed.forEach(o=>o.visible=true);}
    uniforms.voice.value=clamp(v,0,1);renderer.render(quad,screen);
   },
-  inspect:()=>({staticPasses,localTriangles,compositeTriangles:renderer.info.render.triangles})
+  dispose(){low.dispose();high.dispose();moving.dispose();shader.dispose();quad.children[0].geometry.dispose();},
+  inspect:()=>({staticPasses,localTriangles,compositeTriangles:renderer.info.render.triangles,cacheWidth:w,cacheHeight:h})
  };
 }
 
 export async function mount(panel){
  const canvas=panel.querySelector('[data-oculus-model]');
+ const nativeWidth=canvas.width,nativeHeight=canvas.height;
+ const autoAdapt=!panel.hasAttribute('data-anima-test');
  const renderer=new THREE.WebGLRenderer({canvas,antialias:false,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
  renderer.setPixelRatio(1);
  renderer.setSize(canvas.width,canvas.height,false);
@@ -228,8 +233,40 @@ export async function mount(panel){
   light(0xffe6d2,2.1,-3,5,4);light(0x9bd5ff,1.3,3,2,-2);
   let cache=null;
   try{cache=cacheChassis(renderer,scene,camera,canvas,[rig.staticMesh,apex.mesh],mesh,mesh.material);}catch(e){console.warn('OCULUS cache unavailable; using complete MASTER',e);}
+  // ADAPTATIO: retain source geometry and CSS size. Rebuild the fixed
+  // colour/depth cache at the same resolution as the animated geometry.
+  const scales=[1,.8,.6];
+  let quality=0,lastDrawTime=0,lastChange=-Infinity,slow=0,fast=0,transitions=0;
+  function setRenderScale(scale){
+   const next=scales.indexOf(scale);
+   if(next<0||!cache||!ready||renderer.getContext().isContextLost())return false;
+   if(next===quality)return true;
+   const previous=quality;
+   function rebuild(index){
+    renderer.setSize(Math.round(nativeWidth*scales[index]),Math.round(nativeHeight*scales[index]),false);
+    return cacheChassis(renderer,scene,camera,canvas,[rig.staticMesh,apex.mesh],mesh,mesh.material);
+   }
+   cache.dispose();cache=null;
+   try{cache=rebuild(next);if(!cache)throw Error('Adaptive cache unavailable');quality=next;transitions++;}
+   catch(e){
+    console.warn('OCULUS adaptive resolution rollback',e);
+    try{cache=rebuild(previous);}catch{cache=null;}
+    quality=previous;
+    return false;
+   }finally{slow=fast=0;lastChange=performance.now();}
+   return true;
+  }
+  function adapt(now){
+   const dt=now-lastDrawTime;lastDrawTime=now;
+   // Ignore isolated input events, suspended tabs and idle gaps.
+   if(!autoAdapt||!cache||dt<=0||dt>100||now-lastChange<8000){slow=fast=0;return;}
+   slow=dt>22?slow+1:0;fast=dt<18?fast+1:0;
+   if(slow>=45&&quality<scales.length-1)setRenderScale(scales[quality+1]);
+   else if(fast>=120&&quality>0)setRenderScale(scales[quality-1]);
+  }
   function draw(x,y,r,m,b=0,v=0){
    if(!ready||renderer.getContext().isContextLost())return false;
+   adapt(performance.now());
    mesh.morphTargetInfluences[dict.Pupille]=clamp((r-31)/12,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_X]=clamp(x/53,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_Y]=clamp(-y/53,-1,1);
@@ -239,6 +276,6 @@ export async function mount(panel){
   ready=true;draw(0,0,31,0);
   panel.classList.add('oculus-model-ready');
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,transport,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
+  return {draw,setRenderScale,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,transport,renderScale:scales[quality],renderWidth:canvas.width,renderHeight:canvas.height,adaptiveTransitions:transitions,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
  }catch(e){renderer.dispose();env.dispose();throw e}
 }
