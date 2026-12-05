@@ -299,36 +299,53 @@
       "id": "skywatch",
       "name": "SkyWatch AI",
       "status": {
-        "fr": "En développement · présentation conceptuelle",
-        "en": "In development · conceptual overview"
+        "fr": "Références MINERS en accès public",
+        "en": "Public MINERS references"
       },
       "description": {
-        "fr": "Investigation et analyse documentaire des phénomènes aérospatiaux.",
-        "en": "Research and documentary analysis of aerospace phenomena."
+        "fr": "Comparer les observations aux plateformes connues dans les airs, en surface et sous l’eau.",
+        "en": "Compare observations with documented airborne, surface and underwater platforms."
       },
       "details": [
         {
           "title": {
-            "fr": "Objet du programme",
-            "en": "Programme scope"
+            "fr": "À quoi servent les MINERS ?",
+            "en": "What do MINERS do?"
           },
           "body": {
-            "fr": "Un système documentaire consacré aux observations aérospatiales doit distinguer le signal collecté, son enregistrement et l’interprétation qui en est faite. Il doit rendre consultables les sources et les incertitudes associées, sans transformer une absence d’identification en preuve d’une origine extraordinaire.",
-            "en": "An aerospace documentary system should distinguish collected signals, records and interpretations. Sources and associated uncertainty should be inspectable, without converting lack of identification into evidence of an extraordinary origin."
+            "fr": "Les MINERS rassemblent des publications sur les drones aériens (UAV), les véhicules de surface (USV, ASV) et les engins sous-marins (UUV, AUV, ROV et gliders). Le registre permet de retrouver les sources. Le rapport de collecte permet de vérifier quelles familles ont été couvertes.",
+            "en": "MINERS collect publications on aerial drones (UAV), surface vessels (USV, ASV) and underwater vehicles (UUV, AUV, ROV and gliders). Use the registry to find sources and the collection report to check which families were covered."
           }
         },
         {
           "title": {
-            "fr": "Évaluation envisagée",
-            "en": "Evaluation envisaged"
+            "fr": "Comment évaluer une observation ?",
+            "en": "How do you assess an observation?"
           },
           "body": {
-            "fr": "Les critères pertinents comprennent la traçabilité, la qualité des données, la couverture temporelle et la reproductibilité des classifications. Aucun accès opérationnel à des collecteurs ni aucune performance chiffrée ne sont annoncés sur ce portail.",
-            "en": "Relevant criteria include traceability, data quality, temporal coverage and reproducibility of classifications. This portal announces no operational collector access or quantitative performance claims."
+            "fr": "Pour une observation en mer, par exemple, relevez ce qui a été mesuré, puis cherchez des références sur les plateformes du même milieu. Consignez les caractéristiques compatibles, celles qui divergent et celles qui restent inconnues. Si la famille est peu documentée, signalez cette lacune avant de qualifier l’observation d’anormale.",
+            "en": "For a sighting at sea, record what was measured and consult references on platforms in the same environment. Note which features match, which differ and which remain unknown. Flag gaps in coverage before classifying a sighting as anomalous."
           }
         }
       ],
-      "sources": []
+      "sources": [
+        {
+          "label": "MINERS · Français",
+          "url": "/fr/miners/"
+        },
+        {
+          "label": "MINERS · English",
+          "url": "/en/miners/"
+        },
+        {
+          "label": "Registre documentaire / Reference registry",
+          "url": "https://github.com/crowleycoofficial-ops/Lux-Ferox-MINERS/blob/main/observatory/skywatch/registry.json"
+        },
+        {
+          "label": "Rapport de collecte / Collection report",
+          "url": "https://raw.githubusercontent.com/crowleycoofficial-ops/Lux-Ferox-MINERS/main/observatory/skywatch/latest.json"
+        }
+      ]
     },
     {
       "id": "tech-miner",
