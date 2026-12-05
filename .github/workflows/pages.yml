@@ -112,8 +112,22 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true; rm -f anima-output/smoke.html' EXIT
           for i in {1..20}; do curl -fsS http://127.0.0.1:8765/smoke.html >/dev/null && break; sleep 1; done
           chrome=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
-          timeout 90s "$chrome" --headless --no-sandbox --disable-dev-shm-usage --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --virtual-time-budget=30000 --dump-dom http://127.0.0.1:8765/smoke.html > /tmp/anima-smoke.html
-          grep -E '<pre id="result">ANIMA_PASS [0-9,]+</pre>' /tmp/anima-smoke.html || { cat /tmp/anima-smoke.html; exit 1; }
+          npm install --prefix .anima-test --no-audit --no-fund --save-exact playwright-core@1.56.1
+          CHROME_PATH="$chrome" node - <<'JS'
+          const {chromium}=require('./.anima-test/node_modules/playwright-core');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+            try {
+              const page=await browser.newPage();
+              page.on('pageerror',err=>console.error('PAGE ERROR',err));
+              await page.goto('http://127.0.0.1:8765/smoke.html');
+              await page.waitForFunction(()=>document.querySelector('#result').textContent!=='PENDING',{},{timeout:90000});
+              const result=await page.locator('#result').textContent();
+              console.log(result);
+              if(!/^ANIMA_PASS [0-9,]+$/.test(result))throw Error(result);
+            }finally{await browser.close();}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
       - uses: actions/upload-artifact@v4
         with:
           name: anima-${{ github.run_id }}-${{ github.run_attempt }}
