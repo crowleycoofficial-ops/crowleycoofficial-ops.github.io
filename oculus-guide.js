@@ -3,7 +3,7 @@
  'use strict';
  const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae');
  const words=s=>(norm(s).match(/[a-z0-9]+/g)||[]).filter(x=>x.length>2);
- const stop=new Set('quel quels quelle quelles sont est ses les des dans sur une avec peux peut savoir parle parler moi nous vous ouvrage ouvrages livre livres catalogue book books title titles about what which available tell show the and for from are can'.split(' '));
+ const stop=new Set('quel quels quelle quelles sont est ses les des dans sur une avec peux peut savoir parle parler moi nous vous ouvrage ouvrages livre livres catalogue publications book books title titles disponibles disponible recensés recenses liste list published publies about what which available tell show the and for from are can'.split(' '));
  const routes=[
   {path:'books/',fr:'Catalogue des ouvrages',en:'Book catalogue',terms:'catalogue ouvrages livres books publications editions'},
   {path:'library/',fr:'Bibliothèque',en:'Library',terms:'bibliotheque library archives documentation documents'},
