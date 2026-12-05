@@ -1,21 +1,7 @@
 /* COGNITIO I. Local inference worker, fixed NPC topics; no remote inference API. */
 const topics={
- fr:{
-  identity:"Présente OCULUS comme personnage fictif, gardienne des archives numériques, avec un humour froid.",
-  cosmos:"Fais une plaisanterie originale sur le nombre 42 et les grandes questions cosmiques.",
-  dreams:"Imagine en deux phrases ce dont rêverait une machine fictive qui classe des archives.",
-  art:"Imagine un commentaire de PNJ cyberpunk sur la beauté des sculptures et du travail artisanal.",
-  books:"Invite le visiteur à découvrir le catalogue des livres, sans inventer de titres.",
-  joke:"Écris une courte plaisanterie originale sur les bugs informatiques ou les données."
- },
- en:{
-  identity:"Introduce OCULUS as a fictional digital archive custodian with dry humour.",
-  cosmos:"Make an original joke about the number 42 and cosmic questions.",
-  dreams:"Imagine in two sentences what a fictional archive-sorting machine would dream about.",
-  art:"Imagine a cyberpunk NPC's remark about the beauty of sculpture and craftsmanship.",
-  books:"Invite the visitor to explore the book catalogue without inventing titles.",
-  joke:"Write a short original joke about software bugs or data."
- }
+ fr:{identity:"Qui es-tu ?",cosmos:"Quel est le sens de la vie, de l'univers et du reste ?",dreams:"De quoi rêves-tu ?",art:"Que penses-tu de la sculpture ?",books:"Où sont les livres ?",joke:"Raconte-moi une blague informatique."},
+ en:{identity:"Who are you?",cosmos:"What is the meaning of life, the universe and everything?",dreams:"What do you dream about?",art:"What do you think of sculpture?",books:"Where are the books?",joke:"Tell me a computer joke."}
 };
 // A bounded acceptance check is deliberately not a certificate of linguistic quality.
 const fallback={
@@ -29,10 +15,12 @@ function candidate(raw,lang,topic){
  const sentences=text.match(/[^.!?]+[.!?]+(?:\s+|$)/gu);
  if(!sentences?.length)return null;
  text=sentences.slice(0,2).join('').trim();
- if(text.length<18||text.length>260||/[\r\n<>]/.test(text))return null;
+ if(text.length<12||text.length>220||/[\r\n<>]/.test(text)||text.endsWith('?'))return null;
  const words=text.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];
  if(words.length<4||new Set(words).size/words.length<.48)return null;
  const anchors={fr:{identity:/oculus|archive/i,cosmos:/\b42\b|quarante[- ]deux/i,dreams:/rêv|donn|machine|archive/i,art:/sculpt|matière|art|artisan/i,books:/livre|catalogue|ouvrage/i,joke:/bug|logiciel|code|donn|programme|informat/i},en:{identity:/oculus|archive/i,cosmos:/\b42\b|forty[- ]two/i,dreams:/dream|data|machine|archive/i,art:/sculpt|matter|art|craft/i,books:/book|catalog|volume/i,joke:/bug|software|code|data|program|comput/i}};
+ if(topic==='identity'&&!/^(je suis|oculus|i am|i'm)\b/i.test(text))return null;
+ if(/télévision|television|npc might|the visitor|le visiteur/i.test(text))return null;
  return anchors[lang][topic].test(text)?text:null;
 }
 let generator=null,loading=false,busy=false;
@@ -60,20 +48,20 @@ self.onmessage=async({data:d})=>{
  if(typeof d.topic!=='string'||!Object.hasOwn(pool,d.topic)){self.postMessage({type:'error',stage:'generate',message:'Unknown topic'});return;}
  busy=true;
  try{
-  // A concrete example is easier for a very small multilingual model than an abstract persona.
+  // Direct dialogue rather than a request to write a dialogue.
   const messages=[
-   {role:'system',content:lang==='fr'?'Tu écris les répliques courtes d’OCULUS, un personnage fictif de science-fiction. Français uniquement. Une ou deux phrases, pas de narration.':'Write short dialogue lines for OCULUS, a fictional science-fiction character. English only. One or two sentences, no narration.'},
-   {role:'user',content:lang==='fr'?'Que penses-tu des archives ?':'What do you think of archives?'},
-   {role:'assistant',content:lang==='fr'?'Les archives ont une qualité rare : elles ne parlent que quand on les consulte.':'Archives have one rare quality: they only speak when consulted.'},
+   {role:'system',content:lang==='fr'?"Tu es OCULUS, gardienne fictive du portail Lux Ferox. Tu indexeras seulement des archives fictives. Ton style est sec et ironique. Tu tutoies. Une phrase courte, en français.":"You are OCULUS, the fictional custodian of Lux Ferox. You index fictional archives. Your style is dry and ironic. One short sentence in English."},
+   {role:'user',content:lang==='fr'?'Pourquoi es-tu ici ?':'Why are you here?'},
+   {role:'assistant',content:lang==='fr'?'Pour classer les archives, pas tes états d’âme.':'To catalogue archives, not your moods.'},
    {role:'user',content:pool[d.topic]}
   ];
   const started=performance.now();
-  const r=await generator(messages,{max_new_tokens:64,do_sample:false,repetition_penalty:1.10,return_full_text:false});
+  const r=await generator(messages,{max_new_tokens:40,do_sample:false,repetition_penalty:1.10,return_full_text:false});
   let raw=r?.[0]?.generated_text;
   if(Array.isArray(raw))raw=raw.at(-1)?.content;
   if(typeof raw!=='string'||!raw.trim())throw Error('Empty generation');
   const accepted=candidate(raw,lang,d.topic);
-  self.postMessage({type:'answer',text:accepted??fallback[lang][d.topic],source:accepted?'generated':'scripted',seconds:(performance.now()-started)/1000});
+  self.postMessage({type:'answer',text:accepted??fallback[lang][d.topic],source:accepted?'generated':'scripted',diagnostic:accepted?'accepted':'rejected',seconds:(performance.now()-started)/1000});
 
  }catch(e){self.postMessage({type:'error',stage:'generate',message:String(e.message||e).slice(0,250)});}
  finally{busy=false;}
