@@ -1,0 +1,36 @@
+name: OCULUS XXV LOGICA formal calculus
+on:
+  pull_request:
+    paths:
+      - 'artifex/logica/**'
+      - '.github/workflows/oculus-logica.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  logic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s artifex/logica -v
+      - name: Reproduce reviewed inputs and formal reports
+        run: |
+          python3 artifex/memoria/build_index.py memoria
+          python3 artifex/semantica/build_graph.py memoria semantica
+          python3 artifex/expansio/build_snapshot.py memoria semantica expansio
+          python3 artifex/convergentia/exchange.py convergentia
+          python3 artifex/critica/qualify.py expansio/memory convergentia critica
+          python3 artifex/dialectica/build_cases.py expansio/memory critica dialectica
+          python3 artifex/episteme/ledger.py expansio/memory dialectica episteme
+          python3 artifex/logica/logic.py episteme logica-output
+          python3 artifex/logica/logic.py episteme logica-replay
+          diff -r logica-output logica-replay
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-logica-report
+          path: logica-output/
+          retention-days: 7
+          if-no-files-found: error

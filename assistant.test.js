@@ -298,3 +298,21 @@ test('EPISTEME publishes replayable educational states with source integrity',()
   for(const c of r.claims)assert.ok(page.includes(c.id));
  }
 });
+
+test('LOGICA publishes exhaustive formal comparisons and explicit unknowns',()=>{
+ const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+ const raw=fs.readFileSync('site/logica/report.json'),r=JSON.parse(raw);
+ const m=JSON.parse(fs.readFileSync('site/logica/manifest.json','utf8'));
+ assert.equal(hash(raw),m.sha256);assert.equal(raw.length,m.bytes);
+ assert.equal(hash(fs.readFileSync('site/episteme/ledger.json')),r.episteme_sha256);
+ assert.equal(r.episteme_sha256,m.episteme_sha256);
+ assert.equal(r.cases.length,8);assert.equal(r.kleene.length,9);assert.equal(r.promotion,'none');
+ assert.equal(r.cases.reduce((n,c)=>n+c.result.rows.length,0),36);
+ assert.equal(r.cases.filter(c=>c.result.status==='valid').length,4);
+ assert.equal(r.cases.filter(c=>c.result.status==='counterexample').length,3);
+ const inconsistent=r.cases.find(c=>c.id==='L04').result;
+ assert.equal(inconsistent.classical_entailment,true);assert.equal(inconsistent.usable_entailment,false);
+ assert.deepEqual(r.cases.find(c=>c.id==='L02').result.countermodels,[{P:0,Q:1}]);
+ assert.equal(r.kleene.find(c=>c.assignment.P===.5&&c.assignment.Q===.5).not_P,.5);
+ for(const l of ['fr','en'])for(const c of r.cases)assert.ok(fs.readFileSync('site/logica/'+l+'.html','utf8').includes(c.id));
+});
