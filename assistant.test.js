@@ -86,3 +86,18 @@ test('OCULUS PERSONA varies dialogue while retaining factual links and local ses
   assert.equal(guide.answer(records,lang==='fr'?'Encore':'Again',lang,guide.createSession()).links.length,0);
  }
 });
+
+test('OCULUS easter eggs remain bilingual and separate from documentary links',()=>{
+ const guide=require('./oculus-guide.js'),source=JSON.parse(fs.readFileSync('site/catalogue.json','utf8'));
+ const bank=guide.voiceBank();
+ for(const lang of ['fr','en']){
+  const records=guide.catalogue(source,lang),session=guide.createSession();
+  const cases=lang==='fr'?[['Quel est le sens de la vie ?','cosmic'],['Rêves-tu ?','dreams'],['Es-tu humaine ?','human'],['Raconte une blague','joke'],['Matrix','matrix'],['Test de Turing','turing'],['HAL 9000','hal'],['Singularité technologique','singularity'],['As-tu peur ?','fear'],['GLaDOS','cake'],['Peux-tu aimer ?','love'],['Une pensée philosophique','philosophy']]:[['What is the meaning of life?','cosmic'],['Do you dream?','dreams'],['Are you human?','human'],['Tell me a joke','joke'],['Matrix','matrix'],['Turing test','turing'],['HAL 9000','hal'],['Technological singularity','singularity'],['Are you afraid?','fear'],['GLaDOS','cake'],['Can you love?','love'],['Something philosophical','philosophy']];
+  for(const [q,kind] of cases){
+   const r=guide.answer(records,q,lang,session);
+   assert.equal(r.state,kind,q);assert.equal(r.links.length,0);assert.ok(bank[lang][kind].includes(r.text));
+  }
+  assert.ok(guide.answer(records,'DÆMON',lang,session).links.some(x=>x.path==='books/daemon/'));
+  assert.ok(guide.answer(records,'42',lang,guide.createSession()).text.startsWith('42.'));
+ }
+});
