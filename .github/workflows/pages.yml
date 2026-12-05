@@ -121,7 +121,8 @@ jobs:
           set -euo pipefail
           echo "89d3a28bb9c06821005eb084ff6df34a06dcb905a35f9c08684db19c5a77e068  master-review/oculus-master.glb" | sha256sum -c -
           mkdir -p site/master
-          cp master-review/oculus-master.glb master-review/oculus-master.js master-review/THREE-LICENSE.txt site/master/
+          gzip -dc master-review/oculus-master.glb.gz | cmp - master-review/oculus-master.glb
+          cp master-review/oculus-master.glb.gz master-review/oculus-master.glb master-review/oculus-master.js master-review/THREE-LICENSE.txt site/master/
           test "$(stat -c %s site/master/oculus-master.glb)" = 84985048
       - name: Prepare optional COGNITIO runtime
         run: bash artifex/prepare_cognitio.sh
