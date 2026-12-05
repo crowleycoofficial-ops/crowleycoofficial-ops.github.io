@@ -70,8 +70,9 @@ jobs:
       - run: python3 artifex/verify_vox.py vox-siren
       - uses: actions/upload-artifact@v4
         with:
-          name: vox-siren-${{ github.run_id }}-${{ github.run_attempt }}
+          name: vox-siren-${{ github.run_id }}
           path: vox-siren/
+          overwrite: true
           retention-days: 7
           if-no-files-found: error
   prepare-corpus:
@@ -132,8 +133,9 @@ jobs:
           JS
       - uses: actions/upload-artifact@v4
         with:
-          name: anima-${{ github.run_id }}-${{ github.run_attempt }}
+          name: anima-${{ github.run_id }}
           path: anima-output/
+          overwrite: true
           retention-days: 7
           if-no-files-found: error
   deploy:
@@ -166,12 +168,12 @@ jobs:
         run: /usr/bin/python3 build.py --base '${{ steps.pages.outputs.base_url }}'
       - uses: actions/download-artifact@v4
         with:
-          name: vox-siren-${{ github.run_id }}-${{ github.run_attempt }}
+          name: vox-siren-${{ github.run_id }}
           path: site/vox
       - run: python3 artifex/verify_vox.py site/vox
       - uses: actions/download-artifact@v4
         with:
-          name: anima-${{ github.run_id }}-${{ github.run_attempt }}
+          name: anima-${{ github.run_id }}
           path: site/anima
       - run: python3 artifex/verify_anima.py site/anima
       - name: Prepare optional COGNITIO runtime
