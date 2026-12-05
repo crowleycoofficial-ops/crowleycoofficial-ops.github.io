@@ -1,0 +1,34 @@
+name: OCULUS XXIII DIALECTICA comparisons
+on:
+  pull_request:
+    paths:
+      - 'artifex/dialectica/**'
+      - '.github/workflows/oculus-dialectica.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s artifex/dialectica -v
+      - name: Reproduce reviewed inputs and exact comparisons
+        run: |
+          python3 artifex/memoria/build_index.py memoria
+          python3 artifex/semantica/build_graph.py memoria semantica
+          python3 artifex/expansio/build_snapshot.py memoria semantica expansio
+          python3 artifex/convergentia/exchange.py convergentia
+          python3 artifex/critica/qualify.py expansio/memory convergentia critica
+          python3 artifex/dialectica/build_cases.py expansio/memory critica dialectica-output
+          python3 artifex/dialectica/build_cases.py expansio/memory critica dialectica-replay
+          diff -r dialectica-output dialectica-replay
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-dialectica-report
+          path: dialectica-output/
+          retention-days: 7
+          if-no-files-found: error
