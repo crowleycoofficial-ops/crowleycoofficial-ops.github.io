@@ -89,8 +89,8 @@
    // Sculpted organic folds become interlocking dark alloy plates.
    float side=p.y>=top?1.:-1.;
    float fold=(p.y-(side>0.?top:bottom))*side;
-   float crease=exp(-pow((fold-.085)*34.,2.));
-   float rimLine=exp(-pow((seam-.012)*100.,2.));
+   float crease=exp(-pow(abs((fold-.085)*34.),2.));
+   float rimLine=exp(-pow(abs((seam-.012)*100.),2.));
    float pores=noise(p*245.)*.6+noise(p*84.)*.4;
    float fineWrinkle=sin(p.x*34.+fold*85.+noise(p*28.)*5.);
    vec3 flesh=mix(vec3(.17,.067,.052),vec3(.55,.35,.27),.40+.24*pores);
