@@ -1,0 +1,45 @@
+name: OCULUS XVI DISCIPLINA CPU LoRA
+on:
+  pull_request:
+    paths:
+      - 'artifex/disciplina/**'
+      - '.github/workflows/oculus-disciplina.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce reviewed training and evaluation datasets
+        run: python3 artifex/distillatio/build_dataset.py distillatio-output
+      - name: Install pinned CPU dependencies
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.6.0'
+          python -m pip install 'transformers==4.51.3' 'peft==0.15.2' 'accelerate==1.6.0' 'safetensors==0.5.3'
+          python -m pip check
+      - name: Train and compare held-out performance
+        run: python -u artifex/disciplina/train_cpu.py distillatio-output disciplina-output
+      - name: Save reproducibility metadata
+        run: |
+          cp distillatio-output/manifest.json disciplina-output/dataset-manifest.json
+          python -m pip freeze > disciplina-output/requirements-resolved.txt
+          cp artifex/disciplina/README.md disciplina-output/protocol.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-disciplina-experiment
+          path: disciplina-output/
+          retention-days: 7
+          if-no-files-found: error
