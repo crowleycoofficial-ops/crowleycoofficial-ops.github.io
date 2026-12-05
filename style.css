@@ -575,3 +575,36 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
     .intro::after {width:140px;}
   }
 }
+
+
+/* ANATOMIA — fictional study vignettes, not diagrams or evidence.
+   Place illustrations in a reserved column rather than over the text.
+   Preserve MATERIA substrate and ORNAMENTUM finishing. */
+@media screen {
+  .anatomia-note {font:400 .72rem/1.6 var(--annotation);color:var(--chair-light);max-width:68ch;}
+  .card-copy {min-width:0;width:100%;}
+  .anatomia-card {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);column-gap:.7rem;align-items:start;}
+  .anatomia-card .card-copy {grid-column:1;grid-row:1;}
+  .anatomia-card .anatomia-vignette {
+    grid-column:2;grid-row:1;align-self:start;
+    width:100%;height:auto;max-height:160px;object-fit:contain;
+    margin-top:.2rem;
+  }
+  .anatomia-card .arrow {grid-column:1/-1;justify-self:end;margin-top:auto;}
+  @media(min-width:981px) {
+    .hero + .section .grid>.anatomia-card:nth-child(2) .anatomia-vignette {max-height:200px;}
+  }
+  @media(max-width:980px) {
+    .anatomia-card {grid-template-columns:minmax(0,1fr) minmax(0,29%);}
+  }
+  @media(max-width:560px) {
+    .anatomia-card {grid-template-columns:minmax(0,1fr) minmax(0,26%);}
+    .anatomia-card .anatomia-vignette {max-height:100px;}
+  }
+  @media(max-width:360px) {
+    .anatomia-card {grid-template-columns:1fr;}
+    .anatomia-card .anatomia-vignette {grid-column:1;grid-row:2;width:96px;justify-self:end;}
+    .anatomia-card .arrow {grid-row:3;}
+  }
+}
+@media print {.anatomia-vignette {display:none!important;}}
