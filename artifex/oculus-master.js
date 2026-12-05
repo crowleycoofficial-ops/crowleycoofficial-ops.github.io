@@ -4,9 +4,62 @@ import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+// Isolate only triangles incident to a nonzero morph delta. Keep every
+// original triangle, material, UV and normal; compact just the moving patch.
+function isolateMorphs(mesh){
+ const src=mesh.geometry,attrs=src.attributes,targets=src.morphAttributes.position;
+ const n=attrs.position.count,idx=src.index.array,active=new Uint8Array(n);
+ for(const target of targets)for(let i=0;i<n;i++)if(target.getX(i)!==0||target.getY(i)!==0||target.getZ(i)!==0)active[i]=1;
+ const fixed=[],moving=[],remap=new Int32Array(n).fill(-1),ids=[];
+ for(let i=0;i<idx.length;i+=3){
+  const a=idx[i],b=idx[i+1],c=idx[i+2];
+  if(active[a]||active[b]||active[c]){
+   for(const v of [a,b,c]){if(remap[v]<0){remap[v]=ids.length;ids.push(v)}moving.push(remap[v]);}
+  }else fixed.push(a,b,c);
+ }
+ if(!moving.length||fixed.length+moving.length!==idx.length)throw Error('Partition mismatch');
+ const g=new THREE.BufferGeometry();
+ function compact(a){
+  const array=new a.array.constructor(ids.length*a.itemSize);
+  for(let i=0;i<ids.length;i++)for(let k=0;k<a.itemSize;k++)array[i*a.itemSize+k]=a.array[ids[i]*a.itemSize+k];
+  return new THREE.BufferAttribute(array,a.itemSize,a.normalized);
+ }
+ for(const [key,a] of Object.entries(attrs)){
+  if(a.isInterleavedBufferAttribute)throw Error('Unexpected interleaved geometry');
+  g.setAttribute(key,compact(a));
+ }
+ g.setIndex(new THREE.BufferAttribute(new Uint32Array(moving),1));
+ g.morphAttributes.position=targets.map(compact);g.morphTargetsRelative=src.morphTargetsRelative;
+ const body=new THREE.BufferGeometry();
+ for(const [key,a] of Object.entries(attrs))body.setAttribute(key,a);
+ body.setIndex(new THREE.BufferAttribute(new Uint32Array(fixed),1));
+ body.computeBoundingSphere();g.computeBoundingSphere();
+ const staticMesh=new THREE.Mesh(body,mesh.material);
+ const eye=new THREE.Mesh(g,mesh.material);
+ // Both siblings use the exact source transformation.
+ for(const o of [staticMesh,eye]){o.position.copy(mesh.position);o.quaternion.copy(mesh.quaternion);o.scale.copy(mesh.scale);}
+ eye.morphTargetDictionary={...mesh.morphTargetDictionary};
+ eye.morphTargetInfluences=[...mesh.morphTargetInfluences];
+ const parent=mesh.parent;parent.add(staticMesh,eye);parent.remove(mesh);src.dispose();
+ return {eye,counts:{sourceTriangles:idx.length/3,staticTriangles:fixed.length/3,movingTriangles:moving.length/3,movingVertices:ids.length}};
+}
+// Small separate bronze/iron finial; source GLB remains byte-for-byte unchanged.
+function apex(){
+ const x=-.016,y=.706,top=.771,w=.039,z=.020;
+ const g=new THREE.BufferGeometry();
+ g.setAttribute('position',new THREE.Float32BufferAttribute([
+ x-w,y,-z,x+w,y,-z,x+w,y,z,x-w,y,z,x,top,-.005,x,top,.005
+ ],3));
+ g.setIndex([0,4,1,1,4,5,1,5,2,2,5,3,3,5,4,3,4,0,0,1,2,0,2,3]);g.computeVertexNormals();
+ const group=new THREE.Group(),cap=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:0x302a23,metalness:.8,roughness:.48,flatShading:true}));
+ group.add(cap);
+ const edge=new THREE.LineSegments(new THREE.EdgesGeometry(g,22),new THREE.LineBasicMaterial({color:0x806344}));group.add(edge);
+ return group;
+}
+
 export async function mount(panel){
  const canvas=panel.querySelector('[data-oculus-model]');
- const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
+ const renderer=new THREE.WebGLRenderer({canvas,antialias:false,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
  renderer.setPixelRatio(1);
  renderer.setSize(canvas.width,canvas.height,false);
  renderer.outputColorSpace=THREE.SRGBColorSpace;
@@ -21,8 +74,10 @@ export async function mount(panel){
   scene.add(asset.scene);
   const parts=[];asset.scene.traverse(o=>{if(o.isMesh&&o.morphTargetDictionary?.Pupille!==undefined)parts.push(o)});
   if(parts.length!==1)throw Error('Master morph mesh missing');
-  const mesh=parts[0],dict=mesh.morphTargetDictionary;
+  const source=parts[0],dict=source.morphTargetDictionary;
   for(const name of ['Pupille','Micro_regard_X','Micro_regard_Y'])if(!Number.isInteger(dict[name]))throw Error('Morph missing: '+name);
+  const rig=isolateMorphs(source),mesh=rig.eye;
+  asset.scene.add(apex());
   const bounds=new THREE.Box3().setFromObject(asset.scene),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());
   const aspect=canvas.width/canvas.height,half=Math.max(size.y/2,size.x/(2*aspect))*1.12;
   const camera=new THREE.OrthographicCamera(-half*aspect,half*aspect,half,-half,.01,20);
@@ -40,6 +95,6 @@ export async function mount(panel){
   ready=true;draw(0,0,31,0);
   panel.classList.add('oculus-model-ready');
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,isReady:()=>ready};
+  return {draw,isReady:()=>ready,inspect:()=>rig.counts};
  }catch(e){renderer.dispose();env.dispose();throw e}
 }
