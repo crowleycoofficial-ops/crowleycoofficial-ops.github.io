@@ -1,0 +1,9 @@
+# EXPERIMENTATIO — fixed synthetic protocol benchmark
+
+INVENTIO PR 154 merged after five successful workflows and 264 tests. This campaign binds the rare-rate-discrimination illustrative task to a fixed nonrandomized upper-tail binomial test: p0=0.01, p1=0.10, size <=0.05, power >=0.80. Independent constant-rate Bernoulli model, fixed n, no interim testing or extension. Enumerate n within fixed budgets 10 and 60, choose the first feasible n and smallest critical count respecting size. Retain all candidates and infeasible designs. Exact rational binomial tails. Simple point hypotheses, not a practical protocol for a physical system; no real observations, external intervention or application-specific sample-size guidance.
+
+The generated protocol includes a canonical hash, and execution recomputes the full fixed protocol before simulation. 10,000 synthetic repetitions under each specified rate, fixed seed, absolute Monte Carlo agreement tolerance 0.02 specified in source. No simulation for infeasible design. This is a deterministic educational check against known theoretical probabilities, not independently preregistered or blinded research; no new scientific finding. Keep protocol, rejection counts, actual size and power, budget and stop rule, report digest, raw-byte manifest, prior evidence. 12 checks and 12 new tests, 276 cumulative expected. Output review-only and artifact retention 30 days.
+
+Remaining planned exploitation campaigns: PERSISTENTIA (durable versioned storage and replay for the bounded scientific registry), CONSUMMATIO (integration and acceptance checks, operating documentation and site verification). This is a proposed finite closeout for the current version, not an assurance of full autonomous research capability.
+
+Run: python3 scripts/observatorium_experimentatio.py --pontius data/observatorium/empirica-pontius-v1.json --norris data/observatorium/generalisatio-norris-v1.json --output /tmp/experimentatio
