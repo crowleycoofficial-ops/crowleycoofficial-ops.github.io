@@ -784,3 +784,19 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 .oculus-model-ready .oculus-model{visibility:visible;}
 .oculus-model-ready .oculus-webgl,.oculus-model-ready [data-oculus-fallback]{visibility:hidden;}
 @media print{.oculus-model-ready .oculus-model{visibility:hidden;}.oculus-model-ready [data-oculus-fallback]{visibility:visible;}}
+
+/* OCULUS v1.1: compact optical terminal, no legacy model overlay. */
+.hero:has(.oculus-terminal){align-items:start;}
+.hero:has(.oculus-terminal) .hero-copy{align-self:start;padding-top:clamp(0px,3vw,2rem);}
+.oculus-terminal{background:#080D12;border:1px solid #304658;color:#D2E5EF;font-family:system-ui,sans-serif;}
+.oculus-terminal .oculus-caption{letter-spacing:.025em;gap:.45rem;background:#0B131B;}
+.oculus-terminal .oculus-toggle{font:500 .78rem/1.3 system-ui,sans-serif;background:#121F2B;border-color:#416B88;color:#BCEFFF;}
+.oculus-terminal .oculus-note{display:none;}
+.oculus-terminal .oculus-dialogue{padding:clamp(.65rem,1.4vw,1.15rem);}
+.oculus-terminal .oculus-dialogue-note,.oculus-terminal [data-oculus-guide-state]{font:400 .78rem/1.4 system-ui,sans-serif;margin:.4rem 0;}
+.oculus-terminal .oculus-dialogue p,.oculus-terminal .oculus-dialogue label{font-family:system-ui,sans-serif;font-size:.87rem;}
+.oculus-terminal [data-oculus-answer] article{border:1px solid #304658;padding:.8rem;margin:.5rem 0;}
+.oculus-terminal [data-oculus-answer] h3{font:600 .85rem/1.4 system-ui,sans-serif;color:#BCEFFF;margin:0;}
+.oculus-terminal [data-oculus-answer] blockquote{margin:.5rem 0;font:400 .87rem/1.5 system-ui,sans-serif;}
+.oculus-terminal .oculus-voice-status{overflow-wrap:anywhere;}
+.oculus-terminal [hidden]{display:none!important;}
