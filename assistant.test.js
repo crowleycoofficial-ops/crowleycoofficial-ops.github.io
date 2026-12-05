@@ -33,3 +33,13 @@ test('source scope prevents irrelevant cross-domain returns',()=>{
 test('query is plain text, no markup or evaluation',()=>{
  assert.doesNotThrow(()=>search(fr,'<script>alert(1)</script>'));
 });
+
+// OCULUS IV: mathematical gaze checks, independent of the browser renderer.
+{
+ const oculusTest=require('node:test');
+ const oculusAssert=require('node:assert/strict');
+ const {aim,direction,R,DEPTH,MAX_SLOPE}=require('./oculus3d.js');
+ oculusTest('OCULUS neutral optical axis',()=>{oculusAssert.deepEqual(aim(0,0),[0,0]);const d=direction(0,0);oculusAssert.ok(Math.abs(d[2]-1)<1e-12);});
+ oculusTest('OCULUS pole intersects virtual pointer line',()=>{for(const [x,y] of [[50,20],[-130,90],[0,-100]]){const d=direction(...aim(x,y));oculusAssert.ok(Math.abs(d[0]/d[2]*DEPTH-x)<1e-9);oculusAssert.ok(Math.abs(-d[1]/d[2]*DEPTH-y)<1e-9);oculusAssert.ok(Math.abs(Math.hypot(...d)-1)<1e-12);}});
+ oculusTest('OCULUS preserves angular limit and direction at extreme pointer positions',()=>{const d=direction(...aim(10000,-9000));oculusAssert.ok(d[0]>0&&d[1]>0&&d[2]>0);oculusAssert.ok(Math.abs(Math.hypot(d[0],d[1])/d[2]-MAX_SLOPE)<1e-12);});
+}
