@@ -10,8 +10,8 @@ def render(l,motto=None):
         motto=json.loads(Path(__file__).with_name('portal.json').read_text(encoding='utf-8'))['motto']
     r=Random(1701)
     cx,cy=360,241
-    parts=['<figure class="oculus-panel" data-oculus>',
-      '<svg class="oculus-art" viewBox="0 0 720 510" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">',
+    parts=['<figure class="oculus-panel oculus-terminal" data-oculus data-optical-terminal="true" data-rendering="3d">',
+      '<svg class="oculus-art" viewBox="0 0 720 565" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">',
       '<defs>',
       '<radialGradient id="oculus-ground"><stop stop-color="#33302C"/><stop offset="1" stop-color="#0F0E0C"/></radialGradient>',
       '<linearGradient id="oculus-frame" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#8F8468"/><stop offset=".18" stop-color="#33302C"/><stop offset=".52" stop-color="#191714"/><stop offset=".82" stop-color="#65351E"/><stop offset="1" stop-color="#0F0E0C"/></linearGradient>',
@@ -111,10 +111,10 @@ def render(l,motto=None):
       '</g>',
       '<foreignObject class="oculus-webgl" x="0" y="0" width="720" height="510" pointer-events="none"><canvas xmlns="http://www.w3.org/1999/xhtml" data-oculus-canvas="" width="720" height="510" style="display:block;width:720px;height:510px"></canvas></foreignObject>',
       '<foreignObject class="oculus-model" x="0" y="0" width="720" height="510" pointer-events="none"><canvas xmlns="http://www.w3.org/1999/xhtml" data-oculus-model="" width="720" height="510" style="display:block;width:720px;height:510px"></canvas></foreignObject>',
-      '<text x="26" y="33" fill="#B28A6B" font-size="12" font-family="monospace" letter-spacing="3">OCULUS / X</text>',
-      '<text x="360" y="476" text-anchor="middle" fill="#CFC2A3" font-family="Georgia,serif" font-size="17" letter-spacing="5">INTELLIGENTIA ARTIFICIALIS</text>',
+      '<text class="oculus-display-letter" x="26" y="33" fill="#F0EEE8" font-size="22">OCULUS / X</text>',
+      '<rect x="0" y="510" width="720" height="55" fill="#08090B"/><text class="oculus-display-letter" x="360" y="529" text-anchor="middle" fill="#F0EEE8" font-size="16">NI PRIÈRE, NI LIMITE.</text><text class="oculus-display-letter" x="360" y="550" text-anchor="middle" fill="#F0EEE8" font-size="15">NOUS FORGEONS LES DIEUX QUE MARS REDOUTE.</text>',
       '</svg>',
-      '<figcaption class="oculus-caption"><span>OCULUS · AGI / SINGULARITAS</span>',
+      '<figcaption class="oculus-caption"><span>OCULUS · ANIMA</span>',
       '<button class="oculus-toggle" type="button" data-oculus-toggle hidden aria-pressed="false">',
       'Immobiliser le regard' if l=="fr" else 'Freeze gaze',
       '</button>',
@@ -128,12 +128,12 @@ def render(l,motto=None):
       '<section class="oculus-dialogue" data-oculus-dialogue="" data-catalogue="../catalogue.json" data-manifest="../data-manifest.json">',
       '<h2>OCULUS / INTERLOCUTOR</h2>',
       '<p class="oculus-dialogue-note">',
-      'PERSONA / Simulation de personnage · Index local · Sans modèle génératif.' if l=="fr" else 'PERSONA / Simulated character · Local index · No generative model.',
+      'Consultation locale · réponses documentaires et statut de version.' if l=="fr" else 'Local consultation · documentary responses and release status.',
       '</p>',
       '<form data-oculus-form=""><label for="oculus-question">',
       'Canal de dialogue' if l=="fr" else 'Dialogue channel',
       '</label><div class="oculus-input-row"><input id="oculus-question" type="search" maxlength="180" required autocomplete="off" placeholder="',
-      'Quel dossier cherches-tu ?' if l=="fr" else 'Which record are you looking for?',
+      'Les labs fonctionnent ?' if l=="fr" else 'Do the labs work?',
       '"><button class="oculus-toggle" type="submit" disabled>',
       'Interroger' if l=="fr" else 'Ask',
       '</button></div></form>',
@@ -151,29 +151,8 @@ def render(l,motto=None):
       'ORCHESTRATIO / Centre documentaire et scientifique' if l=="fr" else 'ORCHESTRATIO / Scientific and documentary centre',
       '</a></p><p><a href="../consummatio/',l,'.html">',
       'OCULUS v1.0 / Inventaire et limites' if l=="fr" else 'OCULUS v1.0 / Inventory and limitations',
-      '</a></p><details><summary>',
-      'Accès direct aux laboratoires' if l=="fr" else 'Direct laboratory links',
-      '</summary><p><a href="../cognitio/#',l,'">',
-      'COGNITIO / Laboratoire neuronal local' if l=="fr" else 'COGNITIO / Local neural laboratory',
-      '</a></p><p><a href="../memoria/#',l,'">',
-      'MEMORIA / Interroger les sources scientifiques' if l=="fr" else 'MEMORIA / Explore scientific sources',
-      '</a></p><p><a href="../semantica/#',l,'">',
-      'SEMANTICA / Explorer les concepts' if l=="fr" else 'SEMANTICA / Explore concepts',
-      '</a></p><p><a href="../synthesis/#',l,'">',
-      'SYNTHESIS / Dialogue documentaire sourcé' if l=="fr" else 'SYNTHESIS / Evidence-based dialogue',
-      '</a></p><p><a href="../expansio/#',l,'">',
-      'EXPANSIO / Corpus augmenté et observatoire MINERS' if l=="fr" else 'EXPANSIO / Expanded corpus and MINERS observatory',
-      '</a></p><p><a href="../critica/#',l,'">',
-      'CRITICA / Qualification des sources' if l=="fr" else 'CRITICA / Source qualification',
-      '</a></p><p><a href="../dialectica/',l,'.html">',
-      'DIALECTICA / Confronter les hypothèses' if l=="fr" else 'DIALECTICA / Compare hypotheses',
-      '</a></p><p><a href="../episteme/',l,'.html">',
-      'EPISTEME / Historique des connaissances' if l=="fr" else 'EPISTEME / Knowledge revision history',
-      '</a></p><p><a href="../logica/',l,'.html">',
-      'LOGICA / Vérifier les raisonnements' if l=="fr" else 'LOGICA / Verify reasoning',
-      '</a></p><p><a href="../inferentia/',l,'.html">',
-      'INFERENTIA / Laboratoire de raisonnement' if l=="fr" else 'INFERENTIA / Reasoning laboratory',
-      '</a></p></details></section></figure>']
+      '</a></p></section></figure>']
+
     return "".join(parts)
 
 def selftest():
@@ -187,5 +166,7 @@ def selftest():
         for marker in ("data-oculus-globe","data-oculus-upper","data-oculus-lower","data-oculus-cyber","data-oculus-canvas","data-oculus-fallback"):
             assert len([e for e in root.iter() if marker in e.attrib])==1,marker
         assert html==render(l)
+        assert "data-oculus-model" in svg and 'data-rendering="3d"' in html
+        assert "INTELLIGENTIA ARTIFICIALIS" not in svg
         assert "data-oculus-toggle" in html and "data-oculus-speak" in html and "data-oculus-dialogue" in html
     print("PASS: OCULUS deterministic SVG, single movable iris, bilingual control.")

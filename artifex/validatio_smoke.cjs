@@ -9,10 +9,16 @@ const base='http://127.0.0.1:8768/';
  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
  try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
- const requests=[],errors=[],failures=[],checks=[];
+ const requests=[],errors=[],failures=[],checks=[],blockedFonts=[];
+ fs.mkdirSync('validatio-output',{recursive:true});
  ctx.on('request',r=>requests.push({url:r.url(),method:r.method()}));
  ctx.on('response',r=>{if(r.status()>=400&&!r.url().endsWith('/favicon.ico'))failures.push(r.url()+' '+r.status());});
- await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+ await ctx.route('**/*',r=>{
+  const url=r.request().url();
+  if(url.startsWith(base))return r.continue();
+  if(/^https:\/\/fonts\.(?:googleapis|gstatic)\.com\//.test(url))blockedFonts.push(url);
+  return r.abort();
+ });
  const page=await ctx.newPage();page.on('pageerror',e=>errors.push(String(e)));
  async function visit(route){
   const res=await page.goto(base+route);assert.ok(res?.ok(),route);
@@ -61,6 +67,34 @@ const base='http://127.0.0.1:8768/';
    checks.push(lang+':'+route);
   }
  }
+ // Home console: the PR build does not contain generated audio, so the
+ // voice manifest is intentionally stubbed; no audio behavior is certified.
+ // This standalone audit builds HTML, not the Blender artifact. Explicitly
+ // exercise fallback here; the Pages prepare-corpus job tests the real GLB.
+ await ctx.route(base+'anima/oculus-anima.js',r=>r.abort());
+ await ctx.route(base+'vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
+ for(const lang of ['fr','en']){
+  await visit(lang+'/');
+  const panel=page.locator('[data-oculus]');
+  await panel.locator('[data-oculus-form] button').waitFor();
+  await page.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
+  assert.equal(await panel.getAttribute('data-optical-terminal'),'true');
+  assert.equal(await panel.locator('[data-oculus-model]').count(),1);
+  assert.equal(await panel.getAttribute('data-rendering'),'3d');
+  const input=panel.locator('#oculus-question'),answer=panel.locator('[data-oculus-answer]');
+  await input.fill(lang==='fr'?'les labs fonctionne ?':'Do the labs work?');
+  await panel.locator('[data-oculus-form] button').click();
+  await answer.locator('a').waitFor();
+  assert.ok((await answer.textContent()).includes('54'));
+  assert.ok((await answer.textContent()).includes('22'));
+  await input.fill(lang==='fr'?'données manquantes zéro':'missing data zero');
+  await panel.locator('[data-oculus-form] button').click();
+  await answer.locator('article').first().waitFor();
+  assert.equal(await answer.locator('article').count(),3);
+  assert.equal(await panel.locator('[data-oculus-read-answer]').isHidden(),true);
+  checks.push(lang+':home-console');
+ }
+ assert.ok(!requests.some(r=>/\/runtime\/|\.onnx(?:$|\?)/.test(r.url)));
  // Alter a single byte in a response while keeping the original manifest.
  // The UI must fail closed instead of displaying unverified passages.
  await page.route('**/memoria/cards.json',async route=>{
@@ -72,8 +106,22 @@ const base='http://127.0.0.1:8768/';
  assert.equal(await page.locator('#ask').isDisabled(),true);
  checks.push('tampered-memory-rejected');
  assert.deepEqual(errors,[]);assert.deepEqual(failures,[]);
- assert.ok(requests.every(r=>r.url.startsWith(base)&&r.method==='GET'));
- const result={schema:'oculus.validatio.browser.v1',browser:browser.version(),viewport:[390,844],checks,request_count:requests.length,external_requests:0,page_errors:0,http_errors:0,scope:'Local educational module navigation and interactions; no neural inference, audio or visual-quality certification.'};
+ const unexpected=requests.filter(r=>!r.url.startsWith(base)&&!blockedFonts.includes(r.url)||r.method!=='GET');
+ assert.deepEqual(unexpected,[]);
+ const desktop=await ctx.newPage();desktop.on('pageerror',e=>errors.push(String(e)));
+ await desktop.setViewportSize({width:1440,height:1000});
+ await desktop.goto(base+'fr/');
+ await desktop.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
+ await desktop.locator('[data-oculus]').screenshot({path:'validatio-output/oculus-desktop.png',animations:'disabled'});
+ await desktop.locator('#oculus-question').fill('les labs fonctionne ?');
+ await desktop.locator('[data-oculus-form] button').click();
+ await desktop.locator('[data-oculus-answer] a').waitFor();
+ await desktop.locator('[data-oculus]').screenshot({path:'validatio-output/oculus-dialogue.png',animations:'disabled'});
+ await desktop.close();
+ assert.deepEqual(errors,[]);
+ assert.deepEqual(failures,[]);
+ assert.deepEqual(requests.filter(r=>!r.url.startsWith(base)&&!blockedFonts.includes(r.url)||r.method!=='GET'),[]);
+ const result={schema:'oculus.validatio.browser.v1',browser:browser.version(),viewport:[390,844],checks,request_count:requests.length,external_requests:requests.filter(r=>!r.url.startsWith(base)).length,blocked_font_requests:blockedFonts.length,external_requests_allowed:0,page_errors:0,http_errors:0,scope:'Local educational interfaces and SVG fallback; GLB is tested separately by Pages prepare-corpus. No neural inference, audio or visual-quality certification.'};
  fs.mkdirSync('validatio-output',{recursive:true});fs.writeFileSync('validatio-output/browser.json',JSON.stringify(result,null,2)+'\n');
  console.log('VALIDATIO_BROWSER_PASS',JSON.stringify(result));
  }finally{await browser.close();}

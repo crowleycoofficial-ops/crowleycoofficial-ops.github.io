@@ -123,7 +123,8 @@
   const fr=document.documentElement.lang==='fr',lang=fr?'fr':'en';
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
   const tr=(a,b)=>fr?a:b;
-  let records,last=null;const session=createSession();
+  let records,last=null,epoch=0;const session=createSession();
+  const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
   try{
    const [c,m]=await Promise.all([fetch(el.dataset.catalogue,{credentials:'same-origin'}),fetch(el.dataset.manifest,{credentials:'same-origin'})]);
    if(!c.ok||!m.ok)throw Error('HTTP');
@@ -135,17 +136,25 @@
    state.textContent=tr('CANAL OUVERT · catalogue vérifié','CHANNEL OPEN · catalogue verified');
    submit.disabled=false;
   }catch{state.textContent=tr('Catalogue indisponible ou intégrité non vérifiée. Les liens directs restent accessibles.','Catalogue unavailable or integrity not verified. Direct links remain available.');return;}
-  form.addEventListener('submit',event=>{
+  form.addEventListener('submit',async event=>{
    event.preventDefault();const q=input.value.trim();if(!q)return;
-   last=answer(records,q,lang,session);out.replaceChildren();
+   const request=++epoch;read.hidden=true;
+   const data=await consoleData;if(request!==epoch)return;
+   last=root.OculusConsole?.respond(q,lang,data.release,data.cards)??answer(records,q,lang,session);out.replaceChildren();
    el.dataset.oculusState=last.state;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
-   read.hidden=el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
+   for(const c of last.excerpts||[]){
+    const article=document.createElement('article'),title=document.createElement('h3'),quote=document.createElement('blockquote'),limit=document.createElement('p'),a=document.createElement('a');
+    title.textContent=c.title[lang]+' / '+c.heading[lang];quote.textContent=c.text[lang];limit.textContent=tr('Limites : ','Limitations: ')+c.limits[lang];
+    a.href=c.path;a.textContent=c.id+' · '+tr('Lire la source','Read source');
+    article.append(title,quote,limit,a);out.append(article);
+   }
+   read.hidden=!last.clip||el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
   });
-  el.closest('[data-oculus]').addEventListener('oculus-voice-ready',()=>{if(last)read.hidden=false;});
+  el.closest('[data-oculus]').addEventListener('oculus-voice-ready',()=>{if(last?.clip)read.hidden=false;});
   read.addEventListener('click',()=>{
-   if(!last)return;
+   if(!last?.clip)return;
    const panel=el.closest('[data-oculus]');
    panel.dispatchEvent(new CustomEvent('oculus-read',{detail:{text:last.text,clip:last.clip}}));
   });

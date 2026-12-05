@@ -386,3 +386,21 @@ test('CONSUMMATIO identifies version and rechecks existing report bytes',()=>{
   assert.ok(fs.readFileSync('site/'+lang+'/index.html','utf8').includes('../consummatio/'+lang+'.html'));
  }
 });
+
+test('OCULUS console answers the reported status question and preserves educational citations',()=>{
+ const C=require('./oculus-console.js'),r=JSON.parse(fs.readFileSync('site/consummatio/release.json','utf8')),m=JSON.parse(fs.readFileSync('site/expansio/memory/cards.json','utf8'));
+ for(const [lang,q] of [['fr','les labs fonctionne ?'],['en','Do the labs work?']]){
+  const v=C.respond(q,lang,r,m.cards);assert.equal(v.state,'console');assert.ok(v.text.includes('54'));assert.ok(v.text.includes('22'));assert.equal(v.clip,null);
+  assert.ok(v.links[0].path.includes('consummatio'));
+ }
+ assert.ok(C.respond('les labs fonctionnent ?', 'fr',null,[]).text.includes('pas pu être vérifié'));
+ for(const [lang,q] of [['fr','données manquantes zéro'],['en','missing data zero']]){
+  const v=C.respond(q,lang,r,m.cards);assert.equal(v.excerpts.length,3);assert.ok(v.excerpts.every(c=>c.document==='LF-NOT-062'));
+  assert.equal(v.clip,null);
+ }
+ assert.equal(C.respond('xyzzy plover','fr',r,m.cards),null);
+ for(const lang of ['fr','en']){
+  const page=fs.readFileSync('site/'+lang+'/index.html','utf8');assert.ok(page.includes('data-optical-terminal="true"'));assert.ok(page.includes('oculus-pyramid'));
+  assert.ok(page.includes('data-oculus-model'));assert.ok(page.includes('data-rendering="3d"'));assert.ok(page.includes('oculus-console.js'));
+ }
+});

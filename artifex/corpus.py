@@ -82,15 +82,15 @@ def surface(name,fun,nu,nv,mat,flip=False):
             uv.data[idx].uv=((v%(nu+1))/nu,(v//(nu+1))/nv)
     return smooth(o)
 
-gun=material("Gunmetal / black ceramic",(.034,.045,.058),.75,.28)
-steel=material("Satin titanium",(.20,.24,.28),.88,.24)
+gun=material("Gunmetal / black ceramic",(.022,.027,.032),.82,.47)
+steel=material("Satin titanium",(.095,.105,.112),.86,.46)
 dark=material("Carbon recessed seals",(.012,.017,.024),.08,.54)
-bronze=material("Warm alloy trace",(.28,.155,.069),.82,.33)
+bronze=material("Warm alloy trace",(.34,.21,.085),.86,.42)
 cyan=material("Cold cyan inlay",(.015,.16,.28),.40,.26)
 p=cyan.node_tree.nodes.get("Principled BSDF")
 p.inputs["Emission Color"].default_value=(.018,.42,.8,1)
 p.inputs["Emission Strength"].default_value=1.6
-flesh=material("Living eyelid / warm tissue",(.18,.075,.055),.0,.43)
+flesh=material("Living eyelid / warm tissue",(.40,.30,.23),.0,.60)
 flesh.node_tree.nodes.get("Principled BSDF").inputs["Subsurface Weight"].default_value=.08
 wet=material("Lid wet line",(.38,.16,.11),.0,.24)
 
@@ -108,6 +108,34 @@ for side in [-1,1]:
     bevel(armor,.035,3)
     tube("Machined cyan channel "+str(side),mirrored([(.18,.75,1.43),(1.78,.74,-1.31),(.49,.70,-1.31)]),.018,cyan)
     tube("Raised perimeter "+str(side),mirrored([(.03,.81,1.89),(2.16,.83,-1.54),(.14,.81,-1.54)]),.033,gun)
+
+# Relief on the lower chassis: irregular ivory-like ceramic ribs, oxidised
+# metal fittings and recessed black conduits. Entirely synthetic sculpture.
+ceramic=material("Weathered ivory ceramic",(.47,.40,.30),.0,.72)
+patina=material("Oxidised bronze",(.105,.078,.040),.68,.64)
+scratch=material("Abraded metal edge",(.24,.25,.25),.8,.57)
+rng_detail=np.random.default_rng(411)
+for side in (-1,1):
+    for j in range(13):
+        z=-1.42+j*.105
+        xmax=2.16*(1.9-z)/3.45
+        a=.72+j*.015
+        if xmax<=a+.12:continue
+        coords=[]
+        for i in range(15):
+            t=i/14
+            x=a+(xmax-a-.08)*t
+            coords.append((side*x,.68-.035*math.sin(math.pi*t),z+.065*math.sin(t*math.pi*2+j*.81)))
+        tube("Lower chassis ceramic rib",coords,.025+.018*(j%3),ceramic if j%3!=1 else patina)
+    for j in range(36):
+        z=float(rng_detail.uniform(-1.43,1.52))
+        maxx=2.10*(1.85-z)/3.45
+        x=float(rng_detail.uniform(.12,max(.13,maxx-.11)))
+        if x*x+(z*.95)**2<1.32:continue
+        length=float(rng_detail.uniform(.025,.12))
+        tube("Fine surface abrasion",[(side*x,.781,z),(side*(x+length*.6),.781,z-length)],.003,scratch)
+    for j in range(4):
+        tube("Exposed return conduit",[(side*(.22+j*.045),.67,1.61-j*.10),(side*(.75+j*.06),.44,.75),(side*(1.39+j*.035),.21,-.19),(side*(1.52+j*.035),.48,-1.34)],.026+.004*j,dark)
 
 # An orbital cassette mounted in front of the chassis, with explicit depth.
 for rad,depth,thick,mat in [(1.26,.17,.10,gun),(1.18,.05,.058,steel),(1.10,-.04,.047,dark)]:
@@ -176,25 +204,29 @@ grain=rng.random((lh,lw),dtype=np.float32)
 folds=np.zeros((lh,lw),dtype=np.float32)
 for i in range(7):
     c=.16+i*.115+.022*np.sin(U*7+i*.8)
-    folds+=np.exp(-((V-c)/.012)**2)*(.6+.4*np.sin(np.pi*U))
+    folds+=np.exp(-((V-c-.018*np.sin(U*37+i))/.008)**2)*(.35+.35*np.sin(np.pi*U))
 pores=np.maximum(0,np.sin(U*1730)*np.sin(V*990))**8
-tone=1-.18*np.minimum(1,folds)-.085*pores-.055*grain+.075*np.exp(-((V-.055)/.09)**2)
-skin=np.stack([.28*tone,.116*tone,.083*tone,np.ones_like(tone)],axis=-1).astype(np.float32)
+tone=1-.20*np.minimum(1,folds)-.16*pores-.10*grain
+marble=.5+.5*np.sin(U*21+V*32+2.2*np.sin(U*18-V*9))
+vessel=np.exp(-(np.sin(U*9+V*18+1.6*np.sin(U*17-V*12))/.08)**2)*.24
+skin=np.stack([(.59+.10*marble)*tone-vessel*.12,(.46+.11*marble)*tone-vessel*.38,(.37+.11*marble)*tone-vessel*.29,np.ones_like(tone)],axis=-1).astype(np.float32)
+skin=np.clip(skin,0,1)
 lid_image=bpy.data.images.new("OCULUS eyelid albedo",width=lw,height=lh,alpha=True)
 lid_image.pixels.foreach_set(skin.ravel());lid_image.update();lid_image.pack()
-flesh=image_material("Living eyelid / detailed tissue",lid_image,0,.43)
+flesh=image_material("Living eyelid / detailed tissue",lid_image,0,.61)
 flesh.node_tree.nodes.get("Principled BSDF").inputs["Subsurface Weight"].default_value=.06
 
 # Secondary bionic assembly: separate optical geometry, not an overlay decal.
 cyber=bpy.data.objects.new("BIONIC_ASSEMBLY",None);bpy.context.collection.objects.link(cyber);cyber.parent=pivot
-for rad,minor,depth,mat in [(.355,.044,-.96,steel),(.296,.018,-1.015,cyan),(.242,.027,-1.036,gun),(.145,.013,-1.063,cyan)]:
-    o=ring("Bionic optical ring",rad,minor,depth,mat);o.parent=cyber
+for rad,minor,depth,mat in [(.355,.028,-.96,bronze),(.296,.013,-1.015,cyan),(.242,.020,-1.036,bronze),(.145,.011,-1.063,cyan)]:
+    points=[(rad*math.cos(-math.pi/2+math.pi*i/64),depth,rad*math.sin(-math.pi/2+math.pi*i/64)) for i in range(65)]
+    o=tube("Bionic half optical ring",points,minor,mat);o.parent=cyber
 for i in range(16):
-    a=i*math.tau/16
+    a=-math.pi/2+i*math.pi/15
     coords=[(.31*math.cos(a),-1.0,.31*math.sin(a)),(.34*math.cos(a+.045),-.98,.34*math.sin(a+.045))]
     o=tube("Optical encoder segment",coords,.010,cyan);o.parent=cyber
 # Preview natural mode; export assembly as separate node with default zero scale.
-cyber.scale=(0,0,0)
+cyber.scale=(.78,.78,.78)
 
 # Upper/lower lids are curved meshes riding over the globe.
 # Each has a named closure morph target; the lower lid moves less.
@@ -203,11 +235,11 @@ for upper in (True,False):
     def lid(u,v,closed=False):
         x=(2*u-1)*.965
         env=max(0.,1-(x/.98)**2)**.64
-        edge=(.36 if upper else -.29)*env+.025*x
+        edge=(.55 if upper else -.43)*env+.025*x
         if closed:edge=-.045*env+.025*x
         outer=sign*.96*math.sqrt(max(.02,1.055**2-x*x))
         z=edge*(1-v)+outer*v
-        radius=1.055+.012*math.sin(math.pi*v)
+        radius=1.025+.025*math.sin(math.pi*v)+.009*math.sin(31*u+11*v)*math.sin(math.pi*v)
         y=-math.sqrt(max(.018,radius*radius-x*x-z*z))
         return x,y,z
     o=surface("Upper lid" if upper else "Lower lid",lambda u,v:lid(u,v),96,20,flesh,flip=not upper)
@@ -229,7 +261,7 @@ for upper in (True,False):
 scene=bpy.context.scene
 def aim(obj,target):
     obj.rotation_euler=(Vector(target)-obj.location).to_track_quat("-Z","Y").to_euler()
-bpy.ops.object.camera_add(location=(.65,-9.6,1.0))
+bpy.ops.object.camera_add(location=(0,-9.6,.06))
 cam=bpy.context.object;aim(cam,(0,.35,.06));cam.data.type="ORTHO";cam.data.ortho_scale=5.45;scene.camera=cam
 for name,loc,energy,size,color in [
     ("Key",(-3,-4,5),550,4.0,(.78,.88,1.)),
@@ -239,7 +271,7 @@ for name,loc,energy,size,color in [
     bpy.ops.object.light_add(type="AREA",location=loc);l=bpy.context.object;l.name=name;l.data.energy=energy;l.data.shape="DISK";l.data.size=size;l.data.color=color;aim(l,(0,0,0))
 scene.world.use_nodes=True
 scene.world.node_tree.nodes.get("Background").inputs["Color"].default_value=(.055,.065,.09,1)
-scene.world.node_tree.nodes.get("Background").inputs["Strength"].default_value=.45
+scene.world.node_tree.nodes.get("Background").inputs["Strength"].default_value=.23
 scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=48
 scene.cycles.use_denoising=True
 scene.render.resolution_x=960;scene.render.resolution_y=720;scene.render.resolution_percentage=100
@@ -276,5 +308,5 @@ for path in sorted(OUT.iterdir()):
     if path.is_file() and path.suffix in (".png",".glb",".blend"):
         records.append({"file":path.name,"bytes":path.stat().st_size,"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
 assert len(records)==4
-(OUT/"manifest.json").write_text(json.dumps({"generator":"CORPUS III / BIOMORPHOSIS","blender":bpy.app.version_string,"records":records,"limitations":["Original procedural concept sculpture, not a scan or photorealism certification.","Bionic preview adds separate optics; full tissue-to-metal morph is not yet implemented.","Web integration and articulation tests pending."]},indent=2))
+(OUT/"manifest.json").write_text(json.dumps({"generator":"CORPUS IV / HYBRID OPTICS","blender":bpy.app.version_string,"records":records,"limitations":["Original procedural concept sculpture, not a scan or photorealism certification.","Asymmetric half-ring geometry, ceramic relief and procedural textures; not a photoreal scan.","Web integration and articulation tests pending."]},indent=2))
 print("PASS: CORPUS exported model, editable scene and two studio renders.")
