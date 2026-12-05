@@ -80,7 +80,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const globe=panel.querySelector('[data-oculus-globe]'),upper=panel.querySelector('[data-oculus-upper]'),lower=panel.querySelector('[data-oculus-lower]'),cyber=panel.querySelector('[data-oculus-cyber]');
  if(!svg||!iris||!pupil||!toggle||!globe||!upper||!lower||!cyber||!svg.createSVGPoint)continue;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
- const engine=window.Oculus3D?.mount(panel);let meshEngine=null;
+ let engine=null,meshEngine=null; // No second GPU renderer while the master loads.
  const fr=document.documentElement.lang==='fr';
  let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
  const active=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
@@ -209,6 +209,6 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
    meshEngine=result;state('master',fr?'OCULUS · MASTER 3D':'OCULUS · MASTER 3D');draw();
   }).catch(()=>load('../anima/oculus-anima.js').then(result=>{
    meshEngine=result;state('fallback',fr?'OCULUS · ancien modèle de secours':'OCULUS · legacy fallback');draw();
-  }).catch(()=>state('fallback',fr?'OCULUS · rendu de secours':'OCULUS · fallback rendering')));
+  }).catch(()=>{engine=window.Oculus3D?.mount(panel);state('fallback',fr?'OCULUS · rendu de secours':'OCULUS · fallback rendering');draw();}));
  }
 }
