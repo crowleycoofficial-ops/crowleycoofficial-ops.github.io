@@ -123,7 +123,30 @@ def render(l,motto=None):
       '<p class="oculus-voice-status" data-oculus-voice-status role="status" hidden></p>',
       '<p class="oculus-note">',
       escape(motto[l]),
-      '</p></figure>']
+      '</p>',
+      '<section class="oculus-dialogue" data-oculus-dialogue="" data-catalogue="../catalogue.json" data-manifest="../data-manifest.json">',
+      '<h2>OCULUS / INTERLOCUTOR</h2>',
+      '<p class="oculus-dialogue-note">',
+      'Guide documentaire : titres du catalogue et navigation. Pas de modèle génératif.' if l=="fr" else 'Documentary guide: catalogue titles and navigation. No generative model.',
+      '</p>',
+      '<form data-oculus-form=""><label for="oculus-question">',
+      'Votre question' if l=="fr" else 'Your question',
+      '</label><div class="oculus-input-row"><input id="oculus-question" type="search" maxlength="180" required autocomplete="off" placeholder="',
+      'Quels ouvrages sont disponibles ?' if l=="fr" else 'Which books are available?',
+      '"><button class="oculus-toggle" type="submit" disabled>',
+      'Interroger' if l=="fr" else 'Ask',
+      '</button></div></form>',
+      '<p data-oculus-guide-state="" role="status">',
+      'Initialisation du guide…' if l=="fr" else 'Initializing guide…',
+      '</p><div data-oculus-answer="" aria-live="polite"></div>',
+      '<button class="oculus-toggle" type="button" data-oculus-read-answer="" hidden>',
+      'Écouter la réponse' if l=="fr" else 'Listen to answer',
+      '</button>',
+      '<p><a href="books/">',
+      'Catalogue des ouvrages' if l=="fr" else 'Book catalogue',
+      '</a> · <a href="library/">',
+      'Bibliothèque' if l=="fr" else 'Library',
+      '</a></p></section></figure>']
     return "".join(parts)
 
 def selftest():
@@ -137,5 +160,5 @@ def selftest():
         for marker in ("data-oculus-globe","data-oculus-upper","data-oculus-lower","data-oculus-cyber","data-oculus-canvas","data-oculus-fallback"):
             assert len([e for e in root.iter() if marker in e.attrib])==1,marker
         assert html==render(l)
-        assert "data-oculus-toggle" in html and "data-oculus-speak" in html
+        assert "data-oculus-toggle" in html and "data-oculus-speak" in html and "data-oculus-dialogue" in html
     print("PASS: OCULUS deterministic SVG, single movable iris, bilingual control.")
