@@ -232,6 +232,11 @@ assert all(u in urls for u in gallery_images)
 print(f'PASS: {sum(map(len,gallery_images.values()))} image sitemap associations.')
 ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
 shutil.copytree(root/'artifex'/'cognitio',out/'cognitio',dirs_exist_ok=True)
+import subprocess,sys
+memoria_dir=out/'memoria'; memoria_dir.mkdir(exist_ok=True)
+for name in ('index.html','engine.js','ui.js'):
+ shutil.copyfile(root/'artifex'/'memoria'/name,memoria_dir/name)
+subprocess.run([sys.executable,str(root/'artifex'/'memoria'/'build_index.py'),str(memoria_dir)],check=True)
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
