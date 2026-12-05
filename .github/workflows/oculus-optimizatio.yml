@@ -1,0 +1,32 @@
+name: OCULUS XXVIII OPTIMIZATIO paired benchmark
+on:
+  pull_request:
+    paths:
+      - 'artifex/optimizatio/**'
+      - 'artifex/memoria/**'
+      - 'artifex/synthesis/**'
+      - '.github/workflows/oculus-optimizatio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Reproduce reviewed snapshots
+        run: |
+          python3 artifex/memoria/build_index.py bench/memoria
+          python3 artifex/semantica/build_graph.py bench/memoria bench/semantica
+          python3 artifex/expansio/build_snapshot.py bench/memoria bench/semantica bench/expansio
+      - name: Compare exact results and paired CPU timings
+        run: node artifex/optimizatio/benchmark.cjs bench optimizatio-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-optimizatio-report
+          path: optimizatio-output/
+          retention-days: 7
+          if-no-files-found: error

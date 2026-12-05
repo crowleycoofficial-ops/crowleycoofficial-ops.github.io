@@ -350,3 +350,22 @@ test('ORCHESTRATIO static directory verifies release reports and dependency dige
   assert.ok(fs.readFileSync('site/'+lang+'/index.html','utf8').includes('../orchestratio/'+lang+'.html'));
  }
 });
+
+test('OPTIMIZATIO prepared search preserves source identity and ranking',()=>{
+ const M=require('./artifex/memoria/engine.js'),S=require('./artifex/semantica/engine.js'),Y=require('./artifex/synthesis/engine.js');
+ for(const [m,g] of [['memoria','semantica'],['expansio/memory','expansio/graph']]){
+  const cards=M.validate(JSON.parse(fs.readFileSync('site/'+m+'/cards.json','utf8')));
+  const graph=S.validate(JSON.parse(fs.readFileSync('site/'+g+'/graph.json','utf8')),cards);
+  for(const lang of ['fr','en']){
+   const prepared=M.prepare(cards,lang);
+   for(const q of ['', 'xyzzy plover','moyenne médiane','mean median','absence de mesure','missing measurement','x'.repeat(241),...cards.map(c=>c.heading[lang]),...graph.nodes.map(n=>n.label[lang])]){
+    for(const limit of [1,3,5]){
+     const expected=M.search(cards,q,lang,limit),actual=prepared(q,limit);
+     assert.deepEqual(actual,expected);
+     assert.ok(actual.every((c,i)=>c===expected[i]));
+    }
+    assert.deepEqual(Y.compose(cards,graph,q,lang,prepared),Y.compose(cards,graph,q,lang));
+   }
+  }
+ }
+});
