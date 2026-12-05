@@ -2,6 +2,7 @@
 import museum_ui
 import hashlib,io,re,unicodedata
 from html import escape as h
+from commercia import contact_actions
 from PIL import Image,ImageOps
 import portfolio_packs
 
@@ -115,6 +116,6 @@ def contact(l,author,d,local):
     ]
     links = ''.join(f'<li><a href="{h(local(d,l+"/craft/"+slug))}">{h(label_fr if fr else label_en)}</a></li>' for slug,label_fr,label_en in services)
     service_section = f'<h2>{"Projets et ateliers artisanaux" if fr else "Craft projects and workshops"}</h2><ul>{links}</ul><h2>{"Lyon et déplacements sur demande" if fr else "Lyon and off-site enquiries"}</h2><p>{h(area)}</p>'
-    # Existing public workshop/identity profiles; no invented email, storefront or order form.
+    # Public email explicitly supplied by the owner; external profiles are secondary.
     profile_url=next(x['url'] for x in author['links'] if x['id']=='facebook')
-    return f'<section class="section"><p>{h(p)}</p>{service_section}<p>{"Pour une demande documentaire, indiquez la page ou la réalisation concernée." if fr else "For documentary enquiries, identify the relevant page or work."}</p><a class="button" href="{h(profile_url)}">{"Profil public — contact" if fr else "Public profile — contact"} ↗</a><p class="muted">{"Activité sur déplacement professionnel, sans accueil du public au domicile. La zone d’intervention exacte et les coordonnées professionnelles restent à confirmer." if fr else "Professional visits off-site; no public access at the home address. The exact service area and business contact details remain to be confirmed."}</p></section>'
+    return f'<section class="section">{contact_actions(l,d,local)}<p>{h(p)}</p>{service_section}<p>{"Pour une demande documentaire, indiquez la page ou la réalisation concernée." if fr else "For documentary enquiries, identify the relevant page or work."}</p><a class="button" href="{h(profile_url)}">{"Profil public — contact" if fr else "Public profile — contact"} ↗</a><p class="muted">{"Activité sur déplacement professionnel, sans accueil du public au domicile. Les déplacements sont étudiés au cas par cas." if fr else "Professional visits off-site; no public access at the home address. Travel is considered case by case."}</p></section>'

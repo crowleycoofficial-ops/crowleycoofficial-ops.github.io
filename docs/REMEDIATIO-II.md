@@ -1,0 +1,7 @@
+# COMMERCIA — 2026-12-06
+
+Owner supplied a public email and declared French micro-enterprise craft status. Keep the second email private. The Amazon KDP account's Belgian arrangements are not treated as a verified tax or corporate status. No direct transactions added (GitHub Pages terms). The short workshop overview is the primary craft-hub entry; the historic route and its citation anchors are preserved. No prices or fixed availability invented.
+
+Legal notice and privacy pages are partial. Remaining: confirm business registration/RNE, official address, professional telephone, VAT if applicable; review consumer mediation/contractual information before distance contracts; technical data-flow, third-party transfers and retention audit. Sources: https://entreprendre.service-public.gouv.fr/vosdroits/F37351 ; https://www.cnil.fr/fr/rgpd-en-pratique-communiquer-en-ligne ; https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits ; https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages ; https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement ; https://www.sec.gov/Archives/edgar/data/1555920/000155592015000001/xslFormDX01/primary_doc.xml (host phone also documented in 2026 public regulator filing). No compliance certification.
+
+Unapproved PDFs remain excluded from Pages; public Git exposure is not resolved.
