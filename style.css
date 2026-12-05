@@ -751,8 +751,8 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 .oculus-note{margin:0;padding:0 .8rem .75rem;color:#B28A6B;font-size:.86rem;}
 @media print{.oculus-toggle{display:none!important}.oculus-note,.oculus-caption{color:#111;}}
 
-/* OCULUS IV: the 3D sphere replaces the painted globe only after successful initialization. */
+/* OCULUS V: replace the complete painted scene only when WebGL is ready. */
 .oculus-webgl{visibility:hidden;pointer-events:none;}
 .oculus-webgl-ready .oculus-webgl{visibility:visible;}
-.oculus-webgl-ready [data-oculus-globe],.oculus-webgl-ready [data-oculus-optics]{visibility:hidden;}
-@media print{.oculus-webgl-ready .oculus-webgl{visibility:hidden;}.oculus-webgl-ready [data-oculus-globe],.oculus-webgl-ready [data-oculus-optics]{visibility:visible;}}
+.oculus-webgl-ready [data-oculus-fallback]{visibility:hidden;}
+@media print{.oculus-webgl-ready .oculus-webgl{visibility:hidden;}.oculus-webgl-ready [data-oculus-fallback]{visibility:visible;}}
