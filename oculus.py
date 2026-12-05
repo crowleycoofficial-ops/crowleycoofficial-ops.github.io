@@ -64,3 +64,14 @@ def render(l):
       'Étude interactive symbolique de la perception artificielle.' if l=="fr" else 'Symbolic interactive study of artificial perception.',
       '</p></figure>']
     return "".join(parts)
+
+def selftest():
+    from xml.etree import ElementTree as ET
+    for l in ("fr","en"):
+        html=render(l)
+        svg=html[html.index("<svg"):html.index("</svg>")+6]
+        root=ET.fromstring(svg)
+        assert len([e for e in root.iter() if "data-oculus-iris" in e.attrib])==1
+        assert html==render(l)
+        assert "data-oculus-toggle" in html
+    print("PASS: OCULUS deterministic SVG, single movable iris, bilingual control.")
