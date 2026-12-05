@@ -16,10 +16,10 @@ export async function mount(panel){
  renderer.toneMapping=THREE.ACESFilmicToneMapping;
  renderer.toneMappingExposure=1.05;
  const scene=new THREE.Scene();
- scene.background=new THREE.Color(0x0b1118);
+ scene.background=new THREE.Color(0x030405);
  const aspect=canvas.width/canvas.height,half=5.5/2;
  const camera=new THREE.OrthographicCamera(-half,half,half/aspect,-half/aspect,.1,30);
- camera.position.set(.56,.93,9.6);
+ camera.position.set(0,.06,9.6);
  camera.lookAt(0,.06,-.35);
  let ready=false,environment,pmrem,model,last=[0,0,31,0,0,0];
  try{
@@ -28,13 +28,13 @@ export async function mount(panel){
   environment=pmrem.fromScene(room,.06);
   room.dispose?.();pmrem.dispose();
   scene.environment=environment.texture;
-  scene.environmentIntensity=.75;
+  scene.environmentIntensity=.48;
   function lamp(rgb,intensity,pos){
    const l=new THREE.DirectionalLight(rgb,intensity);
    l.position.set(...pos);scene.add(l);
   }
-  lamp(0xd5e7ff,2.1,[-3,5,4]);
-  lamp(0x719fce,.8,[4,1,3]);
+  lamp(0xd5e7ff,2.5,[-3,5,4]);
+  lamp(0x719fce,.38,[4,1,3]);
   lamp(0xe4b078,1.35,[-3,3,-2]);
   const gltf=await new GLTFLoader().loadAsync(new URL('oculus-corpus.glb',import.meta.url).href);
   model=gltf.scene;scene.add(model);
@@ -82,11 +82,11 @@ export async function mount(panel){
    for(const {o,idx} of morphs)o.morphTargetInfluences[idx]=b;
    for(const {o,idx} of apertures)o.morphTargetInfluences[idx]=clamp((r-23)/30,0,1);
    // Retract protruding optical parts during lid closure to avoid clipping.
-   const exposed=ease(.25,1,m)*(1-b);
+   const exposed=(.78+.22*ease(.25,1,m))*(1-b);
    cyber.visible=exposed>.015;
    cyber.scale.setScalar(Math.max(.001,exposed));
    for(const {m:mat,base,rough,metal:initial,globe:eye} of changing){
-    const phase=eye?ease(.05,.70,m):ease(.35,1,m);
+    const phase=(eye?ease(.05,.70,m):ease(.35,1,m))*.45;
     mat.color.copy(base).lerp(eye?darkMetal:metal,phase);
     mat.metalness=THREE.MathUtils.lerp(initial,eye?.68:.88,phase);
     mat.roughness=THREE.MathUtils.lerp(rough,eye?.21:.28,phase);
