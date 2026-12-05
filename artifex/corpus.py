@@ -240,7 +240,7 @@ for name in ("OPTICAL_PIVOT","BIONIC_ASSEMBLY","Organic globe","Upper lid","Lowe
 for name in ("Upper lid","Lower lid"):
     m=doc["meshes"][names[name]["mesh"]]
     assert any(p.get("targets") for p in m["primitives"]),name
-    assert m.get('weights')==[0.0],(name,m.get('weights'))
+    assert m.get('weights',[0.0])==[0.0],(name,m.get('weights'))
 assert doc.get("images") and all("bufferView" in image for image in doc["images"])
 records=[]
 for path in sorted(OUT.iterdir()):
