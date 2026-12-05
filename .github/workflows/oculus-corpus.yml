@@ -1,0 +1,29 @@
+name: OCULUS IX CORPUS
+on:
+  pull_request:
+    paths:
+      - 'artifex/corpus.py'
+      - '.github/workflows/oculus-corpus.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sculpture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends blender python3-numpy
+          blender --version
+      - name: Export editable sculpture and render preview
+        run: |
+          blender -b --factory-startup --threads 2 --python-exit-code 1 --python artifex/corpus.py -- corpus-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-corpus-preview
+          path: corpus-output/
+          retention-days: 7
+          if-no-files-found: error

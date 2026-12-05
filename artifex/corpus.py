@@ -1,0 +1,249 @@
+"""CORPUS I. Original, editable ocular sculpture and bounded CPU preview.
+Blender background mode. World: X horizontal, Z up, camera on negative Y.
+No external asset, texture, model or paid generation endpoint.
+"""
+import bpy
+import math
+import sys
+import json
+import hashlib
+from pathlib import Path
+from mathutils import Vector
+import numpy as np
+
+OUT=Path(sys.argv[sys.argv.index("--")+1]).resolve()
+OUT.mkdir(parents=True,exist_ok=True)
+bpy.ops.object.select_all(action="SELECT")
+bpy.ops.object.delete(use_global=False)
+
+def material(name,color,metal=0.,rough=.4):
+    m=bpy.data.materials.new(name);m.use_nodes=True
+    p=m.node_tree.nodes.get("Principled BSDF")
+    p.inputs["Base Color"].default_value=(*color,1)
+    p.inputs["Metallic"].default_value=metal
+    p.inputs["Roughness"].default_value=rough
+    return m
+
+def image_material(name,image,metal=0.,rough=.4):
+    m=material(name,(.4,.4,.4),metal,rough)
+    nodes=m.node_tree.nodes; links=m.node_tree.links
+    t=nodes.new("ShaderNodeTexImage");t.image=image
+    links.new(t.outputs["Color"],nodes.get("Principled BSDF").inputs["Base Color"])
+    return m
+
+def assign(obj,mat):
+    obj.data.materials.append(mat);return obj
+
+def mesh(name,verts,faces,mat):
+    data=bpy.data.meshes.new(name);data.from_pydata(verts,[],faces);data.update()
+    obj=bpy.data.objects.new(name,data);bpy.context.collection.objects.link(obj)
+    assign(obj,mat);return obj
+
+def bevel(obj,width=.045,segments=3):
+    mod=obj.modifiers.new("Machined radii","BEVEL");mod.width=width;mod.segments=segments
+    mod=obj.modifiers.new("Weighted normals","WEIGHTED_NORMAL")
+    return obj
+
+def smooth(obj):
+    for p in obj.data.polygons:p.use_smooth=True
+    return obj
+
+def tube(name,coords,r,mat):
+    c=bpy.data.curves.new(name,"CURVE");c.dimensions="3D";c.resolution_u=16
+    c.bevel_depth=r;c.bevel_resolution=4
+    s=c.splines.new("POLY");s.points.add(len(coords)-1)
+    for pt,xyz in zip(s.points,coords):pt.co=(*xyz,1)
+    o=bpy.data.objects.new(name,c);bpy.context.collection.objects.link(o);assign(o,mat)
+    return o
+
+def box(name,loc,scale,mat):
+    bpy.ops.mesh.primitive_cube_add(size=1,location=loc)
+    o=bpy.context.object;o.name=name;o.scale=scale
+    bpy.ops.object.transform_apply(location=False,rotation=False,scale=True)
+    return bevel(assign(o,mat),.025)
+
+def ring(name,r,minor,y,mat):
+    bpy.ops.mesh.primitive_torus_add(major_segments=112,minor_segments=20,
+        location=(0,y,0),rotation=(math.pi/2,0,0),major_radius=r,minor_radius=minor)
+    o=bpy.context.object;o.name=name;return smooth(assign(o,mat))
+
+def surface(name,fun,nu,nv,mat,flip=False):
+    verts=[fun(i/nu,j/nv) for j in range(nv+1) for i in range(nu+1)]
+    faces=[]
+    for j in range(nv):
+        for i in range(nu):
+            k=j*(nu+1)+i;faces.append((k,k+1,k+nu+2,k+nu+1))
+    if flip:faces=[tuple(reversed(f)) for f in faces]
+    o=mesh(name,verts,faces,mat)
+    uv=o.data.uv_layers.new(name="UVMap")
+    for p in o.data.polygons:
+        for idx in p.loop_indices:
+            v=o.data.loops[idx].vertex_index
+            uv.data[idx].uv=((v%(nu+1))/nu,(v//(nu+1))/nv)
+    return smooth(o)
+
+gun=material("Gunmetal / black ceramic",(.034,.045,.058),.75,.28)
+steel=material("Satin titanium",(.20,.24,.28),.88,.24)
+dark=material("Carbon recessed seals",(.012,.017,.024),.08,.54)
+bronze=material("Warm alloy trace",(.28,.155,.069),.82,.33)
+cyan=material("Cold cyan inlay",(.015,.16,.28),.40,.26)
+p=cyan.node_tree.nodes.get("Principled BSDF")
+p.inputs["Emission Color"].default_value=(.018,.42,.8,1)
+p.inputs["Emission Strength"].default_value=1.6
+flesh=material("Living eyelid / warm tissue",(.25,.095,.07),.0,.38)
+flesh.node_tree.nodes.get("Principled BSDF").inputs["Subsurface Weight"].default_value=.08
+wet=material("Lid wet line",(.38,.16,.11),.0,.24)
+
+# Rectangular-based pyramid, viewed obliquely: real planar faces and bevels.
+# Rear depth chosen to prevent collision with the rotating eyeball.
+v=[(-2.28,.94,-1.62),(2.28,.94,-1.62),(2.28,2.0,-1.62),(-2.28,2.0,-1.62),(0,1.32,2.02)]
+base=mesh("Monolithic pyramidal chassis",v,[(3,2,1,0),(1,4,0),(2,4,1),(3,4,2),(0,4,3)],gun)
+bevel(base,.105,5)
+# Separate inset faceted armor rather than flat brick pattern.
+for side in [-1,1]:
+    def mirrored(a):return [(side*x,y,z) for x,y,z in a]
+    q=mirrored([(.10,.82,1.76),(2.02,.84,-1.47),(.20,.80,-1.47),(.10,.78,-.57)])
+    q2=[(x,y+.09,z) for x,y,z in q]
+    armor=mesh("Facet armor "+str(side),q+q2,[(0,1,2,3),(4,7,6,5),(0,4,5,1),(1,5,6,2),(2,6,7,3),(3,7,4,0)],steel)
+    bevel(armor,.035,3)
+    tube("Machined cyan channel "+str(side),mirrored([(.18,.75,1.43),(1.78,.74,-1.31),(.49,.70,-1.31)]),.018,cyan)
+    tube("Raised perimeter "+str(side),mirrored([(.03,.81,1.89),(2.16,.83,-1.54),(.14,.81,-1.54)]),.033,gun)
+
+# An orbital cassette mounted in front of the chassis, with explicit depth.
+for rad,depth,thick,mat in [(1.26,.17,.10,gun),(1.18,.05,.058,steel),(1.10,-.04,.047,dark)]:
+    o=ring("Orbital housing %.2f"%rad,rad,thick,depth,mat)
+    o.scale.y=.66 # local Y maps to world Z after the torus rotation
+for sign in [-1,1]:
+    for j in range(3):
+        z=-.51+j*.22
+        tube("Lateral tendon housing",[(sign*1.04,-.04,z),(sign*1.31,.03,z+.04),(sign*1.51,.34,z+.10)],.053,gun)
+        tube("Lateral conductor",[(sign*1.07,-.10,z),(sign*1.33,-.01,z+.04),(sign*1.5,.30,z+.10)],.012,cyan)
+    o=box("Canthus actuator "+str(sign),(sign*1.12,-.03,0),(.23,.30,.27),steel)
+    # Torus hinge, recessed dark centre; oriented toward the viewer.
+    bpy.ops.mesh.primitive_torus_add(major_segments=48,minor_segments=12,
+        location=(sign*1.12,-.21,0),rotation=(math.pi/2,0,0),major_radius=.083,minor_radius=.017)
+    assign(bpy.context.object,bronze)
+
+# Polar UV: t=0 at optical axis, full rotation moves all anatomical texture.
+# Generate a real packed albedo map with radial iris and branching vasculature.
+W,H=1536,768
+rng=np.random.default_rng(1807)
+u=np.linspace(0,2*np.pi,W,dtype=np.float32)[None,:]
+theta=np.linspace(0,np.pi,H,dtype=np.float32)[:,None]
+noise=rng.random((H,W),dtype=np.float32)
+vess=np.exp(-((np.sin(u*11+theta*13+1.4*np.sin(u*5+theta*17)))/.055)**2)
+vess*=np.clip((theta-.40)*2.8,0,1)
+scl=np.zeros((H,W,3),dtype=np.float32)
+for k,c in enumerate([.91,.86,.81]):scl[:,:,k]=c-(.17+.08*k)*vess-.035*noise
+t=np.clip(theta/.37,0,1)
+fib=.48+.20*np.sin(u*147+theta*34+2.6*np.sin(u*21+theta*70))+.17*np.sin(u*51-theta*88)+.12*(noise-.5)
+collar=np.exp(-((t-.52-.024*np.sin(u*13))/.028)**2)
+limbus=np.clip((t-.82)/.18,0,1)
+iris=np.stack([.12+.55*fib,.055+.35*fib,.025+.18*fib],axis=-1)
+iris*=((1-.36*collar)*(1-.67*limbus))[:,:,None]
+rgb=np.where((theta<.37)[:,:,None],iris,scl)
+rgb=np.where((theta<.135)[:,:,None],np.array([.008,.007,.006]),rgb)
+rgb=np.clip(rgb,0,1).astype(np.float32)
+im=bpy.data.images.new("OCULUS organic ocular albedo",width=W,height=H,alpha=True)
+rgba=np.concatenate([rgb,np.ones((H,W,1),dtype=np.float32)],axis=-1)
+im.pixels.foreach_set(rgba.ravel());im.update();im.pack()
+eye_mat=image_material("Globe / organic iris and sclera",im,0,.24)
+eye_mat.node_tree.nodes.get("Principled BSDF").inputs["Coat Weight"].default_value=.40
+eye_mat.node_tree.nodes.get("Principled BSDF").inputs["Coat Roughness"].default_value=.13
+
+pivot=bpy.data.objects.new("OPTICAL_PIVOT",None);bpy.context.collection.objects.link(pivot)
+def globe(u,v,r=1.):
+    a=2*math.pi*u;t=math.pi*v
+    return (r*math.sin(t)*math.cos(a),-r*math.cos(t),r*math.sin(t)*math.sin(a))
+o=surface("Organic globe",globe,128,80,eye_mat,flip=True);o.parent=pivot
+
+# Secondary bionic assembly: separate optical geometry, not an overlay decal.
+cyber=bpy.data.objects.new("BIONIC_ASSEMBLY",None);bpy.context.collection.objects.link(cyber);cyber.parent=pivot
+for rad,minor,depth,mat in [(.355,.044,-.96,steel),(.296,.018,-1.015,cyan),(.242,.027,-1.036,gun),(.145,.013,-1.063,cyan)]:
+    o=ring("Bionic optical ring",rad,minor,depth,mat);o.parent=cyber
+for i in range(16):
+    a=i*math.tau/16
+    coords=[(.31*math.cos(a),-1.0,.31*math.sin(a)),(.34*math.cos(a+.045),-.98,.34*math.sin(a+.045))]
+    o=tube("Optical encoder segment",coords,.010,cyan);o.parent=cyber
+# Preview natural mode; export assembly as separate node with default zero scale.
+cyber.scale=(0,0,0)
+
+# Upper/lower lids are curved meshes riding over the globe.
+# Each has a named closure morph target; the lower lid moves less.
+for upper in (True,False):
+    sign=1 if upper else -1
+    def lid(u,v,closed=False):
+        x=(2*u-1)*.965
+        env=max(0.,1-(x/.98)**2)**.64
+        edge=(.36 if upper else -.29)*env+.025*x
+        if closed:edge=-.045*env+.025*x
+        outer=(.66 if upper else -.55)*env
+        z=edge*(1-v)+outer*v
+        radius=1.055+.012*math.sin(math.pi*v)
+        y=-math.sqrt(max(.018,radius*radius-x*x-z*z))
+        return x,y,z
+    o=surface("Upper lid" if upper else "Lower lid",lambda u,v:lid(u,v),96,20,flesh,flip=not upper)
+    o.shape_key_add(name="Basis")
+    key=o.shape_key_add(name="Close")
+    for j in range(21):
+        for i in range(97):key.data[j*97+i].co=lid(i/96,j/20,True)
+    # Separate metallic flank protectors, leaving the central skin exposed.
+    for side in (-1,1):
+        a=[]
+        for i in range(21):
+            x=side*(.70+i*.012);env=max(0.,1-(x/.98)**2)**.64
+            z=sign*(.44*env)+.025*x
+            a.append((x,-math.sqrt(max(.04,1.10**2-x*x-z*z)),z))
+        tube("Orbital flank "+str(sign)+" "+str(side),a,.045,gun)
+
+# Camera and studio lighting. Neither is included in the exported GLB.
+scene=bpy.context.scene
+def aim(obj,target):
+    obj.rotation_euler=(Vector(target)-obj.location).to_track_quat("-Z","Y").to_euler()
+bpy.ops.object.camera_add(location=(.65,-9.6,1.0))
+cam=bpy.context.object;aim(cam,(0,.35,.06));cam.data.type="ORTHO";cam.data.ortho_scale=5.45;scene.camera=cam
+for name,loc,energy,size,color in [
+    ("Key",(-3,-4,5),550,4.0,(.78,.88,1.)),
+    ("Fill",(4,-2,1.0),220,3.0,(.38,.67,1.)),
+    ("Warm rim",(-3,2,3),650,2.8,(1.,.55,.29)),
+    ("Top",(.5,1,5),300,2.0,(.69,.81,1.))]:
+    bpy.ops.object.light_add(type="AREA",location=loc);l=bpy.context.object;l.name=name;l.data.energy=energy;l.data.shape="DISK";l.data.size=size;l.data.color=color;aim(l,(0,0,0))
+scene.world.use_nodes=True
+scene.world.node_tree.nodes.get("Background").inputs["Color"].default_value=(.055,.065,.09,1)
+scene.world.node_tree.nodes.get("Background").inputs["Strength"].default_value=.65
+scene.render.engine="CYCLES";scene.cycles.device="CPU";scene.cycles.samples=24
+scene.cycles.use_denoising=True
+scene.render.resolution_x=960;scene.render.resolution_y=720;scene.render.resolution_percentage=100
+scene.render.image_settings.file_format="PNG"
+scene.render.film_transparent=False
+scene.render.filepath=str(OUT/"oculus-natural.png")
+bpy.ops.wm.save_as_mainfile(filepath=str(OUT/"oculus-corpus.blend"))
+bpy.ops.export_scene.gltf(filepath=str(OUT/"oculus-corpus.glb"),export_format="GLB",
+    export_cameras=False,export_lights=False,export_animations=False)
+bpy.ops.render.render(write_still=True)
+cyber.scale=(1,1,1)
+pivot.rotation_euler.z=.12
+scene.render.filepath=str(OUT/"oculus-bionic-optic.png")
+bpy.ops.render.render(write_still=True)
+# Validate actual binary glTF container and exported named animation controls.
+import struct
+raw=(OUT/"oculus-corpus.glb").read_bytes()
+magic,version,length=struct.unpack_from("<4sII",raw,0)
+assert magic==b"glTF" and version==2 and length==len(raw)
+n,kind=struct.unpack_from("<I4s",raw,12)
+assert kind==b"JSON"
+doc=json.loads(raw[20:20+n])
+names={node.get("name"):node for node in doc["nodes"]}
+for name in ("OPTICAL_PIVOT","BIONIC_ASSEMBLY","Organic globe","Upper lid","Lower lid","Monolithic pyramidal chassis"):
+    assert name in names,name
+for name in ("Upper lid","Lower lid"):
+    m=doc["meshes"][names[name]["mesh"]]
+    assert any(p.get("targets") for p in m["primitives"]),name
+assert doc.get("images") and all("bufferView" in image for image in doc["images"])
+records=[]
+for path in sorted(OUT.iterdir()):
+    if path.is_file() and path.suffix in (".png",".glb",".blend"):
+        records.append({"file":path.name,"bytes":path.stat().st_size,"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
+assert len(records)==4
+(OUT/"manifest.json").write_text(json.dumps({"generator":"CORPUS I","blender":bpy.app.version_string,"records":records,"limitations":["Original procedural concept sculpture, not a scan or photorealism certification.","Bionic preview adds separate optics; full tissue-to-metal morph is not yet implemented.","Web integration and articulation tests pending."]},indent=2))
+print("PASS: CORPUS exported model, editable scene and two studio renders.")
