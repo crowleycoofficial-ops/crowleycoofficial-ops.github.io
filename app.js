@@ -87,6 +87,14 @@ function oculusPowerState(ready,visible,hidden,suspended,scheduled){
  if(!ready)return 'INITIALISATIO';
  return scheduled?'ACTIVUS':'VIGILIA';
 }
+// PALPEBRAE VIVENS: fast closure, brief hold, slower reopening.
+function oculusBlinkAt(ms){
+ const ease=t=>t*t*(3-2*t);
+ if(ms<=0||ms>=230)return 0;
+ if(ms<85)return ease(ms/85);
+ if(ms<105)return 1;
+ return 1-ease((ms-105)/125);
+}
 for(const panel of document.querySelectorAll('[data-oculus]')){
  const svg=panel.querySelector('svg'),toggle=panel.querySelector('[data-oculus-toggle]');
  const canvas=panel.querySelector('[data-oculus-model]');
@@ -97,15 +105,18 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const fr=document.documentElement.lang==='fr';
  const inView=()=>{const b=svg.getBoundingClientRect();return b.width>0&&b.height>0&&b.bottom>0&&b.right>0&&b.top<window.innerHeight&&b.left<window.innerWidth;};
  let suspended=false,started=false,paused=false,visible=inView(),frame=0,last=0,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
+ let blink=0,blinkStart=null,blinkTimer=null;
+ const blinkAllowed=()=>!!meshEngine?.isReady()&&!paused&&!motion.matches&&visible&&!document.hidden&&!suspended;
  const power=()=>{panel.dataset.oculusPower=oculusPowerState(!!meshEngine?.isReady(),visible,document.hidden,suspended,!!frame);};
  const gazeActive=()=>!!meshEngine?.isReady()&&!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden&&!suspended;
- const active=()=>!!meshEngine?.isReady()&&!motion.matches&&visible&&!document.hidden&&!suspended&&(gazeActive()||speaking);
+ const active=()=>!!meshEngine?.isReady()&&!motion.matches&&visible&&!document.hidden&&!suspended&&(gazeActive()||speaking||blinkStart!==null);
  const state=(kind,text)=>{
   panel.dataset.oculusRenderer=kind;
   if(label)label.textContent=text;
   if(loading)loading.textContent=text;
  };
  const failed=()=>{
+  stopBlink();
   panel.classList.remove('oculus-model-ready');
   state('unavailable',fr?'Modèle 3D indisponible. Actualise la page.':'3D model unavailable. Reload the page.');
   toggle.hidden=true;power();
@@ -118,27 +129,34 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  panel.oculusMotionStats=()=>({cpuMs:stats(cpuSamples),frameIntervalMs:stats(frameSamples),draws,skipped,power:panel.dataset.oculusPower});
  const draw=()=>{
   if(!meshEngine?.isReady()||!visible||document.hidden||suspended)return;
-  const values=[x,y,r,m,0,voicePulse];
+  const values=[x,y,r,m,blink,voicePulse];
   if(lastDraw&&values.every((v,i)=>v===lastDraw[i])){skipped++;return;}
   const start=performance.now();
   if(meshEngine.draw(...values)!==false){lastDraw=values;draws++;sample(cpuSamples,performance.now()-start);}
  };
  const cancel=()=>{if(frame)cancelAnimationFrame(frame);frame=0;last=0;power();};
  const reset=()=>{cancel();x=y=tx=ty=m=tm=voicePulse=0;r=tr=31;draw();};
+ function stopBlink(){if(blinkTimer!==null)clearTimeout(blinkTimer);blinkTimer=null;blinkStart=null;blink=0;}
+ function armBlink(){
+  if(!blinkAllowed()){stopBlink();return;}
+  if(blinkTimer!==null||blinkStart!==null)return;
+  blinkTimer=setTimeout(()=>{blinkTimer=null;if(blinkAllowed()){blinkStart=performance.now();kick();}},3200+Math.random()*3200);
+ }
  const settled=()=>Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07;
- const kick=()=>{if(!frame&&active()){if(!speaking&&settled()){x=tx;y=ty;r=tr;m=tm;draw();power();return;}last=performance.now();frame=requestAnimationFrame(paint);power();}};
+ const kick=()=>{if(!frame&&active()){if(!speaking&&blinkStart===null&&settled()){x=tx;y=ty;r=tr;m=tm;draw();power();return;}last=performance.now();frame=requestAnimationFrame(paint);power();}};
  function paint(t){
-  if(!active()){reset();return;}
+  if(!active()){stopBlink();reset();return;}
+  if(blinkStart!==null){blink=oculusBlinkAt(t-blinkStart);if(t-blinkStart>=230){blinkStart=null;armBlink();}}
   const elapsed=Math.max(0,t-last);last=t;
   const delta=Math.min(elapsed,100);
   if(elapsed>0)sample(frameSamples,elapsed);
   x=oculusApproach(x,tx,delta,72);y=oculusApproach(y,ty,delta,72);
   r=oculusApproach(r,tr,delta,105);m=oculusApproach(m,tm,delta,280);
   voicePulse=speaking?oculusApproach(voicePulse,voiceLevel(),delta,37):0;
-  if(!speaking&&settled()){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();power();return;}
+  if(!speaking&&blinkStart===null&&settled()){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();power();return;}
   draw();frame=requestAnimationFrame(paint);
  }
- const sync=()=>{const enabled=!!meshEngine?.isReady()&&!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}else{draw();if(speaking)kick();}power();ensureMaster();};
+ const sync=()=>{const enabled=!!meshEngine?.isReady()&&!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!blinkAllowed())stopBlink();if(!active())reset();else if(!gazeActive()&&blinkStart===null){reset();kick();}else{draw();if(speaking||blinkStart!==null)kick();}armBlink();power();ensureMaster();};
  toggle.addEventListener('click',()=>{paused=!paused;sync();});
  const move=e=>{
   if(!gazeActive()||e.pointerType!=='mouse')return;

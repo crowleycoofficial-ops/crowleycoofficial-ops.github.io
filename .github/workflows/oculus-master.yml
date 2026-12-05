@@ -117,6 +117,17 @@ jobs:
               }
               const restoredNative=await c.screenshot();
               if(!restoredNative.equals(base))throw Error('Native appearance not restored');
+              const blinkShots=[];
+              for(const [name,amount] of [['half',.5],['closed',1]]){
+                const result=await p.evaluate(b=>{window.masterEngine.draw(0,0,31,0,b);return window.masterEngine.inspect();},amount);
+                if(result.lidTriangles.length!==2||result.lidTriangles.some(n=>n<1000)||result.lidClosure.some(n=>n!==amount)||result.localTriangles!==5053+result.lidTriangles.reduce((a,b)=>a+b,0))throw Error('VIVENS geometry mismatch '+JSON.stringify(result));
+                const shot=await c.screenshot({path:'master-output/vivens-'+name+'.png'});
+                if(base.equals(shot)||blinkShots.some(old=>old.equals(shot)))throw Error('VIVENS closure not visibly distinct');
+                blinkShots.push(shot);
+              }
+              await p.evaluate(()=>{if(!window.masterEngine.setRenderScale(.8)||!window.masterEngine.setRenderScale(1))throw Error('VIVENS resize while closed');window.masterEngine.draw(0,0,31,0,0);});
+              if(!(await c.screenshot({path:'master-output/vivens-reopened.png'})).equals(base))throw Error('VIVENS neutral/cache contamination');
+              console.log('VIVENS_BROWSER_PASS');
               if(errors.length)throw Error(errors.join(';'));
               console.log('MASTER_BROWSER_PASS');
             }finally{await browser.close();}
