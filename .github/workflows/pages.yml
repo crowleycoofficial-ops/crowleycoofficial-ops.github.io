@@ -31,6 +31,8 @@ jobs:
           python3 -m unittest -v technical_library_test.py
           /usr/bin/python3 build.py
           node --test assistant.test.js
+      - name: Prepare optional COGNITIO runtime
+        run: bash artifex/prepare_cognitio.sh
   prepare-vox:
     if: github.event_name != 'pull_request'
     permissions:
@@ -172,6 +174,8 @@ jobs:
           name: anima-${{ github.run_id }}-${{ github.run_attempt }}
           path: site/anima
       - run: python3 artifex/verify_anima.py site/anima
+      - name: Prepare optional COGNITIO runtime
+        run: bash artifex/prepare_cognitio.sh
       - name: Test documentary retrieval
         run: node --test assistant.test.js
       - uses: actions/upload-pages-artifact@v5
