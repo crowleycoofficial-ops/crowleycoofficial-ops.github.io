@@ -187,3 +187,30 @@ lien de repli. La grille asymétrique s'applique aux galeries sélectionnées
 sur grand écran. Les liens, crédits, identifiants, légendes, empreintes et
 métadonnées existants demeurent inchangés. La validation navigateur reste
 nécessaire pour le dialogue, le clavier, les proportions et la scénographie.
+
+
+## Campagne VII — SCIENTIA
+
+Le module `scientia.py` produit quatre visualisations à partir des cas
+pédagogiques existants du laboratoire : distribution chronologique
+(LF-LAB-011), matrice d'adjacence (LF-LAB-012), modules DFT arrondis
+(LF-LAB-013) et série fictive d'humidité relative (LF-LAB-016).
+Les valeurs proviennent directement du rapport ou de ses entrées.
+Axes linéaires, origine zéro pour les barres, légendes bilingues et
+tableaux textuels. Les valeurs manquantes sont distinguées du zéro.
+Aucune mesure physique, incertitude expérimentale ou validation
+scientifique supplémentaire n'est revendiquée.
+
+Les atlas et graphes existants reçoivent uniquement un champ graphique
+neutre sans grain décoratif, des traits lisibles et une typographie
+fonctionnelle. Le contenu, les relations, coordonnées, références et
+modes de recherche ne sont pas modifiés. Les ornements restent hors
+du champ des données. Les interfaces documentaires conservent leurs
+fonctions et leur portée existantes. Les tests de calcul du laboratoire
+restent distincts des tests de rendu SCIENTIA.
+
+Le générateur intègre un autotest pour les valeurs nulles, les valeurs
+manquantes et l'exclusion des autres cas. Le script de calcul distribué
+reste exécutable seul : le module de présentation n'est importé que par
+la fonction de rendu HTML. Contrôle du navigateur et des formats
+d'impression requis avant publication.
