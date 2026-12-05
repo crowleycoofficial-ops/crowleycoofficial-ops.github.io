@@ -1,4 +1,4 @@
-const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'fr',fr=lang==='fr';
+const lang=location.hash==='#en'?'en':'fr',fr=lang==='fr';
 document.documentElement.lang=lang;
 const $=id=>document.getElementById(id),tr=(a,b)=>fr?a:b;
 const set=(id,value)=>$(id).textContent=value;
