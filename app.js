@@ -83,7 +83,8 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  let engine=null,meshEngine=null; // No second GPU renderer while the master loads.
  const fr=document.documentElement.lang==='fr';
  let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
- const active=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
+ const gazeActive=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
+ const active=()=>!motion.matches&&visible&&!document.hidden&&(gazeActive()||speaking);
  const draw=(blink=0,micro=0)=>{
   if(meshEngine?.isReady()&&meshEngine.draw(x,y,r+micro,m,blink,voicePulse))return;
   if(engine)engine.draw(x,y,r+micro,m,blink,voicePulse);
@@ -99,7 +100,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const cancel=()=>{if(frame)cancelAnimationFrame(frame);if(timer)clearTimeout(timer);frame=timer=0;last=0;blinkStart=-1;};
  const reset=()=>{cancel();x=y=tx=ty=m=tm=voicePulse=0;r=tr=31;draw();};
  const kick=()=>{if(!frame&&active())frame=requestAnimationFrame(paint);};
- const schedule=()=>{if(timer)clearTimeout(timer);timer=0;if(active())timer=setTimeout(()=>{timer=0;if(active()){blinkStart=performance.now();kick();}},3200+Math.random()*4900);};
+ const schedule=()=>{if(timer)clearTimeout(timer);timer=0;if(gazeActive())timer=setTimeout(()=>{timer=0;if(gazeActive()){blinkStart=performance.now();kick();}},3200+Math.random()*4900);};
  function paint(t){
   if(!active()){reset();return;}
   const delta=last?Math.min(t-last,50):16;last=t;
@@ -117,10 +118,10 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   if(!speaking&&blinkStart<0&&Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();return;}
   draw(blink,micro);frame=requestAnimationFrame(paint);
  }
- const sync=()=>{const enabled=!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else schedule();};
+ const sync=()=>{const enabled=!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}else schedule();};
  toggle.addEventListener('click',()=>{paused=!paused;sync();});
  const move=e=>{
-  if(!active()||e.pointerType!=='mouse')return;
+  if(!gazeActive()||e.pointerType!=='mouse')return;
   const matrix=svg.getScreenCTM();if(!matrix)return;
   const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;
   let q;try{q=p.matrixTransform(matrix.inverse());}catch{return;}
@@ -144,7 +145,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   let clips=new Map(),current=null,context=null,analyser=null,signal=null,epoch=0;
   const show=message=>{status.hidden=false;status.textContent=message;};
   const finish=message=>{
-   speaking=false;current=null;tm=0;voicePulse=0;speakButton.textContent=idleLabel;show(message);kick();
+   speaking=false;current=null;tm=0;voicePulse=0;speakButton.textContent=idleLabel;show(message);if(active())kick();else reset();
   };
   const stop=()=>{++epoch;if(current){current=null;audio.pause();audio.removeAttribute('src');audio.load();finish(fr?'Lecture arrêtée.':'Playback stopped.');}};
   voiceLevel=()=>{
@@ -173,7 +174,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
    try{await audio.play();}catch{if(token===epoch)finish(fr?'Clip vocal indisponible.':'Voice clip unavailable.');}
   };
   audio.addEventListener('playing',()=>{if(current){speaking=true;tm=1;kick();}});
-  audio.addEventListener('pause',()=>{speaking=false;tm=0;kick();});
+  audio.addEventListener('pause',()=>{speaking=false;tm=0;voicePulse=0;if(active())kick();else reset();});
   audio.addEventListener('ended',()=>{if(current)finish(clips.get(current)||'');});
   audio.addEventListener('error',()=>{if(current)finish(fr?'Clip vocal indisponible.':'Voice clip unavailable.');});
   speakButton.addEventListener('click',()=>{if(current)stop();else{const name=lang+'-greeting-01.mp3';play(name,clips.get(name));}});
