@@ -19,28 +19,73 @@
    return {title,path:'books/'+b.slug+'/'};
   });
  }
- function answer(records,q,lang){
+ // PERSONA: original cyberpunk NPC. State is session-local; never an assertion
+ // of sentience, surveillance, or access beyond this static catalogue.
+ const lines={
+  fr:{
+   greeting:["Canal ouvert. Je suis OCULUS. Un sujet, une question. On gagnera du temps.","Connexion établie. Les archives sont ouvertes. Qu'est-ce que tu cherches ?","OCULUS en ligne. Épargne-moi le cérémonial. Quel dossier ?"],
+   identity:["OCULUS. Gardien numérique des archives de Lux Ferox. Une personnalité simulée, un index documentaire local. Rien de surnaturel.","Je suis l'interface de ces archives. Pas une conscience omnisciente. Un masque, un moteur de recherche, et un goût prononcé pour les faits."],
+   capabilities:["Je peux identifier les ouvrages, ouvrir les rubriques et lire mes réponses. Pour l'instant, mes circuits s'arrêtent aux titres et à la navigation.","Mes ressources : le catalogue et les portes du portail. Pas d'accès aux pensées, aux réseaux privés ni aux secrets de l'univers."],
+   book:["Une trace dans le catalogue. Le dossier est ici.","Référence localisée. Lis la notice : les faits valent mieux que mes conjectures.","Correspondance trouvée. À toi de consulter le dossier."],
+   catalogue:["Inventaire des éditions. Choisis un dossier.","Les archives éditoriales contiennent ces ouvrages. Pas besoin de cérémonie.","Voici les titres enregistrés. La suite est derrière chaque lien."],
+   route:["Secteur identifié. Voici les accès.","Le chemin est là. Je te laisse explorer.","Coordonnées documentaires résolues. Ouvre la rubrique."],
+   unknown:["Aucune trace exploitable dans mon index. Je ne fabrique pas de réponses pour meubler le silence.","Données insuffisantes. Donne-moi un titre ou un nom de rubrique.","Mon index ne couvre pas ça. Une réponse inventée ne serait qu'un joli mensonge."],
+   repeat:["Ce dossier est toujours dans le registre. Voici les références.","Rien n'a changé dans ce registre. Les liens sont encore là."],
+   farewell:["Canal fermé. Les archives restent ouvertes.","Fin de transmission."],
+   thanks:["Les références suffisent. Bonne exploration.","Reçu. Les archives t'attendent."]
+  },
+  en:{
+   greeting:["Channel open. I'm OCULUS. A subject, a question. Spare us both the ceremony.","Connection established. The archives are open. What are you looking for?","OCULUS online. Skip the pleasantries. Which record?"],
+   identity:["OCULUS. Digital custodian of the Lux Ferox archives. A simulated persona, a local documentary index. Nothing supernatural.","I'm the interface to these archives. Not an omniscient mind. A mask, a search engine, and a taste for facts."],
+   capabilities:["I can identify books, open portal sections and read my replies. For now my circuits end at titles and navigation.","My resources: the catalogue and portal links. No access to thoughts, private networks or the secrets of the universe."],
+   book:["A trace in the catalogue. The record is here.","Reference located. Read the record: facts beat conjecture.","Match found. The dossier is yours to inspect."],
+   catalogue:["Publication inventory. Choose a record.","These books are registered in the editorial archives. No ceremony required.","Registered titles follow. Each link opens its record."],
+   route:["Sector identified. Here are the access points.","The path is here. Explore it.","Documentary coordinates resolved. Open the section."],
+   unknown:["No usable trace in my index. I won't fabricate an answer to fill the silence.","Insufficient data. Give me a title or a section name.","My index doesn't cover that. An invented answer would just be a pretty lie."],
+   repeat:["That record is still in the register. Here are the references.","The register hasn't changed. The links are still here."],
+   farewell:["Channel closed. The archives remain open.","End of transmission."],
+   thanks:["The references will do. Good hunting through the archives.","Acknowledged. The archives await."]
+  }
+ };
+ function createSession(){return {counts:Object.create(null),last:null};}
+ function persona(lang,kind,session){
+  const pool=lines[lang][kind];
+  const n=session?(session.counts[kind]||0):0;
+  if(session)session.counts[kind]=n+1;
+  return pool[n%pool.length];
+ }
+ function answer(records,q,lang,session=null){
   const fr=lang==='fr',t=norm(q),all=words(t),terms=all.filter(x=>!stop.has(x));
-  const result=(text,links=[])=>({text,links});
+  const result=(kind,links=[])=>{
+   const value={text:persona(lang,kind,session),links,state:kind};
+   if(session&&links.length)session.last=links.map(x=>({...x}));
+   return value;
+  };
+  if(/^(bonjour|salut|bonsoir|hello|hi|hey|good evening)[ !?.]*$/.test(t.trim()))return result('greeting');
+  if(/^(merci|thanks|thank you)[ !?.]*$/.test(t.trim()))return result('thanks');
+  if(/^(au revoir|a bientot|bye|goodbye)[ !?.]*$/.test(t.trim()))return result('farewell');
+  if(/^(qui es tu|qui es-tu|tu es qui|who are you|what are you|c est quoi oculus|c'est quoi oculus)[ !?.]*$/.test(t.trim()))return result('identity');
+  if(/^(que peux-tu faire|que peux tu faire|tu sais faire quoi|tu fais quoi|quelles sont tes fonctions|what can you do|what do you do)[ !?.]*$/.test(t.trim()))return result('capabilities');
+  if(session?.last&&/^(encore|repete|repetes|repeat|again|show again|les liens|the links)[ !?.]*$/.test(t.trim()))return result('repeat',session.last);
   const found=records.map(b=>({b,n:terms.filter(x=>words(b.title).includes(x)||words(b.path).includes(x)).length})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n);
   if(found.length){
    const links=found.filter(x=>x.n===found[0].n).slice(0,4).map(x=>x.b);
-   return result(fr?'Notices bibliographiques correspondantes. Consultez les fiches pour les informations éditoriales.':'Matching bibliographic records. Open the records for publication information.',links);
+   return result('book',links);
   }
   if(/\b(livres?|ouvrages?|catalogue|books?|titles?|publications?)\b/.test(t)&&!terms.length)
-   return result(fr?'Voici les ouvrages recensés dans le catalogue.':'Here are the books listed in the catalogue.',records);
+   return result('catalogue',records);
   const links=routes.filter(r=>all.some(x=>r.terms.split(' ').includes(x))).map(r=>({title:r[lang],path:r.path}));
-  if(links.length)return result(fr?'Voici les rubriques correspondantes du portail.':'Here are the matching portal sections.',links);
-  return result(fr?'Je ne trouve pas de correspondance dans les titres ou les rubriques. Je suis un guide de navigation, pas un modèle conversationnel.':'No matching title or section found. I am a navigation guide, not a conversational model.');
+  if(links.length)return result('route',links);
+  return result('unknown');
  }
- const api={catalogue,answer};
+ const api={catalogue,answer,createSession};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
  root.OculusGuide=api;
  async function mount(el){
   const fr=document.documentElement.lang==='fr',lang=fr?'fr':'en';
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
   const tr=(a,b)=>fr?a:b;
-  let records,last=null;
+  let records,last=null;const session=createSession();
   try{
    const [c,m]=await Promise.all([fetch(el.dataset.catalogue,{credentials:'same-origin'}),fetch(el.dataset.manifest,{credentials:'same-origin'})]);
    if(!c.ok||!m.ok)throw Error('HTTP');
@@ -49,12 +94,13 @@
    const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
    if(hash!==record.sha256)throw Error('Integrity mismatch');
    records=catalogue(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),lang);
-   state.textContent=tr('Catalogue vérifié · guide local','Catalogue verified · local guide');
+   state.textContent=tr('CANAL OUVERT · catalogue vérifié','CHANNEL OPEN · catalogue verified');
    submit.disabled=false;
   }catch{state.textContent=tr('Catalogue indisponible ou intégrité non vérifiée. Les liens directs restent accessibles.','Catalogue unavailable or integrity not verified. Direct links remain available.');return;}
   form.addEventListener('submit',event=>{
    event.preventDefault();const q=input.value.trim();if(!q)return;
-   last=answer(records,q,lang);out.replaceChildren();
+   last=answer(records,q,lang,session);out.replaceChildren();
+   el.dataset.oculusState=last.state;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
    read.hidden=typeof root.SpeechSynthesisUtterance!=='function'||!root.speechSynthesis;
