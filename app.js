@@ -104,7 +104,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   const delta=last?Math.min(t-last,50):16;last=t;
   const gain=1-Math.exp(-delta/72);
   x+=(tx-x)*gain;y+=(ty-y)*gain;r+=(tr-r)*gain*.72;m+=(tm-m)*gain*.28;
-  voicePulse=speaking?.45+.22*Math.sin(t*.012)+.15*Math.sin(t*.019):0;
+  voicePulse=speaking ? .45+.22*Math.sin(t*.012)+.15*Math.sin(t*.019) : 0;
   let blink=0,micro=0;
   if(blinkStart>=0){
    const elapsed=Math.max(0,t-blinkStart);
