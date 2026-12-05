@@ -1,0 +1,117 @@
+{
+  "collected_at": "2026-12-05T14:11:19.362062+00:00",
+  "run_id": "47529083764",
+  "schema": 1,
+  "sources": [
+    {
+      "added": 3,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "436fcd822d9158b7a5c8cafdb63186d973f87c73b513415442948f90aca729ca",
+      "source": "crossref",
+      "status": "ok",
+      "total": 9,
+      "url": "https://api.crossref.org/works?query=industrial+waste+heat+recovery&rows=3&offset=6"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "385732549a7edce171a22cb282b308dff04a0d518ec1c50c1f8c0059b0044882",
+      "source": "openalex",
+      "status": "ok",
+      "total": 9,
+      "url": "https://api.openalex.org/works?search=industrial+waste+heat+recovery&per_page=3&page=3"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "95e3f33f0bbd3ea1123591ba88afede36f6b73669eba01d9c4a398c583b53660",
+      "source": "zenodo",
+      "status": "ok",
+      "total": 9,
+      "url": "https://zenodo.org/api/records?q=industrial+waste+heat+recovery&size=3&page=3"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "all:\"waste heat recovery\"",
+      "received": 3,
+      "sha256": "db64bbd319d1977fbc58fd90115a9e8195a5351b3750bd474313b86de3825f50",
+      "source": "arxiv",
+      "status": "ok",
+      "total": 9,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22waste+heat+recovery%22&start=6&max_results=3"
+    },
+    {
+      "added": 2,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "38d2c7d97fde0e94fe8b0e1a97fb67c3f5f52712706e4ac80c6e2c4d2b4a266c",
+      "source": "hal",
+      "status": "ok",
+      "total": 5,
+      "url": "https://api.archives-ouvertes.fr/search/?q=industrial+waste+heat+recovery&rows=3&start=3&wt=json&fl=docid%2Ctitle_s%2Curi_s%2CdoiId_s%2Cabstract_s"
+    },
+    {
+      "added": 0,
+      "http": null,
+      "query": "industrial waste heat recovery",
+      "received": null,
+      "source": "europepmc",
+      "status": "TimeoutError",
+      "total": 6,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=industrial+waste+heat+recovery&format=json&pageSize=3&cursorMark=AoIIQLgCSyg1NjUzNDE5Nw%3D%3D&resultType=lite"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "waste heat recovery",
+      "received": 3,
+      "sha256": "90401ec5a46510c8aebf48b830278f0251c5c31a381787d4b2e60cb63b50aa8d",
+      "source": "github",
+      "status": "ok",
+      "total": 9,
+      "url": "https://api.github.com/search/repositories?q=waste+heat+recovery&per_page=3&page=3"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "\"waste heat recovery\"",
+      "received": 3,
+      "sha256": "740480dbe205c4479c8e25d2a003f72c4ad3dc232329a562481da58ffe81c0f7",
+      "source": "internetarchive",
+      "status": "ok",
+      "total": 9,
+      "url": "https://archive.org/advancedsearch.php?q=%22waste+heat+recovery%22&output=json&rows=3&page=3&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=licenseurl"
+    },
+    {
+      "added": 0,
+      "http": 200,
+      "query": "heat-exchanger",
+      "received": 1,
+      "sha256": "4f717f816a6d189295592878218c2fb960966afaee9c6422116599aada308d3d",
+      "source": "softwareheritage",
+      "status": "ok",
+      "total": 1,
+      "url": "https://archive.softwareheritage.org/api/1/origin/search/heat-exchanger/?limit=3&offset=0"
+    },
+    {
+      "added": 1,
+      "http": 200,
+      "query": "waste heat",
+      "received": 1,
+      "sha256": "bfafdf3d5335442dcafc02cd00ddcbddf57265696d405495377dd9eea04d8dfd",
+      "source": "nasa",
+      "status": "ok",
+      "total": 7,
+      "url": "https://ntrs.nasa.gov/api/pubspace/search?q=waste+heat&page.size=3&page.from=6"
+    }
+  ],
+  "total": 73
+}
