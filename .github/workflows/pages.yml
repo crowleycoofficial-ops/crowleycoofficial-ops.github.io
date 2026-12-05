@@ -31,7 +31,49 @@ jobs:
           python3 -m unittest -v technical_library_test.py
           /usr/bin/python3 build.py
           node --test assistant.test.js
+  prepare-vox:
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        id: vox
+        with:
+          path: vox-siren
+          key: vox-siren-v1-${{ runner.os }}-${{ hashFiles('oculus-guide.js', 'artifex/vox_siren.py', 'artifex/verify_vox.py', '.github/workflows/pages.yml') }}
+      - uses: actions/setup-python@v5
+        if: steps.vox.outputs.cache-hit != 'true'
+        with:
+          python-version: '3.12'
+      - name: Install CPU voice tools
+        if: steps.vox.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends espeak-ng libsndfile1 ffmpeg
+          python -m pip install 'kokoro-onnx==0.5.0' 'misaki-fork[en]' soundfile scipy
+      - name: Generate SIREN voice bank
+        if: steps.vox.outputs.cache-hit != 'true'
+        env:
+          OMP_NUM_THREADS: '2'
+        run: |
+          mkdir -p models
+          curl --fail --location --retry 2 --max-time 180 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx -o models/kokoro-v1.0.onnx
+          curl --fail --location --retry 2 --max-time 180 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin -o models/voices-v1.0.bin
+          python artifex/vox_siren.py models vox-siren
+      - run: python3 artifex/verify_vox.py vox-siren
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vox-siren-${{ github.run_id }}-${{ github.run_attempt }}
+          path: vox-siren/
+          retention-days: 7
+          if-no-files-found: error
   deploy:
+    needs: prepare-vox
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -58,6 +100,11 @@ jobs:
           restore-keys: lf-library-v1-${{ runner.os }}-
       - name: Build and validate site
         run: /usr/bin/python3 build.py --base '${{ steps.pages.outputs.base_url }}'
+      - uses: actions/download-artifact@v4
+        with:
+          name: vox-siren-${{ github.run_id }}-${{ github.run_attempt }}
+          path: site/vox
+      - run: python3 artifex/verify_vox.py site/vox
       - name: Test documentary retrieval
         run: node --test assistant.test.js
       - uses: actions/upload-pages-artifact@v5
