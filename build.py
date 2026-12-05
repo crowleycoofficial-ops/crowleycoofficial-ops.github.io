@@ -2,6 +2,7 @@ import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
 import craft_pages
 import craft_seo
 import commercia
+import navigatio
 import whip_editorial
 import craft_profile
 import living_heritage
@@ -79,15 +80,13 @@ def page(l,s,title,desc,body,schema,share_image=None):
  link=lambda target:local(d,target)
  body=codex.reading(l,s,body)
  folio=codex.folio(l,s)
- nav=''.join(f'<a {"aria-current=page" if s==x["slug"] or s.startswith(x["slug"]+"/") else ""} href="{h(link(l+"/"+x["slug"]))}">{h(x["title"][l])}</a>' for x in sections)
- nav += f'<a href="{h(link(l+"/miners"))}">MINERS</a>'
- nav += f'<a href="{h(link(l+"/news"))}">{"Actualités" if l=="fr" else "News"}</a>'
+ nav=navigatio.render(l,s,link)
  ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
  social=f'<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(here)}"><meta property="og:type" content="{"book" if s.startswith("books/") else ("article" if s.startswith("notes/") else "website")}"><meta property="og:site_name" content="Lux Ferox"><meta property="og:locale" content="{"fr_FR" if l=="fr" else "en_US"}"><meta name="twitter:card" content="{"summary_large_image" if share_image else "summary"}">'
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">{"Contact atelier" if l=="fr" else "Workshop contact"}</a><a href="{link(l+"/legal")}">{"Mentions légales" if l=="fr" else "Legal notice"}</a><a href="{link(l+"/privacy")}">{"Confidentialité" if l=="fr" else "Privacy"}</a><a href="{link(l+"/about")}">{"Réseaux" if l=="fr" else "Links"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>PROTOTYPE · v{h(idx["version"])}</small></footer>'
- (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script><script defer src="{link('oculus-console.js')}"></script><script defer src="{link('oculus-guide.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a><nav aria-label="Navigation">{nav}</nav><a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script><script defer src="{link('oculus-console.js')}"></script><script defer src="{link('oculus-guide.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a>{nav}<a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
 def external_links(l,groups):
  fr=l=='fr'
  items=[x for x in author['links'] if x['group'] in groups]
@@ -214,6 +213,7 @@ craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
 whip_editorial.audit(out,urls,base)
 commercia.audit(out,urls,base)
+navigatio.audit(out,urls,base)
 research_pages.manifest(out,idx['version'])
 library_pages.validate(out,library_index)
 for p in assistant_corpus['passages']:
@@ -274,7 +274,7 @@ subprocess.run([sys.executable,str(root/'artifex'/'consummatio'/'release.py'),st
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
-  if not link.startswith(('https://','#')):assert (f.parent/link.split('#',1)[0]).exists(),(f,link)
+  if not link.startswith(('https://','mailto:','#')):assert (f.parent/link.split('#',1)[0]).exists(),(f,link)
 print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN checksums.')
 
 oculus.selftest()
