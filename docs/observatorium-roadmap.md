@@ -23,4 +23,4 @@ Périmètre fermé : huit campagnes, I à VIII. Cible : observatoire bilingue st
 
 ## État initial
 
-I : PR 111 fusionnée, CI réussie ; disponibilité du site à vérifier séparément. II : PR 113 fusionnée, CI réussie. III : PR 115 fusionnée, CI réussie ; essai réseau réel à confirmer. IV : PR 118 fusionnée, CI réussie. V : PR 119 fusionnée, CI réussie. VI : PR 120 fusionnée, CI réussie ; publication réelle à confirmer. VII : contrat d’échange de références scientifiques hors réseau livré sur branche ; CI à confirmer, intégration externe non certifiée. VIII : planifiée.
+I : PR 111 fusionnée, CI réussie ; disponibilité du site à vérifier séparément. II : PR 113 fusionnée, CI réussie. III : PR 115 fusionnée, CI réussie ; essai réseau réel à confirmer. IV : PR 118 fusionnée, CI réussie. V : PR 119 fusionnée, CI réussie. VI : PR 120 fusionnée, CI réussie ; publication réelle à confirmer. VII : PR 121 fusionnée, CI réussie ; intégration externe non certifiée. VIII : recette hors réseau et restauration livrées sur branche, CI à confirmer. Cible actuelle v1.0-rc1 ; recette de production ouverte. Voir [rapport de recette](observatorium-perennitas.md).

@@ -1,0 +1,18 @@
+name: Observatorium PERENNITAS
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium*.py'
+      - 'data/observatorium/**'
+      - 'docs/observatorium-*.md'
+      - '.github/workflows/observatorium-perennitas.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_observatorium_sources.py
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
