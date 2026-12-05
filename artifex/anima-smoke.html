@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8"><title>ANIMA smoke test</title>
+<div id="panel"><canvas data-oculus-model width="360" height="255"></canvas></div>
+<pre id="result">PENDING</pre>
+<script type="module">
+import {mount} from './oculus-anima.js';
+const result=document.querySelector('#result');
+try{
+ const panel=document.querySelector('#panel'),canvas=panel.querySelector('canvas'),engine=await mount(panel);
+ if(!panel.classList.contains('oculus-model-ready')||!engine.isReady())throw Error('Model not ready');
+ const gl=canvas.getContext('webgl2');
+ function pixels(){
+  const data=new Uint8Array(canvas.width*canvas.height*4);
+  gl.readPixels(0,0,canvas.width,canvas.height,gl.RGBA,gl.UNSIGNED_BYTE,data);
+  if(gl.getError()!==gl.NO_ERROR)throw Error('GLB readback');
+  return data;
+ }
+ function diff(a,b){
+  let count=0;for(let i=0;i<a.length;i+=4)if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>18)count++;
+  return count;
+ }
+ engine.draw(0,0,31,0,0,0);const neutral=pixels();
+ engine.draw(60,-35,31,0,0,0);const gaze=pixels();
+ engine.draw(0,0,31,0,1,0);const blink=pixels();
+ engine.draw(0,0,31,1,0,0);const bionic=pixels();
+ engine.draw(0,0,31,1,0,1);const voice=pixels();
+ const changes=[diff(neutral,gaze),diff(neutral,blink),diff(neutral,bionic),diff(bionic,voice)];
+ if(changes.some(n=>n<12))throw Error('Insufficient rendered pixel changes: '+changes.join(','));
+ result.textContent='ANIMA_PASS '+changes.join(',');
+}catch(error){result.textContent='ANIMA_FAIL '+error.message;}
+</script>
