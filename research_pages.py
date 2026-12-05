@@ -21,7 +21,7 @@ def load(root):
             if key=='publications':
                 assert p['source'].startswith('https://') and (p['doi'] is None or re.fullmatch(r'10\.\d{4,9}/[^\s]+',p['doi']))
             else:
-                assert all(s['url'].startswith('https://') for s in p['sources'])
+                assert all(s['url'].startswith('https://') or re.fullmatch(r'/(?:fr|en)/[a-z0-9-]+(?:/[a-z0-9-]+)*/', s['url']) for s in p['sources'])
     return r
 def routes(r):
     return [*ROUTES,*['technology/'+p['id'] for p in r['projects']]]

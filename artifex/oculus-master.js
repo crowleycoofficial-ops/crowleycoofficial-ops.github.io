@@ -41,7 +41,7 @@ function isolateMorphs(mesh){
  eye.morphTargetDictionary={...mesh.morphTargetDictionary};
  eye.morphTargetInfluences=[...mesh.morphTargetInfluences];
  const parent=mesh.parent;parent.add(staticMesh,eye);parent.remove(mesh);src.dispose();
- return {eye,counts:{sourceTriangles:idx.length/3,staticTriangles:fixed.length/3,movingTriangles:moving.length/3,movingVertices:ids.length}};
+ return {eye,staticMesh,counts:{sourceTriangles:idx.length/3,staticTriangles:fixed.length/3,movingTriangles:moving.length/3,movingVertices:ids.length}};
 }
 // Clone the actual lower-right corner, including its atlas UVs and relief.
 // Clip source faces against a triangular window; affine-transfer the clipped
@@ -126,6 +126,76 @@ function lightMask(mat){
  return lit;
 }
 
+// Deliver the exact original bytes through a lossless compressed transport.
+// Use the original GLB only when decompression is unavailable or fails.
+async function loadMaster(loader){
+ const url=new URL('oculus-master.glb',import.meta.url);
+ if(typeof DecompressionStream==='function'){
+  try{
+   const response=await fetch(new URL('oculus-master.glb.gz',import.meta.url),{credentials:'same-origin'});
+   if(!response.ok||!response.body)throw Error('Compressed transport unavailable');
+   const raw=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+   if(raw.byteLength!==84985048)throw Error('Transport length mismatch');
+   return {asset:await loader.parseAsync(raw,new URL('./',url).href),transport:'gzip'};
+  }catch(e){console.warn('OCULUS compressed transport fallback',e);}
+ }
+ return {asset:await loader.loadAsync(url.href),transport:'raw'};
+}
+// Camera and chassis are fixed. Cache their HDR colour and depth once at
+// each end of the emission range. Animated geometry remains true 3D;
+// depth composition preserves occlusion by the fixed frame. No image asset.
+function cacheChassis(renderer,scene,camera,canvas,fixed,eye,material){
+ if(!renderer.extensions.has('EXT_color_buffer_float'))return null;
+ const w=canvas.width,h=canvas.height;
+ function target(){
+  const t=new THREE.WebGLRenderTarget(w,h,{type:THREE.HalfFloatType,depthBuffer:true,minFilter:THREE.NearestFilter,magFilter:THREE.NearestFilter});
+  t.depthTexture=new THREE.DepthTexture(w,h,THREE.UnsignedIntType);
+  t.depthTexture.minFilter=t.depthTexture.magFilter=THREE.NearestFilter;
+  return t;
+ }
+ const low=target(),high=target(),moving=target();
+ const uniforms={baseColor:{value:low.texture},litColor:{value:high.texture},baseDepth:{value:low.depthTexture},eyeColor:{value:moving.texture},eyeDepth:{value:moving.depthTexture},voice:{value:0}};
+ const shader=new THREE.ShaderMaterial({uniforms,depthTest:false,depthWrite:false,toneMapped:true,
+  vertexShader:'varying vec2 vUV; void main(){vUV=uv;gl_Position=vec4(position.xy,0.0,1.0);}',
+  fragmentShader:[
+   'varying vec2 vUV;',
+   'uniform sampler2D baseColor,litColor,baseDepth,eyeColor,eyeDepth;',
+   'uniform float voice;',
+   'void main(){',
+   ' float a=texture2D(baseDepth,vUV).r; float b=texture2D(eyeDepth,vUV).r;',
+   ' vec3 solid=mix(texture2D(baseColor,vUV).rgb,texture2D(litColor,vUV).rgb,voice);',
+   ' vec3 local=texture2D(eyeColor,vUV).rgb;',
+   ' gl_FragColor=vec4(b<a?local:solid,1.0);',
+   ' if(a<1.0||b<1.0){',
+   ' #include <tonemapping_fragment>',
+   ' }',
+   ' #include <colorspace_fragment>',
+   '}'
+  ].join('\n')});
+ const quad=new THREE.Scene(),screen=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+ quad.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),shader));
+ let staticPasses=0,localTriangles=0;
+ function renderTo(t){renderer.setRenderTarget(t);renderer.clear();renderer.render(scene,camera);}
+ try{
+  eye.visible=false;
+  material.emissiveIntensity=.08;renderTo(low);staticPasses++;
+  material.emissiveIntensity=2.18;renderTo(high);staticPasses++;
+  const gl=renderer.getContext();
+  if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Incomplete cache target');
+ }finally{
+  renderer.setRenderTarget(null);eye.visible=true;material.emissiveIntensity=.08;
+ }
+ return {
+  draw(v){
+   fixed.forEach(o=>o.visible=false);eye.visible=true;
+   try{renderTo(moving);localTriangles=renderer.info.render.triangles;}
+   finally{renderer.setRenderTarget(null);fixed.forEach(o=>o.visible=true);}
+   uniforms.voice.value=clamp(v,0,1);renderer.render(quad,screen);
+  },
+  inspect:()=>({staticPasses,localTriangles,compositeTriangles:renderer.info.render.triangles})
+ };
+}
+
 export async function mount(panel){
  const canvas=panel.querySelector('[data-oculus-model]');
  const renderer=new THREE.WebGLRenderer({canvas,antialias:false,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
@@ -139,7 +209,7 @@ export async function mount(panel){
  scene.environment=env.texture;scene.environmentIntensity=.65;
  let ready=false;
  try{
-  const asset=await new GLTFLoader().loadAsync(new URL('oculus-master.glb',import.meta.url).href);
+  const {asset,transport}=await loadMaster(new GLTFLoader());
   scene.add(asset.scene);
   const parts=[];asset.scene.traverse(o=>{if(o.isMesh&&o.morphTargetDictionary?.Pupille!==undefined)parts.push(o)});
   if(parts.length!==1)throw Error('Master morph mesh missing');
@@ -156,17 +226,19 @@ export async function mount(panel){
   camera.lookAt(center);
   function light(color,power,x,y,z){const l=new THREE.DirectionalLight(color,power);l.position.set(x,y,z);scene.add(l);}
   light(0xffe6d2,2.1,-3,5,4);light(0x9bd5ff,1.3,3,2,-2);
+  let cache=null;
+  try{cache=cacheChassis(renderer,scene,camera,canvas,[rig.staticMesh,apex.mesh],mesh,mesh.material);}catch(e){console.warn('OCULUS cache unavailable; using complete MASTER',e);}
   function draw(x,y,r,m,b=0,v=0){
    if(!ready||renderer.getContext().isContextLost())return false;
    mesh.morphTargetInfluences[dict.Pupille]=clamp((r-31)/12,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_X]=clamp(x/53,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_Y]=clamp(-y/53,-1,1);
    mesh.material.emissiveIntensity=.08+clamp(v,0,1)*2.1;
-   renderer.render(scene,camera);return true;
+   if(cache)cache.draw(v);else renderer.render(scene,camera);return true;
   }
   ready=true;draw(0,0,31,0);
   panel.classList.add('oculus-model-ready');
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,isReady:()=>ready,inspect:()=>({...rig.counts,luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
+  return {draw,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,transport,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
  }catch(e){renderer.dispose();env.dispose();throw e}
 }
