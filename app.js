@@ -72,3 +72,34 @@ for(const scope of document.querySelectorAll('[data-portfolio]')){
   dialog.addEventListener('close',()=>{image.removeAttribute('src');if(opener)opener.focus();opener=null;});
  }
 }
+
+
+// OCULUS: local pointer coordinates only. No storage, telemetry or camera.
+for(const panel of document.querySelectorAll('[data-oculus]')){
+ const svg=panel.querySelector('svg'),iris=panel.querySelector('[data-oculus-iris]'),toggle=panel.querySelector('[data-oculus-toggle]');
+ if(!svg||!iris||!toggle||!svg.createSVGPoint)continue;
+ const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+ const fine=window.matchMedia('(hover: hover) and (pointer: fine)');
+ const fr=document.documentElement.lang==='fr';
+ let paused=false, frame=0, x=0,y=0;
+ const paint=()=>{frame=0;iris.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')');};
+ const reset=()=>{if(frame)cancelAnimationFrame(frame);frame=0;x=y=0;paint();};
+ const sync=()=>{const enabled=!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!enabled||paused)reset();};
+ toggle.addEventListener('click',()=>{paused=!paused;sync();});
+ const move=e=>{
+  if(paused||motion.matches||!fine.matches||e.pointerType!=='mouse'||document.hidden)return;
+  const matrix=svg.getScreenCTM();if(!matrix)return;
+  const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;
+  let q;try{q=p.matrixTransform(matrix.inverse());}catch{return;}
+  const dx=q.x-360,dy=q.y-241,dist=Math.hypot(dx,dy);
+  const amplitude=Math.min(46,dist*.16);
+  x=dist?dx/dist*amplitude:0;y=dist?dy/dist*amplitude*.56:0;
+  if(!frame)frame=requestAnimationFrame(paint);
+ };
+ window.addEventListener('pointermove',move,{passive:true});
+ document.documentElement.addEventListener('pointerleave',reset);
+ window.addEventListener('blur',reset);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)reset();});
+ if(motion.addEventListener){motion.addEventListener('change',sync);fine.addEventListener('change',sync);}
+ sync();
+}
