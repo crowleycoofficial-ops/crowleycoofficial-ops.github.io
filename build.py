@@ -16,6 +16,7 @@ import technical_library
 import materia
 import ornamentum
 import anatomia
+import codex
 p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
@@ -55,9 +56,12 @@ for asset in ['style.css','forge.svg','app.js','atlas-land.svg','assistant-engin
 materia.publish(out)
 ornamentum.publish(out)
 anatomia.publish(out)
+codex.selftest()
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
+ body=codex.reading(l,s,body)
+ folio=codex.folio(l,s)
  nav=''.join(f'<a {"aria-current=page" if s==x["slug"] or s.startswith(x["slug"]+"/") else ""} href="{h(link(l+"/"+x["slug"]))}">{h(x["title"][l])}</a>' for x in sections)
  nav += f'<a href="{h(link(l+"/miners"))}">MINERS</a>'
  ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
@@ -65,7 +69,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">Contact atelier</a><a href="{link(l+"/about")}">{"Réseaux" if l=="fr" else "Links"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>PROTOTYPE · v{h(idx["version"])}</small></footer>'
- (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a><nav aria-label="Navigation">{nav}</nav><a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{body}</main>{footer}</body></html>''',encoding='utf-8')
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a><nav aria-label="Navigation">{nav}</nav><a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
 def external_links(l,groups):
  fr=l=='fr'
  items=[x for x in author['links'] if x['group'] in groups]
