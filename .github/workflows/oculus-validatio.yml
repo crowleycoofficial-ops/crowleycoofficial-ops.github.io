@@ -1,0 +1,45 @@
+name: OCULUS XXIX VALIDATIO educational regression
+on:
+  pull_request:
+    paths:
+      - 'artifex/validatio_smoke.cjs'
+      - 'artifex/validatio/**'
+      - '.github/workflows/oculus-validatio.yml'
+      - 'build.py'
+      - 'assistant.test.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Repeat existing deterministic unit suites
+        run: |
+          set -euo pipefail
+          for suite in convergentia critica dialectica episteme logica inferentia; do
+            python3 -m unittest discover -s "artifex/$suite" -v
+          done
+      - name: Install build dependencies
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra python3-pil
+      - name: Build and verify existing public site
+        run: /usr/bin/python3 build.py
+      - name: Audit local educational interfaces
+        run: |
+          set -euo pipefail
+          npm install --prefix .validatio-test --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.56.1
+          python3 -m http.server 8768 --bind 127.0.0.1 --directory site >/tmp/validatio-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8768/orchestratio/fr.html >/dev/null && break; sleep 1; done
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" node artifex/validatio_smoke.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-validatio-browser-report
+          path: validatio-output/
+          retention-days: 7
+          if-no-files-found: error
