@@ -271,3 +271,30 @@ test('DIALECTICA preserves sources and unresolved predictions',()=>{
   for(const c of r.cases)for(const id of c.evidence)assert.ok(page.includes(id));
  }
 });
+
+test('EPISTEME publishes replayable educational states with source integrity',()=>{
+ const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+ const raw=fs.readFileSync('site/episteme/ledger.json'),r=JSON.parse(raw);
+ const m=JSON.parse(fs.readFileSync('site/episteme/manifest.json','utf8'));
+ assert.equal(hash(raw),m.sha256);assert.equal(raw.length,m.bytes);
+ assert.deepEqual(r.inputs,m.inputs);assert.equal(r.head_sha256,m.head_sha256);
+ const d=fs.readFileSync('site/dialectica/report.json'),memory=fs.readFileSync('site/expansio/memory/cards.json');
+ assert.equal(hash(d),r.inputs.dialectica_sha256);assert.equal(hash(memory),r.inputs.memory_sha256);
+ assert.equal(r.claims.length,5);assert.equal(r.events.length,10);
+ assert.equal(r.promotion,'none');assert.equal(r.time_basis,'logical-review-step');
+ const states={};let last=null;
+ for(const [i,e] of r.events.entries()){
+  assert.equal(e.seq,i+1);assert.equal(e.previous_event_sha256,last);
+  assert.equal(e.previous_state,states[e.claim]?.state??null);
+  assert.equal(e.revision,(states[e.claim]?.revision??0)+1);
+  states[e.claim]=e;last=e.event_sha256;
+ }
+ assert.equal(last,r.head_sha256);assert.deepEqual(states,r.current);
+ assert.deepEqual(Object.fromEntries(Object.entries(states).map(([k,v])=>[k,v.state])),{E01:'supported',E02:'refuted',E03:'uncertain',E04:'refuted',E05:'underdetermined'});
+ const cases=JSON.parse(d).cases;
+ for(const e of r.events)assert.ok(e.evidence.every(id=>cases.find(c=>c.id===e.case).evidence.includes(id)));
+ for(const lang of ['fr','en']){
+  const page=fs.readFileSync('site/episteme/'+lang+'.html','utf8');
+  for(const c of r.claims)assert.ok(page.includes(c.id));
+ }
+});
