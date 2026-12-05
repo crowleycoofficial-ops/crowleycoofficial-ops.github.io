@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.5-draft",
+  "topic": "metrology",
+  "title": "Measurement uncertainty: from method validation to usable tools",
+  "claims": [
+    {
+      "claim_id": "c-1",
+      "class": "ASSERTIO",
+      "statement": "The author describes a spreadsheet that applies guidance on measurement uncertainty using data from laboratory method validation, including precision and recovery.",
+      "limitations": "This statement summarizes the public abstract; the workbook and complete article have not been independently evaluated.",
+      "test_condition": null,
+      "references": [
+        {
+          "document_id": "doi:10.1016/j.talanta.2026.130826",
+          "observation_id": "22633bd3020947fa397c95ca09c00022ff0d70ad2769d7c5cb0e184b6b60c0dc",
+          "role": "supports",
+          "locator": "PubMed 42950638, abstract; Zenodo 23043687, supplementary files listing"
+        }
+      ]
+    },
+    {
+      "claim_id": "c-2",
+      "class": "ASSERTIO",
+      "statement": "The published examples concern soil pH and fluoranthene in river sediment; supplementary workbooks are listed in a Zenodo deposit.",
+      "limitations": "The listing is accessible, but the supplementary files have not been downloaded or recalculated.",
+      "test_condition": null,
+      "references": [
+        {
+          "document_id": "doi:10.1016/j.talanta.2026.130826",
+          "observation_id": "22633bd3020947fa397c95ca09c00022ff0d70ad2769d7c5cb0e184b6b60c0dc",
+          "role": "supports",
+          "locator": "PubMed 42950638, abstract; Zenodo 23043687, supplementary files listing"
+        }
+      ]
+    },
+    {
+      "claim_id": "c-3",
+      "class": "INCERTITUDO",
+      "statement": "Whether the spreadsheet produces reliable uncertainty estimates on independent laboratory datasets remains unassessed in this review.",
+      "limitations": "No independent reproduction, workbook audit or verified retraction search has been performed.",
+      "test_condition": null,
+      "references": []
+    }
+  ]
+}
