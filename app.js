@@ -83,7 +83,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
  let meshEngine=null;
  const fr=document.documentElement.lang==='fr';
- let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
+ let paused=false,visible=true,frame=0,last=0,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
  const gazeActive=()=>!!meshEngine?.isReady()&&!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
  const active=()=>!!meshEngine?.isReady()&&!motion.matches&&visible&&!document.hidden&&(gazeActive()||speaking);
  const state=(kind,text)=>{
@@ -99,35 +99,26 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const draw=()=>{
   if(meshEngine?.isReady())meshEngine.draw(x,y,r,m,0,voicePulse);
  };
- const cancel=()=>{if(frame)cancelAnimationFrame(frame);if(timer)clearTimeout(timer);frame=timer=0;last=0;blinkStart=-1;};
+ const cancel=()=>{if(frame)cancelAnimationFrame(frame);frame=0;last=0;};
  const reset=()=>{cancel();x=y=tx=ty=m=tm=voicePulse=0;r=tr=31;draw();};
  const kick=()=>{if(!frame&&active())frame=requestAnimationFrame(paint);};
- const schedule=()=>{if(timer)clearTimeout(timer);timer=0;if(gazeActive())timer=setTimeout(()=>{timer=0;if(gazeActive()){blinkStart=performance.now();kick();}},3200+Math.random()*4900);};
  function paint(t){
   if(!active()){reset();return;}
   const delta=last?Math.min(t-last,50):16;last=t;
   const gain=1-Math.exp(-delta/72);
   x+=(tx-x)*gain;y+=(ty-y)*gain;r+=(tr-r)*gain*.72;m+=(tm-m)*gain*.28;
   voicePulse=speaking?voicePulse*.64+voiceLevel()*.36:0;
-  let blink=0,micro=0;
-  if(blinkStart>=0){
-   const elapsed=Math.max(0,t-blinkStart);
-   if(elapsed<120)blink=Math.sin(elapsed/120*Math.PI/2);
-   else if(elapsed<300)blink=Math.cos((elapsed-120)/180*Math.PI/2);
-   if(elapsed<500)micro=-1.25*Math.sin(elapsed/500*Math.PI);
-   else{blinkStart=-1;schedule();}
-  }
-  if(!speaking&&blinkStart<0&&Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();return;}
-  draw(blink,micro);frame=requestAnimationFrame(paint);
+  if(!speaking&&Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();return;}
+  draw();frame=requestAnimationFrame(paint);
  }
- const sync=()=>{const enabled=!!meshEngine?.isReady()&&!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}else schedule();};
+ const sync=()=>{const enabled=!!meshEngine?.isReady()&&!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}};
  toggle.addEventListener('click',()=>{paused=!paused;sync();});
  const move=e=>{
   if(!gazeActive()||e.pointerType!=='mouse')return;
   const matrix=svg.getScreenCTM();if(!matrix)return;
   const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;
   let q;try{q=p.matrixTransform(matrix.inverse());}catch{return;}
-  const dx=q.x-360,dy=q.y-241,dist=Math.hypot(dx,dy),amplitude=Math.min(53,dist*.19);
+  const dx=q.x-360,dy=q.y-241,dist=Math.hypot(dx,dy);
   const scale=Math.min(1,234/(dist||1)),X=dx*scale,Y=dy*scale,L=Math.hypot(X,Y,650);
   tx=227*X/L;ty=227*Y/L;
   tr=31+4*Math.max(0,1-dist/220);tm=speaking?1:Math.max(0,Math.min(1,(190-dist)/125));kick();
