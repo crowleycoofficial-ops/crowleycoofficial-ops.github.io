@@ -1,0 +1,46 @@
+name: Observatorium ACQUISITIO
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_acquisitio.py'
+      - '.github/workflows/observatorium-acquisitio.yml'
+      - 'docs/observatorium-acquisitio.md'
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: Scholarly topic
+        required: true
+        type: choice
+        options:
+          - materials
+          - energy
+          - metrology
+          - civil-robotics
+          - biomedical
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_observatorium_acquisitio.py
+  pilot:
+    if: github.event_name == 'workflow_dispatch'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire bounded metadata
+        env:
+          TOPIC: ${{ inputs.topic }}
+        run: python3 scripts/observatorium_acquisitio.py --topic "$TOPIC" --output "$RUNNER_TEMP/observatorium-batch.json"
+      - name: Save review-only batch
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: observatorium-acquisitio-batch
+          path: ${{ runner.temp }}/observatorium-batch.json
+          retention-days: 7
+          if-no-files-found: warn
