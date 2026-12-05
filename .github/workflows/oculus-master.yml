@@ -63,6 +63,10 @@ jobs:
               console.log('APEX_TEXTURE_PASS',JSON.stringify({sourceFaces:counts.apexSourceFaces,triangles:counts.apexTriangles,sharedPBR:counts.apexSharesMaterial}));
               console.log('MASTER_PARTITION',JSON.stringify(counts));
               if(counts.transport!=='gzip'||counts.renderMode!=='cached-3d'||counts.staticPasses!==2||counts.localTriangles!==5053)throw Error('Cache/transport mismatch '+JSON.stringify(counts));
+              await c.screenshot({path:'master-output/00-cached.png'});
+              await p.evaluate(()=>window.masterEngine.reference());
+              await c.screenshot({path:'master-output/00-direct.png'});
+              await p.evaluate(()=>window.masterEngine.draw(0,0,31,0));
               const comparison=await p.evaluate(()=>{
                 const canvas=document.querySelector('canvas'),gl=canvas.getContext('webgl2');
                 const pixels=()=>{const p=new Uint8Array(canvas.width*canvas.height*4);gl.readPixels(0,0,canvas.width,canvas.height,gl.RGBA,gl.UNSIGNED_BYTE,p);return p;};
