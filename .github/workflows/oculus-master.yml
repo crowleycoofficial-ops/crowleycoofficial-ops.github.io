@@ -1,7 +1,7 @@
 name: OCULUS MASTER browser review
 on:
   push:
-    branches: [oculus-master-animation, oculus-master-apex-fluidity, oculus-master-lumen, oculus-apex-textured, oculus-master-fluiditas-ii]
+    branches: [oculus-master-animation, oculus-master-apex-fluidity, oculus-master-lumen, oculus-apex-textured, oculus-master-fluiditas-ii, oculus-master-palpebrae]
     paths: ['oculus-master.part*','artifex/assemble_master.py','artifex/oculus-master.js','artifex/master-review.html','.github/workflows/oculus-master.yml']
   workflow_dispatch:
   workflow_call:
@@ -88,6 +88,14 @@ jobs:
               }
               const emission=await p.evaluate(()=>window.masterEngine.inspect().emissiveIntensity);
               if(Math.abs(emission-2.18)>1e-6)throw Error('Voice gain');
+              for(const [name,b] of [['11-blink-half',.5],['12-blink-closed',1]]){
+                await p.evaluate(b=>window.masterEngine.draw(0,0,31,0,b,0),b);
+                const shot=await c.screenshot({path:'master-output/'+name+'.png'});
+                if(shot.equals(base))throw Error('Lid movement invisible');
+                const q=await p.evaluate(()=>window.masterEngine.inspect());
+                if(q.localTriangles!==5053+q.lidTriangles.reduce((a,b)=>a+b,0))throw Error('Lid draw count');
+              }
+              console.log('PALPEBRAE_REVIEW',JSON.stringify(await p.evaluate(()=>window.masterEngine.inspect())));
               await p.evaluate(()=>window.masterEngine.draw(0,0,31,0));
               if(Math.abs(await p.evaluate(()=>window.masterEngine.inspect().emissiveIntensity)-.08)>1e-6)throw Error('Emission not reset');
               const restored=await c.screenshot({path:'master-output/05-restored.png'});
