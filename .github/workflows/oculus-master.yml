@@ -79,6 +79,11 @@ jobs:
               console.log('MASTER_CACHE_EQUIVALENCE',JSON.stringify(comparison));
               if(comparison.fraction>.01||comparison.mean>1)throw Error('Cached appearance differs');
               const base=await c.screenshot({path:'master-output/01-neutral.png'});
+              const preview=await c.screenshot({path:'master-output/oculus-preview.jpg',type:'jpeg',quality:90});
+              if(preview.length>262144)throw Error('PRIMA_IMAGO exceeds 256 KiB: '+preview.length);
+              const previewSize=await p.evaluate(async()=>{const image=new Image();image.src='./oculus-preview.jpg';await image.decode();return [image.naturalWidth,image.naturalHeight];});
+              if(previewSize[0]!==720||previewSize[1]!==510)throw Error('PRIMA_IMAGO dimensions mismatch: '+previewSize);
+              console.log('PRIMA_IMAGO_PASS',JSON.stringify({bytes:preview.length,width:previewSize[0],height:previewSize[1]}));
               const box=await c.boundingBox();
               await p.screenshot({path:'master-output/10-apex-detail.png',clip:{x:box.x+box.width*.37,y:box.y,width:box.width*.26,height:box.height*.22}});
               for(const [name,args] of [['02-look-x',[53,0,31,0]],['03-look-y',[0,-53,31,0]],['04-pupil',[0,0,43,0]],['07-voice-light',[0,0,31,0,0,1]]]){

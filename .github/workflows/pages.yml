@@ -15,21 +15,27 @@ concurrency:
   cancel-in-progress: false
 jobs:
   validate-library:
+    needs: prepare-master
     if: github.event_name == 'pull_request'
     permissions:
       contents: read
+      actions: read
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: oculus-master-review
+          path: master-review
       - name: Install PDF tools
         run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra python3-pil
       - name: Test archive and existing site
         run: |
           python3 -m unittest -v technical_library_test.py
-          /usr/bin/python3 build.py
+          /usr/bin/python3 build.py --oculus-preview master-review/oculus-preview.jpg
           node --test assistant.test.js
       - name: Prepare optional COGNITIO runtime
         run: bash artifex/prepare_cognitio.sh
@@ -105,24 +111,26 @@ jobs:
           path: .library-cache
           key: lf-library-v1-${{ runner.os }}-${{ hashFiles('library-input/**', 'technical_library.py') }}
           restore-keys: lf-library-v1-${{ runner.os }}-
+      - uses: actions/download-artifact@v4
+        with:
+          name: oculus-master-review
+          path: master-review
       - name: Build and validate site
-        run: /usr/bin/python3 build.py --base '${{ steps.pages.outputs.base_url }}'
+        run: /usr/bin/python3 build.py --base '${{ steps.pages.outputs.base_url }}' --oculus-preview master-review/oculus-preview.jpg
       - uses: actions/download-artifact@v4
         with:
           name: vox-siren-${{ github.run_id }}
           path: site/vox
       - run: python3 artifex/verify_vox.py site/vox
-      - uses: actions/download-artifact@v4
-        with:
-          name: oculus-master-review
-          path: master-review
       - name: Publish exactly the verified master model and browser bundle
         run: |
           set -euo pipefail
           echo "89d3a28bb9c06821005eb084ff6df34a06dcb905a35f9c08684db19c5a77e068  master-review/oculus-master.glb" | sha256sum -c -
           mkdir -p site/master
           gzip -dc master-review/oculus-master.glb.gz | cmp - master-review/oculus-master.glb
-          cp master-review/oculus-master.glb.gz master-review/oculus-master.glb master-review/oculus-master.js master-review/THREE-LICENSE.txt site/master/
+          test -s master-review/oculus-preview.jpg
+          test "$(stat -c %s master-review/oculus-preview.jpg)" -le 262144
+          cp master-review/oculus-master.glb.gz master-review/oculus-master.glb master-review/oculus-master.js master-review/THREE-LICENSE.txt master-review/oculus-preview.jpg site/master/
           test "$(stat -c %s site/master/oculus-master.glb)" = 84985048
       - name: Prepare optional COGNITIO runtime
         run: bash artifex/prepare_cognitio.sh

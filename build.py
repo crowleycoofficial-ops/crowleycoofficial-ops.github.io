@@ -24,9 +24,13 @@ import integratio
 import observatorium_pages
 import oculus
 import shutil
-p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); a=p.parse_args()
+p=argparse.ArgumentParser(); p.add_argument('--base',default='https://crowleycoofficial-ops.github.io/'); p.add_argument('--oculus-preview',type=pathlib.Path); a=p.parse_args()
 base=a.base.rstrip('/')+'/'; assert re.fullmatch(r'https://[^\s]+/',base)
 root=pathlib.Path(__file__).parent; out=root/'site'; out.mkdir(exist_ok=True)
+if a.oculus_preview:
+ assert a.oculus_preview.is_file() and 0<a.oculus_preview.stat().st_size<=262144
+ (out/'master').mkdir(exist_ok=True)
+ shutil.copyfile(a.oculus_preview,out/'master'/'oculus-preview.jpg')
 data=json.loads((root/'catalogue.json').read_text()); author=data['author']; langs=['fr','en']; urls=[]
 book_pages.publish_covers(root,out,data['books'])
 whip_editorial.publish_event_photo(root,out)
@@ -99,7 +103,7 @@ def cards(l,items,dir):
  return '<div class="grid">'+''.join(parts)+'</div>'
 for l in langs:
  fr=l=='fr'; d=out/l; label='français' if fr else 'English'; subtitle=config['subtitle'][l]
- hero=f'''<section class="hero"><div class="hero-copy"><span class="kicker"><span class="pulse"></span>{'ATELIER INDÉPENDANT' if fr else 'INDEPENDENT WORKSHOP'} / 001</span><h1>LUX<br>FEROX<span class="dot">.</span></h1><p class="subtitle">{h(subtitle)}</p><div class="motto"><p lang="la">{h(motto['la'])}</p><p>{h(motto[l])}</p></div><div class="actions"><a class="button" href="{local(d,l+'/books')}">{'Explorer les ouvrages' if fr else 'Explore the books'} ↗</a><a class="button ghost" href="{local(d,l+'/ai')}">{'Interface machine' if fr else 'Machine interface'} ↗</a></div></div><div class="hero-art">{oculus.render(l)}</div></section>'''
+ hero=f'''<section class="hero"><div class="hero-copy"><span class="kicker"><span class="pulse"></span>{'ATELIER INDÉPENDANT' if fr else 'INDEPENDENT WORKSHOP'} / 001</span><h1>LUX<br>FEROX<span class="dot">.</span></h1><p class="subtitle">{h(subtitle)}</p><div class="motto"><p lang="la">{h(motto['la'])}</p><p>{h(motto[l])}</p></div><div class="actions"><a class="button" href="{local(d,l+'/books')}">{'Explorer les ouvrages' if fr else 'Explore the books'} ↗</a><a class="button ghost" href="{local(d,l+'/ai')}">{'Interface machine' if fr else 'Machine interface'} ↗</a></div></div><div class="hero-art">{oculus.render(l,preview=bool(a.oculus_preview))}</div></section>'''
  page(l,'','Lux Ferox',subtitle,hero+f'<section class="section"><span class="kicker">01 / {"EXPLORATION" if fr else "EXPLORE"}</span><h2>{"Les pôles de la forge" if fr else "The forge domains"}</h2><p class="anatomia-note">{"Vignettes : études biomorphiques imaginaires, sans valeur de planche scientifique." if fr else "Vignettes: fictional biomorphic studies, not scientific plates."}</p>{cards(l,sections,d)}</section>',[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
  for x in sections:
   s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
