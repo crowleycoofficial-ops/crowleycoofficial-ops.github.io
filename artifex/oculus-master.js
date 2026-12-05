@@ -194,6 +194,61 @@ function cacheChassis(renderer,scene,camera,canvas,fixed,eye,material){
  };
 }
 
+// Review-only articulated lid patches. Clone the existing frontal lid
+// strips, preserving atlas coordinates and normals; the original master,
+// including all metal attachments, remains stationary.
+function buildLid(source,side){
+ const g=source.geometry,p=g.attributes.position,n=g.attributes.normal,uv=g.attributes.uv,idx=g.index.array;
+ const cx=.005,cy=.295,width=.238,thick=.046;
+ const arch=u=>Math.sqrt(Math.max(0,1-u*u));
+ const lip=u=>cy+side*(side>0?.093:.097)*arch(u);
+ const positions=[],normals=[],tex=[],delta=[];
+ function read(i){
+  const x=p.getX(i),y=p.getY(i),z=p.getZ(i),u=(x-cx)/width;
+  return [u,side*(y-lip(u))/thick,z,uv.getX(i),uv.getY(i),n.getX(i),n.getY(i),n.getZ(i),y];
+ }
+ const planes=[q=>q[0]+1,q=>1-q[0],q=>q[1],q=>1-q[1],q=>q[2]-(.014+.039*arch(q[0])),q=>q[7]-.02];
+ function clip(poly,fn){
+  const out=[];
+  for(let i=0;i<poly.length;i++){
+   const a=poly[i],b=poly[(i+1)%poly.length],fa=fn(a),fb=fn(b);
+   if(fa>=0)out.push(a);
+   if((fa>=0)!==(fb>=0)){const t=fa/(fa-fb);out.push(a.map((x,j)=>x+(b[j]-x)*t));}
+  }
+  return out;
+ }
+ function emit(q){
+  const a=arch(q[0]),weight=clamp(1-q[1],0,1),y=lip(q[0])+side*q[1]*thick;
+  positions.push(cx+q[0]*width,y,q[2]+.003);
+  normals.push(q[5],q[6],q[7]);tex.push(q[3],q[4]);
+  delta.push(0,-side*weight*(Math.abs(lip(q[0])-cy)+.007*a),.019*weight*a);
+ }
+ for(let i=0;i<idx.length;i+=3){
+  const a=idx[i],b=idx[i+1],c=idx[i+2];
+  const ax=p.getX(a),bx=p.getX(b),cx2=p.getX(c);
+  if(Math.max(ax,bx,cx2)<cx-width||Math.min(ax,bx,cx2)>cx+width)continue;
+  const ay=p.getY(a),by=p.getY(b),cy2=p.getY(c);
+  if(side>0?(Math.max(ay,by,cy2)<cy||Math.min(ay,by,cy2)>cy+.15):(Math.min(ay,by,cy2)>cy||Math.max(ay,by,cy2)<cy-.15))continue;
+  let poly=[read(a),read(b),read(c)];
+  for(const fn of planes){poly=clip(poly,fn);if(poly.length<3)break;}
+  if(poly.length<3)continue;
+  for(let j=1;j+1<poly.length;j++){emit(poly[0]);emit(poly[j]);emit(poly[j+1]);}
+ }
+ const count=positions.length/9;
+ if(count<1000||count>250000)throw Error('Lid clone unexpected triangle count '+count);
+ const geo=new THREE.BufferGeometry();
+ geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+ geo.setAttribute('normal',new THREE.Float32BufferAttribute(normals,3));
+ geo.setAttribute('uv',new THREE.Float32BufferAttribute(tex,2));
+ geo.morphAttributes.position=[new THREE.Float32BufferAttribute(delta,3)];
+ geo.morphTargetsRelative=true;geo.computeBoundingSphere();
+ const mesh=new THREE.Mesh(geo,source.material);
+ mesh.name=side>0?'PALPEBRA_SUPERIOR':'PALPEBRA_INFERIOR';
+ mesh.position.copy(source.position);mesh.quaternion.copy(source.quaternion);mesh.scale.copy(source.scale);
+ mesh.visible=false;source.parent.add(mesh);
+ return {mesh,count};
+}
+
 export async function mount(panel){
  const canvas=panel.querySelector('[data-oculus-model]');
  const renderer=new THREE.WebGLRenderer({canvas,antialias:false,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
@@ -216,6 +271,7 @@ export async function mount(panel){
   const luminousPixels=lightMask(source.material);
   const apex=texturedApex(source);
   source.parent.add(apex.mesh);
+  const lids=[buildLid(source,1),buildLid(source,-1)];
   const rig=isolateMorphs(source),mesh=rig.eye;
   const bounds=new THREE.Box3().setFromObject(asset.scene),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());
   const aspect=canvas.width/canvas.height,half=Math.max(size.y/2,size.x/(2*aspect))*1.12;
@@ -231,12 +287,13 @@ export async function mount(panel){
    mesh.morphTargetInfluences[dict.Pupille]=clamp((r-31)/12,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_X]=clamp(x/53,-1,1);
    mesh.morphTargetInfluences[dict.Micro_regard_Y]=clamp(-y/53,-1,1);
+   for(const lid of lids){lid.mesh.visible=b>.002;lid.mesh.morphTargetInfluences[0]=clamp(b,0,1);}
    mesh.material.emissiveIntensity=.08+clamp(v,0,1)*2.1;
    if(cache)cache.draw(v);else renderer.render(scene,camera);return true;
   }
   ready=true;draw(0,0,31,0);
   panel.classList.add('oculus-model-ready');
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,transport,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
+  return {draw,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,lidTriangles:lids.map(l=>l.count),transport,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
  }catch(e){renderer.dispose();env.dispose();throw e}
 }
