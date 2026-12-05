@@ -1,0 +1,33 @@
+name: Observatorium HERMENEUTICA
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_hermeneutica.py'
+      - 'docs/observatorium/hermeneutica*'
+      - '.github/workflows/observatorium-hermeneutica.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - name: Replay metrology reading against original seed
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin dfbe47da4fce57c303cee6981ac093d40fe2b694
+          git worktree add --detach "$RUNNER_TEMP/hermeneutica-memory" FETCH_HEAD
+          python3 scripts/observatorium_verificatio.py "$RUNNER_TEMP/hermeneutica-memory/seed.json" --output "$RUNNER_TEMP/hermeneutica-ledger.json"
+          python3 scripts/observatorium_hermeneutica.py --ledger "$RUNNER_TEMP/hermeneutica-ledger.json" --draft docs/observatorium/prima-publicatio-draft.json --reading docs/observatorium/hermeneutica-metrology-reading.json --output "$RUNNER_TEMP/hermeneutica"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        with:
+          name: hermeneutica-metrology-review
+          path: ${{ runner.temp }}/hermeneutica/
+          retention-days: 30
+          if-no-files-found: error

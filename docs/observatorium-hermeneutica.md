@@ -1,0 +1,11 @@
+# HERMENEUTICA — scholarly reading and critical synthesis
+
+REDACTIO PR 131 merged: 132 tests passed, first real archive yielded 127 topic candidates and 25 selections. HERMENEUTICA adds a manually supplied reading contract, a bilingual critical synthesis with claim and reference parity, access-level labels (metadata, abstract, full_text_declared), comparison and reproduction status, and a review-only proposal linked by hashes to ANALYTICA. No new searches or automatic ingestion, no full-text retrieval, no automated translation or proof of semantic equivalence. Metadata is contextual only. Abstract-only references cannot support FACTUM, REPRODUCTIO or CONTRADICTIO classifications in this contract. A declaration of full-text access is not a machine verification. Comparison requires two distinct referenced documents with declared full-text access, but not proof of independence. Reproduction remains explicitly not performed. No EDITORIA approval or publication is generated.
+
+## First real reading
+
+Metrology article DOI 10.1016/j.talanta.2026.130826. Consulted 2026-12-05: https://pubmed.ncbi.nlm.nih.gov/42950638/ ; https://www.sciencedirect.com/science/article/pii/S0039914026014827 ; https://zenodo.org/records/23043687 . Publisher full text could not be verified in this session. The abstract and supplementary listing are available; no workbooks executed, no files redistributed. Original article describes a spreadsheet for uncertainty estimation based on precision and recovery data, with two application examples. The deposit lists multiple example datasets; exclusion choices and computations have not been independently evaluated. The reading notes explicitly preserve these limitations in both languages. Original source acquisition, DOI and observation are bound to the exact original ANALYTICA dossier. Original proposal PR 126 remains pending separate editorial review.
+
+## Receipt
+
+Twelve offline tests and one actual seed replay. Workflow generates an inspectable proposal, not a released article. No automatic expansion of the daily collection. Review the report and compare each claim with source passages before human approval. A later full-text evaluation can replace the reading only through an explicitly reviewed revision. No scientific reproduction or independent comparison is claimed.

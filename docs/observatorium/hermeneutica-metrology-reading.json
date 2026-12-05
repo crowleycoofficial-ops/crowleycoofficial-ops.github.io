@@ -1,0 +1,104 @@
+{
+  "schema": "observatorium.hermeneutica.v1",
+  "dossier_sha256": "cabd02b633b3b9a68a2971e21e54a7dee694780950bab49725005ed17e9328d0",
+  "read_on": "2026-12-05",
+  "title": {
+    "fr": "Métrologie : lecture critique d’un tableur d’incertitude",
+    "en": "Metrology: critical reading of an uncertainty spreadsheet"
+  },
+  "summary": {
+    "fr": "Lecture du résumé et du catalogue complémentaire ; méthode rapportée, limites et plan d’évaluation indépendant.",
+    "en": "Reading of abstract and supplementary listing; reported method, limitations and independent evaluation plan."
+  },
+  "claims": [
+    {
+      "claim_id": "c-1",
+      "statement": {
+        "fr": "Le travail présente un tableur utilisant les données de fidélité et de recouvrement obtenues en validation analytique.",
+        "en": "The work presents a spreadsheet using precision and recovery data from analytical validation."
+      },
+      "limitations": {
+        "fr": "Le résumé ne permet pas de vérifier les formules ni la couverture réelle des composantes d’incertitude.",
+        "en": "The abstract does not establish formula correctness or coverage of uncertainty components."
+      },
+      "test_condition": null,
+      "readings": [
+        {
+          "document_id": "doi:10.1016/j.talanta.2026.130826",
+          "observation_id": "22633bd3020947fa397c95ca09c00022ff0d70ad2769d7c5cb0e184b6b60c0dc",
+          "role": "supports",
+          "scope": "abstract",
+          "locator": "PubMed 42950638 / abstract; publisher highlights",
+          "summary": {
+            "fr": "L’auteur présente une approche fondée sur les performances de la méthode.",
+            "en": "The author presents an approach based on method performance."
+          },
+          "limits": {
+            "fr": "Texte intégral non contrôlé.",
+            "en": "Full text not checked."
+          }
+        }
+      ]
+    },
+    {
+      "claim_id": "c-2",
+      "statement": {
+        "fr": "Les exemples annoncés portent sur le pH des sols et le fluoranthène dans les sédiments. Le dépôt complémentaire répertorie des classeurs et variantes de données.",
+        "en": "The reported examples concern soil pH and sediment fluoranthene. The supplementary deposit lists workbooks and dataset variants."
+      },
+      "limitations": {
+        "fr": "La liste des fichiers ne démontre ni la validité des exclusions ni l’exactitude des résultats.",
+        "en": "The file listing establishes neither the validity of exclusions nor the accuracy of results."
+      },
+      "test_condition": null,
+      "readings": [
+        {
+          "document_id": "doi:10.1016/j.talanta.2026.130826",
+          "observation_id": "22633bd3020947fa397c95ca09c00022ff0d70ad2769d7c5cb0e184b6b60c0dc",
+          "role": "supports",
+          "scope": "abstract",
+          "locator": "PubMed 42950638 abstract; Zenodo 23043687 supplementary listing (separate resource)",
+          "summary": {
+            "fr": "Les deux exemples sont annoncés ; la liste des compléments distingue données complètes et sous-ensembles.",
+            "en": "The two examples are reported; supplementary listing distinguishes complete data and subsets."
+          },
+          "limits": {
+            "fr": "Fichiers non téléchargés ni recalculés.",
+            "en": "Files not downloaded or recalculated."
+          }
+        }
+      ]
+    },
+    {
+      "claim_id": "c-3",
+      "statement": {
+        "fr": "Les performances sur des données de laboratoire indépendantes restent non évaluées.",
+        "en": "Performance on independent laboratory data remains unassessed."
+      },
+      "limitations": {
+        "fr": "Aucune reproduction ni recherche systématique de corrections ou de rétractations.",
+        "en": "No reproduction or systematic correction/retraction search."
+      },
+      "test_condition": null,
+      "readings": []
+    }
+  ],
+  "comparison": {
+    "status": "not_performed",
+    "notes": {
+      "fr": "Le résumé de l’article et la description de son dépôt complémentaire proviennent du même travail ; ils ne constituent pas deux validations indépendantes.",
+      "en": "The article abstract and supplementary deposit description concern the same work; they are not independent validations."
+    }
+  },
+  "reproduction": {
+    "status": "not_performed",
+    "plan": {
+      "fr": "Pour une évaluation ultérieure : comparer les résultats du classeur à un calcul indépendant sur des données de référence, vérifier les hypothèses, les exclusions et la propagation de l’incertitude ; documenter les écarts.",
+      "en": "For a future evaluation: compare workbook output with an independent calculation on reference data, examine assumptions, exclusions and uncertainty propagation, and document discrepancies."
+    },
+    "limitations": {
+      "fr": "Aucun calcul du classeur ni jeu de données indépendant examiné lors de cette lecture.",
+      "en": "No workbook calculation or independent dataset examined during this reading."
+    }
+  }
+}
