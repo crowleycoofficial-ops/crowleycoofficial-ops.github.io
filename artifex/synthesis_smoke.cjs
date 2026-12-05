@@ -1,0 +1,42 @@
+const {chromium}=require('../.cognitio-test/node_modules/playwright-core');
+const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+ const context=await browser.newContext();
+ try{
+  const page=await context.newPage(),requests=[],errors=[];
+  context.on('request',r=>requests.push({url:r.url(),method:r.method()}));
+  page.on('pageerror',e=>errors.push(String(e)));
+  const base='http://127.0.0.1:8767/';
+  await page.goto(base+'synthesis/');
+  await page.waitForFunction(()=>!document.querySelector('#ask').disabled);
+  await page.locator('#query').fill('absence de mesure');await page.locator('#ask').click();
+  assert.ok((await page.locator('#results').textContent()).includes('LF-NOT-062'));
+  const links=await page.locator('#results a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
+  assert.ok(links.length>=2);assert.ok(links.every(x=>/^\.\.\/fr\/notes\/[a-z0-9-]+\/#part-[123]$/.test(x)));
+  assert.ok(requests.every(r=>r.url.startsWith(base)));
+  await page.locator('#query').fill('xyzzy plover');await page.locator('#ask').click();
+  assert.ok((await page.locator('#results').textContent()).includes('Impossible de conclure'));
+  await page.locator('#query').fill('absence de mesure');await page.locator('#ask').click();
+  const prior=await page.locator('#results a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')).sort());
+  await page.locator('#load').click();
+  await page.waitForFunction(()=>!document.querySelector('#rank').disabled||document.querySelector('#neural').textContent.startsWith('Modèle indisponible'),{},{timeout:320000});
+  assert.equal(await page.locator('#rank').isDisabled(),false,await page.locator('#neural').textContent());
+  const before=requests.length;
+  await page.locator('#rank').click();
+  await page.waitForFunction(()=>!document.querySelector('#rank').disabled||document.querySelector('#neural').textContent.startsWith('Modèle indisponible'),{},{timeout:95000});
+  const status=await page.locator('#neural').textContent();
+  assert.ok(/proposé par Qwen|Proposition rejetée/.test(status),status);
+  assert.deepEqual(await page.locator('#results a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')).sort()),prior);
+  assert.ok(requests.slice(before).every(r=>r.url.startsWith(base)));
+  await page.locator('#stop').click();assert.ok(await page.locator('#rank').isDisabled());
+  await page.goto(base+'synthesis/#en');await page.reload();
+  await page.waitForFunction(()=>!document.querySelector('#ask').disabled);
+  await page.locator('#query').fill('missing measurement');await page.locator('#ask').click();
+  assert.ok((await page.locator('#results').textContent()).includes('LF-NOT-062'));
+  assert.ok(await page.locator('#results a').count()>0);
+  assert.equal(requests.filter(r=>r.method==='POST').length,0);
+  assert.deepEqual(errors,[]);
+  console.log('SYNTHESIS_PASS',JSON.stringify({neuralStatus:status,citationsPreserved:prior.length,errors:errors.length}));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1)});
