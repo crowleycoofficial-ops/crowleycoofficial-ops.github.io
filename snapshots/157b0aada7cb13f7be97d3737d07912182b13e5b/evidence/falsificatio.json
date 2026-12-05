@@ -1,0 +1,201 @@
+{
+  "checks": {
+    "adjustment_compatible": true,
+    "boundary_58_inconclusive": true,
+    "boundary_59_below": true,
+    "confounding_counterexample": true,
+    "difference_not_equivalence": true,
+    "hypothetical_intervention_discriminates": true,
+    "large_equivalence_supported": true,
+    "large_zero_sample_below": true,
+    "observational_underdetermination": true,
+    "selection_counterexample": true,
+    "small_equivalence_inconclusive": true,
+    "small_zero_sample_inconclusive": true
+  },
+  "checks_passed": 12,
+  "checks_total": 12,
+  "equivalence_tests": [
+    {
+      "equivalence_supported": false,
+      "events": 10,
+      "lower_margin": "2/5",
+      "p_equivalence": 0.24466279668360674,
+      "p_lower": 0.24466279668360674,
+      "p_point_null": 1.0,
+      "p_upper": 0.24466279668360674,
+      "point_null_rejected": false,
+      "state": "inconclusive",
+      "trials": 20,
+      "upper_margin": "3/5"
+    },
+    {
+      "equivalence_supported": true,
+      "events": 100,
+      "lower_margin": "2/5",
+      "p_equivalence": 0.00263540335619094,
+      "p_lower": 0.00263540335619094,
+      "p_point_null": 1.0,
+      "p_upper": 0.00263540335619094,
+      "point_null_rejected": false,
+      "state": "equivalence_supported",
+      "trials": 200,
+      "upper_margin": "3/5"
+    },
+    {
+      "equivalence_supported": false,
+      "events": 140,
+      "lower_margin": "2/5",
+      "p_equivalence": 0.9986870342553065,
+      "p_lower": 9.298630237707517e-18,
+      "p_point_null": 1.507061557352612e-08,
+      "p_upper": 0.9986870342553065,
+      "point_null_rejected": true,
+      "state": "point_null_rejected",
+      "trials": 200,
+      "upper_margin": "3/5"
+    }
+  ],
+  "hypotheses": [
+    {
+      "candidate_values": {
+        "confounded": "3/4"
+      },
+      "claim": "Observational contrast equals causal effect in confounded model",
+      "compatible_models": [],
+      "expected": "1/2",
+      "id": "H01",
+      "state": "refuted_in_scope"
+    },
+    {
+      "candidate_values": {
+        "confounded": "1/2"
+      },
+      "claim": "Adjustment for stipulated confounder recovers effect",
+      "compatible_models": [
+        "confounded"
+      ],
+      "expected": "1/2",
+      "id": "H02",
+      "state": "not_refuted_in_scope"
+    },
+    {
+      "candidate_values": {
+        "collider": "-1/2"
+      },
+      "claim": "Selected contrast equals causal effect in collider model",
+      "compatible_models": [],
+      "expected": "0",
+      "id": "H03",
+      "state": "refuted_in_scope"
+    },
+    {
+      "candidate_values": {
+        "direct": "1/2",
+        "hidden_common_cause": "0"
+      },
+      "claim": "Zero causal effect given observational joint distribution",
+      "compatible_models": [
+        "hidden_common_cause"
+      ],
+      "expected": "0",
+      "id": "H04",
+      "state": "underdetermined"
+    },
+    {
+      "candidate_values": {
+        "direct": "1/2"
+      },
+      "claim": "Zero causal effect after stipulated interventional evidence",
+      "compatible_models": [],
+      "expected": "0",
+      "id": "H05",
+      "state": "refuted_in_scope"
+    }
+  ],
+  "knowledge_revision": "scoped_synthetic_results_only",
+  "protocol": {
+    "alpha": "1/20",
+    "assumptions": "fixed SCMs; hypothetical independent Bernoulli trials with constant rate; no real experiment",
+    "causal_candidates": [
+      "direct",
+      "hidden_common_cause"
+    ],
+    "equivalence_cases": [
+      [
+        10,
+        20
+      ],
+      [
+        100,
+        200
+      ],
+      [
+        140,
+        200
+      ]
+    ],
+    "equivalence_margins": [
+      "2/5",
+      "3/5"
+    ],
+    "multiplicity": "separate illustrative tests; no familywise inference",
+    "origin": "synthetic_educational_fixtures",
+    "rare_event_bound": "1/20",
+    "schema": "observatorium.falsificatio.v1",
+    "zero_cases": [
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        58
+      ],
+      [
+        0,
+        59
+      ],
+      [
+        0,
+        100
+      ]
+    ]
+  },
+  "protocol_sha256": "d5871a41fea90243fc774934752d6bd1b7155ae974f2e291f35bb9b222d460c8",
+  "publication_state": "not_reviewed",
+  "report_sha256": "3647e008925bcfa2045e7d134e0c2dbe9a344b0314cb79aa5fc9cd8936eb242a",
+  "runtime": "3.14.4",
+  "schema": "observatorium.falsificatio.v1",
+  "status": "pass",
+  "zero_event_tests": [
+    {
+      "decision": "inconclusive",
+      "events": 0,
+      "null_lower_bound": "1/20",
+      "p_value": 0.5987369392383789,
+      "trials": 10
+    },
+    {
+      "decision": "inconclusive",
+      "events": 0,
+      "null_lower_bound": "1/20",
+      "p_value": 0.051046868683603405,
+      "trials": 58
+    },
+    {
+      "decision": "evidence_below_bound",
+      "events": 0,
+      "null_lower_bound": "1/20",
+      "p_value": 0.048494525249423236,
+      "trials": 59
+    },
+    {
+      "decision": "evidence_below_bound",
+      "events": 0,
+      "null_lower_bound": "1/20",
+      "p_value": 0.005920529220334025,
+      "trials": 100
+    }
+  ]
+}

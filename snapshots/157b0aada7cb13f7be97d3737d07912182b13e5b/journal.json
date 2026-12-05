@@ -1,0 +1,232 @@
+{
+  "definitions": {
+    "adjusted-equality": {
+      "origin": "synthetic",
+      "scope": "Fixed confounded binary SCM, specified graph and positive support.",
+      "statement": "Adjustment on U recovers the intervention contrast."
+    },
+    "causal-zero": {
+      "origin": "synthetic",
+      "scope": "Two fixed binary SCM candidates; evidence may be restricted to observational or stipulated interventional distributions.",
+      "statement": "The causal effect of X on Y equals zero."
+    },
+    "observational-equality": {
+      "origin": "synthetic",
+      "scope": "Fixed confounded binary SCM of CAUSALITAS.",
+      "statement": "The unadjusted observational contrast equals the intervention contrast."
+    },
+    "pontius-interval": {
+      "origin": "observed_benchmark",
+      "scope": "INCERTITUDO retrospective Pontius blocked protocol, OLS, eight calibration groups per fold.",
+      "statement": "A finite nominal 95 percent grouped interval is available."
+    },
+    "pontius-prediction": {
+      "origin": "observed_benchmark",
+      "scope": "NIST Pontius 40 observed rows; first 20 fit, last 20 test at repeated input levels.",
+      "statement": "Quadratic holdout RMSE is lower than linear holdout RMSE."
+    },
+    "rare-rate": {
+      "origin": "synthetic",
+      "scope": "Hypothetical independent constant-rate trials, one-sided exact test at alpha 0.05.",
+      "statement": "The Bernoulli event probability is below 0.05."
+    }
+  },
+  "events": [
+    {
+      "claim_id": "causal-zero",
+      "definition_sha256": "cdb0c876da61745ba115f8233b7f49fd19f7fb2e3fd47ac3625d7f8de5b67059",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "evidence": [
+        {
+          "locator": [
+            "hypotheses",
+            3
+          ],
+          "report": "falsificatio",
+          "report_sha256": "3647e008925bcfa2045e7d134e0c2dbe9a344b0314cb79aa5fc9cd8936eb242a",
+          "value_sha256": "6ae349c87d5a33e3b2c24495800d25f5be6a5fa048c0db923806091427aecae0"
+        }
+      ],
+      "limitations": "Only two specified candidate models; no causal identification from the marginal distribution.",
+      "previous_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "The same observed joint distribution allows zero and nonzero effects.",
+      "review_state": "requires_review",
+      "revision": 1,
+      "sequence": 1,
+      "state": "underdetermined",
+      "supersedes": null
+    },
+    {
+      "claim_id": "observational-equality",
+      "definition_sha256": "8bb730450424c390fc786a28e4e35cea5219895da295febddd2ddb16e61e13ee",
+      "event_sha256": "de7c3152cd69403c024a8576c7f9502121ee290d0cc8d5b061a2becb2f2609cb",
+      "evidence": [
+        {
+          "locator": [
+            "hypotheses",
+            0
+          ],
+          "report": "falsificatio",
+          "report_sha256": "3647e008925bcfa2045e7d134e0c2dbe9a344b0314cb79aa5fc9cd8936eb242a",
+          "value_sha256": "fbefc3c5073689d33776574910247defada1193022308914c7ead9a8bd91656a"
+        }
+      ],
+      "limitations": "Fixed synthetic model; not a claim about all populations.",
+      "previous_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "reason": "Exact counterexample: observed contrast 3/4 versus intervention 1/2.",
+      "review_state": "requires_review",
+      "revision": 1,
+      "sequence": 2,
+      "state": "refuted_in_scope",
+      "supersedes": null
+    },
+    {
+      "claim_id": "adjusted-equality",
+      "definition_sha256": "10c8d72ec83d8998456e8c9b6b84a8e185ef81f1d2372d2af99fa10a2bd370ca",
+      "event_sha256": "cd61f92cb440609b2cdffa5dd74eae61ee6d7653b4e293938e2b331e3b886d2d",
+      "evidence": [
+        {
+          "locator": [
+            "hypotheses",
+            1
+          ],
+          "report": "falsificatio",
+          "report_sha256": "3647e008925bcfa2045e7d134e0c2dbe9a344b0314cb79aa5fc9cd8936eb242a",
+          "value_sha256": "85ac0fe96de1c5d38ce4c26880b590a9eb764e0e2d2b0ccfef140e063c84d7a5"
+        }
+      ],
+      "limitations": "Graph and support assumptions are stipulated, not empirically established.",
+      "previous_sha256": "de7c3152cd69403c024a8576c7f9502121ee290d0cc8d5b061a2becb2f2609cb",
+      "reason": "Exact adjustment recovers 1/2 in the specified graph.",
+      "review_state": "requires_review",
+      "revision": 1,
+      "sequence": 3,
+      "state": "not_refuted_in_scope",
+      "supersedes": null
+    },
+    {
+      "claim_id": "rare-rate",
+      "definition_sha256": "8bcc64072af79247f77649de88707476970dace1d648f7541b978cd6ef49713c",
+      "event_sha256": "e76c976511b257270f2175fa1b198eb4bf39a975b7844d7be941a57b8a7ac62b",
+      "evidence": [
+        {
+          "locator": [
+            "zero_event_tests",
+            0
+          ],
+          "report": "falsificatio",
+          "report_sha256": "3647e008925bcfa2045e7d134e0c2dbe9a344b0314cb79aa5fc9cd8936eb242a",
+          "value_sha256": "7fdf9aaafe5225a836ab6dd209c51c01e75870ed4a10b9e00f05c4c580e4f9c8"
+        }
+      ],
+      "limitations": "No actual trials; non-rejection is not proof of absence.",
+      "previous_sha256": "cd61f92cb440609b2cdffa5dd74eae61ee6d7653b4e293938e2b331e3b886d2d",
+      "reason": "Zero events in 10 hypothetical trials do not reject the bound.",
+      "review_state": "requires_review",
+      "revision": 1,
+      "sequence": 4,
+      "state": "insufficient_information",
+      "supersedes": null
+    },
+    {
+      "claim_id": "pontius-prediction",
+      "definition_sha256": "14bf3cba4d2331537eee38eadcf2733a47c79f6c16ec96444dd1ce1ed16c08f3",
+      "event_sha256": "17f37081aa58dd8a268300e38993af33beb536a6c5012aa61ac6399aab7ed705",
+      "evidence": [
+        {
+          "locator": [
+            "holdout"
+          ],
+          "report": "empirica",
+          "report_sha256": "a3df4bce34261c70ee5f1cb17472f32e3bbb8ff4212cc687ec679c0eebf3de50",
+          "value_sha256": "249ea332c76dd2ecd5ffda27175d4035893a52b665b1019e6c7f7f129b3ea0a0"
+        }
+      ],
+      "limitations": "Same instrument and input levels; no external transfer claim.",
+      "previous_sha256": "e76c976511b257270f2175fa1b198eb4bf39a975b7844d7be941a57b8a7ac62b",
+      "reason": "Computed holdout comparison favors quadratic on this fixed benchmark.",
+      "review_state": "requires_review",
+      "revision": 1,
+      "sequence": 5,
+      "state": "observed_in_scope",
+      "supersedes": null
+    },
+    {
+      "claim_id": "pontius-interval",
+      "definition_sha256": "0b03a7bbe8ed63683df7f5822bf36da360d7ba8c1de6645291113cc4056bc219",
+      "event_sha256": "406a392253a189cedc13be93ea1d40a0b6fab6fb35ef5553fb10093007961dae",
+      "evidence": [
+        {
+          "locator": [
+            "datasets",
+            0,
+            "summary",
+            2
+          ],
+          "report": "incertitudo",
+          "report_sha256": "a65dffcb67de5211df986a5c45977a43654dc916b1b15c6a5093aeca7298a4d7",
+          "value_sha256": "9e5e75129627f0db588bc61f6cb2181803dac8580032053b0283a23eebcd3519"
+        }
+      ],
+      "limitations": "Exchangeability not established; no general coverage guarantee.",
+      "previous_sha256": "17f37081aa58dd8a268300e38993af33beb536a6c5012aa61ac6399aab7ed705",
+      "reason": "No finite interval at nominal 95 percent under the stated calibration rule.",
+      "review_state": "requires_review",
+      "revision": 1,
+      "sequence": 6,
+      "state": "refuted_in_scope",
+      "supersedes": null
+    },
+    {
+      "claim_id": "causal-zero",
+      "definition_sha256": "cdb0c876da61745ba115f8233b7f49fd19f7fb2e3fd47ac3625d7f8de5b67059",
+      "event_sha256": "c2c98e505a196f9c94f366644fb94d03ae8ab2b52e42f5ab9c1dd3e0c6240a2c",
+      "evidence": [
+        {
+          "locator": [
+            "hypotheses",
+            4
+          ],
+          "report": "falsificatio",
+          "report_sha256": "3647e008925bcfa2045e7d134e0c2dbe9a344b0314cb79aa5fc9cd8936eb242a",
+          "value_sha256": "f6cd1ddb03cd8e05c8b816ca41967a06c2123c5b9deb568c67691d4a69d3189f"
+        }
+      ],
+      "limitations": "Hypothetical interventional evidence in a fixed model, not an actual experiment.",
+      "previous_sha256": "406a392253a189cedc13be93ea1d40a0b6fab6fb35ef5553fb10093007961dae",
+      "reason": "Additional stipulated intervention eliminates the zero-effect candidate.",
+      "review_state": "requires_review",
+      "revision": 2,
+      "sequence": 7,
+      "state": "refuted_in_scope",
+      "supersedes": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767"
+    },
+    {
+      "claim_id": "rare-rate",
+      "definition_sha256": "8bcc64072af79247f77649de88707476970dace1d648f7541b978cd6ef49713c",
+      "event_sha256": "c8268a403be3fbea7feba21fc9ccb38327f326c8bbd811ab48c44af50d86d6f4",
+      "evidence": [
+        {
+          "locator": [
+            "zero_event_tests",
+            3
+          ],
+          "report": "falsificatio",
+          "report_sha256": "3647e008925bcfa2045e7d134e0c2dbe9a344b0314cb79aa5fc9cd8936eb242a",
+          "value_sha256": "82d6c3bd2a5c9fa8cf0b7531a0a996a3fdb7c5c3bcf67eba731fde981a13a3ec"
+        }
+      ],
+      "limitations": "Separate hypothetical scenario, not longitudinal observations; cannot establish p=0.",
+      "previous_sha256": "c2c98e505a196f9c94f366644fb94d03ae8ab2b52e42f5ab9c1dd3e0c6240a2c",
+      "reason": "Zero events in 100 hypothetical trials reject the 0.05 lower bound at alpha 0.05.",
+      "review_state": "requires_review",
+      "revision": 2,
+      "sequence": 8,
+      "state": "not_refuted_in_scope",
+      "supersedes": "e76c976511b257270f2175fa1b198eb4bf39a975b7844d7be941a57b8a7ac62b"
+    }
+  ],
+  "publication_state": "not_reviewed",
+  "schema": "observatorium.epistemologia.v1",
+  "tip_sha256": "c8268a403be3fbea7feba21fc9ccb38327f326c8bbd811ab48c44af50d86d6f4"
+}

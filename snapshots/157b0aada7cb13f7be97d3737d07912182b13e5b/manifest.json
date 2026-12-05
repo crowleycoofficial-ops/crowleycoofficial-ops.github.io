@@ -1,0 +1,52 @@
+{
+  "files": {
+    "evidence/empirica.json": {
+      "bytes": 11922,
+      "sha256": "1f42cc7b97e4a9e0099730a0114b47021490bfc933f56c8368f31ff68ad6abd0"
+    },
+    "evidence/falsificatio.json": {
+      "bytes": 5005,
+      "sha256": "7d9cc167048849096446769ab36d2d6a6b8623631fdcf96a33f0a3fcdd3bb251"
+    },
+    "evidence/incertitudo.json": {
+      "bytes": 260144,
+      "sha256": "0e70672518853229339ee6b322754ffe11b2a9422fbcd9c2b6d77bf0437f5098"
+    },
+    "index.json": {
+      "bytes": 8448,
+      "sha256": "bd0dd563eea64010125a580fc7b26d94314c81560144925ff382aff6a0ee6ac6"
+    },
+    "inputs/norris.json": {
+      "bytes": 2883,
+      "sha256": "9bbb3dbc8b8aff6a520ab14c9eee115f4880f10afe06f971727880c01f4804a0"
+    },
+    "inputs/pontius.json": {
+      "bytes": 3529,
+      "sha256": "df48cd99b0deea3e45f2cccf963455546615466b79c380182e537e93181c5846"
+    },
+    "journal.json": {
+      "bytes": 9848,
+      "sha256": "017d4e55e53c4327bf43276b1c2d26f0adc2b5013b361adf1eee04e7c1eb681e"
+    },
+    "reports/dialectica.json": {
+      "bytes": 31311,
+      "sha256": "c69955eac9960426bb4cb3e6a5c77dce7544b9d2ce13604c297589ac32f6d9d1"
+    },
+    "reports/experimentatio.json": {
+      "bytes": 25801,
+      "sha256": "44c2e70881e3b5cd3debf670af84e56b6565cde33bc9743b578691dfb9fad89d"
+    },
+    "reports/inventio.json": {
+      "bytes": 38148,
+      "sha256": "bd9a5f9d9fcefc8af1c77efcf39523cf50229705f93825669acc185022543cc6"
+    }
+  },
+  "index_sha256": "fcc49462dbd5fc795d34034bc20677d716c2efa73b0202807407a461083cfcb1",
+  "journal_tip": "c8268a403be3fbea7feba21fc9ccb38327f326c8bbd811ab48c44af50d86d6f4",
+  "manifest_sha256": "691a4632fcacfbfb8213b37b12b5d9e98e6f4d889b81920787c33969220c3e27",
+  "publication_state": "not_reviewed",
+  "runtime": "3.14.4",
+  "schema": "observatorium.persistentia.v1",
+  "scope": "fixed_civil_scientific_benchmarks",
+  "source_commit": "157b0aada7cb13f7be97d3737d07912182b13e5b"
+}

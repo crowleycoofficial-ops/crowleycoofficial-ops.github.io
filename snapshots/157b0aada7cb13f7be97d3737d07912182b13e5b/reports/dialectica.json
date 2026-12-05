@@ -1,0 +1,947 @@
+{
+  "changes": [
+    {
+      "argument": "adjusted_route",
+      "current": "support_pending",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "contrast_route",
+      "current": "support_unavailable",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "interval_route",
+      "current": "support_pending",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "joint_route",
+      "current": "support_unavailable",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "predictive_route",
+      "current": "support_pending",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "rare_route",
+      "current": "support_pending",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "raw_route",
+      "current": "support_pending",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "zero_candidate",
+      "current": "support_pending",
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "previous": null,
+      "sequence": 1
+    },
+    {
+      "argument": "raw_route",
+      "current": "support_unavailable",
+      "event_sha256": "de7c3152cd69403c024a8576c7f9502121ee290d0cc8d5b061a2becb2f2609cb",
+      "previous": "support_pending",
+      "sequence": 2
+    },
+    {
+      "argument": "adjusted_route",
+      "current": "support_available",
+      "event_sha256": "cd61f92cb440609b2cdffa5dd74eae61ee6d7653b4e293938e2b331e3b886d2d",
+      "previous": "support_pending",
+      "sequence": 3
+    },
+    {
+      "argument": "predictive_route",
+      "current": "support_available",
+      "event_sha256": "17f37081aa58dd8a268300e38993af33beb536a6c5012aa61ac6399aab7ed705",
+      "previous": "support_pending",
+      "sequence": 5
+    },
+    {
+      "argument": "interval_route",
+      "current": "support_unavailable",
+      "event_sha256": "406a392253a189cedc13be93ea1d40a0b6fab6fb35ef5553fb10093007961dae",
+      "previous": "support_pending",
+      "sequence": 6
+    },
+    {
+      "argument": "zero_candidate",
+      "current": "support_unavailable",
+      "event_sha256": "c2c98e505a196f9c94f366644fb94d03ae8ab2b52e42f5ab9c1dd3e0c6240a2c",
+      "previous": "support_pending",
+      "sequence": 7
+    },
+    {
+      "argument": "rare_route",
+      "current": "support_available",
+      "event_sha256": "c8268a403be3fbea7feba21fc9ccb38327f326c8bbd811ab48c44af50d86d6f4",
+      "previous": "support_pending",
+      "sequence": 8
+    }
+  ],
+  "checks": {
+    "adjusted_available": true,
+    "cycle_detected": true,
+    "defense_chain": true,
+    "dependent_unavailable": true,
+    "interval_dependency_unavailable": true,
+    "mutual_undecided": true,
+    "no_truth_promotion": true,
+    "prediction_available": true,
+    "rare_revision": true,
+    "raw_unavailable": true,
+    "self_attack_undecided": true,
+    "zero_initial_pending": true,
+    "zero_later_unavailable": true
+  },
+  "checks_passed": 13,
+  "checks_total": 13,
+  "index_sha256": "fcc49462dbd5fc795d34034bc20677d716c2efa73b0202807407a461083cfcb1",
+  "journal_tip": "c8268a403be3fbea7feba21fc9ccb38327f326c8bbd811ab48c44af50d86d6f4",
+  "opposition_fixtures": {
+    "defense_chain": {
+      "attacks": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ]
+      ],
+      "nodes": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "mutual_disagreement": {
+      "attacks": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "a"
+        ]
+      ],
+      "nodes": [
+        "a",
+        "b"
+      ]
+    },
+    "self_attack": {
+      "attacks": [
+        [
+          "a",
+          "a"
+        ]
+      ],
+      "nodes": [
+        "a"
+      ]
+    }
+  },
+  "opposition_results": {
+    "defense_chain": {
+      "accepted": [
+        "a",
+        "c"
+      ],
+      "interpretation": "formal acceptability in the declared attack graph, not scientific truth",
+      "iterations": [
+        [
+          "a"
+        ],
+        [
+          "c"
+        ]
+      ],
+      "rejected": [
+        "b"
+      ],
+      "undecided": []
+    },
+    "mutual_disagreement": {
+      "accepted": [],
+      "interpretation": "formal acceptability in the declared attack graph, not scientific truth",
+      "iterations": [],
+      "rejected": [],
+      "undecided": [
+        "a",
+        "b"
+      ]
+    },
+    "self_attack": {
+      "accepted": [],
+      "interpretation": "formal acceptability in the declared attack graph, not scientific truth",
+      "iterations": [],
+      "rejected": [],
+      "undecided": [
+        "a"
+      ]
+    }
+  },
+  "publication_state": "not_reviewed",
+  "report_sha256": "86c1a8470f8ba192d75231630c4fd04d0b8c4b66a11cd49a47b383bd82285790",
+  "rules": {
+    "adjusted_route": {
+      "conclusion": "Use the adjusted contrast in the stipulated graph.",
+      "premises": [
+        "adjusted-equality"
+      ],
+      "requires": []
+    },
+    "contrast_route": {
+      "conclusion": "Both specified contrast routes remain available.",
+      "premises": [],
+      "requires": [
+        "raw_route",
+        "adjusted_route"
+      ]
+    },
+    "interval_route": {
+      "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+      "premises": [
+        "pontius-interval"
+      ],
+      "requires": []
+    },
+    "joint_route": {
+      "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+      "premises": [],
+      "requires": [
+        "predictive_route",
+        "interval_route"
+      ]
+    },
+    "predictive_route": {
+      "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+      "premises": [
+        "pontius-prediction"
+      ],
+      "requires": []
+    },
+    "rare_route": {
+      "conclusion": "Evidence below the stipulated rare-event bound is available.",
+      "premises": [
+        "rare-rate"
+      ],
+      "requires": []
+    },
+    "raw_route": {
+      "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+      "premises": [
+        "observational-equality"
+      ],
+      "requires": []
+    },
+    "zero_candidate": {
+      "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+      "premises": [
+        "causal-zero"
+      ],
+      "requires": []
+    }
+  },
+  "rules_sha256": "484757e26de1a1050c39d1f9bc0c57d9bf0c625a5a4d6ac89c9e5954e76125ff",
+  "schema": "observatorium.dialectica.v1",
+  "scientific_truth_adjudication": "not_performed",
+  "snapshots": [
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "adjusted-equality"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route",
+            "adjusted_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-interval"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "predictive_route",
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-prediction"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "rare-rate"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "observational-equality"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "causal-zero"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "d73e4e1495bfadbbae0f7ea5d8124111f6fa56f77b5e7326b70e85707f082767",
+      "sequence": 1
+    },
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "adjusted-equality"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route",
+            "adjusted_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-interval"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "predictive_route",
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-prediction"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "rare-rate"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "observational-equality"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "causal-zero"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "de7c3152cd69403c024a8576c7f9502121ee290d0cc8d5b061a2becb2f2609cb",
+      "sequence": 2
+    },
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-interval"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "predictive_route",
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-prediction"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "rare-rate"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "observational-equality"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "causal-zero"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "cd61f92cb440609b2cdffa5dd74eae61ee6d7653b4e293938e2b331e3b886d2d",
+      "sequence": 3
+    },
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-interval"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "predictive_route",
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-prediction"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "rare-rate"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "observational-equality"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "causal-zero"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "e76c976511b257270f2175fa1b198eb4bf39a975b7844d7be941a57b8a7ac62b",
+      "sequence": 4
+    },
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "pontius-interval"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "rare-rate"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "observational-equality"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "causal-zero"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "17f37081aa58dd8a268300e38993af33beb536a6c5012aa61ac6399aab7ed705",
+      "sequence": 5
+    },
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "pontius-interval"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "rare-rate"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "observational-equality"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "causal-zero"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "406a392253a189cedc13be93ea1d40a0b6fab6fb35ef5553fb10093007961dae",
+      "sequence": 6
+    },
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "pontius-interval"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [
+            "rare-rate"
+          ],
+          "refuted_premises": [],
+          "state": "support_pending",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "observational-equality"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "causal-zero"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "c2c98e505a196f9c94f366644fb94d03ae8ab2b52e42f5ab9c1dd3e0c6240a2c",
+      "sequence": 7
+    },
+    {
+      "arguments": {
+        "adjusted_route": {
+          "conclusion": "Use the adjusted contrast in the stipulated graph.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "contrast_route": {
+          "conclusion": "Both specified contrast routes remain available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "raw_route"
+          ]
+        },
+        "interval_route": {
+          "conclusion": "Finite nominal 95 percent interval is available in this protocol.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "pontius-interval"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "joint_route": {
+          "conclusion": "Both prediction and finite 95 percent interval requirements are met.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_unavailable",
+          "unavailable_dependencies": [
+            "interval_route"
+          ]
+        },
+        "predictive_route": {
+          "conclusion": "Quadratic model is favored on the fixed holdout benchmark.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "rare_route": {
+          "conclusion": "Evidence below the stipulated rare-event bound is available.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [],
+          "state": "support_available",
+          "unavailable_dependencies": []
+        },
+        "raw_route": {
+          "conclusion": "Use the raw contrast as the effect in the confounded fixture.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "observational-equality"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        },
+        "zero_candidate": {
+          "conclusion": "Zero effect remains a supported candidate in the specified model space.",
+          "conclusion_truth": "not_assessed",
+          "missing_premises": [],
+          "refuted_premises": [
+            "causal-zero"
+          ],
+          "state": "support_unavailable",
+          "unavailable_dependencies": []
+        }
+      },
+      "event_sha256": "c8268a403be3fbea7feba21fc9ccb38327f326c8bbd811ab48c44af50d86d6f4",
+      "sequence": 8
+    }
+  ],
+  "status": "pass"
+}
