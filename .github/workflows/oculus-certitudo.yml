@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'artifex/certitudo/**'
+      - 'artifex/metrologia/**'
       - '.github/workflows/oculus-certitudo.yml'
   workflow_dispatch:
 permissions:
@@ -34,6 +35,17 @@ jobs:
           repository: ${{ github.repository }}
           path: disciplina-input
           merge-multiple: true
+      - name: Measure documentary engines before neural inference
+        run: |
+          python3 artifex/memoria/build_index.py metrologia-memory
+          python3 artifex/semantica/build_graph.py metrologia-memory metrologia-graph
+          node artifex/metrologia/benchmark.cjs metrologia-memory metrologia-graph metrologia-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oculus-metrologia-retrieval
+          path: metrologia-output/
+          retention-days: 7
+          if-no-files-found: error
       - name: Install pinned CPU dependencies
         run: |
           python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.6.0'
@@ -41,6 +53,8 @@ jobs:
           python -m pip check
       - name: Verify artifact and compare base versus LoRA
         run: python3 -u artifex/certitudo/evaluate.py disciplina-input certitudo-output
+      - name: Aggregate independent measurements
+        run: python3 artifex/metrologia/aggregate.py disciplina-input/report.json certitudo-output/report.json metrologia-output/retrieval.json certitudo-output/metrologia.json
       - uses: actions/upload-artifact@v4
         with:
           name: oculus-certitudo-report
