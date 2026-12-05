@@ -742,3 +742,11 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
   .graph-edges line {stroke:#555;}
   .hero h1,.intro h1 {color:#111;text-shadow:none;}
 }
+
+/* ARTIFICIALIS / OCULUS — living engraving, local interaction only. */
+.oculus-panel{margin:0;min-width:0;background:#0F0E0C;}
+.oculus-art{display:block;width:100%;height:auto;}
+.oculus-caption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem;padding:.7rem .8rem;border-top:1px solid #554638;color:#CFC2A3;font:400 .72rem/1.5 var(--annotation,monospace);letter-spacing:.07em;}
+.oculus-toggle{font:inherit;color:#E8DCC0;background:#211B16;border:1px solid #8F8468;padding:.5rem .7rem;min-height:44px;cursor:pointer;}
+.oculus-note{margin:0;padding:0 .8rem .75rem;color:#B28A6B;font-size:.86rem;}
+@media print{.oculus-toggle{display:none!important}.oculus-note,.oculus-caption{color:#111;}}
