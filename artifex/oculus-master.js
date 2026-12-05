@@ -43,18 +43,61 @@ function isolateMorphs(mesh){
  const parent=mesh.parent;parent.add(staticMesh,eye);parent.remove(mesh);src.dispose();
  return {eye,counts:{sourceTriangles:idx.length/3,staticTriangles:fixed.length/3,movingTriangles:moving.length/3,movingVertices:ids.length}};
 }
-// Small separate bronze/iron finial; source GLB remains byte-for-byte unchanged.
-function apex(){
- const x=-.016,y=.706,top=.771,w=.039,z=.020;
- const g=new THREE.BufferGeometry();
- g.setAttribute('position',new THREE.Float32BufferAttribute([
- x-w,y,-z,x+w,y,-z,x+w,y,z,x-w,y,z,x,top,-.005,x,top,.005
- ],3));
- g.setIndex([0,4,1,1,4,5,1,5,2,2,5,3,3,5,4,3,4,0,0,1,2,0,2,3]);g.computeVertexNormals();
- const group=new THREE.Group(),cap=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:0x302a23,metalness:.8,roughness:.48,flatShading:true}));
- group.add(cap);
- const edge=new THREE.LineSegments(new THREE.EdgesGeometry(g,22),new THREE.LineBasicMaterial({color:0x806344}));group.add(edge);
- return group;
+// Clone the actual lower-right corner, including its atlas UVs and relief.
+// Clip source faces against a triangular window; affine-transfer the clipped
+// patch to the missing top. The master geometry and PBR textures stay intact.
+function texturedApex(source){
+ const g=source.geometry,p=g.attributes.position,n=g.attributes.normal,uv=g.attributes.uv,idx=g.index.array;
+ // Source window: lower-right brass frame, in the verified master coordinate system.
+ const A=[.454,.014],B=[.350,.014],C=[.405,.084];
+ const T=[-.016,.776],R=[.028,.704],L=[-.060,.704],zs=.55;
+ const sx=B[0]-A[0],sy=C[1]-A[1],cx=C[0]-A[0];
+ const a=(R[0]-T[0])/sx,c=(R[1]-T[1])/sx;
+ const b=(L[0]-T[0]-a*cx)/sy,d=(L[1]-T[1]-c*cx)/sy;
+ const nm=new THREE.Matrix3().set(a,b,0,c,d,0,0,0,zs).invert().transpose();
+ const normal=new THREE.Vector3(),position=[],normals=[],tex=[];
+ function read(i){
+  const y=p.getY(i),v=(y-A[1])/sy,u=(p.getX(i)-A[0]-cx*v)/sx;
+  return [u,v,p.getZ(i),uv.getX(i),uv.getY(i),n.getX(i),n.getY(i),n.getZ(i)];
+ }
+ const planes=[q=>q[0],q=>q[1],q=>1-q[0]-q[1]];
+ function clip(poly,fn){
+  const out=[];
+  for(let i=0;i<poly.length;i++){
+   const x=poly[i],y=poly[(i+1)%poly.length],fx=fn(x),fy=fn(y);
+   if(fx>=0)out.push(x);
+   if((fx>=0)!==(fy>=0)){const t=fx/(fx-fy);out.push(x.map((v,k)=>v+t*(y[k]-v)));}
+  }
+  return out;
+ }
+ function emit(q){
+  position.push(T[0]+q[0]*(R[0]-T[0])+q[1]*(L[0]-T[0]),
+                T[1]+q[0]*(R[1]-T[1])+q[1]*(L[1]-T[1]),q[2]*zs+.004);
+  tex.push(q[3],q[4]);
+  normal.set(q[5],q[6],q[7]).applyMatrix3(nm).normalize();
+  normals.push(normal.x,normal.y,normal.z);
+ }
+ let copiedFaces=0;
+ for(let i=0;i<idx.length;i+=3){
+  const x=idx[i],y=idx[i+1],z=idx[i+2];
+  const xs=[p.getX(x),p.getX(y),p.getX(z)],ys=[p.getY(x),p.getY(y),p.getY(z)];
+  if(Math.max(...xs)<B[0]||Math.min(...xs)>A[0]||Math.max(...ys)<A[1]||Math.min(...ys)>C[1])continue;
+  let poly=[read(x),read(y),read(z)];
+  for(const fn of planes){poly=clip(poly,fn);if(poly.length<3)break;}
+  if(poly.length<3)continue;
+  copiedFaces++;
+  for(let j=1;j+1<poly.length;j++){emit(poly[0]);emit(poly[j]);emit(poly[j+1]);}
+ }
+ if(copiedFaces<1000||position.length/9>50000)throw Error('Apex source patch outside expected bounds');
+ const cap=new THREE.BufferGeometry();
+ cap.setAttribute('position',new THREE.Float32BufferAttribute(position,3));
+ cap.setAttribute('normal',new THREE.Float32BufferAttribute(normals,3));
+ cap.setAttribute('uv',new THREE.Float32BufferAttribute(tex,2));
+ cap.computeBoundingBox();cap.computeBoundingSphere();
+ const mesh=new THREE.Mesh(cap,source.material);
+ mesh.name='MASTER_APEX_TEXTURE_CLONE';
+ mesh.position.copy(source.position);mesh.quaternion.copy(source.quaternion);mesh.scale.copy(source.scale);
+ return {mesh,copiedFaces,triangles:position.length/9};
 }
 
 const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t);};
@@ -103,8 +146,9 @@ export async function mount(panel){
   const source=parts[0],dict=source.morphTargetDictionary;
   for(const name of ['Pupille','Micro_regard_X','Micro_regard_Y'])if(!Number.isInteger(dict[name]))throw Error('Morph missing: '+name);
   const luminousPixels=lightMask(source.material);
+  const apex=texturedApex(source);
+  source.parent.add(apex.mesh);
   const rig=isolateMorphs(source),mesh=rig.eye;
-  asset.scene.add(apex());
   const bounds=new THREE.Box3().setFromObject(asset.scene),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());
   const aspect=canvas.width/canvas.height,half=Math.max(size.y/2,size.x/(2*aspect))*1.12;
   const camera=new THREE.OrthographicCamera(-half*aspect,half*aspect,half,-half,.01,20);
@@ -123,6 +167,6 @@ export async function mount(panel){
   ready=true;draw(0,0,31,0);
   panel.classList.add('oculus-model-ready');
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,isReady:()=>ready,inspect:()=>({...rig.counts,luminousPixels,emissiveIntensity:mesh.material.emissiveIntensity})};
+  return {draw,isReady:()=>ready,inspect:()=>({...rig.counts,luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
  }catch(e){renderer.dispose();env.dispose();throw e}
 }
