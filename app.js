@@ -145,11 +145,11 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   };
   const stop=()=>{if(!utterance)return;const old=utterance;utterance=null;old.onend=null;old.onerror=null;old.onstart=null;synth.cancel();finish(fr?'Lecture arrêtée.':'Speech stopped.');};
   speakButton.hidden=false;
-  const welcome=fr?'Bienvenue dans Lux Ferox. Ici convergent les sciences, les arts, la recherche et les techniques. Explorez la bibliothèque, les ateliers et le laboratoire numérique.':'Welcome to Lux Ferox. Science, art, research and craftsmanship converge here. Explore the library, the workshops and the digital laboratory.';
+  const welcome=fr?"Canal ouvert. Je suis OCULUS. Les archives de Lux Ferox sont à ta disposition. Épargne-moi le cérémonial. Quel dossier cherches-tu ?":"Channel open. I'm OCULUS. The Lux Ferox archives are at your disposal. Skip the ceremony. Which record are you looking for?";
   const speak=message=>{
    if(utterance)stop();
    const lang=fr?'fr-FR':'en-US';
-   const u=new SpeechSynthesisUtterance(message);u.lang=lang;u.rate=.88;u.pitch=.86;
+   const u=new SpeechSynthesisUtterance(message);u.lang=lang;u.rate=.91;u.pitch=.78;
    const voices=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lang.slice(0,2)));
    const local=voices.find(v=>v.localService&&v.lang.toLowerCase()===lang.toLowerCase())||voices.find(v=>v.localService);
    if(local)u.voice=local;else if(voices.length)u.voice=voices[0];
