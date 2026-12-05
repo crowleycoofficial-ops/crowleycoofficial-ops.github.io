@@ -1,0 +1,18 @@
+name: Observatorium VERIFICATIO
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium_verificatio.py'
+      - 'scripts/*observatorium_acquisitio.py'
+      - 'docs/observatorium-verificatio.md'
+      - '.github/workflows/observatorium-verificatio.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_observatorium_acquisitio.py
+      - run: python3 scripts/test_observatorium_verificatio.py
