@@ -1,0 +1,7 @@
+# SPECULUM — scientific aggregate dashboard
+
+FR/EN: /fr/news/speculum/ and /en/news/speculum/. No model or account needed. The memory workflow verifies the archive then generates speculum.json and commits it to the dedicated memory branch. The browser reads only this public aggregate file, not the underlying records. No extra collection, no arbitrary queries, no person or platform tracking, no automated editorial approval.
+
+Metrics: daily raw notices, newly seen DOI/source IDs, repeated notices (raw minus new IDs), cumulative identities, all unassessed references, documents with notice flags, conflicting aliases, capacity (366 days), 15 latest topic/source responses, last 30 archived days displayed. The snapshot reports a successful full replay at generation; the browser checks structure and arithmetic, not signatures or the underlying archive. Old or unavailable snapshots are labelled; a stale date is not evidence of a failed workflow. No sample values displayed. Latest workflow history linked separately. Daily job schedule remains 04:17 UTC.
+
+Six new offline tests exercise aggregate counts, mismatch detection, seed-only state and hashes. CI and real snapshot publication must be confirmed. Existing memory job starts after merge of PR 129; this PR updates it to produce aggregates. No actual data is invented if that job has not succeeded. First snapshot requires a successful memory cycle after this update. Independent backup and migration remain outstanding.
