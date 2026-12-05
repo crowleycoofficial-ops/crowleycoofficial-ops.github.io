@@ -237,6 +237,10 @@ memoria_dir=out/'memoria'; memoria_dir.mkdir(exist_ok=True)
 for name in ('index.html','engine.js','ui.js'):
  shutil.copyfile(root/'artifex'/'memoria'/name,memoria_dir/name)
 subprocess.run([sys.executable,str(root/'artifex'/'memoria'/'build_index.py'),str(memoria_dir)],check=True)
+semantica_dir=out/'semantica'; semantica_dir.mkdir(exist_ok=True)
+for name in ('index.html','engine.js','ui.js'):
+ shutil.copyfile(root/'artifex'/'semantica'/name,semantica_dir/name)
+subprocess.run([sys.executable,str(root/'artifex'/'semantica'/'build_graph.py'),str(memoria_dir),str(semantica_dir)],check=True)
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
