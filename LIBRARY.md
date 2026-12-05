@@ -4,15 +4,15 @@
 
 1. Select the PDFs in the bilingual library's batch panel to compute local SHA-256 values.
 2. Upload only files intended and authorized for public distribution, using [GitHub's authenticated upload page](https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/upload/main/library-input). The repository and site are public. Use unique filenames for editions; do not overwrite originals. No credentials in the portal.
-3. Commit the batch. GitHub Actions builds the catalogue and publishes the original bytes and derived page indexes. An unreadable PDF stays available with an explicit extraction failure status. An invalid file masquerading as a PDF blocks the build.
+3. Commit the batch. GitHub Actions builds the catalogue and publishes cleared original bytes and derived page indexes only. An unreadable PDF stays available with an explicit extraction failure status. An invalid file masquerading as a PDF blocks the build.
 4. Browse the technical collection. Search notices, choose a document, search its indexed page text and follow an exact physical PDF page link. OCR fallback is French/English and can misread symbols.
 
-Optional metadata: upload a UTF-8 JSON sidecar named `example.pdf.json` alongside `example.pdf`:
+Required publication metadata: upload a UTF-8 JSON sidecar named `example.pdf.json` alongside `example.pdf`:
 ```json
-{"title":"Example materials research","author":"Author","language":"fr","edition":"2","version":"2026-01","date":"2026","provenance":"Source URL or accession","license":"License or rights statement","work_id":"example-materials","description":"Technical publication"}
+{"title":"Example materials research","author":"Author","language":"fr","edition":"2","version":"2026-01","date":"2026","provenance":"Source URL or accession","license":"License or rights statement","work_id":"example-materials","description":"Technical publication","publication_status":"approved","approved_sha256":"<actual SHA-256 of the cleared PDF>"}
 ```
 
-All fields optional. The SHA identifies the byte-exact edition, while work_id can associate versions. Duplicate binaries share one published copy while all source records remain listed; no input is rewritten or removed. Git history retains previous commits but is not a substitute for a backup. Printed folio labels, semantic chapter parsing, structured tables and equation recognition are not implemented. Page text preserves layout when Poppler can extract it; the PDF remains authoritative.
+Publication requires a nonblank author, provenance and license/rights statement, an explicit `publication_status` of `approved`, and `approved_sha256` matching the actual file SHA-256. Other fields are optional. Approval is an editorial attestation, not a legal verification. Missing or mismatched approval withholds the original and its derivatives from generated Pages; it does not make the underlying public Git repository private. Keep uncleared material outside public repositories. Revocation removes derivatives from the next successful build, not from Git history or third-party caches. The SHA identifies the byte-exact edition, while work_id can associate versions. Duplicate binaries share one published copy while all source records remain listed; no input is rewritten or removed. Git history retains previous commits but is not a substitute for a backup. Printed folio labels, semantic chapter parsing, structured tables and equation recognition are not implemented. Page text preserves layout when Poppler can extract it; the PDF remains authoritative.
 
 ## Boundaries and scaling
 

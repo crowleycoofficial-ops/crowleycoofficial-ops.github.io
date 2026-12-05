@@ -10,7 +10,7 @@ SCHEMA = '1.0'
 ASSET = 'technical-library'
 PUBLIC_BUDGET = 850 * 1024**2
 REPO = 'https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io'
-FIELDS = ('title', 'author', 'language', 'edition', 'version', 'date', 'provenance', 'license', 'work_id', 'description')
+FIELDS = ('title', 'author', 'language', 'edition', 'version', 'date', 'provenance', 'license', 'work_id', 'description', 'publication_status', 'approved_sha256')
 
 def sha(path):
     digest = hashlib.sha256()
@@ -111,6 +111,7 @@ def build(root, out):
         shutil.rmtree(target)
     target.mkdir(parents=True)
     groups = defaultdict(list)
+    withheld = 0
     for path in sorted(source.rglob('*')):
         if path.suffix.lower() != '.pdf' or not path.is_file():
             continue
@@ -119,7 +120,14 @@ def build(root, out):
         with path.open('rb') as stream:
             if b'%PDF-' not in stream.read(1024):
                 raise ValueError('Not a PDF: ' + str(path))
-        groups[sha(path)].append((path, metadata(path, source)))
+        digest = sha(path)
+        meta = metadata(path, source)
+        # Fail closed: only a specific, explicitly cleared edition is public.
+        if (meta['publication_status'] != 'approved' or meta['approved_sha256'] != digest
+            or not all(meta[k].strip() for k in ('author', 'provenance', 'license'))):
+            withheld += 1
+            continue
+        groups[digest].append((path, meta))
     if sum(files[0][0].stat().st_size for files in groups.values()) > PUBLIC_BUDGET:
         raise ValueError('Archive exceeds Pages storage budget; use separate object storage')
     entries = []
@@ -145,7 +153,8 @@ def build(root, out):
     shutil.copyfile(root / 'technical-library.js', target / 'browser.js')
     if sum(p.stat().st_size for p in out.rglob('*') if p.is_file()) > PUBLIC_BUDGET:
         raise ValueError('Generated site exceeds reserved storage budget')
-    print(f'PASS: {len(entries)} distinct original PDFs; {sum(len(e["records"]) for e in entries)} source records.')
+    print(f'PASS: {len(entries)} distinct original PDFs; {sum(len(e["records"]) for e in entries)} source records. {withheld} held from generated publication.')
+    return {e['sha256'] for e in entries}
 
 def render(l, local, d):
     fr = l == 'fr'
@@ -157,7 +166,7 @@ def render(l, local, d):
     return f'''<section class="section" data-technical-library data-root="{root}" data-manifest="{manifest}">
     <span class="kicker">LF / TECHNICAL ARCHIVE / 0.8</span>
     <h2>{tr("Fonds documentaire technique","Technical document collection")}</h2>
-    <p>{tr("PDF originaux et notices. Empreintes SHA-256, éditions, provenance et pagination physique. Les dérivés ne modifient jamais les sources.","Original PDFs and records. SHA-256, editions, provenance and physical page numbers. Derivatives never modify sources.")}</p>
+    <p>{tr("PDF autorisés à la publication et notices. Empreintes SHA-256, éditions, provenance et pagination physique. Les dérivés ne modifient jamais les sources.","Publication-cleared PDFs and records. SHA-256, editions, provenance and physical page numbers. Derivatives never modify sources.")}</p>
     <p data-library-status role="status">{tr("Chargement de l’index…","Loading index…")}</p>
     <label for="lf-library-query">{tr("Rechercher dans les notices","Search records")}</label>
     <input id="lf-library-query" type="search" placeholder="{tr("Titre, auteur, édition, provenance…","Title, author, edition, provenance…")}">
