@@ -236,4 +236,5 @@ for f in out.rglob('*.html'):
   if not link.startswith(('https://','#')):assert (f.parent/link.split('#',1)[0]).exists(),(f,link)
 print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN checksums.')
 
+oculus.selftest()
 integratio.audit(out)
