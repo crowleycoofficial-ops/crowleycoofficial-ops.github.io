@@ -115,8 +115,8 @@ for l in langs:
  desc='François Mathieu : forge, sellerie, polissage joaillier, patrimoine vivant, numismatique et recherche indépendante.' if fr else 'François Mathieu: blacksmithing, saddlery, jewellery polishing, living heritage, numismatics and independent research.'
  page(l,s,title,desc,intro(l,title,desc)+craft_profile.render(l,profile,d,local),[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l,s),'inLanguage':l}])
  s='craft/contact'; d=out/l/s
- title='Contact atelier et projets' if fr else 'Workshop and project contact'
- desc='Échanges sur les projets décoratifs et les réalisations documentées.' if fr else 'Enquiries about decorative projects and documented works.'
+ title='Ateliers artisanaux et projets sur demande à Lyon | Contact' if fr else 'Craft workshops and bespoke projects in Lyon | Contact'
+ desc='Demandes de devis pour la sellerie, la couture du cuir, la joaillerie, la gravure et la sculpture à Lyon ou sur déplacement convenu.' if fr else 'Request a tailored quote for saddlery, leather sewing, jewellery, engraving and sculpture in Lyon or at an agreed venue.'
  page(l,s,title,desc,intro(l,title,desc)+craft_seo.contact(l,author,d,local),[person,{'@type':'ContactPage','url':url(l,s),'inLanguage':l,'about':{'@id':identity}}])
  # Preserve old saddlery URLs and historical citation fragments without a duplicate craft entry.
  legacy=out/l/'craft/saddlery'; legacy.mkdir(parents=True,exist_ok=True)
@@ -191,6 +191,17 @@ for u in [base]+urls:
  entry=ET.SubElement(tree,'{'+ns+'}url'); ET.SubElement(entry,'{'+ns+'}loc').text=u
  for img in gallery_images.get(u,[]):
   ET.SubElement(ET.SubElement(entry,'{'+image_ns+'}image'),'{'+image_ns+'}loc').text=img
+# Contact and craft project pages must remain crawlable in both languages.
+for l in langs:
+ for route in ('craft/contact','craft/leatherwork','craft/jewellery','craft/engraving','craft/sculpture'):
+  expected=url(l,route)
+  assert expected in urls,(l,route)
+  html=(out/l/route/'index.html').read_text(encoding='utf-8')
+  assert f'<link rel="canonical" href="{expected}">' in html,(l,route,'canonical')
+  for other_lang in langs:
+   assert f'<link rel="alternate" hreflang="{other_lang}" href="{url(other_lang,route)}">' in html,(l,route,other_lang)
+  assert 'name="robots" content="noindex"' not in html,(l,route,'noindex')
+print('PASS: bilingual craft enquiry and project indexing checks.')
 assert all(u in urls for u in gallery_images)
 print(f'PASS: {sum(map(len,gallery_images.values()))} image sitemap associations.')
 ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
