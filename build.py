@@ -249,6 +249,10 @@ for name in ('index.html','observatory.js'):
  shutil.copyfile(root/'artifex'/'expansio'/name,expansio_dir/name)
 subprocess.run([sys.executable,str(root/'artifex'/'expansio'/'build_snapshot.py'),str(memoria_dir),str(semantica_dir),str(expansio_dir)],check=True)
 subprocess.run([sys.executable,str(root/'artifex'/'convergentia'/'exchange.py'),str(out/'convergentia')],check=True)
+critica_dir=out/'critica'; critica_dir.mkdir(exist_ok=True)
+for name in ('index.html','ui.js'):
+ shutil.copyfile(root/'artifex'/'critica'/name,critica_dir/name)
+subprocess.run([sys.executable,str(root/'artifex'/'critica'/'qualify.py'),str(expansio_dir/'memory'),str(out/'convergentia'),str(critica_dir)],check=True)
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
