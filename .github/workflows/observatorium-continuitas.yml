@@ -1,0 +1,67 @@
+name: Observatorium CONTINUITAS
+on:
+  pull_request:
+    paths:
+      - 'scripts/*observatorium*.py'
+      - '.github/workflows/observatorium-continuitas.yml'
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: observatorium-continuitas-${{ github.event_name == 'pull_request' && github.run_id || 'state' }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+  collect:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recover previous state or pinned initial batch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/continuitas-input"
+          previous=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/workflows/observatorium-continuitas.yml/runs?branch=main&status=success&per_page=100" --jq '.workflow_runs[] | select(.event=="schedule" or .event=="workflow_dispatch") | .id' | sed -n '1p')
+          if [[ -n "$previous" ]]; then
+            gh run download "$previous" --repo "$GITHUB_REPOSITORY" --name observatorium-continuitas-state --dir "$RUNNER_TEMP/continuitas-input"
+            test -s "$RUNNER_TEMP/continuitas-input/state.json"
+          else
+            gh run download 47551516483 --repo "$GITHUB_REPOSITORY" --name observatorium-live-science-review --dir "$RUNNER_TEMP/continuitas-input"
+            test -s "$RUNNER_TEMP/continuitas-input/batch.json"
+            python3 - <<'PY'
+          import json,os,sys,pathlib
+          sys.path.insert(0,"scripts")
+          from observatorium_verificatio import replay
+          p=pathlib.Path(os.environ["RUNNER_TEMP"])/"continuitas-input"
+          assert replay([json.loads((p/"batch.json").read_text())])["ledger_sha256"]=="7de81f9cca675b6053ac19767048f41e1f93ca25c581e2f635d213a298942b97"
+          PY
+          fi
+      - name: Advance review-only scientific state
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/continuitas-input"
+          if [[ -f "$input/state.json" ]]; then args=(--previous "$input/state.json"); else args=(--seed "$input/batch.json"); fi
+          python3 scripts/observatorium_continuitas.py "${args[@]}" --output "$RUNNER_TEMP/continuitas-output"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: observatorium-continuitas-state
+          path: ${{ runner.temp }}/continuitas-output/
+          retention-days: 30
+          if-no-files-found: error
