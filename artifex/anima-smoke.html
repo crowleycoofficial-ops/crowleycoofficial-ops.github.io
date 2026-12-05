@@ -1,5 +1,5 @@
 <!doctype html><meta charset="utf-8"><title>ANIMA smoke test</title>
-<div id="panel"><canvas data-oculus-model width="360" height="255"></canvas></div>
+<div id="panel" data-anima-test><canvas data-oculus-model width="360" height="255"></canvas></div>
 <pre id="result">PENDING</pre>
 <script type="module">
 import {mount} from './oculus-anima.js';
@@ -20,10 +20,11 @@ try{
  }
  engine.draw(0,0,31,0,0,0);const neutral=pixels();
  engine.draw(60,-35,31,0,0,0);const gaze=pixels();
+ engine.draw(0,0,53,0,0,0);const dilation=pixels();
  engine.draw(0,0,31,0,1,0);const blink=pixels();
  engine.draw(0,0,31,1,0,0);const bionic=pixels();
  engine.draw(0,0,31,1,0,1);const voice=pixels();
- const changes=[diff(neutral,gaze),diff(neutral,blink),diff(neutral,bionic),diff(bionic,voice)];
+ const changes=[diff(neutral,gaze),diff(neutral,dilation),diff(neutral,blink),diff(neutral,bionic),diff(bionic,voice)];
  if(changes.some(n=>n<12))throw Error('Insufficient rendered pixel changes: '+changes.join(','));
  result.textContent='ANIMA_PASS '+changes.join(',');
 }catch(error){result.textContent='ANIMA_FAIL '+error.message;}
