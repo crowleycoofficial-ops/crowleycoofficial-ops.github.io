@@ -3,9 +3,9 @@
 'use strict';
 const M=typeof module!=='undefined'&&module.exports?require('../memoria/engine.js'):root.Memoria;
 const S=typeof module!=='undefined'&&module.exports?require('../semantica/engine.js'):root.Semantica;
-function compose(cards,graph,query,lang='fr'){
+function compose(cards,graph,query,lang='fr',prepared=null){
  if(typeof query!=='string'||query.length>240||!['fr','en'].includes(lang))return {status:'abstain',evidence:[],relations:[],concepts:[]};
- const direct=M.search(cards,query,lang,3), concepts=S.find(graph,query,lang);
+ const direct=prepared?prepared(query,3):M.search(cards,query,lang,3), concepts=S.find(graph,query,lang);
  const byId=new Map(cards.map(c=>[c.id,c]));
  const ids=new Set(direct.map(c=>c.id));
  // Exact concept resolution is the only expansion path. Neighbors are not
