@@ -74,16 +74,18 @@ for(const scope of document.querySelectorAll('[data-portfolio]')){
 }
 
 
-// OCULUS III: layered ocular motion and occasional mechanical blink.
+// OCULUS IV: optical-axis rotation, with SVG fallback and mechanical blink.
 for(const panel of document.querySelectorAll('[data-oculus]')){
  const svg=panel.querySelector('svg'),iris=panel.querySelector('[data-oculus-iris]'),pupil=panel.querySelector('[data-oculus-pupil]'),toggle=panel.querySelector('[data-oculus-toggle]');
  const globe=panel.querySelector('[data-oculus-globe]'),upper=panel.querySelector('[data-oculus-upper]'),lower=panel.querySelector('[data-oculus-lower]'),cyber=panel.querySelector('[data-oculus-cyber]');
  if(!svg||!iris||!pupil||!toggle||!globe||!upper||!lower||!cyber||!svg.createSVGPoint)continue;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
+ const engine=window.Oculus3D?.mount(panel);
  const fr=document.documentElement.lang==='fr';
  let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0;
  const active=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
  const draw=(blink=0,micro=0)=>{
+  if(engine)engine.draw(x,y,r+micro,m);
   const gx=x*.30,gy=y*.30;
   globe.setAttribute('transform','translate('+gx.toFixed(2)+' '+gy.toFixed(2)+') rotate('+(-x*.095).toFixed(2)+' 360 241)');
   // Foreshortening approximates globe rotation, not a physical 3D model.
@@ -121,7 +123,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;
   let q;try{q=p.matrixTransform(matrix.inverse());}catch{return;}
   const dx=q.x-360,dy=q.y-241,dist=Math.hypot(dx,dy),amplitude=Math.min(53,dist*.19);
-  tx=dist?dx/dist*amplitude:0;ty=dist?dy/dist*amplitude*.47:0;
+  if(window.Oculus3D){[tx,ty]=window.Oculus3D.aim(dx,dy);}else{tx=dist?dx/dist*amplitude:0;ty=dist?dy/dist*amplitude*.47:0;}
   tr=31+4*Math.max(0,1-dist/220);tm=Math.max(0,Math.min(1,1-dist/175));kick();
  };
  const center=()=>{tx=ty=tm=0;tr=31;kick();};
