@@ -4,7 +4,9 @@ from html import escape
 import json
 from pathlib import Path
 
-def render(l,motto=None):
+def render(l,motto=None,artwork=None):
+    if artwork is None:
+        artwork=(Path(__file__).with_name('oculus-art.png')).is_file()
     if motto is None:
         motto=json.loads(Path(__file__).with_name('portal.json').read_text(encoding='utf-8'))['motto']
     parts=['<figure class="oculus-panel oculus-terminal" data-oculus data-optical-terminal="true">',
@@ -89,19 +91,29 @@ def render(l,motto=None):
       'OCULUS v1.0 / Inventaire et limites' if l=="fr" else 'OCULUS v1.0 / Inventory and limitations',
       '</a></p></section></figure>']
 
-    return "".join(parts)
+    html="".join(parts)
+    if artwork:
+        start=html.index('<svg')
+        end=html.index('</svg>',start)+6
+        alt='Œil biomécanique inscrit dans une pyramide sur fond noir' if l=='fr' else 'Biomechanical eye within a pyramid on a black background'
+        html=html[:start]+'<img class="oculus-art oculus-illustration" src="../oculus-art.png" alt="'+escape(alt,quote=True)+'" decoding="async">'+html[end:]
+        html=html.replace('data-optical-terminal="true"','data-optical-terminal="true" data-oculus-art="static"',1)
+    return html
 
 def selftest():
     from xml.etree import ElementTree as ET
     for l in ("fr","en"):
-        html=render(l)
+        html=render(l,artwork=False)
         svg=html[html.index("<svg"):html.index("</svg>")+6]
         root=ET.fromstring(svg)
         assert len([e for e in root.iter() if "data-oculus-iris" in e.attrib])==1
         assert len([e for e in root.iter() if "data-oculus-pupil" in e.attrib])==1
         for marker in ("data-oculus-globe","data-oculus-upper","data-oculus-lower","data-oculus-cyber","data-oculus-fallback"):
             assert len([e for e in root.iter() if marker in e.attrib])==1,marker
-        assert html==render(l)
+        assert html==render(l,artwork=False)
         assert 'oculus-pyramid' not in svg and 'data-oculus-model' not in svg
         assert "data-oculus-toggle" in html and "data-oculus-speak" in html and "data-oculus-dialogue" in html
+        art=render(l,artwork=True)
+        assert 'src="../oculus-art.png"' in art and 'data-oculus-art="static"' in art and '<svg' not in art
+        assert 'data-oculus-dialogue' in art and 'data-oculus-speak' in art
     print("PASS: OCULUS deterministic SVG, single movable iris, bilingual control.")
