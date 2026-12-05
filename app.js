@@ -79,6 +79,14 @@ for(const scope of document.querySelectorAll('[data-portfolio]')){
 function oculusApproach(current,target,elapsed,tau){
  return current+(target-current)*(-Math.expm1(-Math.max(0,elapsed)/tau));
 }
+// QUIESCENTIA: power state is a property of the optical viewport, not
+// the larger dialogue panel. Keep the loaded model resident on wake.
+function oculusPowerState(ready,visible,hidden,suspended,scheduled){
+ if(hidden||suspended)return 'HIBERNATIO';
+ if(!visible)return 'QUIESCENTIA';
+ if(!ready)return 'INITIALISATIO';
+ return scheduled?'ACTIVUS':'VIGILIA';
+}
 for(const panel of document.querySelectorAll('[data-oculus]')){
  const svg=panel.querySelector('svg'),toggle=panel.querySelector('[data-oculus-toggle]');
  const canvas=panel.querySelector('[data-oculus-model]');
@@ -87,9 +95,11 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
  let meshEngine=null;
  const fr=document.documentElement.lang==='fr';
- let paused=false,visible=true,frame=0,last=0,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
- const gazeActive=()=>!!meshEngine?.isReady()&&!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
- const active=()=>!!meshEngine?.isReady()&&!motion.matches&&visible&&!document.hidden&&(gazeActive()||speaking);
+ const inView=()=>{const b=svg.getBoundingClientRect();return b.width>0&&b.height>0&&b.bottom>0&&b.right>0&&b.top<window.innerHeight&&b.left<window.innerWidth;};
+ let suspended=false,started=false,paused=false,visible=inView(),frame=0,last=0,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
+ const power=()=>{panel.dataset.oculusPower=oculusPowerState(!!meshEngine?.isReady(),visible,document.hidden,suspended,!!frame);};
+ const gazeActive=()=>!!meshEngine?.isReady()&&!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden&&!suspended;
+ const active=()=>!!meshEngine?.isReady()&&!motion.matches&&visible&&!document.hidden&&!suspended&&(gazeActive()||speaking);
  const state=(kind,text)=>{
   panel.dataset.oculusRenderer=kind;
   if(label)label.textContent=text;
@@ -98,23 +108,25 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const failed=()=>{
   panel.classList.remove('oculus-model-ready');
   state('unavailable',fr?'Modèle 3D indisponible. Actualise la page.':'3D model unavailable. Reload the page.');
-  toggle.hidden=true;
+  toggle.hidden=true;power();
  };
  let lastDraw=null;
  const cpuSamples=[],frameSamples=[];
  function sample(list,value){list.push(value);if(list.length>120)list.shift();}
  function stats(list){if(!list.length)return null;const sorted=[...list].sort((a,b)=>a-b);return {samples:list.length,median:sorted[Math.floor(sorted.length/2)],p95:sorted[Math.ceil(sorted.length*.95)-1]};}
- panel.oculusMotionStats=()=>({cpuMs:stats(cpuSamples),frameIntervalMs:stats(frameSamples)});
+ let draws=0,skipped=0;
+ panel.oculusMotionStats=()=>({cpuMs:stats(cpuSamples),frameIntervalMs:stats(frameSamples),draws,skipped,power:panel.dataset.oculusPower});
  const draw=()=>{
-  if(!meshEngine?.isReady()||!visible||document.hidden)return;
+  if(!meshEngine?.isReady()||!visible||document.hidden||suspended)return;
   const values=[x,y,r,m,0,voicePulse];
-  if(lastDraw&&values.every((v,i)=>v===lastDraw[i]))return;
+  if(lastDraw&&values.every((v,i)=>v===lastDraw[i])){skipped++;return;}
   const start=performance.now();
-  if(meshEngine.draw(...values)!==false){lastDraw=values;sample(cpuSamples,performance.now()-start);}
+  if(meshEngine.draw(...values)!==false){lastDraw=values;draws++;sample(cpuSamples,performance.now()-start);}
  };
- const cancel=()=>{if(frame)cancelAnimationFrame(frame);frame=0;last=0;};
+ const cancel=()=>{if(frame)cancelAnimationFrame(frame);frame=0;last=0;power();};
  const reset=()=>{cancel();x=y=tx=ty=m=tm=voicePulse=0;r=tr=31;draw();};
- const kick=()=>{if(!frame&&active()){last=performance.now();frame=requestAnimationFrame(paint);}};
+ const settled=()=>Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07;
+ const kick=()=>{if(!frame&&active()){if(!speaking&&settled()){x=tx;y=ty;r=tr;m=tm;draw();power();return;}last=performance.now();frame=requestAnimationFrame(paint);power();}};
  function paint(t){
   if(!active()){reset();return;}
   const elapsed=Math.max(0,t-last);last=t;
@@ -123,10 +135,10 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   x=oculusApproach(x,tx,delta,72);y=oculusApproach(y,ty,delta,72);
   r=oculusApproach(r,tr,delta,105);m=oculusApproach(m,tm,delta,280);
   voicePulse=speaking?oculusApproach(voicePulse,voiceLevel(),delta,37):0;
-  if(!speaking&&Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(tr-r)+Math.abs(tm-m)*20<.07){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();return;}
+  if(!speaking&&settled()){x=tx;y=ty;r=tr;m=tm;frame=0;last=0;draw();power();return;}
   draw();frame=requestAnimationFrame(paint);
  }
- const sync=()=>{const enabled=!!meshEngine?.isReady()&&!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}else{draw();if(speaking)kick();}};
+ const sync=()=>{const enabled=!!meshEngine?.isReady()&&!motion.matches&&fine.matches;toggle.hidden=!enabled;toggle.setAttribute('aria-pressed',String(paused));toggle.textContent=paused?(fr?'Animer le regard':'Animate gaze'):(fr?'Immobiliser le regard':'Freeze gaze');if(!active())reset();else if(!gazeActive()){reset();kick();}else{draw();if(speaking)kick();}power();ensureMaster();};
  toggle.addEventListener('click',()=>{paused=!paused;sync();});
  const move=e=>{
   if(!gazeActive()||e.pointerType!=='mouse')return;
@@ -143,7 +155,18 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  document.documentElement.addEventListener('pointerleave',center);
  window.addEventListener('blur',center);
  document.addEventListener('visibilitychange',sync);
- if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:.01}).observe(panel);
+ // Observe the actual eye, not the dialogue beneath it.
+ if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(entries=>{
+  const entry=entries[entries.length-1],next=entry.isIntersecting&&entry.intersectionRatio>=.01;
+  if(next!==visible){visible=next;sync();}
+ },{threshold:.01}).observe(svg);
+ else{
+  const check=()=>{const next=inView();if(next!==visible){visible=next;sync();}};
+  window.addEventListener('scroll',check,{passive:true});
+  window.addEventListener('resize',check,{passive:true});
+ }
+ window.addEventListener('pagehide',()=>{suspended=true;sync();});
+ window.addEventListener('pageshow',()=>{suspended=false;visible=inView();sync();});
  if(motion.addEventListener){motion.addEventListener('change',sync);fine.addEventListener('change',sync);}
  // ABYSS SIREN: prerecorded local audio, no browser TTS.
  const speakButton=panel.querySelector('[data-oculus-speak]'),status=panel.querySelector('[data-oculus-voice-status]');
@@ -209,13 +232,17 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
    }catch{clips.clear();show(fr?'Banque vocale SIREN non disponible. Dialogue textuel actif.':'SIREN voice bank unavailable. Text dialogue active.');}
   })();
  }
- sync();
  state('loading',fr?'Chargement de la sculpture 3D…':'Loading the 3D sculpture…');
  canvas.addEventListener('webglcontextlost',()=>{cancel();failed();});
- import(new URL('../master/oculus-master.js',location.href).href).then(api=>api.mount(panel)).then(result=>{
-  if(!result?.isReady())throw Error('Master not ready');
-  meshEngine=result;
-  state('master','OCULUS · MASTER 3D');
-  sync();draw();
- }).catch(()=>{cancel();failed();});
+ function ensureMaster(){
+  if(started||!visible||document.hidden||suspended)return;
+  started=true;
+  import(new URL('../master/oculus-master.js',location.href).href).then(api=>api.mount(panel)).then(result=>{
+   if(!result?.isReady())throw Error('Master not ready');
+   meshEngine=result;
+   state('master','OCULUS · MASTER 3D');
+   sync();draw();
+  }).catch(()=>{cancel();failed();});
+ }
+ sync();
 }
