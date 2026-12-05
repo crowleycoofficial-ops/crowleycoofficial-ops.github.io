@@ -91,3 +91,29 @@ restent disponibles pour les prochaines compositions. Ces études sont
 procédurales, et ne constituent pas des scans physiques de matériaux.
 La CI contrôle la génération, non la qualité picturale ni les raccords
 perçus ; une inspection navigateur reste nécessaire.
+
+
+## Campagne III — ORNAMENTUM
+
+`ornamentum.py` produit six gravures SVG transparentes originales :
+ferrure-angle, frise-acanthe, separateur-cisele, sceau-vegetal,
+cartouche-anatomique et lettrine-filigrane. Leurs silhouettes diffèrent ;
+les métaux reprennent les pigments SANCTUM. Aucun emblème historique,
+reconstitution archéologique ou objet physique n'est revendiqué.
+
+Chaque fichier comporte six groupes SVG, dans l'ordre vérifié par la
+construction : base, shade, layer, drybrush, edge, weathering.
+Le layer est restauré après le shade ; les traits de drybrush sont
+clairsemés et masqués sur le relief. Les éclaircissements sont discontinus
+et les dépôts de patine sont localisés. La génération est déterministe,
+les fichiers sont validés comme XML et publiés localement dans
+`site/assets/ornamentum/`.
+
+Application : ferrures dans les marges réservées, frises à l'accueil et
+au pied de page, séparateurs sous les titres, lettrines dans les dossiers
+de lecture. Le sceau végétal et le cartouche anatomique disposent de
+classes optionnelles pour les compositions ultérieures. Aucun ornement
+ne remplace les textures MATERIA ou les couches des boutons métalliques.
+Les styles sont limités à l'écran ; les éléments décoratifs n'interceptent
+pas les interactions. Vérifier visuellement les lettrines, espacements
+et détails de relief aux différentes résolutions avant publication.
