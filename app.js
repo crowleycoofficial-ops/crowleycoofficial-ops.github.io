@@ -82,7 +82,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
  const engine=window.Oculus3D?.mount(panel);
  const fr=document.documentElement.lang==='fr';
- let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0;
+ let paused=false,visible=true,frame=0,last=0,timer=0,blinkStart=-1,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
  const active=()=>!paused&&!motion.matches&&fine.matches&&visible&&!document.hidden;
  const draw=(blink=0,micro=0)=>{
   if(engine)engine.draw(x,y,r+micro,m,blink,voicePulse);
@@ -104,7 +104,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   const delta=last?Math.min(t-last,50):16;last=t;
   const gain=1-Math.exp(-delta/72);
   x+=(tx-x)*gain;y+=(ty-y)*gain;r+=(tr-r)*gain*.72;m+=(tm-m)*gain*.28;
-  voicePulse=speaking ? .45+.22*Math.sin(t*.012)+.15*Math.sin(t*.019) : 0;
+  voicePulse=speaking?voicePulse*.64+voiceLevel()*.36:0;
   let blink=0,micro=0;
   if(blinkStart>=0){
    const elapsed=Math.max(0,t-blinkStart);
@@ -134,36 +134,69 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  document.addEventListener('visibilitychange',sync);
  if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:.01}).observe(panel);
  if(motion.addEventListener){motion.addEventListener('change',sync);fine.addEventListener('change',sync);}
- // Speech synthesis is opt-in. No microphone, no prompts, no audio capture.
+ // ABYSS SIREN: prerecorded local audio, no browser TTS.
  const speakButton=panel.querySelector('[data-oculus-speak]'),status=panel.querySelector('[data-oculus-voice-status]');
- if(speakButton&&status&&'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window){
-  const synth=window.speechSynthesis;
-  let utterance=null;
-  const idleLabel=fr?'Écouter OCULUS':'Listen to OCULUS';
-  const finish=(message)=>{
-   speaking=false;utterance=null;tm=0;voicePulse=0;speakButton.textContent=idleLabel;status.hidden=false;status.textContent=message;kick();
+ if(speakButton&&status&&typeof Audio==='function'){
+  const lang=fr?'fr':'en',idleLabel=fr?'Écouter OCULUS':'Listen to OCULUS';
+  const base=new URL('../vox/',location.href),audio=new Audio();
+  audio.preload='none';
+  let clips=new Map(),current=null,context=null,analyser=null,signal=null,epoch=0;
+  const show=message=>{status.hidden=false;status.textContent=message;};
+  const finish=message=>{
+   speaking=false;current=null;tm=0;voicePulse=0;speakButton.textContent=idleLabel;show(message);kick();
   };
-  const stop=()=>{if(!utterance)return;const old=utterance;utterance=null;old.onend=null;old.onerror=null;old.onstart=null;synth.cancel();finish(fr?'Lecture arrêtée.':'Speech stopped.');};
-  speakButton.hidden=false;
-  const welcome=fr?"Canal ouvert. Je suis OCULUS. Les archives de Lux Ferox sont à ta disposition. Épargne-moi le cérémonial. Quel dossier cherches-tu ?":"Channel open. I'm OCULUS. The Lux Ferox archives are at your disposal. Skip the ceremony. Which record are you looking for?";
-  const speak=message=>{
-   if(utterance)stop();
-   const lang=fr?'fr-FR':'en-US';
-   const u=new SpeechSynthesisUtterance(message);u.lang=lang;u.rate=.91;u.pitch=.78;
-   const voices=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lang.slice(0,2)));
-   const local=voices.find(v=>v.localService&&v.lang.toLowerCase()===lang.toLowerCase())||voices.find(v=>v.localService);
-   if(local)u.voice=local;else if(voices.length)u.voice=voices[0];
-   utterance=u;
-   status.hidden=false;status.textContent=message;speakButton.textContent=fr?'Arrêter la voix':'Stop voice';
-   u.onstart=()=>{if(utterance===u){speaking=true;tm=1;kick();}};
-   u.onend=()=>{if(utterance===u)finish(message);};
-   u.onerror=()=>{if(utterance===u)finish(fr?'Synthèse vocale indisponible sur cet appareil.':'Speech synthesis unavailable on this device.');};
-   try{synth.speak(u);}catch{finish(fr?'Synthèse vocale indisponible.':'Speech synthesis unavailable.');}
+  const stop=()=>{++epoch;if(current){current=null;audio.pause();audio.removeAttribute('src');audio.load();finish(fr?'Lecture arrêtée.':'Playback stopped.');}};
+  voiceLevel=()=>{
+   if(!analyser||!signal)return 0;
+   analyser.getByteTimeDomainData(signal);
+   let sum=0;for(const value of signal){const a=(value-128)/128;sum+=a*a;}
+   return Math.min(1,Math.sqrt(sum/signal.length)*3.1);
   };
-  speakButton.addEventListener('click',()=>{if(utterance)stop();else speak(welcome);});
-  panel.addEventListener('oculus-read',e=>{if(typeof e.detail?.text==='string'&&e.detail.text.length<=2000)speak(e.detail.text);});
+  const play=async(name,text)=>{
+   if(!clips.has(name)||clips.get(name)!==text)return;
+   stop();const token=++epoch;
+   if(!context){
+    try{
+     const AC=window.AudioContext||window.webkitAudioContext;
+     if(AC){
+      context=new AC();analyser=context.createAnalyser();analyser.fftSize=512;
+      signal=new Uint8Array(analyser.fftSize);
+      const source=context.createMediaElementSource(audio);source.connect(analyser);analyser.connect(context.destination);
+     }
+    }catch{analyser=null;signal=null;}
+   }
+   if(context&&context.state==='suspended')try{await context.resume();}catch{}
+   if(token!==epoch||document.hidden)return;
+   current=name;audio.src=new URL(name,base).href;
+   show(text);speakButton.textContent=fr?'Arrêter la voix':'Stop voice';
+   try{await audio.play();}catch{if(token===epoch)finish(fr?'Clip vocal indisponible.':'Voice clip unavailable.');}
+  };
+  audio.addEventListener('playing',()=>{if(current){speaking=true;tm=1;kick();}});
+  audio.addEventListener('pause',()=>{speaking=false;tm=0;kick();});
+  audio.addEventListener('ended',()=>{if(current)finish(clips.get(current)||'');});
+  audio.addEventListener('error',()=>{if(current)finish(fr?'Clip vocal indisponible.':'Voice clip unavailable.');});
+  speakButton.addEventListener('click',()=>{if(current)stop();else{const name=lang+'-greeting-01.mp3';play(name,clips.get(name));}});
+  panel.addEventListener('oculus-read',e=>{const d=e.detail;if(d&&typeof d.clip==='string'&&typeof d.text==='string')play(d.clip,d.text);});
   window.addEventListener('pagehide',stop);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+  (async()=>{
+   try{
+    const response=await fetch(new URL('manifest.json',base),{credentials:'same-origin'});
+    if(!response.ok)throw Error('voice manifest');
+    const data=await response.json(),bank=window.OculusGuide.voiceBank()[lang];
+    if(data.voice!=='ABYSS SIREN'||!Array.isArray(data.records))throw Error('voice schema');
+    for(const entry of data.records){
+     if(entry.lang!==lang)continue;
+     const pool=bank[entry.kind];
+     const expected=lang+'-'+entry.kind+'-'+String(entry.index+1).padStart(2,'0')+'.mp3';
+     if(!Array.isArray(pool)||!Number.isInteger(entry.index)||entry.text!==pool[entry.index]||entry.file!==expected||!(/^[a-z]+-[a-z]+-\d{2}\.mp3$/).test(entry.file)||clips.has(entry.file))throw Error('voice mismatch');
+     clips.set(entry.file,entry.text);
+    }
+    if(clips.size!==Object.values(bank).reduce((n,p)=>n+p.length,0))throw Error('incomplete voice bank');
+    panel.dataset.oculusVoiceReady='true';speakButton.hidden=false;
+    panel.dispatchEvent(new CustomEvent('oculus-voice-ready'));
+   }catch{clips.clear();show(fr?'Banque vocale SIREN non disponible. Dialogue textuel actif.':'SIREN voice bank unavailable. Text dialogue active.');}
+  })();
  }
  sync();
 }
