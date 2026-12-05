@@ -1,0 +1,134 @@
+{
+  "archive_days": 1,
+  "archive_replay": "passed_at_generation",
+  "capacity_days": 366,
+  "document_ids": 145,
+  "documents_with_notice_flags": 0,
+  "generated_at": "2026-12-05T20:26:49+00:00",
+  "history": [
+    {
+      "cumulative_ids": 145,
+      "day": "2026-12-05",
+      "new_ids": 115,
+      "records": 150,
+      "repeated_notices": 35,
+      "status": "ok"
+    }
+  ],
+  "identity_conflict_count": 0,
+  "index_sha256": "0ea3ec2c792ee60299e79b7b155eedffda95c1291b5cd2d778d2cb295c7eefa1",
+  "last_day": "2026-12-05",
+  "latest_reports": [
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:40+00:00",
+      "source": "crossref",
+      "status": "ok",
+      "topic": "biomedical"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:41+00:00",
+      "source": "zenodo",
+      "status": "ok",
+      "topic": "biomedical"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:43+00:00",
+      "source": "europe-pmc",
+      "status": "ok",
+      "topic": "biomedical"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:32+00:00",
+      "source": "crossref",
+      "status": "ok",
+      "topic": "civil-robotics"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:34+00:00",
+      "source": "zenodo",
+      "status": "ok",
+      "topic": "civil-robotics"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:36+00:00",
+      "source": "europe-pmc",
+      "status": "ok",
+      "topic": "civil-robotics"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:18+00:00",
+      "source": "crossref",
+      "status": "ok",
+      "topic": "energy"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:19+00:00",
+      "source": "zenodo",
+      "status": "ok",
+      "topic": "energy"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:21+00:00",
+      "source": "europe-pmc",
+      "status": "ok",
+      "topic": "energy"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:11+00:00",
+      "source": "crossref",
+      "status": "ok",
+      "topic": "materials"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:12+00:00",
+      "source": "zenodo",
+      "status": "ok",
+      "topic": "materials"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:14+00:00",
+      "source": "europe-pmc",
+      "status": "ok",
+      "topic": "materials"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:23+00:00",
+      "source": "crossref",
+      "status": "ok",
+      "topic": "metrology"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:24+00:00",
+      "source": "zenodo",
+      "status": "ok",
+      "topic": "metrology"
+    },
+    {
+      "records": 10,
+      "retrieved_at": "2026-12-05T20:12:27+00:00",
+      "source": "europe-pmc",
+      "status": "ok",
+      "topic": "metrology"
+    }
+  ],
+  "publication_state": "not_reviewed",
+  "references_requiring_review": 145,
+  "schema": "observatorium.speculum.v1",
+  "scope": "civil_scientific_metadata",
+  "seed_document_ids": 30,
+  "snapshot_sha256": "c0e94afa570e65e546ab4d6c3ea4654b085ec6fe255cf4b7e17218600f283e98"
+}
