@@ -16,7 +16,7 @@ function resolve(s,q,lang){
  if(detect(q)||!s.subject)return q;
  const personal=/\b(son|ses|sa|lui|il|his|he|him)\b/.test(t);
  const continuation=/^(et |and |what about |qu en est il |a quelle |at |pour |et si |why |pourquoi |comment cela |how so )/.test(t);
- const bareTemperature=/^(?:a |at )?\d+(?: \d+)?\s*(?:k|kelvin)$/.test(t);
+ const bareTemperature=/^(?:(?:à|a|at)\s+)?[+\-−.,\d][+\-−.,\deE\s]*\s*(?:kelvins?|K)\s*[?.!]*$/i.test(q.trim());
  if(s.subject==='François Mathieu'&&personal)return q+' François Mathieu';
  if((continuation||bareTemperature)&&t.split(' ').length<=12)return q+' '+s.subject;
  return q;

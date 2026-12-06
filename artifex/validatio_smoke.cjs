@@ -148,7 +148,7 @@ const base='http://127.0.0.1:8768/';
   await page.waitForFunction(()=>document.querySelector('[data-oculus-dialogue]').dataset.oculusState==='reasoning');
   assert.ok((await answer.textContent()).includes('600'));
   assert.ok(await panel.locator('[data-oculus-synthesis]').isVisible());
-  assert.equal(await panel.getAttribute('data-oculus-capability'),'calculation');
+  assert.equal(await page.locator('[data-oculus-dialogue]').getAttribute('data-oculus-capability'),'calculation');
   await input.fill('Landauer -300 K');
   await panel.locator('[data-oculus-form] button').click();
   await page.waitForFunction(()=>document.querySelector('[data-oculus-dialogue]').dataset.oculusState==='clarification');

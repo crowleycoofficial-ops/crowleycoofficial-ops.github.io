@@ -446,6 +446,10 @@ test('NEXUS rejects ambiguous temperatures and handles signed/scientific input',
  for(const [q,n] of [['300 K',300],['300,15 K',300.15],['1e3 K',1000],['+3e2 K',300],['.5 K',0.5],['300K',300]])assert.deepEqual(O.temperature(q),{kind:'valid',value:n},q);
  for(const q of ['-300 K','−300 K','0 K','1e999 K','1e-999 K','1 000 K','300 K et 600 K','1.2.3 K','- 300 K','1e K','K','1e9 K'])assert.equal(O.temperature(q).kind,'invalid',q);
  assert.equal(O.temperature('Landauer bound').kind,'absent');
+ const context=O.create();O.remember(context,'Landauer',{state:'documentary'});
+ assert.equal(O.prepare(context,'1e3 K','fr'),'1e3 K Landauer');
+ assert.equal(O.prepare(context,'−300 K','fr'),'−300 K Landauer');
+ assert.equal(O.prepare(context,'1 000 K','en'),'1 000 K Landauer');
  for(const [lang,index] of [['fr',fr],['en',en]]){
   assert.equal(O.reasoning(index,'Landauer -300 K',lang).state,'clarification');
   const r=O.reasoning(index,'Landauer 1e3 K',lang);
