@@ -15,6 +15,14 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "wiki-archetype-analytique":("https://fr.wikipedia.org/wiki/Arch%C3%A9type_%28psychologie_analytique%29","FR","bibliographic-reference"),
+    "wiki-tripartition":("https://fr.wikipedia.org/wiki/Fonctions_tripartites_indo-europ%C3%A9ennes","FR","bibliographic-reference"),
+    "wiki-hacker-history":("https://fr.wikipedia.org/wiki/Histoire_de_la_culture_hacker","FR","bibliographic-reference"),
+    "wiki-hero-faces":("https://fr.wikipedia.org/wiki/Le_H%C3%A9ros_aux_mille_et_un_visages","FR","bibliographic-reference"),
+    "iris-barbet-ia-2026":("https://www.iris-france.org/geopolitique-de-lia-quels-nouveaux-rapports-de-force-mondiaux/","FR","bibliographic-reference"),
+    "quaderni-loveluck-holeindre":("https://cis.cnrs.fr/les-ruses-du-hacking/","FR","bibliographic-reference"),
+    "esa-unoosa-education":("https://www.esa.int/articles/esa-and-unoosa-space-debris-infographics-and-podcast","EU","bibliographic-reference"),
+    "euspa-accounts-2023":("https://www.euspa.europa.eu/about/how-we-work/register-of-documents/euspa-annual-accounts-2023","EU","bibliographic-reference"),
     "thomas-hacker-culture":("https://www.jstor.org/stable/10.5749/j.cttttnjb","US","bibliographic-reference"),
     "campbell-hero-thousand-faces":("https://newworldlibrary.com/product/the-hero-with-a-thousand-faces","US","bibliographic-reference"),
     "poitevin-dumezil":("https://snphi.fr/la-mythologie-comparee/","FR","bibliographic-reference"),

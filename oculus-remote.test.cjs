@@ -101,3 +101,10 @@ test('successful reception transitions through stages and preserves validated dr
  assert.deepEqual(phases,['health','challenge','draft','received']);
  assert.deepEqual(d,draft);
 });
+
+test('Turnstile code is preserved only as a six-digit diagnostic',async()=>{
+ for(const [code,expected] of [['110200','110200'],['malicious text',undefined]]){
+  const d=await R.requestDraft(q,'fr',{signal:new AbortController().signal,challenge:async()=>{throw Object.assign(Error('fixture'),{challengeReason:'turnstile-error',challengeCode:code});},fetcher:async()=>Response.json(health)});
+  assert.equal(d.reason,'turnstile-error');assert.equal(d.stage,'challenge');assert.equal(d.code,expected);
+ }
+});

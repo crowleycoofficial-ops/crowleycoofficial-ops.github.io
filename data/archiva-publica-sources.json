@@ -239,6 +239,118 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-archetype-analytique",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Arch%C3%A9type_%28psychologie_analytique%29",
+      "label": {
+        "fr": "Archétype (psychologie analytique) — notice encyclopédique",
+        "en": "Archetype (analytical psychology) — French encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-tripartition",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Fonctions_tripartites_indo-europ%C3%A9ennes",
+      "label": {
+        "fr": "Fonctions tripartites indo-européennes — notice encyclopédique",
+        "en": "Indo-European tripartite functions — French encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-hacker-history",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_culture_hacker",
+      "label": {
+        "fr": "Histoire de la culture hacker — notice encyclopédique",
+        "en": "History of hacker culture — French encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-hero-faces",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Le_H%C3%A9ros_aux_mille_et_un_visages",
+      "label": {
+        "fr": "Le Héros aux mille et un visages — notice encyclopédique, distincte du livre",
+        "en": "The Hero with a Thousand Faces — French encyclopaedia entry, distinct from the book"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "iris-barbet-ia-2026",
+      "institution": "IRIS",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://www.iris-france.org/geopolitique-de-lia-quels-nouveaux-rapports-de-force-mondiaux/",
+      "label": {
+        "fr": "Philippe Barbet — Géopolitique de l’IA, quels nouveaux rapports de force mondiaux ? (17 avril 2026), vidéo",
+        "en": "Philippe Barbet — Géopolitique de l’IA, quels nouveaux rapports de force mondiaux ? (April 17, 2026), video"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "quaderni-loveluck-holeindre",
+      "institution": "Quaderni / Centre Internet et Société (CNRS)",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://cis.cnrs.fr/les-ruses-du-hacking/",
+      "label": {
+        "fr": "Benjamin Loveluck et Jean-Vincent Holeindre — Politiques du hacking : enquête sur les ruses numériques (2021), DOI 10.4000/quaderni.1970 ; notice CNRS",
+        "en": "Benjamin Loveluck and Jean-Vincent Holeindre — Politiques du hacking : enquête sur les ruses numériques (2021), DOI 10.4000/quaderni.1970; CNRS bibliographic listing"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "esa-unoosa-education",
+      "institution": "ESA / UNOOSA",
+      "country": "EU",
+      "kind": "bibliographic-reference",
+      "url": "https://www.esa.int/articles/esa-and-unoosa-space-debris-infographics-and-podcast",
+      "label": {
+        "fr": "ESA & UNOOSA space debris infographics and podcast — programme de sensibilisation publique",
+        "en": "ESA & UNOOSA space debris infographics and podcast — public education programme"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "euspa-accounts-2023",
+      "institution": "EUSPA",
+      "country": "EU",
+      "kind": "bibliographic-reference",
+      "url": "https://www.euspa.europa.eu/about/how-we-work/register-of-documents/euspa-annual-accounts-2023",
+      "label": {
+        "fr": "EUSPA Annual Accounts 2023 — notice financière officielle, publiée le 13 août 2024",
+        "en": "EUSPA Annual Accounts 2023 — official financial record, published August 13, 2024"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
