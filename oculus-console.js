@@ -42,13 +42,14 @@ function respond(q,lang,release,cards){
  }
  return null;
 }
-async function verified(file,manifest,schema){
+async function verified(file,manifest,schema,withDigest=false){
  const [a,b]=await Promise.all([fetch(file,{credentials:'same-origin',cache:'no-cache'}),fetch(manifest,{credentials:'same-origin',cache:'no-cache'})]);
  if(!a.ok||!b.ok)throw Error('HTTP');
  const bytes=await a.arrayBuffer(),m=await b.json();
  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
  if(m.sha256!==digest||m.bytes!==bytes.byteLength||m.schema!==schema)throw Error('Integrity');
- return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+ const payload=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+ return withDigest?{payload,digest}:payload;
 }
 async function load(){
  const [release,memory]=await Promise.allSettled([
@@ -59,6 +60,17 @@ async function load(){
  return {release:r?.schema==='oculus.consummatio.v1'&&r.promotion==='none'&&Array.isArray(r.reports)&&r.counts?r:null,
  cards:m?.schema==='oculus.memoria.v2'&&Array.isArray(m.cards)&&m.cards.length===54?m.cards.filter(c=>topics.some(([id])=>id===c.document)&&c.status==='editorial-synthesis'&&c.calculation_status==='reproduced-synthetic'&&/^notes\/[a-z0-9-]+\/#part-[123]$/.test(c.path)):[]};
 }
-const api={respond,load};
+async function loadSemantic(){
+ const [memory,graph]=await Promise.all([
+  verified('../expansio/memory/cards.json','../expansio/memory/manifest.json','oculus.memoria.manifest.v2',true),
+  verified('../expansio/graph/graph.json','../expansio/graph/manifest.json','oculus.semantica.manifest.v1',true),
+  import(new URL('../memoria/engine.js',location.href).href),
+  import(new URL('../semantica/engine.js',location.href).href)
+ ]);
+ if(graph.payload.memoria_sha256!==memory.digest)throw Error('Graph/memory digest mismatch');
+ const cards=root.Memoria.validate(memory.payload),checked=root.Semantica.validate(graph.payload,cards);
+ return {cards,graph:checked};
+}
+const api={respond,load,loadSemantic};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.OculusConsole=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

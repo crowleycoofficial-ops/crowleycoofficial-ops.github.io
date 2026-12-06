@@ -166,7 +166,7 @@
    }catch{ synthesize.disabled=false;synthesisOut.textContent=tr('Modèle local indisponible.','Local model unavailable.'); }
   });
   const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
-  let manifest;
+  let manifest,semanticPromise;
   async function loadCorpus(){
    if(!root.LFDocumentary||!manifest)throw Error('Corpus engine unavailable');
    const c=await fetch(el.dataset.corpus,{credentials:'same-origin',cache:'no-cache'});
@@ -190,11 +190,11 @@
   }catch{state.textContent=tr('Catalogue indisponible ou intégrité non vérifiée. Les liens directs restent accessibles.','Catalogue unavailable or integrity not verified. Direct links remain available.');return;}
   form.addEventListener('submit',async event=>{
    event.preventDefault();const raw=input.value.trim();if(!raw)return;
-   const q=context?cognition.prepare(context,raw,lang):raw;
+   const plan=context?cognition.analyze(context,raw,lang):null,q=plan?.q??raw;
    const request=++epoch;read.hidden=true;stopSynthesis();
    const data=await consoleData;if(request!==epoch)return;
    const response=cognition?await cognition.dispatch({
-    q,lang,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
+    q,lang,plan,loadSemantic:root.OculusConsole?.loadSemantic?()=>semanticPromise??(semanticPromise=root.OculusConsole.loadSemantic().catch(()=>null)):null,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
     answer:x=>answer(records,x,lang,session),
     loadIndex:()=>corpusPromise??(corpusPromise=loadCorpus().catch(()=>null)),
     retrieve:(index,x)=>retrieve(index,x,lang,root.LFDocumentary),

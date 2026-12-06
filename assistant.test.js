@@ -461,7 +461,7 @@ test('NEXUS dispatcher routes calculation before canned answer, preserves eviden
  const O=require('./oculus-cognition.js'),G=require('./oculus-guide.js'),E=require('./assistant-engine.js');
  let loads=0,answers=0;
  const options={lang:'fr',console:()=>null,answer:()=>{answers++;return {state:'unknown',links:[],text:'unknown'};},loadIndex:()=>{loads++;return fr;},retrieve:(index,q)=>G.retrieve(index,q,'fr',E)};
- assert.deepEqual(O.capabilities(),['calculation','console','comparison','documentary','persona']);
+ assert.deepEqual(O.capabilities(),['calculation','console','semantic','comparison','documentary','persona']);
  const invalid=await O.dispatch({...options,q:'Landauer -300 K',console:()=>({state:'console',links:[]})});
  assert.equal(invalid.state,'clarification');assert.equal(loads,0);assert.equal(answers,0);
  const calc=await O.dispatch({...options,q:'Landauer 1e3 K',console:()=>({state:'console',links:[]})});
@@ -478,4 +478,41 @@ test('NEXUS dispatcher routes calculation before canned answer, preserves eviden
  const s=O.create();O.remember(s,'Landauer 1e3 K',calc);assert.equal(s.lastCapability,'calculation');assert.equal(s.lastEvidence.length,1);
  O.remember(s,'Compare Landauer et Sheffield',compare);assert.equal(s.subject,null);
  O.reset(s);assert.deepEqual(s.lastEvidence,[]);assert.equal(s.lastCapability,null);assert.equal(s.turns.length,0);
+});
+
+test('PRAGMATICA bilingual intent and referents',async()=>{
+ const O=require('./oculus-cognition.js'),s=O.create();
+ const ok=(q,res={state:'documentary'})=>O.remember(s,q,res);
+ assert.equal(O.prepare(s,'Qui se cache derrière ce site ?','fr'),'Qui est François Mathieu ?');
+ assert.equal(O.prepare(s,'Who built this portal?','en'),'Who is François Mathieu?');
+ ok('François Mathieu');
+ assert.equal(O.analyze(s,'Et sa formation ?','fr').q,'Et sa formation ? François Mathieu');
+ assert.equal(O.analyze(s,'Et la forge ?','fr').q,'Et la forge ?');
+ ok('SkyWatch');
+ assert.equal(O.analyze(s,'Quel est son parcours professionnel ?','fr').intent,'clarification');
+ const p=O.analyze(s,'What is his professional background?','en');
+ assert.equal((await O.dispatch({q:p.q,lang:'en',plan:p})).state,'clarification');
+ ok('Compare Landauer et Sheffield',{state:'comparison'});
+ assert.equal(O.prepare(s,'Le premier ?','fr'),'Landauer');
+ assert.equal(O.prepare(s,'The other?','en'),'Sheffield');
+ ok('Compare Sheffield and Landauer',{state:'comparison'});
+ assert.equal(O.prepare(s,'The first?','en'),'Sheffield');
+ ok('mean and median',{state:'semantic',capability:'semantic',subjects:['Mean','Median']});
+ assert.equal(O.prepare(s,'The other?','en'),'Define Median');
+ ok('Zorblax',{state:'unknown'});
+ assert.equal(O.analyze(s,'The other?','en').intent,'clarification');
+ O.reset(s);assert.deepEqual(s.subjects,[]);
+});
+test('PRAGMATICA executes reviewed graph relations from built snapshot',async()=>{
+ const O=require('./oculus-cognition.js'),M=require('./artifex/memoria/engine.js'),S=require('./artifex/semantica/engine.js');
+ const cards=M.validate(JSON.parse(fs.readFileSync('site/expansio/memory/cards.json','utf8'))),graph=S.validate(JSON.parse(fs.readFileSync('site/expansio/graph/graph.json','utf8')),cards);
+ const snap={cards,graph};
+ for(const [lang,q] of [['fr','Quel lien entre la moyenne et la médiane ?'],['en','What is the relationship between the mean and median?']]){
+  const r=O.semanticAnswer(snap,q,lang);assert.equal(r.state,'semantic');assert.equal(r.excerpts[0].id,'LF-NOT-061-01');assert.equal(r.subjects.length,2);
+  assert.equal((await O.dispatch({q,lang,console:()=>null,loadSemantic:()=>snap})).capability,'semantic');
+ }
+ assert.equal(O.semanticAnswer(snap,'Définis identifiant stable','fr').state,'semantic');
+ assert.equal(O.semanticAnswer(snap,'Define stable identifier','en').state,'semantic');
+ assert.equal(O.semanticAnswer(snap,'Quel lien entre moyenne et jumeau numérique ?','fr').state,'clarification');
+ assert.equal(O.semanticAnswer(snap,'Define Zorblax','en'),null);
 });
