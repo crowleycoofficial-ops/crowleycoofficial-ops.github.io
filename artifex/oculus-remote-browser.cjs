@@ -71,7 +71,7 @@ const path=require('node:path');
   assert.equal(posts,4);assert.equal(healths,5);assert.equal(scripts,1);
   scenario='general-fail';await page.evaluate(q=>{window.bridge.reset();window.bridge.offer(q);},question);
   await page.locator('[data-remote-general]').click();await page.waitForFunction(()=>document.querySelector('[data-remote-status]').textContent.includes('server-quota'));
-  assert.match(await page.locator('[data-remote-status]').textContent,/general \/ unavailable \/ HTTP 503 \/ server-quota/);
+  assert.match(await page.locator('[data-remote-status]').textContent(),/general \/ unavailable \/ HTTP 503 \/ server-quota/);
   assert.equal(posts,5);assert.equal(healths,6);
   console.log('OCULUS_REMOTE_BROWSER_PASS '+JSON.stringify({rendered:2,general:true,rejected:4,posts,asyncScriptLoads:scripts,ready3857Regression:true,liveProviderCalls:0}));
  }finally{await browser.close();}
