@@ -1,0 +1,47 @@
+name: OCULUS INTELLIGENTIA (real neural inference)
+on:
+  pull_request:
+    branches: [main, oculus-cognitio-integrata-v1]
+    paths:
+      - 'artifex/cognitio/**'
+      - 'benchmarks/oculus/**'
+      - '.github/workflows/oculus-intelligentia.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  neural:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [dense, qwen]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install existing site dependency
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil
+      - name: Rebuild public corpus
+        run: /usr/bin/python3 benchmarks/oculus/build_corpus.py diagnostica-corpus
+      - name: Install pinned Transformers.js runtime
+        run: npm install --prefix .cognitio-deps --ignore-scripts --no-audit --no-fund --save-exact @huggingface/transformers@3.8.1
+      - name: Build E5 vectors and evaluate candidate ranking
+        if: matrix.model == 'dense'
+        run: |
+          node benchmarks/oculus/build-dense.cjs
+          node benchmarks/oculus/eval-dense.cjs
+      - name: Evaluate actual Qwen source selection
+        if: matrix.model == 'qwen'
+        run: node benchmarks/oculus/eval-qwen.cjs
+      - name: Retain experimental evidence (not deployed)
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: intelligentia-${{ matrix.model }}
+          path: |
+            intelligentia-*-report.json
+            dense-index/
+          if-no-files-found: warn
+          retention-days: 30
