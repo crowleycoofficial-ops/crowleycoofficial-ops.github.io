@@ -153,12 +153,13 @@ function highlightExcerpt(node,excerpt,span){
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
   const tr=(a,b)=>fr?a:b;
   let records,last=null,epoch=0,corpusPromise=null,latestQuestion='';const session=createSession(),cognition=root.OculusCognition,context=cognition?.create();
+  const remote=root.OculusRemote?.mount(el,lang);
   const staticHelp=el.querySelector('[data-limen-static]');
   const clear=el.querySelector('[data-oculus-clear]');
   const denseButton=el.querySelector('[data-oculus-dense]'),denseOut=el.querySelector('[data-oculus-dense-result]');
   let denseWorker=null,denseEpoch=0;
   function stopDense(){denseEpoch++;if(denseWorker){denseWorker.terminate();denseWorker=null;}if(denseOut)denseOut.replaceChildren();if(denseButton){denseButton.hidden=true;denseButton.disabled=false;}}
-  clear?.addEventListener('click',()=>{epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopDense();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
+  clear?.addEventListener('click',()=>{remote?.reset();epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopDense();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
   const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
   let manifest,semanticPromise;
   async function loadCorpus(){
@@ -229,7 +230,7 @@ function highlightExcerpt(node,excerpt,span){
   form.addEventListener('submit',async event=>{
    event.preventDefault();const raw=input.value.trim();if(!raw)return;
    const plan=context?cognition.analyze(context,raw,lang):null,q=plan?.q??raw;
-   const request=++epoch;read.hidden=true;stopDense();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
+   remote?.reset();const request=++epoch;read.hidden=true;stopDense();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
    const data=await consoleData;if(request!==epoch)return;
    const response=cognition?await cognition.dispatch({
     q,lang,plan,loadSemantic:root.OculusConsole?.loadSemantic?()=>semanticPromise??(semanticPromise=root.OculusConsole.loadSemantic().catch(()=>null)):null,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
@@ -263,6 +264,8 @@ function highlightExcerpt(node,excerpt,span){
    }
    read.hidden=!last.clip||el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
    out.setAttribute('aria-busy','false');state.textContent=tr('Réponse disponible · guide local','Answer available · local guide');
+   // Resolved context/history is not transmitted; offer only the current raw question.
+   if(raw===q)remote?.offer(raw,last);
   });
   el.closest('[data-oculus]').addEventListener('oculus-voice-ready',()=>{if(last?.clip)read.hidden=false;});
   read.addEventListener('click',()=>{
