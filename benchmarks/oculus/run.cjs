@@ -4,7 +4,8 @@ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypt
 const {performance}=require('node:perf_hooks'),{execFileSync}=require('node:child_process');
 const root=path.resolve(__dirname,'../..');
 const enginePath=process.env.OCULUS_ENGINE?path.resolve(process.env.OCULUS_ENGINE):path.join(root,'assistant-engine.js');
-const engine=require(enginePath),guide=require(path.join(root,'oculus-guide.js')),cognition=require(path.join(root,'oculus-cognition.js')),consoleEngine=require(path.join(root,'oculus-console.js'));
+const cognitionPath=process.env.OCULUS_COGNITION?path.resolve(process.env.OCULUS_COGNITION):path.join(root,'oculus-cognition.js');
+const engine=require(enginePath),guide=require(path.join(root,'oculus-guide.js')),cognition=require(cognitionPath),consoleEngine=require(path.join(root,'oculus-console.js'));
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const corpusPath=process.argv[2]||path.join(root,'site/assistant-corpus.json'),out=process.argv[3]||'diagnostica-report.json';
@@ -65,7 +66,7 @@ async function run(){
  }
  const byCategory=Object.fromEntries([...new Set(cases.map(c=>c.category))].map(k=>[k,aggregate(results.filter(r=>r.category===k))]));
  const coverage={};for(const p of payload.passages)coverage[p.kind]=(coverage[p.kind]||0)+1;
- const report={schema:'oculus.diagnostica.report.v1',sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),corpusSha256:digest(corpusPath),questionsSha256:digest(questionsPath),codeSha256:Object.fromEntries(['assistant-engine.js','oculus-guide.js','oculus-cognition.js','oculus-console.js'].map(x=>[x,digest(x==='assistant-engine.js'?enginePath:path.join(root,x))])),runtime:{node:process.version,platform:process.platform,arch:process.arch,cpu:os.cpus()[0]?.model},scope:'Node, repository corpus or supplied snapshot; lexical ranking and bounded dispatcher, no browser/semantic snapshot/model/live source verification',qrels:'minimum known supporting passages, not exhaustive; precision is a lower bound, recall/nDCG measured against known labels only',coverage,initMs:init,overall:aggregate(results),byCategory,results};
+ const report={schema:'oculus.diagnostica.report.v1',sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),corpusSha256:digest(corpusPath),questionsSha256:digest(questionsPath),codeSha256:Object.fromEntries(['assistant-engine.js','oculus-guide.js','oculus-cognition.js','oculus-console.js'].map(x=>[x,digest(x==='assistant-engine.js'?enginePath:x==='oculus-cognition.js'?cognitionPath:path.join(root,x))])),runtime:{node:process.version,platform:process.platform,arch:process.arch,cpu:os.cpus()[0]?.model},scope:'Node, repository corpus or supplied snapshot; lexical ranking and bounded dispatcher, no browser/semantic snapshot/model/live source verification',qrels:'minimum known supporting passages, not exhaustive; precision is a lower bound, recall/nDCG measured against known labels only',coverage,initMs:init,overall:aggregate(results),byCategory,results};
  fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify({corpusSha256:report.corpusSha256,coverage,overall:report.overall,byCategory},null,2));
 }
