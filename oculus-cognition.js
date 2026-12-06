@@ -168,7 +168,12 @@ const registry=Object.freeze([
   const basic=c.basic();
   if(!['unknown','route','book'].includes(basic.state))return null;
   const index=await c.index();
-  return index?c.retrieve(index,c.q):basic.state==='unknown'?c.unavailable():null;
+  if(!index)return basic.state==='unknown'?c.unavailable():null;
+  const found=c.retrieve(index,c.q);if(found)return found;
+  // Navigation is not an answer to a specific unsupported numerical factual request.
+  const q=normalize(c.q),specific=/\b\d+\b/.test(q)&&/\b(?:exact|exacte|exactement|precis|precise|combien|nombre|how many|how much|count|date|edition|numero|number|unpublished|inedit|publie|published)\b/.test(q);
+  if(specific&&['route','book'].includes(basic.state))return {...status(c.lang,'unknown','Aucun passage ne confirme cette information précise. Les liens suivants sont des pistes de navigation, pas une réponse documentée.','No passage confirms this specific information. The following links are navigation suggestions, not a documented answer.'),links:basic.links||[]};
+  return null;
  }},
  {id:'persona',run:c=>c.basic()}
 ].map(Object.freeze));
