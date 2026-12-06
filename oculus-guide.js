@@ -116,19 +116,46 @@
   if(links.length)return result('route',links);
   return result('unknown');
  }
- const api={catalogue,answer,createSession,voiceBank:()=>JSON.parse(JSON.stringify(lines))};
+ function retrieve(index,q,lang,engine){
+  if(!index||!engine)return null;
+  const fr=lang==='fr',t=norm(q).replace(/[^a-z0-9]+/g,' ').trim();
+  const profile=/\b(francois mathieu|createur|creator|parcours professionnel|career|metiers maitrise|domaines d expertise|professional background)\b/.test(t);
+  let query=q,kind='';
+  if(profile){
+   kind='profile';
+   if(/\b(formation|education|diplome|degree)\b/.test(t))query=fr?'Formation François Mathieu':'Education François Mathieu';
+   else if(/\b(metiers|expertise|skills|crafts)\b/.test(t))query=fr?'Pratique métiers art expertise':'Arts crafts practice expertise';
+   else if(/\b(parcours|career|professionnel|professional|experience)\b/.test(t))query=fr?'François Mathieu parcours professionnel':'François Mathieu professional background';
+   else query='François Mathieu';
+  }
+  const r=engine.search(index,query,kind,3);
+  if(!r.results.length)return null;
+  return {state:'documentary',clip:null,links:[],text:r.status==='partial'?(fr?'Correspondances partielles : voici des extraits, pas une réponse complète.':'Partial matches: excerpts, not a complete answer.'):(fr?'Passages du corpus public :':'Passages from the public corpus:'),documents:r.results.map(x=>({title:x.p.title[lang],excerpt:x.excerpt,path:x.p.route+'/'+(x.p.anchor?'#'+x.p.anchor:''),status:x.p.status?.[lang]||'',context:x.p.context?.[lang]||'',sources:x.p.sources}))};
+ }
+ const api={catalogue,answer,retrieve,createSession,voiceBank:()=>JSON.parse(JSON.stringify(lines))};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
  root.OculusGuide=api;
  async function mount(el){
   const fr=document.documentElement.lang==='fr',lang=fr?'fr':'en';
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
   const tr=(a,b)=>fr?a:b;
-  let records,last=null,epoch=0;const session=createSession();
+  let records,last=null,epoch=0,corpusPromise=null;const session=createSession();
   const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
+  let manifest;
+  async function loadCorpus(){
+   if(!root.LFDocumentary||!manifest)throw Error('Corpus engine unavailable');
+   const c=await fetch(el.dataset.corpus,{credentials:'same-origin',cache:'no-cache'});
+   if(!c.ok)throw Error('HTTP');
+   const bytes=await c.arrayBuffer(),record=manifest.files.find(x=>x.path==='assistant-corpus.json');
+   if(!record||record.bytes!==bytes.byteLength)throw Error('Corpus integrity');
+   const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+   if(hash!==record.sha256)throw Error('Corpus integrity');
+   return root.LFDocumentary.createIndex(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),lang);
+  }
   try{
-   const [c,m]=await Promise.all([fetch(el.dataset.catalogue,{credentials:'same-origin'}),fetch(el.dataset.manifest,{credentials:'same-origin'})]);
+   const [c,m]=await Promise.all([fetch(el.dataset.catalogue,{credentials:'same-origin',cache:'no-cache'}),fetch(el.dataset.manifest,{credentials:'same-origin',cache:'no-cache'})]);
    if(!c.ok||!m.ok)throw Error('HTTP');
-   const bytes=await c.arrayBuffer(),manifest=await m.json(),record=manifest.files.find(x=>x.path==='catalogue.json');
+   const bytes=await c.arrayBuffer();manifest=await m.json();const record=manifest.files.find(x=>x.path==='catalogue.json');
    if(!record||record.bytes!==bytes.byteLength||!root.crypto?.subtle)throw Error('Integrity unavailable');
    const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
    if(hash!==record.sha256)throw Error('Integrity mismatch');
@@ -140,7 +167,19 @@
    event.preventDefault();const q=input.value.trim();if(!q)return;
    const request=++epoch;read.hidden=true;
    const data=await consoleData;if(request!==epoch)return;
-   last=root.OculusConsole?.respond(q,lang,data.release,data.cards)??answer(records,q,lang,session);out.replaceChildren();
+   let response=root.OculusConsole?.respond(q,lang,data.release,data.cards);
+   if(!response){
+    const basic=answer(records,q,lang,session);
+    if(['unknown','route','book'].includes(basic.state)){
+     if(!corpusPromise)corpusPromise=loadCorpus().catch(()=>null);
+     const index=await corpusPromise;if(request!==epoch)return;
+     const found=retrieve(index,q,lang,root.LFDocumentary);
+     response=found||basic;
+     if(!index&&basic.state==='unknown')response={text:tr('Le corpus documentaire est indisponible ou non vérifié. Je ne peux pas compléter cette réponse.','The documentary corpus is unavailable or unverified. I cannot complete this answer.'),state:'unavailable',links:[],clip:null};
+    }else response=basic;
+   }
+   if(request!==epoch)return;
+   last=response;out.replaceChildren();
    el.dataset.oculusState=last.state;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
@@ -149,6 +188,13 @@
     title.textContent=c.title[lang]+' / '+c.heading[lang];quote.textContent=c.text[lang];limit.textContent=tr('Limites : ','Limitations: ')+c.limits[lang];
     a.href=c.path;a.textContent=c.id+' · '+tr('Lire la source','Read source');
     article.append(title,quote,limit,a);out.append(article);
+   }
+   for(const c of last.documents||[]){
+    const article=document.createElement('article'),title=document.createElement('h3'),quote=document.createElement('blockquote'),meta=document.createElement('p'),a=document.createElement('a');
+    title.textContent=c.title;quote.textContent=c.excerpt;meta.textContent=[c.context,c.status].filter(Boolean).join(' · ');
+    a.href=c.path;a.textContent=tr('Lire la source','Read source');article.append(title,meta,quote,a);
+    if(c.sources.length){const details=document.createElement('details'),summary=document.createElement('summary');summary.textContent=tr('Sources associées','Associated sources');details.append(summary);for(const s of c.sources){const link=document.createElement('a');link.href=s.url;link.textContent=s.title;const p=document.createElement('p');p.append(link);details.append(p);}article.append(details);}
+    out.append(article);
    }
    read.hidden=!last.clip||el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
   });

@@ -1,4 +1,4 @@
-import argparse, json, html, pathlib, re, xml.etree.ElementTree as ET
+import argparse, json, html, pathlib, re, hashlib, os, xml.etree.ElementTree as ET
 import craft_pages
 import craft_seo
 import commercia
@@ -58,7 +58,7 @@ for l in langs:
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
-assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data)
+assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data,profile)
 library_index=library_pages.build_index(out,data,research,history)
 research['published_pdf_hashes'] = technical_library.build(root,out)
 # Preserve the exact Google Search Console verification file in every Pages build.
@@ -76,18 +76,21 @@ finishes.publish(out)
 codex.selftest()
 museum_ui.selftest()
 scientia.selftest()
+def versioned(target):
+ return target+'?v='+hashlib.sha256((out/target).read_bytes()).hexdigest()[:16]
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
  body=codex.reading(l,s,body)
  folio=codex.folio(l,s)
  nav=navigatio.render(l,s,link)
+ engine_script=f'<script defer src="{link("assistant-engine.js")}?v={versioned("assistant-engine.js").split("=")[1]}"></script>' if not s else ''
  ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
  social=f'<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(here)}"><meta property="og:type" content="{"book" if s.startswith("books/") else ("article" if s.startswith("notes/") else "website")}"><meta property="og:site_name" content="Lux Ferox"><meta property="og:locale" content="{"fr_FR" if l=="fr" else "en_US"}"><meta name="twitter:card" content="{"summary_large_image" if share_image else "summary"}">'
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">{"Contact atelier" if l=="fr" else "Workshop contact"}</a><a href="{link(l+"/legal")}">{"Mentions légales" if l=="fr" else "Legal notice"}</a><a href="{link(l+"/privacy")}">{"Confidentialité" if l=="fr" else "Privacy"}</a><a href="{link(l+"/about")}">{"Réseaux" if l=="fr" else "Links"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>PROTOTYPE · v{h(idx["version"])}</small></footer>'
- (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}"></script><script defer src="{link('oculus-console.js')}"></script><script defer src="{link('oculus-guide.js')}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a>{nav}<a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}<script defer src="{link('oculus-console.js')}?v={versioned('oculus-console.js').split('=')[1]}"></script><script defer src="{link('oculus-guide.js')}?v={versioned('oculus-guide.js').split('=')[1]}"></script></head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header><a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a>{nav}<a class="lang" href="{link(other+'/'+s)}" lang="{other}">{other.upper()}</a></header><main id="content">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
 def external_links(l,groups):
  fr=l=='fr'
  items=[x for x in author['links'] if x['group'] in groups]
@@ -276,8 +279,11 @@ subprocess.run([sys.executable,str(root/'artifex'/'consummatio'/'release.py'),st
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
-  if not link.startswith(('https://','mailto:','#')):assert (f.parent/link.split('#',1)[0]).exists(),(f,link)
+  if not link.startswith(('https://','mailto:','#')):assert (f.parent/link.split('#',1)[0].split('?',1)[0]).exists(),(f,link)
 print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN checksums.')
 
 oculus.selftest()
 integratio.audit(out)
+# Release proof binds the exact generated artifact to the CI revision.
+release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','assistant-engine.js','assistant-corpus.json','data-manifest.json']
+(out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')

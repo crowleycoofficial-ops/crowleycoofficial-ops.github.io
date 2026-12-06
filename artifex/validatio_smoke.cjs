@@ -133,6 +133,13 @@ const base='http://127.0.0.1:8768/';
    await input.fill(q);await panel.locator('[data-oculus-form] button').click();
    await answer.locator('a[href="'+route+'"]').waitFor();
   }
+  await input.fill(lang==='fr'?'Quel est son parcours professionnel ?':'What is his professional background?');
+  await panel.locator('[data-oculus-form] button').click();
+  await answer.locator('article a[href^="craft/profile/"]').first().waitFor();
+  await input.fill(lang==='fr'?'borne de Landauer':'Landauer bound');
+  await panel.locator('[data-oculus-form] button').click();
+  await answer.locator('article blockquote').first().waitFor();
+  checks.push(lang+':documentary-corpus');
   checks.push(lang+':visitor-orientation');
   checks.push(lang+':home-console');
  }

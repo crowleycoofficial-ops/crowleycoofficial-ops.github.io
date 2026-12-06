@@ -170,3 +170,7 @@ jobs:
         id: deployment
         with:
           artifact_name: ${{ env.PAGES_ARTIFACT }}
+      - name: Verify live public release bytes
+        env:
+          PUBLIC_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 verify_public_release.py site "$PUBLIC_URL"

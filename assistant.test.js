@@ -389,3 +389,16 @@ test('Public visitor questions have grounded bilingual routes',()=>{
   for(const [q,path] of rows){const a=C.respond(q,lang,null,[]);assert.ok(a,q);assert.ok(a.links.some(x=>x.path===path),q);assert.ok(fs.existsSync('site/'+lang+'/'+path+'index.html'),path);}
  }
 });
+
+test('OCULUS retrieves verified public author and technical passages',()=>{
+ const G=require('./oculus-guide.js'),E=require('./assistant-engine.js'),C=require('./oculus-console.js');
+ for(const l of ['fr','en']){
+  const index=E.createIndex(payload,l);
+  const a=G.retrieve(index,l==='fr'?'Quel est son parcours professionnel ?':'What is his professional background?',l,E);
+  assert.ok(a?.documents?.length);assert.ok(a.documents.every(x=>x.path.startsWith('craft/profile/')));
+  assert.ok(a.documents.every(x=>x.status.includes(l==='fr'?'déclaré':'reported')));
+  assert.ok(C.respond(l==='fr'?'Qui est ton créateur ?':'Who is your creator?',l,null,[])?.links.some(x=>x.path==='about/'));
+  assert.ok(G.retrieve(index,l==='fr'?'borne de Landauer':'Landauer bound',l,E)?.documents.length);
+  assert.equal(G.retrieve(index,'xyzzy plover',l,E),null);
+ }
+});
