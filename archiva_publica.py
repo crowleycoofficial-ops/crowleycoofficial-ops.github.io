@@ -15,6 +15,9 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "nasa-history-transcripts":("https://www.nasa.gov/history/mission-transcripts-mercury-gemini-and-apollo/","US","catalogue"),
+    "keech-2017":("https://www.ornl.gov/publication/thickness-dependent-domain-wall-reorientation-7030-lead-magnesium-niobate-lead-titanate","US","bibliographic-reference"),
+    "aytug-2005-bibliography":("https://cir.nii.ac.jp/crid/1370579811722836240","JP","bibliographic-reference"),
     "wiki-archetype-analytique":("https://fr.wikipedia.org/wiki/Arch%C3%A9type_%28psychologie_analytique%29","FR","bibliographic-reference"),
     "wiki-tripartition":("https://fr.wikipedia.org/wiki/Fonctions_tripartites_indo-europ%C3%A9ennes","FR","bibliographic-reference"),
     "wiki-hacker-history":("https://fr.wikipedia.org/wiki/Histoire_de_la_culture_hacker","FR","bibliographic-reference"),
