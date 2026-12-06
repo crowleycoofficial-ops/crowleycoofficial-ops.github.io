@@ -15,6 +15,11 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "aaro-historical-announcement-2024":("https://www.war.gov/News/Releases/Release/Article/3700894/statement-by-pentagon-press-secretary-maj-gen-pat-ryder-on-the-historical-recor/","US","bibliographic-reference"),
+    "aaro-ornl-metallic-supplement":("https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AAROs_Supplement_to_ORNLs_Analysis_of_a_Metallic_Specimen.pdf","US","bibliographic-reference"),
+    "ornl-metallic-synopsis":("https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/ORNL-Synopsis_Analysis_of_a_Metallic_Specimen.pdf","US","bibliographic-reference"),
+    "afcn-annual-portal":("https://afcn.fgov.be/fr/lafcn/rapport-annuel","BE","catalogue"),
+    "afcn-annual-index":("https://afcn.fgov.be/fr/publications/rapports-annuels","BE","catalogue"),
     "wiki-aaro-institution":("https://en.wikipedia.org/wiki/All-domain_Anomaly_Resolution_Office","US","bibliographic-reference"),
     "odni-annual-announcement-2023":("https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena","US","bibliographic-reference"),
     "odni-annual-announcement-2024":("https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2024/4020-uap-2024","US","bibliographic-reference"),
