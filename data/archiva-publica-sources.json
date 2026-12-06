@@ -673,6 +673,76 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "aaro-historical-announcement-2024",
+      "institution": "U.S. Department of Defense",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://www.war.gov/News/Releases/Release/Article/3700894/statement-by-pentagon-press-secretary-maj-gen-pat-ryder-on-the-historical-recor/",
+      "label": {
+        "fr": "Pat Ryder — communiqué relatif au rapport historique, volume I (8 mars 2024) — référence associée",
+        "en": "Pat Ryder — statement on Historical Record Report, Volume I (March 8, 2024) — related communication"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "aaro-ornl-metallic-supplement",
+      "institution": "AARO",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AAROs_Supplement_to_ORNLs_Analysis_of_a_Metallic_Specimen.pdf",
+      "label": {
+        "fr": "Supplement to Oak Ridge National Laboratory’s Analysis of a Metallic Specimen (juillet 2024) — référence de publication scientifique, original non acquis",
+        "en": "Supplement to Oak Ridge National Laboratory’s Analysis of a Metallic Specimen (July 2024) — scientific publication reference, original not acquired"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "ornl-metallic-synopsis",
+      "institution": "Oak Ridge National Laboratory / AARO",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/ORNL-Synopsis_Analysis_of_a_Metallic_Specimen.pdf",
+      "label": {
+        "fr": "Synopsis: Analysis of a Metallic Specimen (avril 2024) — titre confirmé au catalogue, URL fournie non vérifiée directement",
+        "en": "Synopsis: Analysis of a Metallic Specimen (April 2024) — catalogue title confirmed, supplied URL not directly verified"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "afcn-annual-portal",
+      "institution": "AFCN",
+      "country": "BE",
+      "kind": "catalogue",
+      "url": "https://afcn.fgov.be/fr/lafcn/rapport-annuel",
+      "label": {
+        "fr": "Rapport annuel de l’AFCN — page institutionnelle",
+        "en": "AFCN annual report — institutional publication page"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "afcn-annual-index",
+      "institution": "AFCN",
+      "country": "BE",
+      "kind": "catalogue",
+      "url": "https://afcn.fgov.be/fr/publications/rapports-annuels",
+      "label": {
+        "fr": "Rapports annuels — répertoire des publications",
+        "en": "Annual reports — publication directory"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
