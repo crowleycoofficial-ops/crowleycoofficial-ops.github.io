@@ -743,6 +743,48 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-dtic-history",
+      "institution": "Wikipedia",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://en.wikipedia.org/wiki/Defense_Technical_Information_Center",
+      "label": {
+        "fr": "Defense Technical Information Center — notice encyclopédique institutionnelle, sans collecte des rapports",
+        "en": "Defense Technical Information Center — institutional encyclopaedia entry, no report collection"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "ornl-library-technical-reports",
+      "institution": "Oak Ridge National Laboratory",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://www.ornl.gov/content/technical-reports",
+      "label": {
+        "fr": "Technical Reports — présentation de la bibliothèque scientifique ORNL",
+        "en": "Technical Reports — ORNL research library information page"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wikisource-aaro-history-page13",
+      "institution": "Wikisource",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://en.wikisource.org/wiki/Page:AARO_Historical_Record_Report_Volume_1_2024.pdf/13",
+      "label": {
+        "fr": "Historical Record Report, Volume I — page 13, transcription collaborative de l'historique des programmes d'enquête",
+        "en": "Historical Record Report, Volume I — page 13, collaborative transcription of investigative programme history"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }

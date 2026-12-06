@@ -15,6 +15,9 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "wiki-dtic-history":("https://en.wikipedia.org/wiki/Defense_Technical_Information_Center","US","bibliographic-reference"),
+    "ornl-library-technical-reports":("https://www.ornl.gov/content/technical-reports","US","bibliographic-reference"),
+    "wikisource-aaro-history-page13":("https://en.wikisource.org/wiki/Page:AARO_Historical_Record_Report_Volume_1_2024.pdf/13","US","bibliographic-reference"),
     "aaro-historical-announcement-2024":("https://www.war.gov/News/Releases/Release/Article/3700894/statement-by-pentagon-press-secretary-maj-gen-pat-ryder-on-the-historical-recor/","US","bibliographic-reference"),
     "aaro-ornl-metallic-supplement":("https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AAROs_Supplement_to_ORNLs_Analysis_of_a_Metallic_Specimen.pdf","US","bibliographic-reference"),
     "ornl-metallic-synopsis":("https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/ORNL-Synopsis_Analysis_of_a_Metallic_Specimen.pdf","US","bibliographic-reference"),
