@@ -7,6 +7,16 @@ on:
       - '.github/workflows/oculus-validatio.yml'
       - 'build.py'
       - 'assistant.test.js'
+      - 'app.js'
+      - 'oculus-guide.js'
+      - 'oculus-console.js'
+      - 'oculus-cognition.js'
+      - 'oculus.py'
+      - 'public_facade.py'
+      - 'navigatio.py'
+      - 'research_pages.py'
+      - 'style.css'
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
   contents: read
