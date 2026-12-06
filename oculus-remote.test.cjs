@@ -108,3 +108,15 @@ test('Turnstile code is preserved only as a six-digit diagnostic',async()=>{
   assert.equal(d.reason,'turnstile-error');assert.equal(d.stage,'challenge');assert.equal(d.code,expected);
  }
 });
+
+test('general mode is explicitly negotiated and independent of corpus',async()=>{
+ const h={...health,version:'0.7.0',modes:['documentary','general']},a={mode:'general',status:'model-generated',displayAsVerified:false,candidate:'groq-gpt-oss',answer:'General fixture.',truncated:false};
+ assert.equal(R.healthOK(health,'general'),false);assert.equal(R.healthOK(h,'general'),true);assert.equal(R.healthOK(h),true);assert.equal(R.generalOK(a),true);assert.equal(R.generalOK({...a,sources:[]}),false);
+ let calls=0;
+ const opt={mode:'general',signal:new AbortController().signal,challenge:async()=> 'fixture'};
+ const d=await R.requestDraft('What is a triangle?','en',{...opt,fetcher:async(url,options)=>{calls++;if(url.endsWith('/health'))return Response.json(h);assert.equal(url,R.WORKER+'/v1/general');assert.deepEqual(JSON.parse(options.body),{question:'What is a triangle?',lang:'en',consent:true,candidate:'groq-gpt-oss',turnstile:'fixture'});return Response.json(a);}});
+ assert.deepEqual(d,a);assert.equal(calls,2);
+ const old=await R.requestDraft(q,'fr',{...opt,challenge:()=>{throw Error('must not start');},fetcher:async()=>Response.json(health)});
+ assert.equal(old.reason,'mode-unavailable');
+});
+test('both neural modes have a distinct user-visible control',()=>{for(const l of ['fr','en']){const html=fs.readFileSync('site/'+l+'/index.html','utf8');assert.match(html,/data-remote-general/);assert.match(html,/data-remote-run/);}});

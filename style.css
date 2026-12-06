@@ -989,3 +989,6 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 .substack-article figcaption{font-size:.875rem}
 .substack-article pre{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto}
 .substack-article table{display:block;max-width:100%;overflow:auto}
+
+.oculus-general-answer{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6}
+[data-remote-general],[data-remote-run]{margin:.25rem .4rem .25rem 0}
