@@ -10,3 +10,11 @@ function compare(a,b,c){return Object.fromEntries(keys.filter(k=>[a,b,c].every(x
 const report={schema:'oculus.corpus-unificatus.v1',legacyCorpus:prior.corpusSha256,expandedCorpus:current.corpusSha256,questionsSha256:current.questionsSha256,coverage:current.coverage,overall:compare(prior.overall,expanded.overall,current.overall),categories:Object.fromEntries(Object.keys(prior.byCategory).map(k=>[k,compare(prior.byCategory[k],expanded.byCategory[k],current.byCategory[k])]))};
 fs.writeFileSync('corpus-unificatus-ab.json',JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));
+
+const regression=[];
+for(const [cat,values] of Object.entries(report.categories)){
+ for(const k of ['recallAt5Known','endToEndKnownComplete','negativeAbstentionRate']){
+  if(values[k]?.delta < -1e-12)regression.push(cat+': '+k);
+ }
+}
+if(regression.length){console.error('Corpus expansion regression: '+regression.join(', '));process.exitCode=1;}
