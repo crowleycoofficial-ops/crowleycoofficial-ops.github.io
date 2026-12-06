@@ -16,4 +16,7 @@ data['substack']=substack_pages.load(root)
 bodies=substack_full.load(root,data['substack'])
 data['substack_rows']=substack_index.build(data['substack'],bodies,research,data['books'])
 payload=assistant_pages.write_corpus(out,craft,history,research,data,profile)
+# Reconstruct the prior input projection for a separate coverage A/B.
+legacy=dict(payload,passages=[{k:v for k,v in p.items() if k not in ('document_id','language_scope','text_scope','evidence_key')} for p in payload['passages'] if p['kind']!='museum'])
+(out/'legacy-corpus.json').write_text(json.dumps(legacy,ensure_ascii=False,indent=2),encoding='utf-8')
 print(f"Built {len(payload['passages'])} passages; {len(bodies)} archived Substack bodies.")

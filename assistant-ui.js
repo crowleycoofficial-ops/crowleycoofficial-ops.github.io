@@ -6,6 +6,12 @@ const fr=document.documentElement.lang==='fr',lang=fr?'fr':'en';
 const $=s=>el.querySelector(s), form=$('[data-assistant-form]'), q=$('textarea'), kind=$('[data-assistant-kind]'), out=$('[data-assistant-results]'), state=$('[data-assistant-state]'), submit=$('button[type="submit"]'), exp=$('[data-assistant-export]');
 const tr=(a,b)=>fr?a:b;
 let index=null,history=[];
+function highlightExcerpt(node,excerpt,span){
+ const f=span?.focus,begin=f&&f.start-span.start,end=f&&f.end-span.start;
+ if(!f||!Number.isInteger(begin)||!Number.isInteger(end)||begin<0||end>excerpt.length||begin>=end){node.textContent=excerpt;return;}
+ const mark=document.createElement('mark');mark.textContent=excerpt.slice(begin,end);
+ node.append(document.createTextNode(excerpt.slice(0,begin)),mark,document.createTextNode(excerpt.slice(end)));
+}
 function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
 function anchor(text,url){const a=node('a',text);a.href=url;return a;}
 function link(p){return new URL(p.route+'/'+(p.anchor?'#'+p.anchor:''),new URL(el.dataset.root,location.href)).href;}
@@ -33,7 +39,7 @@ function answer(question){
   card.append(node('span',p.context?.[lang]||p.kind,'kicker'));
   card.append(node('h3',label));
   if(p.status)card.append(node('p',p.status[lang]+' · '+tr('Statut déclaré / éditorial','Reported / editorial status'),'research-status'));
-  card.append(node('blockquote',r.excerpt));
+  const quote=node('blockquote');highlightExcerpt(quote,r.excerpt,r.span);card.append(quote);
   card.append(anchor(tr('Lire la section originale','Read original section')+' ↗',link(p)));
   if(p.sources.length){
    const details=node('details'),summary=node('summary',tr('Sources associées au dossier','Sources associated with the dossier')),list=node('ul');
@@ -41,7 +47,7 @@ function answer(question){
    details.append(summary,list);card.append(details);
   }else card.append(node('p',tr('Notice du portail ; aucune source externe associée.','Portal record; no associated external source.'),'muted'));
   turn.append(card);
-  exportItems.push({title:p.title[lang],excerpt:r.excerpt,url:link(p),sources:p.sources,status:p.status});
+  exportItems.push({id:p.id,span:r.span,title:p.title[lang],excerpt:r.excerpt,url:link(p),sources:p.sources,status:p.status});
  });
  out.prepend(turn);
  history.push({question,status:result.status,results:exportItems});exp.hidden=false;

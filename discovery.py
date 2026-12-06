@@ -1,6 +1,7 @@
 """Static bilingual discovery layer for the public heritage corpus."""
 from html import escape as h
 import json
+import documentary_records as canonical
 from urllib.parse import urlsplit
 ROUTES={
  'search':('Recherche documentaire','Document search','Rechercher dans les dossiers publics.','Search public dossiers.'),
@@ -67,14 +68,16 @@ RELATIONS=[
 ]
 def records(craft,history):
     result=[]
+    historical={t['slug']:[] for t in craft['trades']}
+    for p in canonical.history_records(craft,history): historical[p['trade']].append(p)
     for t in craft['trades']:
         slug=t['slug']; dossier=history['trades'][slug]
-        for i,p in enumerate(dossier['sections'],1):
-            result.append(dict(kind='article',trade=slug,title=p['title'],body=p['body'],anchor=f'history-{slug}-{i}',refs=p['refs']))
+        for p in historical[slug]:
+            result.append(dict(kind='article',trade=slug,title=p['title'],body=p['body'],anchor=p['anchor'],refs=p['refs']))
         for i,p in enumerate(dossier['sources'],1):
             result.append(dict(kind='reference',trade=slug,title=p['title'],url=p['url'],anchor=f'history-{slug}-ref-{i}'))
         for p in t['heritage']:
-            result.append(dict(kind='museum',trade=slug,**p))
+            result.append(dict(kind='museum',trade=slug,record_id=canonical.museum_id(slug,p),**p))
         for p in t['artisans']:
             # Existing public cultural profiles, not a commercial sourcing directory.
             if slug=='whipmaking' and p['status']!='historical': continue
