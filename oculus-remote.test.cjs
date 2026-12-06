@@ -128,3 +128,21 @@ test('general route exposes a fixed server diagnostic and never labels itself dr
   assert.equal(a.stage,'general');assert.equal(a.http,503);assert.equal(a.diagnostic,expected);
  }
 });
+
+test('only known pre-inference challenge failures permit one explicit retry',()=>{
+ for(const data of [
+ {mode:'local',stage:'challenge',reason:'turnstile-error',code:'600010'},
+ {mode:'local',stage:'challenge',reason:'turnstile-expired'},
+ {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-timeout-or-duplicate'},
+ {mode:'local',stage:'draft',reason:'unavailable',http:503,diagnostic:'server-challenge'}
+ ])assert.equal(R.retryableChallenge(data),true);
+ for(const data of [
+ {mode:'local',stage:'challenge',reason:'turnstile-error',code:'110200'},
+ {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-invalid-input-secret'},
+ {mode:'local',stage:'general',reason:'unavailable',http:503,diagnostic:'server-quota'},
+ {mode:'local',stage:'general',reason:'upstream-unavailable',http:200,diagnostic:'provider-network'},
+ {mode:'local',stage:'general',reason:'quota',http:200},
+ {mode:'local',stage:'general',reason:'network'},
+ {mode:'general',answer:'ok'}
+ ])assert.equal(R.retryableChallenge(data),false);
+});
