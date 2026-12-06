@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const [a,b]=process.argv.slice(2).map(p=>JSON.parse(fs.readFileSync(p,'utf8')));
+assert.equal(a.corpusSha256,b.corpusSha256,'Different corpus');
+assert.equal(a.questionsSha256,b.questionsSha256,'Different benchmark');
+const measures=['recallAt5Known','mrrAt5','ndcgAt5Known','endToEndKnownComplete','negativeAbstentionRate','positiveAbstentionRate','lexicalP95Ms','dispatchP95Ms'];
+const compare=(x,y)=>Object.fromEntries(measures.filter(k=>x[k]!=null&&y[k]!=null).map(k=>[k,{before:x[k],after:y[k],delta:y[k]-x[k]}]));
+const result={schema:'oculus.retrievalis.ab.v1',corpusSha256:a.corpusSha256,questionsSha256:a.questionsSha256,baselineCode:a.codeSha256,candidateCode:b.codeSha256,overall:compare(a.overall,b.overall),categories:Object.fromEntries(Object.keys(a.byCategory).map(k=>[k,compare(a.byCategory[k],b.byCategory[k])]))};
+fs.writeFileSync('retrievalis-ab.json',JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify(result,null,2));
