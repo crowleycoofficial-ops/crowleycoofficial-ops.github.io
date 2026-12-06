@@ -1,25 +1,34 @@
-# LUX FEROX — portail public v0.2
+# LUX FEROX — portail public / REMEDIATIO
 
-Prototype statique bilingue, sans dépendance d’exécution externe. Design original de forge cybernétique. Aucun service d’IA distant ni collecte de données.
+Portail documentaire bilingue de François Mathieu : patrimoine artisanal, ouvrages, recherche indépendante et logiciels expérimentaux. La galerie documente des réalisations antérieures ; aucune production commerciale pour clients ni transaction directe n'est annoncée.
 
-## Publication
-Dans Settings → Pages, sélectionner GitHub Actions comme source. Dans Actions, lancer « Publish author catalogue » si nécessaire. Le workflow exécute build.py et publie le dossier site/. Les fichiers HTML à la racine sont un instantané initial de secours ; pour les utiliser, choisir plutôt Deploy from a branch → main → /(root), sans reconstruction automatique. URL cible : https://crowleycoofficial-ops.github.io/
+## Source de vérité et déploiement
 
-## Craft heritage
-Six bilingual trades, a history section and a portfolio placeholder. `craft.json` stores museum metadata and sourced directory entries; `craft_pages.py` renders them. No rankings or paid placement. Three remote image URLs are recorded; browser loading and local archival copies remain to be verified. No generated historical images. Whipmaking entries are historical/documentary. Contemporary artisan entries are a non-exhaustive editorial selection, not an endorsement. Gallery photos pending.
+GitHub Pages doit utiliser **GitHub Actions**. Le workflow `pages.yml` reconstruit `site/` avec `build.py`, vérifie les PDF autorisés, les liens, les données et le modèle OCULUS avant publication. Les pages à la racine du dépôt sont des sources/instantanés, pas une alternative de déploiement : ne pas exposer la racine, notamment `library-input/`.
 
-## Structure
-- portal.json : devise, traductions, navigation, projets.
-- catalogue.json : auteur, ouvrages, éditions, métadonnées.
-- style.css, forge.svg, app.js : présentation et filtre local par titre.
-- fr/, en/ : instantané initial des pages statiques.
-- build.py : générateur et validation des liens internes, JSON-LD et ISBN.
-- .github/workflows/pages.yml : construction et déploiement GitHub Pages.
+- `portal.json`, `catalogue.json`, `research.json`, `notes.json` : registres éditoriaux.
+- `craft*.json`, `craft_pages.py` : dossiers techniques, patrimoine, galerie de 174 dérivés documentés.
+- `technical_library.py` : approbation explicite liée à SHA-256 avant publication des PDF et index. Voir [LIBRARY.md](LIBRARY.md). Le dépôt Git reste public : une suspension dans Pages ne retire pas les octets de Git ou de son historique.
+- `oculus.py`, `app.js`, `artifex/` : aperçu statique par défaut, MASTER 3D optionnel, voix optionnelle, dialogue documentaire local ; pas de modèle génératif distant revendiqué.
+- `observatorium_pages.py` : pages et flux de l'Observatory.
+- `docs/REMEDIATIO-*.md` : décisions, limites et bilan des campagnes.
 
-## Build local
-`python3 build.py --base https://crowleycoofficial-ops.github.io/`
-`python3 -m http.server 8000 --directory site`
-- sitemap.xml, robots.txt, llms.txt : découverte des ressources.
+## Vérification locale
 
-## Limites
-ISBN FR issus du diagnostic, clés vérifiées mais attribution indépendante à confirmer. ISBN EN et liens directs Amazon à compléter. Descriptions à valider. Goodreads : demande de dissociation envoyée, résolution non vérifiée. Aucune couverture ni photo d’atelier authentique incluse. Aucune validation scientifique des projets revendiquée. Ressources publiques uniquement. MCP, API dynamique et RAG non opérationnels. Workflow de reconstruction installé ; exécution et publication à vérifier.
+Installer Python 3, Pillow, Poppler, Tesseract (français/anglais) et Node.js.
+
+```sh
+python3 -m unittest -v technical_library_test.py
+python3 build.py --base https://crowleycoofficial-ops.github.io/
+node --test assistant.test.js
+node --test artifex/motus.test.cjs artifex/quiescentia.test.cjs
+python3 -m http.server 8000 --directory site
+```
+
+Le build sans aperçu vérifié ne produit pas les ressources 3D/audio complètes : elles sont préparées par CI. Voir les [workflows](https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions). Le manifeste SHA-256 atteste l'intégrité, non l'identité ni la vérité scientifique. Les contrôles logiciels et calculs pédagogiques ne remplacent pas une validation externe. MINERS dispose de sa propre distribution et de sa propre CI.
+
+## Droits et maintenance
+
+Aucune licence globale n'est octroyée par ce README. Les droits restent ceux de leurs titulaires ; consulter les notices par document. Une licence de code distincte requiert la décision du titulaire des droits. Les données administratives privées ne font pas partie du portail. Les mentions légales et de confidentialité sont partielles ; aucune conformité juridique intégrale n'est certifiée.
+
+Les quatre workflows critiques de publication et validation OCULUS épinglent leurs actions directes par SHA de commit. Les autres workflows, dépendances transitives et ressources externes doivent être examinés séparément. Ne pas publier de secrets, de PDF non autorisés ni de coordonnées privées dans ce dépôt public.
