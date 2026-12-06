@@ -5,20 +5,20 @@ from html.parser import HTMLParser
 PRIMARY = (
     ('craft', 'Atelier', 'Workshop'),
     ('books', 'Livres', 'Books'),
-    ('library', 'Bibliothèque', 'Library'),
+    ('research', 'Recherche', 'Research'),
 )
 GROUPS = (
-    ('Recherche', 'Research', (
-        ('research','Publications et recherche','Publications and research'),
+    ('Technologies', 'Technology', (
+        ('technology','Projets et IA','Projects and AI'),
+        ('miners','MINERS · recherche documentaire','MINERS · documentary research'),
+    )),
+    ('Ressources', 'Resources', (
+        ('library','Bibliothèque','Library'),
         ('notes','Notes scientifiques','Research notes'),
         ('news','Actualités / Observatory','News / Observatory'),
-    )),
-    ('Technologies & plus','Technology & more', (
-        ('technology','Technologies et IA','Technology and AI'),
-        ('miners','MINERS','MINERS'),
-        ('ai','Ressources IA','AI resources'),
+        ('ai','Outils et données pour IA','AI tools and data'),
         ('archives','Archives','Archives'),
-        ('about','À propos','About'),
+        ('about','À propos de l’auteur','About the author'),
     )),
 )
 
@@ -72,7 +72,6 @@ def audit(out,urls,base):
         for route in ('','craft','craft/contact','craft/whipmaking','craft/whipmaking/atelier','research','technology','news','miners','legal','privacy'):
             page=out/l/route/'index.html'
             # Observatory may have an independent template: checked in its own audit.
-            if route=='news':continue
             p=NavigationParser();p.feed(page.read_text(encoding='utf-8'))
             assert p.entries==5,(l,route,p.entries)
             assert len(p.hrefs)==len(targets)==11,(l,route,p.hrefs)

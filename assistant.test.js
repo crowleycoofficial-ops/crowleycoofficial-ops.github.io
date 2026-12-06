@@ -382,3 +382,10 @@ test('MASTER-only publication excludes obsolete public renderer',()=>{
  assert.ok(app.includes('../master/oculus-master.js'));
  assert.ok(!app.includes('Oculus3D'));assert.ok(!app.includes('oculus-anima.js'));
 });
+
+test('Public visitor questions have grounded bilingual routes',()=>{
+ const C=require('./oculus-console.js');
+ for(const [lang,rows] of [['fr',[['Qui est François Mathieu ?','about/'],['Qu’est-ce que Lux Ferox ?','craft/'],['Que puis-je trouver sur ce site ?','books/'],['Où sont les réalisations artisanales ?','craft/gallery/'],['Comment contacter l’auteur ?','craft/contact/'],['Qu’est-ce que MINERS ?','miners/'],['Qu’est-ce que SkyWatch ?','technology/skywatch/'],['Que peux-tu réellement faire ?','ai/assistant/'],['Es-tu une intelligence artificielle autonome ?','ai/assistant/']]],['en',[['Who is François Mathieu?','about/'],['What is Lux Ferox?','craft/'],['What can I find on this site?','books/'],['Where are the craft works?','craft/gallery/'],['How can I contact the author?','craft/contact/'],['What is MINERS?','miners/'],['What is SkyWatch?','technology/skywatch/'],['What can you really do?','ai/assistant/'],['Are you an autonomous AI?','ai/assistant/']]]]){
+  for(const [q,path] of rows){const a=C.respond(q,lang,null,[]);assert.ok(a,q);assert.ok(a.links.some(x=>x.path===path),q);assert.ok(fs.existsSync('site/'+lang+'/'+path+'index.html'),path);}
+ }
+});
