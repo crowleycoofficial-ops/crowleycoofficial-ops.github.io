@@ -1,0 +1,3 @@
+# LIMEN — public accessibility and intelligibility
+
+Implemented: four direct home routes before the optical guide; native navigation without scripts; static help when the interactive guide is unavailable; interactive controls only after verified catalogue initialization; answer region name and busy state; unrestricted document answer height; project status labels and independent-validation limits; more explicit language switch and focusable skip destination; privacy explanation for local optional model loading. Original visual identity and optical assets unchanged. No compliance certification; full WCAG/assistive technology evaluation and personal-device measurements remain open. No new routes; existing scientific and privacy statements remain scoped.

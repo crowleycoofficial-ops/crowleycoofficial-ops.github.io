@@ -142,9 +142,10 @@
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
   const tr=(a,b)=>fr?a:b;
   let records,last=null,epoch=0,corpusPromise=null,worker=null,workerEpoch=0,latestQuestion='';const session=createSession(),cognition=root.OculusCognition,context=cognition?.create();
+  const staticHelp=el.querySelector('[data-limen-static]');
   const clear=el.querySelector('[data-oculus-clear]'),synthesize=el.querySelector('[data-oculus-synthesis]'),synthesisOut=el.querySelector('[data-oculus-synthesis-result]');
   function stopSynthesis(){workerEpoch++;if(worker){worker.terminate();worker=null;}if(synthesisOut)synthesisOut.replaceChildren();if(synthesize){synthesize.hidden=true;synthesize.disabled=false;}}
-  clear?.addEventListener('click',()=>{epoch++;stopSynthesis();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
+  clear?.addEventListener('click',()=>{epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopSynthesis();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
   synthesize?.addEventListener('click',()=>{
    if(!last?.documents?.length||!synthesisOut)return;
    if(worker){worker.terminate();worker=null;}
@@ -186,12 +187,12 @@
    if(hash!==record.sha256)throw Error('Integrity mismatch');
    records=catalogue(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),lang);
    state.textContent=tr('CANAL OUVERT · catalogue vérifié','CHANNEL OPEN · catalogue verified');
-   submit.disabled=false;
+   form.hidden=false;submit.disabled=false;if(clear)clear.hidden=false;if(staticHelp)staticHelp.hidden=true;
   }catch{state.textContent=tr('Catalogue indisponible ou intégrité non vérifiée. Les liens directs restent accessibles.','Catalogue unavailable or integrity not verified. Direct links remain available.');return;}
   form.addEventListener('submit',async event=>{
    event.preventDefault();const raw=input.value.trim();if(!raw)return;
    const plan=context?cognition.analyze(context,raw,lang):null,q=plan?.q??raw;
-   const request=++epoch;read.hidden=true;stopSynthesis();
+   const request=++epoch;read.hidden=true;stopSynthesis();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
    const data=await consoleData;if(request!==epoch)return;
    const response=cognition?await cognition.dispatch({
     q,lang,plan,loadSemantic:root.OculusConsole?.loadSemantic?()=>semanticPromise??(semanticPromise=root.OculusConsole.loadSemantic().catch(()=>null)):null,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
@@ -220,6 +221,7 @@
     out.append(article);
    }
    read.hidden=!last.clip||el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
+   out.setAttribute('aria-busy','false');state.textContent=tr('Réponse disponible · guide local','Answer available · local guide');
   });
   el.closest('[data-oculus]').addEventListener('oculus-voice-ready',()=>{if(last?.clip)read.hidden=false;});
   read.addEventListener('click',()=>{
