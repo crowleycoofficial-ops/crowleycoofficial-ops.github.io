@@ -83,7 +83,8 @@ def publish(root,out,bodies):
     return mapping
 def rewrite(markup,mapping,d,local):
     if markup is None:return None
-    return re.sub(r'(<img\b[^>]*?\bsrc=")([^"]+)(")',lambda m:m[1]+next((escape(local(d,p),quote=True) for u,p in mapping.items() if escape(u,quote=True)==m[2]),m[2])+m[3],markup)
+    escaped={escape(u,quote=True):escape(local(d,p),quote=True) for u,p in mapping.items()}
+    return re.sub(r'(<img\b[^>]*?\bsrc=")([^"]+)(")',lambda m:m[1]+escaped.get(m[2],m[2])+m[3],markup)
 
 if __name__=="__main__":
     if sys.argv[1:]!=["--refresh"]:raise SystemExit("Usage: substack_media.py --refresh")

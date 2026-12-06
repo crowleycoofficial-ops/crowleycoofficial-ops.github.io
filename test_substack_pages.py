@@ -119,6 +119,24 @@ class SubstackTests(unittest.TestCase):
         for url in ("http://francoismathieu.substack.com/p/a", "https://francoismathieu.substack.com.evil.test/p/a", "https://francoismathieu.substack.com/subscribe"):
             with self.assertRaises(ValueError):
                 s.canonical(url)
+    def test_perfectio_graph_integrity(self):
+        import substack_perfectio as p
+        nodes=[{"id":"a"},{"id":"b"}]
+        p.validate_graph(nodes,[{"from":"a","to":"b"}],"from","to")
+        with self.assertRaises(ValueError):
+            p.validate_graph(nodes,[{"from":"a","to":"missing"}],"from","to")
+        with self.assertRaises(ValueError):
+            p.validate_graph(nodes+nodes,[],"from","to")
+    def test_plain_archive_roundtrip(self):
+        import json
+        a=s.record(s.SOURCE+"/p/formula","x < y &amp; z","Literal <tag> &copy;", "2026-01-01",already_plain=True)
+        self.assertEqual(s.parse_archive(json.dumps(s.payload([a]))),[a])
+    def test_media_rewrite_local_and_fallback(self):
+        import substack_media as m
+        source="https://substack-post-media.s3.amazonaws.com/public/images/a.png"
+        other="https://substack-post-media.s3.amazonaws.com/public/images/b.png"
+        html=f'<img src="{source}"><img src="{other}">'
+        self.assertEqual(m.rewrite(html,{source:"substack-media/a.png"},None,lambda d,p:"../../"+p),f'<img src="../../substack-media/a.png"><img src="{other}">')
     def test_archive_roundtrip(self):
         import json
         a = s.record(s.SOURCE+"/p/one", "Title", "Excerpt", "2026-12-06")

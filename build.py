@@ -17,6 +17,7 @@ import substack_media
 import substack_bibliotheca
 import substack_convergentia
 import substack_propagatio
+import substack_perfectio
 import lab_cases
 import discovery
 import research_pages
@@ -271,7 +272,7 @@ for l in langs:
  body+=f'<section class="section"><h2>Substack / corpus éditorial</h2><p><a href="{h(local(out/l/"miners","substack-miners.json"))}">MINERS · JSON</a> · <a href="{h(local(out/l/"miners",l+"/notes/substack"))}">Substack</a></p></section>'
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 with (out/'llms.txt').open('a',encoding='utf-8') as stream:
- stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n- [Bibliotheca]('+base+'substack-bibliotheca.json)\n- [Convergentia]('+base+'substack-convergentia.json)\n- [RSS]('+base+'substack-rss.xml)\n- [JSON Feed]('+base+'substack-feed.json)\n- [Propagation audit]('+base+'substack-propagatio.json)\n')
+ stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n- [Bibliotheca]('+base+'substack-bibliotheca.json)\n- [Convergentia]('+base+'substack-convergentia.json)\n- [RSS]('+base+'substack-rss.xml)\n- [JSON Feed]('+base+'substack-feed.json)\n- [Propagation audit]('+base+'substack-propagatio.json)\n- [Perfectio integrity report]('+base+'substack-perfectio.json)\n')
  for l in langs:
   for k in substack_topics:
    stream.write('- ['+substack_index.TOPICS[k][0 if l=='fr' else 1]+']('+url(l,substack_propagatio.route(k))+')\n')
@@ -283,6 +284,7 @@ commercia.audit(out,urls,base)
 navigatio.audit(out,urls,base)
 public_facade.audit(out)
 substack_propagatio.audit(out,base,substack_rows,substack_topics)
+substack_perfectio.audit(root,out,substack_bodies)
 research_pages.manifest(out,idx['version'])
 library_pages.validate(out,library_index)
 for p in assistant_corpus['passages']:
@@ -351,5 +353,5 @@ print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN ch
 oculus.selftest()
 integratio.audit(out)
 # Release proof binds the exact generated artifact to the CI revision.
-release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
+release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')

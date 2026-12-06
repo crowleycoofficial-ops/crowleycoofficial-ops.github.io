@@ -50,10 +50,15 @@ def canonical(value):
         raise ValueError("Unexpected article URL")
     return urlunsplit((p.scheme, p.netloc, p.path.rstrip("/"), "", ""))
 
-def record(url, title, description, date, language="und"):
+def record(url, title, description, date, language="und", *, already_plain=False):
     url = canonical(url)
-    title = plain(title, 300)
-    description = plain(description, 600)
+    # Archived fields are plain text. Re-parsing them as HTML corrupts literal
+    # angle brackets and entity-like mathematical or source-code text.
+    def normalized(value,limit):
+        text=" ".join(value.split())
+        return text if len(text)<=limit else text[:limit].rsplit(" ",1)[0]+"…"
+    title = normalized(title,300) if already_plain else plain(title,300)
+    description = normalized(description,600) if already_plain else plain(description,600)
     if not title:
         raise ValueError("Missing title")
     if date:
@@ -97,7 +102,7 @@ def parse_archive(raw):
     payload = json.loads(raw)
     if payload.get("schema") != SCHEMA or payload.get("source") != SOURCE:
         raise ValueError("Unexpected archive schema")
-    return [record(x["url"], x["title"], x["description"], x["date"], x.get("language", "und"))
+    return [record(x["url"], x["title"], x["description"], x["date"], x.get("language", "und"), already_plain=True)
             for x in payload["articles"]]
 
 def merge(*groups):
