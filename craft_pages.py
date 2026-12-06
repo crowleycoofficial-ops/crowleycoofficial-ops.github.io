@@ -2,6 +2,7 @@
 import json,re
 import portfolio_packs
 import craft_seo
+import documentary_records as canonical
 from html import escape as h
 def load(root):
     data=json.loads((root/'craft.json').read_text(encoding='utf-8'))
@@ -32,10 +33,10 @@ def render_home(l,data,local,d):
     items=[('whipmaking/atelier' if t['slug']=='whipmaking' else t['slug'],t['title'][l],t['description'][l]) for t in data['trades']]
     items += [('history','Histoire des métiers' if fr else 'Craft history','Sources muséales et archives' if fr else 'Museum and archival sources'),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier' if fr else 'Original workshop photographs')]
     return '<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">CRAFT / HERITAGE</span><h2><a href="{h(local(d,l+"/craft/"+slug))}">{h(title)}</a></h2><p>{h(desc)}</p></article>' for slug,title,desc in items)+'</div></section>'
-def museum(l,a):
+def museum(l,a,slug):
     fr=l=='fr'
     image=f'<img src="{h(a["image"])}" alt="{h(a["title"])}" loading="lazy" referrerpolicy="no-referrer">' if a.get('image') else ''
-    return f'<figure class="museum-card">{image}<figcaption><strong>{h(a["title"])}</strong><p>{h(a["creator"])} · {h(a["date"] or ("Date à confirmer" if fr else "Date pending"))}</p><p>{h(a["institution"])} · {h(a["inventory"])}</p><p>{h(a["rights"])}</p><a href="{h(a["url"])}">{"Notice institutionnelle" if fr else "Institutional record"} ↗</a></figcaption></figure>'
+    return f'<figure class="museum-card" id="{h(canonical.museum_id(slug,a))}">{image}<figcaption><strong>{h(a["title"])}</strong><p>{h(a["creator"])} · {h(a["date"] or ("Date à confirmer" if fr else "Date pending"))}</p><p>{h(a["institution"])} · {h(a["inventory"])}</p><p>{h(a["rights"])}</p><a href="{h(a["url"])}">{"Notice institutionnelle" if fr else "Institutional record"} ↗</a></figcaption></figure>'
 def directory(l,t,data):
     fr=l=='fr'; rows=[]
     countries=sorted({a['country'][l] for a in t['artisans']},key=str.casefold)
@@ -66,10 +67,10 @@ def render_workshop(l,t):
 
 def render_trade(l,t,data):
     fr=l=='fr'
-    heritage=''.join(museum(l,a) for a in t['heritage'])
+    heritage=''.join(museum(l,a,t['slug']) for a in t['heritage'])
     return render_workshop(l,t)+f'<section class="section"><h2>{"Patrimoine et iconographie" if fr else "Heritage and imagery"}</h2>'+ (f'<div class="museum-grid">{heritage}</div>' if heritage else '<p>'+('Sélection de reproductions authentiques en cours.' if fr else 'Authentic reproductions pending.')+'</p>')+'</section>'+directory(l,t,data)
 def render_history(l,data):
-    return '<section class="section museum-grid">'+''.join(museum(l,a) for t in data['trades'] for a in t['heritage'])+'</section>'
+    return '<section class="section museum-grid">'+''.join(museum(l,a,t['slug']) for t in data['trades'] for a in t['heritage'])+'</section>'
 
 def gallery_title(l,t):
     names={
