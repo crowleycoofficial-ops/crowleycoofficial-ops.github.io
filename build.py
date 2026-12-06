@@ -10,6 +10,8 @@ import living_heritage
 import craft_heritage
 import book_pages
 import note_pages
+import substack_pages
+import substack_full
 import lab_cases
 import discovery
 import research_pages
@@ -40,6 +42,10 @@ whip_editorial.publish_event_photo(root,out)
 whip_editorial.publish_event_clips(root,out)
 notes=note_pages.load(root,data['books'])
 data['notes']=notes['notes']
+substack=substack_pages.load(root)
+substack_bodies=substack_full.load(root,substack)
+data['substack']=substack
+substack_pages.publish(out,substack)
 identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','alternateName':['Lux Ferox','WhipsFromChaos'],'sameAs':[x['url'] for x in author['links'] if x.get('sameAs')],'knowsAbout':['Blacksmithing','Saddlery','Jewellery polishing','Heritage interpretation','Numismatics','Independent AI research']}
 profile=craft_profile.load(root,out)
 living=living_heritage.load(root,out)
@@ -54,7 +60,7 @@ def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab']:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab','notes/substack',*[substack_pages.route(x) for x in substack]]:(out/l/s).mkdir(parents=True,exist_ok=True)
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
@@ -109,13 +115,14 @@ def cards(l,items,dir):
 for l in langs:
  fr=l=='fr'; d=out/l; label='français' if fr else 'English'; subtitle=config['subtitle'][l]
  hero=public_facade.home(l,d,local,author,motto,craft,data['books'],oculus.render(l,preview=bool(a.oculus_preview)),anatomia.illustration)
+ hero+=f'<section class="section"><h2>{"Publications Substack" if fr else "Substack publications"}</h2><p><a class="button ghost" href="{h(local(d,l+"/notes/substack"))}">{"Consulter les publications" if fr else "Browse publications"} ↗</a></p></section>'
  page(l,'','François Mathieu — Artisanat, livres et recherche' if fr else 'François Mathieu — Craft, books and research',public_facade.description(l),hero,[person,{'@type':'WebSite','name':'Lux Ferox','url':url(l),'inLanguage':l,'publisher':{'@id':identity}},{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
  for x in sections:
   s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
   if s=='books':
    body+=book_pages.render_catalogue(l,data['books'],d,local)
    body+=f'<p><a class="button ghost" href="{h(local(d,l+"/notes"))}">{"Notes scientifiques et éditoriales" if fr else "Scientific and editorial notes"} ↗</a></p>'
-  elif s=='notes':body+=f'<p><a class="button" href="{h(local(d,l+"/notes/lab"))}">{"Laboratoire numérique" if fr else "Digital lab"} ↗</a></p>'+note_pages.render_index(l,notes,data['books'],d,local)
+  elif s=='notes':body+=f'<p><a class="button" href="{h(local(d,l+"/notes/lab"))}">{"Laboratoire numérique" if fr else "Digital lab"} ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack"))}">Substack ↗</a></p>'+note_pages.render_index(l,notes,data['books'],d,local)
   elif s=='library':body+=technical_library.render(l,local,d)+library_pages.render(l,library_index,craft,local,d)
   elif s=='ai':
    body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('Assistant documentaire extractif disponible. MCP et modèle génératif non connectés. Aucun envoi de question.' if fr else 'Extractive documentary assistant available. MCP and generative model not connected. Questions are not transmitted.')+'</p></section>'
@@ -187,6 +194,16 @@ for l in langs:
   else:
    p=next(p for p in research['projects'] if s.endswith('/'+p['id'])); title=p['name']; desc=p['description'][l]
   page(l,s,title,desc,intro(l,title,desc)+research_pages.render(l,s,research,public_index,local,d),[person])
+ s='notes/substack'; d=out/l/s
+ title='Publications Substack' if fr else 'Substack publications'
+ desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
+ page(l,s,title,desc,intro(l,title,desc)+substack_pages.render_index(l,substack,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ for article in substack:
+  s=substack_pages.route(article); d=out/l/s
+  title=article['title']; desc=substack_pages.description(article)
+  schema={'@type':'WebPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'BlogPosting','headline':title,'url':article['url'],'author':{'@id':identity}}}
+  if article['date']:schema['mainEntity']['datePublished']=article['date']
+  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_bodies.get(article['id'])),[schema])
  s='notes/lab'; d=out/l/s
  title='Laboratoire numérique' if fr else 'Digital laboratory'
  desc='Bancs de calcul reproductibles, entrées et résultats de référence.' if fr else 'Reproducible computational checks, inputs and reference results.'
@@ -213,6 +230,8 @@ for l in langs:
  source=(root/l/'miners'/'index.html').read_text(encoding='utf-8')
  body=source.split('<main>',1)[1].split('</main>',1)[0]
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
+with (out/'llms.txt').open('a',encoding='utf-8') as stream:
+ stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n')
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
 craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
