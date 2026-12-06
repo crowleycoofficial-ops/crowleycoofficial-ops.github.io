@@ -125,7 +125,7 @@
   if(!index||!engine)return null;
   const fr=lang==='fr',t=norm(q).replace(/[^a-z0-9]+/g,' ').trim();
   const profile=/\b(francois mathieu|createur|creator|parcours(?: professionnel)?|career|metiers maitrise|domaines d expertise|professional background|skills|formation de l auteur)\b/.test(t);
-  const doc=(p,excerpt)=>({title:p.title[lang],excerpt,path:p.route+'/'+(p.anchor?'#'+p.anchor:''),status:p.status?.[lang]||'',context:p.context?.[lang]||'',sources:p.sources});
+  const doc=(p,excerpt,span=null)=>({id:p.id,span,title:p.title[lang],excerpt,path:p.route+'/'+(p.anchor?'#'+p.anchor:''),status:p.status?.[lang]||'',context:p.context?.[lang]||'',sources:p.sources});
   const result=(text,documents)=>({state:'documentary',clip:null,links:[],text,documents});
   if(profile&&!/\b(livres?|ouvrages?|books?|publications?|recherches?|research)\b/.test(t)){
    let prefix='author-profile',label=fr?'Présentation de François Mathieu, d’après son profil public.':'François Mathieu’s introduction, from his public profile.';
@@ -137,11 +137,17 @@
   }
   const r=engine.search(index,q,'',3,{focused:true});
   if(!r.results.length)return null;
-  return result(r.status==='partial'?(fr?'Correspondances partielles : voici des extraits, pas une réponse complète.':'Partial matches: excerpts, not a complete answer.'):(fr?'Passages du corpus public :':'Passages from the public corpus:'),r.results.map(x=>doc(x.p,x.excerpt)));
+  return result(r.status==='partial'?(fr?'Correspondances partielles : voici des extraits, pas une réponse complète.':'Partial matches: excerpts, not a complete answer.'):(fr?'Passages du corpus public :':'Passages from the public corpus:'),r.results.map(x=>doc(x.p,x.excerpt,x.span)));
  }
  const api={catalogue,answer,retrieve,createSession,voiceBank:()=>JSON.parse(JSON.stringify(lines))};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
  root.OculusGuide=api;
+function highlightExcerpt(node,excerpt,span){
+ const f=span?.focus,begin=f&&f.start-span.start,end=f&&f.end-span.start;
+ if(!f||!Number.isInteger(begin)||!Number.isInteger(end)||begin<0||end>excerpt.length||begin>=end){node.textContent=excerpt;return;}
+ const mark=document.createElement('mark');mark.textContent=excerpt.slice(begin,end);
+ node.append(document.createTextNode(excerpt.slice(0,begin)),mark,document.createTextNode(excerpt.slice(end)));
+}
  async function mount(el){
   const fr=document.documentElement.lang==='fr',lang=fr?'fr':'en';
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
@@ -220,7 +226,7 @@
    }
    for(const [i,c] of (last.documents||[]).entries()){
     const article=document.createElement('article'),title=document.createElement('h3'),quote=document.createElement('blockquote'),meta=document.createElement('p'),a=document.createElement('a');
-    title.textContent='['+(i+1)+'] '+c.title;quote.textContent=c.excerpt;meta.textContent=[c.context,c.status].filter(Boolean).join(' · ');
+    title.textContent='['+(i+1)+'] '+c.title;highlightExcerpt(quote,c.excerpt,c.span);meta.textContent=[c.context,c.status].filter(Boolean).join(' · ');
     a.href=c.path;a.textContent=tr('Lire la source','Read source');article.append(title,meta,quote,a);
     if(c.sources.length){const details=document.createElement('details'),summary=document.createElement('summary');summary.textContent=tr('Sources associées','Associated sources');details.append(summary);for(const s of c.sources){const link=document.createElement('a');link.href=s.url;link.textContent=s.title;const p=document.createElement('p');p.append(link);details.append(p);}article.append(details);}
     out.append(article);
