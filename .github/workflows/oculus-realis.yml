@@ -44,6 +44,22 @@ jobs:
         run: |
           OCULUS_QUESTIONS=benchmarks/oculus/questions.realis.v1.json node benchmarks/oculus/eval-dense.cjs diagnostica-corpus/assistant-corpus.json approved-e5/dense-index realis-dense.json
           node benchmarks/oculus/realis-report.cjs approved-e5/intelligentia-dense-report.json realis-dense.json realis-dispatch.json
+      - name: Install full site dependencies
+        run: sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-fra
+      - name: Build site and install exact measured E5 artifact
+        run: |
+          /usr/bin/python3 build.py
+          /usr/bin/python3 oculus_dense_promote.py site approved-e5/dense-index --required
+          bash artifex/prepare_cognitio.sh
+          npm install --prefix .validatio-test --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.56.1
+      - name: Real E5 browser inference and integrity failure path
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8768 --bind 127.0.0.1 --directory site >/tmp/realis-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8768/fr/ >/dev/null && break; sleep 1; done
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" node artifex/realis_browser.cjs
       - name: Retain final audit including unmet targets
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
