@@ -16,6 +16,7 @@ import substack_index
 import substack_media
 import substack_bibliotheca
 import substack_convergentia
+import substack_propagatio
 import lab_cases
 import discovery
 import research_pages
@@ -61,6 +62,7 @@ research=research_pages.load(root)
 substack_rows=substack_index.build(substack,substack_bodies,research,data['books'])
 data['substack_rows']=substack_rows
 substack_index.publish(out,substack_rows)
+substack_topics=substack_propagatio.publish(out,base,substack_rows)
 substack_media_map=substack_media.publish(root,out,substack_bodies)
 config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
 def h(s):return html.escape(str(s),quote=True)
@@ -68,7 +70,7 @@ def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab','notes/substack','notes/substack/bibliotheca','notes/substack/convergentia',*[substack_pages.route(x) for x in substack]]:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab','notes/substack','notes/substack/bibliotheca','notes/substack/convergentia',*[substack_propagatio.route(k) for k in substack_topics],*[substack_pages.route(x) for x in substack]]:(out/l/s).mkdir(parents=True,exist_ok=True)
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
@@ -104,6 +106,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
  oculus_scripts=(f'<script defer src="{link("oculus-cognition.js")}?v={versioned("oculus-cognition.js").split("=")[1]}"></script><script defer src="{link("oculus-console.js")}?v={versioned("oculus-console.js").split("=")[1]}"></script><script defer src="{link("oculus-guide.js")}?v={versioned("oculus-guide.js").split("=")[1]}"></script>' if not s else '')
  ld=json.dumps({'@context':'https://schema.org','@graph':schema},ensure_ascii=False).replace('<','\\u003c')
  social=f'<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(here)}"><meta property="og:type" content="{"book" if s.startswith("books/") else ("article" if s.startswith("notes/") else "website")}"><meta property="og:site_name" content="Lux Ferox"><meta property="og:locale" content="{"fr_FR" if l=="fr" else "en_US"}"><meta name="twitter:card" content="{"summary_large_image" if share_image else "summary"}">'
+ social+=f'<link rel="alternate" type="application/rss+xml" title="Lux Ferox RSS" href="{h(base+"substack-rss.xml")}"><link rel="alternate" type="application/feed+json" title="Lux Ferox JSON Feed" href="{h(base+"substack-feed.json")}">'
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">{"Contact atelier" if l=="fr" else "Workshop contact"}</a><a href="{link(l+"/legal")}">{"Mentions légales" if l=="fr" else "Legal notice"}</a><a href="{link(l+"/privacy")}">{"Confidentialité" if l=="fr" else "Privacy"}</a><a href="{link(l+"/about")}">{"À propos" if l=="fr" else "About"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>VERSION · v{h(idx["version"])}</small></footer>'
@@ -125,7 +128,7 @@ def cards(l,items,dir):
 for l in langs:
  fr=l=='fr'; d=out/l; label='français' if fr else 'English'; subtitle=config['subtitle'][l]
  hero=public_facade.home(l,d,local,author,motto,craft,data['books'],oculus.render(l,preview=bool(a.oculus_preview)),anatomia.illustration)
- hero+=f'<section class="section"><h2>{"Publications Substack" if fr else "Substack publications"}</h2><p><a class="button ghost" href="{h(local(d,l+"/notes/substack"))}">{"Consulter les publications" if fr else "Browse publications"} ↗</a></p></section>'
+ hero+=substack_propagatio.latest(l,substack_rows,d,local)
  page(l,'','François Mathieu — Artisanat, livres et recherche' if fr else 'François Mathieu — Craft, books and research',public_facade.description(l),hero,[person,{'@type':'WebSite','name':'Lux Ferox','url':url(l),'inLanguage':l,'publisher':{'@id':identity}},{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
  for x in sections:
   s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
@@ -141,6 +144,7 @@ for l in langs:
   elif s=='about':body+=f'<section class="section"><h2>{h(author["name"])}</h2><p>{h(author["bio"][l])}</p>{public_facade.author_intro(l,d,local)}<p><a href="{h(local(d,l+"/craft/profile"))}">{"Parcours professionnel" if fr else "Professional background"} ↗</a></p></section>'+external_section(l,{'research','craft','technology','archive'},'Sites et profils' if fr else 'Websites and profiles')+external_section(l,{'media'},'Médias externes' if fr else 'External media')+f'<section class="section"><h2>{"Ouvrages de l’auteur" if fr else "Author’s books"}</h2>{cards(l,[dict(b,slug="books/"+b["slug"]) for b in data["books"]],d)}</section>'
   elif s=='archives':body+=f'<section class="section"><a class="button" href="{local(d,"catalogue.json")}">Catalogue JSON ↗</a> <a class="button ghost" href="{h(author["profiles"][0])}">Substack ↗</a></section>'+external_section(l,{'archive'},'Ancien site' if fr else 'Former website')
   elif s=='craft':body+=commercia.overview(l,d,local)+f'<section class="section"><a class="button" href="{local(d,l+"/craft/gallery")}">{"Réalisations" if fr else "Portfolio"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/works")}">{"Fiches patrimoniales" if fr else "Heritage records"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/living-heritage")}">{"Patrimoine vivant" if fr else "Living heritage"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/profile")}">{"Parcours" if fr else "Background"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/contact")}">Contact ↗</a></section>'+craft_pages.render_home(l,craft,local,d)+discovery.hub(l,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
+  if s in ('research','library','ai','archives'):body+=substack_propagatio.research_links(l,substack_rows,d,local)
   page(l,s,x['title'][l],x['description'][l],body,[person])
  for t in craft['trades']:
   s='craft/'+t['slug']; d=out/l/s; title,desc=craft_seo.metadata(l,t)
@@ -207,7 +211,7 @@ for l in langs:
  s='notes/substack'; d=out/l/s
  title='Publications Substack' if fr else 'Substack publications'
  desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
- page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA ↗</a></p>'+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA ↗</a></p>'+substack_propagatio.feed_links(l,d,local)+substack_propagatio.topic_links(l,substack_topics,d,local)+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
  s='notes/substack/bibliotheca'; d=out/l/s
  title='Bibliothèque des références Substack' if fr else 'Substack reference library'
  desc='Identifiants, provenance et liens documentaires.' if fr else 'Identifiers, provenance and documentary links.'
@@ -218,6 +222,13 @@ for l in langs:
  title='Convergence documentaire' if fr else 'Documentary convergence'
  desc='Rapprochement des notices, identifiants et éditions entre plateformes.' if fr else 'Cross-platform records, identifiers and editions.'
  page(l,s,title,desc,intro(l,title,desc)+substack_convergentia.render(l,substack_convergence,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'Dataset','name':title,'description':desc,'distribution':{'@type':'DataDownload','encodingFormat':'application/json','contentUrl':base+'substack-convergentia.json'}}}])
+ for k,group in substack_topics.items():
+  s=substack_propagatio.route(k); d=out/l/s
+  label=substack_index.TOPICS[k][0 if fr else 1]
+  title=label+' — '+('Articles de François Mathieu' if fr else 'Articles by François Mathieu')
+  desc=(f'{len(group)} publications classées par thème dans le corpus Lux Ferox.' if fr else f'{len(group)} thematic publications in the Lux Ferox corpus.')
+  items=[{'@type':'ListItem','position':i,'url':row['url'],'name':row['title']} for i,row in enumerate(group,1)]
+  page(l,s,title,desc,intro(l,title,desc)+substack_propagatio.render_topic(l,k,group,d,local),[person,{'@type':'CollectionPage','name':title,'description':desc,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'ItemList','itemListElement':items}}])
  for article,row in zip(substack,substack_rows):
   s=substack_pages.route(article); d=out/l/s
   title=article['title']; desc=substack_pages.description(article)
@@ -226,7 +237,7 @@ for l in langs:
   schema['mainEntity']['keywords']=[substack_index.TOPICS[k][0 if fr else 1] for k in row['topics']]
   schema['mainEntity']['mentions']=[{'@type':'CreativeWork','url':ref['url']} for ref in row['references'] if ref['kind'] in ('doi','zenodo','ssrn','arxiv')]
   schema['relatedLink']=[url(l,'notes/substack/bibliotheca'),*[url(l,'books/'+slug) for slug in row['related_books']]]
-  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_media.rewrite(substack_bodies.get(article['id']),substack_media_map,d,local))+substack_index.related(l,row,d,local,research,data['books']),[schema])
+  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_media.rewrite(substack_bodies.get(article['id']),substack_media_map,d,local))+substack_index.related(l,row,d,local,research,data['books'])+substack_propagatio.article_topics(l,row,substack_topics,d,local),[schema])
   # Both interfaces show the same original article; prefer the original publisher as canonical.
   target=d/'index.html'; markup=target.read_text(encoding='utf-8')
   markup=markup.replace(f'<link rel="canonical" href="{h(url(l,s))}">',f'<link rel="canonical" href="{h(article["url"])}">')
@@ -248,7 +259,7 @@ for l in langs:
   breadcrumb={'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Lux Ferox','item':url(l)},{'@type':'ListItem','position':2,'name':'Livres' if fr else 'Books','item':url(l,'books')},{'@type':'ListItem','position':3,'name':title,'item':url(l,s)}]}
   nav=f'<nav aria-label="{"Fil d’Ariane" if fr else "Breadcrumb"}"><a href="{h(local(d,l))}">Lux Ferox</a> / <a href="{h(local(d,l+"/books"))}">{"Livres" if fr else "Books"}</a> / {h(title)}</nav>'
   authorline=f'<p class="muted">{"Auteur" if fr else "Author"} : <a href="{h(local(d,l+"/about"))}">{h(author["name"])}</a></p>'
-  page(l,s,title,b.get('seo_description',b['description'])[l],nav+intro(l,title,b['description'][l])+authorline+body,[person,schema,breadcrumb],b.get('_published_covers',{}).get(l))
+  page(l,s,title,b.get('seo_description',b['description'])[l],nav+intro(l,title,b['description'][l])+authorline+body+substack_propagatio.reciprocal(l,substack_rows,d,local,b['slug']),[person,schema,breadcrumb],b.get('_published_covers',{}).get(l))
 (out/'404.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0F0E0C"><title>404 — Page introuvable | Lux Ferox</title><link rel="icon" href="{base}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}style.css?v={versioned('style.css').split('=')[1]}"></head><body><a class="skip" href="#content">Aller au contenu</a><header><a class="brand" href="{base}fr/"><span class="mark">✶</span>LUX FEROX</a><a class="lang" href="{base}en/">EN</a></header><main id="content" class="gateway"><span class="kicker">ERREUR 404 / PAGE NOT FOUND</span><h1>Cette page n’existe plus.</h1><p>Le portail reste accessible par ses quatre parcours principaux.</p><div class="actions"><a class="button" href="{url('fr')}">Accueil</a><a class="button ghost" href="{url('fr','craft')}">Atelier</a><a class="button ghost" href="{url('fr','books')}">Livres</a><a class="button ghost" href="{url('fr','research')}">Recherche</a></div><p><a href="{url('en')}">English homepage</a></p></main><footer><strong>LUX FEROX</strong><a href="{url('fr','craft/contact')}">Contact</a></footer></body></html>''',encoding='utf-8')
 (out/'index.html').write_text(public_facade.gateway(base,url,motto,versioned('style.css').split('=')[1]),encoding='utf-8')
 for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json','notes.json']:(out/f).write_bytes((root/f).read_bytes())
@@ -260,7 +271,10 @@ for l in langs:
  body+=f'<section class="section"><h2>Substack / corpus éditorial</h2><p><a href="{h(local(out/l/"miners","substack-miners.json"))}">MINERS · JSON</a> · <a href="{h(local(out/l/"miners",l+"/notes/substack"))}">Substack</a></p></section>'
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 with (out/'llms.txt').open('a',encoding='utf-8') as stream:
- stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n- [Bibliotheca]('+base+'substack-bibliotheca.json)\n- [Convergentia]('+base+'substack-convergentia.json)\n')
+ stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n- [Bibliotheca]('+base+'substack-bibliotheca.json)\n- [Convergentia]('+base+'substack-convergentia.json)\n- [RSS]('+base+'substack-rss.xml)\n- [JSON Feed]('+base+'substack-feed.json)\n- [Propagation audit]('+base+'substack-propagatio.json)\n')
+ for l in langs:
+  for k in substack_topics:
+   stream.write('- ['+substack_index.TOPICS[k][0 if l=='fr' else 1]+']('+url(l,substack_propagatio.route(k))+')\n')
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
 craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
@@ -268,6 +282,7 @@ whip_editorial.audit(out,urls,base)
 commercia.audit(out,urls,base)
 navigatio.audit(out,urls,base)
 public_facade.audit(out)
+substack_propagatio.audit(out,base,substack_rows,substack_topics)
 research_pages.manifest(out,idx['version'])
 library_pages.validate(out,library_index)
 for p in assistant_corpus['passages']:
@@ -298,6 +313,7 @@ print('PASS: bilingual craft enquiry and project indexing checks.')
 assert all(u in urls for u in gallery_images)
 print(f'PASS: {sum(map(len,gallery_images.values()))} image sitemap associations.')
 ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
+substack_propagatio.audit_sitemap(out/'sitemap.xml',base,substack_topics)
 shutil.copytree(root/'artifex'/'cognitio',out/'cognitio',dirs_exist_ok=True)
 import subprocess,sys
 memoria_dir=out/'memoria'; memoria_dir.mkdir(exist_ok=True)
@@ -335,5 +351,5 @@ print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN ch
 oculus.selftest()
 integratio.audit(out)
 # Release proof binds the exact generated artifact to the CI revision.
-release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','fr/notes/substack/index.html','en/notes/substack/index.html']
+release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')

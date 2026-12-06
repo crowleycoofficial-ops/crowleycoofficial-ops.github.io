@@ -27,3 +27,7 @@ BIBLIOTHECA reuses only explicitly publication-approved local PDF editions whose
 ## SUBSTACK IV — CONVERGENTIA
 
 Unified typed cross-platform catalogue from Substack, existing research notices (including Zenodo index and SSRN), book catalogue, approved local PDF editions and the BIBLIOTHECA reference graph. Strong shared identifiers group records without destructive merging; exact title matches are review candidates. The graph includes OCULUS passage counts and MINERS exchange IDs, not claims that remote ingestion has occurred. Existing collective repository index URLs do not identify individual Zenodo publications. All records retain their original scope and versions. No new external binary downloads in this phase.
+
+## SUBSTACK V — PROPAGATIO
+
+Public RSS 2.0 and JSON Feed 1.1, original publication URL as stable identifier, calendar-day precision retained, metadata only, no duplicate language items. Feed autodiscovery on generated pages. Crawlable FR/EN thematic hubs require at least three source records; the original Substack article remains canonical, mirrors excluded from sitemap. Reciprocal book links are explicitly thematic; research/library/AI/archive hubs link to the corpus and bibliographic graph. Local build audits feed order, canonical URLs, and sitemap uniqueness. No social account posting or search engine submission is implied. Discovery is not guaranteed indexing or traffic. Six-hour refresh remains the existing Pages schedule.

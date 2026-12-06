@@ -31,6 +31,22 @@ class SubstackTests(unittest.TestCase):
             row["publication_status"]="pending"
             (root/"index.json").write_text(json.dumps({"entries":[{"sha256":digest,"records":[row]}]}))
             self.assertEqual(b.approved_pdf_links(out),{})
+    def test_propagatio_feeds_and_topics(self):
+        import json, pathlib, tempfile, xml.etree.ElementTree as ET
+        import substack_propagatio as p
+        rows=[dict(id="substack-"+str(i),url=s.SOURCE+"/p/fixture-"+str(i),route="notes/substack/substack-"+str(i),title="Example & science",description="Original metadata only",date="2026-01-0"+str(i+1),topics=["science","ai"] if i==0 else ["science"],coverage="full-text",language="und",text="DO NOT COPY BODY") for i in range(3)]
+        with tempfile.TemporaryDirectory() as temp:
+            out=pathlib.Path(temp)
+            groups=p.publish(out,"https://example.test/",rows)
+            self.assertEqual(list(groups),["science"])
+            feed=json.loads((out/"substack-feed.json").read_text())
+            self.assertEqual([x["id"] for x in feed["items"]],[x["url"] for x in reversed(rows)])
+            self.assertNotIn("DO NOT COPY BODY",str(feed))
+            self.assertNotIn("date_published",feed["items"][0])
+            self.assertEqual(feed["items"][0]["_lux_ferox"]["date_precision"],"day")
+            rss=ET.parse(out/"substack-rss.xml")
+            self.assertEqual(len(rss.findall("./channel/item")),3)
+            self.assertEqual(rss.findtext("./channel/item/title"),"Example & science")
     def test_convergence_preserves_editions(self):
         import substack_convergentia as c
         source="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234"
