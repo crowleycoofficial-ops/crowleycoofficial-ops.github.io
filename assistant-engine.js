@@ -20,15 +20,27 @@ function createIndex(payload,lang='fr'){
  const avg=docs.reduce((n,d)=>n+d.bodyTokens.length,0)/Math.max(1,docs.length);
  return {docs,avg,lang};
 }
-function search(index,question,kind='',limit=4){
+function search(index,question,kind='',limit=4,options={}){
  const {docs,avg}=index;
- const query=[...new Set(tokens(question))].slice(0,32);
+ const requestWords=new Set('explique expliquer expliquez presenter presente presentez parle parlez documente documenter organise organisee organisees organises organised organized organisation description decrire tell describe explain really reellement'.split(' '));
+ const query=[...new Set(tokens(question).filter(t=>!options.focused||!requestWords.has(t)))].slice(0,32);
  if(!query.length)return {status:'empty',results:[],terms:query};
  const groups=query.map(variants);
- const idf=groups.map(g=>Math.log(1+(docs.length-docs.filter(d=>occurrences(d.head,g)+occurrences(d.bodyTokens,g)>0).length+.5)/(docs.filter(d=>occurrences(d.head,g)+occurrences(d.bodyTokens,g)>0).length+.5)));
+ const df=groups.map(g=>docs.filter(d=>occurrences(d.head,g)+occurrences(d.bodyTokens,g)>0).length);
+ const idf=df.map(n=>Math.log(1+(docs.length-n+.5)/(n+.5)));
+ // Focused retrieval retains the rarest indexed subject term and all explicit numeric identifiers.
+ // This prevents a generic trade term from admitting dossiers about unrelated places.
+ const anchors=[];
+ if(options.focused){
+  for(let i=0;i<query.length;i++)if(/^\d+$/.test(query[i])){if(!df[i])return {status:'no-match',results:[],terms:query};anchors.push(i);}
+  const candidates=df.map((n,i)=>({n,i})).filter(x=>x.n>0&&!/^\d+$/.test(query[x.i])).sort((a,b)=>a.n-b.n||a.i-b.i);
+  if(candidates.length>1&&candidates[0].n<=Math.max(3,docs.length*.05))anchors.push(candidates[0].i);
+  if(!candidates.length&&!anchors.length)return {status:'no-match',results:[],terms:query};
+ }
  const ranked=[];
  for(const d of docs){
   if(kind&&d.p.kind!==kind)continue;
+  if(anchors.some(i=>!occurrences(d.head,groups[i])&&!occurrences(d.bodyTokens,groups[i])))continue;
   let score=0,matched=0,headHits=0;
   groups.forEach((g,i)=>{const a=occurrences(d.head,g),b=occurrences(d.bodyTokens,g);if(a||b){matched++;if(a)headHits++;const tf=b+3*a;score+=idf[i]*(tf*2.2)/(tf+1.2*(.35+.65*d.bodyTokens.length/Math.max(1,avg)));}});
   const coverage=matched/query.length;

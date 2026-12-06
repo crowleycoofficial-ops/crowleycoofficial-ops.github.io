@@ -135,7 +135,11 @@ const base='http://127.0.0.1:8768/';
   }
   await input.fill(lang==='fr'?'Quel est son parcours professionnel ?':'What is his professional background?');
   await panel.locator('[data-oculus-form] button').click();
-  await answer.locator('article a[href^="craft/profile/"]').first().waitFor();
+  await answer.locator('article a[href^="craft/profile/#career-"]').first().waitFor();
+  assert.ok(await answer.locator('article a[href^="craft/profile/#career-"]').count()>3);
+  await input.fill(lang==='fr'?'Que sais-tu réellement faire ?':'What are your capabilities?');
+  await panel.locator('[data-oculus-form] button').click();
+  await answer.locator('a[href="ai/assistant/"]').waitFor();
   await input.fill(lang==='fr'?'borne de Landauer':'Landauer bound');
   await panel.locator('[data-oculus-form] button').click();
   await answer.locator('article blockquote').first().waitFor();

@@ -119,18 +119,20 @@
  function retrieve(index,q,lang,engine){
   if(!index||!engine)return null;
   const fr=lang==='fr',t=norm(q).replace(/[^a-z0-9]+/g,' ').trim();
-  const profile=/\b(francois mathieu|createur|creator|parcours professionnel|career|metiers maitrise|domaines d expertise|professional background)\b/.test(t);
-  let query=q,kind='';
-  if(profile){
-   kind='profile';
-   if(/\b(formation|education|diplome|degree)\b/.test(t))query=fr?'Formation François Mathieu':'Education François Mathieu';
-   else if(/\b(metiers|expertise|skills|crafts)\b/.test(t))query=fr?'Pratique métiers art expertise':'Arts crafts practice expertise';
-   else if(/\b(parcours|career|professionnel|professional|experience)\b/.test(t))query=fr?'François Mathieu parcours professionnel':'François Mathieu professional background';
-   else query='François Mathieu';
+  const profile=/\b(francois mathieu|createur|creator|parcours(?: professionnel)?|career|metiers maitrise|domaines d expertise|professional background|skills|formation de l auteur)\b/.test(t);
+  const doc=(p,excerpt)=>({title:p.title[lang],excerpt,path:p.route+'/'+(p.anchor?'#'+p.anchor:''),status:p.status?.[lang]||'',context:p.context?.[lang]||'',sources:p.sources});
+  const result=(text,documents)=>({state:'documentary',clip:null,links:[],text,documents});
+  if(profile&&!/\b(livres?|ouvrages?|books?|publications?|recherches?|research)\b/.test(t)){
+   let prefix='author-profile',label=fr?'Présentation de François Mathieu, d’après son profil public.':'François Mathieu’s introduction, from his public profile.';
+   if(/\b(formation|education|diplome|degree|studies)\b/.test(t)){prefix='author-education';label=fr?'Formation déclarée :':'Reported education:';}
+   else if(/\b(metiers|expertise|skills|crafts|competences)\b/.test(t)){prefix='author-skill-';label=fr?'Domaines de compétence documentés dans le profil public :':'Areas of expertise documented in the public profile:';}
+   else if(/\b(parcours|career|professionnel|professional|experience)\b/.test(t)){prefix='author-career-';label=fr?'Chronologie professionnelle déclarée par l’auteur :':'Author-reported professional timeline:';}
+   const records=index.docs.filter(d=>d.p.id===prefix||d.p.id.startsWith(prefix));
+   if(records.length)return result(label,records.map(d=>doc(d.p,d.body)));
   }
-  const r=engine.search(index,query,kind,3);
+  const r=engine.search(index,q,'',3,{focused:true});
   if(!r.results.length)return null;
-  return {state:'documentary',clip:null,links:[],text:r.status==='partial'?(fr?'Correspondances partielles : voici des extraits, pas une réponse complète.':'Partial matches: excerpts, not a complete answer.'):(fr?'Passages du corpus public :':'Passages from the public corpus:'),documents:r.results.map(x=>({title:x.p.title[lang],excerpt:x.excerpt,path:x.p.route+'/'+(x.p.anchor?'#'+x.p.anchor:''),status:x.p.status?.[lang]||'',context:x.p.context?.[lang]||'',sources:x.p.sources}))};
+  return result(r.status==='partial'?(fr?'Correspondances partielles : voici des extraits, pas une réponse complète.':'Partial matches: excerpts, not a complete answer.'):(fr?'Passages du corpus public :':'Passages from the public corpus:'),r.results.map(x=>doc(x.p,x.excerpt)));
  }
  const api={catalogue,answer,retrieve,createSession,voiceBank:()=>JSON.parse(JSON.stringify(lines))};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}

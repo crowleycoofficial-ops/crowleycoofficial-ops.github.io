@@ -875,3 +875,12 @@ header .lf-nav-toggle:focus-visible,header .lf-nav-group>summary:focus-visible,h
 .public-hero .oculus-art{display:block;width:100%;height:auto;}
 .public-hero [data-oculus-answer]{max-height:23rem;overflow:auto;overflow-wrap:anywhere;}
 @media(max-width:850px){.public-hero{grid-template-columns:minmax(0,1fr);gap:.4rem;}.public-hero .public-oculus{padding-top:0;}.public-hero .hero-art{max-width:560px;margin:.65rem auto 0;}}
+
+/* Keep whole technical engravings visible; compact routes on wide desktop. */
+.public-path-art{aspect-ratio:2.4/1;}
+.public-path[data-public-path="research"] .public-path-art img,.public-path[data-public-path="technology"] .public-path-art img{object-fit:contain;object-position:center;}
+@media(min-width:1180px){.public-path-grid{grid-template-columns:repeat(4,minmax(0,1fr));}.public-path-art{aspect-ratio:1.75/1;}.public-path-copy{padding:.85rem 1rem;}.public-path-copy h2{font-size:1.12rem;}}
+@media(max-width:600px){.public-path-art{aspect-ratio:2.4/1;}}
+.public-hero [data-oculus-answer] article{margin:.65rem 0;padding:.65rem 0;border-top:1px solid var(--line);}
+.public-hero [data-oculus-answer] article h3{margin:.15rem 0;font:600 1rem/1.35 system-ui,sans-serif;}
+.public-hero [data-oculus-answer] article blockquote{margin:.5rem 0;overflow-wrap:anywhere;}

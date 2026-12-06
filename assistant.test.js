@@ -402,3 +402,25 @@ test('OCULUS retrieves verified public author and technical passages',()=>{
   assert.equal(G.retrieve(index,'xyzzy plover',l,E),null);
  }
 });
+
+test('OCULUS visitor feedback: complete career, expertise, focused Sheffield, capabilities and abstention',()=>{
+ const G=require('./oculus-guide.js'),E=require('./assistant-engine.js'),C=require('./oculus-console.js');
+ const profile=JSON.parse(fs.readFileSync('site/craft-profile.json','utf8'));
+ for(const l of ['fr','en']){
+  const index=E.createIndex(payload,l),f=l==='fr';
+  const career=G.retrieve(index,f?'Quel est son parcours professionnel ?':'What is his professional background?',l,E);
+  assert.equal(career.documents.length,profile.experience.length);
+  assert.deepEqual(career.documents.map(x=>x.path),profile.experience.map(x=>'craft/profile/#career-'+x.id));
+  const skills=G.retrieve(index,f?'Quels métiers maîtrise-t-il ?':'What skills does he have?',l,E);
+  assert.equal(skills.documents.length,profile.expertise.length);
+  const sheffield=G.retrieve(index,f?'Comment la taillanderie de Sheffield était-elle organisée ?':'How was the Sheffield tool industry organised?',l,E);
+  assert.ok(sheffield?.documents.length);
+  assert.ok(sheffield.documents.every(x=>E.norm(x.title+' '+x.excerpt+' '+x.context).includes('sheffield')));
+  const carter=G.retrieve(index,f?'Que documente le dossier Carter 333 ?':'What does Carter file 333 document?',l,E);
+  assert.ok(carter?.documents.some(x=>x.excerpt.includes('333')));
+  const landauer=G.retrieve(index,f?'Explique-moi la borne de Landauer.':'Explain the Landauer bound.',l,E);
+  assert.ok(landauer?.documents.some(x=>x.excerpt.includes('Landauer')));
+  assert.equal(G.retrieve(index,f?'Que sais-tu de la planète Zorblax 742 ?':'What do you know about planet Zorblax 742?',l,E),null);
+  assert.ok(C.respond(f?'Que sais-tu réellement faire ?':'What are your capabilities?',l,null,[])?.links.some(x=>x.path==='ai/assistant/'));
+ }
+});

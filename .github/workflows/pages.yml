@@ -47,23 +47,38 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+      - name: Hash spoken lines only
+        id: voice-inputs
+        run: |
+          echo "digest=$(node -e 'process.stdout.write(JSON.stringify(require("./oculus-guide.js").voiceBank()))' | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         id: vox
         with:
           path: vox-siren
-          key: vox-siren-v1-${{ runner.os }}-${{ hashFiles('oculus-guide.js', 'artifex/vox_siren.py', 'artifex/verify_vox.py', '.github/workflows/pages.yml') }}
+          key: vox-siren-v2-${{ runner.os }}-${{ steps.voice-inputs.outputs.digest }}-${{ hashFiles('artifex/vox_siren.py', 'artifex/verify_vox.py') }}
+          restore-keys: |
+            vox-siren-v1-Linux-84e2ce4489731f8c17df7bc88e6c11cc8359b562b5594972e9ea4a45fadcf8ba
+      - name: Verify reusable audio before deciding to regenerate
+        id: voice-check
+        run: |
+          if python3 artifex/verify_vox.py vox-siren; then
+            echo "valid=true" >> "$GITHUB_OUTPUT"
+          else
+            rm -rf vox-siren
+            echo "valid=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
-        if: steps.vox.outputs.cache-hit != 'true'
+        if: steps.voice-check.outputs.valid != 'true'
         with:
           python-version: '3.12'
       - name: Install CPU voice tools
-        if: steps.vox.outputs.cache-hit != 'true'
+        if: steps.voice-check.outputs.valid != 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends espeak-ng libsndfile1 ffmpeg
           python -m pip install 'kokoro-onnx==0.5.0' 'misaki-fork[en]' soundfile scipy
       - name: Generate SIREN voice bank
-        if: steps.vox.outputs.cache-hit != 'true'
+        if: steps.voice-check.outputs.valid != 'true'
         env:
           OMP_NUM_THREADS: '2'
         run: |
