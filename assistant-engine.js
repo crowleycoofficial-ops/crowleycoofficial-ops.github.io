@@ -71,6 +71,11 @@ function search(index,question,kind='',limit=4,options={}){
  const active=entries.filter(x=>x.hits.size),ignored=entries.filter(x=>!x.hits.size).map(x=>x.term);
  const fail=()=>({status:'no-match',results:[],terms:query,ignored});
  if(!active.length)return fail();
+ // A stated fictional or nonexistent referent is not evidence that it is covered.
+ // Known fictional subjects remain searchable; unknown distinguishing words require abstention.
+ const fictional=/\b(?:ficti(?:f|fs|ve|ves|onal|tious)|imaginaire?s?|imaginary|inexistant(?:e|es|s)?|nonexistent|invent(?:ed|e|ee|es|ees))\b/;
+ const qualifiers=new Set(['fictif','fictifs','fictive','fictives','fictional','fictitious','imaginaire','imaginaires','imaginary','inexistant','inexistante','inexistants','inexistantes','nonexistent','invented','invente','inventee','inventes','inventees']);
+ if(options.focused&&fictional.test(norm(question))&&ignored.some(t=>!qualifiers.has(t)))return fail();
  // Explicit numeric references cannot be silently ignored. Protect multi-part identifiers.
  const numeric=entries.filter(e=>/^\d+$/.test(e.term));
  if(options.focused&&numeric.some(e=>!e.hits.size))return fail();
