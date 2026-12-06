@@ -7,13 +7,10 @@ const SITE='https://crowleycoofficial-ops.github.io';
 const CANDIDATE='groq-gpt-oss';
 const approved=Object.freeze({"lf-not-009-1":{"path":"notes/entropie-information/#part-1","version":"1.0"},"lf-not-009-2":{"path":"notes/entropie-information/#part-2","version":"1.0"},"lf-not-009-3":{"path":"notes/entropie-information/#part-3","version":"1.0"},"lf-not-013-1":{"path":"notes/metrologie-incertitudes/#part-1","version":"1.0"},"lf-not-013-2":{"path":"notes/metrologie-incertitudes/#part-2","version":"1.0"},"lf-not-013-3":{"path":"notes/metrologie-incertitudes/#part-3","version":"1.0"},"lf-not-014-1":{"path":"notes/echantillonnage-repliement/#part-1","version":"1.0"},"lf-not-014-2":{"path":"notes/echantillonnage-repliement/#part-2","version":"1.0"},"lf-not-014-3":{"path":"notes/echantillonnage-repliement/#part-3","version":"1.0"},"lf-not-017-1":{"path":"notes/vecteurs-tests-reproductibilite/#part-1","version":"1.0"},"lf-not-017-2":{"path":"notes/vecteurs-tests-reproductibilite/#part-2","version":"1.0"},"lf-not-017-3":{"path":"notes/vecteurs-tests-reproductibilite/#part-3","version":"1.0"},"lf-not-018-1":{"path":"notes/verification-formelle-distribuee/#part-1","version":"1.0"},"lf-not-018-2":{"path":"notes/verification-formelle-distribuee/#part-2","version":"1.0"},"lf-not-018-3":{"path":"notes/verification-formelle-distribuee/#part-3","version":"1.0"},"lf-not-019-1":{"path":"notes/archives-analyse-quantitative/#part-1","version":"1.0"},"lf-not-019-2":{"path":"notes/archives-analyse-quantitative/#part-2","version":"1.0"},"lf-not-019-3":{"path":"notes/archives-analyse-quantitative/#part-3","version":"1.0"},"lf-not-020-1":{"path":"notes/chronologies-graphes-institutionnels/#part-1","version":"1.0"},"lf-not-020-2":{"path":"notes/chronologies-graphes-institutionnels/#part-2","version":"1.0"},"lf-not-020-3":{"path":"notes/chronologies-graphes-institutionnels/#part-3","version":"1.0"},"lf-not-021-1":{"path":"notes/optique-resolution-instrumentale/#part-1","version":"1.0"},"lf-not-021-2":{"path":"notes/optique-resolution-instrumentale/#part-2","version":"1.0"},"lf-not-021-3":{"path":"notes/optique-resolution-instrumentale/#part-3","version":"1.0"},"lf-not-022-1":{"path":"notes/statistiques-hypotheses-refutabilite/#part-1","version":"1.0"},"lf-not-022-2":{"path":"notes/statistiques-hypotheses-refutabilite/#part-2","version":"1.0"},"lf-not-022-3":{"path":"notes/statistiques-hypotheses-refutabilite/#part-3","version":"1.0"},"lf-not-023-1":{"path":"notes/microscopie-conservation/#part-1","version":"1.0"},"lf-not-023-2":{"path":"notes/microscopie-conservation/#part-2","version":"1.0"},"lf-not-023-3":{"path":"notes/microscopie-conservation/#part-3","version":"1.0"},"lf-not-024-1":{"path":"notes/viscoelasticite-vieillissement/#part-1","version":"1.0"},"lf-not-024-2":{"path":"notes/viscoelasticite-vieillissement/#part-2","version":"1.0"},"lf-not-024-3":{"path":"notes/viscoelasticite-vieillissement/#part-3","version":"1.0"},"lf-not-025-1":{"path":"notes/thermodynamique-information-landauer/#part-1","version":"1.0"},"lf-not-025-2":{"path":"notes/thermodynamique-information-landauer/#part-2","version":"1.0"},"lf-not-025-3":{"path":"notes/thermodynamique-information-landauer/#part-3","version":"1.0"},"lf-not-026-1":{"path":"notes/complexite-energie-calcul/#part-1","version":"1.0"},"lf-not-026-2":{"path":"notes/complexite-energie-calcul/#part-2","version":"1.0"},"lf-not-026-3":{"path":"notes/complexite-energie-calcul/#part-3","version":"1.0"},"lf-not-028-1":{"path":"notes/economie-recherche-industrie/#part-1","version":"1.0"},"lf-not-028-2":{"path":"notes/economie-recherche-industrie/#part-2","version":"1.0"},"lf-not-028-3":{"path":"notes/economie-recherche-industrie/#part-3","version":"1.0"},"lf-not-033-1":{"path":"notes/graphes-systemes-distribues/#part-1","version":"1.0"},"lf-not-033-2":{"path":"notes/graphes-systemes-distribues/#part-2","version":"1.0"},"lf-not-033-3":{"path":"notes/graphes-systemes-distribues/#part-3","version":"1.0"},"lf-not-034-1":{"path":"notes/automates-cellulaires-dynamique/#part-1","version":"1.0"},"lf-not-034-2":{"path":"notes/automates-cellulaires-dynamique/#part-2","version":"1.0"},"lf-not-034-3":{"path":"notes/automates-cellulaires-dynamique/#part-3","version":"1.0"},"lf-not-035-1":{"path":"notes/diffusion-technologique-logistique/#part-1","version":"1.0"},"lf-not-035-2":{"path":"notes/diffusion-technologique-logistique/#part-2","version":"1.0"},"lf-not-035-3":{"path":"notes/diffusion-technologique-logistique/#part-3","version":"1.0"},"lf-not-037-1":{"path":"notes/simulation-optique-refraction/#part-1","version":"1.0"},"lf-not-037-2":{"path":"notes/simulation-optique-refraction/#part-2","version":"1.0"},"lf-not-037-3":{"path":"notes/simulation-optique-refraction/#part-3","version":"1.0"},"lf-not-038-1":{"path":"notes/donnees-synthetiques-validation/#part-1","version":"1.0"},"lf-not-038-2":{"path":"notes/donnees-synthetiques-validation/#part-2","version":"1.0"},"lf-not-038-3":{"path":"notes/donnees-synthetiques-validation/#part-3","version":"1.0"},"lf-not-040-1":{"path":"notes/patrimoine-numerisation-3d/#part-1","version":"1.0"},"lf-not-040-2":{"path":"notes/patrimoine-numerisation-3d/#part-2","version":"1.0"},"lf-not-040-3":{"path":"notes/patrimoine-numerisation-3d/#part-3","version":"1.0"},"lf-not-041-1":{"path":"notes/banc-essai-integrite/#part-1","version":"1.0"},"lf-not-041-2":{"path":"notes/banc-essai-integrite/#part-2","version":"1.0"},"lf-not-041-3":{"path":"notes/banc-essai-integrite/#part-3","version":"1.0"},"lf-not-042-1":{"path":"notes/artefacts-reproductibles/#part-1","version":"1.0"},"lf-not-042-2":{"path":"notes/artefacts-reproductibles/#part-2","version":"1.0"},"lf-not-042-3":{"path":"notes/artefacts-reproductibles/#part-3","version":"1.0"},"lf-not-043-1":{"path":"notes/bibliometrie-distributions/#part-1","version":"1.0"},"lf-not-043-2":{"path":"notes/bibliometrie-distributions/#part-2","version":"1.0"},"lf-not-043-3":{"path":"notes/bibliometrie-distributions/#part-3","version":"1.0"},"lf-not-044-1":{"path":"notes/scientometrie-identifiants/#part-1","version":"1.0"},"lf-not-044-2":{"path":"notes/scientometrie-identifiants/#part-2","version":"1.0"},"lf-not-044-3":{"path":"notes/scientometrie-identifiants/#part-3","version":"1.0"},"lf-not-045-1":{"path":"notes/incertitude-covariance/#part-1","version":"1.0"},"lf-not-045-2":{"path":"notes/incertitude-covariance/#part-2","version":"1.0"},"lf-not-045-3":{"path":"notes/incertitude-covariance/#part-3","version":"1.0"},"lf-not-046-1":{"path":"notes/residus-comparaison-modeles/#part-1","version":"1.0"},"lf-not-046-2":{"path":"notes/residus-comparaison-modeles/#part-2","version":"1.0"},"lf-not-046-3":{"path":"notes/residus-comparaison-modeles/#part-3","version":"1.0"},"lf-not-047-1":{"path":"notes/metrologie-patrimoniale-echelle/#part-1","version":"1.0"},"lf-not-047-2":{"path":"notes/metrologie-patrimoniale-echelle/#part-2","version":"1.0"},"lf-not-047-3":{"path":"notes/metrologie-patrimoniale-echelle/#part-3","version":"1.0"},"lf-not-048-1":{"path":"notes/jumeaux-numeriques-conservation/#part-1","version":"1.0"},"lf-not-048-2":{"path":"notes/jumeaux-numeriques-conservation/#part-2","version":"1.0"},"lf-not-048-3":{"path":"notes/jumeaux-numeriques-conservation/#part-3","version":"1.0"},"lf-not-049-1":{"path":"notes/profilage-comptage-operations/#part-1","version":"1.0"},"lf-not-049-2":{"path":"notes/profilage-comptage-operations/#part-2","version":"1.0"},"lf-not-049-3":{"path":"notes/profilage-comptage-operations/#part-3","version":"1.0"},"lf-not-050-1":{"path":"notes/validation-arithmetique-exacte/#part-1","version":"1.0"},"lf-not-050-2":{"path":"notes/validation-arithmetique-exacte/#part-2","version":"1.0"},"lf-not-050-3":{"path":"notes/validation-arithmetique-exacte/#part-3","version":"1.0"},"lf-not-051-1":{"path":"notes/series-temporelles-publications/#part-1","version":"1.0"},"lf-not-051-2":{"path":"notes/series-temporelles-publications/#part-2","version":"1.0"},"lf-not-051-3":{"path":"notes/series-temporelles-publications/#part-3","version":"1.0"},"lf-not-052-1":{"path":"notes/flux-citations-documentaires/#part-1","version":"1.0"},"lf-not-052-2":{"path":"notes/flux-citations-documentaires/#part-2","version":"1.0"},"lf-not-052-3":{"path":"notes/flux-citations-documentaires/#part-3","version":"1.0"},"lf-not-053-1":{"path":"notes/spectre-discret-son-synthetique/#part-1","version":"1.0"},"lf-not-053-2":{"path":"notes/spectre-discret-son-synthetique/#part-2","version":"1.0"},"lf-not-053-3":{"path":"notes/spectre-discret-son-synthetique/#part-3","version":"1.0"},"lf-not-054-1":{"path":"notes/parseval-validation-spectrale/#part-1","version":"1.0"},"lf-not-054-2":{"path":"notes/parseval-validation-spectrale/#part-2","version":"1.0"},"lf-not-054-3":{"path":"notes/parseval-validation-spectrale/#part-3","version":"1.0"},"lf-not-055-1":{"path":"notes/calibration-virtuelle-mire/#part-1","version":"1.0"},"lf-not-055-2":{"path":"notes/calibration-virtuelle-mire/#part-2","version":"1.0"},"lf-not-055-3":{"path":"notes/calibration-virtuelle-mire/#part-3","version":"1.0"},"lf-not-056-1":{"path":"notes/serie-climatique-conservation/#part-1","version":"1.0"},"lf-not-056-2":{"path":"notes/serie-climatique-conservation/#part-2","version":"1.0"},"lf-not-056-3":{"path":"notes/serie-climatique-conservation/#part-3","version":"1.0"},"lf-not-057-1":{"path":"notes/validation-croisee-regression/#part-1","version":"1.0"},"lf-not-057-2":{"path":"notes/validation-croisee-regression/#part-2","version":"1.0"},"lf-not-057-3":{"path":"notes/validation-croisee-regression/#part-3","version":"1.0"},"lf-not-058-1":{"path":"notes/tracabilite-calcul-artefacts/#part-1","version":"1.0"},"lf-not-058-2":{"path":"notes/tracabilite-calcul-artefacts/#part-2","version":"1.0"},"lf-not-058-3":{"path":"notes/tracabilite-calcul-artefacts/#part-3","version":"1.0"},"lf-not-059-1":{"path":"notes/synthese-bibliometrique-couverture/#part-1","version":"1.0"},"lf-not-059-2":{"path":"notes/synthese-bibliometrique-couverture/#part-2","version":"1.0"},"lf-not-059-3":{"path":"notes/synthese-bibliometrique-couverture/#part-3","version":"1.0"},"lf-not-060-1":{"path":"notes/provenance-relations-documentaires/#part-1","version":"1.0"},"lf-not-060-2":{"path":"notes/provenance-relations-documentaires/#part-2","version":"1.0"},"lf-not-060-3":{"path":"notes/provenance-relations-documentaires/#part-3","version":"1.0"},"lf-not-061-1":{"path":"notes/robustesse-statistique-mediane/#part-1","version":"1.0"},"lf-not-061-2":{"path":"notes/robustesse-statistique-mediane/#part-2","version":"1.0"},"lf-not-061-3":{"path":"notes/robustesse-statistique-mediane/#part-3","version":"1.0"},"lf-not-062-1":{"path":"notes/biais-donnees-manquantes/#part-1","version":"1.0"},"lf-not-062-2":{"path":"notes/biais-donnees-manquantes/#part-2","version":"1.0"},"lf-not-062-3":{"path":"notes/biais-donnees-manquantes/#part-3","version":"1.0"},"lf-not-063-1":{"path":"notes/conservation-integrite-numerique/#part-1","version":"1.0"},"lf-not-063-2":{"path":"notes/conservation-integrite-numerique/#part-2","version":"1.0"},"lf-not-063-3":{"path":"notes/conservation-integrite-numerique/#part-3","version":"1.0"},"lf-not-064-1":{"path":"notes/archivage-scientifique-versions/#part-1","version":"1.0"},"lf-not-064-2":{"path":"notes/archivage-scientifique-versions/#part-2","version":"1.0"},"lf-not-064-3":{"path":"notes/archivage-scientifique-versions/#part-3","version":"1.0"}});
 const own=(o,k)=>typeof k==='string'&&Object.hasOwn(o,k);
-const supported=['documentary','comparison','semantic'];
-function eligible(question,res){
- if(typeof question!=='string'||!question.trim()||question.length>180||!res||!supported.includes(res.capability))return false;
- const docs=res.documents||[],excerpts=res.excerpts||[];
- const validDoc=x=>x&&own(approved,x.id)&&x.path===approved[x.id].path;
- const validExcerpt=x=>x&&Object.values(approved).some(p=>p.path===x.path);
- return docs.length+excerpts.length>0&&docs.every(validDoc)&&excerpts.every(validExcerpt);
+// Explicit neural mode depends on the displayed raw question, never on local ranking.
+ // The Worker alone selects approved evidence and may abstain without contacting Groq.
+function eligible(question){
+ return typeof question==='string'&&question.trim().length>0&&question.length<=180;
 }
 function healthOK(h){
  return h?.service==='oculus-nexus'&&h.version==='0.6.0'&&h.remoteConfigured===true&&h.gatewayReady===true&&h.availability==='configuration-only'&&Array.isArray(h.candidates)&&h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified');
@@ -28,25 +25,48 @@ function draftOK(d,lang){
  return d.claims.every(c=>c&&typeof c.text==='string'&&c.text.trim()&&c.text.length<=1000&&Array.isArray(c.citations)&&c.citations.length>0&&c.citations.length<=6&&c.citations.every(id=>ids.has(id)));
 }
 async function boundedJSON(res,max){
- if(!res.ok||!res.body)throw Error('response');
+ if(!res.body)throw Error('response');
  const reader=res.body.getReader(), chunks=[];let n=0;
  try{for(;;){const {done,value}=await reader.read();if(done)break;n+=value.length;if(n>max)throw Error('oversize');chunks.push(value);}}
  finally{try{await reader.cancel();}catch{}reader.releaseLock();}
  const buf=new Uint8Array(n);let off=0;for(const x of chunks){buf.set(x,off);off+=x.length;}
  return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf));
 }
-async function requestDraft(question,lang,{signal,fetcher=fetch,challenge}={}){
- if(typeof question!=='string'||!question.trim()||question.length>180||!['fr','en'].includes(lang)||typeof challenge!=='function')return {mode:'local',reason:'invalid-request'};
+const knownReasons=new Set(['insufficient-evidence','abstention','quota','disabled','provider-disabled','prompt-budget','upstream-unavailable','challenge','invalid-request','consent-or-model','content-type','unknown-evidence','invalid-evidence','invalid-source','context-too-large','not-found','method','origin','unavailable']);
+function failure(reason,stage,http){
+ return {mode:'local',reason,stage,...(Number.isInteger(http)&&http>=100&&http<=599?{http}:{})};
+}
+async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progress=()=>{}}={}){
+ if(!eligible(question)||!['fr','en'].includes(lang)||typeof challenge!=='function')return failure('invalid-request','input');
  const opts={credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'};
+ let stage='health',http;
+ const advance=value=>{stage=value;http=undefined;progress(value);};
  try{
-  const health=await boundedJSON(await fetcher(WORKER+'/health',{...opts,signal:AbortSignal.any([signal,AbortSignal.timeout(5000)])}),8192);
-  if(!healthOK(health))return {mode:'local',reason:'inactive'};
-  if(signal.aborted)return {mode:'local',reason:'cancelled'};
-  const token=await challenge(signal);
-  if(signal.aborted||typeof token!=='string'||!token.length||token.length>2048)return {mode:'local',reason:'challenge'};
-  const data=await boundedJSON(await fetcher(WORKER+'/v1/draft',{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])}),65536);
-  return draftOK(data,lang)?data:{mode:'local',reason:'unavailable'};
- }catch{return {mode:'local',reason:'unavailable'};}
+  advance('health');
+  const h=await fetcher(WORKER+'/health',{...opts,signal:AbortSignal.any([signal,AbortSignal.timeout(5000)])});
+  http=h.status;
+  if(!h.ok)return failure('health-http',stage,http);
+  let health;try{health=await boundedJSON(h,8192);}catch{return failure('health-format',stage,http);}
+  if(!healthOK(health))return failure('inactive',stage,http);
+  if(signal.aborted)return failure('cancelled',stage);
+  advance('challenge');
+  let token;try{token=await challenge(signal);}catch{return failure(signal.aborted?'cancelled':'challenge',stage);}
+  if(signal.aborted)return failure('cancelled',stage);
+  if(typeof token!=='string'||!token.length||token.length>2048)return failure('challenge',stage);
+  advance('draft');
+  const response=await fetcher(WORKER+'/v1/draft',{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])});
+  http=response.status;
+  // A non-2xx Worker JSON response (notably challenge HTTP 403) still has
+  // a useful fixed reason. Never display arbitrary response bodies.
+  let data;
+  try{data=await boundedJSON(response,65536);}
+  catch{return failure(response.ok?'draft-format':'draft-http',stage,http);}
+  if(data?.mode==='local'&&knownReasons.has(data.reason))return failure(data.reason,stage,http);
+  if(!response.ok)return failure('draft-http',stage,http);
+  if(!draftOK(data,lang))return failure(data?.mode==='draft'?'draft-rejected':'unavailable',stage,http);
+  advance('received');
+  return data;
+ }catch(e){return failure(signal?.aborted?'cancelled':e?.name==='TimeoutError'?'timeout':'network',stage,http);}
 }
 const api={eligible,healthOK,draftOK,requestDraft,WORKER,SITE_KEY};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
@@ -67,7 +87,7 @@ function mount(el,lang){
  let question=null,controller=null,widget=null,epoch=0;
  const remove=()=>{if(widget!==null){try{root.turnstile?.remove(widget);}catch{}widget=null;}host.replaceChildren();};
  function reset(){epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();btn.disabled=false;}
- function offer(raw,res){reset();if(!eligible(raw,res))return;question=raw;preview.textContent=raw;box.hidden=false;}
+ function offer(raw){if(raw===question&&!box.hidden)return;reset();if(!eligible(raw))return;question=raw;preview.textContent=raw;box.hidden=false;}
  async function token(signal){
   const turnstile=await loadTurnstile();if(signal.aborted)throw Error('cancelled');
   return new Promise((resolve,reject)=>{
@@ -85,12 +105,38 @@ function mount(el,lang){
  btn.addEventListener('click',async()=>{
   if(!question||btn.disabled)return;
   const id=++epoch,q=question;controller=new AbortController();const signal=controller.signal;btn.disabled=true;result.replaceChildren();status.textContent=tr('Vérification de la passerelle…','Checking gateway…');
-  const data=await requestDraft(q,lang,{signal,challenge:s=>{if(id===epoch)status.textContent=tr('Vérification de sécurité, puis synthèse…','Security check, then synthesis…');return token(s);}});
+  const stages={
+   health:tr('1/3 · Vérification de la passerelle…','1/3 · Checking gateway…'),
+   challenge:tr('2/3 · Validation Turnstile…','2/3 · Turnstile verification…'),
+   draft:tr('3/3 · Requête envoyée au Worker, en attente de réponse…','3/3 · Request sent to Worker, awaiting response…'),
+   received:tr('Réponse reçue et références contrôlées.','Response received and references checked.')
+  };
+  const data=await requestDraft(q,lang,{signal,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
   if(id!==epoch||signal.aborted)return;
   remove();controller=null;
   if(data.mode==='draft'){render(data);status.textContent=tr('Synthèse disponible · réponse locale conservée.','Synthesis available · local answer preserved.');}
-  else status.textContent=tr('Mode neuronal indisponible. La réponse documentaire locale reste disponible.','Neural mode unavailable. The local documentary answer remains available.');
-  // One explicit attempt per local answer; no retries.
+  else {
+   const messages={
+    'insufficient-evidence':tr('Le corpus neuronal ne contient pas assez de sources pertinentes.','The neural corpus has insufficient relevant sources.'),
+    'abstention':tr('Le modèle ne peut pas étayer une synthèse avec les sources disponibles.','The model cannot substantiate a synthesis with the available sources.'),
+    'quota':tr('Quota gratuit atteint. Aucun nouvel appel automatique.','Free quota reached. No automatic retry.'),
+    'inactive':tr('Passerelle inactive ou politique de gratuité expirée.','Gateway inactive or free-tier policy expired.'),
+    'disabled':tr('Passerelle désactivée.','Gateway disabled.'),
+    'provider-disabled':tr('Fournisseur non autorisé par la configuration.','Provider not authorized by configuration.'),
+    'prompt-budget':tr('Question et sources dépassent le budget autorisé.','Question and sources exceed the allowed budget.'),
+    'upstream-unavailable':tr('Fournisseur neuronal indisponible.','Neural provider unavailable.'),
+    'challenge':tr('Vérification de sécurité non validée.','Security check not validated.'),
+    'health-http':tr('Le diagnostic HTTP de la passerelle est refusé.','Gateway health HTTP request refused.'),
+    'health-format':tr('Le diagnostic ne contient pas le JSON attendu.','Gateway health did not return expected JSON.'),
+    'draft-http':tr('Le Worker a refusé la requête HTTP.','Worker refused the HTTP request.'),
+    'draft-format':tr('La réponse reçue ne contient pas le JSON attendu.','Received response did not contain expected JSON.'),
+    'draft-rejected':tr('Une synthèse a été reçue mais rejetée par le contrôle des références.','A synthesis was received but rejected by reference validation.'),
+    'network':tr('Échec réseau, CORS ou navigateur.','Network, CORS or browser failure.'),
+    'timeout':tr('Délai de réponse dépassé.','Response timed out.')
+   };
+   status.textContent=(messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+  }
+  // One explicit attempt per displayed question; no retries.
  });
  return {reset,offer};
 }

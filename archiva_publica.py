@@ -15,8 +15,13 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
-    "esa-report-index":("https://www.esa.int/About_Us/ESA_s_Annual_Report","EU","catalogue"),
-    "esa-report-2023":("https://www.esa.int/About_Us/ESA_Annual_Report_2023","EU","bibliographic-reference"),
+    "thomas-hacker-culture":("https://www.jstor.org/stable/10.5749/j.cttttnjb","US","bibliographic-reference"),
+    "campbell-hero-thousand-faces":("https://newworldlibrary.com/product/the-hero-with-a-thousand-faces","US","bibliographic-reference"),
+    "poitevin-dumezil":("https://snphi.fr/la-mythologie-comparee/","FR","bibliographic-reference"),
+    "cjd-glitch":("https://www.cjd.net/ressources/le-glitch-miroir-des-failles-du-capitalisme-numerique/","FR","bibliographic-reference"),
+    "renard-review-2007":("https://www.cesnur.org/2007/mi_lavage_02.htm","FR","bibliographic-reference"),
+    "esa-report-index":("https://www.esa.int/articles/about-us/esa-s-annual-report","EU","catalogue"),
+    "esa-report-2023":("https://www.esa.int/articles/about-us/esa-annual-report-2023","EU","bibliographic-reference"),
     "ieec-transparency":("https://www.ieec.cat/en/ieec/transparency/","ES","catalogue"),
     "anthropen-rites-de-passage":("https://revues.ulaval.ca/ojs/index.php/anthropen/fr_CA/article/view/52101","CA","bibliographic-reference"),
 }
