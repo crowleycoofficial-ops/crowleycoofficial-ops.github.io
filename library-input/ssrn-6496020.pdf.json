@@ -8,5 +8,9 @@
   "license": "All rights reserved",
   "work_id": "civilizational-cognitive-war",
   "publication_status": "approved",
-  "approved_sha256": "79301dca9db15967cb66f4eb497c78f25d512086353f7cad8ba57ad729f216e8"
+  "approved_sha256": "79301dca9db15967cb66f4eb497c78f25d512086353f7cad8ba57ad729f216e8",
+  "rights_class": "author-owned",
+  "rights_basis": "Existing author-supplied publication approval for this exact edition; migrated without independent content or privacy review.",
+  "rights_review": "cleared-for-public-copy-and-index",
+  "sensitive_data_review": "legacy-public-edition"
 }

@@ -1,3 +1,3 @@
 # Public PDF intake
 
-Upload only publication-authorized originals. This public repository is not private storage. A matching `.pdf.json` sidecar with author, provenance, license, publication_status `approved`, and approved_sha256 is required for generated Pages publication. See ../LIBRARY.md. Withholding from generated Pages does not remove a file from Git or its history.
+Only author-owned and reviewed public official PDFs with exact-byte approval and rights metadata. Never upload other authors' articles, private/shared files or drafts here. Read [LIBRARY.md](../LIBRARY.md) before upload. This repository and Git history are public; build withholding is not confidentiality.

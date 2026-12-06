@@ -4,13 +4,14 @@ No writes to source PDFs, no model execution, no shell interpolation.
 from pathlib import Path
 from html import escape
 import hashlib, json, re, shutil, subprocess, tempfile
-from collections import defaultdict
+from collections import defaultdict, Counter
+from archive_policy import admission
 
 SCHEMA = '1.0'
 ASSET = 'technical-library'
 PUBLIC_BUDGET = 850 * 1024**2
 REPO = 'https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io'
-FIELDS = ('title', 'author', 'language', 'edition', 'version', 'date', 'provenance', 'license', 'work_id', 'description', 'publication_status', 'approved_sha256')
+FIELDS = ('title', 'author', 'language', 'edition', 'version', 'date', 'provenance', 'license', 'work_id', 'description', 'publication_status', 'approved_sha256', 'rights_class', 'rights_basis', 'rights_review', 'sensitive_data_review', 'official_release')
 
 def sha(path):
     digest = hashlib.sha256()
@@ -112,6 +113,7 @@ def build(root, out):
     target.mkdir(parents=True)
     groups = defaultdict(list)
     withheld = 0
+    decisions = Counter()
     for path in sorted(source.rglob('*')):
         if path.suffix.lower() != '.pdf' or not path.is_file():
             continue
@@ -122,9 +124,10 @@ def build(root, out):
                 raise ValueError('Not a PDF: ' + str(path))
         digest = sha(path)
         meta = metadata(path, source)
-        # Fail closed: only a specific, explicitly cleared edition is public.
-        if (meta['publication_status'] != 'approved' or meta['approved_sha256'] != digest
-            or not all(meta[k].strip() for k in ('author', 'provenance', 'license'))):
+        # Admission precedes extraction, cache reuse, original copy and index.
+        decision = admission(meta, digest)
+        decisions[decision] += 1
+        if decision != 'full-text':
             withheld += 1
             continue
         groups[digest].append((path, meta))
@@ -149,7 +152,8 @@ def build(root, out):
                         'pages_sha256': sha(dest / 'pages.json')})
     write_json(target / 'index.json', {'schema_version': SCHEMA, 'entries': entries,
                'originals': len(entries), 'source_files': sum(len(e['records']) for e in entries),
-               'original_bytes': sum(e['bytes'] for e in entries)})
+               'original_bytes': sum(e['bytes'] for e in entries),
+               'admission_policy': 'lf.archive.admission.v1', 'admission_counts': dict(sorted(decisions.items()))})
     shutil.copyfile(root / 'technical-library.js', target / 'browser.js')
     if sum(p.stat().st_size for p in out.rglob('*') if p.is_file()) > PUBLIC_BUDGET:
         raise ValueError('Generated site exceeds reserved storage budget')
@@ -178,7 +182,7 @@ def render(l, local, d):
       <ol data-page-results></ol>
     </section>
     <details class="section"><summary>{tr("Administration / préparation d’un lot","Administration / prepare a batch")}</summary>
-      <p>{tr("Les fichiers sélectionnés restent dans le navigateur. Calculez leurs empreintes, puis ouvrez GitHub pour déposer les PDF autorisés à la publication. Le dépôt est public. Utilisez des noms distincts pour les éditions.","Selected files remain in the browser. Compute hashes, then open GitHub to upload PDFs cleared for publication. The repository is public. Use distinct filenames for editions.")}</p>
+      <p>{tr("Les fichiers sélectionnés restent dans le navigateur. Ne déposez jamais d’articles tiers, de brouillons ou de fichiers privés dans ce dépôt public. Seuls les ouvrages de l’auteur et les documents officiels publics examinés et autorisés sont admissibles. Vérifiez les droits et les données personnelles avant le dépôt.","Selected files remain in the browser. Never upload third-party articles, drafts or private files to this public repository. Only the author's own works and reviewed, authorized public official records are eligible. Review rights and personal data before upload.")}</p>
       <label for="lf-files">{tr("Sélection multiple de PDF","Select multiple PDFs")}</label>
       <input id="lf-files" type="file" accept=".pdf,application/pdf" multiple>
       <p data-batch-status role="status"></p><ul data-batch-results></ul>
