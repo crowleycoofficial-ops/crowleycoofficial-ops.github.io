@@ -5,6 +5,15 @@ on:
       - 'scripts/*observatorium*.py'
       - 'data/observatorium/**'
       - 'docs/observatorium-*.md'
+      - 'docs/observatorium/**'
+      - 'fr/news/**'
+      - 'en/news/**'
+      - '.github/workflows/observatorium-acquisitio.yml'
+      - '.github/workflows/observatorium-verificatio.yml'
+      - '.github/workflows/observatorium-analytica.yml'
+      - '.github/workflows/observatorium-editoria.yml'
+      - '.github/workflows/observatorium-convergentia.yml'
+      - '.github/workflows/observatorium-fontes.yml'
       - '.github/workflows/observatorium-perennitas.yml'
   workflow_dispatch:
 permissions:
@@ -13,6 +22,10 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - run: python3 scripts/validate_observatorium_sources.py
       - run: python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+      - name: Summarize shared verification
+        run: echo 'PERENNITAS: source validation and all Observatorium unit suites passed.' >> "$GITHUB_STEP_SUMMARY"

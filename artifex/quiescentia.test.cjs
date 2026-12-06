@@ -7,9 +7,9 @@ test('optical viewport lazy mount, idle, sleep, resident wake and page lifecycle
  const expr="import(new URL('../master/oculus-master.js',location.href).href)";
  assert.equal(source.split(expr).length,2);
  const events=()=>({listeners:{},addEventListener(n,f){(this.listeners[n]??=[]).push(f)},fire(n,e={}){for(const f of this.listeners[n]??[])f(e)}});
- let onscreen=false,now=0,mounts=0,draws=0,observer,observed,id=0;
+ let onscreen=false,now=0,mounts=0,draws=0,transforms=0,observer,observed,id=0;
  const queue=new Map();
- const svg={...events(),getBoundingClientRect:()=>({width:720,height:565,left:0,right:720,top:onscreen?0:1000,bottom:onscreen?565:1565}),createSVGPoint:()=>({matrixTransform(){return {x:this.x,y:this.y}}}),getScreenCTM:()=>({inverse:()=>({})})};
+ const svg={...events(),getBoundingClientRect:()=>({width:720,height:565,left:0,right:720,top:onscreen?0:1000,bottom:onscreen?565:1565}),createSVGPoint:()=>({matrixTransform(){return {x:this.x,y:this.y}}}),getScreenCTM:()=>{transforms++;return {inverse:()=>({})}}};
  const canvas=events(),toggle={...events(),setAttribute(){}},activate=events();
  const panel={...events(),dataset:{},classList:{remove(){}},querySelector(s){return {'svg':svg,'[data-oculus-model]':canvas,'[data-oculus-toggle]':toggle,'[data-oculus-activate]':activate}[s]??null}};
  const doc={...events(),hidden:false,documentElement:{...events(),lang:'fr'},querySelector:()=>null,querySelectorAll:s=>s==='[data-oculus]'?[panel]:[]};
@@ -25,9 +25,11 @@ test('optical viewport lazy mount, idle, sleep, resident wake and page lifecycle
  show(true);await flush();assert.equal(mounts,0);assert.equal(panel.dataset.oculusRenderer,'preview');
  activate.fire('click');await flush();assert.equal(mounts,1);assert.equal(panel.dataset.oculusPower,'VIGILIA');assert.equal(queue.size,0);
  const idleDraws=draws;for(let i=0;i<60;i++)tick();assert.equal(draws,idleDraws);
- win.fire('pointermove',{pointerType:'mouse',clientX:650,clientY:100});assert.equal(panel.dataset.oculusPower,'ACTIVUS');tick();assert.ok(draws>idleDraws);
- show(false);assert.equal(panel.dataset.oculusPower,'QUIESCENTIA');assert.equal(queue.size,0);const sleepingDraws=draws;
- for(let i=0;i<60;i++)tick();win.fire('pointermove',{pointerType:'mouse',clientX:500,clientY:100});assert.equal(draws,sleepingDraws);assert.equal(queue.size,0);
+ for(let i=0;i<100;i++)win.fire('pointermove',{pointerType:'mouse',clientX:551+i,clientY:100});
+ assert.equal(panel.dataset.oculusPower,'ACTIVUS');assert.equal(transforms,0);assert.equal(queue.size,1);
+ tick();assert.equal(transforms,1);assert.ok(draws>idleDraws);
+ show(false);assert.equal(panel.dataset.oculusPower,'QUIESCENTIA');assert.equal(queue.size,0);const sleepingDraws=draws,sleepingTransforms=transforms;
+ for(let i=0;i<60;i++)tick();win.fire('pointermove',{pointerType:'mouse',clientX:500,clientY:100});assert.equal(draws,sleepingDraws);assert.equal(transforms,sleepingTransforms);assert.equal(queue.size,0);
  show(true);await flush();assert.equal(mounts,1);assert.equal(panel.dataset.oculusPower,'VIGILIA');
  doc.hidden=true;doc.fire('visibilitychange');assert.equal(panel.dataset.oculusPower,'HIBERNATIO');assert.equal(queue.size,0);
  doc.hidden=false;doc.fire('visibilitychange');assert.equal(panel.dataset.oculusPower,'VIGILIA');

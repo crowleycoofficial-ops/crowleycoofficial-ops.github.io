@@ -10,7 +10,7 @@ permissions:
   actions: read
 concurrency:
   group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages' }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   validate-library:
     needs: prepare-master
@@ -24,6 +24,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+      - name: Verify consolidated Observatorium CI and release proof
+        run: |
+          set -euo pipefail
+          python3 scripts/validate_observatorium_sources.py
+          python3 -m unittest discover -s scripts -p 'test_observatorium_*.py' -v
+          python3 -m unittest -v artifex.probatio_release_test
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: oculus-master-review
@@ -154,6 +160,10 @@ jobs:
         run: bash artifex/prepare_cognitio.sh
       - name: Test documentary retrieval
         run: node --test assistant.test.js
+      - name: PROBATIO bind final release assets
+        run: |
+          python3 -m unittest -v artifex.probatio_release_test
+          python3 artifex/probatio_release.py site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         id: upload
         with:

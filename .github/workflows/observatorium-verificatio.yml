@@ -1,11 +1,6 @@
 name: Observatorium VERIFICATIO
 on:
-  pull_request:
-    paths:
-      - 'scripts/*observatorium_verificatio.py'
-      - 'scripts/*observatorium_acquisitio.py'
-      - 'docs/observatorium-verificatio.md'
-      - '.github/workflows/observatorium-verificatio.yml'
+  # Automatic regression coverage is centralized in PERENNITAS; manual entry point retained.
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,6 +8,6 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - run: python3 scripts/test_observatorium_acquisitio.py
       - run: python3 scripts/test_observatorium_verificatio.py

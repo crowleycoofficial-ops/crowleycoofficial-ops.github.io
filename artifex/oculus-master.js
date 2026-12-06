@@ -10,14 +10,18 @@ function isolateMorphs(mesh){
  const src=mesh.geometry,attrs=src.attributes,targets=src.morphAttributes.position;
  const n=attrs.position.count,idx=src.index.array,active=new Uint8Array(n);
  for(const target of targets)for(let i=0;i<n;i++)if(target.getX(i)!==0||target.getY(i)!==0||target.getZ(i)!==0)active[i]=1;
- const fixed=[],moving=[],remap=new Int32Array(n).fill(-1),ids=[];
+ // Count fixed indices first; avoid a multi-million-entry boxed JS array and its copy.
+ let fixedCount=0;
+ for(let i=0;i<idx.length;i+=3)if(!active[idx[i]]&&!active[idx[i+1]]&&!active[idx[i+2]])fixedCount+=3;
+ const fixed=new Uint32Array(fixedCount),moving=[],remap=new Int32Array(n).fill(-1),ids=[];
+ let fixedOffset=0;
  for(let i=0;i<idx.length;i+=3){
   const a=idx[i],b=idx[i+1],c=idx[i+2];
   if(active[a]||active[b]||active[c]){
    for(const v of [a,b,c]){if(remap[v]<0){remap[v]=ids.length;ids.push(v)}moving.push(remap[v]);}
-  }else fixed.push(a,b,c);
+  }else{fixed[fixedOffset++]=a;fixed[fixedOffset++]=b;fixed[fixedOffset++]=c;}
  }
- if(!moving.length||fixed.length+moving.length!==idx.length)throw Error('Partition mismatch');
+ if(!moving.length||fixedOffset!==fixed.length||fixed.length+moving.length!==idx.length)throw Error('Partition mismatch');
  const g=new THREE.BufferGeometry();
  function compact(a){
   const array=new a.array.constructor(ids.length*a.itemSize);
@@ -32,7 +36,7 @@ function isolateMorphs(mesh){
  g.morphAttributes.position=targets.map(compact);g.morphTargetsRelative=src.morphTargetsRelative;
  const body=new THREE.BufferGeometry();
  for(const [key,a] of Object.entries(attrs))body.setAttribute(key,a);
- body.setIndex(new THREE.BufferAttribute(new Uint32Array(fixed),1));
+ body.setIndex(new THREE.BufferAttribute(fixed,1));
  body.computeBoundingSphere();g.computeBoundingSphere();
  const staticMesh=new THREE.Mesh(body,mesh.material);
  const eye=new THREE.Mesh(g,mesh.material);
@@ -129,17 +133,27 @@ function lightMask(mat){
 // Deliver the exact original bytes through a lossless compressed transport.
 // Use the original GLB only when decompression is unavailable or fails.
 async function loadMaster(loader){
- const url=new URL('oculus-master.glb',import.meta.url);
+ const url=new URL('oculus-master.glb',import.meta.url),start=performance.now();
+ let raw=null,transport='raw';
  if(typeof DecompressionStream==='function'){
   try{
    const response=await fetch(new URL('oculus-master.glb.gz',import.meta.url),{credentials:'same-origin'});
    if(!response.ok||!response.body)throw Error('Compressed transport unavailable');
-   const raw=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+   raw=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
    if(raw.byteLength!==84985048)throw Error('Transport length mismatch');
-   return {asset:await loader.parseAsync(raw,new URL('./',url).href),transport:'gzip'};
-  }catch(e){console.warn('OCULUS compressed transport fallback',e);}
+   transport='gzip';
+  }catch(e){raw=null;console.warn('OCULUS compressed transport fallback',e);}
  }
- return {asset:await loader.loadAsync(url.href),transport:'raw'};
+ if(!raw){
+  const response=await fetch(url,{credentials:'same-origin'});
+  if(!response.ok)throw Error('MASTER unavailable');
+  raw=await response.arrayBuffer();
+  if(raw.byteLength!==84985048)throw Error('Transport length mismatch');
+ }
+ const transferMs=performance.now()-start,parseStart=performance.now();
+ // Parse failures are not transfer failures: do not download another 85 MB on a malformed asset.
+ const asset=await loader.parseAsync(raw,new URL('./',url).href);
+ return {asset,transport,transferMs,parseMs:performance.now()-parseStart};
 }
 // Camera and chassis are fixed. Cache their HDR colour and depth once at
 // each end of the emission range. Animated geometry remains true 3D;
@@ -266,7 +280,8 @@ export async function mount(panel){
  scene.environment=env.texture;scene.environmentIntensity=.65;
  let ready=false;
  try{
-  const {asset,transport}=await loadMaster(new GLTFLoader());
+  const startedAt=performance.now();
+  const {asset,transport,transferMs,parseMs}=await loadMaster(new GLTFLoader());
   scene.add(asset.scene);
   const parts=[];asset.scene.traverse(o=>{if(o.isMesh&&o.morphTargetDictionary?.Pupille!==undefined)parts.push(o)});
   if(parts.length!==1)throw Error('Master morph mesh missing');
@@ -331,8 +346,10 @@ export async function mount(panel){
    if(cache)cache.draw(v);else renderer.render(scene,camera);return true;
   }
   ready=true;draw(0,0,31,0);
+  const initializationMs=performance.now()-startedAt;
+  const timings={transferMs,parseMs,initializationMs};
   panel.classList.add('oculus-model-ready');
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,setRenderScale,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,lidTriangles:lids.map(l=>l.count),lidClosure:lids.map(l=>l.mesh.morphTargetInfluences[0]),transport,renderScale:scales[quality],renderWidth:canvas.width,renderHeight:canvas.height,adaptiveTransitions:transitions,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
+  return {draw,setRenderScale,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,lidTriangles:lids.map(l=>l.count),lidClosure:lids.map(l=>l.mesh.morphTargetInfluences[0]),transport,timings:{...timings},fixedIndexBytes:rig.counts.staticTriangles*3*4,renderScale:scales[quality],renderWidth:canvas.width,renderHeight:canvas.height,adaptiveTransitions:transitions,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
  }catch(e){renderer.dispose();env.dispose();throw e}
 }
