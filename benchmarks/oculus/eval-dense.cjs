@@ -15,8 +15,8 @@ async function run(){
  const raw=fs.readFileSync(corpusPath),payload=JSON.parse(raw),meta=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json'))),bytes=fs.readFileSync(path.join(dir,'vectors.i8'));
  assert.equal(meta.corpusSha256,sha(raw));assert.equal(meta.sha256,sha(bytes));
  const index=D.prepare(meta,new Int8Array(bytes.buffer,bytes.byteOffset,bytes.byteLength),payload),idx={fr:E.createIndex(payload,'fr'),en:E.createIndex(payload,'en')};
- const suite=fs.readFileSync(path.join(__dirname,'questions.v1.json')),cases=JSON.parse(suite).cases.filter(c=>!['contexte','comparaison'].includes(c.category));
- assert.equal(cases.length,95);
+ const suite=fs.readFileSync(process.env.OCULUS_QUESTIONS?path.resolve(process.env.OCULUS_QUESTIONS):path.join(__dirname,'questions.v1.json')),cases=JSON.parse(suite).cases.filter(c=>!['contexte','comparaison'].includes(c.category));
+ assert.equal(cases.length,JSON.parse(suite).schema==='oculus.validatio-realis.v1'?48:95);
  const ids=new Set(payload.passages.map(p=>p.id));assert.ok(cases.every(c=>c.expected.every(id=>ids.has(id))));
  const model=await loadModel(),results=[];
  for(let i=0;i<cases.length;i+=8){

@@ -98,8 +98,8 @@ class SubstackTests(unittest.TestCase):
         self.assertEqual(min(x["date"] for x in records), "2024-01-19")
         self.assertEqual(max(x["date"] for x in records), "2026-11-25")
     def test_feed_and_dedup(self):
-        raw = b"""<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
-        <item><title>Article &amp; science</title><link>https://francoismathieu.substack.com/p/one?utm_source=x</link>
+        raw = b"""<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
+        <item><dc:creator>Fran&#231;ois Mathieu</dc:creator><title>Article &amp; science</title><link>https://francoismathieu.substack.com/p/one?utm_source=x</link>
         <description><![CDATA[<p>Hello <script>bad()</script>world</p>]]></description>
         <content:encoded>PRIVATE BODY</content:encoded><pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate></item>
         <item><title>External</title><link>https://elsewhere.test/p/one</link></item>
@@ -107,11 +107,28 @@ class SubstackTests(unittest.TestCase):
         records = s.parse_feed(raw)
         self.assertEqual(len(records), 1)
         x = records[0]
-        self.assertEqual(x["description"], "Hello world")
+        self.assertEqual(x["description"], "")
         self.assertEqual(x["url"], s.SOURCE+"/p/one")
         self.assertEqual(x["date"], "2026-12-06")
         self.assertEqual(s.merge(records, records), records)
         self.assertNotIn("PRIVATE BODY", str(records))
+    def test_feed_excludes_guest_and_unknown_author(self):
+        raw = """<rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
+        <item><dc:creator>Other author</dc:creator><title>Guest</title><link>https://francoismathieu.substack.com/p/guest</link></item>
+        <item><title>Unknown</title><link>https://francoismathieu.substack.com/p/unknown</link></item>
+        <item><dc:creator>François Mathieu</dc:creator><dc:creator>Guest</dc:creator><title>Joint</title><link>https://francoismathieu.substack.com/p/joint</link></item>
+        <item><dc:creator>François Mathieu</dc:creator><title>Own</title><link>https://francoismathieu.substack.com/p/own</link></item>
+        </channel></rss>""".encode("utf-8")
+        self.assertEqual([x["title"] for x in s.parse_feed(raw)],["Own"])
+    def test_cache_cannot_admit_new_article(self):
+        import json, pathlib, tempfile
+        with tempfile.TemporaryDirectory() as temp:
+            root=pathlib.Path(temp); (root/"data").mkdir(); (root/".substack-cache").mkdir()
+            own=s.record(s.SOURCE+"/p/own","Own","Author text","2026-01-01")
+            guest=s.record(s.SOURCE+"/p/guest","Guest","Other text","2026-01-02")
+            (root/"data"/"substack-archive.json").write_text(json.dumps(s.payload([own])))
+            (root/".substack-cache"/"substack.json").write_text(json.dumps(s.payload([own,guest])))
+            self.assertEqual(s.load(root),[own])
     def test_reject_dtd(self):
         with self.assertRaises(ValueError):
             s.parse_feed(b'<!DOCTYPE rss><rss/>')
