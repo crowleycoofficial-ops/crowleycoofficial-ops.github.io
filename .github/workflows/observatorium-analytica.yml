@@ -1,13 +1,6 @@
 name: Observatorium ANALYTICA
 on:
-  pull_request:
-    paths:
-      - 'scripts/*observatorium_analytica.py'
-      - 'scripts/*observatorium_verificatio.py'
-      - 'scripts/*observatorium_acquisitio.py'
-      - 'data/observatorium/analytica-draft.schema.json'
-      - 'docs/observatorium-analytica.md'
-      - '.github/workflows/observatorium-analytica.yml'
+  # Automatic regression coverage is centralized in PERENNITAS; manual entry point retained.
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +8,7 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - run: python3 scripts/test_observatorium_acquisitio.py
       - run: python3 scripts/test_observatorium_verificatio.py
       - run: python3 scripts/test_observatorium_analytica.py
