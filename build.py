@@ -28,6 +28,7 @@ import archiva_publica
 import archiva_provenance
 import archiva_acquisition
 import archiva_catalogue
+import archiva_exchange
 import materia
 import ornamentum
 import anatomia
@@ -88,6 +89,7 @@ archiva_sources=archiva_publica.publish(root,out)
 archiva_provenance.publish(root,out)
 archiva_acquisition.publish(root,out)
 archiva_catalogue_data=archiva_catalogue.publish(root,out,archiva_sources)
+archiva_exchange.publish(out,archiva_catalogue_data)
 bibliotheca=substack_bibliotheca.publish(root,out,substack_rows)
 substack_convergence=substack_convergentia.publish(out,substack_rows,research,data['books'],bibliotheca,assistant_corpus['passages'])
 # Preserve the exact Google Search Console verification file in every Pages build.
@@ -284,6 +286,7 @@ for l in langs:
  (out/l/'miners').mkdir(parents=True,exist_ok=True)
  source=(root/l/'miners'/'index.html').read_text(encoding='utf-8')
  body=source.split('<main>',1)[1].split('</main>',1)[0]
+ body+=archiva_catalogue.nav(l,out/l/'miners',local)+f'<p><a href="{h(local(out/l/"miners","archiva-publica-exchange.json"))}">ARCHIVA PUBLICA · JSON</a></p>'
  body+=f'<section class="section"><h2>Substack / corpus éditorial</h2><p><a href="{h(local(out/l/"miners","substack-miners.json"))}">MINERS · JSON</a> · <a href="{h(local(out/l/"miners",l+"/notes/substack"))}">Substack</a></p></section>'
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 with (out/'llms.txt').open('a',encoding='utf-8') as stream:
@@ -371,6 +374,6 @@ print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN ch
 oculus.selftest()
 integratio.audit(out)
 # Release proof binds the exact generated artifact to the CI revision.
-release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
+release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-publica-exchange.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
 if (out/'dense-index/manifest.json').exists():release_paths.extend(['dense-index/manifest.json','dense-index/vectors.i8'])
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')

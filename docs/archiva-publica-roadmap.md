@@ -22,3 +22,7 @@ The offline acquisition audit reconciles the provenance registry with exact loca
 ## IV — BIBLIOTHECA
 
 Bilingual catalogue at /fr/archives/publica/ and /en/archives/publica/, linked from Archives and Library. Local search and filters for institution, declared period/edition, release type and preservation state. The catalogue exposes only allowlisted public reference fields and exact original links for matching admitted files. Revoked records are omitted; missing originals are clearly identified. The build rejects ambiguous/mismatching official acquisitions before extraction and verifies generated original bytes against the approved registry. No review notes, raw document text, or unapproved files are exported. No external document retrieval, no private import, no new originals. Two administrative references remain reference-only. Catalogue JSON and pages are integrity-bound in the release manifest. Tests use synthetic PDFs only.
+
+## V — CONVERGENTIA
+
+The public exchange projects the generated catalogue to a strict metadata-only schema, with bibliography-only evidence scope, no PDF paths, text, file hashes or review notes. OCULUS and the extractive assistant link to the distinct locally searchable archive catalogue, without changing assistant-corpus.json or the evaluated E5 vectors. MINERS page links the exchange. No new document texts are indexed. A separate MINERS reference registry consumes only this exchange after deployment. No operational data or private corpus integration. No automatic evidence promotion.

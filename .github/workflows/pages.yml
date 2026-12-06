@@ -34,7 +34,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra python3-pil
       - name: Test archive and existing site
         run: |
-          python3 -m unittest -v archive_policy_test.py technical_library_test.py archiva_publica_test.py archiva_provenance_test.py archiva_acquisition_test.py archiva_catalogue_test.py test_substack_pages.py
+          python3 -m unittest -v archive_policy_test.py technical_library_test.py archiva_publica_test.py archiva_provenance_test.py archiva_acquisition_test.py archiva_catalogue_test.py archiva_exchange_test.py test_substack_pages.py
           /usr/bin/python3 build.py --oculus-preview master-review/oculus-preview.jpg
           node --test assistant.test.js archiva-catalogue.test.cjs
       - name: Prepare optional COGNITIO runtime
@@ -124,7 +124,7 @@ jobs:
       - name: Install PDF tools and test archive
         run: |
           sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra python3-pil
-          python3 -m unittest -v archive_policy_test.py technical_library_test.py archiva_publica_test.py archiva_provenance_test.py archiva_acquisition_test.py archiva_catalogue_test.py
+          python3 -m unittest -v archive_policy_test.py technical_library_test.py archiva_publica_test.py archiva_provenance_test.py archiva_acquisition_test.py archiva_catalogue_test.py archiva_exchange_test.py
       - name: Cache derived page data
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
