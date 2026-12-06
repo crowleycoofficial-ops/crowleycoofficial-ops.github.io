@@ -1,0 +1,23 @@
+import copy,json,unittest,tempfile
+from pathlib import Path
+import archiva_publica as a
+class SourcesTests(unittest.TestCase):
+    def setUp(self):self.data=json.loads((Path(__file__).parent/"data"/"archiva-publica-sources.json").read_text())
+    def test_seed(self):self.assertEqual(len(a.validate(self.data)["sources"]),7)
+    def test_no_promotion(self):
+        for k,v in (("rights","approved"),("status","full-text")):
+            d=copy.deepcopy(self.data);d["sources"][0][k]=v
+            with self.assertRaises(ValueError):a.validate(d)
+    def test_private_or_spoofed_host(self):
+        for u in ("https://drive.google.com/file/x","https://www.archives.gov.example.org/x","https://www.archives.gov@evil.org/x"):
+            d=copy.deepcopy(self.data);d["sources"][0]["url"]=u
+            with self.assertRaises(ValueError):a.validate(d)
+    def test_duplicate(self):
+        self.data["sources"].append(self.data["sources"][0])
+        with self.assertRaises(ValueError):a.validate(self.data)
+    def test_publication(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp);a.publish(Path(__file__).parent,out)
+            self.assertEqual(json.loads((out/"archiva-publica-sources.json").read_text()),self.data)
+            self.assertIn("ARCHIVA PUBLICA",a.render("fr",self.data,out,lambda d,p:p))
+if __name__=="__main__":unittest.main()

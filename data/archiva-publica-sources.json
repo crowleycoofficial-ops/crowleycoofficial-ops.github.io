@@ -1,0 +1,104 @@
+{
+  "schema": "lf.archiva-publica.sources.v1",
+  "scope": "Public institutional catalogue and access guidance pointers only; no document admission or collection.",
+  "sources": [
+    {
+      "id": "fr-inventories",
+      "institution": "Archives nationales",
+      "country": "FR",
+      "kind": "catalogue",
+      "url": "https://www.archives-nationales.culture.gouv.fr/salle-des-inventaires",
+      "label": {
+        "fr": "Inventaires et accès aux fonds",
+        "en": "Inventories and access to holdings"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "fr-reuse",
+      "institution": "Archives nationales",
+      "country": "FR",
+      "kind": "reuse-guidance",
+      "url": "https://www.archives-nationales.culture.gouv.fr/ouverture-des-donnees-des-archives-nationales",
+      "label": {
+        "fr": "Conditions de réutilisation des données",
+        "en": "Data reuse guidance"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "fr-access",
+      "institution": "Archives nationales",
+      "country": "FR",
+      "kind": "access-guidance",
+      "url": "https://www.archives-nationales.culture.gouv.fr/methodologie-de-recherche-en-salle-de-lecture-virtuelle",
+      "label": {
+        "fr": "Méthodologie et restrictions de consultation",
+        "en": "Research methods and access restrictions"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "us-foia",
+      "institution": "National Archives and Records Administration",
+      "country": "US",
+      "kind": "access-guidance",
+      "url": "https://www.archives.gov/foia",
+      "label": {
+        "fr": "Accès administratif aux archives publiques",
+        "en": "Administrative access to public records"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "us-restrictions",
+      "institution": "National Archives and Records Administration",
+      "country": "US",
+      "kind": "reuse-guidance",
+      "url": "https://www.archives.gov/declassification/ndc/restricted-records.html",
+      "label": {
+        "fr": "Restrictions résiduelles de communication",
+        "en": "Remaining access restrictions"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "uk-discovery",
+      "institution": "The National Archives",
+      "country": "GB",
+      "kind": "catalogue",
+      "url": "https://discovery.nationalarchives.gov.uk/advanced-search",
+      "label": {
+        "fr": "Catalogue des fonds publics",
+        "en": "Public archival catalogue"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "us-foia-portal",
+      "institution": "FOIA.gov",
+      "country": "US",
+      "kind": "access-guidance",
+      "url": "https://www.foia.gov/",
+      "label": {
+        "fr": "Portail des demandes et règles de divulgation",
+        "en": "Request portal and disclosure guidance"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    }
+  ]
+}
