@@ -13,3 +13,7 @@ Upload the prepared `substack-public.zip` to `data/substack-public.zip` on the f
 ## Documentary phase
 
 Public original-language full-text search, deterministic multi-topic classification, assistant passage indexing, and a provenance-preserving MINERS metadata exchange. Topic-based book associations are suggestions, not citations. DOI/link matches and external references are labelled separately. Substack mirrors use original publisher canonicals and are excluded from the local sitemap; bilingual collection hubs remain indexable. No independent review is asserted.
+
+## Local image preservation
+
+Deployment attempts only public images already present in the approved archive, from the exact Substack S3 origin. No redirects, 8 MiB per object, 100 MiB published budget, format and pixel checks, SHA-256 manifest and cache reuse. Failed or over-budget images retain their original URL. The manifest reports actual archives, not attempted downloads. External PDFs and other documents remain references; rights and availability require separate verification.

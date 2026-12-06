@@ -11,6 +11,13 @@ class SubstackTests(unittest.TestCase):
         for markup in ('<script>alert(1)</script>', '<img src="https://example.com/image.png">', '<a href="javascript:alert(1)">x</a>', '<p onclick="x()">text</p>'):
             with self.assertRaises(ValueError):
                 full.sanitize(markup)
+    def test_media_archive_policy(self):
+        import substack_media as m
+        self.assertTrue(m.allowed("https://substack-post-media.s3.amazonaws.com/public/images/test.png"))
+        self.assertFalse(m.allowed("https://substack-post-media.s3.amazonaws.com/private/test.png"))
+        self.assertFalse(m.allowed("https://example.com/public/images/test.png"))
+        with self.assertRaises(Exception):
+            m.inspect(b"<html>not an image</html>")
     def test_documentary_index(self):
         import substack_index as idx
         text,images,links=idx.extract('<p>Artificial intelligence</p><p>Second paragraph</p><a href="https://doi.org/10.1/example">Reference</a>')
