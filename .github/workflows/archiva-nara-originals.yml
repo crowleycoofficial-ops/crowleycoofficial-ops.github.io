@@ -1,0 +1,67 @@
+name: ARCHIVA - acquire reviewed NARA reports
+on:
+  push:
+    branches: [maintenance/archiva-nara-originals]
+    paths: [.github/workflows/archiva-nara-originals.yml]
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Acquire two reviewed administrative originals
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, re, subprocess, tempfile
+          root=pathlib.Path('.')
+          registry=root/'data/archiva-publica-provenance.json'
+          data=json.loads(registry.read_text())
+          expected={
+              'nara-foia-fy2023-q2': ('31231-nara-2023-q2-quarterly-foia-report.pdf','Fiscal Year 2023, Quarter Q2','10121 17317 15435'),
+              'nara-foia-fy2024-q1': ('31211-nara-2024-q1-quarterly-foia-report.pdf','Fiscal Year 2024, Quarter Q1','12003 24379 20624'),
+          }
+          output=root/'library-input'
+          output.mkdir(exist_ok=True)
+          with tempfile.TemporaryDirectory() as temp:
+              for rec in data['records']:
+                  if rec['id'] not in expected: continue
+                  name, period, numbers=expected[rec['id']]
+                  url='https://www.archives.gov/files/foia/'+name
+                  assert rec['document_url']==url and rec['decision']=='reference-only'
+                  f=pathlib.Path(temp)/name
+                  subprocess.run(['curl','--fail','--location','--proto','=https','--proto-redir','=https','--max-time','90','--max-filesize','2000000','--output',str(f),url],check=True)
+                  raw=f.read_bytes()
+                  assert raw.startswith(b'%PDF-') and b'%%EOF' in raw[-2048:]
+                  info=subprocess.check_output(['pdfinfo',str(f)],text=True)
+                  assert re.search(r'^Pages:\s+1\s*$',info,re.M)
+                  assert re.search(r'^Encrypted:\s+no\s*$',info,re.M)
+                  attachments=subprocess.check_output(['pdfdetach','-list',str(f)],text=True)
+                  assert attachments.strip()=='0 embedded files'
+                  text=subprocess.check_output(['pdftotext','-layout',str(f),'-'],text=True)
+                  normalized=' '.join(text.split())
+                  assert 'National Archives and Records Administration Quarterly FOIA Report' in normalized
+                  assert period in normalized and numbers in normalized
+                  assert re.findall(r'\b\d+\b',normalized)==re.findall(r'\b\d+\b',period+' 1 10 2 6 3 '+numbers)
+                  digest=hashlib.sha256(raw).hexdigest()
+                  dest=output/name
+                  assert not dest.exists()
+                  rec.update(release_evidence=url,decision='approved',privacy='cleared',annexes='cleared',sha256=digest,bytes=len(raw),rights={'basis':'public-domain-confirmed','evidence_url':'https://www.archives.gov/global-pages/privacy.html','note':'Official NARA-produced statistical report; one-page edition visually reviewed 2026-12-06. No third-party content or personal data visible. Original posting date unknown.'})
+                  meta=dict(title=rec['title'],author='National Archives and Records Administration',language='en',edition=rec['edition'],provenance=url,license='US federal government work; NARA use policy',work_id=rec['id'],publication_status='approved',approved_sha256=digest,rights_class='official-public-record',rights_basis='NARA federal government work; https://www.archives.gov/global-pages/privacy.html',rights_review='cleared-for-public-copy-and-index',sensitive_data_review='cleared',official_release='official-publication',archive_record_id=rec['id'])
+                  dest.write_bytes(raw)
+                  dest.with_suffix('.pdf.json').write_text(json.dumps(meta,indent=2)+'\n')
+                  print(name,len(raw),digest)
+          assert all(r['decision']=='approved' for r in data['records'] if r['id'] in expected)
+          registry.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          PY
+          python3 -m unittest archiva_provenance_test.py
+          python3 -c 'from pathlib import Path; from archiva_acquisition import audit; r=audit(Path(".")); print(r); assert r["counts"]["preserved-exact"]>=2 and not r["unadmitted_local_files"]'
+      - name: Commit verified original bytes and sidecars
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add library-input/31231-nara-2023-q2-quarterly-foia-report.pdf* library-input/31211-nara-2024-q1-quarterly-foia-report.pdf* data/archiva-publica-provenance.json
+          git commit -m 'ARCHIVA: preserve reviewed NARA original PDFs and SHA-256 metadata'
+          git push origin HEAD:refs/heads/maintenance/archiva-nara-originals

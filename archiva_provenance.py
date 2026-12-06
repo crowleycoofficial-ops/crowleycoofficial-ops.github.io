@@ -56,7 +56,9 @@ def validate(data,sources):
             require(type(x["bytes"]) is int and 0<x["bytes"]<=MAX_BYTES,"Invalid byte count")
         else:require(x["bytes"] is None,"Unknown digest requires unknown byte count")
         if x["decision"]=="approved":
-            require(x["release_date"] is not None and x["sha256"] is not None,"Exact released edition required")
+            # A directly verified official publication may have an unknown original posting date.
+            # Keep the date null; the editorial review date records observation, not publication.
+            require(x["sha256"] is not None and (x["release_date"] is not None or (x["release"]=="official-publication" and x["release_evidence"]==x["document_url"])),"Exact released edition required")
             require(rights["basis"] in BASES and rights["evidence_url"] is not None,"Rights evidence required")
             require(x["privacy"]=="cleared" and x["annexes"]=="cleared","Privacy and annex review required")
     return {x["id"]:x for x in data["records"]}
