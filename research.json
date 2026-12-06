@@ -24,7 +24,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "qhf",
@@ -42,7 +44,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "formal-ai",
@@ -60,7 +64,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "metric-g",
@@ -78,7 +84,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "tls",
@@ -96,7 +104,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "aaro",
@@ -114,7 +124,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "janus",
@@ -132,7 +144,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "qhf-computational",
@@ -150,7 +164,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "ontology",
@@ -168,7 +184,9 @@
       },
       "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
       "doi": null,
-      "verification": "repository-index-only"
+      "verification": "repository-index-only",
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "bibliographic-index-only"
     },
     {
       "id": "civilizational-cognitive-war",
@@ -237,7 +255,9 @@
           },
           "page": 1
         }
-      ]
+      ],
+      "review_status": "independent-peer-review-not-established",
+      "evidence_scope": "author-supplied-document-and-metadata"
     }
   ],
   "projects": [
@@ -386,12 +406,12 @@
       "id": "daemon",
       "name": "DÆMON",
       "status": {
-        "fr": "Ouvrage en préparation",
-        "en": "Book in preparation"
+        "fr": "Ouvrage publié · métadonnées fournies par l’auteur",
+        "en": "Published book · author-supplied metadata"
       },
       "description": {
-        "fr": "Projet éditorial consacré à la cryptographie, aux systèmes autonomes et à la vérifiabilité.",
-        "en": "Editorial project on cryptography, autonomous systems and verifiability."
+        "fr": "Ouvrage consacré à la cryptographie, aux systèmes autonomes et à la vérifiabilité.",
+        "en": "Book on cryptography, autonomous systems and verifiability."
       },
       "details": [
         {
@@ -400,12 +420,21 @@
             "en": "Editorial scope"
           },
           "body": {
-            "fr": "Présentation générale d’un ouvrage en préparation. Le portail ne publie ni manuscrit, ni annexes, ni code privé. Les références bibliographiques de l’édition seront ajoutées lorsqu’elles seront confirmées.",
-            "en": "General overview of a book in preparation. This portal publishes no manuscript, appendices or private code. Edition metadata will be added when confirmed."
+            "fr": "Éditions broché et Kindle annoncées le 3 décembre 2026 dans le catalogue bibliographique. La publication ne constitue pas une validation indépendante des protocoles décrits. Le portail ne publie ni manuscrit intégral, ni annexes privées, ni code privé.",
+            "en": "Paperback and Kindle editions are recorded in the bibliographic catalogue with a release date of 3 December 2026. Publication does not constitute independent validation of the described protocols. The portal does not publish the complete manuscript, private appendices or private code."
           }
         }
       ],
-      "sources": []
+      "sources": [
+        {
+          "label": "Amazon FR · broché / paperback",
+          "url": "https://www.amazon.fr/dp/B0HTTVY52L"
+        },
+        {
+          "label": "Amazon EN · Kindle",
+          "url": "https://www.amazon.com/dp/B0HTSLBHFY"
+        }
+      ]
     }
   ],
   "method": [

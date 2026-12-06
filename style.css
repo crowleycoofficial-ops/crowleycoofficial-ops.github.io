@@ -805,3 +805,28 @@ footer strong {font-family:var(--heading);letter-spacing:.12em;color:var(--os);}
 /* MASTER only: a neutral loading panel, never the retired eye. */
 .oculus-model-ready [data-oculus-loading]{visibility:hidden;}
 @media print{.oculus-model-ready .oculus-model{visibility:hidden;}.oculus-model-ready [data-oculus-loading]{visibility:visible;}}
+
+/* NAVIGATIO: no horizontal menu scroll; native disclosures, keyboard and touch. */
+@media screen {
+header:has(.lf-primary-nav){grid-template-columns:minmax(0,1fr) auto;align-items:center;}
+header .lf-primary-nav{grid-column:1/-1;grid-row:auto;display:flex;flex-wrap:wrap;overflow:visible;justify-content:flex-start;align-items:flex-start;gap:.3rem 1.2rem;min-width:0;}
+header .lf-primary-nav[hidden],header .lf-nav-toggle[hidden]{display:none!important;}
+header .lf-primary-nav>a,header .lf-nav-group>summary{min-height:44px;display:flex;align-items:center;gap:.4rem;padding:.3rem .25rem;font:inherit;font-family:var(--annotation);font-size:.82rem;color:var(--ink);cursor:pointer;white-space:normal;}
+header .lf-nav-group{position:relative;min-width:0;margin:0;}
+header .lf-nav-group>summary{list-style:none;border-bottom:2px solid transparent;}
+header .lf-nav-group>summary::-webkit-details-marker{display:none;}
+header .lf-nav-group>summary::after{content:"▾";margin-left:.3em;}
+header .lf-nav-group[open]>summary::after{content:"▴";}
+header .lf-nav-group[data-current]>summary{border-color:var(--gold);}
+header .lf-nav-sub{position:absolute;z-index:20;top:100%;left:0;min-width:15rem;max-width:min(24rem,85vw);background:var(--panel);border:1px solid var(--line);padding:.35rem .7rem;box-shadow:0 .6rem 1.4rem #0008;}
+header .lf-nav-sub a{min-height:44px;white-space:normal;overflow-wrap:anywhere;display:flex;}
+header .lf-nav-toggle{grid-row:2;grid-column:1/-1;justify-self:start;min-height:44px;min-width:88px;padding:.4rem .8rem;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--gold);cursor:pointer;}
+header .lf-nav-toggle:focus-visible,header .lf-nav-group>summary:focus-visible,header .lf-primary-nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+@media(max-width:760px){
+ header .lf-primary-nav{display:grid;grid-template-columns:minmax(0,1fr);gap:0;overflow:visible;}
+ header .lf-primary-nav>a,header .lf-nav-group>summary{border-bottom:1px solid var(--line);padding:.55rem .35rem;min-height:44px;}
+ header .lf-nav-sub{position:static;min-width:0;max-width:100%;box-shadow:none;padding:.2rem .75rem;margin:.3rem 0;}
+ header .lf-nav-group>summary::after{margin-left:auto;}
+ header .lang{min-height:44px;display:flex;align-items:center;}
+}
+}

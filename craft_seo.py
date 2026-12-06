@@ -2,6 +2,7 @@
 import museum_ui
 import hashlib,io,re,unicodedata
 from html import escape as h
+from commercia import contact_actions
 from PIL import Image,ImageOps
 import portfolio_packs
 
@@ -105,8 +106,8 @@ def profile(l,data,d,local):
 
 def contact(l,author,d,local):
     fr=l=='fr'
-    p=('Les ateliers de sellerie, de couture du cuir et de transmission artisanale, ainsi que les interventions culturelles et patrimoniales, sont organisés sur demande. Pour un projet de maroquinerie, de sculpture, de gravure décorative ou de joaillerie, précisez également les dimensions et contraintes d’usage. Pour un atelier, indiquez le thème, le nombre de participants, le lieu envisagé et vos disponibilités. Le contenu, la durée, la faisabilité et le devis sont définis ensemble ; aucun calendrier fixe ni tarif standard n’est annoncé.' if fr else 'Saddlery, leather sewing and craft education workshops, as well as cultural and heritage interpretation sessions, are arranged on request. For leather goods, sculpture, decorative engraving or jewellery projects, also describe general dimensions and intended use. For workshops, specify the topic, group size, proposed location and availability. Content, duration, feasibility and a tailored quote are agreed directly; no fixed calendar or standard rate is advertised.')
-    area = ('Pour un projet à Lyon, dans la métropole lyonnaise ou ailleurs, indiquez la commune et le lieu d’intervention envisagés. Les déplacements sont étudiés au cas par cas.' if fr else 'For a project in Lyon, the Lyon metropolitan area or elsewhere, specify the municipality and proposed venue. Travel is considered on a case-by-case basis.')
+    p=('Ce portail documente les réalisations et le parcours de François Mathieu dans les métiers d’art, ainsi que la recherche et la transmission du patrimoine. La production commerciale de pièces pour clients est actuellement inactive. Vous pouvez prendre contact au sujet d’une réalisation, d’une référence, d’un échange documentaire ou d’une éventuelle intervention culturelle, sans engagement ni promesse de disponibilité.' if fr else 'This portal documents François Mathieu’s works and professional craft background, research and heritage education. Commercial production of pieces for clients is currently inactive. Enquiries about past works, references, documentary exchange or potential cultural events are welcome, without commitment or a promise of availability.')
+    area = ('Le contact se fait par Instagram ou courriel. Aucune boutique physique ni permanence d’accueil n’est annoncée.' if fr else 'Contact is via Instagram or email. No physical shop or public reception hours are advertised.')
     services = [
         ('leatherwork','Sellerie et couture du cuir','Saddlery and leather sewing'),
         ('jewellery','Joaillerie et orfèvrerie','Jewellery and goldsmithing'),
@@ -114,7 +115,7 @@ def contact(l,author,d,local):
         ('sculpture','Sculpture et modelage','Sculpture and modelling'),
     ]
     links = ''.join(f'<li><a href="{h(local(d,l+"/craft/"+slug))}">{h(label_fr if fr else label_en)}</a></li>' for slug,label_fr,label_en in services)
-    service_section = f'<h2>{"Projets et ateliers artisanaux" if fr else "Craft projects and workshops"}</h2><ul>{links}</ul><h2>{"Lyon et déplacements sur demande" if fr else "Lyon and off-site enquiries"}</h2><p>{h(area)}</p>'
-    # Existing public workshop/identity profiles; no invented email, storefront or order form.
+    service_section = f'<h2>{"Domaines documentés" if fr else "Documented craft fields"}</h2><ul>{links}</ul><h2>{"Modalités de contact" if fr else "Contact arrangements"}</h2><p>{h(area)}</p>'
+    # Public email explicitly supplied by the owner; external profiles are secondary.
     profile_url=next(x['url'] for x in author['links'] if x['id']=='facebook')
-    return f'<section class="section"><p>{h(p)}</p>{service_section}<p>{"Pour une demande documentaire, indiquez la page ou la réalisation concernée." if fr else "For documentary enquiries, identify the relevant page or work."}</p><a class="button" href="{h(profile_url)}">{"Profil public — contact" if fr else "Public profile — contact"} ↗</a><p class="muted">{"Activité sur déplacement professionnel, sans accueil du public au domicile. La zone d’intervention exacte et les coordonnées professionnelles restent à confirmer." if fr else "Professional visits off-site; no public access at the home address. The exact service area and business contact details remain to be confirmed."}</p></section>'
+    return f'<section class="section">{contact_actions(l,d,local)}<p>{h(p)}</p>{service_section}<p>{"Pour une demande documentaire, indiquez la page ou la réalisation concernée." if fr else "For documentary enquiries, identify the relevant page or work."}</p><a class="button" href="{h(profile_url)}">{"Profil public — contact" if fr else "Public profile — contact"} ↗</a><p class="muted">{"Pas d’accueil du public au domicile." if fr else "No public access at the home address."}</p></section>'

@@ -98,13 +98,14 @@ function oculusBlinkAt(ms){
 for(const panel of document.querySelectorAll('[data-oculus]')){
  const svg=panel.querySelector('svg'),toggle=panel.querySelector('[data-oculus-toggle]');
  const canvas=panel.querySelector('[data-oculus-model]');
+ const activate=panel.querySelector('[data-oculus-activate]');
  const label=panel.querySelector('[data-oculus-render-status]'),loading=panel.querySelector('[data-oculus-loading-text]');
- if(!svg||!canvas||!toggle||!svg.createSVGPoint)continue;
+ if(!svg||!canvas||!toggle||!activate||!svg.createSVGPoint)continue;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
  let meshEngine=null;
  const fr=document.documentElement.lang==='fr';
  const inView=()=>{const b=svg.getBoundingClientRect();return b.width>0&&b.height>0&&b.bottom>0&&b.right>0&&b.top<window.innerHeight&&b.left<window.innerWidth;};
- let suspended=false,started=false,paused=false,visible=inView(),frame=0,last=0,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
+ let suspended=false,started=false,requested=false,paused=false,visible=inView(),frame=0,last=0,x=0,y=0,r=31,m=0,tx=0,ty=0,tr=31,tm=0,speaking=false,voicePulse=0,voiceLevel=()=>0;
  let blink=0,blinkStart=null,blinkTimer=null;
  const blinkAllowed=()=>!!meshEngine?.isReady()&&!paused&&!motion.matches&&visible&&!document.hidden&&!suspended;
  const power=()=>{panel.dataset.oculusPower=oculusPowerState(!!meshEngine?.isReady(),visible,document.hidden,suspended,!!frame);};
@@ -119,7 +120,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   stopBlink();
   panel.classList.remove('oculus-model-ready');
   state('unavailable',fr?'Modèle 3D indisponible. Actualise la page.':'3D model unavailable. Reload the page.');
-  toggle.hidden=true;power();
+  toggle.hidden=true;activate.hidden=false;activate.disabled=false;activate.textContent=fr?'Réessayer la 3D':'Retry 3D';started=false;requested=false;power();
  };
  let lastDraw=null;
  const cpuSamples=[],frameSamples=[];
@@ -250,17 +251,48 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
    }catch{clips.clear();show(fr?'Banque vocale SIREN non disponible. Dialogue textuel actif.':'SIREN voice bank unavailable. Text dialogue active.');}
   })();
  }
- state('loading',fr?'Chargement de la sculpture 3D…':'Loading the 3D sculpture…');
+ state('preview',fr?'Aperçu fixe · 3D sur demande':'Static preview · 3D on request');
+ activate.hidden=false;
+ activate.addEventListener('click',()=>{
+  if(started)return;
+  requested=true;visible=inView();activate.disabled=true;
+  state('loading',fr?'Chargement de la sculpture 3D…':'Loading the 3D sculpture…');
+  ensureMaster();
+ });
  canvas.addEventListener('webglcontextlost',()=>{cancel();failed();});
  function ensureMaster(){
-  if(started||!visible||document.hidden||suspended)return;
+  if(started||!requested||!visible||document.hidden||suspended)return;
   started=true;
   import(new URL('../master/oculus-master.js',location.href).href).then(api=>api.mount(panel)).then(result=>{
    if(!result?.isReady())throw Error('Master not ready');
    meshEngine=result;
+   activate.hidden=true;activate.disabled=false;
    state('master','OCULUS · MASTER 3D');
    sync();draw();
   }).catch(()=>{cancel();failed();});
  }
  sync();
 }
+
+/* NAVIGATIO progressive enhancement: without JS all five entries remain visible. */
+(() => {
+ const nav=document.querySelector('#lf-primary-navigation');
+ const toggle=document.querySelector('.lf-nav-toggle');
+ if(!nav||!toggle)return;
+ const media=window.matchMedia('(max-width:760px)');
+ const groups=[...nav.querySelectorAll('.lf-nav-group')];
+ function closeGroups(){for(const g of groups)g.open=false;}
+ function setMenu(open){nav.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(!open)closeGroups();}
+ function sync(){toggle.hidden=!media.matches;setMenu(!media.matches);}
+ toggle.addEventListener('click',()=>setMenu(nav.hidden));
+ for(const g of groups)g.addEventListener('toggle',()=>{if(g.open)for(const other of groups)if(other!==g)other.open=false;});
+ document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape')return;
+  const g=groups.find(x=>x.open&&x.contains(document.activeElement));
+  if(g){g.open=false;g.querySelector('summary').focus();return;}
+  if(media.matches&&!nav.hidden&&(nav.contains(document.activeElement)||document.activeElement===toggle)){setMenu(false);toggle.focus();}
+ });
+ document.addEventListener('pointerdown',e=>{if(!nav.contains(e.target)&&!toggle.contains(e.target))closeGroups();});
+ if(media.addEventListener)media.addEventListener('change',sync);else media.addListener(sync);
+ sync();
+})();

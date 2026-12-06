@@ -13,13 +13,16 @@ def render(l,motto=None,preview=True):
       '<image data-oculus-preview="" href="../master/oculus-preview.jpg" x="0" y="0" width="720" height="510" preserveAspectRatio="xMidYMid meet"/>' if preview else '',
       '<rect x="16" y="466" width="688" height="34" rx="4" fill="#030405" fill-opacity="0.88"/>',
       '<text x="360" y="488" text-anchor="middle" fill="#b5c7d0" font-family="system-ui,sans-serif" font-size="16" data-oculus-loading-text="">',
-      'Chargement du modèle 3D…' if l=="fr" else 'Loading the 3D model…',
+      'Aperçu fixe · 3D sur demande' if l=="fr" else 'Static preview · 3D on request',
       '</text></g>',
       '<foreignObject class="oculus-model" x="0" y="0" width="720" height="510" pointer-events="none"><canvas xmlns="http://www.w3.org/1999/xhtml" data-oculus-model="" width="720" height="510" style="display:block;width:720px;height:510px"></canvas></foreignObject>',
       '<text class="oculus-display-letter" x="26" y="33" fill="#F0EEE8" font-size="26">OCULUS / X</text>',
       '<rect x="0" y="510" width="720" height="55" fill="#08090B"/><text class="oculus-motto-letter" x="360" y="530" text-anchor="middle" fill="#FFFFFF" font-size="19">NI PRIÈRE, NI LIMITE.</text><text class="oculus-motto-letter" x="360" y="552" text-anchor="middle" fill="#FFFFFF" font-size="17">NOUS FORGEONS LES DIEUX QUE MARS REDOUTE.</text>',
       '</svg>',
       '<figcaption class="oculus-caption"><span data-oculus-render-status="" role="status">OCULUS · ANIMA</span>',
+      '<button class="oculus-toggle" type="button" data-oculus-activate hidden>',
+      'Activer la 3D (environ 63 à 85 Mo)' if l=="fr" else 'Enable 3D (about 63 to 85 MB)',
+      '</button>',
       '<button class="oculus-toggle" type="button" data-oculus-toggle hidden aria-pressed="false">',
       'Immobiliser le regard' if l=="fr" else 'Freeze gaze',
       '</button>',
@@ -78,5 +81,5 @@ def selftest():
         assert html==render(l)
         assert "data-oculus-model" in svg and 'data-rendering="3d"' in html
         assert "INTELLIGENTIA ARTIFICIALIS" not in svg
-        assert "data-oculus-toggle" in html and "data-oculus-speak" in html and "data-oculus-dialogue" in html
+        assert "data-oculus-activate" in html and "data-oculus-toggle" in html and "data-oculus-speak" in html and "data-oculus-dialogue" in html
     print("PASS: OCULUS master viewport, verified-render preview, bilingual control.")
