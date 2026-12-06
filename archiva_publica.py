@@ -9,7 +9,32 @@ from urllib.parse import urlsplit
 HOSTS={"FR":{"www.archives-nationales.culture.gouv.fr"},
        "US":{"www.archives.gov","www.foia.gov"},
        "GB":{"discovery.nationalarchives.gov.uk"}}
-KINDS={"catalogue","access-guidance","reuse-guidance"}
+KINDS={"catalogue","access-guidance","reuse-guidance","bibliographic-reference"}
+# Exact institutional communication pointer only; not a new document host.
+COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4480582/department-of-war-releases-unidentified-anomalous-phenomena-files-in-historic-t/index.html"}
+
+# Exact public civilian reference links; no broader host or intake permission.
+CIVIL_REFERENCE_ONLY={
+    "wiki-archetype-analytique":("https://fr.wikipedia.org/wiki/Arch%C3%A9type_%28psychologie_analytique%29","FR","bibliographic-reference"),
+    "wiki-tripartition":("https://fr.wikipedia.org/wiki/Fonctions_tripartites_indo-europ%C3%A9ennes","FR","bibliographic-reference"),
+    "wiki-hacker-history":("https://fr.wikipedia.org/wiki/Histoire_de_la_culture_hacker","FR","bibliographic-reference"),
+    "wiki-hero-faces":("https://fr.wikipedia.org/wiki/Le_H%C3%A9ros_aux_mille_et_un_visages","FR","bibliographic-reference"),
+    "iris-barbet-ia-2026":("https://www.iris-france.org/geopolitique-de-lia-quels-nouveaux-rapports-de-force-mondiaux/","FR","bibliographic-reference"),
+    "quaderni-loveluck-holeindre":("https://cis.cnrs.fr/les-ruses-du-hacking/","FR","bibliographic-reference"),
+    "esa-unoosa-education":("https://www.esa.int/articles/esa-and-unoosa-space-debris-infographics-and-podcast","EU","bibliographic-reference"),
+    "euspa-accounts-2023":("https://www.euspa.europa.eu/about/how-we-work/register-of-documents/euspa-annual-accounts-2023","EU","bibliographic-reference"),
+    "thomas-hacker-culture":("https://www.jstor.org/stable/10.5749/j.cttttnjb","US","bibliographic-reference"),
+    "campbell-hero-thousand-faces":("https://newworldlibrary.com/product/the-hero-with-a-thousand-faces","US","bibliographic-reference"),
+    "poitevin-dumezil":("https://snphi.fr/la-mythologie-comparee/","FR","bibliographic-reference"),
+    "cjd-glitch":("https://www.cjd.net/ressources/le-glitch-miroir-des-failles-du-capitalisme-numerique/","FR","bibliographic-reference"),
+    "renard-review-2007":("https://www.cesnur.org/2007/mi_lavage_02.htm","FR","bibliographic-reference"),
+    "esa-report-index":("https://www.esa.int/articles/about-us/esa-s-annual-report","EU","catalogue"),
+    "esa-report-2023":("https://www.esa.int/articles/about-us/esa-annual-report-2023","EU","bibliographic-reference"),
+    "ieec-transparency":("https://www.ieec.cat/en/ieec/transparency/","ES","catalogue"),
+    "anthropen-rites-de-passage":("https://revues.ulaval.ca/ojs/index.php/anthropen/fr_CA/article/view/52101","CA","bibliographic-reference"),
+}
+COMMUNICATION_ONLY.update({k:v[0] for k,v in CIVIL_REFERENCE_ONLY.items()})
+
 def validate(data):
     if set(data)!={"schema","scope","sources"} or data["schema"]!="lf.archiva-publica.sources.v1" or not isinstance(data["sources"],list) or len(data["sources"])>100:
         raise ValueError("Invalid source registry")
@@ -20,7 +45,11 @@ def validate(data):
         u=urlsplit(x["url"])
         if not re.fullmatch(r"[a-z0-9-]{1,60}",x["id"]) or x["id"] in seen or x["url"] in urls:
             raise ValueError("Duplicate or invalid source")
-        if u.hostname not in HOSTS.get(x["country"],set()) or not official_url(x["url"]) and x["url"]!="https://www.foia.gov/":
+        if x["id"] in COMMUNICATION_ONLY:
+            expected=CIVIL_REFERENCE_ONLY.get(x["id"],(COMMUNICATION_ONLY[x["id"]],"US","access-guidance"))
+            if (x["url"],x["country"],x["kind"])!=expected:
+                raise ValueError("Institutional communication pointer only")
+        elif u.hostname not in HOSTS.get(x["country"],set()) or not official_url(x["url"]) and x["url"]!="https://www.foia.gov/":
             raise ValueError("Unapproved institutional URL")
         if u.query or u.fragment or x["kind"] not in KINDS or x["status"]!="reference-only" or x["rights"]!="not-assessed":
             raise ValueError("Sources are references only")
@@ -38,4 +67,4 @@ def render(lang,data,d,local):
     h=lambda s:escape(str(s),quote=True)
     fr=lang=="fr"
     items="".join('<li><a rel="noopener noreferrer" href="'+h(x["url"])+'">'+h(x["institution"])+' — '+h(x["label"][lang])+'</a></li>' for x in data["sources"])
-    return '<section class="section"><h2>ARCHIVA PUBLICA</h2><p>'+("Répertoire de sources institutionnelles. Aucun document n’est automatiquement importé ; les droits doivent être vérifiés individuellement." if fr else "Institutional source directory. No documents are imported automatically; rights require individual review.")+'</p><ul>'+items+'</ul><p><a href="'+h(local(d,"archiva-publica-sources.json"))+'">JSON</a></p></section>'
+    return '<section class="section"><h2>ARCHIVA PUBLICA</h2><p>'+("Répertoire de sources institutionnelles et bibliographiques. Aucun document n’est automatiquement importé ; les droits doivent être vérifiés individuellement." if fr else "Institutional and bibliographic source directory. No documents are imported automatically; rights require individual review.")+'</p><ul>'+items+'</ul><p><a href="'+h(local(d,"archiva-publica-sources.json"))+'">JSON</a></p></section>'

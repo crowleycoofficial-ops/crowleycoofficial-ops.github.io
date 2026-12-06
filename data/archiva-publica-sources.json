@@ -1,6 +1,6 @@
 {
   "schema": "lf.archiva-publica.sources.v1",
-  "scope": "Public institutional catalogue and access guidance pointers only; no document admission or collection.",
+  "scope": "Public institutional and scholarly reference pointers only; no document admission or collection.",
   "sources": [
     {
       "id": "fr-inventories",
@@ -95,6 +95,258 @@
       "label": {
         "fr": "Portail des demandes et règles de divulgation",
         "en": "Request portal and disclosure guidance"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "us-pursue-announcement",
+      "institution": "U.S. Department of War",
+      "country": "US",
+      "kind": "access-guidance",
+      "url": "https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4480582/department-of-war-releases-unidentified-anomalous-phenomena-files-in-historic-t/index.html",
+      "label": {
+        "fr": "PURSUE — annonce institutionnelle de divulgation publique (8 mai 2026)",
+        "en": "PURSUE — institutional public disclosure announcement (May 8, 2026)"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "esa-report-index",
+      "institution": "European Space Agency",
+      "country": "EU",
+      "kind": "catalogue",
+      "url": "https://www.esa.int/articles/about-us/esa-s-annual-report",
+      "label": {
+        "fr": "Répertoire des rapports annuels de l'ESA",
+        "en": "ESA annual report directory"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "esa-report-2023",
+      "institution": "European Space Agency",
+      "country": "EU",
+      "kind": "bibliographic-reference",
+      "url": "https://www.esa.int/articles/about-us/esa-annual-report-2023",
+      "label": {
+        "fr": "Rapport annuel 2023 — publié le 6 août 2024",
+        "en": "2023 annual report — published August 6, 2024"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "ieec-transparency",
+      "institution": "Institut d’Estudis Espacials de Catalunya",
+      "country": "ES",
+      "kind": "catalogue",
+      "url": "https://www.ieec.cat/en/ieec/transparency/",
+      "label": {
+        "fr": "Transparence institutionnelle et rapports annuels, dont 2023",
+        "en": "Institutional transparency and annual reports, including 2023"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "anthropen-rites-de-passage",
+      "institution": "Anthropen / Université Laval",
+      "country": "CA",
+      "kind": "bibliographic-reference",
+      "url": "https://revues.ulaval.ca/ojs/index.php/anthropen/fr_CA/article/view/52101",
+      "label": {
+        "fr": "Luce Des Aulniers — Rites de passage (2023), DOI 10.47854/anthropen.v1i1.52101",
+        "en": "Luce Des Aulniers — Rites de passage (2023), DOI 10.47854/anthropen.v1i1.52101"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "thomas-hacker-culture",
+      "institution": "University of Minnesota Press / JSTOR",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://www.jstor.org/stable/10.5749/j.cttttnjb",
+      "label": {
+        "fr": "Douglas Thomas — Hacker Culture (2002), DOI 10.5749/j.cttttnjb",
+        "en": "Douglas Thomas — Hacker Culture (2002), DOI 10.5749/j.cttttnjb"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "campbell-hero-thousand-faces",
+      "institution": "New World Library",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://newworldlibrary.com/product/the-hero-with-a-thousand-faces",
+      "label": {
+        "fr": "Joseph Campbell — The Hero with a Thousand Faces (3e édition, 2008)",
+        "en": "Joseph Campbell — The Hero with a Thousand Faces (3rd edition, 2008)"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "poitevin-dumezil",
+      "institution": "Société nantaise de philosophie",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://snphi.fr/la-mythologie-comparee/",
+      "label": {
+        "fr": "Michel Poitevin — La mythologie comparée de Georges Dumézil",
+        "en": "Michel Poitevin — La mythologie comparée de Georges Dumézil"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "cjd-glitch",
+      "institution": "CJD",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://www.cjd.net/ressources/le-glitch-miroir-des-failles-du-capitalisme-numerique/",
+      "label": {
+        "fr": "Le « glitch », miroir des failles du capitalisme numérique (19 septembre 2024)",
+        "en": "Le « glitch », miroir des failles du capitalisme numérique (September 19, 2024)"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "renard-review-2007",
+      "institution": "CESNUR / Archives de sciences sociales des religions",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://www.cesnur.org/2007/mi_lavage_02.htm",
+      "label": {
+        "fr": "Jean-Bruno Renard — compte rendu de Dick Anthony et Massimo Introvigne, Le lavage de cerveau : mythe ou réalité ? (2007), réédition en ligne",
+        "en": "Jean-Bruno Renard — review of Dick Anthony and Massimo Introvigne, Le lavage de cerveau : mythe ou réalité ? (2007), online republication"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-archetype-analytique",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Arch%C3%A9type_%28psychologie_analytique%29",
+      "label": {
+        "fr": "Archétype (psychologie analytique) — notice encyclopédique",
+        "en": "Archetype (analytical psychology) — French encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-tripartition",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Fonctions_tripartites_indo-europ%C3%A9ennes",
+      "label": {
+        "fr": "Fonctions tripartites indo-européennes — notice encyclopédique",
+        "en": "Indo-European tripartite functions — French encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-hacker-history",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_culture_hacker",
+      "label": {
+        "fr": "Histoire de la culture hacker — notice encyclopédique",
+        "en": "History of hacker culture — French encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-hero-faces",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Le_H%C3%A9ros_aux_mille_et_un_visages",
+      "label": {
+        "fr": "Le Héros aux mille et un visages — notice encyclopédique, distincte du livre",
+        "en": "The Hero with a Thousand Faces — French encyclopaedia entry, distinct from the book"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "iris-barbet-ia-2026",
+      "institution": "IRIS",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://www.iris-france.org/geopolitique-de-lia-quels-nouveaux-rapports-de-force-mondiaux/",
+      "label": {
+        "fr": "Philippe Barbet — Géopolitique de l’IA, quels nouveaux rapports de force mondiaux ? (17 avril 2026), vidéo",
+        "en": "Philippe Barbet — Géopolitique de l’IA, quels nouveaux rapports de force mondiaux ? (April 17, 2026), video"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "quaderni-loveluck-holeindre",
+      "institution": "Quaderni / Centre Internet et Société (CNRS)",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://cis.cnrs.fr/les-ruses-du-hacking/",
+      "label": {
+        "fr": "Benjamin Loveluck et Jean-Vincent Holeindre — Politiques du hacking : enquête sur les ruses numériques (2021), DOI 10.4000/quaderni.1970 ; notice CNRS",
+        "en": "Benjamin Loveluck and Jean-Vincent Holeindre — Politiques du hacking : enquête sur les ruses numériques (2021), DOI 10.4000/quaderni.1970; CNRS bibliographic listing"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "esa-unoosa-education",
+      "institution": "ESA / UNOOSA",
+      "country": "EU",
+      "kind": "bibliographic-reference",
+      "url": "https://www.esa.int/articles/esa-and-unoosa-space-debris-infographics-and-podcast",
+      "label": {
+        "fr": "ESA & UNOOSA space debris infographics and podcast — programme de sensibilisation publique",
+        "en": "ESA & UNOOSA space debris infographics and podcast — public education programme"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "euspa-accounts-2023",
+      "institution": "EUSPA",
+      "country": "EU",
+      "kind": "bibliographic-reference",
+      "url": "https://www.euspa.europa.eu/about/how-we-work/register-of-documents/euspa-annual-accounts-2023",
+      "label": {
+        "fr": "EUSPA Annual Accounts 2023 — notice financière officielle, publiée le 13 août 2024",
+        "en": "EUSPA Annual Accounts 2023 — official financial record, published August 13, 2024"
       },
       "status": "reference-only",
       "rights": "not-assessed",
