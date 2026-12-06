@@ -50,7 +50,11 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   if(!healthOK(health))return failure('inactive',stage,http);
   if(signal.aborted)return failure('cancelled',stage);
   advance('challenge');
-  let token;try{token=await challenge(signal);}catch{return failure(signal.aborted?'cancelled':'challenge',stage);}
+  let token;try{token=await challenge(signal);}catch(e){
+   const reason=signal.aborted?'cancelled':['turnstile-load','turnstile-load-timeout','turnstile-error','turnstile-timeout','turnstile-expired','turnstile-unsupported','turnstile-render'].includes(e?.challengeReason)?e.challengeReason:'challenge';
+   const code=typeof e?.challengeCode==='string'&&/^\d{6}$/.test(e.challengeCode)?e.challengeCode:null;
+   return {...failure(reason,stage),...(code?{code}:{})};
+  }
   if(signal.aborted)return failure('cancelled',stage);
   if(typeof token!=='string'||!token.length||token.length>2048)return failure('challenge',stage);
   advance('draft');
@@ -71,13 +75,25 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
 const api={eligible,healthOK,draftOK,requestDraft,WORKER,SITE_KEY};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
 let loadPromise;
+function challengeError(reason,code){
+ const e=Error(reason);e.challengeReason=reason;
+ if(typeof code==='string'&&/^\d{6}$/.test(code))e.challengeCode=code;
+ return e;
+}
 function loadTurnstile(){
- if(root.turnstile?.render)return Promise.resolve(root.turnstile);
  if(!loadPromise)loadPromise=new Promise((resolve,reject)=>{
-  const script=document.createElement('script');script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';script.async=true;
-  const timer=setTimeout(()=>{script.remove();reject(Error('challenge timeout'));},10000);
-  script.onload=()=>{clearTimeout(timer);if(root.turnstile?.ready)root.turnstile.ready(()=>resolve(root.turnstile));else reject(Error('challenge'));};
-  script.onerror=()=>{clearTimeout(timer);script.remove();reject(Error('challenge'));};document.head.append(script);
+  let script,settled=false;
+  const finish=(ok,value)=>{if(settled)return;settled=true;clearTimeout(timer);if(!ok)script?.remove();ok?resolve(value):reject(value);};
+  const timer=setTimeout(()=>finish(false,challengeError('turnstile-load-timeout')),15000);
+  const ready=()=>{
+   try{
+    if(!root.turnstile?.render||!root.turnstile?.ready)return finish(false,challengeError('turnstile-load'));
+    root.turnstile.ready(()=>finish(true,root.turnstile));
+   }catch{finish(false,challengeError('turnstile-load'));}
+  };
+  if(root.turnstile?.render){ready();return;}
+  script=document.createElement('script');script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';script.async=true;
+  script.onload=ready;script.onerror=()=>finish(false,challengeError('turnstile-load'));document.head.append(script);
  }).catch(e=>{loadPromise=null;throw e;});
  return loadPromise;
 }
@@ -91,9 +107,21 @@ function mount(el,lang){
  async function token(signal){
   const turnstile=await loadTurnstile();if(signal.aborted)throw Error('cancelled');
   return new Promise((resolve,reject)=>{
-   let settled=false;const finish=(ok,val)=>{if(settled)return;settled=true;clearTimeout(timer);signal.removeEventListener('abort',cancel);ok?resolve(val):reject(Error('challenge'));};
-   const cancel=()=>finish(false);const timer=setTimeout(cancel,30000);signal.addEventListener('abort',cancel,{once:true});
-   try{widget=turnstile.render(host,{sitekey:SITE_KEY,action:'oculus',theme:'auto',appearance:'interaction-only',retry:'never','refresh-expired':'never','refresh-timeout':'never',callback:t=>finish(true,t),'error-callback':cancel,'expired-callback':cancel,'timeout-callback':cancel,'unsupported-callback':cancel});}catch{cancel();}
+   let settled=false;const finish=(ok,val)=>{if(settled)return;settled=true;clearTimeout(timer);signal.removeEventListener('abort',cancel);ok?resolve(val):reject(val);};
+   const cancel=()=>finish(false,Error('cancelled'));
+   const fail=(reason,code)=>finish(false,challengeError(reason,code));
+   const timer=setTimeout(()=>fail('turnstile-timeout'),90000);
+   signal.addEventListener('abort',cancel,{once:true});
+   try{
+    widget=turnstile.render(host,{sitekey:SITE_KEY,action:'oculus',theme:'auto',appearance:'always',execution:'render',size:'flexible',language:fr?'fr':'en',retry:'never','refresh-expired':'never','refresh-timeout':'never',
+     callback:t=>finish(true,t),
+     'error-callback':code=>{fail('turnstile-error',String(code));return true;},
+     'expired-callback':()=>fail('turnstile-expired'),
+     'timeout-callback':()=>fail('turnstile-timeout'),
+     'unsupported-callback':()=>fail('turnstile-unsupported'),
+     'before-interactive-callback':()=>{if(!signal.aborted)status.textContent=tr('2/3 · Coche la case Cloudflare ci-dessous.','2/3 · Complete the Cloudflare checkbox below.');}
+    });
+   }catch{fail('turnstile-render');}
   });
  }
  function render(d){
@@ -126,6 +154,13 @@ function mount(el,lang){
     'prompt-budget':tr('Question et sources dépassent le budget autorisé.','Question and sources exceed the allowed budget.'),
     'upstream-unavailable':tr('Fournisseur neuronal indisponible.','Neural provider unavailable.'),
     'challenge':tr('Vérification de sécurité non validée.','Security check not validated.'),
+    'turnstile-load':tr('Impossible de charger le script Cloudflare.','Cloudflare script could not load.'),
+    'turnstile-load-timeout':tr('Le script Cloudflare ne devient pas prêt.','Cloudflare script did not become ready.'),
+    'turnstile-error':tr('Cloudflare a signalé une erreur de validation.','Cloudflare reported a verification error.'),
+    'turnstile-timeout':tr('La validation Cloudflare a expiré.','Cloudflare verification timed out.'),
+    'turnstile-expired':tr('Le jeton de validation a expiré.','Verification token expired.'),
+    'turnstile-unsupported':tr('Navigateur non pris en charge par Cloudflare.','Browser not supported by Cloudflare.'),
+    'turnstile-render':tr('Impossible d’afficher le contrôle Cloudflare.','Cloudflare widget could not render.'),
     'health-http':tr('Le diagnostic HTTP de la passerelle est refusé.','Gateway health HTTP request refused.'),
     'health-format':tr('Le diagnostic ne contient pas le JSON attendu.','Gateway health did not return expected JSON.'),
     'draft-http':tr('Le Worker a refusé la requête HTTP.','Worker refused the HTTP request.'),
@@ -134,7 +169,7 @@ function mount(el,lang){
     'network':tr('Échec réseau, CORS ou navigateur.','Network, CORS or browser failure.'),
     'timeout':tr('Délai de réponse dépassé.','Response timed out.')
    };
-   status.textContent=(messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+   status.textContent=(messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
   }
   // One explicit attempt per displayed question; no retries.
  });
