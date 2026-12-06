@@ -15,6 +15,7 @@ import substack_full
 import substack_index
 import substack_media
 import substack_bibliotheca
+import substack_convergentia
 import lab_cases
 import discovery
 import research_pages
@@ -67,7 +68,7 @@ def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab','notes/substack','notes/substack/bibliotheca',*[substack_pages.route(x) for x in substack]]:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab','notes/substack','notes/substack/bibliotheca','notes/substack/convergentia',*[substack_pages.route(x) for x in substack]]:(out/l/s).mkdir(parents=True,exist_ok=True)
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
@@ -75,6 +76,7 @@ assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data,pr
 library_index=library_pages.build_index(out,data,research,history)
 research['published_pdf_hashes'] = technical_library.build(root,out)
 bibliotheca=substack_bibliotheca.publish(root,out,substack_rows)
+substack_convergence=substack_convergentia.publish(out,substack_rows,research,data['books'],bibliotheca,assistant_corpus['passages'])
 # Preserve the exact Google Search Console verification file in every Pages build.
 for verification in root.glob('google*.html'):
  if re.fullmatch(r'google[0-9a-f]+[.]html',verification.name):
@@ -205,13 +207,17 @@ for l in langs:
  s='notes/substack'; d=out/l/s
  title='Publications Substack' if fr else 'Substack publications'
  desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
- page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA ↗</a></p>'+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
  s='notes/substack/bibliotheca'; d=out/l/s
  title='Bibliothèque des références Substack' if fr else 'Substack reference library'
  desc='Identifiants, provenance et liens documentaires.' if fr else 'Identifiers, provenance and documentary links.'
  dataset={'@type':'Dataset','name':title,'description':desc,'url':url(l,s),'creator':{'@id':identity},'distribution':{'@type':'DataDownload','encodingFormat':'application/json','contentUrl':base+'substack-bibliotheca.json'}}
  breadcrumb={'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Lux Ferox','item':url(l)},{'@type':'ListItem','position':2,'name':'Substack','item':url(l,'notes/substack')},{'@type':'ListItem','position':3,'name':title,'item':url(l,s)}]}
  page(l,s,title,desc,intro(l,title,desc)+substack_bibliotheca.render(l,bibliotheca,d,local),[person,{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':dataset},breadcrumb])
+ s='notes/substack/convergentia'; d=out/l/s
+ title='Convergence documentaire' if fr else 'Documentary convergence'
+ desc='Rapprochement des notices, identifiants et éditions entre plateformes.' if fr else 'Cross-platform records, identifiers and editions.'
+ page(l,s,title,desc,intro(l,title,desc)+substack_convergentia.render(l,substack_convergence,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'Dataset','name':title,'description':desc,'distribution':{'@type':'DataDownload','encodingFormat':'application/json','contentUrl':base+'substack-convergentia.json'}}}])
  for article,row in zip(substack,substack_rows):
   s=substack_pages.route(article); d=out/l/s
   title=article['title']; desc=substack_pages.description(article)
@@ -254,7 +260,7 @@ for l in langs:
  body+=f'<section class="section"><h2>Substack / corpus éditorial</h2><p><a href="{h(local(out/l/"miners","substack-miners.json"))}">MINERS · JSON</a> · <a href="{h(local(out/l/"miners",l+"/notes/substack"))}">Substack</a></p></section>'
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 with (out/'llms.txt').open('a',encoding='utf-8') as stream:
- stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n- [Bibliotheca]('+base+'substack-bibliotheca.json)\n')
+ stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n- [Bibliotheca]('+base+'substack-bibliotheca.json)\n- [Convergentia]('+base+'substack-convergentia.json)\n')
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
 craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
@@ -329,5 +335,5 @@ print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN ch
 oculus.selftest()
 integratio.audit(out)
 # Release proof binds the exact generated artifact to the CI revision.
-release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','fr/notes/substack/index.html','en/notes/substack/index.html']
+release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','fr/notes/substack/index.html','en/notes/substack/index.html']
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')

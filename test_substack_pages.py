@@ -31,6 +31,25 @@ class SubstackTests(unittest.TestCase):
             row["publication_status"]="pending"
             (root/"index.json").write_text(json.dumps({"entries":[{"sha256":digest,"records":[row]}]}))
             self.assertEqual(b.approved_pdf_links(out),{})
+    def test_convergence_preserves_editions(self):
+        import substack_convergentia as c
+        source="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234"
+        title="An exact long bibliographic title with enough words"
+        research={"publications":[dict(id="p",title=title,doi="10.2139/ssrn.1234",source=source,version="v1")]}
+        pdf={"entries":[dict(sha256="a"*64,records=[dict(title=title,provenance=source,work_id="p",version="v2")])]}
+        graph=c.build([],research,[],{"nodes":[],"edges":[]},pdf,[])
+        self.assertEqual(graph["counts"]["records"],2)
+        self.assertEqual(graph["identifier_groups"][0]["identifier"],"ssrn:1234")
+        self.assertEqual({x["version"] for x in graph["records"]},{"v1","v2"})
+        self.assertEqual({e["type"] for e in graph["relations"]},{"same-identifier","declared-edition-of"})
+    def test_convergence_title_is_not_identity(self):
+        import substack_convergentia as c
+        title="An exact long bibliographic title with enough words"
+        row=dict(id="substack-fixture",title=title,route="notes/substack/substack-fixture",url="https://francoismathieu.substack.com/p/fixture",coverage="full-text",topics=["science"])
+        research={"publications":[dict(id="p",title=title,doi=None,source="https://example.org/index",version="v1")]}
+        graph=c.build([row],research,[],{"nodes":[],"edges":[]},{"entries":[]},[])
+        self.assertEqual(graph["identifier_groups"],[])
+        self.assertEqual(graph["counts"]["title_candidates"],1)
     def test_bibliotheca_graph(self):
         import substack_bibliotheca as b
         row=dict(id="substack-test",title="Test",url="https://francoismathieu.substack.com/p/test",route="notes/substack/substack-test",references=[dict(url="https://doi.org/10.1234/ABC",kind="doi")],text="10.1234/abc",related_books=["daemon"],matched_publications=[])
