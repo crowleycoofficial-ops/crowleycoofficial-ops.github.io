@@ -26,6 +26,7 @@ import library_pages
 import technical_library
 import archiva_publica
 import archiva_provenance
+import archiva_acquisition
 import materia
 import ornamentum
 import anatomia
@@ -82,6 +83,7 @@ library_index=library_pages.build_index(out,data,research,history)
 research['published_pdf_hashes'] = technical_library.build(root,out)
 archiva_sources=archiva_publica.publish(root,out)
 archiva_provenance.publish(root,out)
+archiva_acquisition.publish(root,out)
 bibliotheca=substack_bibliotheca.publish(root,out,substack_rows)
 substack_convergence=substack_convergentia.publish(out,substack_rows,research,data['books'],bibliotheca,assistant_corpus['passages'])
 # Preserve the exact Google Search Console verification file in every Pages build.
@@ -361,6 +363,6 @@ print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN ch
 oculus.selftest()
 integratio.audit(out)
 # Release proof binds the exact generated artifact to the CI revision.
-release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
+release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
 if (out/'dense-index/manifest.json').exists():release_paths.extend(['dense-index/manifest.json','dense-index/vectors.i8'])
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')

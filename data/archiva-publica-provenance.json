@@ -1,4 +1,51 @@
 {
   "schema": "lf.archiva-publica.provenance.v1",
-  "records": []
+  "records": [
+    {
+      "id": "nara-foia-fy2023-q2",
+      "source_id": "us-foia",
+      "accession": "NARA filename identifier 31231",
+      "edition": "FY2023-Q2",
+      "title": "National Archives and Records Administration Quarterly FOIA Report — FY2023-Q2",
+      "document_url": "https://www.archives.gov/files/foia/31231-nara-2023-q2-quarterly-foia-report.pdf",
+      "release": "official-publication",
+      "release_evidence": "https://www.archives.gov/foia/reports/quarterly.html",
+      "release_date": null,
+      "decision": "reference-only",
+      "rights": {
+        "basis": "unknown",
+        "evidence_url": "https://www.archives.gov/global-pages/privacy.html",
+        "note": "NARA states that its own federal works are reusable under CC0, but not all site materials are unrestricted. Text inspection only; file retrieval and visual review failed. Exact release date and edition-specific rights remain unverified. Catalogue heading FY 2024 differs from the period printed in the PDF."
+      },
+      "privacy": "pending",
+      "annexes": "pending",
+      "scope": "historical-administrative",
+      "sha256": null,
+      "bytes": null,
+      "review_date": "2026-12-06"
+    },
+    {
+      "id": "nara-foia-fy2024-q1",
+      "source_id": "us-foia",
+      "accession": "NARA filename identifier 31211",
+      "edition": "FY2024-Q1",
+      "title": "National Archives and Records Administration Quarterly FOIA Report — FY2024-Q1",
+      "document_url": "https://www.archives.gov/files/foia/31211-nara-2024-q1-quarterly-foia-report.pdf",
+      "release": "official-publication",
+      "release_evidence": "https://www.archives.gov/foia/reports/quarterly.html",
+      "release_date": null,
+      "decision": "reference-only",
+      "rights": {
+        "basis": "unknown",
+        "evidence_url": "https://www.archives.gov/global-pages/privacy.html",
+        "note": "NARA states that its own federal works are reusable under CC0, but not all site materials are unrestricted. Text inspection only; file retrieval and visual review failed. Exact release date and edition-specific rights remain unverified. Catalogue heading FY 2025 differs from the period printed in the PDF."
+      },
+      "privacy": "pending",
+      "annexes": "pending",
+      "scope": "historical-administrative",
+      "sha256": null,
+      "bytes": null,
+      "review_date": "2026-12-06"
+    }
+  ]
 }
