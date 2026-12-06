@@ -33,6 +33,15 @@ class AcquisitionTests(unittest.TestCase):
         self.write();p=self.path.with_name("copy.pdf")
         shutil.copyfile(self.path,p);shutil.copyfile(self.path.with_suffix(".pdf.json"),p.with_suffix(".pdf.json"))
         self.assertEqual(audit(self.root)["counts"]["approved-mismatch"],1)
+    def test_undated_official_publication_exact_bytes(self):
+        self.record.update(release="official-publication",release_date=None,
+                           release_evidence=self.record["document_url"])
+        self.write()
+        result=audit(self.root)
+        self.assertEqual(result["counts"]["preserved-exact"],1)
+        self.assertEqual(result["preserved_bytes"],self.path.stat().st_size)
+        self.path.write_bytes(self.path.read_bytes()+b"x")
+        self.assertEqual(audit(self.root)["counts"]["approved-mismatch"],1)
     def test_report_no_paths(self):
         self.write();self.assertNotIn("fixture.pdf",str(audit(self.root)))
 if __name__=="__main__":unittest.main()
