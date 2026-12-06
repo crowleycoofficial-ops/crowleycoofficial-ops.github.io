@@ -15,13 +15,18 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "cnes-geipan-public-catalogue":("https://www.cnes-geipan.fr/fr/recherche/cas","FR","catalogue"),
+    "condon-1969-catalogue":("https://catalog.library.tamu.edu/Record/in00000098380","US","bibliographic-reference"),
+    "mcdonald-critique-1969":("https://rr0.org/time/1/9/6/9/02/12/McDonald_CondonReportAScientistCritique/index.html","FR","bibliographic-reference"),
+    "wiki-condon-committee":("https://en.wikipedia.org/wiki/Condon_Committee","US","bibliographic-reference"),
+    "wiki-gepan":("https://fr.wikipedia.org/wiki/Groupe_d%27%C3%A9tudes_des_ph%C3%A9nom%C3%A8nes_a%C3%A9rospatiaux_non_identifi%C3%A9s","FR","bibliographic-reference"),
     "nasa-independent-study-2023":("https://science.nasa.gov/uap/","US","bibliographic-reference"),
     "skylab-1973-debrief-candidate":("https://ntrs.nasa.gov/citations/20160012436","US","bibliographic-reference"),
     "iflscience-moul-2024":("https://www.iflscience.com/strange-metal-shard-probably-isnt-evidence-of-alien-technology-a-us-national-laboratory-concludes-75994","GB","bibliographic-reference"),
     "nasa-apollo11-debrief-history":("https://nasa.gov/wp-content/uploads/static/history/alsj/a11/a11tecdbrf.html","US","bibliographic-reference"),
     "usra-apollo17-science-debrief":("https://repository.hou.usra.edu/handle/20.500.11753/1779","US","bibliographic-reference"),
     "nasa-study-announcement-2023":("https://www.nasa.gov/news-release/update-nasa-shares-uap-independent-study-report-names-director/","US","bibliographic-reference"),
-    "cnes-geipan-history":("https://www.geipan.fr/fr/histoire-du-geipan","FR","bibliographic-reference"),
+    "cnes-geipan-history":("https://www.cnes-geipan.fr/fr/histoire-du-geipan","FR","bibliographic-reference"),
     "nasa-history-transcripts":("https://www.nasa.gov/history/mission-transcripts-mercury-gemini-and-apollo/","US","catalogue"),
     "keech-2017":("https://www.ornl.gov/publication/thickness-dependent-domain-wall-reorientation-7030-lead-magnesium-niobate-lead-titanate","US","bibliographic-reference"),
     "aytug-2005-bibliography":("https://cir.nii.ac.jp/crid/1370579811722836240","JP","bibliographic-reference"),
