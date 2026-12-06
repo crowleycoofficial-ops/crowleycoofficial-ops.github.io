@@ -13,14 +13,14 @@ Prior PR 159 merged. PR 160 merged at 9605de1d977716ee41e06dd628e2047fa515387a a
 | A6 | Opt-in MASTER, verified preview <=256 KiB; actual device performance, model compression and memory not yet measured. |
 | A7 | Five primary nav entries, 11 destinations; shared Observatory nav in final PR, Chromium checks pending. |
 | A8 | Short workshop overview; full original corpus and anchors preserved. |
-| A9 | Empty topic visibility pending separate editorial adjustment. |
+| A9 | Eleven empty topics moved to a collapsed, explicitly labelled disclosure on both language homepages; all routes preserved. |
 | A10 | Registry labels independent review not established; external Zenodo record/version remains unresolved. |
 | A11 | Contact/price/training intent, no claim of current sales; final tests pending. |
 | B1 | Social images remain incomplete. |
 | B2 | Descriptive localized home titles in final PR. |
 | B3 | No invented lastmod; complete sitemap exclusion review outstanding. |
 | B4 | Contextual human/agent llms.txt. |
-| B5 | Observatory article wording pending editorial adjustment. |
+| B5 | Corrected FR/EN article, category, homepage and RSS summaries to attribute the distinction to editorial analysis; Executive Order 14434 verified on the official White House source (2026-09-29). Article v1.1, original publication date preserved. |
 | B6 | Pinned MINERS revision and dated successful CI link; historical counters not independently recomputed. |
 | B7 | Large binary migration and workflow consolidation deferred, no risky destructive changes. |
 | B8 | README updated; no blanket LICENSE without owner permission. |
