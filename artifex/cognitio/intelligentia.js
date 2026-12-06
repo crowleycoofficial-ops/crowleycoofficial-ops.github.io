@@ -28,6 +28,7 @@ function validate(raw,rows){
  return ids.map(id=>rows.find(r=>r.id===id));
 }
 function verifySelection(ids,documents,lang){
+ if(!Array.isArray(ids)||ids.length<1||ids.length>4||ids.some(x=>!Number.isSafeInteger(x)))return null;
  const rows=candidates(documents,lang),selected=validate(JSON.stringify(ids),rows);
  if(!selected)return null;
  for(const r of selected)if(documents[r.doc-1].excerpt.slice(r.start,r.end)!==r.quote)return null;
