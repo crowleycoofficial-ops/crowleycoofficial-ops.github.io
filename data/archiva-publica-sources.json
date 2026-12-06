@@ -575,6 +575,34 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "uap-coalition-nl-news",
+      "institution": "UAP Coalition Netherlands",
+      "country": "NL",
+      "kind": "bibliographic-reference",
+      "url": "https://uapcoalitienederland.nl/en/news/",
+      "label": {
+        "fr": "Actualités de l'association — référence à la page publique, sans collecte des contenus",
+        "en": "Association news — public page reference, no content collection"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "cook-zero-point-2001",
+      "institution": "Open Library",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://openlibrary.org/books/OL3532625M/The_hunt_for_zero_point",
+      "label": {
+        "fr": "Nick Cook — The Hunt for Zero Point (Century, 2001), ISBN 0-7126-6953-1 — notice bibliographique, exemplaire du notebook non comparé",
+        "en": "Nick Cook — The Hunt for Zero Point (Century, 2001), ISBN 0-7126-6953-1 — bibliographic record, notebook copy not compared"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
