@@ -1,7 +1,7 @@
 /* Release audit: no automatic threshold promotion; measured candidate ranking only. */
 'use strict';
 const fs=require('node:fs'),assert=require('node:assert/strict');
-const [dev,test,dense,dispatch]=process.argv.slice(2).map(p=>JSON.parse(fs.readFileSync(p,'utf8')));
+const [dev,test,dispatch]=process.argv.slice(2).map(p=>JSON.parse(fs.readFileSync(p,'utf8')));
 assert.equal(dev.corpusSha256,test.corpusSha256);assert.equal(dev.vectorSha256,test.vectorSha256);
 assert.equal(test.corpusSha256,dispatch.corpusSha256);assert.equal(test.questionsSha256,dispatch.questionsSha256);
 assert.notEqual(dev.questionsSha256,test.questionsSha256);
