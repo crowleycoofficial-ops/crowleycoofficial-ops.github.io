@@ -17,8 +17,8 @@
         "en": "Workshop & crafts"
       },
       "description": {
-        "fr": "Métiers d’art, réalisations originales, parcours artisanal et bibliothèque technique.",
-        "en": "Crafts, original portfolio, artisan background and technical library."
+        "fr": "Forge, taillanderie, fouets, sellerie, joaillerie, gravure et sculpture : réalisations, techniques et patrimoine vivant.",
+        "en": "Forging, toolmaking, whipmaking, saddlery, jewellery, engraving and sculpture: works, techniques and living heritage."
       }
     },
     {
@@ -29,8 +29,8 @@
         "en": "Books"
       },
       "description": {
-        "fr": "Catalogue des ouvrages et éditions bilingues.",
-        "en": "Catalogue of books and bilingual editions."
+        "fr": "Livres de François Mathieu, éditions françaises et anglaises, notices et liens de lecture.",
+        "en": "Books by François Mathieu, French and English editions, records and reading links."
       }
     },
     {
@@ -41,8 +41,8 @@
         "en": "Research notes"
       },
       "description": {
-        "fr": "Notes scientifiques et éditoriales originales, sources et prolongements des ouvrages.",
-        "en": "Original scientific and editorial notes, sources and extensions of the books."
+        "fr": "Notes originales, sources, méthodes et prolongements scientifiques des ouvrages.",
+        "en": "Original notes, sources, methods and scientific extensions of the books."
       }
     },
     {
@@ -53,8 +53,8 @@
         "en": "Library"
       },
       "description": {
-        "fr": "Documents techniques, PDF originaux, provenance, éditions et recherche documentaire.",
-        "en": "Technical documents, original PDFs, provenance, editions and documentary search."
+        "fr": "PDF, manuscrits, documents techniques et métadonnées de provenance consultables.",
+        "en": "Searchable PDFs, manuscripts, technical documents and provenance metadata."
       }
     },
     {
@@ -65,8 +65,8 @@
         "en": "Research"
       },
       "description": {
-        "fr": "Publications, références et recherche indépendante.",
-        "en": "Publications, references and independent research."
+        "fr": "Publications, méthodologie, références et recherche indépendante de François Mathieu.",
+        "en": "Publications, methodology, references and independent research by François Mathieu."
       }
     },
     {
@@ -77,8 +77,8 @@
         "en": "Technology & AI"
       },
       "description": {
-        "fr": "Ingénierie logicielle, simulation et expérimentation.",
-        "en": "Software engineering, simulation and experimentation."
+        "fr": "SkyWatch, MINERS, intelligence artificielle, simulation et systèmes documentaires.",
+        "en": "SkyWatch, MINERS, artificial intelligence, simulation and documentary systems."
       }
     },
     {
@@ -89,8 +89,8 @@
         "en": "Archives"
       },
       "description": {
-        "fr": "Accès aux références et aux ressources publiques.",
-        "en": "Access to references and public resources."
+        "fr": "Index, ressources publiques et versions conservées des travaux Lux Ferox.",
+        "en": "Indexes, public resources and preserved versions of Lux Ferox work."
       }
     },
     {
@@ -101,8 +101,8 @@
         "en": "AI Resources"
       },
       "description": {
-        "fr": "Interfaces documentaires ouvertes aux agents artificiels.",
-        "en": "Open documentary interfaces for artificial agents."
+        "fr": "Assistant documentaire, index structurés et interfaces destinées aux agents artificiels.",
+        "en": "Documentary assistant, structured indexes and interfaces for artificial agents."
       }
     },
     {
@@ -113,8 +113,8 @@
         "en": "About"
       },
       "description": {
-        "fr": "François Mathieu et Lux Ferox.",
-        "en": "François Mathieu and Lux Ferox."
+        "fr": "Parcours professionnel de François Mathieu, identité de Lux Ferox et moyens de contact.",
+        "en": "François Mathieu’s professional background, Lux Ferox identity and contact information."
       }
     }
   ],
@@ -138,8 +138,8 @@
         "en": "In development"
       },
       "description": {
-        "fr": "Investigation et analyse documentaire des phénomènes aérospatiaux.",
-        "en": "Aerospace phenomena research and documentary analysis."
+        "fr": "Analyse multi-source des observations et comparaison avec les plateformes UAV, USV, ASV, UUV, AUV, ROV et gliders.",
+        "en": "Multi-source analysis of observations and comparison with UAV, USV, ASV, UUV, AUV, ROV and glider platforms."
       }
     },
     {
@@ -149,8 +149,8 @@
         "en": "In development"
       },
       "description": {
-        "fr": "Veille technologique et rapprochement entre recherche et application.",
-        "en": "Technology discovery and research-to-application workflows."
+        "fr": "Veille scientifique, collecte de références et rapprochement entre recherche, simulation et application.",
+        "en": "Scientific monitoring, reference collection and research-to-simulation-to-application workflows."
       }
     }
   ]
