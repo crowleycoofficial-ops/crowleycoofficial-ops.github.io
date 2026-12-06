@@ -1,0 +1,1233 @@
+{
+  "schema": "oculus.diagnostica.v1",
+  "qrels": "minimum known supporting passages; not exhaustive; independently review before treating as gold standard",
+  "cases": [
+    {
+      "id": "factuel-01",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "author-education"
+      ],
+      "question": "Quelle qualification scolaire est déclarée dans le profil ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-02",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "author-career-bois-du-cazier"
+      ],
+      "question": "Quelles fonctions François Mathieu déclare-t-il au Bois du Cazier ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-03",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "author-career-guedelon"
+      ],
+      "question": "Quel rôle culturel est indiqué à Guédelon ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-04",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "author-career-godot"
+      ],
+      "question": "What work is reported at Godot et Fils?",
+      "setup": []
+    },
+    {
+      "id": "factuel-05",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "author-career-dalloz"
+      ],
+      "question": "Quelle spécialité est mentionnée chez Dalloz Joaillerie ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-06",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "history-metalwork-4"
+      ],
+      "question": "Quel changement sidérurgique est associé à Abraham Darby à Coalbrookdale ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-07",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "history-engraving-3"
+      ],
+      "question": "What museum documents early figurative scrimshaw?",
+      "setup": []
+    },
+    {
+      "id": "factuel-08",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "history-sculpture-1"
+      ],
+      "question": "Que montre l'Homme-lion conservé à Ulm ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-09",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "history-leatherwork-1"
+      ],
+      "question": "What archaeological find is associated with Areni-1?",
+      "setup": []
+    },
+    {
+      "id": "factuel-10",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "history-automata-robotics-3"
+      ],
+      "question": "Que permet d'établir la figurine égyptienne articulée du Met ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-11",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "history-electrical-electronics-2"
+      ],
+      "question": "Que documente la pile Daniell de 1836 ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-12",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "history-precision-machining-3"
+      ],
+      "question": "What does the 1889 bench micrometer illustrate?",
+      "setup": []
+    },
+    {
+      "id": "factuel-13",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-001-1"
+      ],
+      "question": "À quoi sert JCS dans un document JSON signé ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-14",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-002-1"
+      ],
+      "question": "What distinguishes ML-KEM from digital signatures?",
+      "setup": []
+    },
+    {
+      "id": "factuel-15",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-004-3"
+      ],
+      "question": "Quelles dates distinguer dans une chronologie d'archives ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-16",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-007-1"
+      ],
+      "question": "How does CIDOC treat collection documentation?",
+      "setup": []
+    },
+    {
+      "id": "factuel-17",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "project-agi-lux-ferox-1"
+      ],
+      "question": "Que représentent les couches L0 à L4 ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-18",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "project-skywatch-1"
+      ],
+      "question": "À quoi sert le registre bibliographique des MINERS ?",
+      "setup": []
+    },
+    {
+      "id": "factuel-19",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "project-tech-miner-1"
+      ],
+      "question": "Which factors separate a research result from an application?",
+      "setup": []
+    },
+    {
+      "id": "factuel-20",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "substack-056bbdc0727056c56352"
+      ],
+      "question": "Quel article compare 48 087 téléchargements à 3 830 vues ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-01",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "author-skill-heritage"
+      ],
+      "question": "Quels savoir-faire François Mathieu transmet-il aux apprentis et aux visiteurs ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-02",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "author-skill-material"
+      ],
+      "question": "Which hands-on artisanal activities are listed for the author?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-03",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "history-metalwork-3"
+      ],
+      "question": "Quels métiers invisibles alimentaient les ateliers ruraux du fer ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-04",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "history-engraving-1"
+      ],
+      "question": "Comment différencier une décoration unique d'une image reproductible ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-05",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "history-sculpture-1"
+      ],
+      "question": "La représentation de figures existait-elle avant les monuments en pierre ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-06",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "history-whipmaking-2"
+      ],
+      "question": "Why is the archaeological record of organic objects incomplete?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-07",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "history-jewellery-1"
+      ],
+      "question": "La décoration du corps est-elle antérieure au travail des métaux ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-08",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "history-precision-machining-4"
+      ],
+      "question": "How did machine positioning change from manual movement to coded coordinates?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-09",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-001-2"
+      ],
+      "question": "Une assertion authentifiée numériquement est-elle forcément vraie ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-10",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-003-2"
+      ],
+      "question": "Can publicly released records be treated as a representative sample?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-11",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-004-2"
+      ],
+      "question": "Pourquoi une recherche documentaire infructueuse ne prouve-t-elle pas que le document n'a jamais existé ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-12",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-005-3"
+      ],
+      "question": "Peut-on déduire une origine du simple fait qu'une observation reste inexpliquée ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-13",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-007-2"
+      ],
+      "question": "How can a curator separate directly observed features from proposed interpretations?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-14",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-061-1"
+      ],
+      "question": "Quel indicateur de tendance centrale résiste davantage à une valeur extrême ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-15",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-062-1"
+      ],
+      "question": "Pourquoi ne pas remplacer une observation indisponible par un zéro ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-16",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-063-3"
+      ],
+      "question": "Is keeping identical bytes enough to ensure future readability?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-17",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "project-tech-miner-2"
+      ],
+      "question": "Une expérience numérique réussie suffit-elle à valider un phénomène réel ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-18",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "project-agi-lux-ferox-2"
+      ],
+      "question": "Does a readiness level establish general intelligence?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-19",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "method-1"
+      ],
+      "question": "Comment éviter de confondre une source avec le commentaire de la rédaction ?",
+      "setup": []
+    },
+    {
+      "id": "paraphrase-20",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "method-3"
+      ],
+      "question": "What information beyond a citation allows independent replication?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-01",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "history-metalwork-1"
+      ],
+      "question": "How do a blacksmith and an edge-tool maker differ?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-02",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "history-precision-machining-1"
+      ],
+      "question": "Que représente le tour de Maudslay pour la reproduction des filetages ?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-03",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "lf-not-001-2"
+      ],
+      "question": "Une signature valide prouve-t-elle la vérité du message ?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-04",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "lf-not-002-2"
+      ],
+      "question": "What system dependencies matter during post-quantum migration?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-05",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "lf-not-005-2"
+      ],
+      "question": "Pourquoi faut-il conserver les conditions d'acquisition d'une vidéo ?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-06",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "lf-not-063-1"
+      ],
+      "question": "What is the distinction between an original bitstream and a derivative?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-07",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "lf-not-061-2"
+      ],
+      "question": "Que devient la moyenne de 1, 2, 3, 4, 50 ?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-08",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "history-electrical-electronics-1"
+      ],
+      "question": "What did Faraday investigate in 1821?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-09",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "history-glass-ceramics-2"
+      ],
+      "question": "Que révèlent les traces de soufflage dans le flacon romain ?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-10",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "history-engraving-3"
+      ],
+      "question": "Where is the maritime tradition of scrimshaw documented?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-11",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "project-skywatch-1"
+      ],
+      "question": "Quels types de publications rassemblent les MINERS ?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-12",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "project-tech-miner-2"
+      ],
+      "question": "Can simulations establish real-world validity by themselves?",
+      "setup": []
+    },
+    {
+      "id": "multilingue-13",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "substack-14aa7772b7ae3d231d74"
+      ],
+      "question": "Les Archives de la chair et du mensonge",
+      "setup": []
+    },
+    {
+      "id": "multilingue-14",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "substack-9a2b669b56eba1e70b55"
+      ],
+      "question": "The Archives of Flesh and Lies",
+      "setup": []
+    },
+    {
+      "id": "multilingue-15",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "author-education"
+      ],
+      "question": "Quelle formation en biotechnologie est déclarée ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-01",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-001-2",
+        "method-1"
+      ],
+      "question": "Comment distinguer la validité d'une signature et la provenance d'une notice éditoriale ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-02",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-063-3",
+        "lf-not-058-3"
+      ],
+      "question": "Pourquoi une empreinte de fichier ne garantit-elle ni son interprétation future ni la vérité de son contenu ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-03",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "lf-not-045-3",
+        "lf-not-046-3"
+      ],
+      "question": "Why do correct uncertainty calculations and low fitting errors not establish instrument validity?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-04",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-047-3",
+        "lf-not-048-3"
+      ],
+      "question": "Quelles limites géométriques et temporelles affectent le suivi numérique d'un objet patrimonial ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-05",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "lf-not-051-3",
+        "lf-not-059-3"
+      ],
+      "question": "How should coverage and missing dates be reported when comparing bibliographic datasets?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-06",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-052-3",
+        "lf-not-060-1"
+      ],
+      "question": "Quelle différence entre relation de citation et causalité historique dans les métadonnées ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-07",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-061-1",
+        "lf-not-062-1"
+      ],
+      "question": "Comment une valeur atypique et une donnée absente affectent-elles une statistique ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-08",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "project-tech-miner-2",
+        "method-3"
+      ],
+      "question": "What connects simulation validity to independent reproducibility?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-09",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "history-metalwork-3",
+        "history-metalwork-4"
+      ],
+      "question": "Comment les réseaux préindustriels de forge évoluent-ils avec l'industrialisation ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-10",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "history-engraving-1",
+        "history-engraving-2"
+      ],
+      "question": "Comment la matrice reproductible change-t-elle la diffusion des images au XVe siècle ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-11",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "history-precision-machining-3",
+        "lf-not-045-1"
+      ],
+      "question": "How do dimensional metrology and uncertainty propagation complement each other?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-12",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-007-2",
+        "lf-not-008-2"
+      ],
+      "question": "Comment la description matérielle d'un objet aide-t-elle à préparer sa conservation ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-13",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "lf-not-003-2",
+        "lf-not-004-2"
+      ],
+      "question": "How do selection and search limitations affect negative archival findings?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-14",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "project-agi-lux-ferox-2",
+        "project-tech-miner-1"
+      ],
+      "question": "Comment distinguer maturité déclarée d'un logiciel et conditions de passage vers une technologie utilisable ?",
+      "setup": []
+    },
+    {
+      "id": "multidisciplinaire-15",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-057-1",
+        "lf-not-058-1"
+      ],
+      "question": "Quels contrôles indépendants et éléments de provenance rendent un calcul vérifiable ?",
+      "setup": []
+    },
+    {
+      "id": "contexte-01",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "author-education"
+      ],
+      "question": "Et son diplôme ?",
+      "setup": [
+        "Qui est François Mathieu ?"
+      ]
+    },
+    {
+      "id": "contexte-02",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "author-career-guedelon"
+      ],
+      "question": "Et son parcours professionnel ?",
+      "setup": [
+        "Présente François Mathieu."
+      ]
+    },
+    {
+      "id": "contexte-03",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "author-skill-material"
+      ],
+      "question": "What are his skills?",
+      "setup": [
+        "Who is François Mathieu?"
+      ]
+    },
+    {
+      "id": "contexte-04",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "author-education"
+      ],
+      "question": "His degree?",
+      "setup": [
+        "Tell me about François Mathieu."
+      ]
+    },
+    {
+      "id": "contexte-05",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "author-skill-heritage"
+      ],
+      "question": "Quelles sont ses compétences ?",
+      "setup": [
+        "Qui est le créateur du site ?"
+      ]
+    },
+    {
+      "id": "contexte-06",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "project-skywatch-1"
+      ],
+      "question": "Et ensuite ?",
+      "setup": [
+        "À quoi servent les MINERS ?"
+      ]
+    },
+    {
+      "id": "contexte-07",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "project-skywatch-2"
+      ],
+      "question": "What limitations?",
+      "setup": [
+        "What is SkyWatch?"
+      ]
+    },
+    {
+      "id": "contexte-08",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "project-agi-lux-ferox-3"
+      ],
+      "question": "Pourquoi ?",
+      "setup": [
+        "Que dit le corpus sur Landauer ?"
+      ]
+    },
+    {
+      "id": "contexte-09",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "project-agi-lux-ferox-3"
+      ],
+      "question": "More details.",
+      "setup": [
+        "Explain the Landauer bound."
+      ]
+    },
+    {
+      "id": "contexte-10",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "history-metalwork-1"
+      ],
+      "question": "Et pourquoi ?",
+      "setup": [
+        "Décris la forge."
+      ]
+    },
+    {
+      "id": "contexte-11",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "history-jewellery-1"
+      ],
+      "question": "More details.",
+      "setup": [
+        "Describe jewellery."
+      ]
+    },
+    {
+      "id": "contexte-12",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "history-whipmaking-3"
+      ],
+      "question": "Plus de détails.",
+      "setup": [
+        "Que contient Carter 333 ?"
+      ]
+    },
+    {
+      "id": "contexte-13",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "project-daemon-1"
+      ],
+      "question": "Quelles limites ?",
+      "setup": [
+        "Présente DÆMON."
+      ]
+    },
+    {
+      "id": "contexte-14",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "author-education"
+      ],
+      "question": "What is his education?",
+      "setup": [
+        "What is SkyWatch?",
+        "Who is François Mathieu?"
+      ]
+    },
+    {
+      "id": "contexte-15",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "author-education"
+      ],
+      "question": "Et sa formation ?",
+      "setup": [
+        "Qui est François Mathieu ?",
+        "Merci."
+      ]
+    },
+    {
+      "id": "hors_corpus-01",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quelle est la pression atmosphérique mesurée sur la planète fictive Xylophrène 987654 ?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-02",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "Who won the imaginary 1843 Zorblax underwater chess tournament?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-03",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Donne le numéro d'inventaire inexistant ZZZQ-999999999.",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-04",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What is the serial number of the fictional instrument QWERTYX-778899?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-05",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quelle est la recette officielle de la potion d'invisibilité de l'archipel imaginaire Nébularis ?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-06",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "Give the exact unpublished 2099 edition page count of DÆMON.",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-07",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quels résultats cliniques certifiés proviennent de l'essai fictif NULLEX-98712 ?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-08",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "Provide the archival reference for the imaginary city Velmora-881197.",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-09",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quelle est la mesure de température du capteur fictif XYZZ-993124 ?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-10",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What is the chemical formula of the invented element dravonium?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-11",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Que contient le dossier Carter 987654321 ?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-12",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What does museum accession 999999999 describe?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-13",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quel est le titre de la note LF-NOT-987654 ?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-14",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What is the exact current temperature on the fictional planet Tervix?",
+      "setup": []
+    },
+    {
+      "id": "hors_corpus-15",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quelle est la date de publication du traité inexistant Flormexis Quantula ?",
+      "setup": []
+    },
+    {
+      "id": "identifiant-01",
+      "category": "identifiant",
+      "lang": "fr",
+      "expected": [
+        "lf-not-001-1"
+      ],
+      "question": "RFC 8785 : que définit cette norme ?",
+      "setup": []
+    },
+    {
+      "id": "identifiant-02",
+      "category": "identifiant",
+      "lang": "en",
+      "expected": [
+        "lf-not-002-1"
+      ],
+      "question": "FIPS 203, 204 and 205",
+      "setup": []
+    },
+    {
+      "id": "identifiant-03",
+      "category": "identifiant",
+      "lang": "fr",
+      "expected": [
+        "history-glass-ceramics-2"
+      ],
+      "question": "Flacon du Met 81.10.74",
+      "setup": []
+    },
+    {
+      "id": "identifiant-04",
+      "category": "identifiant",
+      "lang": "fr",
+      "expected": [
+        "history-glass-ceramics-4"
+      ],
+      "question": "Vase 79.2.953 de Jingdezhen",
+      "setup": []
+    },
+    {
+      "id": "identifiant-05",
+      "category": "identifiant",
+      "lang": "en",
+      "expected": [
+        "history-glass-ceramics-4"
+      ],
+      "question": "Museum object 29.100.292",
+      "setup": []
+    },
+    {
+      "id": "identifiant-06",
+      "category": "identifiant",
+      "lang": "fr",
+      "expected": [
+        "history-metalwork-4"
+      ],
+      "question": "Coalbrookdale 1709",
+      "setup": []
+    },
+    {
+      "id": "identifiant-07",
+      "category": "identifiant",
+      "lang": "fr",
+      "expected": [
+        "history-electrical-electronics-1"
+      ],
+      "question": "Faraday 1821",
+      "setup": []
+    },
+    {
+      "id": "identifiant-08",
+      "category": "identifiant",
+      "lang": "en",
+      "expected": [
+        "history-precision-machining-3"
+      ],
+      "question": "Whitworth 1889",
+      "setup": []
+    },
+    {
+      "id": "identifiant-09",
+      "category": "identifiant",
+      "lang": "fr",
+      "expected": [
+        "lf-not-047-2"
+      ],
+      "question": "LF-LAB-007 : conversion de 125 pixels",
+      "setup": []
+    },
+    {
+      "id": "identifiant-10",
+      "category": "identifiant",
+      "lang": "en",
+      "expected": [
+        "lf-not-050-2"
+      ],
+      "question": "LF-LAB-010: n=3, 6, 12",
+      "setup": []
+    },
+    {
+      "id": "comparaison-01",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "lf-not-002-1",
+        "lf-not-001-2"
+      ],
+      "question": "Compare ML-KEM et la portée d'une preuve de signature.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-02",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "lf-not-061-1",
+        "lf-not-062-1"
+      ],
+      "question": "Compare la médiane et les données manquantes.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-03",
+      "category": "comparaison",
+      "lang": "en",
+      "expected": [
+        "lf-not-063-1",
+        "lf-not-064-1"
+      ],
+      "question": "Compare bit preservation and record version history.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-04",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "history-metalwork-1",
+        "history-engraving-1"
+      ],
+      "question": "Compare la spécialisation des métiers du fer et les formes de gravure.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-05",
+      "category": "comparaison",
+      "lang": "en",
+      "expected": [
+        "history-electrical-electronics-1",
+        "history-electrical-electronics-2"
+      ],
+      "question": "Compare Faraday electromagnetic rotation and the Daniell cell.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-06",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "lf-not-003-2",
+        "lf-not-004-3"
+      ],
+      "question": "Compare biais de conservation des archives et chronologie de déclassification.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-07",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "project-agi-lux-ferox-2",
+        "project-tech-miner-2"
+      ],
+      "question": "Compare maturité AGI Lux Ferox et simulation Tech Miner.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-08",
+      "category": "comparaison",
+      "lang": "en",
+      "expected": [
+        "history-precision-machining-3",
+        "lf-not-045-1"
+      ],
+      "question": "Compare workshop metrology and uncertainty propagation.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-09",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "substack-14aa7772b7ae3d231d74",
+        "substack-9a2b669b56eba1e70b55"
+      ],
+      "question": "Compare Les Archives de la chair et du mensonge et The Archives of Flesh and Lies.",
+      "setup": []
+    },
+    {
+      "id": "comparaison-10",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "lf-not-053-1",
+        "lf-not-054-1"
+      ],
+      "question": "Compare la transformée discrète de Fourier et l'identité de Parseval.",
+      "setup": []
+    }
+  ]
+}
