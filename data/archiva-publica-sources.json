@@ -617,6 +617,62 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-aaro-institution",
+      "institution": "Wikipedia",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://en.wikipedia.org/wiki/All-domain_Anomaly_Resolution_Office",
+      "label": {
+        "fr": "All-domain Anomaly Resolution Office — notice encyclopédique institutionnelle",
+        "en": "All-domain Anomaly Resolution Office — institutional encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "odni-annual-announcement-2023",
+      "institution": "ODNI / Department of Defense",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena",
+      "label": {
+        "fr": "Communiqué de publication du rapport annuel 2023, 18 octobre 2023 — référence administrative, pas le rapport intégral",
+        "en": "FY2023 annual report publication announcement, October 18, 2023 — administrative reference, not the full report"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "odni-annual-announcement-2024",
+      "institution": "ODNI / Department of Defense",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2024/4020-uap-2024",
+      "label": {
+        "fr": "Communiqué de publication du rapport annuel 2024 — référence administrative, pas le rapport intégral",
+        "en": "FY2024 annual report publication announcement — administrative reference, not the full report"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "house-uap-opening-2024",
+      "institution": "U.S. House Committee on Oversight",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://oversight.house.gov/release/mace-grothman-open-joint-hearing-on-unidentified-anomalous-phenomena/",
+      "label": {
+        "fr": "Discours d'ouverture de l'audition publique du 13 novembre 2024 — référence contextuelle, distincte des témoignages",
+        "en": "Opening statements of the November 13, 2024 public hearing — contextual reference, distinct from witness testimony"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
