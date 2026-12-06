@@ -449,6 +449,48 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "nasa-independent-study-2023",
+      "institution": "NASA Science",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://science.nasa.gov/uap/",
+      "label": {
+        "fr": "UAP Independent Study Team Final Report, 14 septembre 2023 — page officielle de publication",
+        "en": "UAP Independent Study Team Final Report, September 14, 2023 — official publication page"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "skylab-1973-debrief-candidate",
+      "institution": "NASA Technical Reports Server",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://ntrs.nasa.gov/citations/20160012436",
+      "label": {
+        "fr": "Skylab 1/2 Technical Crew Debriefing, 30 juin 1973 — notice candidate, édition du notebook non confirmée",
+        "en": "Skylab 1/2 Technical Crew Debriefing, June 30, 1973 — candidate record, notebook edition not confirmed"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "iflscience-moul-2024",
+      "institution": "IFLScience",
+      "country": "GB",
+      "kind": "bibliographic-reference",
+      "url": "https://www.iflscience.com/strange-metal-shard-probably-isnt-evidence-of-alien-technology-a-us-national-laboratory-concludes-75994",
+      "label": {
+        "fr": "Russell Moul — Strange Metal Shard Probably Isn't Evidence Of Alien Technology, A US National Laboratory Concludes (18 septembre 2024) — article de vulgarisation",
+        "en": "Russell Moul — Strange Metal Shard Probably Isn't Evidence Of Alien Technology, A US National Laboratory Concludes (September 18, 2024) — science communication article"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
