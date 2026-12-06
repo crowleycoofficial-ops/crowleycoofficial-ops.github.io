@@ -9,7 +9,12 @@
   {path:'library/',fr:'Bibliothèque',en:'Library',terms:'bibliotheque library archives documentation documents'},
   {path:'craft/',fr:'Ateliers et réalisations',en:'Workshops and portfolio',terms:'artisanat craft atelier ateliers workshop workshops portfolio realisations'},
   {path:'notes/',fr:'Notes éditoriales',en:'Editorial notes',terms:'notes articles editorial'},
-  {path:'ai/',fr:'Interface documentaire',en:'Documentary interface',terms:'intelligence artificielle artificial intelligence assistant informatique interface'}
+  {path:'ai/',fr:'Interface documentaire',en:'Documentary interface',terms:'intelligence artificielle artificial intelligence assistant informatique interface'},
+  {path:'research/',fr:'Recherche et publications',en:'Research and publications',terms:'recherche research publication publications article articles ssrn zenodo'},
+  {path:'technology/',fr:'Technologies et systèmes',en:'Technology and systems',terms:'technologie technologies technology systems systemes projets projects'},
+  {path:'miners/',fr:'MINERS · registre scientifique',en:'MINERS · scientific registry',terms:'miners collecte references sources veille scientifique scientific monitoring'},
+  {path:'craft/profile/',fr:'Parcours de François Mathieu',en:'François Mathieu profile',terms:'francois mathieu createur creator auteur author parcours biographie biography competences skills formation education'},
+  {path:'craft/contact/',fr:'Contact documentaire',en:'Documentary contact',terms:'contact contacter joindre reach email ecrire write'}
  ];
  function catalogue(payload,lang){
   if(!Array.isArray(payload.books))throw Error('Catalogue invalid');
@@ -37,11 +42,11 @@
    philosophy:["Les certitudes sont faciles à produire. Les preuves coûtent davantage de travail."],
    greeting:["Canal ouvert. Je suis OCULUS. Un sujet, une question. On gagnera du temps.","Connexion établie. Les archives sont ouvertes. Qu'est-ce que tu cherches ?","OCULUS en ligne. Épargne-moi le cérémonial. Quel dossier ?"],
    identity:["OCULUS. Gardien numérique des archives de Lux Ferox. Une personnalité simulée, un index documentaire local. Rien de surnaturel.","Je suis l'interface de ces archives. Pas une conscience omnisciente. Un masque, un moteur de recherche, et un goût prononcé pour les faits."],
-   capabilities:["Je peux identifier les ouvrages, ouvrir les rubriques et lire mes réponses. Pour l'instant, mes circuits s'arrêtent aux titres et à la navigation.","Mes ressources : le catalogue et les portes du portail. Pas d'accès aux pensées, aux réseaux privés ni aux secrets de l'univers."],
+   capabilities:["Je recherche dans le corpus public, retrouve des passages exacts, cite leurs dossiers et conserve le sujet des questions de suivi.","Je peux explorer les ouvrages, projets, recherches, métiers et références MINERS. Je distingue les extraits documentaires de mes réponses de navigation."],
    book:["Une trace dans le catalogue. Le dossier est ici.","Référence localisée. Lis la notice : les faits valent mieux que mes conjectures.","Correspondance trouvée. À toi de consulter le dossier."],
    catalogue:["Inventaire des éditions. Choisis un dossier.","Les archives éditoriales contiennent ces ouvrages. Pas besoin de cérémonie.","Voici les titres enregistrés. La suite est derrière chaque lien."],
    route:["Secteur identifié. Voici les accès.","Le chemin est là. Je te laisse explorer.","Coordonnées documentaires résolues. Ouvre la rubrique."],
-   unknown:["Aucune trace exploitable dans mon index. Je ne fabrique pas de réponses pour meubler le silence.","Données insuffisantes. Donne-moi un titre ou un nom de rubrique.","Mon index ne couvre pas ça. Une réponse inventée ne serait qu'un joli mensonge."],
+   unknown:["Je n’ai pas encore trouvé de passage assez précis. Reformule avec un nom, un projet ou un métier.","Le corpus ne relie pas encore clairement ces termes. Essaie le sujet principal en quelques mots.","Cette question dépasse les passages indexés. Je peux toutefois chercher un ouvrage, un projet, une recherche ou un métier."],
    repeat:["Ce dossier est toujours dans le registre. Voici les références.","Rien n'a changé dans ce registre. Les liens sont encore là."],
    farewell:["Canal fermé. Les archives restent ouvertes.","Fin de transmission."],
    thanks:["Les références suffisent. Bonne exploration.","Reçu. Les archives t'attendent."]
@@ -61,11 +66,11 @@
    philosophy:["Certainties are easy to produce. Evidence takes more work."],
    greeting:["Channel open. I'm OCULUS. A subject, a question. Spare us both the ceremony.","Connection established. The archives are open. What are you looking for?","OCULUS online. Skip the pleasantries. Which record?"],
    identity:["OCULUS. Digital custodian of the Lux Ferox archives. A simulated persona, a local documentary index. Nothing supernatural.","I'm the interface to these archives. Not an omniscient mind. A mask, a search engine, and a taste for facts."],
-   capabilities:["I can identify books, open portal sections and read my replies. For now my circuits end at titles and navigation.","My resources: the catalogue and portal links. No access to thoughts, private networks or the secrets of the universe."],
+   capabilities:["I search the public corpus, retrieve exact passages, cite their records and retain the subject of follow-up questions.","I can explore books, projects, research, crafts and MINERS references. I keep documentary excerpts distinct from navigation replies."],
    book:["A trace in the catalogue. The record is here.","Reference located. Read the record: facts beat conjecture.","Match found. The dossier is yours to inspect."],
    catalogue:["Publication inventory. Choose a record.","These books are registered in the editorial archives. No ceremony required.","Registered titles follow. Each link opens its record."],
    route:["Sector identified. Here are the access points.","The path is here. Explore it.","Documentary coordinates resolved. Open the section."],
-   unknown:["No usable trace in my index. I won't fabricate an answer to fill the silence.","Insufficient data. Give me a title or a section name.","My index doesn't cover that. An invented answer would just be a pretty lie."],
+   unknown:["I have not found a precise enough passage yet. Rephrase with a name, project or craft.","The corpus does not clearly connect those terms yet. Try the main subject in a few words.","That question falls outside the indexed passages. I can still search for a book, project, research topic or craft."],
    repeat:["That record is still in the register. Here are the references.","The register hasn't changed. The links are still here."],
    farewell:["Channel closed. The archives remain open.","End of transmission."],
    thanks:["The references will do. Good hunting through the archives.","Acknowledged. The archives await."]
