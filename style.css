@@ -889,3 +889,16 @@ header .lf-nav-toggle:focus-visible,header .lf-nav-group>summary:focus-visible,h
 .oculus-cognitive-controls button{font:500 .85rem/1.4 system-ui,sans-serif;min-height:44px;white-space:normal;}
 [data-oculus-synthesis-result]{overflow-wrap:anywhere;}
 [data-oculus-synthesis-result]:not(:empty){border-top:1px solid var(--line);margin-top:.7rem;padding:.7rem 0;font:400 .9rem/1.6 system-ui,sans-serif;}
+
+/* LIMEN: direct routes and accessible, progressive documentary dialogue. */
+.public-intro .limen-quick{display:block;margin:1rem 0;}
+.limen-quick ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;}
+.limen-quick a{display:flex;align-items:center;min-height:44px;padding:.45rem .65rem;border:1px solid var(--line);font:600 .94rem/1.35 system-ui,sans-serif;text-decoration:underline;text-underline-offset:.18em;color:var(--ink);overflow-wrap:anywhere;}
+.limen-quick a:focus-visible,.public-resources summary:focus-visible{outline:2px solid #f1c98b;outline-offset:3px;}
+.public-hero [data-oculus-answer]{max-height:none;overflow:visible;}
+.oculus-dialogue>h3{font:500 1rem/1.5 monospace;letter-spacing:.08em;color:#BCEFFF;margin:.1rem 0 .65rem;}
+.oculus-dialogue .oculus-input-row button,.oculus-dialogue .oculus-input-row input{min-height:44px;}
+.limen-status-detail{font:400 .9rem/1.5 system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere;}
+[data-limen-status]{white-space:normal;overflow-wrap:anywhere;}
+@media(max-width:380px){.limen-quick ul{grid-template-columns:minmax(0,1fr);}}
+@media(prefers-reduced-motion:reduce){.limen-quick a,.oculus-dialogue button{transition:none!important;}}

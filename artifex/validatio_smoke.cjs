@@ -192,6 +192,29 @@ const base='http://127.0.0.1:8768/';
  assert.deepEqual(errors,[]);assert.deepEqual(failures,[]);
  const unexpected=requests.filter(r=>!r.url.startsWith(base)&&!blockedFonts.includes(r.url)||r.method!=='GET');
  assert.deepEqual(unexpected,[]);
+ // LIMEN: native navigation and static access with scripts disabled.
+ const staticCtx=await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+ await staticCtx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+ try{
+  for(const lang of ['fr','en']){
+   const p=await staticCtx.newPage();
+   await p.goto(base+lang+'/');
+   const direct=p.locator('.limen-quick a');
+   assert.equal(await direct.count(),4);
+   for(const a of await direct.all())assert.ok(await a.isVisible());
+   assert.equal(await p.locator('[data-oculus-form]').isHidden(),true);
+   assert.equal(await p.locator('[data-oculus-clear]').isHidden(),true);
+   assert.equal(await p.locator('[data-limen-static]').isVisible(),true);
+   const nav=p.locator('#lf-primary-navigation');
+   assert.ok(await nav.isVisible());
+   await nav.locator('details').first().locator('summary').click();
+   assert.ok(await nav.locator('details').first().locator('a').first().isVisible());
+   await direct.nth(3).click();
+   assert.equal(await p.locator('[data-limen-status]').count(),4);
+   checks.push(lang+':limen-no-js-navigation-and-status');
+   await p.close();
+  }
+ }finally{await staticCtx.close();}
  const desktop=await ctx.newPage();desktop.on('pageerror',e=>errors.push(String(e)));
  await desktop.setViewportSize({width:1440,height:1000});
  await desktop.goto(base+'fr/');
@@ -200,6 +223,8 @@ const base='http://127.0.0.1:8768/';
  await desktop.locator('#oculus-question').fill('les labs fonctionne ?');
  await desktop.locator('[data-oculus-form] button').click();
  await desktop.locator('[data-oculus-answer] a').waitFor();
+ assert.equal(await desktop.locator('[data-oculus-answer]').getAttribute('aria-busy'),'false');
+ assert.equal(await desktop.locator('[data-limen-static]').isHidden(),true);
  await desktop.locator('[data-oculus]').screenshot({path:'validatio-output/oculus-dialogue.png',animations:'disabled'});
  await desktop.close();
  assert.deepEqual(errors,[]);

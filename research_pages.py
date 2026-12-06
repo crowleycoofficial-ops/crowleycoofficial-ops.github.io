@@ -28,12 +28,22 @@ def routes(r):
 def hub(l,section,r,local,d):
     fr=l=='fr'; opts=[]
     for slug,m in ROUTES.items():
-        if slug.startswith(section+'/'):opts.append((slug,m[0 if fr else 1],m[2 if fr else 3]))
+        if slug.startswith(section+'/'):opts.append((slug,m[0 if fr else 1],m[2 if fr else 3],None))
     if section=='technology':
-        opts.extend(('technology/'+p['id'],p['name'],p['description'][l]) for p in r['projects'])
-    return '<div class="grid research-hub">'+''.join(f'<article class="card"><span class="kicker">{h(section.upper())}</span><h2><a href="{h(local(d,l+"/"+slug))}">{h(t)}</a></h2><p>{h(desc)}</p></article>' for slug,t,desc in opts)+'</div>'
+        opts.extend(('technology/'+p['id'],p['name'],p['description'][l],p) for p in r['projects'])
+    return '<div class="grid research-hub">'+''.join(f'<article class="card"><span class="kicker">{h(section.upper())}</span><h2><a href="{h(local(d,l+"/"+slug))}">{h(t)}</a></h2>{project_status_block(l,p) if p else ""}<p>{h(desc)}</p></article>' for slug,t,desc,p in opts)+'</div>'
 def project_status(l,p):
     return h(p['status'][l])
+def project_status_block(l,p):
+    fr=l=='fr'
+    kind={
+      'agi-lux-ferox':('Recherche expérimentale','Experimental research'),
+      'skywatch':('Projet expérimental · références publiques','Experimental project · public references'),
+      'tech-miner':('Concept en développement','Concept in development'),
+      'daemon':('Ouvrage publié','Published book'),
+    }.get(p['id'],('Statut déclaré par l’auteur','Author-reported status'))
+    limit=('Publication ≠ validation empirique' if fr else 'Publication is not empirical validation') if p['id']=='daemon' else ('Validation indépendante non établie' if fr else 'Independent validation not established')
+    return '<p class="research-status" data-limen-status>'+h(kind[0 if fr else 1])+'</p><p class="limen-status-detail">'+project_status(l,p)+' · '+h(limit)+'</p>'
 def metrics(l,r,idx):
     fr=l=='fr'
     vals=[(len(r['publications']),'Notices sélectionnées' if fr else 'Selected records'),(len(r['projects']),'Projets' if fr else 'Projects'),(sum(p['kind']=='article' for p in idx['records']),'Sections historiques' if fr else 'History sections')]
@@ -80,7 +90,7 @@ def render(l,s,r,public,local,d):
     if s.startswith('technology/'):
         p=next(x for x in r['projects'] if s.endswith('/'+x['id']))
         src=''.join(f'<li><a href="{h(x["url"])}">{h(x["label"])}</a></li>' for x in p['sources'])
-        return f'<article class="section"><span class="research-status">{project_status(l,p)}</span>'+''.join(f'<section class="history-part" id="detail-{i}"><h2>{h(x["title"][l])}</h2><p>{h(x["body"][l])}</p></section>' for i,x in enumerate(p['details'],1))+(f'<h2>{"Sources publiques" if fr else "Public sources"}</h2><ul>{src}</ul>' if src else f'<p class="muted">{"Présentation éditoriale ; aucun dépôt public associé dans ce registre." if fr else "Editorial overview; no associated public repository in this registry."}</p>')+'</article>'
+        return f'<article class="section">{project_status_block(l,p)}'+''.join(f'<section class="history-part" id="detail-{i}"><h2>{h(x["title"][l])}</h2><p>{h(x["body"][l])}</p></section>' for i,x in enumerate(p['details'],1))+(f'<h2>{"Sources publiques" if fr else "Public sources"}</h2><ul>{src}</ul>' if src else f'<p class="muted">{"Présentation éditoriale ; aucun dépôt public associé dans ce registre." if fr else "Editorial overview; no associated public repository in this registry."}</p>')+'</article>'
     if s=='ai/explorer':
         labels={'publication':('Recherche','Research'),'project':('Projet','Project'),'book':('Livre','Book'),'history':('Histoire','History'),'note':('Note éditoriale','Editorial note')}
         parts=[]
