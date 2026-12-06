@@ -49,6 +49,7 @@ def write_corpus(out,craft,history,research,data,profile=None):
         x=r['item']
         body={l:' '.join([x['creator']+' · '+(x['date'] or ('Date à confirmer' if l=='fr' else 'Date pending')),x['institution']+' · '+x['inventory'],x['rights']]) for l in ('fr','en')}
         add(r['id'],'museum',{l:x['title'] for l in ('fr','en')},body,r['route'],r['anchor'],[{'title':x['institution'],'url':x['url']}],status={'fr':'Notice de catalogue institutionnel reprise dans le portail ; non revérifiée en direct','en':'Institutional catalogue metadata reproduced on the portal; not reverified live'},context=r['context'])
+        passages[-1]['inventory']=x['inventory']
     canonical.document_metadata(passages,{x['route']:x.get('language','und') for x in data.get('substack_rows',[])})
     assert len({p['id'] for p in passages})==len(passages)
     payload=dict(schema_version='1.0',corpus_version=history['version'],mode='extractive',passages=passages)
