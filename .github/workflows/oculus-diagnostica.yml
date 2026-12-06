@@ -23,7 +23,7 @@ jobs:
         run: node --test benchmarks/oculus/retrievalis.test.cjs
       - name: Measure frozen baseline and candidate on identical corpus
         run: |
-          OCULUS_ENGINE=benchmarks/oculus/baseline-engine.cjs node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-baseline.json
+          OCULUS_ENGINE=benchmarks/oculus/baseline-engine.cjs OCULUS_COGNITION=benchmarks/oculus/baseline-cognition.cjs node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-baseline.json
           node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-report.json
           node benchmarks/oculus/compare.cjs diagnostica-baseline.json diagnostica-report.json
       - name: Summarize
