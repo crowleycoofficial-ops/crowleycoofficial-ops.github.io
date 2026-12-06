@@ -144,7 +144,7 @@
   let records,last=null,epoch=0,corpusPromise=null,worker=null,workerEpoch=0,latestQuestion='';const session=createSession(),cognition=root.OculusCognition,context=cognition?.create();
   const clear=el.querySelector('[data-oculus-clear]'),synthesize=el.querySelector('[data-oculus-synthesis]'),synthesisOut=el.querySelector('[data-oculus-synthesis-result]');
   function stopSynthesis(){workerEpoch++;if(worker){worker.terminate();worker=null;}if(synthesisOut)synthesisOut.replaceChildren();if(synthesize){synthesize.hidden=true;synthesize.disabled=false;}}
-  clear?.addEventListener('click',()=>{epoch++;stopSynthesis();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;input.focus();});
+  clear?.addEventListener('click',()=>{epoch++;stopSynthesis();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
   synthesize?.addEventListener('click',()=>{
    if(!last?.documents?.length||!synthesisOut)return;
    if(worker){worker.terminate();worker=null;}
@@ -190,25 +190,20 @@
   }catch{state.textContent=tr('Catalogue indisponible ou intégrité non vérifiée. Les liens directs restent accessibles.','Catalogue unavailable or integrity not verified. Direct links remain available.');return;}
   form.addEventListener('submit',async event=>{
    event.preventDefault();const raw=input.value.trim();if(!raw)return;
-   const q=context?cognition.rewrite(cognition.resolve(context,raw,lang),lang):raw;
+   const q=context?cognition.prepare(context,raw,lang):raw;
    const request=++epoch;read.hidden=true;stopSynthesis();
    const data=await consoleData;if(request!==epoch)return;
-   let response=root.OculusConsole?.respond(q,lang,data.release,data.cards);
-   if(!response){
-    const basic=answer(records,q,lang,session);
-    if(['unknown','route','book'].includes(basic.state)){
-     if(!corpusPromise)corpusPromise=loadCorpus().catch(()=>null);
-     const index=await corpusPromise;if(request!==epoch)return;
-     const lookup=x=>retrieve(index,x,lang,root.LFDocumentary);
-     const found=index&&(cognition?.reasoning(index,q,lang,root.LFDocumentary)||cognition?.compare(q,lang,lookup)||lookup(q));
-     response=found||basic;
-     if(!index&&basic.state==='unknown')response={text:tr('Le corpus documentaire est indisponible ou non vérifié. Je ne peux pas compléter cette réponse.','The documentary corpus is unavailable or unverified. I cannot complete this answer.'),state:'unavailable',links:[],clip:null};
-    }else response=basic;
-   }
-   if(request!==epoch)return;
+   const response=cognition?await cognition.dispatch({
+    q,lang,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
+    answer:x=>answer(records,x,lang,session),
+    loadIndex:()=>corpusPromise??(corpusPromise=loadCorpus().catch(()=>null)),
+    retrieve:(index,x)=>retrieve(index,x,lang,root.LFDocumentary),
+    isCurrent:()=>request===epoch
+   }):{text:tr('Orchestrateur indisponible. Les liens directs restent accessibles.','Dispatcher unavailable. Direct links remain available.'),state:'unavailable',links:[],clip:null,capability:'unavailable',evidence:[]};
+   if(request!==epoch||!response)return;
    last=response;latestQuestion=q;if(context)cognition.remember(context,q,last);out.replaceChildren();
    if(synthesize)synthesize.hidden=!last.documents?.length;
-   el.dataset.oculusState=last.state;
+   el.dataset.oculusState=last.state;el.dataset.oculusCapability=last.capability;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
    for(const c of last.excerpts||[]){
