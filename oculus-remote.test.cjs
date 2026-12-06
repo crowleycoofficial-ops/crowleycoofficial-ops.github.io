@@ -83,3 +83,21 @@ test('neural control appears before local output and local submission never dete
  assert.ok(source.includes("input.addEventListener('input',()=>remote?.offer(input.value.trim()))"));
  assert.ok(!source.includes('remote?.offer(raw,last)'));
 });
+
+test('diagnostic preserves exact phase, fixed reason and HTTP status',async()=>{
+ const options={signal:new AbortController().signal,challenge:async()=> 'fixture'};
+ const health403=await R.requestDraft(q,'fr',{...options,fetcher:async()=>new Response('blocked',{status:403})});
+ assert.deepEqual(health403,{mode:'local',reason:'health-http',stage:'health',http:403});
+ const challenge403=await R.requestDraft(q,'fr',{...options,fetcher:async url=>url.endsWith('/health')?Response.json(health):Response.json({mode:'local',reason:'challenge'},{status:403})});
+ assert.deepEqual(challenge403,{mode:'local',reason:'challenge',stage:'draft',http:403});
+ const invalid=await R.requestDraft(q,'fr',{...options,fetcher:async url=>Response.json(url.endsWith('/health')?health:{...draft,claims:[{text:'fixture',citations:['unknown-id']}]})});
+ assert.deepEqual(invalid,{mode:'local',reason:'draft-rejected',stage:'draft',http:200});
+ const blocked=await R.requestDraft(q,'fr',{...options,fetcher:async()=>{throw new TypeError('arbitrary internal error');}});
+ assert.deepEqual(blocked,{mode:'local',reason:'network',stage:'health'});
+});
+test('successful reception transitions through stages and preserves validated draft',async()=>{
+ const phases=[];
+ const d=await R.requestDraft(q,'fr',{signal:new AbortController().signal,challenge:async()=> 'fixture',progress:s=>phases.push(s),fetcher:async url=>Response.json(url.endsWith('/health')?health:draft)});
+ assert.deepEqual(phases,['health','challenge','draft','received']);
+ assert.deepEqual(d,draft);
+});

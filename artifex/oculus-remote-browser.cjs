@@ -1,0 +1,49 @@
+// Real Chromium DOM and fetch; all remote services intercepted, no live inference.
+const {chromium}=require('playwright-core');
+const assert=require('node:assert/strict');
+const path=require('node:path');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+ try{
+  const page=await browser.newPage();
+  const origin='https://crowleycoofficial-ops.github.io',worker='https://lux-ferox-oculus-core.crowleycoofficial.workers.dev',id='lf-not-013-3';
+  const markup='<main><section data-oculus-remote hidden><span data-remote-question></span><button data-remote-run>Ask</button><div data-remote-challenge></div><p data-remote-status></p><div data-remote-result></div></section></main>';
+  let scenario='success',posts=0,healths=0;
+  const question='Pourquoi six décimales ne garantissent-elles pas une mesure fiable ?';
+  const health={service:'oculus-nexus',version:'0.6.0',remoteConfigured:true,gatewayReady:true,availability:'configuration-only',candidates:[{id:'groq-gpt-oss',model:'openai/gpt-oss-120b',state:'configured-unverified'}]};
+  const draft={mode:'draft',status:'unverified-draft',displayAsVerified:false,candidate:'groq-gpt-oss',claims:[{text:'Réception vérifiée en navigateur (fixture).',citations:[id]}],sources:[{id,title:'Traçabilité des résultats',url:origin+'/fr/notes/metrologie-incertitudes/#part-3',status:'editorial-synthesis',version:'1.0',limits:'Fixture de test, aucune inférence réelle.'}],audit:{semanticVerification:false}};
+  await page.route('**/*',async route=>{
+   const req=route.request(),url=req.url(),method=req.method();
+   if(url===origin+'/fr/')return route.fulfill({contentType:'text/html',body:markup});
+   const headers={'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type'};
+   if(url===worker+'/health'){healths++;return route.fulfill({json:health,headers});}
+   if(url===worker+'/v1/draft'&&method==='OPTIONS')return route.fulfill({status:204,headers});
+   if(url===worker+'/v1/draft'&&method==='POST'){
+    posts++;assert.deepEqual(req.postDataJSON(),{question,lang:'fr',consent:true,candidate:'groq-gpt-oss',turnstile:'fixture'});
+    if(scenario==='challenge')return route.fulfill({status:403,headers,json:{mode:'local',reason:'challenge'}});
+    if(scenario==='invalid')return route.fulfill({headers,json:{...draft,claims:[{text:'rejected',citations:['fake']}] }});
+    return route.fulfill({headers,json:draft});
+   }
+   return route.abort();
+  });
+  await page.goto(origin+'/fr/');
+  await page.addScriptTag({path:path.resolve('oculus-remote.js')});
+  await page.evaluate(()=>{window.turnstile={render:(host,opts)=>{queueMicrotask(()=>opts.callback('fixture'));return 'mock';},remove:()=>{}};window.bridge=window.OculusRemote.mount(document.querySelector('main'),'fr');});
+  const run=async()=>{await page.evaluate(q=>{window.bridge.reset();window.bridge.offer(q);},question);await page.locator('[data-remote-run]').click();};
+  await page.evaluate(q=>window.bridge.offer(q),question);
+  assert.equal(healths,0);assert.equal(posts,0);
+  await page.locator('[data-remote-run]').click();
+  await page.locator('[data-remote-result] ol li').waitFor();
+  assert.match(await page.locator('[data-remote-result]').textContent(),/Réception vérifiée en navigateur/);
+  assert.equal(await page.locator('[data-remote-result] a').getAttribute('href'),draft.sources[0].url);
+  scenario='challenge';await run();
+  await page.waitForFunction(()=>document.querySelector('[data-remote-status]').textContent.includes('HTTP 403'));
+  assert.match(await page.locator('[data-remote-status]').textContent(),/draft \/ challenge \/ HTTP 403/);
+  assert.equal(await page.locator('[data-remote-result] ol').count(),0);
+  scenario='invalid';await run();
+  await page.waitForFunction(()=>document.querySelector('[data-remote-status]').textContent.includes('draft-rejected'));
+  assert.equal(await page.locator('[data-remote-result] ol').count(),0);
+  assert.equal(posts,3);assert.equal(healths,3);
+  console.log('OCULUS_REMOTE_BROWSER_PASS '+JSON.stringify({rendered:1,rejected:2,posts,liveProviderCalls:0}));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e.message);process.exitCode=1;});

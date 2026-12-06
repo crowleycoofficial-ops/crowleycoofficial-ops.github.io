@@ -25,28 +25,48 @@ function draftOK(d,lang){
  return d.claims.every(c=>c&&typeof c.text==='string'&&c.text.trim()&&c.text.length<=1000&&Array.isArray(c.citations)&&c.citations.length>0&&c.citations.length<=6&&c.citations.every(id=>ids.has(id)));
 }
 async function boundedJSON(res,max){
- if(!res.ok||!res.body)throw Error('response');
+ if(!res.body)throw Error('response');
  const reader=res.body.getReader(), chunks=[];let n=0;
  try{for(;;){const {done,value}=await reader.read();if(done)break;n+=value.length;if(n>max)throw Error('oversize');chunks.push(value);}}
  finally{try{await reader.cancel();}catch{}reader.releaseLock();}
  const buf=new Uint8Array(n);let off=0;for(const x of chunks){buf.set(x,off);off+=x.length;}
  return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf));
 }
-async function requestDraft(question,lang,{signal,fetcher=fetch,challenge}={}){
- if(typeof question!=='string'||!question.trim()||question.length>180||!['fr','en'].includes(lang)||typeof challenge!=='function')return {mode:'local',reason:'invalid-request'};
+const knownReasons=new Set(['insufficient-evidence','abstention','quota','disabled','provider-disabled','prompt-budget','upstream-unavailable','challenge','invalid-request','consent-or-model','content-type','unknown-evidence','invalid-evidence','invalid-source','context-too-large','not-found','method','origin','unavailable']);
+function failure(reason,stage,http){
+ return {mode:'local',reason,stage,...(Number.isInteger(http)&&http>=100&&http<=599?{http}:{})};
+}
+async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progress=()=>{}}={}){
+ if(!eligible(question)||!['fr','en'].includes(lang)||typeof challenge!=='function')return failure('invalid-request','input');
  const opts={credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'};
+ let stage='health',http;
+ const advance=value=>{stage=value;http=undefined;progress(value);};
  try{
-  const health=await boundedJSON(await fetcher(WORKER+'/health',{...opts,signal:AbortSignal.any([signal,AbortSignal.timeout(5000)])}),8192);
-  if(!healthOK(health))return {mode:'local',reason:'inactive'};
-  if(signal.aborted)return {mode:'local',reason:'cancelled'};
-  const token=await challenge(signal);
-  if(signal.aborted||typeof token!=='string'||!token.length||token.length>2048)return {mode:'local',reason:'challenge'};
-  const data=await boundedJSON(await fetcher(WORKER+'/v1/draft',{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])}),65536);
-  if(draftOK(data,lang))return data;
-  // Only known fixed reason codes may cross into the user interface.
-  const reason=data?.mode==='local'&&['insufficient-evidence','abstention','quota','disabled','provider-disabled','prompt-budget','upstream-unavailable','challenge'].includes(data.reason)?data.reason:'unavailable';
-  return {mode:'local',reason};
- }catch{return {mode:'local',reason:'unavailable'};}
+  advance('health');
+  const h=await fetcher(WORKER+'/health',{...opts,signal:AbortSignal.any([signal,AbortSignal.timeout(5000)])});
+  http=h.status;
+  if(!h.ok)return failure('health-http',stage,http);
+  let health;try{health=await boundedJSON(h,8192);}catch{return failure('health-format',stage,http);}
+  if(!healthOK(health))return failure('inactive',stage,http);
+  if(signal.aborted)return failure('cancelled',stage);
+  advance('challenge');
+  let token;try{token=await challenge(signal);}catch{return failure(signal.aborted?'cancelled':'challenge',stage);}
+  if(signal.aborted)return failure('cancelled',stage);
+  if(typeof token!=='string'||!token.length||token.length>2048)return failure('challenge',stage);
+  advance('draft');
+  const response=await fetcher(WORKER+'/v1/draft',{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])});
+  http=response.status;
+  // A non-2xx Worker JSON response (notably challenge HTTP 403) still has
+  // a useful fixed reason. Never display arbitrary response bodies.
+  let data;
+  try{data=await boundedJSON(response,65536);}
+  catch{return failure(response.ok?'draft-format':'draft-http',stage,http);}
+  if(data?.mode==='local'&&knownReasons.has(data.reason))return failure(data.reason,stage,http);
+  if(!response.ok)return failure('draft-http',stage,http);
+  if(!draftOK(data,lang))return failure(data?.mode==='draft'?'draft-rejected':'unavailable',stage,http);
+  advance('received');
+  return data;
+ }catch(e){return failure(signal?.aborted?'cancelled':e?.name==='TimeoutError'?'timeout':'network',stage,http);}
 }
 const api={eligible,healthOK,draftOK,requestDraft,WORKER,SITE_KEY};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
@@ -85,7 +105,13 @@ function mount(el,lang){
  btn.addEventListener('click',async()=>{
   if(!question||btn.disabled)return;
   const id=++epoch,q=question;controller=new AbortController();const signal=controller.signal;btn.disabled=true;result.replaceChildren();status.textContent=tr('Vérification de la passerelle…','Checking gateway…');
-  const data=await requestDraft(q,lang,{signal,challenge:s=>{if(id===epoch)status.textContent=tr('Vérification de sécurité, puis synthèse…','Security check, then synthesis…');return token(s);}});
+  const stages={
+   health:tr('1/3 · Vérification de la passerelle…','1/3 · Checking gateway…'),
+   challenge:tr('2/3 · Validation Turnstile…','2/3 · Turnstile verification…'),
+   draft:tr('3/3 · Requête envoyée au Worker, en attente de réponse…','3/3 · Request sent to Worker, awaiting response…'),
+   received:tr('Réponse reçue et références contrôlées.','Response received and references checked.')
+  };
+  const data=await requestDraft(q,lang,{signal,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
   if(id!==epoch||signal.aborted)return;
   remove();controller=null;
   if(data.mode==='draft'){render(data);status.textContent=tr('Synthèse disponible · réponse locale conservée.','Synthesis available · local answer preserved.');}
@@ -99,9 +125,16 @@ function mount(el,lang){
     'provider-disabled':tr('Fournisseur non autorisé par la configuration.','Provider not authorized by configuration.'),
     'prompt-budget':tr('Question et sources dépassent le budget autorisé.','Question and sources exceed the allowed budget.'),
     'upstream-unavailable':tr('Fournisseur neuronal indisponible.','Neural provider unavailable.'),
-    'challenge':tr('Vérification de sécurité non validée.','Security check not validated.')
+    'challenge':tr('Vérification de sécurité non validée.','Security check not validated.'),
+    'health-http':tr('Le diagnostic HTTP de la passerelle est refusé.','Gateway health HTTP request refused.'),
+    'health-format':tr('Le diagnostic ne contient pas le JSON attendu.','Gateway health did not return expected JSON.'),
+    'draft-http':tr('Le Worker a refusé la requête HTTP.','Worker refused the HTTP request.'),
+    'draft-format':tr('La réponse reçue ne contient pas le JSON attendu.','Received response did not contain expected JSON.'),
+    'draft-rejected':tr('Une synthèse a été reçue mais rejetée par le contrôle des références.','A synthesis was received but rejected by reference validation.'),
+    'network':tr('Échec réseau, CORS ou navigateur.','Network, CORS or browser failure.'),
+    'timeout':tr('Délai de réponse dépassé.','Response timed out.')
    };
-   status.textContent=(messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+   status.textContent=(messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
   }
   // One explicit attempt per displayed question; no retries.
  });
