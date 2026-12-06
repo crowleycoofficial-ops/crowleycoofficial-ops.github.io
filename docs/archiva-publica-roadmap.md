@@ -26,3 +26,7 @@ Bilingual catalogue at /fr/archives/publica/ and /en/archives/publica/, linked f
 ## V — CONVERGENTIA
 
 The public exchange projects the generated catalogue to a strict metadata-only schema, with bibliography-only evidence scope, no PDF paths, text, file hashes or review notes. OCULUS and the extractive assistant link to the distinct locally searchable archive catalogue, without changing assistant-corpus.json or the evaluated E5 vectors. MINERS page links the exchange. No new document texts are indexed. A separate MINERS reference registry consumes only this exchange after deployment. No operational data or private corpus integration. No automatic evidence promotion.
+
+## VI — VALIDATIO FINALIS
+
+Final build consistency checks recompute the catalogue and metadata exchange from the admission and acquisition records, compare published projections, validate provenance counts and confirm both catalogue interfaces. The final JSON report is included in both integrity manifests. Passing checks establish software consistency, not legal clearance, source authenticity, successful production import or a complete archive. No new originals were acquired in this cycle. Maintenance must separately review and acquire exact eligible documents. Existing public Git files are not made confidential by withholding generated pages. Six development phases only; no additional campaign is planned.
