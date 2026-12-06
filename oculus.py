@@ -15,7 +15,7 @@ def render(l,motto=None,preview=True):
       '<text x="360" y="488" text-anchor="middle" fill="#b5c7d0" font-family="system-ui,sans-serif" font-size="16" data-oculus-loading-text="">',
       'Aperçu fixe · 3D sur demande' if l=="fr" else 'Static preview · 3D on request',
       '</text></g>',
-      '<foreignObject class="oculus-model" x="0" y="0" width="720" height="510" pointer-events="none"><canvas xmlns="http://www.w3.org/1999/xhtml" data-oculus-model="" width="720" height="510" style="display:block;width:720px;height:510px"></canvas></foreignObject>',
+      '<foreignObject class="oculus-model" x="0" y="0" width="720" height="510" pointer-events="none"><canvas xmlns="http://www.w3.org/1999/xhtml" data-oculus-model="" width="720" height="510" style="display:block;width:100%;height:100%"></canvas></foreignObject>',
       '<text class="oculus-display-letter" x="26" y="33" fill="#F0EEE8" font-size="26">OCULUS / X</text>',
       '<rect x="0" y="510" width="720" height="55" fill="#08090B"/><text class="oculus-motto-letter" x="360" y="530" text-anchor="middle" fill="#FFFFFF" font-size="19">NI PRIÈRE, NI LIMITE.</text><text class="oculus-motto-letter" x="360" y="552" text-anchor="middle" fill="#FFFFFF" font-size="17">NOUS FORGEONS LES DIEUX QUE MARS REDOUTE.</text>',
       '</svg>',
