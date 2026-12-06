@@ -1,0 +1,35 @@
+import unittest
+import substack_pages as s
+
+class SubstackTests(unittest.TestCase):
+    def test_feed_and_dedup(self):
+        raw = b"""<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+        <item><title>Article &amp; science</title><link>https://francoismathieu.substack.com/p/one?utm_source=x</link>
+        <description><![CDATA[<p>Hello <script>bad()</script>world</p>]]></description>
+        <content:encoded>PRIVATE BODY</content:encoded><pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate></item>
+        <item><title>External</title><link>https://elsewhere.test/p/one</link></item>
+        </channel></rss>"""
+        records = s.parse_feed(raw)
+        self.assertEqual(len(records), 1)
+        x = records[0]
+        self.assertEqual(x["description"], "Hello world")
+        self.assertEqual(x["url"], s.SOURCE+"/p/one")
+        self.assertEqual(x["date"], "2026-12-06")
+        self.assertEqual(s.merge(records, records), records)
+        self.assertNotIn("PRIVATE BODY", str(records))
+    def test_reject_dtd(self):
+        with self.assertRaises(ValueError):
+            s.parse_feed(b'<!DOCTYPE rss><rss/>')
+    def test_reject_foreign_urls(self):
+        for url in ("http://francoismathieu.substack.com/p/a", "https://francoismathieu.substack.com.evil.test/p/a", "https://francoismathieu.substack.com/subscribe"):
+            with self.assertRaises(ValueError):
+                s.canonical(url)
+    def test_archive_roundtrip(self):
+        import json
+        a = s.record(s.SOURCE+"/p/one", "Title", "Excerpt", "2026-12-06")
+        b = s.record(s.SOURCE+"/p/two", "Another", "", "2026-12-05")
+        self.assertEqual(s.parse_archive(json.dumps(s.payload([a,b]))), [a,b])
+        self.assertEqual(s.merge([b], [a]), [a,b])
+
+if __name__ == "__main__":
+    unittest.main()

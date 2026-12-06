@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
   pull_request:
     branches: [main]
 permissions:
@@ -32,7 +34,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-fra python3-pil
       - name: Test archive and existing site
         run: |
-          python3 -m unittest -v technical_library_test.py
+          python3 -m unittest -v technical_library_test.py test_substack_pages.py
           /usr/bin/python3 build.py --oculus-preview master-review/oculus-preview.jpg
           node --test assistant.test.js
       - name: Prepare optional COGNITIO runtime
@@ -133,6 +135,19 @@ jobs:
         with:
           name: oculus-master-review
           path: master-review
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: .substack-cache
+          key: substack-v1-${{ github.run_id }}
+          restore-keys: substack-v1-
+      - name: Synchronize public Substack records
+        run: |
+          python3 -m unittest -v test_substack_pages.py
+          python3 substack_pages.py --refresh
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: .substack-cache
+          key: substack-v1-${{ github.run_id }}
       - name: Build and validate site
         run: /usr/bin/python3 build.py --base '${{ steps.pages.outputs.base_url }}' --oculus-preview master-review/oculus-preview.jpg
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4

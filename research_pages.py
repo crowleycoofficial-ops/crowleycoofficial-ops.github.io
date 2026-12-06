@@ -61,11 +61,13 @@ def make_public_index(out,r,idx,data):
     for p in idx['records']:
         if p['kind']=='article':
             entries.append(dict(id=p['anchor'],kind='history',title=p['title'],description=p['body'],route='craft/'+p['trade'],anchor=p['anchor']))
+    for x in data.get('substack',[]):
+        entries.append(dict(id=x['id'],kind='note',title={'fr':x['title'],'en':x['title']},description={'fr':x['description'] or x['title'],'en':x['description'] or x['title']},route='notes/substack/'+x['id'],anchor='',source=x['url']))
     public=dict(schema_version='1.0',corpus_version=idx['corpus_version'],entries=entries)
     (out/'public-index.json').write_text(json.dumps(public,ensure_ascii=False,indent=2),encoding='utf-8')
     return public
 def manifest(out,version):
-    names=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','llms.txt','technical-library/index.json','notes.json','lab-results.json','lab-cases.py','craft-portfolio.json','craft-profile.json','craft-living-heritage.json','craft-heritage-audit.json']
+    names=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','llms.txt','technical-library/index.json','notes.json','lab-results.json','lab-cases.py','craft-portfolio.json','craft-profile.json','craft-living-heritage.json','craft-heritage-audit.json','substack.json']
     files=[]
     for name in names:
         b=(out/name).read_bytes()

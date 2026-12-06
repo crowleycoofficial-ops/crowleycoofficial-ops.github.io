@@ -40,6 +40,8 @@ def write_corpus(out,craft,history,research,data,profile=None):
     for n in data.get('notes',[]):
         for i,s in enumerate(n['sections'],1):
             add(n['id'].lower()+'-'+str(i),'note',s['title'],s['text'],'notes/'+n['slug'],'part-'+str(i),[n['sources'][j-1] for j in s['refs']],status={'fr':'Synthèse éditoriale','en':'Editorial synthesis'},context=n['title'])
+    for x in data.get('substack',[]):
+        add(x['id'],'note',{'fr':x['title'],'en':x['title']},{'fr':x['description'] or x['title'],'en':x['description'] or x['title']},'notes/substack/'+x['id'],sources=[{'title':'Substack — original','url':x['url']}],status={'fr':'Notice éditoriale Substack ; non vérifiée indépendamment','en':'Substack editorial record; not independently verified'},context={'fr':'François Mathieu · extrait original','en':'François Mathieu · original-language excerpt'})
     assert len({p['id'] for p in passages})==len(passages)
     payload=dict(schema_version='1.0',corpus_version=history['version'],mode='extractive',passages=passages)
     (out/'assistant-corpus.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
