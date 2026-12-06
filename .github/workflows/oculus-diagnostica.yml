@@ -19,8 +19,13 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil
       - name: Rebuild corpus using committed generator and source archive
         run: /usr/bin/python3 benchmarks/oculus/build_corpus.py diagnostica-corpus
-      - name: Measure lexical baseline and dispatcher (report only)
-        run: node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-report.json
+      - name: Test retrieval invariants
+        run: node --test benchmarks/oculus/retrievalis.test.cjs
+      - name: Measure frozen baseline and candidate on identical corpus
+        run: |
+          OCULUS_ENGINE=benchmarks/oculus/baseline-engine.cjs node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-baseline.json
+          node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-report.json
+          node benchmarks/oculus/compare.cjs diagnostica-baseline.json diagnostica-report.json
       - name: Summarize
         run: |
           node -e 'const r=require("./diagnostica-report.json"); console.log("## DIAGNOSTICA (candidate qrels; known-label metrics)\n\n"+["Corpus SHA-256: "+r.corpusSha256,"Source commit: "+r.sourceCommit,"","| Metric | Value |","|---|---:|",...Object.entries(r.overall).map(([k,v])=>"| "+k+" | "+(v===null?"N/A":typeof v==="number"?v.toFixed(4):v)+" |")].join("\n"))' >> "$GITHUB_STEP_SUMMARY"
@@ -31,6 +36,8 @@ jobs:
           name: oculus-diagnostica
           path: |
             diagnostica-report.json
+            diagnostica-baseline.json
+            retrievalis-ab.json
             diagnostica-corpus/assistant-corpus.json
             benchmarks/oculus/questions.v1.json
           retention-days: 30
