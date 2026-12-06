@@ -8,13 +8,21 @@ const path=require('node:path');
   const page=await browser.newPage();
   const origin='https://crowleycoofficial-ops.github.io',worker='https://lux-ferox-oculus-core.crowleycoofficial.workers.dev',id='lf-not-013-3';
   const markup='<main><section data-oculus-remote hidden><span data-remote-question></span><button data-remote-run>Ask</button><div data-remote-challenge></div><p data-remote-status></p><div data-remote-result></div></section></main>';
-  let scenario='success',posts=0,healths=0;
+  let scenario='success',posts=0,healths=0,scripts=0;
   const question='Pourquoi six décimales ne garantissent-elles pas une mesure fiable ?';
   const health={service:'oculus-nexus',version:'0.6.0',remoteConfigured:true,gatewayReady:true,availability:'configuration-only',candidates:[{id:'groq-gpt-oss',model:'openai/gpt-oss-120b',state:'configured-unverified'}]};
   const draft={mode:'draft',status:'unverified-draft',displayAsVerified:false,candidate:'groq-gpt-oss',claims:[{text:'Réception vérifiée en navigateur (fixture).',citations:[id]}],sources:[{id,title:'Traçabilité des résultats',url:origin+'/fr/notes/metrologie-incertitudes/#part-3',status:'editorial-synthesis',version:'1.0',limits:'Fixture de test, aucune inférence réelle.'}],audit:{semanticVerification:false}};
   await page.route('**/*',async route=>{
    const req=route.request(),url=req.url(),method=req.method();
    if(url===origin+'/fr/')return route.fulfill({contentType:'text/html',body:markup});
+   if(url==='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=oculusTurnstileOnload'){
+    scripts++;
+    return route.fulfill({contentType:'application/javascript',body:`window.turnstile={
+      ready:()=>{throw Object.assign(Error('Remove async/defer before using turnstile.ready()'),{code:3857})},
+      render:(host,opts)=>{window.mockOptions=opts;queueMicrotask(()=>window.mockChallengeError?opts['error-callback']('110200'):opts.callback('fixture'));return 'mock';},
+      remove:()=>{}
+     };setTimeout(()=>window.oculusTurnstileOnload(),0);`});
+   }
    const headers={'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type'};
    if(url===worker+'/health'){healths++;return route.fulfill({json:health,headers});}
    if(url===worker+'/v1/draft'&&method==='OPTIONS')return route.fulfill({status:204,headers});
@@ -28,10 +36,10 @@ const path=require('node:path');
   });
   await page.goto(origin+'/fr/');
   await page.addScriptTag({path:path.resolve('oculus-remote.js')});
-  await page.evaluate(()=>{window.turnstile={ready:cb=>cb(),render:(host,opts)=>{window.mockOptions=opts;queueMicrotask(()=>window.mockChallengeError?opts['error-callback']('110200'):opts.callback('fixture'));return 'mock';},remove:()=>{}};window.bridge=window.OculusRemote.mount(document.querySelector('main'),'fr');});
+  await page.evaluate(()=>{window.bridge=window.OculusRemote.mount(document.querySelector('main'),'fr');});
   const run=async()=>{await page.evaluate(q=>{window.bridge.reset();window.bridge.offer(q);},question);await page.locator('[data-remote-run]').click();};
   await page.evaluate(q=>window.bridge.offer(q),question);
-  assert.equal(healths,0);assert.equal(posts,0);
+  assert.equal(healths,0);assert.equal(posts,0);assert.equal(scripts,0);
   await page.locator('[data-remote-run]').click();
   await page.locator('[data-remote-result] ol li').waitFor();
   assert.match(await page.locator('[data-remote-result]').textContent(),/Réception vérifiée en navigateur/);
@@ -49,7 +57,7 @@ const path=require('node:path');
   await run();
   await page.waitForFunction(()=>document.querySelector('[data-remote-status]').textContent.includes('110200'));
   assert.match(await page.locator('[data-remote-status]').textContent(),/challenge \/ turnstile-error \/ 110200/);
-  assert.equal(posts,3);assert.equal(healths,4);
-  console.log('OCULUS_REMOTE_BROWSER_PASS '+JSON.stringify({rendered:1,rejected:3,posts,liveProviderCalls:0}));
+  assert.equal(posts,3);assert.equal(healths,4);assert.equal(scripts,1);
+  console.log('OCULUS_REMOTE_BROWSER_PASS '+JSON.stringify({rendered:1,rejected:3,posts,asyncScriptLoads:scripts,ready3857Regression:true,liveProviderCalls:0}));
  }finally{await browser.close();}
 })().catch(e=>{console.error(e.message);process.exitCode=1;});
