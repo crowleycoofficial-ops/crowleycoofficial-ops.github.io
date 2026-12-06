@@ -180,11 +180,13 @@ def render_index(l, records, d, local):
         text += f'<article class="card"><span class="kicker">SUBSTACK · {h(x["date"])}</span><h2><a href="{h(local(d,l+"/"+route(x)))}">{h(x["title"])}</a></h2><p>{h(x["description"])}</p></article>'
     return text+'</div></section>'
 
-def render_article(l, article, d, local):
+def render_article(l, article, d, local, full=None):
     fr = l == "fr"
+    body = ('<div class="substack-article">'+full+'</div>') if full is not None else f'<p>{h(article["description"])}</p>'
+    scope = ("Article intégral issu de l’export public de l’auteur." if fr else "Full article from the author’s public export.") if full is not None else ("Notice éditoriale ; extrait dans sa langue originale." if fr else "Editorial record; excerpt in its original language.")
     return (f'<article class="section"><p class="kicker">SUBSTACK · {h(article["date"])}</p>'
-            f'<p class="scope-note">{"Notice éditoriale ; extrait dans sa langue originale. Non évalué indépendamment." if fr else "Editorial record; excerpt in its original language. Not independently reviewed."}</p>'
-            f'<p>{h(article["description"])}</p><p><a class="button" href="{h(article["url"])}">{"Lire la publication originale" if fr else "Read the original publication"} ↗</a></p>'
+            f'<p class="scope-note">{h(scope)} {"Non évalué indépendamment." if fr else "Not independently reviewed."}</p>'
+            f'{body}<p><a class="button" href="{h(article["url"])}">{"Lire la publication originale" if fr else "Read the original publication"} ↗</a></p>'
             f'<p><a href="{h(local(d,l+"/notes/substack"))}">{"Toutes les publications Substack" if fr else "All Substack publications"}</a></p></article>')
 
 if __name__ == "__main__":

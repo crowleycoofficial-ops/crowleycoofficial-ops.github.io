@@ -981,3 +981,11 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 @media(min-width:900px){
  .public-paths,.public-resources{content-visibility:visible;contain-intrinsic-size:auto;}
 }
+
+/* Public editorial archive: preserve readable media and long technical references. */
+.substack-article{overflow-wrap:anywhere;line-height:1.75;max-width:85ch;margin-inline:auto}
+.substack-article img{display:block;max-width:100%;height:auto;margin:1rem auto}
+.substack-article figure{margin:1.5rem 0}
+.substack-article figcaption{font-size:.875rem}
+.substack-article pre{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto}
+.substack-article table{display:block;max-width:100%;overflow:auto}

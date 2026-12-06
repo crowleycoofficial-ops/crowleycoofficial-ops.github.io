@@ -11,6 +11,7 @@ import craft_heritage
 import book_pages
 import note_pages
 import substack_pages
+import substack_full
 import lab_cases
 import discovery
 import research_pages
@@ -42,6 +43,7 @@ whip_editorial.publish_event_clips(root,out)
 notes=note_pages.load(root,data['books'])
 data['notes']=notes['notes']
 substack=substack_pages.load(root)
+substack_bodies=substack_full.load(root,substack)
 data['substack']=substack
 substack_pages.publish(out,substack)
 identity=base+'#author'; person={'@type':'Person','@id':identity,'name':author['name'],'url':base+'fr/','alternateName':['Lux Ferox','WhipsFromChaos'],'sameAs':[x['url'] for x in author['links'] if x.get('sameAs')],'knowsAbout':['Blacksmithing','Saddlery','Jewellery polishing','Heritage interpretation','Numismatics','Independent AI research']}
@@ -201,7 +203,7 @@ for l in langs:
   title=article['title']; desc=substack_pages.description(article)
   schema={'@type':'WebPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'BlogPosting','headline':title,'url':article['url'],'author':{'@id':identity}}}
   if article['date']:schema['mainEntity']['datePublished']=article['date']
-  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local),[schema])
+  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_bodies.get(article['id'])),[schema])
  s='notes/lab'; d=out/l/s
  title='Laboratoire numérique' if fr else 'Digital laboratory'
  desc='Bancs de calcul reproductibles, entrées et résultats de référence.' if fr else 'Reproducible computational checks, inputs and reference results.'

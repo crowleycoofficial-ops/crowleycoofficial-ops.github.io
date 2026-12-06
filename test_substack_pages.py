@@ -2,6 +2,15 @@ import unittest
 import substack_pages as s
 
 class SubstackTests(unittest.TestCase):
+    def test_full_html_sanitization(self):
+        import substack_full as full
+        markup='<p>Title &amp; text</p><img src="https://substack-post-media.s3.amazonaws.com/public/images/example.png" alt="">'
+        cleaned=full.sanitize(markup)
+        self.assertIn('Title &amp; text',cleaned)
+        self.assertIn('loading="lazy"',cleaned)
+        for markup in ('<script>alert(1)</script>', '<img src="https://example.com/image.png">', '<a href="javascript:alert(1)">x</a>', '<p onclick="x()">text</p>'):
+            with self.assertRaises(ValueError):
+                full.sanitize(markup)
     def test_historical_seed(self):
         import pathlib
         path = pathlib.Path(__file__).parent / "data" / "substack-archive.json"
