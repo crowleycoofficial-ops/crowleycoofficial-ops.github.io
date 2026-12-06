@@ -440,3 +440,38 @@ test('OCULUS cognitive integration resolves bounded follow-ups and verifies arit
  O.reset(s);assert.equal(s.subject,null);assert.equal(s.turns.length,0);
  assert.equal(O.resolve(s,'Et à 600 K ?','fr'),'Et à 600 K ?');
 });
+
+test('NEXUS rejects ambiguous temperatures and handles signed/scientific input',()=>{
+ const O=require('./oculus-cognition.js');
+ for(const [q,n] of [['300 K',300],['300,15 K',300.15],['1e3 K',1000],['+3e2 K',300],['.5 K',0.5],['300K',300]])assert.deepEqual(O.temperature(q),{kind:'valid',value:n},q);
+ for(const q of ['-300 K','−300 K','0 K','1e999 K','1e-999 K','1 000 K','300 K et 600 K','1.2.3 K','- 300 K','1e K','K','1e9 K'])assert.equal(O.temperature(q).kind,'invalid',q);
+ assert.equal(O.temperature('Landauer bound').kind,'absent');
+ for(const [lang,index] of [['fr',fr],['en',en]]){
+  assert.equal(O.reasoning(index,'Landauer -300 K',lang).state,'clarification');
+  const r=O.reasoning(index,'Landauer 1e3 K',lang);
+  assert.equal(r.state,'reasoning');assert.ok(r.text.includes((1.380649e-23*1000*Math.LN2).toExponential(6)));
+  assert.equal(O.reasoning(null,'Landauer 300 K',lang).state,'unavailable');
+ }
+});
+test('NEXUS dispatcher routes calculation before canned answer, preserves evidence and laziness',async()=>{
+ const O=require('./oculus-cognition.js'),G=require('./oculus-guide.js'),E=require('./assistant-engine.js');
+ let loads=0,answers=0;
+ const options={lang:'fr',console:()=>null,answer:()=>{answers++;return {state:'unknown',links:[],text:'unknown'};},loadIndex:()=>{loads++;return fr;},retrieve:(index,q)=>G.retrieve(index,q,'fr',E)};
+ assert.deepEqual(O.capabilities(),['calculation','console','comparison','documentary','persona']);
+ const invalid=await O.dispatch({...options,q:'Landauer -300 K',console:()=>({state:'console',links:[]})});
+ assert.equal(invalid.state,'clarification');assert.equal(loads,0);assert.equal(answers,0);
+ const calc=await O.dispatch({...options,q:'Landauer 1e3 K',console:()=>({state:'console',links:[]})});
+ assert.equal(calc.capability,'calculation');assert.equal(calc.evidence[0].kind,'document-excerpt');assert.equal(loads,1);
+ const compare=await O.dispatch({...options,q:'Compare Landauer et Sheffield'});
+ assert.equal(compare.capability,'comparison');assert.equal(compare.evidence.length,2);
+ const nav=await O.dispatch({...options,q:'Accueil',console:()=>({state:'console',links:[{path:'./'}],text:'home'})});
+ assert.equal(nav.evidence[0].kind,'navigation');assert.equal(loads,2);assert.equal(answers,0);
+ const unknown=await O.dispatch({...options,q:'Zorblax',loadIndex:()=>null});
+ assert.equal(unknown.state,'unavailable');
+ assert.equal(await O.dispatch({...options,q:'Landauer 300 K',isCurrent:()=>false}),null);
+ let active=true;
+ assert.equal(await O.dispatch({...options,q:'Landauer 300 K',loadIndex:()=>{active=false;return fr;},isCurrent:()=>active}),null);
+ const s=O.create();O.remember(s,'Landauer 1e3 K',calc);assert.equal(s.lastCapability,'calculation');assert.equal(s.lastEvidence.length,1);
+ O.remember(s,'Compare Landauer et Sheffield',compare);assert.equal(s.subject,null);
+ O.reset(s);assert.deepEqual(s.lastEvidence,[]);assert.equal(s.lastCapability,null);assert.equal(s.turns.length,0);
+});
