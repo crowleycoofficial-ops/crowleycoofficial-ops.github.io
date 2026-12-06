@@ -36,8 +36,8 @@ def publish(root,out,base):
             # Apply the same cache and metadata contract as the main page builder.
             style_hash=hashlib.sha256((out/'style.css').read_bytes()).hexdigest()[:16]
             app_hash=hashlib.sha256((out/'app.js').read_bytes()).hexdigest()[:16]
-            content=re.sub(r'(href="[^"]*style[.]css)(")',r'\\1?v='+style_hash+r'\\2',content,count=1)
-            content=re.sub(r'(src="[^"]*app[.]js)(")',r'\\1?v='+app_hash+r'\\2',content,count=1)
+            content=re.sub(r'(href="[^"]*style[.]css)(")',r'\1?v='+style_hash+r'\2',content,count=1)
+            content=re.sub(r'(src="[^"]*app[.]js)(")',r'\1?v='+app_hash+r'\2',content,count=1)
             title_match=re.search(r'<title>(.*?)</title>',content,re.S)
             page_title=re.sub('<[^>]+>','',title_match.group(1)).strip() if title_match else 'Observatorium · Lux Ferox'
             page_url=base+name.removesuffix('index.html')
