@@ -65,7 +65,7 @@ def render(l,local,d):
     opts=''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in labels)
     note='Mode documentaire extractif : recherche classée et extraits textuels exacts, sans modèle génératif. Corpus public uniquement. Les sources citées sont celles du dossier ; elles ne sont pas consultées en direct.' if fr else 'Extractive documentary mode: ranked retrieval and exact text excerpts, without a generative model. Public corpus only. Cited sources come from the dossier; they are not retrieved live.'
     return f'''<section class="section assistant-shell" data-assistant data-corpus="{h(local(d,'assistant-corpus.json'))}" data-manifest="{h(local(d,'data-manifest.json'))}" data-root="{h(local(d,l))}">
-    <p class="scope-note">{h(note)}</p>
+    <p class="scope-note">{h(note)}</p><p><a href="{h(local(d,l+'/archives/publica'))}">{"Rechercher dans les notices des archives publiques" if fr else "Search public archive records"}</a></p>
     <div class="assistant-toolbar"><span class="kicker">LF / DOCUMENTARY RETRIEVAL</span><span data-assistant-state role="status">{"Chargement du corpus…" if fr else "Loading corpus…"}</span></div>
     <div class="assistant-examples">{chips}</div>
     <form data-assistant-form><label for="assistant-question">{h(title)} · {"Votre question" if fr else "Your question"}</label>
