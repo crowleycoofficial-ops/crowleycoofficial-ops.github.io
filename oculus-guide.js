@@ -224,10 +224,14 @@ function highlightExcerpt(node,excerpt,span){
     a.href=c.path;a.textContent=c.id+' · '+tr('Lire la source','Read source');
     article.append(title,quote,limit,a);out.append(article);
    }
+   if(last.groups?.length){
+    const summary=document.createElement('p');summary.textContent=tr('Sous-questions documentées : ','Documented subquestions: ')+last.groups.map(g=>g.label).join(' · ');out.append(summary);
+   }
    for(const [i,c] of (last.documents||[]).entries()){
     const article=document.createElement('article'),title=document.createElement('h3'),quote=document.createElement('blockquote'),meta=document.createElement('p'),a=document.createElement('a');
     title.textContent='['+(i+1)+'] '+c.title;highlightExcerpt(quote,c.excerpt,c.span);meta.textContent=[c.context,c.status].filter(Boolean).join(' · ');
     a.href=c.path;a.textContent=tr('Lire la source','Read source');article.append(title,meta,quote,a);
+    if(c.limits){const limit=document.createElement('p');limit.textContent=tr('Limites documentées : ','Documented limitations: ')+c.limits;article.append(limit);}
     if(c.sources.length){const details=document.createElement('details'),summary=document.createElement('summary');summary.textContent=tr('Sources associées','Associated sources');details.append(summary);for(const s of c.sources){const link=document.createElement('a');link.href=s.url;link.textContent=s.title;const p=document.createElement('p');p.append(link);details.append(p);}article.append(details);}
     out.append(article);
    }
