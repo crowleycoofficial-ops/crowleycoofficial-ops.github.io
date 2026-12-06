@@ -106,6 +106,10 @@ def check(node):
                 result.update(state="identifier-resolved",title=m.get("metadata",{}).get("title",""),doi=m.get("doi"),metadata_sha256=hashlib.sha256(raw).hexdigest())
                 return result
             result["state"]="unresolved";return result
+        if ident.startswith("ssrn:"):
+            code,_=request("https://papers.ssrn.com/sol3/papers.cfm?abstract_id="+ident.split(":",1)[1],"HEAD")
+            result.update(provider="ssrn",http=code,state="reachable" if 200<=code<300 else "redirect" if 300<=code<400 else "not-found" if code in (404,410) else "access-limited" if code in (401,403,405,429) else "unverified")
+            return result
         u=node.get("urls",[""])[0];p=urlsplit(u)
         if p.scheme!="https" or p.netloc not in CHECK_HOSTS or p.query or p.fragment:
             result["state"]="not-probed";return result
@@ -124,15 +128,37 @@ def refresh(root):
     nodes,_=inventory(rows); checks=load_checks(root)
     candidates=[x for x in nodes if x["id"].startswith(("doi:","zenodo:","arxiv:","ssrn:")) or any(urlsplit(u).netloc in CHECK_HOSTS for u in x.get("urls",[]))]
     # Round-robin oldest checks first; bounded network budget, no arbitrary external fetches.
-    candidates.sort(key=lambda x:(checks.get(x["id"],{}).get("checked_at",""),x["id"]))
+    candidates.sort(key=lambda x:(checks.get(x["id"],{}).get("checked_at",""),0 if x["id"].startswith(("doi:","zenodo:","ssrn:")) else 1,x["id"]))
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         for x in pool.map(check,candidates[:32]):checks[x["id"]]=x
     p=root/".bibliotheca-cache"/"checks.json";p.parent.mkdir(exist_ok=True)
     tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(list(checks.values()),ensure_ascii=False,indent=2)+"\n",encoding="utf-8");tmp.replace(p)
+def approved_pdf_links(out):
+    """Reuse only existing, explicitly approved editions with exact source identifiers."""
+    path=out/"technical-library"/"index.json"
+    if not path.exists():return {}
+    result={}
+    for entry in json.loads(path.read_text(encoding="utf-8"))["entries"]:
+        digest=entry["sha256"]
+        if not re.fullmatch(r"[a-f0-9]{64}",digest):continue
+        rel="technical-library/"+digest+"/original.pdf"
+        p=out/rel
+        if not p.is_file():continue
+        raw=p.read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=digest:raise ValueError("Approved PDF digest mismatch")
+        for record in entry["records"]:
+            if record.get("publication_status")!="approved" or record.get("approved_sha256")!=digest:continue
+            u=record.get("provenance","")
+            if not u.startswith("https://"):continue
+            ident=node_id(u)
+            result.setdefault(ident,[]).append({"path":rel,"sha256":digest,"bytes":len(raw),"title":record["title"],"license":record["license"],"source":u})
+    return result
 def publish(root,out,rows):
-    nodes,edges=inventory(rows); checks=load_checks(root)
+    nodes,edges=inventory(rows); checks=load_checks(root); archives=approved_pdf_links(out)
     for n in nodes:
-        if n.get("urls"):n["verification"]=checks.get(n["id"],{"state":"not-yet-checked"})
+        if n.get("urls"):
+            n["verification"]=checks.get(n["id"],{"state":"not-yet-checked"})
+            n["archived_documents"]=archives.get(n["id"],[])
     result={"schema":"lf.bibliotheca.v1","scope":"References and typed links; identifier resolution is not scientific validation.","nodes":nodes,"edges":edges}
     (out/"substack-bibliotheca.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("BIBLIOTHECA:",len(nodes),"nodes;",len(edges),"typed edges")
@@ -142,13 +168,14 @@ def render(l,data,d,local):
     for e in data["edges"]:inbound.setdefault(e["to"],set()).add(e["from"])
     refs=[n for n in nodes.values() if n.get("urls")]
     intro=("Les liens et identifiants sont inventoriés sans préjuger de la qualité des publications. Un lien non contrôlé ou inaccessible n’est pas déclaré mort." if fr else "Links and identifiers are inventoried without assessing scientific quality. Unchecked or inaccessible links are not declared dead.")
-    parts=[f'<p class="scope-note">{h(intro)}</p><p><a href="{h(local(d,"substack-bibliotheca.json"))}">JSON · {len(nodes)} / {len(data["edges"])}</a></p>']
+    parts=[f'<p class="scope-note">{h(intro)}</p><p><a href="{h(local(d,"substack-bibliotheca.json"))}">JSON · {len(nodes)} / {len(data["edges"])}</a> · <a href="{h(local(d,l+"/library"))}">{"Bibliothèque des PDF autorisés" if fr else "Approved PDF library"}</a></p>']
     labels={"identifier-resolved":("Identifiant résolu","Identifier resolved"),"reachable":("Accessible","Reachable"),"redirect":("Redirection","Redirect"),"not-found":("HTTP 404/410","HTTP 404/410"),"access-limited":("Accès limité","Access limited"),"unresolved":("Non résolu","Unresolved"),"not-probed":("Non interrogé","Not probed"),"not-yet-checked":("Non contrôlé","Not checked"),"check-failed":("Échec du contrôle","Check failed"),"unverified":("Non vérifié","Unverified")}
     parts.append('<section class="section"><label for="filter">'+("Filtrer les références" if fr else "Filter references")+'</label><input id="filter" type="search" data-filter><div class="grid">')
     for n in refs:
         v=n["verification"]; state=v["state"]; title=v.get("title") or n["id"] if not n["id"].startswith("url:") else v.get("title") or n["urls"][0]
         back=" · ".join(f'<a href="{h(local(d,l+"/"+nodes[a]["route"]))}">{h(nodes[a]["title"])}</a>' for a in sorted(inbound.get(n["id"],[])) if nodes[a]["kind"]=="article")
-        parts.append(f'<article class="card"><span class="kicker">{h(n["kind"])} · {h(labels.get(state,(state,state))[0 if fr else 1])}</span><h2><a href="{h(n["urls"][0])}">{h(title)}</a></h2><p>{back}</p></article>')
+        copies="".join(f'<p><a href="{h(local(d,a["path"]))}">{"PDF archivé" if fr else "Archived PDF"} · {h(a["title"])}</a></p>' for a in n.get("archived_documents",[]))
+        parts.append(f'<article class="card"><span class="kicker">{h(n["kind"])} · {h(labels.get(state,(state,state))[0 if fr else 1])}</span><h2><a href="{h(n["urls"][0])}">{h(title)}</a></h2>{copies}<p>{back}</p></article>')
     return "".join(parts)+"</div></section>"
 
 if __name__=="__main__":

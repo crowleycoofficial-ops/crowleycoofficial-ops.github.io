@@ -61,7 +61,6 @@ substack_rows=substack_index.build(substack,substack_bodies,research,data['books
 data['substack_rows']=substack_rows
 substack_index.publish(out,substack_rows)
 substack_media_map=substack_media.publish(root,out,substack_bodies)
-bibliotheca=substack_bibliotheca.publish(root,out,substack_rows)
 config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
 def h(s):return html.escape(str(s),quote=True)
 def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
@@ -75,6 +74,7 @@ public_index=research_pages.make_public_index(out,research,idx,data)
 assistant_corpus=assistant_pages.write_corpus(out,craft,history,research,data,profile)
 library_index=library_pages.build_index(out,data,research,history)
 research['published_pdf_hashes'] = technical_library.build(root,out)
+bibliotheca=substack_bibliotheca.publish(root,out,substack_rows)
 # Preserve the exact Google Search Console verification file in every Pages build.
 for verification in root.glob('google*.html'):
  if re.fullmatch(r'google[0-9a-f]+[.]html',verification.name):
@@ -209,12 +209,17 @@ for l in langs:
  s='notes/substack/bibliotheca'; d=out/l/s
  title='Bibliothèque des références Substack' if fr else 'Substack reference library'
  desc='Identifiants, provenance et liens documentaires.' if fr else 'Identifiers, provenance and documentary links.'
- page(l,s,title,desc,intro(l,title,desc)+substack_bibliotheca.render(l,bibliotheca,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ dataset={'@type':'Dataset','name':title,'description':desc,'url':url(l,s),'creator':{'@id':identity},'distribution':{'@type':'DataDownload','encodingFormat':'application/json','contentUrl':base+'substack-bibliotheca.json'}}
+ breadcrumb={'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Lux Ferox','item':url(l)},{'@type':'ListItem','position':2,'name':'Substack','item':url(l,'notes/substack')},{'@type':'ListItem','position':3,'name':title,'item':url(l,s)}]}
+ page(l,s,title,desc,intro(l,title,desc)+substack_bibliotheca.render(l,bibliotheca,d,local),[person,{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':dataset},breadcrumb])
  for article,row in zip(substack,substack_rows):
   s=substack_pages.route(article); d=out/l/s
   title=article['title']; desc=substack_pages.description(article)
   schema={'@type':'WebPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'BlogPosting','headline':title,'url':article['url'],'author':{'@id':identity}}}
   if article['date']:schema['mainEntity']['datePublished']=article['date']
+  schema['mainEntity']['keywords']=[substack_index.TOPICS[k][0 if fr else 1] for k in row['topics']]
+  schema['mainEntity']['mentions']=[{'@type':'CreativeWork','url':ref['url']} for ref in row['references'] if ref['kind'] in ('doi','zenodo','ssrn','arxiv')]
+  schema['relatedLink']=[url(l,'notes/substack/bibliotheca'),*[url(l,'books/'+slug) for slug in row['related_books']]]
   page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_media.rewrite(substack_bodies.get(article['id']),substack_media_map,d,local))+substack_index.related(l,row,d,local,research,data['books']),[schema])
   # Both interfaces show the same original article; prefer the original publisher as canonical.
   target=d/'index.html'; markup=target.read_text(encoding='utf-8')

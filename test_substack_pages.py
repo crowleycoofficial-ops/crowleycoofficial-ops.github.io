@@ -18,6 +18,19 @@ class SubstackTests(unittest.TestCase):
         self.assertEqual(b.identifier("https://arxiv.org/pdf/2401.12345v2.pdf"),"arxiv:2401.12345v2")
         self.assertEqual(b.identifier("https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234"),"ssrn:1234")
         self.assertIsNone(b.identifier("https://doi.org.example.com/10.1234/ABC"))
+    def test_approved_pdf_reference(self):
+        import hashlib, json, pathlib, tempfile
+        import substack_bibliotheca as b
+        with tempfile.TemporaryDirectory() as temp:
+            out=pathlib.Path(temp); root=out/"technical-library"; root.mkdir()
+            raw=b"%PDF-fixture"; digest=hashlib.sha256(raw).hexdigest()
+            p=root/digest; p.mkdir(); (p/"original.pdf").write_bytes(raw)
+            row={"publication_status":"approved","approved_sha256":digest,"provenance":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234","title":"Test","license":"All rights reserved"}
+            (root/"index.json").write_text(json.dumps({"entries":[{"sha256":digest,"records":[row]}]}))
+            self.assertEqual(b.approved_pdf_links(out)["ssrn:1234"][0]["sha256"],digest)
+            row["publication_status"]="pending"
+            (root/"index.json").write_text(json.dumps({"entries":[{"sha256":digest,"records":[row]}]}))
+            self.assertEqual(b.approved_pdf_links(out),{})
     def test_bibliotheca_graph(self):
         import substack_bibliotheca as b
         row=dict(id="substack-test",title="Test",url="https://francoismathieu.substack.com/p/test",route="notes/substack/substack-test",references=[dict(url="https://doi.org/10.1234/ABC",kind="doi")],text="10.1234/abc",related_books=["daemon"],matched_publications=[])

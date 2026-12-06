@@ -21,3 +21,5 @@ Deployment attempts only public images already present in the approved archive, 
 ## BIBLIOTHECA
 
 Typed reference graph, DOI extraction, arXiv/Zenodo/SSRN identifiers, and bilingual reference library. Crossref/DataCite and Zenodo metadata resolution, HEAD probes only on exact approved origins with no redirects, 32 checks per deployment, cached results. HTTP denial or timeout is not classified as a dead link. Identifier resolution does not validate scientific claims. No external document binaries are copied automatically; the inventory identifies candidates for separately approved archival. The original article remains canonical. Regression fix: focused numeric queries require an indexed adjacent subject identifier.
+
+BIBLIOTHECA reuses only explicitly publication-approved local PDF editions whose byte hash and source identifier match the existing technical library. The SSRN reference can therefore link directly to the existing approved copy. Other external documents remain candidates, without uncontrolled copying. SEO adds Dataset/DataDownload, breadcrumb and explicit mentions (not invented citations).
