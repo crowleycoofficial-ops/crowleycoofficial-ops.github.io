@@ -15,7 +15,7 @@ Official PDF admission now requires both the existing library sidecar and a matc
 
 ## III — ACQUISITIO (partial, 2026-12-06)
 
-Two real administrative statistical reports from NARA are registered as reference-only. PDF text returned by the public search service identifies FY2023 Q2 and FY2024 Q1, while the catalogue headings list them under FY2024 and FY2025 respectively. Keep the document's own stated period and record the discrepancy; no exact release day is known. Direct binary downloads and PDF screenshot retrieval failed. The NARA general reuse notice supports reuse of its own federal works under CC0 but not all holdings. Do not claim edition-specific clearance, privacy/annex review, file size, checksum or acquisition; the two records have null digests and byte counts and pending reviews. 
+Two candidate administrative statistical report references from NARA are registered as reference-only. Exact editions, release dates and edition-specific reuse permissions are unverified. Direct binary retrieval failed. No original files, SHA-256 digests or byte counts are available; reviews remain pending. 
 
 The offline acquisition audit reconciles the provenance registry with exact local approved files, checking the sidecar, edition, PDF header, size and digest. Missing, mismatching and revoked records never count as preserved. The output is an aggregate report in the existing manifests. No private file import or automatic network harvesting. No PDF was added in this revision. The acquisition milestone remains partial until the exact originals are available and reviewed.
 
@@ -34,3 +34,7 @@ Final build consistency checks recompute the catalogue and metadata exchange fro
 ## Maintenance — 2026-12-06
 
 Add the publicly indexed initial PURSUE institutional announcement as a reference-only communication pointer. The supplied portal could not be opened directly, and no document content was acquired or assessed. This pointer is not a new permitted intake host or document source. No private notebook URLs or content are included in Git. The existing document catalogue and MINERS exchange remain unchanged.
+
+## Maintenance — civilian bibliography
+
+Four exact public reference links verified at their institutional or publisher landing pages: ESA annual report index, ESA Annual Report 2023, IEEC transparency (annual reports), and Luce Des Aulniers, Rites de passage (Anthropen, 2023). No full texts or notebook contents copied. Names of authors, historical actors and institutional roles are preserved in bibliographic metadata. Existing redactions are not reversed; publication approval remains edition-specific. These exact reference links do not authorize any additional document intake. The PURSUE announcement landing page has now been verified; its underlying documents were not reviewed. Existing NARA references remain candidates pending source/edition verification. No new originals, no change to the two-record MINERS exchange.

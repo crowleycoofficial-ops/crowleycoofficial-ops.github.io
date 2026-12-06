@@ -1,6 +1,6 @@
 {
   "schema": "lf.archiva-publica.sources.v1",
-  "scope": "Public institutional catalogue and access guidance pointers only; no document admission or collection.",
+  "scope": "Public institutional and scholarly reference pointers only; no document admission or collection.",
   "sources": [
     {
       "id": "fr-inventories",
@@ -109,6 +109,62 @@
       "label": {
         "fr": "PURSUE — annonce institutionnelle de divulgation publique (8 mai 2026)",
         "en": "PURSUE — institutional public disclosure announcement (May 8, 2026)"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "esa-report-index",
+      "institution": "European Space Agency",
+      "country": "EU",
+      "kind": "catalogue",
+      "url": "https://www.esa.int/About_Us/ESA_s_Annual_Report",
+      "label": {
+        "fr": "Répertoire des rapports annuels de l'ESA",
+        "en": "ESA annual report directory"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "esa-report-2023",
+      "institution": "European Space Agency",
+      "country": "EU",
+      "kind": "bibliographic-reference",
+      "url": "https://www.esa.int/About_Us/ESA_Annual_Report_2023",
+      "label": {
+        "fr": "Rapport annuel 2023 — publié le 6 août 2024",
+        "en": "2023 annual report — published August 6, 2024"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "ieec-transparency",
+      "institution": "Institut d’Estudis Espacials de Catalunya",
+      "country": "ES",
+      "kind": "catalogue",
+      "url": "https://www.ieec.cat/en/ieec/transparency/",
+      "label": {
+        "fr": "Transparence institutionnelle et rapports annuels, dont 2023",
+        "en": "Institutional transparency and annual reports, including 2023"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "anthropen-rites-de-passage",
+      "institution": "Anthropen / Université Laval",
+      "country": "CA",
+      "kind": "bibliographic-reference",
+      "url": "https://revues.ulaval.ca/ojs/index.php/anthropen/fr_CA/article/view/52101",
+      "label": {
+        "fr": "Luce Des Aulniers — Rites de passage (2023), DOI 10.47854/anthropen.v1i1.52101",
+        "en": "Luce Des Aulniers — Rites de passage (2023), DOI 10.47854/anthropen.v1i1.52101"
       },
       "status": "reference-only",
       "rights": "not-assessed",

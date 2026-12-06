@@ -31,8 +31,9 @@ class ProvenanceTests(unittest.TestCase):
             self.assertFalse(p.official_admission(metadata(x),x["sha256"],x["bytes"],self.validate(x)))
     def test_communication_pointer_not_document_source(self):
         from archiva_publica import COMMUNICATION_ONLY
-        x=fixture();x.update(source_id="us-pursue-announcement",document_url=COMMUNICATION_ONLY["us-pursue-announcement"],release_evidence=COMMUNICATION_ONLY["us-pursue-announcement"])
-        with self.assertRaises(ValueError):self.validate(x)
+        for key,url in COMMUNICATION_ONLY.items():
+            x=fixture();x.update(source_id=key,document_url=url,release_evidence=url)
+            with self.assertRaises(ValueError):self.validate(x)
     def test_unknown_rights(self):
         x=fixture();x["rights"]["basis"]="unknown"
         with self.assertRaises(ValueError):self.validate(x)

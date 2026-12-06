@@ -3,7 +3,7 @@ from pathlib import Path
 import archiva_publica as a
 class SourcesTests(unittest.TestCase):
     def setUp(self):self.data=json.loads((Path(__file__).parent/"data"/"archiva-publica-sources.json").read_text())
-    def test_seed(self):self.assertEqual(len(a.validate(self.data)["sources"]),8)
+    def test_seed(self):self.assertEqual(len(a.validate(self.data)["sources"]),12)
     def test_no_promotion(self):
         for k,v in (("rights","approved"),("status","full-text")):
             d=copy.deepcopy(self.data);d["sources"][0][k]=v
@@ -18,6 +18,12 @@ class SourcesTests(unittest.TestCase):
         self.assertNotIn("www.war.gov",a.HOSTS["US"])
         x["url"]="https://www.war.gov/other"
         with self.assertRaises(ValueError):a.validate(self.data)
+    def test_civil_references_exact(self):
+        for key,(url,country,kind) in a.CIVIL_REFERENCE_ONLY.items():
+            for field,value in (("url",url+"/other"),("country","US"),("kind","reuse-guidance")):
+                d=copy.deepcopy(self.data)
+                next(x for x in d["sources"] if x["id"]==key)[field]=value
+                with self.assertRaises(ValueError):a.validate(d)
     def test_duplicate(self):
         self.data["sources"].append(self.data["sources"][0])
         with self.assertRaises(ValueError):a.validate(self.data)

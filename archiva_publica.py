@@ -9,9 +9,18 @@ from urllib.parse import urlsplit
 HOSTS={"FR":{"www.archives-nationales.culture.gouv.fr"},
        "US":{"www.archives.gov","www.foia.gov"},
        "GB":{"discovery.nationalarchives.gov.uk"}}
-KINDS={"catalogue","access-guidance","reuse-guidance"}
+KINDS={"catalogue","access-guidance","reuse-guidance","bibliographic-reference"}
 # Exact institutional communication pointer only; not a new document host.
 COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4480582/department-of-war-releases-unidentified-anomalous-phenomena-files-in-historic-t/index.html"}
+
+# Exact public civilian reference links; no broader host or intake permission.
+CIVIL_REFERENCE_ONLY={
+    "esa-report-index":("https://www.esa.int/About_Us/ESA_s_Annual_Report","EU","catalogue"),
+    "esa-report-2023":("https://www.esa.int/About_Us/ESA_Annual_Report_2023","EU","bibliographic-reference"),
+    "ieec-transparency":("https://www.ieec.cat/en/ieec/transparency/","ES","catalogue"),
+    "anthropen-rites-de-passage":("https://revues.ulaval.ca/ojs/index.php/anthropen/fr_CA/article/view/52101","CA","bibliographic-reference"),
+}
+COMMUNICATION_ONLY.update({k:v[0] for k,v in CIVIL_REFERENCE_ONLY.items()})
 
 def validate(data):
     if set(data)!={"schema","scope","sources"} or data["schema"]!="lf.archiva-publica.sources.v1" or not isinstance(data["sources"],list) or len(data["sources"])>100:
@@ -24,7 +33,8 @@ def validate(data):
         if not re.fullmatch(r"[a-z0-9-]{1,60}",x["id"]) or x["id"] in seen or x["url"] in urls:
             raise ValueError("Duplicate or invalid source")
         if x["id"] in COMMUNICATION_ONLY:
-            if x["url"]!=COMMUNICATION_ONLY[x["id"]] or x["country"]!="US" or x["kind"]!="access-guidance":
+            expected=CIVIL_REFERENCE_ONLY.get(x["id"],(COMMUNICATION_ONLY[x["id"]],"US","access-guidance"))
+            if (x["url"],x["country"],x["kind"])!=expected:
                 raise ValueError("Institutional communication pointer only")
         elif u.hostname not in HOSTS.get(x["country"],set()) or not official_url(x["url"]) and x["url"]!="https://www.foia.gov/":
             raise ValueError("Unapproved institutional URL")
@@ -44,4 +54,4 @@ def render(lang,data,d,local):
     h=lambda s:escape(str(s),quote=True)
     fr=lang=="fr"
     items="".join('<li><a rel="noopener noreferrer" href="'+h(x["url"])+'">'+h(x["institution"])+' — '+h(x["label"][lang])+'</a></li>' for x in data["sources"])
-    return '<section class="section"><h2>ARCHIVA PUBLICA</h2><p>'+("Répertoire de sources institutionnelles. Aucun document n’est automatiquement importé ; les droits doivent être vérifiés individuellement." if fr else "Institutional source directory. No documents are imported automatically; rights require individual review.")+'</p><ul>'+items+'</ul><p><a href="'+h(local(d,"archiva-publica-sources.json"))+'">JSON</a></p></section>'
+    return '<section class="section"><h2>ARCHIVA PUBLICA</h2><p>'+("Répertoire de sources institutionnelles et bibliographiques. Aucun document n’est automatiquement importé ; les droits doivent être vérifiés individuellement." if fr else "Institutional and bibliographic source directory. No documents are imported automatically; rights require individual review.")+'</p><ul>'+items+'</ul><p><a href="'+h(local(d,"archiva-publica-sources.json"))+'">JSON</a></p></section>'
