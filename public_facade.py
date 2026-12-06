@@ -1,0 +1,83 @@
+"""Public orientation layer; reuses existing corpora, images and routes."""
+from html import escape as h
+from html.parser import HTMLParser
+
+def tr(l,fr,en):return fr if l=='fr' else en
+
+def description(l):
+    return tr(l,"Lux Ferox, portail de François Mathieu : réalisations artisanales, livres, recherche indépendante et projets technologiques.","Lux Ferox, François Mathieu’s portal: craft works, books, independent research and technology projects.")
+
+PATHS=(
+    ('craft','Découvrir l’atelier','Explore the workshop','Photographies, savoir-faire et histoire des métiers d’art.','Photographs, craftsmanship and the history of crafts.'),
+    ('books','Lire les ouvrages','Browse the books','Éditions françaises et anglaises, notices et liens de lecture.','French and English editions, book records and reading links.'),
+    ('research','Explorer les recherches','Explore the research','Publications, notes scientifiques, sources et méthode.','Publications, research notes, sources and methodology.'),
+    ('technology','Comprendre les projets','Understand the projects','Intelligence artificielle, logiciels et expérimentations : ce qui fonctionne et ce qui reste à vérifier.','Artificial intelligence, software and experiments: what works and what remains to be verified.'),
+)
+
+def gateway(base,url,motto):
+    columns=[]
+    for l in ('fr','en'):
+        heading=tr(l,'Français','English')
+        links=''.join(f'<a href="{h(url(l,r))}">{h(a if l=="fr" else b)}</a>' for r,a,b,_,_ in PATHS)
+        columns.append(f'<section lang="{l}"><h2>{heading}</h2><p>{h(description(l))}</p><a class="button" href="{l}/">{tr(l,"Entrer sur le site","Enter the site")} ↗</a><div class="gateway-paths">{links}</div></section>')
+    return f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox — François Mathieu | Artisanat, livres, recherche</title><meta name="description" content="{h(description("fr"))}"><link rel="canonical" href="{h(base)}"><link rel="alternate" hreflang="fr" href="{h(url("fr"))}"><link rel="alternate" hreflang="en" href="{h(url("en"))}"><link rel="alternate" hreflang="x-default" href="{h(base)}"><link rel="stylesheet" href="style.css"></head><body><main class="gateway public-gateway"><span class="kicker">FRANÇOIS MATHIEU · PORTAIL INDÉPENDANT</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la" class="public-motto">{h(motto["la"])}</p><div class="gateway-choices">{"".join(columns)}</div></main></body></html>'
+
+def anchor(l,d,local,route,fr,en,cls=''):
+    return f'<a{(" class="+chr(34)+cls+chr(34)) if cls else ""} href="{h(local(d,l+"/"+route))}">{h(tr(l,fr,en))}</a>'
+
+def home(l,d,local,author,motto,craft,books,oculus,illustration):
+    photo=next((p for t in craft['trades'] for p in t.get('portfolio',[]) if p.get('_seo')),None)
+    cover=next((b for b in books if b.get('_published_covers',{}).get(l)),None)
+    items=[]
+    for r,a,b,c,e in PATHS:
+        img=''
+        if r=='craft' and photo:
+            p=photo['_seo'];img=f'<img src="{h(local(d,p["path"]))}" alt="{h(photo["title"][l])}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async">'
+        elif r=='books' and cover:
+            p=cover['covers'][l];img=f'<img class="public-book-cover" src="{h(local(d,cover["_published_covers"][l]))}" alt="{h(cover["title"][l])}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async">'
+        else:
+            art=illustration(r)
+            if art:img=f'<img src="{h(local(d,art))}" alt="" width="360" height="320" loading="lazy" decoding="async">'
+        items.append(f'<article class="card public-path" data-public-path="{r}"><div class="public-path-art">{img}</div><div class="public-path-copy"><h2>{anchor(l,d,local,r,a,b)}</h2><p>{h(tr(l,c,e))}</p></div></article>')
+    more=[('library','Bibliothèque et PDF','Library and PDFs'),('notes','Notes scientifiques','Research notes'),('news','Veille et analyses','News and analysis'),('miners','MINERS · collecte documentaire','MINERS · documentary collection'),('ai','Assistant, explorateur et données','Assistant, explorer and data'),('archives','Archives','Archives')]
+    links=''.join('<li>'+anchor(l,d,local,r,a,b)+'</li>' for r,a,b in more)
+    lead=tr(l,"Je présente ici mes réalisations dans les métiers d’art, mes ouvrages et mes recherches sur les relations entre savoir-faire, sciences et technologies. Les projets expérimentaux sont distingués des travaux documentés et des publications.","Here I present my craft works, books and research into the connections between craftsmanship, science and technology. Experimental projects are distinguished from documented works and publications.")
+    return f'<section class="public-intro"><span class="kicker">{h(tr(l,"ARTISANAT · LIVRES · RECHERCHE","CRAFT · BOOKS · RESEARCH"))}</span><h1>LUX FEROX<span class="dot">.</span></h1><p class="public-author">{h(author["name"])}</p><p class="public-role">{h(tr(l,"Artisan, auteur et chercheur indépendant.","Craft practitioner, author and independent researcher."))}</p><p class="public-lead">{h(lead)}</p><div class="actions">{anchor(l,d,local,"about","Mon parcours","About me","button ghost")} {anchor(l,d,local,"craft/contact","Me contacter","Contact me","button ghost")} <a class="button ghost" href="#oculus-guide">{h(tr(l,"Besoin d’aide ? OCULUS","Need help? OCULUS"))} ↗</a></div><p class="public-motto" lang="la">{h(motto["la"])}</p></section><section class="section public-paths" aria-labelledby="public-path-title"><h2 id="public-path-title">{h(tr(l,"Que souhaitez-vous découvrir ?","What would you like to discover?"))}</h2><div class="public-path-grid">{"".join(items)}</div><p class="muted">{h(tr(l,"Galerie et couvertures : documents du portail. Vignettes des recherches et technologies : illustrations artistiques, non scientifiques.","Portfolio and covers: site documents. Research and technology vignettes: artistic, not scientific illustrations."))}</p></section><section class="section public-resources"><details><summary>{h(tr(l,"Approfondir : bibliothèque, laboratoires et ressources techniques","Go deeper: library, labs and technical resources"))}</summary><p>{h(tr(l,"Pour les lecteurs spécialisés et les agents artificiels, l’infrastructure documentaire complète reste accessible.","The full documentary infrastructure remains accessible to specialist readers and artificial agents."))}</p><ul>{links}<li><a href="../orchestratio/{l}.html">{h(tr(l,"Laboratoires et outils de démonstration","Labs and demonstration tools"))}</a></li></ul></details></section><section class="section public-oculus" id="oculus-guide"><h2>{h(tr(l,"Un guide pour explorer le portail","A guide to exploring the portal"))}</h2><p>{h(tr(l,"OCULUS est un personnage interactif et un guide documentaire local. Il peut orienter vers les contenus sans utiliser le modèle 3D. L’animation est facultative.","OCULUS is an interactive character and local documentary guide. It can direct you to content without the 3D model. Animation is optional."))}</p><div class="hero-art">{oculus}</div></section>'
+
+def author_intro(l,d,local):
+    return '<p>'+h(tr(l,"De la fabrication et de la transmission des métiers d’art, mon travail s’étend à l’écriture et à la recherche sur les systèmes techniques. Ce portail réunit ces activités, sans prétendre qu’un prototype est une réalisation industrielle validée.","From craft practice and heritage education, my work extends into writing and research on technical systems. This portal brings these activities together without presenting prototypes as validated industrial systems."))+'</p>'
+
+def research_intro(l,d,local):
+    return '<section class="section"><h2>'+h(tr(l,"Comment lire les recherches","How to read the research"))+'</h2><p>'+h(tr(l,"Une publication est un document signé ; une note explique une question précise ; une simulation explore un modèle ; un test logiciel vérifie un comportement. Aucun de ces éléments ne vaut à lui seul validation empirique indépendante.","A publication is an authored document; a note explains a specific question; a simulation explores a model; a software test verifies behaviour. None alone constitutes independent empirical validation."))+'</p><div class="actions">'+anchor(l,d,local,"research/publications","Publications","Publications","button")+anchor(l,d,local,"notes","Notes et explications","Notes and explanations","button ghost")+anchor(l,d,local,"research/methodology","Méthode et preuves","Method and evidence","button ghost")+'</div></section>'
+
+def technology_intro(l,d,local):
+    return '<section class="section"><h2>'+h(tr(l,"Des projets, pas des promesses","Projects, not promises"))+'</h2><p>'+h(tr(l,"Ces projets explorent l’organisation des connaissances, les architectures cognitives et les systèmes autonomes. Chaque fiche présente son périmètre et son statut. Le portail ne revendique pas de validation empirique indépendante des capacités générales.","These projects explore knowledge organisation, cognitive architectures and autonomous systems. Each record describes its scope and status. The portal does not claim independent empirical validation of general capabilities."))+'</p><p>'+anchor(l,d,local,"miners","MINERS : preuves et collecte","MINERS: evidence and collection")+' · <a href="#project-glossary">'+h(tr(l,"Comprendre les noms des projets","Understand the project names"))+'</a></p></section>'
+
+def glossary(l,d,local):
+    entries=[
+        ('OCULUS','Personnage interactif et guide documentaire local.','Interactive character and local documentary guide.',''),
+        ('MINERS','Infrastructure de collecte et de conservation de références publiques.','Infrastructure for collecting and preserving public references.','miners'),
+        ('SkyWatch','Projet expérimental de comparaison des observations à des références de plateformes.','Experimental project comparing observations with platform references.','technology/skywatch'),
+        ('AGI Lux Ferox','Recherche expérimentale sur des architectures cognitives, sans preuve d’intelligence générale opérationnelle.','Experimental cognitive architecture research, without proof of operational general intelligence.','technology/agi-lux-ferox'),
+        ('TECH MINER','Projet conceptuel de veille scientifique et technologique.','Conceptual project for scientific and technological discovery.','technology/tech-miner'),
+        ('DÆMON','Ouvrage publié sur la cryptographie autonome.','Published book on autonomous cryptography.','books/daemon'),
+        ('OBSERVATORIUM','Veille documentaire et analyses éditoriales.','Documentary monitoring and editorial analyses.','news'),
+        ('NIDUS','Infrastructure de conservation et de restauration des données, décrite dans MINERS.','Data preservation and recovery infrastructure described in MINERS.','miners'),
+    ]
+    parts=[]
+    for name,a,b,r in entries:
+        label=anchor(l,d,local,r,name,name) if r else f'<a href="../#oculus-guide">{h(name)}</a>'
+        parts.append(f'<dt>{label}</dt><dd>{h(tr(l,a,b))}</dd>')
+    return '<section class="section" id="project-glossary"><h2>'+h(tr(l,"Les noms des projets en langage clair","Project names in plain language"))+'</h2><dl class="public-glossary">'+''.join(parts)+'</dl></section>'
+
+def audit(out):
+    root=(out/'index.html').read_text(encoding='utf-8')
+    assert 'François Mathieu' in root and 'gateway-choices' in root
+    for l in ('fr','en'):
+        page=(out/l/'index.html').read_text(encoding='utf-8')
+        assert page.count('data-public-path=')==4
+        assert page.index('public-intro')<page.index('data-public-path=')<page.index('id="oculus-guide"')
+        assert 'public-resources' in page and 'data-oculus-activate' in page
+        for r,_,_,_,_ in PATHS:assert (out/l/r/'index.html').is_file()
+        assert 'id="project-glossary"' in (out/l/'technology/index.html').read_text(encoding='utf-8')
+    print('PASS: public facade, bilingual gateway, four visitor paths, advanced resources and OCULUS retained.')

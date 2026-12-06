@@ -75,6 +75,9 @@ const base='http://127.0.0.1:8768/';
  await ctx.route(base+'vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
  for(const lang of ['fr','en']){
   await visit(lang+'/');
+  assert.equal(await page.locator('[data-public-path]').count(),4);
+  assert.equal(await page.locator('.public-author').textContent(),'François Mathieu');
+  assert.ok(await page.locator('.public-intro').evaluate(e=>e.getBoundingClientRect().top<window.innerHeight));
   const nav=page.locator('#lf-primary-navigation'),menu=page.locator('.lf-nav-toggle');
   assert.equal(await menu.isVisible(),true);
   assert.equal(await menu.getAttribute('aria-expanded'),'false');
@@ -126,6 +129,11 @@ const base='http://127.0.0.1:8768/';
   await answer.locator('a[href="craft/contact/"]').waitFor();
   assert.ok((await answer.textContent()).includes(lang==='fr'?'Aucun tarif':'No price list'));
   checks.push(lang+':contact-intent');
+  for(const [q,route] of (lang==='fr'?[['Qui est François Mathieu ?','about/'],['Qu’est-ce que Lux Ferox ?','craft/'],['Qu’est-ce que MINERS ?','miners/'],['Qu’est-ce que SkyWatch ?','technology/skywatch/']]:[['Who is François Mathieu?','about/'],['What is Lux Ferox?','craft/'],['What is MINERS?','miners/'],['What is SkyWatch?','technology/skywatch/']])){
+   await input.fill(q);await panel.locator('[data-oculus-form] button').click();
+   await answer.locator('a[href="'+route+'"]').waitFor();
+  }
+  checks.push(lang+':visitor-orientation');
   checks.push(lang+':home-console');
  }
  assert.ok(!requests.some(r=>/\/runtime\/|\.onnx(?:$|\?)|\/anima\/|\/oculus3d\.js/.test(r.url)));
