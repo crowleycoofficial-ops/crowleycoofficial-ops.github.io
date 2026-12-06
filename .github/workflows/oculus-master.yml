@@ -133,6 +133,10 @@ jobs:
             }finally{await browser.close();}
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
+      - name: Test OCULUS neural reception in real Chromium (mock services)
+        if: steps.input.outputs.ready == 'true'
+        run: |
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" NODE_PATH="$PWD/.master-deps/node_modules" node artifex/oculus-remote-browser.cjs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always() && steps.input.outputs.ready == 'true'
         with:
