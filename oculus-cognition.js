@@ -9,7 +9,7 @@ const entities=[
  ['OCULUS',/\boculus\b/],['Lux Ferox',/\blux ferox\b/],
  ['Observatorium',/\bobservatorium\b/],['Sutra du Diamant',/\b(sutra du diamant|diamond sutra)\b/],['Metylovice',/\bmetylovice\b/],['Graulhet',/\bgraulhet\b/],['forge',/\b(forge|forgeron|forging|blacksmithing)\b/],['sellerie',/\b(sellerie|saddlery)\b/],['joaillerie',/\b(joaillerie|jewellery|jewelry|goldsmithing)\b/]
 ];
-function create(){return {schema:'oculus.session.v1',subject:null,lastQuestion:null,turns:[],lastCapability:null,lastEvidence:[],subjects:[]};}
+function create(){return {schema:'oculus.session.v1',subject:null,lastQuestion:null,turns:[],lastCapability:null,lastEvidence:[],subjects:[],lastDocumentary:null};}
 function detectAll(q){const t=normalize(q);return entities.map(([label,re])=>({label,index:t.search(re)})).filter(e=>e.index>=0).sort((a,b)=>a.index-b.index).map(e=>e.label);}
 function detect(q){return detectAll(q)[0]||null;}
 function reference(q){
@@ -31,24 +31,32 @@ function resolve(s,q,lang){
 }
 function analyze(s,raw,lang){
  const rewritten=rewrite(raw,lang),q=prepare(s,raw,lang);
+ const recall=/^(?:et )?(?:tes sources|les sources de (?:cette|ta) reponse|sources de (?:cette|ta) reponse|sources citees|montre les sources|your sources|sources for (?:this|that|your) answer|show (?:me )?(?:the )?sources|cited sources)$/.test(normalize(raw));
+ if(recall)return {q,raw,intent:'evidence-recall',prior:s.lastDocumentary||null};
  const ambiguous=reference(rewritten)>=0&&s.subjects?.length!==2||isPersonal(rewritten)&&!detect(rewritten)&&s.subject!=='François Mathieu';
  return {q,raw,intent:ambiguous?'clarification':q!==rewritten?'contextual':'explicit'};
 }
 function remember(s,q,res){
  if(!res)return;
- if(['unknown','unavailable','clarification'].includes(res.state)){if(res.state==='unknown'){s.subject=null;s.subjects=[];}return;}
+ if(['unknown','unavailable','clarification'].includes(res.state)){if(res.state==='unknown'){s.subject=null;s.subjects=[];s.lastDocumentary=null;}return;}
  const explicit=res.subjects?.length?res.subjects:detectAll(q);
  const subj=explicit.length>1?null:explicit[0]||(res.links||[]).some(x=>x.path==='about/'||x.path==='craft/profile/')&&'François Mathieu'||null;
  const social=['greeting','thanks','farewell','repeat'].includes(res.state);
  if(!social)s.subjects=explicit.length===2&&['comparison','semantic'].includes(res.state)?[...explicit]:subj?[subj]:[];
  if(subj)s.subject=subj;
  else if(!social)s.subject=null;
+ if(!social&&res.capability!=='evidence-recall'){
+  s.lastDocumentary=(res.documents?.length||res.excerpts?.length)?{
+   documents:(res.documents||[]).slice(0,6).map(x=>({...x})),
+   excerpts:(res.excerpts||[]).slice(0,5).map(x=>({...x}))
+  }:null;
+ }
  s.lastQuestion=q;
  s.lastCapability=res.capability||null;s.lastEvidence=(res.evidence||[]).map(x=>({...x}));
  s.turns.push({question:q,subject:s.subject,state:res.state,capability:s.lastCapability});
- if(s.turns.length>6)s.turns.shift();
+ if(s.turns.length>12)s.turns.shift();
 }
-function reset(s){s.subject=null;s.lastQuestion=null;s.turns.length=0;s.lastCapability=null;s.lastEvidence=[];s.subjects=[];}
+function reset(s){s.subject=null;s.lastQuestion=null;s.turns.length=0;s.lastCapability=null;s.lastEvidence=[];s.subjects=[];s.lastDocumentary=null;}
 function rewrite(q,lang){
  let s=q;const fr=lang==='fr';
  const rules=fr?[
@@ -107,9 +115,10 @@ function compare(q,lang,lookup){
  if(!match)return null;
  const a=lookup(match[1]),b=lookup(match[2]);
  if(!a?.documents?.length||!b?.documents?.length)return null;
- const docs=[a.documents[0],b.documents[0]];
- if(docs[0].path===docs[1].path)return null;
- return {state:'comparison',clip:null,links:[],text:fr?'Comparaison documentaire : voici les deux éléments retrouvés séparément. Ces extraits ne prouvent pas à eux seuls une équivalence, une causalité ou une supériorité.':'Documentary comparison: these two items were retrieved separately. The excerpts alone do not establish equivalence, causation or superiority.',documents:docs};
+ const identity=d=>d.id||d.path+'|'+d.title;
+ const docs=[a.documents[0],b.documents.find(d=>identity(d)!==identity(a.documents[0]))];
+ if(!docs[1])return null;
+ return {state:'comparison',clip:null,links:[],text:fr?'Comparaison documentaire : voici les deux éléments retrouvés séparément. Ces extraits ne prouvent pas à eux seuls une équivalence, une causalité ou une supériorité.':'Documentary comparison: these two items were retrieved separately. The excerpts alone do not establish equivalence, causation or superiority.',documents:docs,groups:[{label:match[1].trim(),ids:[identity(docs[0])]},{label:match[2].trim(),ids:[identity(docs[1])]}]};
 }
 function semanticIntent(q){
  return /^(?:(?:quel(?:s)? lien(?:s)?|quelle relation|relation|what is the relationship|what is the link|relationship|link) (?:entre|between)|(?:definis|definir|definition de|define|definition of))\b/.test(normalize(q));
@@ -135,12 +144,74 @@ function semanticAnswer(snapshot,q,lang){
  const n=nodes[0];
  return {state:'semantic',clip:null,links:[],subjects:[n.label[lang]],text:(fr?'Concept documenté : ':'Documented concept: ')+n.label[lang]+(fr?'. Voici ses passages de référence.':'. Here are its reference excerpts.'),excerpts:n.cards.map(card)};
 }
+
+// Bridge reviewed educational cards back to the exact public corpus record.
+// Never substitute an educational card when the two projections disagree.
+function cardDocument(card,index,lang){
+ if(!card||typeof card.id!=='string')return null;
+ const id=card.id.toLowerCase().replace(/-(0)(\d)$/,'-$2');
+ const d=index?.docs?.find(x=>x.p.id===id);
+ if(!d||d.p.route+'/#'+d.p.anchor!==card.path||
+  !['fr','en'].every(l=>d.p.text[l]===card.text?.[l]&&d.p.title[l]===card.heading?.[l])||
+  !Array.isArray(card.references)||JSON.stringify(d.p.sources)!==JSON.stringify(card.references))return null;
+ return {id:d.p.id,title:d.p.title[lang],excerpt:d.body,path:card.path,status:d.p.status?.[lang]||'',
+  context:d.p.context?.[lang]||'',sources:d.p.sources,limits:card.limits[lang],educationalCard:card.id,
+  span:{start:0,end:d.body.length,focus:null}};
+}
+function exactConceptQuery(q){
+ return normalize(q).replace(/^(?:(?:explique|expliquez|definis|definir|definition de|qu est ce que|c est quoi|explain|define|what is|what are)\s+)/,'')
+  .replace(/^(?:le|la|les|l|un|une|des|the|a|an)\s+/,'');
+}
+function docIdentity(d){return d.id||d.path+'|'+d.title;}
+function evidenceComposition(snapshot,index,q,lang,base){
+ if(!snapshot?.compose||!snapshot.find||!index)return base;
+ const fr=lang==='fr',concept=exactConceptQuery(q);
+ const exact=snapshot.find(concept,lang);
+ const direct=snapshot.compose(q,lang);
+ const resolved=exact.length===1?snapshot.compose(concept,lang):null;
+ const cards=[...(direct?.evidence||[]),...(resolved?.evidence||[])];
+ const checked=[...new Map(cards.map(c=>[c.id,c])).values()].map(c=>cardDocument(c,index,lang)).filter(Boolean);
+ const original=base?.documents||[];
+ const existing=new Set(original.map(docIdentity)),overlap=checked.some(d=>existing.has(docIdentity(d)));
+ // No free-form fallback from keyword matches: require a verified overlap or a complete reviewed concept.
+ if(!overlap&&exact.length!==1)return base;
+ if(!checked.length)return base;
+ const byId=new Map(checked.map(d=>[docIdentity(d),d]));
+ const allowed=new Set(exact.length===1?exact[0].cards:[]);
+ const docs=original.map(d=>{const c=byId.get(docIdentity(d));return c?{...d,limits:c.limits,educationalCard:c.educationalCard}:d;});
+ for(const d of checked){
+  if(docs.length>=5)break;
+  // Expansion is restricted to curated concept cards; broad memory search only enriches existing evidence.
+  if(!existing.has(docIdentity(d))&&allowed.has(d.educationalCard)){docs.push(d);existing.add(docIdentity(d));}
+ }
+ if(!docs.length)return base;
+ return {...(base||{state:'documentary',clip:null,links:[],text:fr?'Concept documenté : extraits de référence.':'Documented concept: reference excerpts.'}),
+  documents:docs,integration:{memory:docs.filter(d=>d.educationalCard).map(d=>d.educationalCard),concepts:exact.map(n=>n.id),scope:'curated-extractive'}};
+}
+// A bounded, explicit two-clause request may retrieve both subjects independently.
+// Preserve the original ranking, add at most one new excerpt per clause; no inferred relation.
+function composeClauses(q,base,lookup,lang){
+ if(!base?.documents?.length||base.documents.length>3)return base;
+ const m=String(q).match(/^(.{12,150}?)\s+(?:;\s*|(?:et|and)\s+(?:comment|pourquoi|quel(?:le|les|s)?|what|how|why)\s+)(.{8,150})[?.!]*$/i);
+ if(!m)return base;
+ const docs=[...base.documents],seen=new Set(docs.map(docIdentity)),groups=[];
+ for(const part of [m[1],m[2]]){
+  const found=lookup(part.trim());
+  const d=found?.documents?.[0];
+  if(!d)continue;
+  const id=docIdentity(d);if(!seen.has(id)){docs.push(d);seen.add(id);}
+  groups.push({label:part.trim(),ids:[id]});
+ }
+ if(groups.length!==2||groups[0].ids[0]===groups[1].ids[0])return base;
+ return {...base,documents:docs,groups,text:base.text+(lang==='fr'?' Deux sous-questions ont été recherchées séparément ; les extraits ne démontrent pas de lien causal.':' Two subquestions were searched separately; the excerpts do not establish causation.')};
+}
+
 // NEXUS: one bounded dispatcher; no autonomous tools, network or model activation.
 function prepare(s,raw,lang){return rewrite(resolve(s,rewrite(raw,lang),lang),lang);}
 function evidence(res,lang){
  const label=x=>typeof x==='string'?x:(x?.[lang]||'');
  return [
-  ...(res.documents||[]).map(x=>({kind:'document-excerpt',path:x.path,status:label(x.status),context:label(x.context)})),
+  ...(res.documents||[]).map(x=>({kind:'document-excerpt',id:x.id||null,path:x.path,status:label(x.status),context:label(x.context),educationalCard:x.educationalCard||null})),
   ...(res.excerpts||[]).map(x=>({kind:'educational-excerpt',path:x.path,status:label(x.status),context:label(x.context)})),
   ...(res.links||[]).map(x=>({kind:'navigation',path:x.path,status:'',context:''}))
  ];
@@ -154,7 +225,7 @@ const registry=Object.freeze([
  {id:'console',run:c=>c.console(c.q)},
  {id:'semantic',async run(c){
   if(!semanticIntent(c.q)||!c.loadSemantic)return null;
-  const snapshot=await Promise.resolve().then(c.loadSemantic).catch(()=>null);
+  const snapshot=await c.snapshot();
   if(!snapshot)return c.unavailable();
   return semanticAnswer(snapshot,c.q,c.lang);
  }},
@@ -169,7 +240,19 @@ const registry=Object.freeze([
   if(!['unknown','route','book'].includes(basic.state))return null;
   const index=await c.index();
   if(!index)return basic.state==='unknown'?c.unavailable():null;
-  const found=c.retrieve(index,c.q);if(found)return found;
+  const found=c.retrieve(index,c.q);
+  if(found){
+   const composed=composeClauses(c.q,found,q=>c.retrieve(index,q),c.lang);
+   if(c.loadSemantic&&composed.documents?.some(d=>d.path.startsWith('notes/'))){
+    const snapshot=await c.snapshot();return evidenceComposition(snapshot,index,c.q,c.lang,composed);
+   }
+   return composed;
+  }
+  // Exact reviewed definitions may be recovered without a successful lexical match.
+  if(c.loadSemantic&&semanticIntent(c.q)){
+   const snapshot=await c.snapshot(),result=evidenceComposition(snapshot,index,c.q,c.lang,null);
+   if(result)return result;
+  }
   // Navigation is not an answer to a specific unsupported numerical factual request.
   const q=normalize(c.q),specific=/\b\d+\b/.test(q)&&/\b(?:exact|exacte|exactement|precis|precise|combien|nombre|how many|how much|count|date|edition|numero|number|unpublished|inedit|publie|published)\b/.test(q);
   if(specific&&['route','book'].includes(basic.state))return {...status(c.lang,'unknown','Aucun passage ne confirme cette information précise. Les liens suivants sont des pistes de navigation, pas une réponse documentée.','No passage confirms this specific information. The following links are navigation suggestions, not a documented answer.'),links:basic.links||[]};
@@ -179,9 +262,14 @@ const registry=Object.freeze([
 ].map(Object.freeze));
 async function dispatch({q,lang,console,answer,loadIndex,retrieve,loadSemantic,plan,isCurrent=()=>true}){
  if(!isCurrent())return null;
+ if(plan?.intent==='evidence-recall'){
+  const prior=plan.prior;
+  const result=prior?{state:'documentary',clip:null,links:[],text:lang==='fr'?'Sources et extraits de la réponse documentaire précédente, sans nouvelle recherche.':'Sources and excerpts from the preceding documentary response, without a new search.',...prior}:status(lang,'clarification','Aucune réponse documentaire précédente à citer.','No preceding documentary response to cite.');
+  return {...result,capability:'evidence-recall',evidence:evidence(result,lang)};
+ }
  if(plan?.intent==='clarification')return {...status(lang,'clarification','À quel sujet fais-tu référence ?','Which subject are you referring to?'),capability:'context',evidence:[]};
- let basic,indexPromise;
- const c={q,lang,console,retrieve,loadSemantic,basic:()=>basic??(basic=answer(q)),index:()=>indexPromise??(indexPromise=Promise.resolve().then(loadIndex).catch(()=>null)),
+ let basic,indexPromise,snapshotPromise;
+ const c={q,lang,console,retrieve,loadSemantic,snapshot:()=>snapshotPromise??(snapshotPromise=Promise.resolve().then(loadSemantic).catch(()=>null)),basic:()=>basic??(basic=answer(q)),index:()=>indexPromise??(indexPromise=Promise.resolve().then(loadIndex).catch(()=>null)),
  unavailable:()=>status(lang,'unavailable','Le corpus documentaire est indisponible ou non vérifié. Je ne peux pas compléter cette réponse.','The documentary corpus is unavailable or unverified. I cannot complete this answer.')};
  for(const entry of registry){
   if(!isCurrent())return null;
@@ -192,6 +280,6 @@ async function dispatch({q,lang,console,answer,loadIndex,retrieve,loadSemantic,p
  return null;
 }
 function capabilities(){return registry.map(x=>x.id);}
-const api={create,detect,resolve,remember,reset,rewrite,reasoning,compare,temperature,prepare,dispatch,capabilities,analyze,detectAll,semanticAnswer,semanticIntent};
+const api={create,detect,resolve,remember,reset,rewrite,reasoning,compare,temperature,prepare,dispatch,capabilities,analyze,detectAll,semanticAnswer,semanticIntent,cardDocument,evidenceComposition,composeClauses};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.OculusCognition=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
