@@ -2,6 +2,15 @@ import unittest
 import substack_pages as s
 
 class SubstackTests(unittest.TestCase):
+    def test_historical_seed(self):
+        import pathlib
+        path = pathlib.Path(__file__).parent / "data" / "substack-archive.json"
+        records = s.parse_archive(path.read_bytes())
+        self.assertEqual(len(records), 71)
+        self.assertEqual(len({x["url"] for x in records}), 71)
+        self.assertEqual(len({x["id"] for x in records}), 71)
+        self.assertEqual(min(x["date"] for x in records), "2024-01-19")
+        self.assertEqual(max(x["date"] for x in records), "2026-11-25")
     def test_feed_and_dedup(self):
         raw = b"""<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
         <item><title>Article &amp; science</title><link>https://francoismathieu.substack.com/p/one?utm_source=x</link>
