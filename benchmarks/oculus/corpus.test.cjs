@@ -44,3 +44,15 @@ test('museum exact inventory search and source span integrity in both locales',(
   const doc=G.retrieve(index,'Landauer',lang,E);assert.ok(doc.documents.some(x=>x.id&&x.span));
  }
 });
+
+test('catalogue enrichment preserves unscoped documentary rankings and exposes accession records',()=>{
+ for(const lang of ['fr','en']){
+  const old=E.createIndex(legacy,lang),now=E.createIndex(payload,lang);
+  for(const q of ['Landauer','Sheffield','moyenne median','DÆMON','scrimshaw','thermodynamique']){
+   const ids=index=>E.search(index,q,'',5,{focused:true}).results.map(x=>x.p.id);
+   assert.deepEqual(ids(now),ids(old),q);
+  }
+  const r=E.search(now,'81.10.74','',5,{focused:true});
+  assert.ok(r.results.some(x=>x.p.kind==='museum'&&x.p.inventory==='81.10.74'));
+ }
+});
