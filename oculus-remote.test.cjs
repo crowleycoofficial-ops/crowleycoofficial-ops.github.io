@@ -120,3 +120,11 @@ test('general mode is explicitly negotiated and independent of corpus',async()=>
  assert.equal(old.reason,'mode-unavailable');
 });
 test('both neural modes have a distinct user-visible control',()=>{for(const l of ['fr','en']){const html=fs.readFileSync('site/'+l+'/index.html','utf8');assert.match(html,/data-remote-general/);assert.match(html,/data-remote-run/);}});
+
+test('general route exposes a fixed server diagnostic and never labels itself draft',async()=>{
+ const h={...health,version:'0.7.0',modes:['documentary','general']};
+ for(const [code,expected] of [['server-quota','server-quota'],['provider-http-429','provider-http-429'],['private error',undefined]]){
+  const a=await R.requestDraft(q,'fr',{mode:'general',signal:new AbortController().signal,challenge:async()=> 'fixture',fetcher:async url=>url.endsWith('/health')?Response.json(h):Response.json({mode:'local',reason:'unavailable',diagnostic:code},{status:503})});
+  assert.equal(a.stage,'general');assert.equal(a.http,503);assert.equal(a.diagnostic,expected);
+ }
+});

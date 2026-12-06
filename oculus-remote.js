@@ -36,6 +36,7 @@ async function boundedJSON(res,max){
  return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf));
 }
 const knownReasons=new Set(['insufficient-evidence','abstention','quota','disabled','provider-disabled','prompt-budget','upstream-unavailable','challenge','invalid-request','consent-or-model','content-type','unknown-evidence','invalid-evidence','invalid-source','context-too-large','not-found','method','origin','unavailable']);
+const diagnosticCodes=new Set(['server-request','server-preparation','server-identity','identity-missing','server-challenge','server-quota','quota-http','quota-format','provider-cooldown','provider-network','provider-format','provider-model','provider-references']);
 function failure(reason,stage,http){
  return {mode:'local',reason,stage,...(Number.isInteger(http)&&http>=100&&http<=599?{http}:{})};
 }
@@ -61,7 +62,7 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   }
   if(signal.aborted)return failure('cancelled',stage);
   if(typeof token!=='string'||!token.length||token.length>2048)return failure('challenge',stage);
-  advance('draft');
+  advance(mode==='general'?'general':'draft');
   const response=await fetcher(WORKER+(mode==='general'?'/v1/general':'/v1/draft'),{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])});
   http=response.status;
   // A non-2xx Worker JSON response (notably challenge HTTP 403) still has
@@ -69,7 +70,10 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   let data;
   try{data=await boundedJSON(response,65536);}
   catch{return failure(response.ok?'draft-format':'draft-http',stage,http);}
-  if(data?.mode==='local'&&knownReasons.has(data.reason))return failure(data.reason,stage,http);
+  if(data?.mode==='local'&&knownReasons.has(data.reason)){
+   const code=typeof data.diagnostic==='string'&&(diagnosticCodes.has(data.diagnostic)||/^provider-http-[1-5][0-9]{2}$/.test(data.diagnostic))?data.diagnostic:null;
+   return {...failure(data.reason,stage,http),...(code?{diagnostic:code}:{})};
+  }
   if(!response.ok)return failure('draft-http',stage,http);
   if(!(mode==='general'?generalOK(data):draftOK(data,lang)))return failure(['draft','general'].includes(data?.mode)?'draft-rejected':'unavailable',stage,http);
   advance('received');
@@ -154,7 +158,8 @@ function mount(el,lang){
   const stages={
    health:tr('1/3 · Vérification de la passerelle…','1/3 · Checking gateway…'),
    challenge:tr('2/3 · Validation Turnstile…','2/3 · Turnstile verification…'),
-   draft:tr('3/3 · Requête envoyée au Worker, en attente de réponse…','3/3 · Request sent to Worker, awaiting response…'),
+   draft:tr('3/3 · Synthèse documentaire en cours…','3/3 · Documentary synthesis…'),
+   general:tr('3/3 · Interrogation générale de GPT-OSS-120B…','3/3 · GPT-OSS-120B general inference…'),
    received:mode==='general'?tr('Réponse reçue.','Response received.'):tr('Réponse reçue et références contrôlées.','Response received and references checked.')
   };
   const data=await requestDraft(q,lang,{signal,mode,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
@@ -188,7 +193,22 @@ function mount(el,lang){
     'network':tr('Échec réseau, CORS ou navigateur.','Network, CORS or browser failure.'),
     'timeout':tr('Délai de réponse dépassé.','Response timed out.')
    };
-   status.textContent=(messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+   const detail={
+    'server-request':tr('Requête non lisible par le serveur.','Server could not read the request.'),
+    'server-preparation':tr('Erreur de préparation du modèle.','Model preparation error.'),
+    'server-identity':tr('Erreur de calcul de l’identifiant de quota.','Quota identity error.'),
+    'identity-missing':tr('Identifiant réseau Cloudflare absent.','Cloudflare client IP missing.'),
+    'server-challenge':tr('Échec de la vérification Turnstile côté serveur.','Server-side Turnstile verification failed.'),
+    'server-quota':tr('Stockage des quotas indisponible.','Quota storage unavailable.'),
+    'quota-http':tr('Le service de quotas a refusé la réservation.','Quota service rejected reservation.'),
+    'quota-format':tr('Réponse invalide du service de quotas.','Quota service returned invalid response.'),
+    'provider-cooldown':tr('Fournisseur temporairement suspendu après un échec.','Provider temporarily paused after failure.'),
+    'provider-network':tr('Connexion au fournisseur impossible.','Provider connection failed.'),
+    'provider-format':tr('Réponse du fournisseur invalide ou incomplète.','Provider response invalid or incomplete.'),
+    'provider-model':tr('Le fournisseur a renvoyé un autre modèle.','Provider returned a different model.'),
+    'provider-references':tr('Références neuronales invalides.','Invalid neural references.')
+   };
+   status.textContent=(detail[data.diagnostic]||(data.diagnostic?.startsWith('provider-http-')?tr('Le fournisseur a refusé la requête.','Provider rejected request.'):null)||messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+(data.diagnostic?' / '+data.diagnostic:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
   }
   // One explicit attempt per mode and displayed question; no automatic retry.
  }
