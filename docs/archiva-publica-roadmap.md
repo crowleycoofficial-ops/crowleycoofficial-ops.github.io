@@ -74,3 +74,7 @@ The second supplied notebook export has 50 data rows, counted directly. Aggregat
 ## Maintenance — second inventory follow-up
 
 Added the association news page cited in the second inventory and the bibliographic record of Nick Cook's 2001 Century edition (the previously truncated last row). The latter is a candidate edition match, not a byte-verified copy. No full-text or operational archive ingestion. The 35 previously unselected entries are not all verified or published: one additional page is represented and 34 remain unselected in this pass. The incomplete last row now has a related book record. Neither the directory count nor these dispositions establish full inventory acquisition. MINERS exchange unchanged.
+
+## Maintenance — parliamentary bibliography correction
+
+Added UK Parliament written evidence SPA0063, Global Network on Sustainability in Space, as an official HTML bibliographic reference. The committee listing confirms publication on 16 June 2025 (not 2023 as stated in the supplied export). No PDF bytes, underlying datasets, or technical information were copied. The exact notebook PDF has not been compared. One of the 34 previously unselected entries now has a bibliographic reference; 33 remain unselected. No change to MINERS exchange. The Apollo 17 Technical Crew Debriefing dated 4 January 1973 was corroborated by the NASA bibliographic index, but the original notebook PDF was not identified; no replacement record was added.

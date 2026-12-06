@@ -15,6 +15,7 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "uk-gnosis-spa0063":("https://committees.parliament.uk/writtenevidence/140526/html/","GB","bibliographic-reference"),
     "uap-coalition-nl-news":("https://uapcoalitienederland.nl/en/news/","NL","bibliographic-reference"),
     "cook-zero-point-2001":("https://openlibrary.org/books/OL3532625M/The_hunt_for_zero_point","US","bibliographic-reference"),
     "ieec-annual-2023":("https://www.ieec.cat/wp-content/uploads/2024/06/IEEC-Annual-Report-2023_web.pdf","ES","bibliographic-reference"),
