@@ -11,6 +11,21 @@ class SubstackTests(unittest.TestCase):
         for markup in ('<script>alert(1)</script>', '<img src="https://example.com/image.png">', '<a href="javascript:alert(1)">x</a>', '<p onclick="x()">text</p>'):
             with self.assertRaises(ValueError):
                 full.sanitize(markup)
+    def test_bibliotheca_identifiers(self):
+        import substack_bibliotheca as b
+        self.assertEqual(b.identifier("https://doi.org/10.1234/ABC"),"doi:10.1234/abc")
+        self.assertEqual(b.identifier("https://zenodo.org/records/1234/files/x.pdf"),"zenodo:1234")
+        self.assertEqual(b.identifier("https://arxiv.org/pdf/2401.12345v2.pdf"),"arxiv:2401.12345v2")
+        self.assertEqual(b.identifier("https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234"),"ssrn:1234")
+        self.assertIsNone(b.identifier("https://doi.org.example.com/10.1234/ABC"))
+    def test_bibliotheca_graph(self):
+        import substack_bibliotheca as b
+        row=dict(id="substack-test",title="Test",url="https://francoismathieu.substack.com/p/test",route="notes/substack/substack-test",references=[dict(url="https://doi.org/10.1234/ABC",kind="doi")],text="10.1234/abc",related_books=["daemon"],matched_publications=[])
+        nodes,edges=b.inventory([row])
+        self.assertEqual(len(nodes),3)
+        self.assertEqual({e["relation"] for e in edges},{"links-to","mentions-identifier","thematic-association"})
+        ids={n["id"] for n in nodes}
+        self.assertTrue(all(e["from"] in ids and e["to"] in ids for e in edges))
     def test_media_archive_policy(self):
         import substack_media as m
         self.assertTrue(m.allowed("https://substack-post-media.s3.amazonaws.com/public/images/test.png"))

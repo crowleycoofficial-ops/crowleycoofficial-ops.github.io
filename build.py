@@ -14,6 +14,7 @@ import substack_pages
 import substack_full
 import substack_index
 import substack_media
+import substack_bibliotheca
 import lab_cases
 import discovery
 import research_pages
@@ -60,13 +61,14 @@ substack_rows=substack_index.build(substack,substack_bodies,research,data['books
 data['substack_rows']=substack_rows
 substack_index.publish(out,substack_rows)
 substack_media_map=substack_media.publish(root,out,substack_bodies)
+bibliotheca=substack_bibliotheca.publish(root,out,substack_rows)
 config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
 def h(s):return html.escape(str(s),quote=True)
 def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
 # Build targets before calculating relative links.
 for l in langs:
- for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab','notes/substack',*[substack_pages.route(x) for x in substack]]:(out/l/s).mkdir(parents=True,exist_ok=True)
+ for s in ['',*[x['slug'] for x in sections],*['books/'+b['slug'] for b in data['books']],*craft_pages.routes(craft),*craft_heritage.routes(heritage),*living_heritage.routes(living),*whip_editorial.routes(),'craft/profile','craft/contact','miners',*commercia.ROUTES,*['craft/'+s for s in discovery.ROUTES],*research_pages.routes(research),*note_pages.routes(notes),'notes/lab','notes/substack','notes/substack/bibliotheca',*[substack_pages.route(x) for x in substack]]:(out/l/s).mkdir(parents=True,exist_ok=True)
 lab_report=lab_cases.publish(out)
 idx=discovery.write_index(out,craft,history)
 public_index=research_pages.make_public_index(out,research,idx,data)
@@ -203,7 +205,11 @@ for l in langs:
  s='notes/substack'; d=out/l/s
  title='Publications Substack' if fr else 'Substack publications'
  desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
- page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ s='notes/substack/bibliotheca'; d=out/l/s
+ title='Bibliothèque des références Substack' if fr else 'Substack reference library'
+ desc='Identifiants, provenance et liens documentaires.' if fr else 'Identifiers, provenance and documentary links.'
+ page(l,s,title,desc,intro(l,title,desc)+substack_bibliotheca.render(l,bibliotheca,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
  for article,row in zip(substack,substack_rows):
   s=substack_pages.route(article); d=out/l/s
   title=article['title']; desc=substack_pages.description(article)
@@ -243,7 +249,7 @@ for l in langs:
  body+=f'<section class="section"><h2>Substack / corpus éditorial</h2><p><a href="{h(local(out/l/"miners","substack-miners.json"))}">MINERS · JSON</a> · <a href="{h(local(out/l/"miners",l+"/notes/substack"))}">Substack</a></p></section>'
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 with (out/'llms.txt').open('a',encoding='utf-8') as stream:
- stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n')
+ stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n- [Media manifest]('+base+'substack-media.json)\n- [Bibliotheca]('+base+'substack-bibliotheca.json)\n')
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
 craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
@@ -318,5 +324,5 @@ print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN ch
 oculus.selftest()
 integratio.audit(out)
 # Release proof binds the exact generated artifact to the CI revision.
-release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','fr/notes/substack/index.html','en/notes/substack/index.html']
+release_paths=['index.html','fr/index.html','en/index.html','style.css','app.js','oculus-console.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','fr/notes/substack/index.html','en/notes/substack/index.html']
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')

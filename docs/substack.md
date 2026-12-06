@@ -17,3 +17,7 @@ Public original-language full-text search, deterministic multi-topic classificat
 ## Local image preservation
 
 Deployment attempts only public images already present in the approved archive, from the exact Substack S3 origin. No redirects, 8 MiB per object, 100 MiB published budget, format and pixel checks, SHA-256 manifest and cache reuse. Failed or over-budget images retain their original URL. The manifest reports actual archives, not attempted downloads. External PDFs and other documents remain references; rights and availability require separate verification.
+
+## BIBLIOTHECA
+
+Typed reference graph, DOI extraction, arXiv/Zenodo/SSRN identifiers, and bilingual reference library. Crossref/DataCite and Zenodo metadata resolution, HEAD probes only on exact approved origins with no redirects, 32 checks per deployment, cached results. HTTP denial or timeout is not classified as a dead link. Identifier resolution does not validate scientific claims. No external document binaries are copied automatically; the inventory identifies candidates for separately approved archival. The original article remains canonical. Regression fix: focused numeric queries require an indexed adjacent subject identifier.

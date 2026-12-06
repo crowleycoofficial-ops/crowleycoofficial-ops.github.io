@@ -31,13 +31,20 @@ function search(index,question,kind='',limit=4,options={}){
  // indexed concepts, while preserving the ignored terms for an auditable result.
  const active=query.map((term,i)=>({term,group:rawGroups[i],df:rawDf[i]})).filter(x=>x.df>0);
  if(!active.length)return {status:'no-match',results:[],terms:query,ignored:query};
+ // A numbered subject is not interchangeable with another subject sharing the number.
+ if(options.focused&&query.some((term,i)=>/^\d+$/.test(term)&&(rawDf[i]===0||(i>0&&rawDf[i-1]===0))))return {status:'no-match',results:[],terms:query,ignored:query.filter((_,i)=>rawDf[i]===0)};
  const groups=active.map(x=>x.group),df=active.map(x=>x.df),ignored=query.filter((_,i)=>rawDf[i]===0);
  const idf=df.map(n=>Math.log(1+(docs.length-n+.5)/(n+.5)));
  // Focused retrieval retains the rarest indexed subject term and all explicit numeric identifiers.
  // This prevents a generic trade term from admitting dossiers about unrelated places.
  const anchors=[];
  if(options.focused){
-  for(let i=0;i<active.length;i++)if(/^\d+$/.test(active[i].term))anchors.push(i);
+  for(let i=0;i<active.length;i++)if(/^\d+$/.test(active[i].term)){
+   anchors.push(i);
+   const previous=query[query.indexOf(active[i].term)-1];
+   const p=active.findIndex(x=>x.term===previous);
+   if(p>=0)anchors.push(p);
+  }
   const candidates=df.map((n,i)=>({n,i})).filter(x=>!/^\d+$/.test(active[x.i].term)).sort((a,b)=>a.n-b.n||a.i-b.i);
   if(candidates.length>1&&candidates[0].n<=Math.max(3,docs.length*.05))anchors.push(candidates[0].i);
   if(!candidates.length&&!anchors.length)return {status:'no-match',results:[],terms:query};
