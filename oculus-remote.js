@@ -81,19 +81,26 @@ function challengeError(reason,code){
  return e;
 }
 function loadTurnstile(){
+ // Cloudflare ready() throws error 3857 when api.js is loaded async/defer.
+ // Use the documented explicit onload callback instead; load only on consent.
+ if(root.turnstile?.render)return Promise.resolve(root.turnstile);
  if(!loadPromise)loadPromise=new Promise((resolve,reject)=>{
   let script,settled=false;
-  const finish=(ok,value)=>{if(settled)return;settled=true;clearTimeout(timer);if(!ok)script?.remove();ok?resolve(value):reject(value);};
-  const timer=setTimeout(()=>finish(false,challengeError('turnstile-load-timeout')),15000);
-  const ready=()=>{
-   try{
-    if(!root.turnstile?.render||!root.turnstile?.ready)return finish(false,challengeError('turnstile-load'));
-    root.turnstile.ready(()=>finish(true,root.turnstile));
-   }catch{finish(false,challengeError('turnstile-load'));}
+  const callback='oculusTurnstileOnload';
+  const finish=(ok,value)=>{
+   if(settled)return;settled=true;clearTimeout(timer);
+   if(root[callback]===onload)delete root[callback];
+   if(!ok)script?.remove();
+   ok?resolve(value):reject(value);
   };
-  if(root.turnstile?.render){ready();return;}
-  script=document.createElement('script');script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';script.async=true;
-  script.onload=ready;script.onerror=()=>finish(false,challengeError('turnstile-load'));document.head.append(script);
+  const timer=setTimeout(()=>finish(false,challengeError('turnstile-load-timeout')),15000);
+  const onload=()=>{if(typeof root.turnstile?.render==='function')finish(true,root.turnstile);else finish(false,challengeError('turnstile-load'));};
+  root[callback]=onload;
+  script=document.createElement('script');
+  script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload='+callback;
+  script.async=true;
+  script.onerror=()=>finish(false,challengeError('turnstile-load'));
+  document.head.append(script);
  }).catch(e=>{loadPromise=null;throw e;});
  return loadPromise;
 }
