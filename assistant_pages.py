@@ -1,6 +1,7 @@
 """Build the public, extractive documentary assistant corpus."""
 import json,re
 import substack_index
+import documentary_records as canonical
 from html import escape as h
 
 def write_corpus(out,craft,history,research,data,profile=None):
@@ -22,11 +23,8 @@ def write_corpus(out,craft,history,research,data,profile=None):
             add('author-career-'+e['id'],'profile',e['role'],body,'craft/profile','career-'+e['id'],status=status,context=context)
         for skill in profile['expertise']:
             add('author-skill-'+skill['id'],'profile',skill['title'],skill['description'],'craft/profile',status=status,context=context)
-    for t in craft['trades']:
-        slug=t['slug']; dossier=history['trades'][slug]
-        for i,p in enumerate(dossier['sections'],1):
-            ident=f'history-{slug}-{i}'
-            add(ident,'history',p['title'],p['body'],'craft/'+slug,ident,[dossier['sources'][n-1] for n in p['refs']],context=t['title'])
+    for p in canonical.history_records(craft,history):
+        add(p['id'],'history',p['title'],p['body'],p['route'],p['anchor'],p['sources'],context=p['context'])
     for p in research['publications']:
         add('publication-'+p['id'],'publication',{'fr':p['title'],'en':p['title']},p['description'],'research/publications',p['id'],[dict(title='Public repository index',url=p['source'])],status=p['status'],context={'fr':'Notice éditoriale ; DOI communiqué' if p.get('doi') else 'Notice éditoriale ; DOI non confirmé','en':'Editorial record; supplied DOI' if p.get('doi') else 'Editorial record; DOI not confirmed'})
         for i,n in enumerate(p.get('notes',[]),1):
@@ -47,6 +45,11 @@ def write_corpus(out,craft,history,research,data,profile=None):
     for x in data.get('substack_rows',[]):
         for i,chunk in enumerate(substack_index.chunks(x['text']),1):
             add(x['id']+'-body-'+str(i),'substack',{'fr':x['title'],'en':x['title']},{'fr':chunk,'en':chunk},x['route'],sources=[{'title':'Substack — original','url':x['url']}],status={'fr':'Texte éditorial original ; non vérifié indépendamment','en':'Original editorial text; not independently verified'},context={'fr':'François Mathieu · texte dans sa langue originale','en':'François Mathieu · original-language text'})
+    for r in canonical.museum_records(craft):
+        x=r['item']
+        body={l:' '.join([x['creator']+' · '+(x['date'] or ('Date à confirmer' if l=='fr' else 'Date pending')),x['institution']+' · '+x['inventory'],x['rights']]) for l in ('fr','en')}
+        add(r['id'],'museum',{l:x['title'] for l in ('fr','en')},body,r['route'],r['anchor'],[{'title':x['institution'],'url':x['url']}],status={'fr':'Notice de catalogue institutionnel reprise dans le portail ; non revérifiée en direct','en':'Institutional catalogue metadata reproduced on the portal; not reverified live'},context=r['context'])
+    canonical.document_metadata(passages,{x['route']:x.get('language','und') for x in data.get('substack_rows',[])})
     assert len({p['id'] for p in passages})==len(passages)
     payload=dict(schema_version='1.0',corpus_version=history['version'],mode='extractive',passages=passages)
     (out/'assistant-corpus.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -57,7 +60,7 @@ def render(l,local,d):
     title='Assistant documentaire' if fr else 'Documentary assistant'
     examples=['Que documente le dossier Carter 333 ?','Comment la taillanderie de Sheffield était-elle organisée ?','Quelle est la portée de la borne de Landauer dans AGI Lux Ferox ?','Que sait-on du Sutra du Diamant ?'] if fr else ['What does Carter file 333 document?','How was the Sheffield tool industry organised?','What is the scope of the Landauer bound in AGI Lux Ferox?','What is known about the Diamond Sutra?']
     chips=''.join(f'<button type="button" class="button ghost" data-example="{h(x)}">{h(x)}</button>' for x in examples)
-    labels=[('','Tous les domaines' if fr else 'All domains'),('profile','Parcours de l’auteur' if fr else 'Author background'),('history','Histoire des métiers' if fr else 'Craft history'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)'),('note','Notes éditoriales' if fr else 'Editorial notes'),('substack','Articles Substack' if fr else 'Substack articles')]
+    labels=[('','Tous les domaines' if fr else 'All domains'),('profile','Parcours de l’auteur' if fr else 'Author background'),('history','Histoire des métiers' if fr else 'Craft history'),('museum','Notices muséales' if fr else 'Museum records'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)'),('note','Notes éditoriales' if fr else 'Editorial notes'),('substack','Articles Substack' if fr else 'Substack articles')]
     opts=''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in labels)
     note='Mode documentaire extractif : recherche classée et extraits textuels exacts, sans modèle génératif. Corpus public uniquement. Les sources citées sont celles du dossier ; elles ne sont pas consultées en direct.' if fr else 'Extractive documentary mode: ranked retrieval and exact text excerpts, without a generative model. Public corpus only. Cited sources come from the dossier; they are not retrieved live.'
     return f'''<section class="section assistant-shell" data-assistant data-corpus="{h(local(d,'assistant-corpus.json'))}" data-manifest="{h(local(d,'data-manifest.json'))}" data-root="{h(local(d,l))}">
