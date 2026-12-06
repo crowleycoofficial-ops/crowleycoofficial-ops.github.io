@@ -38,6 +38,7 @@ function analyze(s,raw,lang){
 }
 function remember(s,q,res){
  if(!res)return;
+ if(res.capability==='evidence-recall')return;
  if(['unknown','unavailable','clarification'].includes(res.state)){if(res.state==='unknown'){s.subject=null;s.subjects=[];s.lastDocumentary=null;}return;}
  const explicit=res.subjects?.length?res.subjects:detectAll(q);
  const subj=explicit.length>1?null:explicit[0]||(res.links||[]).some(x=>x.path==='about/'||x.path==='craft/profile/')&&'François Mathieu'||null;
@@ -153,7 +154,7 @@ function cardDocument(card,index,lang){
  const d=index?.docs?.find(x=>x.p.id===id);
  if(!d||d.p.route+'/#'+d.p.anchor!==card.path||
   !['fr','en'].every(l=>d.p.text[l]===card.text?.[l]&&d.p.title[l]===card.heading?.[l])||
-  !Array.isArray(card.references)||JSON.stringify(d.p.sources)!==JSON.stringify(card.references))return null;
+  !Array.isArray(card.references)||d.p.sources.length!==card.references.length||d.p.sources.some((r,i)=>r.title!==card.references[i].title||r.url!==card.references[i].url))return null;
  return {id:d.p.id,title:d.p.title[lang],excerpt:d.body,path:card.path,status:d.p.status?.[lang]||'',
   context:d.p.context?.[lang]||'',sources:d.p.sources,limits:card.limits[lang],educationalCard:card.id,
   span:{start:0,end:d.body.length,focus:null}};
