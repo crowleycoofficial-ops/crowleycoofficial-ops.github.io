@@ -1,0 +1,37 @@
+name: ARCHIVA - EUSPA annual accounts 2023
+on:
+  push:
+    branches:
+      - maintenance/archiva-euspa-finance
+    paths:
+      - .github/workflows/archiva-euspa-finance.yml
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire public financial report
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p docs/archiva-euspa
+          cd docs/archiva-euspa
+          url='https://www.euspa.europa.eu/sites/default/files/documents/EUSPA%20Final%20Annual%20Accounts%202023.pdf'
+          curl --fail --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 90 --max-filesize 30000000 --output report.tmp "$url"
+          python -c "from pathlib import Path; p=Path('report.tmp'); b=p.read_bytes(); assert b.startswith(b'%PDF-') and b'%%EOF' in b[-2048:], 'Invalid PDF'"
+          mv report.tmp euspa-annual-accounts-2023.pdf
+          sha256sum euspa-annual-accounts-2023.pdf > SHA256SUMS
+          printf '%s\n' '# EUSPA Annual Accounts 2023' 'Source: © EUSPA 2026' "$url" 'Reproduction terms: https://www.euspa.europa.eu/copyright-notice' > README.md
+      - name: Commit verified original on acquisition branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/archiva-euspa/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'ARCHIVA: preserve EUSPA 2023 annual accounts and SHA-256'
+          git push origin HEAD:refs/heads/maintenance/archiva-euspa-finance
