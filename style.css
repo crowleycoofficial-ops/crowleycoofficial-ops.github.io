@@ -884,3 +884,8 @@ header .lf-nav-toggle:focus-visible,header .lf-nav-group>summary:focus-visible,h
 .public-hero [data-oculus-answer] article{margin:.65rem 0;padding:.65rem 0;border-top:1px solid var(--line);}
 .public-hero [data-oculus-answer] article h3{margin:.15rem 0;font:600 1rem/1.35 system-ui,sans-serif;}
 .public-hero [data-oculus-answer] article blockquote{margin:.5rem 0;overflow-wrap:anywhere;}
+
+.oculus-cognitive-controls{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem;}
+.oculus-cognitive-controls button{font:500 .85rem/1.4 system-ui,sans-serif;min-height:44px;white-space:normal;}
+[data-oculus-synthesis-result]{overflow-wrap:anywhere;}
+[data-oculus-synthesis-result]:not(:empty){border-top:1px solid var(--line);margin-top:.7rem;padding:.7rem 0;font:400 .9rem/1.6 system-ui,sans-serif;}

@@ -141,7 +141,30 @@
   const fr=document.documentElement.lang==='fr',lang=fr?'fr':'en';
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
   const tr=(a,b)=>fr?a:b;
-  let records,last=null,epoch=0,corpusPromise=null;const session=createSession();
+  let records,last=null,epoch=0,corpusPromise=null,worker=null,workerEpoch=0,latestQuestion='';const session=createSession(),cognition=root.OculusCognition,context=cognition?.create();
+  const clear=el.querySelector('[data-oculus-clear]'),synthesize=el.querySelector('[data-oculus-synthesis]'),synthesisOut=el.querySelector('[data-oculus-synthesis-result]');
+  function stopSynthesis(){workerEpoch++;if(worker){worker.terminate();worker=null;}if(synthesisOut)synthesisOut.replaceChildren();if(synthesize){synthesize.hidden=true;synthesize.disabled=false;}}
+  clear?.addEventListener('click',()=>{epoch++;stopSynthesis();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;input.focus();});
+  synthesize?.addEventListener('click',()=>{
+   if(!last?.documents?.length||!synthesisOut)return;
+   if(worker){worker.terminate();worker=null;}
+   const id=++workerEpoch;
+   synthesize.disabled=true;synthesisOut.textContent=tr('Chargement du modèle local… Les questions ne sont pas envoyées à une API de génération.','Loading the local model… Questions are not sent to an inference API.');
+   try{
+    worker=new Worker(new URL('../cognitio/dialogue-worker.js',location.href));
+    worker.onmessage=({data:d})=>{
+     if(d.epoch!==id||id!==workerEpoch)return;
+     if(d.type==='progress'){synthesisOut.textContent=tr('Chargement du modèle local : ','Loading local model: ')+Math.round(d.value)+' %';return;}
+     synthesize.disabled=false;
+     synthesisOut.replaceChildren();
+     const label=document.createElement('p');label.textContent=tr('Synthèse générée expérimentalement · non vérifiée automatiquement. Les numéros désignent les extraits ci-dessus.','Experimental generated synthesis · not automatically verified. Numbers refer to the excerpts above.');
+     const p=document.createElement('p');p.textContent=d.type==='answer'&&d.text?d.text:tr('Synthèse non produite ou citations invalides. Les extraits restent disponibles.','No synthesis produced or invalid citations. The excerpts remain available.');
+     synthesisOut.append(label,p);
+    };
+    worker.onerror=()=>{if(id===workerEpoch){synthesize.disabled=false;synthesisOut.textContent=tr('Modèle local indisponible.','Local model unavailable.');}};
+    worker.postMessage({type:'summarize',epoch:id,lang,question:latestQuestion.slice(0,400),documents:last.documents.slice(0,4).map(x=>({title:x.title,excerpt:x.excerpt.slice(0,1600)}))});
+   }catch{ synthesize.disabled=false;synthesisOut.textContent=tr('Modèle local indisponible.','Local model unavailable.'); }
+  });
   const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
   let manifest;
   async function loadCorpus(){
@@ -166,8 +189,9 @@
    submit.disabled=false;
   }catch{state.textContent=tr('Catalogue indisponible ou intégrité non vérifiée. Les liens directs restent accessibles.','Catalogue unavailable or integrity not verified. Direct links remain available.');return;}
   form.addEventListener('submit',async event=>{
-   event.preventDefault();const q=input.value.trim();if(!q)return;
-   const request=++epoch;read.hidden=true;
+   event.preventDefault();const raw=input.value.trim();if(!raw)return;
+   const q=context?cognition.rewrite(cognition.resolve(context,raw,lang),lang):raw;
+   const request=++epoch;read.hidden=true;stopSynthesis();
    const data=await consoleData;if(request!==epoch)return;
    let response=root.OculusConsole?.respond(q,lang,data.release,data.cards);
    if(!response){
@@ -175,13 +199,15 @@
     if(['unknown','route','book'].includes(basic.state)){
      if(!corpusPromise)corpusPromise=loadCorpus().catch(()=>null);
      const index=await corpusPromise;if(request!==epoch)return;
-     const found=retrieve(index,q,lang,root.LFDocumentary);
+     const lookup=x=>retrieve(index,x,lang,root.LFDocumentary);
+     const found=index&&(cognition?.reasoning(index,q,lang,root.LFDocumentary)||cognition?.compare(q,lang,lookup)||lookup(q));
      response=found||basic;
      if(!index&&basic.state==='unknown')response={text:tr('Le corpus documentaire est indisponible ou non vérifié. Je ne peux pas compléter cette réponse.','The documentary corpus is unavailable or unverified. I cannot complete this answer.'),state:'unavailable',links:[],clip:null};
     }else response=basic;
    }
    if(request!==epoch)return;
-   last=response;out.replaceChildren();
+   last=response;latestQuestion=q;if(context)cognition.remember(context,q,last);out.replaceChildren();
+   if(synthesize)synthesize.hidden=!last.documents?.length;
    el.dataset.oculusState=last.state;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
@@ -191,9 +217,9 @@
     a.href=c.path;a.textContent=c.id+' · '+tr('Lire la source','Read source');
     article.append(title,quote,limit,a);out.append(article);
    }
-   for(const c of last.documents||[]){
+   for(const [i,c] of (last.documents||[]).entries()){
     const article=document.createElement('article'),title=document.createElement('h3'),quote=document.createElement('blockquote'),meta=document.createElement('p'),a=document.createElement('a');
-    title.textContent=c.title;quote.textContent=c.excerpt;meta.textContent=[c.context,c.status].filter(Boolean).join(' · ');
+    title.textContent='['+(i+1)+'] '+c.title;quote.textContent=c.excerpt;meta.textContent=[c.context,c.status].filter(Boolean).join(' · ');
     a.href=c.path;a.textContent=tr('Lire la source','Read source');article.append(title,meta,quote,a);
     if(c.sources.length){const details=document.createElement('details'),summary=document.createElement('summary');summary.textContent=tr('Sources associées','Associated sources');details.append(summary);for(const s of c.sources){const link=document.createElement('a');link.href=s.url;link.textContent=s.title;const p=document.createElement('p');p.append(link);details.append(p);}article.append(details);}
     out.append(article);
