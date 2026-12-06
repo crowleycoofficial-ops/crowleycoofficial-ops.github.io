@@ -9,19 +9,19 @@
       "title": "National Archives and Records Administration Quarterly FOIA Report — FY2023-Q2",
       "document_url": "https://www.archives.gov/files/foia/31231-nara-2023-q2-quarterly-foia-report.pdf",
       "release": "official-publication",
-      "release_evidence": "https://www.archives.gov/foia/reports/quarterly.html",
+      "release_evidence": "https://www.archives.gov/files/foia/31231-nara-2023-q2-quarterly-foia-report.pdf",
       "release_date": null,
-      "decision": "reference-only",
+      "decision": "approved",
       "rights": {
-        "basis": "unknown",
-        "evidence_url": null,
-        "note": "Candidate reference. Title and period derived from the supplied URL; exact edition, release date, reproduction rights, annexes and privacy review remain unverified. No original retrieved."
+        "basis": "public-domain-confirmed",
+        "evidence_url": "https://www.archives.gov/global-pages/privacy.html",
+        "note": "Official NARA-produced statistical report; one-page edition visually reviewed 2026-12-06. No third-party content or personal data visible. Original posting date unknown."
       },
-      "privacy": "pending",
-      "annexes": "pending",
+      "privacy": "cleared",
+      "annexes": "cleared",
       "scope": "historical-administrative",
-      "sha256": null,
-      "bytes": null,
+      "sha256": "1d9307a9c3c6c2eaf253ade8baf917785b1bd24df2fccf621934b7fed2b592ad",
+      "bytes": 87695,
       "review_date": "2026-12-06"
     },
     {
@@ -32,19 +32,19 @@
       "title": "National Archives and Records Administration Quarterly FOIA Report — FY2024-Q1",
       "document_url": "https://www.archives.gov/files/foia/31211-nara-2024-q1-quarterly-foia-report.pdf",
       "release": "official-publication",
-      "release_evidence": "https://www.archives.gov/foia/reports/quarterly.html",
+      "release_evidence": "https://www.archives.gov/files/foia/31211-nara-2024-q1-quarterly-foia-report.pdf",
       "release_date": null,
-      "decision": "reference-only",
+      "decision": "approved",
       "rights": {
-        "basis": "unknown",
-        "evidence_url": null,
-        "note": "Candidate reference. Title and period derived from the supplied URL; exact edition, release date, reproduction rights, annexes and privacy review remain unverified. No original retrieved."
+        "basis": "public-domain-confirmed",
+        "evidence_url": "https://www.archives.gov/global-pages/privacy.html",
+        "note": "Official NARA-produced statistical report; one-page edition visually reviewed 2026-12-06. No third-party content or personal data visible. Original posting date unknown."
       },
-      "privacy": "pending",
-      "annexes": "pending",
+      "privacy": "cleared",
+      "annexes": "cleared",
       "scope": "historical-administrative",
-      "sha256": null,
-      "bytes": null,
+      "sha256": "315f4d3c5e62af2cecf0a1279597a41639de56e0799c3dc9972eaeadbe522494",
+      "bytes": 87845,
       "review_date": "2026-12-06"
     }
   ]
