@@ -33,12 +33,19 @@ function variants(t){
  if(!t.includes(' ')&&t.length>3&&!/\d/.test(t))set.add(t+'s');
  return [...set];
 }
-function exactSentences(s,lang){if(typeof Intl.Segmenter==='function'){return [...new Intl.Segmenter(lang,{granularity:'sentence'}).segment(s)].map(x=>x.segment.trim()).filter(Boolean);}return s.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ö])/u).map(x=>x.trim()).filter(Boolean);}
+function sentenceUnits(s,lang,segmenter){
+ const parts=segmenter?[...segmenter.segment(s)].map(x=>({text:x.segment,start:x.index})):null;
+ const units=[];
+ if(parts){for(const p of parts){const text=p.text.trim();if(text){const start=p.start+p.text.indexOf(text);units.push({text,start,end:start+text.length,terms:counts(concepts(text))});}}}
+ else {let cursor=0;for(const part of s.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ö])/u)){const text=part.trim(),at=s.indexOf(part,cursor);cursor=at+part.length;if(text){const start=at+part.indexOf(text);units.push({text,start,end:start+text.length,terms:counts(concepts(text))});}}}
+ return units;
+}
 function counts(list){const m=new Map();for(const t of list)m.set(t,(m.get(t)||0)+1);return m;}
 function occurrences(map,group){let n=0;for(const t of group)n+=map.get(t)||0;return n;}
 function createIndex(payload,lang='fr'){
  if(payload.schema_version!=='1.0'||payload.mode!=='extractive'||!Array.isArray(payload.passages)||!['fr','en'].includes(lang))throw Error('Invalid corpus');
  const other=lang==='fr'?'en':'fr',postings=new Map(),seen=new Set();
+ const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter(lang,{granularity:'sentence'}):null;
  const docs=payload.passages.map((p,i)=>{
   const title=p.title[lang],body=p.text[lang],context=p.context?.[lang]||'';
   if(typeof p.id!=='string'||seen.has(p.id)||typeof title!=='string'||typeof body!=='string'||!title||!body||!/^[a-z0-9/-]+$/.test(p.route)||!/^[a-z0-9-]*$/.test(p.anchor)||!Array.isArray(p.sources)||p.sources.some(s=>!/^https:\/\//.test(s.url)))throw Error('Invalid passage');
@@ -48,7 +55,8 @@ function createIndex(payload,lang='fr'){
   const secondary={title:counts(p.title[other]===title?[]:concepts(p.title[other])),body:counts(p.text[other]===body?[]:concepts(p.text[other])),context:counts(p.context?.[other]===context?[]:concepts(p.context?.[other]))};
   const terms=new Set([...Object.values(primary),...Object.values(secondary)].flatMap(m=>[...m.keys()]));
   for(const t of terms){let set=postings.get(t);if(!set)postings.set(t,set=new Set());set.add(i);}
-  return {p,title,body,context,head:tokens(title+' '+context),bodyTokens,sentences:exactSentences(body,lang),primary,secondary,terms};
+  const units=sentenceUnits(body,lang,segmenter);
+  return {p,title,body,context,head:tokens(title+' '+context),bodyTokens,sentences:units.map(u=>u.text),units,primary,secondary,terms};
  });
  const avg=docs.reduce((n,d)=>n+d.bodyTokens.length,0)/Math.max(1,docs.length);
  const weight=t=>Math.log(1+(docs.length-(postings.get(t)?.size||0)+.5)/((postings.get(t)?.size||0)+.5));
@@ -122,13 +130,25 @@ function search(index,question,kind='',limit=4,options={}){
  const vr=[...eligible].sort(order('vector')),lr=new Map(eligible.map((x,i)=>[x.d.p.id,i+1])),sr=new Map(vr.map((x,i)=>[x.d.p.id,i+1]));
  for(const x of eligible)x.fused=1/(30+lr.get(x.d.p.id))+.65/(30+sr.get(x.d.p.id));
  eligible.sort(options.lexicalOnly?order('score'):order('fused'));
- const results=eligible.slice(0,Math.min(8,Math.max(1,limit))).map(x=>{
-  const sentenceScores=x.d.sentences.map((s,i)=>({i,score:active.reduce((n,e)=>n+(occurrences(counts(concepts(s)),e.group)>0?e.idf:0),0)}));
+ // Search indexed sentence units within ranked parents; never synthesize or align languages by guess.
+ // The best child is a locator, not an independent document or proof.
+ const evidenceSeen=new Set(),results=[];
+ for(const x of eligible){
+  const key=x.d.p.evidence_key||x.d.p.id;
+  if(evidenceSeen.has(key))continue;
+  const sentenceScores=x.d.units.map((u,i)=>({i,score:active.reduce((n,e)=>n+(occurrences(u.terms,e.group)>0?e.idf:0),0)}));
   const best=sentenceScores.reduce((a,b)=>b.score>a.score?b:a,{i:0,score:-1});
-  const start=Math.max(0,best.i-1),end=Math.min(x.d.sentences.length,best.i+3);
-  const excerpt=x.d.sentences.slice(start,end).join(' ');
-  return {p:x.d.p,excerpt,score:x.score,vectorScore:x.vector,rrfScore:x.fused,matched:x.matched,coverage:x.coverage};
- });
+  // Return a bounded, contiguous window from the actual parent, with exact offsets.
+  // If only title/other language matched, do not claim a precise supporting sentence.
+  const units=x.d.units;
+  const start=Math.max(0,best.i-1),end=Math.min(units.length-1,best.i+1);
+  const from=units[start]?.start??0,to=units[end]?.end??x.d.body.length;
+  const excerpt=x.d.body.slice(from,to);
+  const focus=best.score>0?{start:units[best.i].start,end:units[best.i].end}:null;
+  results.push({p:x.d.p,excerpt,span:{start:from,end:to,focus},score:x.score,vectorScore:x.vector,rrfScore:x.fused,matched:x.matched,coverage:x.coverage});
+  evidenceSeen.add(key);
+  if(results.length>=Math.min(8,Math.max(1,limit)))break;
+ }
  return {status:results[0].coverage<.65?'partial':'matched',results,terms:query,ignored};
 }
 const api={norm,tokens,createIndex,search};
