@@ -10,11 +10,11 @@ const engine=require(enginePath),guide=require(guidePath),cognition=require(cogn
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const digest=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const corpusPath=process.argv[2]||path.join(root,'site/assistant-corpus.json'),out=process.argv[3]||'diagnostica-report.json';
-const questionsPath=path.join(__dirname,'questions.v1.json');
+const questionsPath=process.env.OCULUS_QUESTIONS?path.resolve(process.env.OCULUS_QUESTIONS):path.join(__dirname,'questions.v1.json');
 const payload=read(corpusPath),suite=read(questionsPath),catalogue=read(path.join(root,'catalogue.json'));
 const snapshot=process.env.OCULUS_SNAPSHOT?require('./snapshot.cjs').load(process.env.OCULUS_SNAPSHOT):null;
 const cases=suite.cases,ids=new Set(payload.passages.map(p=>p.id));
-if(ids.size!==payload.passages.length||cases.length!==120||new Set(cases.map(c=>c.id)).size!==120)throw Error('Invalid corpus or suite cardinality');
+if(ids.size!==payload.passages.length||cases.length!==(suite.schema==='oculus.validatio-realis.v1'?60:120)||new Set(cases.map(c=>c.id)).size!==cases.length)throw Error('Invalid corpus or suite cardinality');
 const missing=cases.flatMap(c=>c.expected.filter(id=>!ids.has(id)).map(id=>({case:c.id,id})));
 if(missing.length){console.error(JSON.stringify({missing},null,2));throw Error('Missing qrels: review fixture/corpus mismatch; do not silently drop cases');}
 const clean=s=>String(s||'').replace(/\s+/g,' ').trim();
@@ -68,11 +68,11 @@ async function run(){
    if(c.expected.length)lexical=metric(lexicalIds,c.expected);
   }
   const found=matchDocs(response,c.lang),abstained=!response||abstainState.has(response.state);
-  results.push({...c,resolvedQuestion:plan.q,capability:response?.capability||null,state:response?.state||null,integration:response?.integration||null,abstained,lexical,lexicalIds,lexicalStatus,lexicalMs,dispatchMs,returnedIds:found,unmappedDocumentCount:(response?.documents||[]).length-found.length,end:c.expected.length?metric(found,c.expected,Math.max(1,found.length)):null});
+  results.push({...c,resolvedQuestion:plan.q,capability:response?.capability||null,state:response?.state||null,integration:response?.integration||null,abstained,lexical,lexicalIds,lexicalStatus,lexicalMs,dispatchMs,returnedIds:found,unmappedDocumentCount:(response?.documents||[]).filter(d=>!payload.passages.some(p=>p.route+'/'+(p.anchor?'#'+p.anchor:'')===d.path&&p.title[c.lang]===d.title&&clean(p.text[c.lang]).includes(clean(d.excerpt))&&clean(d.excerpt))).length,end:c.expected.length?metric(found,c.expected,Math.max(1,found.length)):null});
  }
  const byCategory=Object.fromEntries([...new Set(cases.map(c=>c.category))].map(k=>[k,aggregate(results.filter(r=>r.category===k))]));
  const coverage={};for(const p of payload.passages)coverage[p.kind]=(coverage[p.kind]||0)+1;
- const report={schema:'oculus.diagnostica.report.v1',sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),corpusSha256:digest(corpusPath),questionsSha256:digest(questionsPath),codeSha256:Object.fromEntries(['assistant-engine.js','oculus-guide.js','oculus-cognition.js','oculus-console.js'].map(x=>[x,digest(x==='assistant-engine.js'?enginePath:x==='oculus-cognition.js'?cognitionPath:x==='oculus-guide.js'?guidePath:path.join(root,x))])),runtime:{node:process.version,platform:process.platform,arch:process.arch,cpu:os.cpus()[0]?.model},snapshotDigests:snapshot?.digests||null,scope:snapshot?'Node; verified EXPANSIO graph and memory; no browser, generative model or live verification':'Node; corpus ranking and dispatcher without semantic snapshot/model/live verification',qrels:'minimum known supporting passages, not exhaustive; precision is a lower bound, recall/nDCG measured against known labels only',coverage,initMs:init,overall:aggregate(results),byCategory,results};
+ const report={schema:'oculus.diagnostica.report.v1',sourceCommit:execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),corpusSha256:digest(corpusPath),questionsSha256:digest(questionsPath),codeSha256:Object.fromEntries(['assistant-engine.js','oculus-guide.js','oculus-cognition.js','oculus-console.js'].map(x=>[x,digest(x==='assistant-engine.js'?enginePath:x==='oculus-cognition.js'?cognitionPath:x==='oculus-guide.js'?guidePath:path.join(root,x))])),runtime:{node:process.version,platform:process.platform,arch:process.arch,cpu:os.cpus()[0]?.model},snapshotDigests:snapshot?.digests||null,suiteSchema:suite.schema,scope:snapshot?'Node; verified EXPANSIO graph and memory; no browser, generative model or live verification':'Node; corpus ranking and dispatcher without semantic snapshot/model/live verification',qrels:'minimum known supporting passages, not exhaustive; precision is a lower bound, recall/nDCG measured against known labels only',coverage,initMs:init,overall:aggregate(results),byCategory,results};
  fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify({corpusSha256:report.corpusSha256,coverage,overall:report.overall,byCategory},null,2));
 }
