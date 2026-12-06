@@ -157,25 +157,33 @@ function highlightExcerpt(node,excerpt,span){
   const clear=el.querySelector('[data-oculus-clear]'),synthesize=el.querySelector('[data-oculus-synthesis]'),synthesisOut=el.querySelector('[data-oculus-synthesis-result]');
   function stopSynthesis(){workerEpoch++;if(worker){worker.terminate();worker=null;}if(synthesisOut)synthesisOut.replaceChildren();if(synthesize){synthesize.hidden=true;synthesize.disabled=false;}}
   clear?.addEventListener('click',()=>{epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopSynthesis();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
-  synthesize?.addEventListener('click',()=>{
+  synthesize?.addEventListener('click',async()=>{
    if(!last?.documents?.length||!synthesisOut)return;
    if(worker){worker.terminate();worker=null;}
    const id=++workerEpoch;
+   const documents=last.documents.slice(0,4).map(x=>({title:x.title,excerpt:x.excerpt.slice(0,1600)}));
+   const question=latestQuestion.slice(0,400);
    synthesize.disabled=true;synthesisOut.textContent=tr('Chargement du modèle local… Les questions ne sont pas envoyées à une API de génération.','Loading the local model… Questions are not sent to an inference API.');
    try{
+    await import(new URL('../cognitio/intelligentia.js',location.href).href);
+    if(id!==workerEpoch)return;
+    if(!root.Intelligentia)throw Error('Selection verifier unavailable');
     worker=new Worker(new URL('../cognitio/dialogue-worker.js',location.href));
     worker.onmessage=({data:d})=>{
      if(d.epoch!==id||id!==workerEpoch)return;
      if(d.type==='progress'){synthesisOut.textContent=tr('Chargement du modèle local : ','Loading local model: ')+Math.round(d.value)+' %';return;}
      synthesize.disabled=false;
      synthesisOut.replaceChildren();
-     const label=document.createElement('p');label.textContent=tr('Synthèse générée expérimentalement · non vérifiée automatiquement. Les numéros désignent les extraits ci-dessus.','Experimental generated synthesis · not automatically verified. Numbers refer to the excerpts above.');
-     const p=document.createElement('p');p.textContent=d.type==='answer'&&d.text?d.text:tr('Synthèse non produite ou citations invalides. Les extraits restent disponibles.','No synthesis produced or invalid citations. The excerpts remain available.');
-     synthesisOut.append(label,p);
+     const label=document.createElement('p');label.textContent=tr('Sélection expérimentale de phrases originales par Qwen. La provenance textuelle est vérifiée ; la pertinence et la vérité scientifique ne sont pas garanties.','Experimental Qwen selection of original sentences. Textual provenance is verified; relevance and scientific truth are not guaranteed.');
+     synthesisOut.append(label);
+     const selected=d.type==='answer'?root.Intelligentia.verifySelection(d.ids,documents,lang):null;
+     if(!selected){const p=document.createElement('p');p.textContent=tr('Sélection non produite ou invalide. Les extraits restent disponibles.','No valid selection produced. Original excerpts remain available.');synthesisOut.append(p);}
+     else for(const row of selected){const p=document.createElement('blockquote');p.textContent='['+row.doc+'] '+row.quote;synthesisOut.append(p);}
+     worker?.terminate();worker=null;
     };
     worker.onerror=()=>{if(id===workerEpoch){synthesize.disabled=false;synthesisOut.textContent=tr('Modèle local indisponible.','Local model unavailable.');}};
-    worker.postMessage({type:'summarize',epoch:id,lang,question:latestQuestion.slice(0,400),documents:last.documents.slice(0,4).map(x=>({title:x.title,excerpt:x.excerpt.slice(0,1600)}))});
-   }catch{ synthesize.disabled=false;synthesisOut.textContent=tr('Modèle local indisponible.','Local model unavailable.'); }
+    worker.postMessage({type:'summarize',epoch:id,lang,question,documents});
+   }catch{ if(id===workerEpoch){synthesize.disabled=false;synthesisOut.textContent=tr('Modèle local indisponible.','Local model unavailable.');} }
   });
   const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
   let manifest,semanticPromise;
