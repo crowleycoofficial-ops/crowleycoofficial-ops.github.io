@@ -6,12 +6,13 @@ from html import escape
 import hashlib, json, re, shutil, subprocess, tempfile
 from collections import defaultdict, Counter
 from archive_policy import admission
+from archiva_provenance import load as load_provenance, official_admission
 
 SCHEMA = '1.0'
 ASSET = 'technical-library'
 PUBLIC_BUDGET = 850 * 1024**2
 REPO = 'https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io'
-FIELDS = ('title', 'author', 'language', 'edition', 'version', 'date', 'provenance', 'license', 'work_id', 'description', 'publication_status', 'approved_sha256', 'rights_class', 'rights_basis', 'rights_review', 'sensitive_data_review', 'official_release')
+FIELDS = ('title', 'author', 'language', 'edition', 'version', 'date', 'provenance', 'license', 'work_id', 'description', 'publication_status', 'approved_sha256', 'rights_class', 'rights_basis', 'rights_review', 'sensitive_data_review', 'official_release', 'archive_record_id')
 
 def sha(path):
     digest = hashlib.sha256()
@@ -111,6 +112,7 @@ def build(root, out):
             raise ValueError('Unexpected symlink in generated archive')
         shutil.rmtree(target)
     target.mkdir(parents=True)
+    registry = load_provenance(root)
     groups = defaultdict(list)
     withheld = 0
     decisions = Counter()
@@ -126,6 +128,8 @@ def build(root, out):
         meta = metadata(path, source)
         # Admission precedes extraction, cache reuse, original copy and index.
         decision = admission(meta, digest)
+        if decision == 'full-text' and meta['rights_class'] == 'official-public-record' and not official_admission(meta, digest, path.stat().st_size, registry):
+            decision = 'provenance-review-required'
         decisions[decision] += 1
         if decision != 'full-text':
             withheld += 1
