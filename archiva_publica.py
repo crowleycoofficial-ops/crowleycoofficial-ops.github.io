@@ -15,6 +15,10 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "nasa-apollo11-debrief-history":("https://nasa.gov/wp-content/uploads/static/history/alsj/a11/a11tecdbrf.html","US","bibliographic-reference"),
+    "usra-apollo17-science-debrief":("https://repository.hou.usra.edu/handle/20.500.11753/1779","US","bibliographic-reference"),
+    "nasa-study-announcement-2023":("https://www.nasa.gov/news-release/update-nasa-shares-uap-independent-study-report-names-director/","US","bibliographic-reference"),
+    "cnes-geipan-history":("https://www.geipan.fr/fr/histoire-du-geipan","FR","bibliographic-reference"),
     "nasa-history-transcripts":("https://www.nasa.gov/history/mission-transcripts-mercury-gemini-and-apollo/","US","catalogue"),
     "keech-2017":("https://www.ornl.gov/publication/thickness-dependent-domain-wall-reorientation-7030-lead-magnesium-niobate-lead-titanate","US","bibliographic-reference"),
     "aytug-2005-bibliography":("https://cir.nii.ac.jp/crid/1370579811722836240","JP","bibliographic-reference"),

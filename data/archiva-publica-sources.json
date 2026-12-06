@@ -393,6 +393,62 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "nasa-apollo11-debrief-history",
+      "institution": "NASA History Office",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://nasa.gov/wp-content/uploads/static/history/alsj/a11/a11tecdbrf.html",
+      "label": {
+        "fr": "Apollo 11 Technical Crew Debriefing, 31 juillet 1969 — édition historique NASA, fichier du notebook non comparé",
+        "en": "Apollo 11 Technical Crew Debriefing, July 31, 1969 — NASA historical edition, notebook file not compared"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "usra-apollo17-science-debrief",
+      "institution": "Universities Space Research Association / Lunar and Planetary Institute",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://repository.hou.usra.edu/handle/20.500.11753/1779",
+      "label": {
+        "fr": "Apollo 17 Crew Debriefing for Science, 8 janvier 1973 — notice d'archive, fichier du notebook non comparé",
+        "en": "Apollo 17 Crew Debriefing for Science, January 8, 1973 — archival record, notebook file not compared"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "nasa-study-announcement-2023",
+      "institution": "NASA",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://www.nasa.gov/news-release/update-nasa-shares-uap-independent-study-report-names-director/",
+      "label": {
+        "fr": "Communiqué de publication du rapport du groupe scientifique indépendant, 14 septembre 2023 — document associé, non le rapport",
+        "en": "Independent study report publication announcement, September 14, 2023 — related communication, not the report"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "cnes-geipan-history",
+      "institution": "CNES / GEIPAN",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://www.geipan.fr/fr/histoire-du-geipan",
+      "label": {
+        "fr": "Du GEPAN au GEIPAN — histoire institutionnelle, source associée",
+        "en": "From GEPAN to GEIPAN — institutional history, related source"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
