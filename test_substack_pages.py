@@ -11,6 +11,13 @@ class SubstackTests(unittest.TestCase):
         for markup in ('<script>alert(1)</script>', '<img src="https://example.com/image.png">', '<a href="javascript:alert(1)">x</a>', '<p onclick="x()">text</p>'):
             with self.assertRaises(ValueError):
                 full.sanitize(markup)
+    def test_documentary_index(self):
+        import substack_index as idx
+        text,images,links=idx.extract('<p>Artificial intelligence</p><p>Second paragraph</p><a href="https://doi.org/10.1/example">Reference</a>')
+        self.assertIn('Second paragraph',text)
+        self.assertEqual(idx.reference(links[0])['kind'],'doi')
+        self.assertEqual(' '.join(idx.chunks(text,12)), ' '.join(text.split()))
+        self.assertIn('ai',idx.topics('Artificial intelligence','',text))
     def test_historical_seed(self):
         import pathlib
         path = pathlib.Path(__file__).parent / "data" / "substack-archive.json"

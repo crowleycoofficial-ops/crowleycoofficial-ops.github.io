@@ -9,3 +9,7 @@ Tests: python3 -m unittest -v test_substack_pages.py. Refresh: python3 substack_
 ## Full public HTML import
 
 Upload the prepared `substack-public.zip` to `data/substack-public.zip` on the feature branch. The filtered package contains only the 71 public HTML fragments and their checksum manifest. It excludes subscribers and drafts, active widgets and scripts. The build verifies IDs, provenance, SHA-256, file list, size limits and a strict HTML allowlist. It preserves original-language text and references, loads public image URLs lazily, and links to external video and original audio rather than embedding active third-party players. No arbitrary external document download occurs. References are not locally archived binaries. Full bodies are not added to the assistant corpus automatically. Review publication rights and content before merging.
+
+## Documentary phase
+
+Public original-language full-text search, deterministic multi-topic classification, assistant passage indexing, and a provenance-preserving MINERS metadata exchange. Topic-based book associations are suggestions, not citations. DOI/link matches and external references are labelled separately. Substack mirrors use original publisher canonicals and are excluded from the local sitemap; bilingual collection hubs remain indexable. No independent review is asserted.

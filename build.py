@@ -12,6 +12,7 @@ import book_pages
 import note_pages
 import substack_pages
 import substack_full
+import substack_index
 import lab_cases
 import discovery
 import research_pages
@@ -54,6 +55,9 @@ craft_seo.prepare(root,out,craft)
 heritage=craft_heritage.prepare(out,craft)
 history=craft_pages.load_history(root,craft)
 research=research_pages.load(root)
+substack_rows=substack_index.build(substack,substack_bodies,research,data['books'])
+data['substack_rows']=substack_rows
+substack_index.publish(out,substack_rows)
 config=json.loads((root/'portal.json').read_text()); motto=config['motto']; sections=config['sections']; projects=config['projects']
 def h(s):return html.escape(str(s),quote=True)
 def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
@@ -72,7 +76,7 @@ for verification in root.glob('google*.html'):
  if re.fullmatch(r'google[0-9a-f]+[.]html',verification.name):
   assert verification.read_text().strip()=='google-site-verification: '+verification.name
   (out/verification.name).write_bytes(verification.read_bytes())
-for asset in ['style.css','forge.svg','oculus-guide.js','oculus-console.js','oculus-cognition.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js','favicon.svg']:(out/asset).write_bytes((root/asset).read_bytes())
+for asset in ['style.css','forge.svg','oculus-guide.js','oculus-console.js','oculus-cognition.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js','favicon.svg','substack-search.js']:(out/asset).write_bytes((root/asset).read_bytes())
 (out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
 urls.extend(observatorium_pages.publish(root,out,base))
 materia.publish(out)
@@ -197,13 +201,18 @@ for l in langs:
  s='notes/substack'; d=out/l/s
  title='Publications Substack' if fr else 'Substack publications'
  desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
- page(l,s,title,desc,intro(l,title,desc)+substack_pages.render_index(l,substack,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
- for article in substack:
+ page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ for article,row in zip(substack,substack_rows):
   s=substack_pages.route(article); d=out/l/s
   title=article['title']; desc=substack_pages.description(article)
   schema={'@type':'WebPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'BlogPosting','headline':title,'url':article['url'],'author':{'@id':identity}}}
   if article['date']:schema['mainEntity']['datePublished']=article['date']
-  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_bodies.get(article['id'])),[schema])
+  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_bodies.get(article['id']))+substack_index.related(l,row,d,local,research,data['books']),[schema])
+  # Both interfaces show the same original article; prefer the original publisher as canonical.
+  target=d/'index.html'; markup=target.read_text(encoding='utf-8')
+  markup=markup.replace(f'<link rel="canonical" href="{h(url(l,s))}">',f'<link rel="canonical" href="{h(article["url"])}">')
+  markup=re.sub(r'<link rel="alternate" hreflang="(?:fr|en|x-default)"[^>]+>','',markup)
+  target.write_text(markup,encoding='utf-8')
  s='notes/lab'; d=out/l/s
  title='Laboratoire numérique' if fr else 'Digital laboratory'
  desc='Bancs de calcul reproductibles, entrées et résultats de référence.' if fr else 'Reproducible computational checks, inputs and reference results.'
@@ -229,9 +238,10 @@ for l in langs:
  (out/l/'miners').mkdir(parents=True,exist_ok=True)
  source=(root/l/'miners'/'index.html').read_text(encoding='utf-8')
  body=source.split('<main>',1)[1].split('</main>',1)[0]
+ body+=f'<section class="section"><h2>Substack / corpus éditorial</h2><p><a href="{h(local(out/l/"miners","substack-miners.json"))}">MINERS · JSON</a> · <a href="{h(local(out/l/"miners",l+"/notes/substack"))}">Substack</a></p></section>'
  page(l,'miners','MINERS','MAGNUM OPUS v22.0',body,[{'@type':'WebPage','url':url(l,'miners'),'inLanguage':l}])
 with (out/'llms.txt').open('a',encoding='utf-8') as stream:
- stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n')
+ stream.write('\n## Substack editorial records\n- [FR]('+url('fr','notes/substack')+')\n- [EN]('+url('en','notes/substack')+')\n- [JSON]('+base+'substack.json)\n- [Corpus]('+base+'substack-corpus.json)\n- [MINERS exchange]('+base+'substack-miners.json)\n')
 note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpus,urls,base)
 craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
@@ -251,6 +261,7 @@ ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns); 
 image_ns='http://www.google.com/schemas/sitemap-image/1.1'; ET.register_namespace('image',image_ns)
 gallery_images={url(l,'craft/gallery/'+t['slug']):[base+a['_seo']['path'] for a in t['portfolio']] for l in langs for t in craft_pages.portfolio_packs.gallery_categories(craft) if t.get('portfolio')}
 for u in [base]+urls:
+ if '/notes/substack/substack-' in u:continue  # syndicated copies canonicalize to the original
  entry=ET.SubElement(tree,'{'+ns+'}url'); ET.SubElement(entry,'{'+ns+'}loc').text=u
  for img in gallery_images.get(u,[]):
   ET.SubElement(ET.SubElement(entry,'{'+image_ns+'}image'),'{'+image_ns+'}loc').text=img

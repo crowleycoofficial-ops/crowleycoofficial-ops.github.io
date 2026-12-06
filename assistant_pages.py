@@ -1,5 +1,6 @@
 """Build the public, extractive documentary assistant corpus."""
 import json,re
+import substack_index
 from html import escape as h
 
 def write_corpus(out,craft,history,research,data,profile=None):
@@ -42,6 +43,10 @@ def write_corpus(out,craft,history,research,data,profile=None):
             add(n['id'].lower()+'-'+str(i),'note',s['title'],s['text'],'notes/'+n['slug'],'part-'+str(i),[n['sources'][j-1] for j in s['refs']],status={'fr':'Synthèse éditoriale','en':'Editorial synthesis'},context=n['title'])
     for x in data.get('substack',[]):
         add(x['id'],'note',{'fr':x['title'],'en':x['title']},{'fr':x['description'] or x['title'],'en':x['description'] or x['title']},'notes/substack/'+x['id'],sources=[{'title':'Substack — original','url':x['url']}],status={'fr':'Notice éditoriale Substack ; non vérifiée indépendamment','en':'Substack editorial record; not independently verified'},context={'fr':'François Mathieu · extrait original','en':'François Mathieu · original-language excerpt'})
+    # Full-text passages preserve original language; no translation is asserted.
+    for x in data.get('substack_rows',[]):
+        for i,chunk in enumerate(substack_index.chunks(x['text']),1):
+            add(x['id']+'-body-'+str(i),'substack',{'fr':x['title'],'en':x['title']},{'fr':chunk,'en':chunk},x['route'],sources=[{'title':'Substack — original','url':x['url']}],status={'fr':'Texte éditorial original ; non vérifié indépendamment','en':'Original editorial text; not independently verified'},context={'fr':'François Mathieu · texte dans sa langue originale','en':'François Mathieu · original-language text'})
     assert len({p['id'] for p in passages})==len(passages)
     payload=dict(schema_version='1.0',corpus_version=history['version'],mode='extractive',passages=passages)
     (out/'assistant-corpus.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -52,7 +57,7 @@ def render(l,local,d):
     title='Assistant documentaire' if fr else 'Documentary assistant'
     examples=['Que documente le dossier Carter 333 ?','Comment la taillanderie de Sheffield était-elle organisée ?','Quelle est la portée de la borne de Landauer dans AGI Lux Ferox ?','Que sait-on du Sutra du Diamant ?'] if fr else ['What does Carter file 333 document?','How was the Sheffield tool industry organised?','What is the scope of the Landauer bound in AGI Lux Ferox?','What is known about the Diamond Sutra?']
     chips=''.join(f'<button type="button" class="button ghost" data-example="{h(x)}">{h(x)}</button>' for x in examples)
-    labels=[('','Tous les domaines' if fr else 'All domains'),('profile','Parcours de l’auteur' if fr else 'Author background'),('history','Histoire des métiers' if fr else 'Craft history'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)'),('note','Notes éditoriales' if fr else 'Editorial notes')]
+    labels=[('','Tous les domaines' if fr else 'All domains'),('profile','Parcours de l’auteur' if fr else 'Author background'),('history','Histoire des métiers' if fr else 'Craft history'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)'),('note','Notes éditoriales' if fr else 'Editorial notes'),('substack','Articles Substack' if fr else 'Substack articles')]
     opts=''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in labels)
     note='Mode documentaire extractif : recherche classée et extraits textuels exacts, sans modèle génératif. Corpus public uniquement. Les sources citées sont celles du dossier ; elles ne sont pas consultées en direct.' if fr else 'Extractive documentary mode: ranked retrieval and exact text excerpts, without a generative model. Public corpus only. Cited sources come from the dossier; they are not retrieved live.'
     return f'''<section class="section assistant-shell" data-assistant data-corpus="{h(local(d,'assistant-corpus.json'))}" data-manifest="{h(local(d,'data-manifest.json'))}" data-root="{h(local(d,l))}">
