@@ -603,6 +603,20 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "uk-gnosis-spa0063",
+      "institution": "UK Parliament / Global Network on Sustainability in Space",
+      "country": "GB",
+      "kind": "bibliographic-reference",
+      "url": "https://committees.parliament.uk/writtenevidence/140526/html/",
+      "label": {
+        "fr": "Global Network on Sustainability in Space — contribution parlementaire SPA0063, publiée le 16 juin 2025 (version HTML officielle)",
+        "en": "Global Network on Sustainability in Space — written evidence SPA0063, published June 16, 2025 (official HTML edition)"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
