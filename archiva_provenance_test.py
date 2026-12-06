@@ -53,6 +53,13 @@ class ProvenanceTests(unittest.TestCase):
     def test_invalid_date(self):
         x=fixture();x["release_date"]="2026-01-01"
         with self.assertRaises(ValueError):self.validate(x)
+    def test_unknown_posting_date_requires_direct_official_evidence(self):
+        x=fixture();x.update(release="official-publication",release_date=None)
+        with self.assertRaises(ValueError):self.validate(x)
+        x["release_evidence"]=x["document_url"]
+        self.assertIn(x["id"],self.validate(x))
+        x["release"]="public-foia-release"
+        with self.assertRaises(ValueError):self.validate(x)
     def test_missing_hash(self):
         x=fixture();x.update(sha256=None,bytes=None)
         with self.assertRaises(ValueError):self.validate(x)
