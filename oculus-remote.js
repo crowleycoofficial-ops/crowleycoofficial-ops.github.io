@@ -12,8 +12,8 @@ const own=(o,k)=>typeof k==='string'&&Object.hasOwn(o,k);
 function eligible(question){
  return typeof question==='string'&&question.trim().length>0&&question.length<=180;
 }
-function healthOK(h){
- return h?.service==='oculus-nexus'&&h.version==='0.6.0'&&h.remoteConfigured===true&&h.gatewayReady===true&&h.availability==='configuration-only'&&Array.isArray(h.candidates)&&h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified');
+function healthOK(h,mode='documentary'){
+ return h?.service==='oculus-nexus'&&(h.version==='0.6.0'&&mode==='documentary'||h.version==='0.7.0'&&Array.isArray(h.modes)&&h.modes.includes(mode))&&h.remoteConfigured===true&&h.gatewayReady===true&&h.availability==='configuration-only'&&Array.isArray(h.candidates)&&h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified');
 }
 function draftOK(d,lang){
  if(!['fr','en'].includes(lang)||d?.mode!=='draft'||d.status!=='unverified-draft'||d.displayAsVerified!==false||d.candidate!==CANDIDATE||d.audit?.semanticVerification!==false||!Array.isArray(d.sources)||!d.sources.length||d.sources.length>6||!Array.isArray(d.claims)||!d.claims.length||d.claims.length>12)return false;
@@ -23,6 +23,9 @@ function draftOK(d,lang){
   ids.add(s.id);
  }
  return d.claims.every(c=>c&&typeof c.text==='string'&&c.text.trim()&&c.text.length<=1000&&Array.isArray(c.citations)&&c.citations.length>0&&c.citations.length<=6&&c.citations.every(id=>ids.has(id)));
+}
+function generalOK(d){
+ return d?.mode==='general'&&d.status==='model-generated'&&d.displayAsVerified===false&&d.candidate===CANDIDATE&&typeof d.answer==='string'&&d.answer.trim().length>0&&d.answer.length<=14000&&typeof d.truncated==='boolean'&&!Object.hasOwn(d,'sources')&&!Object.hasOwn(d,'claims');
 }
 async function boundedJSON(res,max){
  if(!res.body)throw Error('response');
@@ -36,8 +39,8 @@ const knownReasons=new Set(['insufficient-evidence','abstention','quota','disabl
 function failure(reason,stage,http){
  return {mode:'local',reason,stage,...(Number.isInteger(http)&&http>=100&&http<=599?{http}:{})};
 }
-async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progress=()=>{}}={}){
- if(!eligible(question)||!['fr','en'].includes(lang)||typeof challenge!=='function')return failure('invalid-request','input');
+async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progress=()=>{},mode='documentary'}={}){
+ if(!['documentary','general'].includes(mode)||!eligible(question)||!['fr','en'].includes(lang)||typeof challenge!=='function')return failure('invalid-request','input');
  const opts={credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'};
  let stage='health',http;
  const advance=value=>{stage=value;http=undefined;progress(value);};
@@ -47,7 +50,8 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   http=h.status;
   if(!h.ok)return failure('health-http',stage,http);
   let health;try{health=await boundedJSON(h,8192);}catch{return failure('health-format',stage,http);}
-  if(!healthOK(health))return failure('inactive',stage,http);
+  if(mode==='general'&&healthOK(health,'documentary')&&!healthOK(health,'general'))return failure('mode-unavailable',stage,http);
+  if(!healthOK(health,mode))return failure('inactive',stage,http);
   if(signal.aborted)return failure('cancelled',stage);
   advance('challenge');
   let token;try{token=await challenge(signal);}catch(e){
@@ -58,7 +62,7 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   if(signal.aborted)return failure('cancelled',stage);
   if(typeof token!=='string'||!token.length||token.length>2048)return failure('challenge',stage);
   advance('draft');
-  const response=await fetcher(WORKER+'/v1/draft',{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])});
+  const response=await fetcher(WORKER+(mode==='general'?'/v1/general':'/v1/draft'),{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])});
   http=response.status;
   // A non-2xx Worker JSON response (notably challenge HTTP 403) still has
   // a useful fixed reason. Never display arbitrary response bodies.
@@ -67,12 +71,12 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   catch{return failure(response.ok?'draft-format':'draft-http',stage,http);}
   if(data?.mode==='local'&&knownReasons.has(data.reason))return failure(data.reason,stage,http);
   if(!response.ok)return failure('draft-http',stage,http);
-  if(!draftOK(data,lang))return failure(data?.mode==='draft'?'draft-rejected':'unavailable',stage,http);
+  if(!(mode==='general'?generalOK(data):draftOK(data,lang)))return failure(['draft','general'].includes(data?.mode)?'draft-rejected':'unavailable',stage,http);
   advance('received');
   return data;
  }catch(e){return failure(signal?.aborted?'cancelled':e?.name==='TimeoutError'?'timeout':'network',stage,http);}
 }
-const api={eligible,healthOK,draftOK,requestDraft,WORKER,SITE_KEY};
+const api={eligible,healthOK,draftOK,generalOK,requestDraft,WORKER,SITE_KEY};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
 let loadPromise;
 function challengeError(reason,code){
@@ -106,10 +110,11 @@ function loadTurnstile(){
 }
 function mount(el,lang){
  const box=el.querySelector('[data-oculus-remote]');if(!box)return null;
- const fr=lang==='fr',tr=(a,b)=>fr?a:b,btn=box.querySelector('[data-remote-run]'),preview=box.querySelector('[data-remote-question]'),status=box.querySelector('[data-remote-status]'),result=box.querySelector('[data-remote-result]'),host=box.querySelector('[data-remote-challenge]');
- let question=null,controller=null,widget=null,epoch=0;
+ const fr=lang==='fr',tr=(a,b)=>fr?a:b,btn=box.querySelector('[data-remote-run]'),generalBtn=box.querySelector('[data-remote-general]'),preview=box.querySelector('[data-remote-question]'),status=box.querySelector('[data-remote-status]'),result=box.querySelector('[data-remote-result]'),host=box.querySelector('[data-remote-challenge]');
+ let question=null,controller=null,widget=null,epoch=0;const attempted=new Set();
+ const updateButtons=()=>{btn.disabled=!!controller||attempted.has('documentary');if(generalBtn)generalBtn.disabled=!!controller||attempted.has('general');};
  const remove=()=>{if(widget!==null){try{root.turnstile?.remove(widget);}catch{}widget=null;}host.replaceChildren();};
- function reset(){epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();btn.disabled=false;}
+ function reset(){epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();attempted.clear();updateButtons();}
  function offer(raw){if(raw===question&&!box.hidden)return;reset();if(!eligible(raw))return;question=raw;preview.textContent=raw;box.hidden=false;}
  async function token(signal){
   const turnstile=await loadTurnstile();if(signal.aborted)throw Error('cancelled');
@@ -132,27 +137,34 @@ function mount(el,lang){
   });
  }
  function render(d){
+  if(d.mode==='general'){
+   const label=document.createElement('p');label.textContent=tr('GPT-OSS-120B · connaissances générales','GPT-OSS-120B · general knowledge');result.append(label);
+   const body=document.createElement('div');body.className='oculus-general-answer';body.textContent=d.answer;result.append(body);
+   if(d.truncated){const end=document.createElement('p');end.textContent=tr('Réponse limitée par le budget de génération.','Response limited by generation budget.');result.append(end);}return;
+  }
   const label=document.createElement('p');label.textContent=tr('Synthèse expérimentale GPT-OSS-120B · références contrôlées, exactitude scientifique non vérifiée.','Experimental GPT-OSS-120B synthesis · references checked, scientific accuracy unverified.');result.append(label);
   const list=document.createElement('ol');for(const c of d.claims){const li=document.createElement('li');li.textContent=c.text+' ['+c.citations.join(', ')+']';list.append(li);}result.append(list);
   const heading=document.createElement('h4');heading.textContent=tr('Sources et limites','Sources and limitations');result.append(heading);
   for(const s of d.sources){const p=document.createElement('p'),a=document.createElement('a');a.href=s.url;a.textContent=s.id+' · '+s.title+' · v'+s.version;p.append(a,document.createTextNode(' — '+s.limits));result.append(p);}
  }
- btn.addEventListener('click',async()=>{
-  if(!question||btn.disabled)return;
-  const id=++epoch,q=question;controller=new AbortController();const signal=controller.signal;btn.disabled=true;result.replaceChildren();status.textContent=tr('Vérification de la passerelle…','Checking gateway…');
+ async function run(mode){
+  if(!question||controller||attempted.has(mode))return;
+  attempted.add(mode);
+  const id=++epoch,q=question;controller=new AbortController();const signal=controller.signal;updateButtons();result.replaceChildren();status.textContent=tr('Vérification de la passerelle…','Checking gateway…');
   const stages={
    health:tr('1/3 · Vérification de la passerelle…','1/3 · Checking gateway…'),
    challenge:tr('2/3 · Validation Turnstile…','2/3 · Turnstile verification…'),
    draft:tr('3/3 · Requête envoyée au Worker, en attente de réponse…','3/3 · Request sent to Worker, awaiting response…'),
-   received:tr('Réponse reçue et références contrôlées.','Response received and references checked.')
+   received:mode==='general'?tr('Réponse reçue.','Response received.'):tr('Réponse reçue et références contrôlées.','Response received and references checked.')
   };
-  const data=await requestDraft(q,lang,{signal,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
+  const data=await requestDraft(q,lang,{signal,mode,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
   if(id!==epoch||signal.aborted)return;
-  remove();controller=null;
-  if(data.mode==='draft'){render(data);status.textContent=tr('Synthèse disponible · réponse locale conservée.','Synthesis available · local answer preserved.');}
+  remove();controller=null;updateButtons();
+  if(data.mode==='draft'||data.mode==='general'){render(data);status.textContent=tr('Réponse disponible.','Answer available.');}
   else {
    const messages={
-    'insufficient-evidence':tr('Le corpus neuronal ne contient pas assez de sources pertinentes.','The neural corpus has insufficient relevant sources.'),
+    'insufficient-evidence':tr('Aucune source pertinente. Utilise le mode général.','No relevant source. Use general mode.'),
+    'mode-unavailable':tr('Le mode général n’est pas encore déployé sur la passerelle.','General mode is not yet deployed on the gateway.'),
     'abstention':tr('Le modèle ne peut pas étayer une synthèse avec les sources disponibles.','The model cannot substantiate a synthesis with the available sources.'),
     'quota':tr('Quota gratuit atteint. Aucun nouvel appel automatique.','Free quota reached. No automatic retry.'),
     'inactive':tr('Passerelle inactive ou politique de gratuité expirée.','Gateway inactive or free-tier policy expired.'),
@@ -178,8 +190,10 @@ function mount(el,lang){
    };
    status.textContent=(messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
   }
-  // One explicit attempt per displayed question; no retries.
- });
+  // One explicit attempt per mode and displayed question; no automatic retry.
+ }
+ btn.addEventListener('click',()=>run('documentary'));
+ generalBtn?.addEventListener('click',()=>run('general'));
  return {reset,offer};
 }
 root.OculusRemote={...api,mount};
