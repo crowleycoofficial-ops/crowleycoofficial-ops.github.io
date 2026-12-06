@@ -351,6 +351,48 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "nasa-history-transcripts",
+      "institution": "NASA History",
+      "country": "US",
+      "kind": "catalogue",
+      "url": "https://www.nasa.gov/history/mission-transcripts-mercury-gemini-and-apollo/",
+      "label": {
+        "fr": "Répertoire historique des transcriptions Mercury, Gemini et Apollo (source associée, éditions des notebooks non confirmées)",
+        "en": "Mercury, Gemini and Apollo historical mission transcript directory (related source, notebook editions not confirmed)"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "keech-2017",
+      "institution": "Oak Ridge National Laboratory / Wiley",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://www.ornl.gov/publication/thickness-dependent-domain-wall-reorientation-7030-lead-magnesium-niobate-lead-titanate",
+      "label": {
+        "fr": "R. Keech et al. — Thickness-dependent domain wall reorientation in 70/30 lead magnesium niobate-lead titanate thin films (2017), DOI 10.1111/jace.14927",
+        "en": "R. Keech et al. — Thickness-dependent domain wall reorientation in 70/30 lead magnesium niobate-lead titanate thin films (2017), DOI 10.1111/jace.14927"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "aytug-2005-bibliography",
+      "institution": "CiNii Research",
+      "country": "JP",
+      "kind": "bibliographic-reference",
+      "url": "https://cir.nii.ac.jp/crid/1370579811722836240",
+      "label": {
+        "fr": "T. Aytug et al. — Enhancement of flux pinning and critical currents in YBa2Cu3O7-δ films by nanoscale iridium pretreatment of substrate surfaces (2005), Journal of Applied Physics 98, 114309",
+        "en": "T. Aytug et al. — Enhancement of flux pinning and critical currents in YBa2Cu3O7-δ films by nanoscale iridium pretreatment of substrate surfaces (2005), Journal of Applied Physics 98, 114309"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
