@@ -7,10 +7,42 @@ const path='notes/metrologie-incertitudes/#part-2', id='lf-not-013-2';
 const health={service:'oculus-nexus',version:'0.6.0',remoteConfigured:true,gatewayReady:true,availability:'configuration-only',candidates:[{id:'groq-gpt-oss',model:'openai/gpt-oss-120b',state:'configured-unverified'}]};
 const source={id,title:'Example',url:'https://crowleycoofficial-ops.github.io/fr/'+path,status:'editorial-synthesis',limits:'Synthetic example',version:'1.0'};
 const draft={mode:'draft',status:'unverified-draft',displayAsVerified:false,candidate:'groq-gpt-oss',audit:{semanticVerification:false},claims:[{text:'Exemple.',citations:[id]}],sources:[source]};
-test('only approved local documentary sources offered; no mixed or calculation cases',()=>{assert.equal(R.eligible(q,{capability:'documentary',documents:[{id,path}]}),true);assert.equal(R.eligible(q,{capability:'calculation',documents:[{id,path}]}),false);assert.equal(R.eligible(q,{capability:'documentary',documents:[{id,path},{id:'outside',path:'x'}]}),false);assert.equal(R.eligible(q,{capability:'documentary',documents:[{id,path:'bad'}]}),false);});
+test('approved evidence enables synthesis even with other local excerpts; calculations stay local',()=>{assert.equal(R.eligible(q,{capability:'documentary',documents:[{id,path}]}),true);assert.equal(R.eligible(q,{capability:'calculation',documents:[{id,path}]}),false);assert.equal(R.eligible(q,{capability:'documentary',documents:[{id:'outside',path:'x'},{id,path}]}),true);assert.equal(R.eligible(q,{capability:'documentary',documents:[{id:'outside',path:'x'}]}),false);assert.equal(R.eligible(q,{capability:'documentary',documents:[{id,path:'bad'}]}),false);});
 test('health must report exact staged configuration and gateway readiness',()=>{assert.equal(R.healthOK(health),true);assert.equal(R.healthOK({...health,gatewayReady:false}),false);assert.equal(R.healthOK({...health,version:'0.5.0'}),false);});
 test('remote draft must remain unverified and use pinned source URLs',()=>{assert.equal(R.draftOK(draft,'fr'),true);assert.equal(R.draftOK({...draft,displayAsVerified:true},'fr'),false);assert.equal(R.draftOK({...draft,sources:[{...source,url:'javascript:alert(1)'}]},'fr'),false);assert.equal(R.draftOK({...draft,claims:[{text:'x',citations:['fake']}]},'fr'),false);});
 test('one opt-in query only, no history or third-party evidence text',async()=>{const calls=[];const d=await R.requestDraft(q,'fr',{signal:new AbortController().signal,challenge:async()=>{calls.push('challenge');return 'fixture';},fetcher:async(url,options)=>{calls.push(url);assert.equal(options.credentials,'omit');if(url.endsWith('/health'))return Response.json(health);assert.deepEqual(JSON.parse(options.body),{question:q,lang:'fr',consent:true,candidate:'groq-gpt-oss',turnstile:'fixture'});return Response.json(draft);}});assert.equal(d.mode,'draft');assert.deepEqual(calls,[R.WORKER+'/health','challenge',R.WORKER+'/v1/draft']);});
 test('inactive health never loads challenge or posts query',async()=>{let calls=0;const d=await R.requestDraft(q,'fr',{signal:new AbortController().signal,challenge:()=>{throw Error('no challenge');},fetcher:async()=>{calls++;return Response.json({...health,remoteConfigured:false});}});assert.equal(d.mode,'local');assert.equal(calls,1);});
 test('failed challenge never posts query',async()=>{let calls=0;const d=await R.requestDraft(q,'fr',{signal:new AbortController().signal,challenge:()=>{throw Error('fail');},fetcher:async()=>{calls++;return Response.json(health);}});assert.equal(d.mode,'local');assert.equal(calls,1);});
 test('built bilingual page includes local bridge, no automatic external script',()=>{for(const l of ['fr','en']){const html=fs.readFileSync('site/'+l+'/index.html','utf8');assert.match(html,/data-oculus-remote="" hidden/);assert.match(html,/oculus-remote\.js\?v=/);assert.doesNotMatch(html,/<script[^>]+challenges\.cloudflare\.com/);assert.match(html,/data-remote-run/);}assert.equal(fs.readFileSync('site/oculus-remote.js','utf8'),fs.readFileSync('oculus-remote.js','utf8'));});
+
+test('visitor regression: Whitworth and metrology notes do not block approved neural synthesis',()=>{
+ const question='Explique les incertitudes en métrologie.';
+ const mixed={capability:'documentary',documents:[
+  {id:'outside',path:'craft/precision-machining/#history-precision-machining-3'},
+  {id:'lf-not-013-2',path:'notes/metrologie-incertitudes/#part-2'},
+  {id:'lf-not-013-3',path:'notes/metrologie-incertitudes/#part-3'}
+ ]};
+ assert.equal(R.eligible(question,mixed),true);
+ assert.equal(R.eligible(question,{...mixed,documents:mixed.documents.slice(0,1)}),false);
+});
+test('real built corpus: metrology query provides at least one approved neural source',async()=>{
+ const E=require('./assistant-engine.js'),G=require('./oculus-guide.js'),O=require('./oculus-cognition.js');
+ const corpus=JSON.parse(fs.readFileSync('site/assistant-corpus.json','utf8'));
+ const catalogue=JSON.parse(fs.readFileSync('site/catalogue.json','utf8'));
+ const q='Explique les incertitudes en métrologie.',lang='fr',index=E.createIndex(corpus,lang),records=G.catalogue(catalogue,lang);
+ const plan=O.analyze(O.create(),q,lang);
+ const result=await O.dispatch({q:plan.q,lang,plan,console:()=>null,answer:x=>G.answer(records,x,lang),loadIndex:()=>index,retrieve:(i,x)=>G.retrieve(i,x,lang,E)});
+ assert.equal(plan.q,q);
+ assert.equal(result.capability,'documentary');
+ assert.ok(result.documents.some(x=>x.path==='notes/metrologie-incertitudes/#part-2'));
+ assert.equal(R.eligible(q,result),true);
+});
+test('mixed source question sends only raw query; never client source excerpts',async()=>{
+ const question='Explique les incertitudes en métrologie.';
+ const res=await R.requestDraft(question,'fr',{signal:new AbortController().signal,challenge:async()=> 'fixture',fetcher:async(url,options)=>{
+  if(url.endsWith('/health'))return Response.json(health);
+  assert.deepEqual(JSON.parse(options.body),{question,lang:'fr',consent:true,candidate:'groq-gpt-oss',turnstile:'fixture'});
+  return Response.json(draft);
+ }});
+ assert.equal(res.mode,'draft');
+});
