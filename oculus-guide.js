@@ -155,8 +155,11 @@ function highlightExcerpt(node,excerpt,span){
   let records,last=null,epoch=0,corpusPromise=null,worker=null,workerEpoch=0,latestQuestion='';const session=createSession(),cognition=root.OculusCognition,context=cognition?.create();
   const staticHelp=el.querySelector('[data-limen-static]');
   const clear=el.querySelector('[data-oculus-clear]'),synthesize=el.querySelector('[data-oculus-synthesis]'),synthesisOut=el.querySelector('[data-oculus-synthesis-result]');
+  const denseButton=el.querySelector('[data-oculus-dense]'),denseOut=el.querySelector('[data-oculus-dense-result]');
+  let denseWorker=null,denseEpoch=0;
+  function stopDense(){denseEpoch++;if(denseWorker){denseWorker.terminate();denseWorker=null;}if(denseOut)denseOut.replaceChildren();if(denseButton){denseButton.hidden=true;denseButton.disabled=false;}}
   function stopSynthesis(){workerEpoch++;if(worker){worker.terminate();worker=null;}if(synthesisOut)synthesisOut.replaceChildren();if(synthesize){synthesize.hidden=true;synthesize.disabled=false;}}
-  clear?.addEventListener('click',()=>{epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopSynthesis();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
+  clear?.addEventListener('click',()=>{epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopSynthesis();stopDense();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
   synthesize?.addEventListener('click',async()=>{
    if(!last?.documents?.length||!synthesisOut)return;
    if(worker){worker.terminate();worker=null;}
@@ -197,6 +200,48 @@ function highlightExcerpt(node,excerpt,span){
    if(hash!==record.sha256)throw Error('Corpus integrity');
    return root.LFDocumentary.createIndex(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),lang);
   }
+
+  function denseRecords(){
+   const files=manifest?.files||[];
+   return {manifest:files.find(r=>r.path==='dense-index/manifest.json'),vectors:files.find(r=>r.path==='dense-index/vectors.i8'),corpus:files.find(r=>r.path==='assistant-corpus.json')};
+  }
+  denseButton?.addEventListener('click',async()=>{
+   if(!last||!latestQuestion||!denseOut)return;
+   const checks=denseRecords();if(!checks.manifest||!checks.vectors||!checks.corpus)return;
+   if(denseWorker)denseWorker.terminate();
+   const id=++denseEpoch,question=latestQuestion.slice(0,400);
+   denseButton.disabled=true;denseOut.textContent=tr('Chargement du modèle de recherche local…','Loading local retrieval model…');
+   const fail=()=>{
+    if(id!==denseEpoch)return;
+    denseButton.disabled=false;denseOut.textContent=tr('Exploration sémantique indisponible. La réponse documentaire est inchangée.','Semantic exploration unavailable. The documentary response is unchanged.');
+    denseWorker?.terminate();denseWorker=null;
+   };
+   try{
+    await import(new URL('../cognitio/dense-engine.js',location.href).href);
+    const index=await (corpusPromise??(corpusPromise=loadCorpus().catch(()=>null)));
+    if(id!==denseEpoch)return;
+    if(!index||!root.IntelligentiaDense)throw Error('Index unavailable');
+    const payload={schema_version:'1.0',passages:index.docs.map(d=>d.p)};
+    const byId=new Map(payload.passages.map(p=>[p.id,p]));
+    const lexical=root.LFDocumentary.search(index,question,'',8,{focused:true}).results.map(x=>x.p.id);
+    denseWorker=new Worker(new URL('../cognitio/dense-worker.js',location.href));
+    denseWorker.onerror=fail;
+    denseWorker.onmessage=({data:d})=>{
+     if(d.epoch!==id||id!==denseEpoch)return;
+     if(d.type==='progress'){denseOut.textContent=tr('Chargement du modèle : ','Loading model: ')+Math.round(d.value)+' %';return;}
+     if(d.type!=='results'||!Array.isArray(d.ranked)||d.ranked.length>20||
+        new Set(d.ranked.map(r=>r.id)).size!==d.ranked.length||
+        d.ranked.some(r=>!byId.has(r.id)||!Number.isFinite(r.score)||Math.abs(r.score)>1.00001)){fail();return;}
+     const ids=root.IntelligentiaDense.fuse(lexical,d.ranked.map(r=>r.id),5);
+     denseOut.replaceChildren();
+     const label=document.createElement('p');label.textContent=tr('Pistes documentaires expérimentales, pas des réponses ni des preuves. La similarité ne valide pas une affirmation.','Experimental documentary leads, not answers or proof. Similarity does not validate an assertion.');denseOut.append(label);
+     const list=document.createElement('ul');
+     for(const id of ids){const p=byId.get(id),item=document.createElement('li'),a=document.createElement('a');a.textContent=p.title[lang];a.href=p.route+'/'+(p.anchor?'#'+p.anchor:'');item.append(a);list.append(item);}
+     denseOut.append(list);denseButton.disabled=false;denseWorker?.terminate();denseWorker=null;
+    };
+    denseWorker.postMessage({type:'search',epoch:id,question,payload,manifest:checks.manifest,vectors:checks.vectors,corpusSha256:checks.corpus.sha256});
+   }catch{fail();}
+  });
   try{
    const [c,m]=await Promise.all([fetch(el.dataset.catalogue,{credentials:'same-origin',cache:'no-cache'}),fetch(el.dataset.manifest,{credentials:'same-origin',cache:'no-cache'})]);
    if(!c.ok||!m.ok)throw Error('HTTP');
@@ -211,7 +256,7 @@ function highlightExcerpt(node,excerpt,span){
   form.addEventListener('submit',async event=>{
    event.preventDefault();const raw=input.value.trim();if(!raw)return;
    const plan=context?cognition.analyze(context,raw,lang):null,q=plan?.q??raw;
-   const request=++epoch;read.hidden=true;stopSynthesis();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
+   const request=++epoch;read.hidden=true;stopSynthesis();stopDense();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
    const data=await consoleData;if(request!==epoch)return;
    const response=cognition?await cognition.dispatch({
     q,lang,plan,loadSemantic:root.OculusConsole?.loadSemantic?()=>semanticPromise??(semanticPromise=root.OculusConsole.loadSemantic().catch(()=>null)):null,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
@@ -223,6 +268,7 @@ function highlightExcerpt(node,excerpt,span){
    if(request!==epoch||!response)return;
    last=response;latestQuestion=q;if(context)cognition.remember(context,q,last);out.replaceChildren();
    if(synthesize)synthesize.hidden=!last.documents?.length;
+   if(denseButton){const d=denseRecords();denseButton.hidden=!(d.manifest&&d.vectors&&d.corpus)||['greeting','thanks','farewell','repeat'].includes(last.state);}
    el.dataset.oculusState=last.state;el.dataset.oculusCapability=last.capability;
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
