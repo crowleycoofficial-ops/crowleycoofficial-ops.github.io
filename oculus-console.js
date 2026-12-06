@@ -69,7 +69,13 @@ async function loadSemantic(){
  ]);
  if(graph.payload.memoria_sha256!==memory.digest)throw Error('Graph/memory digest mismatch');
  const cards=root.Memoria.validate(memory.payload),checked=root.Semantica.validate(graph.payload,cards);
- return {cards,graph:checked};
+ // The synthesis module captures Memoria/Semantica at evaluation time. Import only after both are ready.
+ await import(new URL('../synthesis/engine.js',location.href).href);
+ const prepared=new Map();
+ return {cards,graph:checked,find:(q,lang)=>root.Semantica.find(checked,q,lang),compose:(q,lang)=>{
+  if(!prepared.has(lang))prepared.set(lang,root.Memoria.prepare(cards,lang));
+  return root.Synthesis.compose(cards,checked,q,lang,prepared.get(lang));
+ }};
 }
 const api={respond,load,loadSemantic};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.OculusConsole=api;
