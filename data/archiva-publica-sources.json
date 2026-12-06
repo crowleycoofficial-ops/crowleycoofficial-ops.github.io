@@ -387,8 +387,8 @@
       "kind": "bibliographic-reference",
       "url": "https://cir.nii.ac.jp/crid/1370579811722836240",
       "label": {
-        "fr": "T. Aytug et al. — Enhancement of flux pinning and critical currents in YBa2Cu3O7-δ films by nanoscale iridium pretreatment of substrate surfaces (2005), Journal of Applied Physics 98, 114309",
-        "en": "T. Aytug et al. — Enhancement of flux pinning and critical currents in YBa2Cu3O7-δ films by nanoscale iridium pretreatment of substrate surfaces (2005), Journal of Applied Physics 98, 114309"
+        "fr": "T. Aytug et al. — Enhancement of flux pinning and critical currents in YBa2Cu3O7-δ films by nanoscale iridium pretreatment of substrate surfaces (2005), Journal of Applied Physics 98, 114309, DOI 10.1063/1.2138370",
+        "en": "T. Aytug et al. — Enhancement of flux pinning and critical currents in YBa2Cu3O7-δ films by nanoscale iridium pretreatment of substrate surfaces (2005), Journal of Applied Physics 98, 114309, DOI 10.1063/1.2138370"
       },
       "status": "reference-only",
       "rights": "not-assessed",
@@ -557,6 +557,20 @@
       "label": {
         "fr": "Groupe d'études des phénomènes aérospatiaux non identifiés (GEPAN) — notice encyclopédique",
         "en": "GEPAN — French encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "ieec-annual-2023",
+      "institution": "Institut d’Estudis Espacials de Catalunya",
+      "country": "ES",
+      "kind": "bibliographic-reference",
+      "url": "https://www.ieec.cat/wp-content/uploads/2024/06/IEEC-Annual-Report-2023_web.pdf",
+      "label": {
+        "fr": "Rapport annuel 2023 — référence du PDF indexée sur le site officiel, téléchargement non vérifié",
+        "en": "Annual Report 2023 — indexed official PDF reference, download unverified"
       },
       "status": "reference-only",
       "rights": "not-assessed",

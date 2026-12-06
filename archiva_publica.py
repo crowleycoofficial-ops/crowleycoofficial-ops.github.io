@@ -15,6 +15,7 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "ieec-annual-2023":("https://www.ieec.cat/wp-content/uploads/2024/06/IEEC-Annual-Report-2023_web.pdf","ES","bibliographic-reference"),
     "cnes-geipan-public-catalogue":("https://www.cnes-geipan.fr/fr/recherche/cas","FR","catalogue"),
     "condon-1969-catalogue":("https://catalog.library.tamu.edu/Record/in00000098380","US","bibliographic-reference"),
     "mcdonald-critique-1969":("https://rr0.org/time/1/9/6/9/02/12/McDonald_CondonReportAScientistCritique/index.html","FR","bibliographic-reference"),
