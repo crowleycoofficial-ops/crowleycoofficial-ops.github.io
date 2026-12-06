@@ -15,8 +15,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - name: Install existing site dependency
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil
       - name: Rebuild corpus using committed generator and source archive
-        run: python3 benchmarks/oculus/build_corpus.py diagnostica-corpus
+        run: /usr/bin/python3 benchmarks/oculus/build_corpus.py diagnostica-corpus
       - name: Measure lexical baseline and dispatcher (report only)
         run: node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-report.json
       - name: Summarize
