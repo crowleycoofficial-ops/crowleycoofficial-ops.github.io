@@ -7,7 +7,7 @@ import json,re
 from datetime import date
 from urllib.parse import urlsplit
 from archive_policy import official_url,admission
-from archiva_publica import validate as validate_sources
+from archiva_publica import validate as validate_sources, COMMUNICATION_ONLY
 
 SCHEMA="lf.archiva-publica.provenance.v1"
 MAX_BYTES=25*1024*1024
@@ -36,6 +36,7 @@ def validate(data,sources):
         require(isinstance(key,str) and re.fullmatch(r"[a-z0-9-]{1,60}",key) and key not in ids,"Duplicate or invalid ID")
         ids.add(key)
         require(x["source_id"] in src and all(text(x[k]) for k in ("accession","edition","title")),"Missing source or edition")
+        require(x["source_id"] not in COMMUNICATION_ONLY,"Communication-only source is not a document intake source")
         host=urlsplit(src[x["source_id"]]["url"]).hostname
         require(link(x["document_url"],host) and link(x["release_evidence"],host),"Require exact registered official host")
         require(x["release"] in RELEASES and x["decision"] in DECISIONS,"Invalid release or decision")

@@ -30,3 +30,7 @@ The public exchange projects the generated catalogue to a strict metadata-only s
 ## VI — VALIDATIO FINALIS
 
 Final build consistency checks recompute the catalogue and metadata exchange from the admission and acquisition records, compare published projections, validate provenance counts and confirm both catalogue interfaces. The final JSON report is included in both integrity manifests. Passing checks establish software consistency, not legal clearance, source authenticity, successful production import or a complete archive. No new originals were acquired in this cycle. Maintenance must separately review and acquire exact eligible documents. Existing public Git files are not made confidential by withholding generated pages. Six development phases only; no additional campaign is planned.
+
+## Maintenance — 2026-12-06
+
+Add the publicly indexed initial PURSUE institutional announcement as a reference-only communication pointer. The supplied portal could not be opened directly, and no document content was acquired or assessed. This pointer is not a new permitted intake host or document source. No private notebook URLs or content are included in Git. The existing document catalogue and MINERS exchange remain unchanged.

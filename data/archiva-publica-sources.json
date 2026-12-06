@@ -99,6 +99,20 @@
       "status": "reference-only",
       "rights": "not-assessed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "us-pursue-announcement",
+      "institution": "U.S. Department of War",
+      "country": "US",
+      "kind": "access-guidance",
+      "url": "https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4480582/department-of-war-releases-unidentified-anomalous-phenomena-files-in-historic-t/index.html",
+      "label": {
+        "fr": "PURSUE — annonce institutionnelle de divulgation publique (8 mai 2026)",
+        "en": "PURSUE — institutional public disclosure announcement (May 8, 2026)"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
     }
   ]
 }

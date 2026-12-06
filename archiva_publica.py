@@ -10,6 +10,9 @@ HOSTS={"FR":{"www.archives-nationales.culture.gouv.fr"},
        "US":{"www.archives.gov","www.foia.gov"},
        "GB":{"discovery.nationalarchives.gov.uk"}}
 KINDS={"catalogue","access-guidance","reuse-guidance"}
+# Exact institutional communication pointer only; not a new document host.
+COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4480582/department-of-war-releases-unidentified-anomalous-phenomena-files-in-historic-t/index.html"}
+
 def validate(data):
     if set(data)!={"schema","scope","sources"} or data["schema"]!="lf.archiva-publica.sources.v1" or not isinstance(data["sources"],list) or len(data["sources"])>100:
         raise ValueError("Invalid source registry")
@@ -20,7 +23,10 @@ def validate(data):
         u=urlsplit(x["url"])
         if not re.fullmatch(r"[a-z0-9-]{1,60}",x["id"]) or x["id"] in seen or x["url"] in urls:
             raise ValueError("Duplicate or invalid source")
-        if u.hostname not in HOSTS.get(x["country"],set()) or not official_url(x["url"]) and x["url"]!="https://www.foia.gov/":
+        if x["id"] in COMMUNICATION_ONLY:
+            if x["url"]!=COMMUNICATION_ONLY[x["id"]] or x["country"]!="US" or x["kind"]!="access-guidance":
+                raise ValueError("Institutional communication pointer only")
+        elif u.hostname not in HOSTS.get(x["country"],set()) or not official_url(x["url"]) and x["url"]!="https://www.foia.gov/":
             raise ValueError("Unapproved institutional URL")
         if u.query or u.fragment or x["kind"] not in KINDS or x["status"]!="reference-only" or x["rights"]!="not-assessed":
             raise ValueError("Sources are references only")
