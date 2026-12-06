@@ -193,6 +193,23 @@ jobs:
           test "$(stat -c %s site/master/oculus-master.glb)" = 84985048
       - name: Prepare optional COGNITIO runtime
         run: bash artifex/prepare_cognitio.sh
+      - name: Restore previously measured E5 artifact
+        id: e5-cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: approved-e5
+          key: oculus-e5-reviewed-96a0f26d0dab1dca8439cf872f393f9668f30240628b2ab6e62e2035443a74ec
+      - name: Retrieve measured E5 artifact (optional)
+        if: steps.e5-cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: intelligentia-dense
+          run-id: 47653101627
+          github-token: ${{ github.token }}
+          path: approved-e5
+      - name: Publish optional E5 only if exact evaluated corpus still matches
+        run: /usr/bin/python3 oculus_dense_promote.py site approved-e5/dense-index
       - name: Test documentary retrieval
         run: node --test assistant.test.js
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
