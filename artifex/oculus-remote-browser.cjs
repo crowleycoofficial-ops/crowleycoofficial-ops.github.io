@@ -28,6 +28,7 @@ const path=require('node:path');
    if([worker+'/v1/draft',worker+'/v1/general'].includes(url)&&method==='OPTIONS')return route.fulfill({status:204,headers});
    if(url===worker+'/v1/general'&&method==='POST'){
     posts++;assert.deepEqual(req.postDataJSON(),{question,lang:'fr',consent:true,candidate:'groq-gpt-oss',turnstile:'fixture'});
+    if(scenario==='general-fail')return route.fulfill({status:503,headers,json:{mode:'local',reason:'unavailable',diagnostic:'server-quota'}});
     return route.fulfill({headers,json:{mode:'general',status:'model-generated',displayAsVerified:false,candidate:'groq-gpt-oss',answer:'Réponse générale sans corpus. <b>Texte</b>',truncated:false}});
    }
    if(url===worker+'/v1/draft'&&method==='POST'){
@@ -68,6 +69,10 @@ const path=require('node:path');
   assert.equal(await page.locator('.oculus-general-answer').textContent(),'Réponse générale sans corpus. <b>Texte</b>');
   assert.equal(await page.locator('.oculus-general-answer b').count(),0);
   assert.equal(posts,4);assert.equal(healths,5);assert.equal(scripts,1);
-  console.log('OCULUS_REMOTE_BROWSER_PASS '+JSON.stringify({rendered:2,general:true,rejected:3,posts,asyncScriptLoads:scripts,ready3857Regression:true,liveProviderCalls:0}));
+  scenario='general-fail';await page.evaluate(q=>{window.bridge.reset();window.bridge.offer(q);},question);
+  await page.locator('[data-remote-general]').click();await page.waitForFunction(()=>document.querySelector('[data-remote-status]').textContent.includes('server-quota'));
+  assert.match(await page.locator('[data-remote-status]').textContent,/general \/ unavailable \/ HTTP 503 \/ server-quota/);
+  assert.equal(posts,5);assert.equal(healths,6);
+  console.log('OCULUS_REMOTE_BROWSER_PASS '+JSON.stringify({rendered:2,general:true,rejected:4,posts,asyncScriptLoads:scripts,ready3857Regression:true,liveProviderCalls:0}));
  }finally{await browser.close();}
 })().catch(e=>{console.error(e.message);process.exitCode=1;});
