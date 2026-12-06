@@ -424,3 +424,19 @@ test('OCULUS visitor feedback: complete career, expertise, focused Sheffield, ca
   assert.ok(C.respond(f?'Que sais-tu réellement faire ?':'What are your capabilities?',l,null,[])?.links.some(x=>x.path==='ai/assistant/'));
  }
 });
+
+test('OCULUS cognitive integration resolves bounded follow-ups and verifies arithmetic',()=>{
+ const O=require('./oculus-cognition.js'),G=require('./oculus-guide.js');
+ const s=O.create();O.remember(s,'Qui est ton créateur ?', {state:'console',links:[{path:'about/'}]});
+ assert.equal(O.resolve(s,'Et sa formation ?','fr'),'Et sa formation ? François Mathieu');
+ assert.equal(O.resolve(s,'Qu’est-ce que SkyWatch ?','fr'),'Qu’est-ce que SkyWatch ?');
+ assert.equal(O.resolve(s,'planète Zorblax 742','fr'),'planète Zorblax 742');
+ O.remember(s,'Explique la borne de Landauer',{state:'documentary'});
+ assert.equal(O.resolve(s,'Et à 600 K ?','fr'),'Et à 600 K ? Landauer');
+ const r=O.reasoning(fr,'Et à 600 K ? Landauer','fr',require('./assistant-engine.js'));
+ assert.equal(r.state,'reasoning');assert.ok(r.text.includes((1.380649e-23*600*Math.LN2).toExponential(6)));assert.ok(r.documents[0].path.includes('landauer'));
+ const compare=O.compare('Compare Landauer et Sheffield','fr',q=>G.retrieve(fr,q,'fr',require('./assistant-engine.js')));
+ assert.equal(compare.state,'comparison');assert.notEqual(compare.documents[0].path,compare.documents[1].path);
+ O.reset(s);assert.equal(s.subject,null);assert.equal(s.turns.length,0);
+ assert.equal(O.resolve(s,'Et à 600 K ?','fr'),'Et à 600 K ?');
+});
