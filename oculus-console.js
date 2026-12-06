@@ -13,6 +13,9 @@ function respond(q,lang,release,cards){
  const t=norm(q),fr=lang==='fr',tr=(a,b)=>fr?a:b;
  const result=(text,links=[],excerpts=[])=>({text,links,excerpts,state:'console',clip:null});
  if(!t||t.length>180)return null;
+ const craft=/\b(atelier|ateliers|fouet|fouets|artisanat|workshop|workshops|whip|whips|craft|stage|stages|formation|training)\b/.test(t);
+ const enquiry=/\b(prix|tarif|tarifs|cout|combien|price|prices|cost|booking|book|reservation|reserver|inscription|devis|quote|stage|stages|training|contact)\b/.test(t);
+ if((craft&&enquiry)||/^(?:contact|contacter l auteur|contacter lux ferox|how to contact|contact the author|contact lux ferox)$/.test(t))return result(tr('Le portail présente le patrimoine et les réalisations antérieures. Aucun tarif ni calendrier de stage n’est publié ; la production commerciale pour clients est actuellement inactive. Vous pouvez écrire à l’auteur via la page de contact.','The portal documents craft heritage and past works. No price list or workshop schedule is published; commercial production for clients is currently inactive. You can reach the author via the contact page.'),[{title:tr('Contact et échanges documentaires','Contact and documentary enquiries'),path:'craft/contact/'}]);
  if(/^(?:(?:est ce que )?(?:les |des |the |all )?(?:labs?|laboratoires?|laboratories|modules?)(?: (?:fonctionne(?:nt)?|marchent?|sont operationnels|sont actifs|work|working|status))?|(?:do|are) (?:the |all )?(?:labs?|modules?) (?:work|working|operational)|(?:etat|statut|status)(?: des| of)? (?:labs?|modules?|laboratoires?|oculus)|(?:oculus )?v1 0(?: 0)?|version)$/.test(t)){
   if(!release)return result(tr("L'inventaire de cette version n'a pas pu être vérifié. Je ne peux pas confirmer son état.","This release inventory could not be verified. I cannot confirm its status."));
   const c=release.counts;

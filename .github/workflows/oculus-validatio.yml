@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
       - name: Repeat existing deterministic unit suites
@@ -37,7 +37,7 @@ jobs:
           trap 'kill "$server" 2>/dev/null || true' EXIT
           for i in {1..20}; do curl -fsS http://127.0.0.1:8768/orchestratio/fr.html >/dev/null && break; sleep 1; done
           CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" node artifex/validatio_smoke.cjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: oculus-validatio-browser-report
           path: validatio-output/
