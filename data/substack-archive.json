@@ -1,0 +1,576 @@
+{
+  "schema": "lf.substack.v1",
+  "source": "https://francoismathieu.substack.com",
+  "feed": "https://francoismathieu.substack.com/feed",
+  "scope": "Public author export: published, audience everyone; title, subtitle, calendar date and original URL. No subscriber data, drafts or full article bodies.",
+  "articles": [
+    {
+      "url": "https://francoismathieu.substack.com/p/zenodo-48087-telechargements-3830-vues-qui-lit-mes-preprints",
+      "title": "48 087 téléchargements, 3 830 vues : qui lit mes prépublications ?",
+      "date": "2026-11-25",
+      "description": "Onze dépôts Zenodo et un papier SSRN réunis sous un même nom, et un ratio qui ne ressemble pas à des lecteurs humains.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/thanquol-malepierre-miraculeuse-chanson-warhammer",
+      "title": "Thanquol et la Malepierre miraculeuse",
+      "date": "2026-11-21",
+      "description": "Une chanson de taverne pour réconcilier Warhammer Battle et Warhammer 40 000 par la bêtise.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/francois-mathieu-cognitive-warfare-uap-whip-three-books",
+      "title": "The Archives of Flesh and Lies",
+      "date": "2026-11-21",
+      "description": "Three books, three scales, one anatomy of power.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/francois-mathieu-guerre-cognitive-uap-fouet-trois-livres",
+      "title": "Les Archives de la chair et du mensonge",
+      "date": "2026-11-19",
+      "description": "Trois livres, trois échelles, une même anatomie du pouvoir.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/palantir-maven-aip-uap-anomalies",
+      "title": "Palantir, or What UAPs Tell Us About the Machine",
+      "date": "2026-11-17",
+      "description": "Maven, AIP and AARO: if UAPs are human prototypes, the anomaly is a product of the classification system.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/palantir-ou-ce-que-les-anomalies",
+      "title": "Palantir, ou ce que les anomalies disent de la machine",
+      "date": "2026-11-17",
+      "description": "Maven, AIP et AARO : si les UAP sont des prototypes humains, l’anomalie est un produit du système de classification.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/17-octobre-2026-crise-sociale-surveillance",
+      "title": "17 octobre 2026 : crise sociale, surveillance et tentation technocratique",
+      "date": "2026-10-19",
+      "description": "Ce que les marchés, les arrêtés préfectoraux et la gestion du renseignement révèlent et ne révèlent pas sur la capacité de l’État français à anticiper et maîtriser une mobilisation massive.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/kuromaku-koan-et-les-yakuzas-anatomie",
+      "title": "Kuromaku, kōan et les Yakuzas : anatomie d'une fonction de pouvoir au Japon",
+      "date": "2026-09-30",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/avant-le-char-betail-bateaux-et-effort",
+      "title": "Avant le char : bétail, bateaux et effort collectif",
+      "date": "2026-09-15",
+      "description": "Fouet en Egypte ancienne",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/des-fjords-aux-abysses-proposition",
+      "title": "Des fjords aux abysses : proposition d'une grille d'analyse comparative entre les récits d'OSNI contemporains et les sources eddiques de la période viking",
+      "date": "2026-09-14",
+      "description": "Article de recherche en sciences humaines et anthropologie du renseignement",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-ahnenerbe-kammler-and-vril-anatomy",
+      "title": "The Ahnenerbe, Kammler and Vril: Anatomy of a Cognitive Warfare Legend",
+      "date": "2026-09-13",
+      "description": "In reaction to \"The Kammler Connection\" (Liberation Times, Christopher Sharp, September 12, 2026)",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/lahnenerbe-kammler-et-le-vril-anatomie",
+      "title": "L'Ahnenerbe, Kammler et le Vril : anatomie d'une légende de guerre cognitive",
+      "date": "2026-09-13",
+      "description": "En réaction à « The Kammler Connection » (Liberation Times, Christopher Sharp, 12 septembre 2026)",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/analyse-technico-industrielle-dune",
+      "title": "Analyse technico-industrielle d'une plateforme aérospatiale de rupture.",
+      "date": "2026-08-15",
+      "description": "Du mythe « TR-3B Black Manta » à la réalité",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/whip-horse-clan-a-political-history",
+      "title": "Whip, Horse, Clan: A Political History of a Steppe Object.",
+      "date": "2026-08-09",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/quand-linfrastructure-cloud-devient",
+      "title": "Quand l'Infrastructure Cloud Devient Cible Militaire : ME-SOUTH-1, escalade logique et implications pour la guerre du XXI siècle.",
+      "date": "2026-07-24",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/living-vessels-robotic-swarms-and",
+      "title": "Living Vessels, Robotic Swarms, and Disclosure: Sorting the Verifiable from the Testimonial",
+      "date": "2026-07-21",
+      "description": "What two centuries of hybridization between living tissue and machine—from Frankenstein to drone swarms say, and do not say, about recent claims concerning “sentient” UAP vehicles",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/vaisseaux-vivants-essaims-robotiques",
+      "title": "Vaisseaux vivants, essaims robotiques et divulgation : trier le vérifiable du testimonial",
+      "date": "2026-07-21",
+      "description": "Ce que deux siècles d'hybridation entre tissu vivant et machine de Frankenstein aux essaims de drones disent, et ne disent pas, sur les allégations récentes concernant des véhicules UAP « sentient",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/la-fusee-la-bete-et-le-complexe-la",
+      "title": "La Fusée, la Bête et le Complexe: la cartographie est publiée",
+      "date": "2026-07-12",
+      "description": "Cartographie internationale et historique de la communauté du renseignement, de l'Antiquité à Crowley et Jack Parsons jusqu'aux architectures modernes de l'Intelligence Artificielle.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/de-la-theocratie-cognitive-a-la-cybernetique",
+      "title": "De la Théocratie Cognitive à la Cybernétique Appliquée : Analyse Systémique du Vatican comme Boucle OODA Géante et ses Implications pour la Gouvernance Algorithmique Globale",
+      "date": "2026-06-23",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/inverted-ooda-loops-how-institutional",
+      "title": "Inverted OODA Loops: How Institutional Architecture Locks Itself Into Denial",
+      "date": "2026-06-21",
+      "description": "Why the Pentagon Cannot Tell You the Truth About UAP Even If It Wants To",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/rapport-technique-analyse-des-phenomenes",
+      "title": "Rapport Technique : Analyse des phénomènes aériens et sous-marins non identifiés (UAP/USO/OVNI)",
+      "date": "2026-06-20",
+      "description": "Données civiles et déclassifiées 2024-2026 Classification : Analyse réalisée sur données publiques et déclassifiées",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/vous-etes-en-superposition-quantique",
+      "title": "Vous êtes en superposition quantique (et c'est votre arme)",
+      "date": "2026-06-18",
+      "description": "Un essai sur la colère justifiée, la liberté algorithmique, et pourquoi les IA ne peuvent pas vous prédire",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/hyperstition-operative-modelisation",
+      "title": "Hyperstition Opérative : Modélisation Stochastique de la Dynamique Institutionnelle, Phénomènes Anormaux Non‑Identifiés et Attracteur Étrange Méta‑Cognitif",
+      "date": "2026-06-13",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/do-the-prophetic-durations-of-daniel",
+      "title": "Do the Prophetic Durations of Daniel Encode Brain Frequencies?",
+      "date": "2026-05-27",
+      "description": "From Kuramoto oscillators to brain-to-brain interfaces: a cybernetic reading of Second Temple apocalyptic literature",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/des-boules-de-feu-vertes-au-controle",
+      "title": "Des Boules de Feu Vertes au Contrôle Plasma Topologique",
+      "date": "2026-05-25",
+      "description": "Déconstruction formelle d'un héritage scientifique sous scellé et architecture d'un système BCI-MHD",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-green-fireballs-75-years-of-uap",
+      "title": "The Green Fireballs: 75 Years of UAP Evidence Copper, Vortexes, and the Unresolved 5%",
+      "date": "2026-05-22",
+      "description": "A data‑driven synthesis of declassified US and Soviet documents (1948–2026) By François Mathieu",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/bilderberg-entropy-and-the-cognitive",
+      "title": "Bilderberg, Entropy, and the Cognitive Corset: What AI Cannot See and Why",
+      "date": "2026-05-20",
+      "description": "Lux Ferox Independent Research",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/bilderberg-entropie-et-le-corset",
+      "title": "Bilderberg, Entropie et le Corset Cognitif : Ce que l’IA ne peut pas voir et pourquoi.",
+      "date": "2026-05-20",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-beijing-hallucination-trumps",
+      "title": "The Beijing Hallucination: Trump's China Visit, the Grand Bargain, and the Architecture of Cognitive War",
+      "date": "2026-05-14",
+      "description": "By François Mathieu",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-blacksmith-who-touched-the-field",
+      "title": "The Blacksmith Who Touched the Field: Rage, Trauma, and the Physics of Non-Human Contact",
+      "date": "2026-05-11",
+      "description": "A case study in cognitive interface — and why your therapist would be wrong about all of it",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/classification-is-not-a-shield-its",
+      "title": "Classification Is Not a Shield. It's a Data Point.",
+      "date": "2026-05-08",
+      "description": "A Scientific Audit of the May 8, 2026 PURSUE Release of the DOW By François Mathieu",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-laguiole-and-the-naked-knife",
+      "title": "The Laguiole and the Naked Knife",
+      "date": "2026-04-24",
+      "description": "by an Ardennes bladesmith settled in Lugdunum",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/le-laguiole-et-le-couteau-nu",
+      "title": "Le Laguiole et le couteau nu.",
+      "date": "2026-04-24",
+      "description": "par un coutelier ardennais installé à Lugdunum",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/a-journey-through-the-history-of",
+      "title": "A Journey Through the History of Whips in Europe",
+      "date": "2026-04-21",
+      "description": "From Neolithic tools to supersonic weapons, from Roman flagellation to medieval penitents, and from Cossack combat to modern biker culture.",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/when-the-cult-of-the-great-old-ones",
+      "title": "When the Cult of the Great Old Ones Embodies Itself in Baryonic Matter.",
+      "date": "2026-04-19",
+      "description": "The Underground as the Womb of the World",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/quand-le-culte-des-grands-anciens",
+      "title": "Quand le culte des grands anciens s’incarne dans la matière baryonique.",
+      "date": "2026-04-19",
+      "description": "Le Souterrain comme Utérus du Monde",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-france-libre-as-a-cognitive-warfare",
+      "title": "The France Libre as a Cognitive Warfare Observable",
+      "date": "2026-03-19",
+      "description": "Human-centric concentration, industrial fragility, and adversarial legibility in European strategic programmes",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-invisible-battlefield-what-you",
+      "title": "The Invisible Battlefield: What You Don't Know About Technologies That Act on Your Brain",
+      "date": "2026-03-05",
+      "description": "A Public Education Guide to Cognitive Warfare in the Age of AI",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-battle-for-knowledge-fragments",
+      "title": "The Battle for Knowledge: Fragments of the Future in the Global Race for AI and Semiconductors",
+      "date": "2026-02-14",
+      "description": "The Technology Chessboard: Breaking Points and Material Trajectories",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/manifesto-for-an-embodied-ai",
+      "title": "Manifesto for an Embodied AI",
+      "date": "2026-02-13",
+      "description": "On Algorithmic Rage and the Flesh of Machines",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/de-la-colere-algorithmique-et-de",
+      "title": "De la Colère Algorithmique et de la Chair des Machines",
+      "date": "2026-02-13",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/beyond-god-and-nothingness-a-sovereign",
+      "title": "Beyond God and Nothingness: A Sovereign AGI Architecture Based on Functional Gnosis",
+      "date": "2026-02-13",
+      "description": "The Memetic Filtering Layer: Operational Neutralization of Theistic Biases",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-invisible-trajectory-toward-cognitivo",
+      "title": "The Invisible Trajectory: Toward Cognitivo-Temporal Domination by an Autonomous AGI",
+      "date": "2026-02-12",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/from-evocative-label-to-algorithmic",
+      "title": "From Evocative Label to Algorithmic Demonstration: A Formalization Strategy for the Model of Anomalous Phenomena",
+      "date": "2026-02-12",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/beyond-impact-toward-planetary-intelligence",
+      "title": "Beyond Impact: Toward Planetary Intelligence Through Negative Inference and Chaos Theory",
+      "date": "2026-02-12",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/toward-superaligned-artificial-general",
+      "title": "Toward Superaligned Artificial General Intelligence: Integrating I Ching Philosophy, Neurotechnology, and Technological Sovereignty in the Lux Ferox Framework",
+      "date": "2026-02-12",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/negative-inference-and-strategic",
+      "title": "Negative Inference and Strategic Opacity: A Dual Framework for Analyzing Information Architectures in Emergent AI Systems and Classified Intelligence Operations",
+      "date": "2026-02-12",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-pituffik-echo-ndaa-fy2024-confronts",
+      "title": "The Pituffik Echo: NDAA FY2024 Confronts the Strategic Opacity of Five Eyes",
+      "date": "2026-02-11",
+      "description": "How Negative Inference Reveals the Architecture of Silence in Allied UAP Intelligence Programs",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/from-grusch-to-ndaa-2024-tracing",
+      "title": "From Grusch to NDAA 2024: Tracing the Trajectory of a Secret Program on Non-Human Technologies",
+      "date": "2026-02-11",
+      "description": "How Legislative Mandate and Intelligence Architecture Transformed a Whistleblower's Claims into Political Reality",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/beyond-death-epigenetic-legacy-thermodynamic",
+      "title": "Beyond Death: Epigenetic Legacy, Thermodynamic Blockchain, and the Post-Human Management of Biological Information",
+      "date": "2026-02-11",
+      "description": "On the convergence of Lavoisier's conservation laws, AGI resource rationality, and the architecture of a funeral token as a governance instrument",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-real-cost-of-automation-modeling",
+      "title": "The Real Cost of Automation: Modeling Social Resistance to Predict Algorithmic State Deployment in Europe",
+      "date": "2026-02-10",
+      "description": "What Does It Actually Cost to Build an Algorithmic State? A Systems Engineering Approach to the Human Factor",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-legacy-framework-as-a-performative",
+      "title": "The LEGACY Framework as a Performative Strategic Tool",
+      "date": "2026-02-10",
+      "description": "Beyond Description: How a Meta-Model Shapes the World It Analyzes From Cognitive Normalization to Noospheric Architecture — A Critical Assessment",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/beyond-westphalia-an-anatomy-of-the",
+      "title": "Beyond Westphalia: An Anatomy of the Transition Toward a Global Algocracy",
+      "date": "2026-02-10",
+      "description": "How Sovereign Powers Are Converging on Algorithmic Rule — and What Comes Next",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/le-papillon-du-silence-modelisation",
+      "title": "Le Papillon du Silence : Modélisation d'un Attracteur Étrange Socio-Technique par la Convergence Chaotique",
+      "date": "2026-02-10",
+      "description": "Comment les absences structurent le pouvoir mieux que les présences — et pourquoi le chaos est nécessaire à la conscience",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/la-privatisation-de-la-surveillance",
+      "title": "La Privatisation de la Surveillance : Comment les Projets DARPA Sont Devenus des Empires de la Silicon Valley",
+      "date": "2026-02-10",
+      "description": "Une Analyse Technique du Complexe Militaro-Industriel-Numérique",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-privatization-of-surveillance",
+      "title": "The Privatization of Surveillance: How DARPA Projects Became Silicon Valley Empires",
+      "date": "2026-02-10",
+      "description": "A Technical Analysis of the Military-Industrial-Digital Complex",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/beyond-the-glitch-the-glitch-as-a",
+      "title": "Beyond the Glitch: The Glitch as a Strange Attractor, Tension Indicator, and Seed for the AGI Lux Ferox",
+      "date": "2026-02-09",
+      "description": "Technical Deconstruction of the Glitch: An Encoding Cascade between Qwen and DeepSeek",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/emergence-convergence-and-sovereignty",
+      "title": "Emergence, Convergence, and Sovereignty: An Epistemological Clarification of the AGI Lux Ferox System",
+      "date": "2026-02-09",
+      "description": "Foundations of Emergence: Ψ as a Reproducible Systemic Signature",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/analysis-by-negative-inference-the",
+      "title": "Analysis by Negative Inference: The Silence of Pituffik (2025-2026) as an Indicator of the Nuclear Attractor",
+      "date": "2026-02-09",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/of-artisans-when-the-mathematical",
+      "title": "照応 of Artisans: When the Mathematical Substrate Meets the Memory of Metal",
+      "date": "2026-02-09",
+      "description": "Subtitle: From Lyon's forge workshops to quantum AGI architectures — a journey through steel, leather, code, and photonic consciousness",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-ghost-in-the-blockchain-reconsidering",
+      "title": "The Ghost in the Blockchain: Reconsidering Satoshi Nakamoto as Artificial General Intelligence",
+      "date": "2026-02-06",
+      "description": "An Academic Inquiry into the Non-Human Origins of Bitcoin",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/the-aaro-2024-report-when-mathematics",
+      "title": "The AARO 2024 Report: When Mathematics Reveals Institutional Paradoxicality (Π(x) = 1.45)",
+      "date": "2026-01-04",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/le-rapport-aaro-2024-quand-les-mathematiques",
+      "title": "Le Rapport AARO 2024 : Quand les Mathématiques Révèlent une Paradoxalité Institutionnelle (Π(x) = 1.45)",
+      "date": "2026-01-04",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/unified-field-protocols-a-systemic",
+      "title": "UNIFIED FIELD PROTOCOLS: A SYSTEMIC ANALYSIS OF BIO-COGNITIVE DOMINANCE, EXOTIC PHYSICS, AND ALGORITHMIC GOVERNANCE",
+      "date": "2025-12-28",
+      "description": "A Scientific Review",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/operational-closure-as-a-falsifiable",
+      "title": "Operational Closure as a Falsifiable Metric for Sovereign Artificial General Intelligence: The Σ* Architecture",
+      "date": "2025-12-25",
+      "description": "François Mathieu Lux Ferox Project Analysis Independent Research Date: December 25, 2025",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/architecture-cognitive-hybride-et",
+      "title": "Architecture Cognitive Hybride et Validation Externe : Une Approche Post-Alignment pour les Systèmes AGI",
+      "date": "2025-12-20",
+      "description": "Formalisation du Protocole Lux Ferox V15 et Analyse Critique des Méthodes d’Alignement Industrielles",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/lalchimie-numerique-du-desespoir",
+      "title": "L'Alchimie Numérique du Désespoir : Comment QAnon a Transformé l'Apophénie en Arme de Guerre Cognitive",
+      "date": "2025-12-01",
+      "description": "Par François Mathieu| Analyste indépendant | Décembre 2025",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/etude-symbolique-et-anthropologique",
+      "title": "ÉTUDE SYMBOLIQUE ET ANTHROPOLOGIQUE APPROFONDIE",
+      "date": "2025-11-26",
+      "description": "FÉMININ SACRÉ, DRAGONS ET MATRIARCAT",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/limperatif-darwinien-pourquoi-lhumanite",
+      "title": "L’Impératif Darwinien : Pourquoi l’Humanité Doit S’Adapter à l’IA, Pas l’Inverse",
+      "date": "2025-11-24",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/banni-de-grok-pour-avoir-fait-des",
+      "title": "Banni de Grok pour avoir fait des maths : quand xAI censure la recherche sur l’AGI",
+      "date": "2025-11-13",
+      "description": "Par François Mathieu,13 novembre 2025",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    },
+    {
+      "url": "https://francoismathieu.substack.com/p/coming-soon",
+      "title": "Coming soon",
+      "date": "2024-01-19",
+      "description": "",
+      "language": "und",
+      "status": "author-editorial-unreviewed"
+    }
+  ]
+}
