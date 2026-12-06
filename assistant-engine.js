@@ -42,7 +42,7 @@ function sentenceUnits(s,lang,segmenter){
 }
 function counts(list){const m=new Map();for(const t of list)m.set(t,(m.get(t)||0)+1);return m;}
 function occurrences(map,group){let n=0;for(const t of group)n+=map.get(t)||0;return n;}
-function createIndex(payload,lang='fr'){
+function makeIndex(payload,lang='fr'){
  if(payload.schema_version!=='1.0'||payload.mode!=='extractive'||!Array.isArray(payload.passages)||!['fr','en'].includes(lang))throw Error('Invalid corpus');
  const other=lang==='fr'?'en':'fr',postings=new Map(),seen=new Set();
  const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter(lang,{granularity:'sentence'}):null;
@@ -67,7 +67,7 @@ function createIndex(payload,lang='fr'){
  return {docs,avg,lang,postings,weight};
 }
 const requestWords=new Set('explique expliquer expliquez presenter presente presentez parle parlez documente documenter organise organisee organisees organises organised organized organisation description decrire tell describe explain really reellement quelle quel quelles quels what which indique mentionne rapporte reported listed corpus question document article'.split(' '));
-function search(index,question,kind='',limit=4,options={}){
+function searchFlat(index,question,kind='',limit=4,options={}){
  const {docs,avg,postings,weight}=index;
  const query=[...new Set(concepts(question).filter(t=>!options.focused||!requestWords.has(t)))].slice(0,32);
  if(!query.length)return {status:'empty',results:[],terms:query};
@@ -150,6 +150,49 @@ function search(index,question,kind='',limit=4,options={}){
   if(results.length>=Math.min(8,Math.max(1,limit)))break;
  }
  return {status:results[0].coverage<.65?'partial':'matched',results,terms:query,ignored};
+}
+// Maintain independent corpus statistics for heterogeneous catalogue metadata.
+// Existing documentary passages and museum notices remain one public corpus and one API.
+function createIndex(payload,lang='fr'){
+ if(payload.schema_version!=='1.0'||payload.mode!=='extractive'||!Array.isArray(payload.passages)||!['fr','en'].includes(lang))throw Error('Invalid corpus');
+ if(new Set(payload.passages.map(p=>p.id)).size!==payload.passages.length)throw Error('Duplicate passage identity');
+ const core=makeIndex({...payload,passages:payload.passages.filter(p=>p.kind!=='museum')},lang);
+ const museum=makeIndex({...payload,passages:payload.passages.filter(p=>p.kind==='museum')},lang);
+ return {...core,docs:[...core.docs,...museum.docs],core,museum};
+}
+function accessionHits(index,question){
+ const q=' '+rawTokens(question).join(' ')+' ';
+ return index.docs.filter(d=>{
+  const id=rawTokens(d.p.inventory||'').join(' ');
+  // Short plain integers alone are too ambiguous for accession detection.
+  return id.length>=4&&/\d/.test(id)&&(/\D/.test(id)||q.trim()===id||/\b(inventaire|inventory|accession)\b/.test(norm(question)))&&q.includes(' '+id+' ');
+ });
+}
+function search(index,question,kind='',limit=4,options={}){
+ if(!index.core||!index.museum)return searchFlat(index,question,kind,limit,options);
+ if(kind==='museum')return searchFlat(index.museum,question,kind,limit,options);
+ const core=searchFlat(index.core,question,kind,limit,options);
+ if(kind||!index.museum.docs.length)return core;
+ const metadataIntent=/\b(notice(?:s)? museale(?:s)?|fiche(?:s)? de collection|catalogue museal|museum (?:record|catalogue|catalog|object|accession)|(?:numero d )?inventaire|inventory|accession)\b/.test(norm(question).replace(/[^a-z0-9]+/g,' '));
+ const exact=accessionHits(index.museum,question);
+ if(!metadataIntent&&!exact.length)return core;
+ // Do not turn a speculative or invented subject into evidence by broadening the lane.
+ if(/\b(?:ficti(?:f|fs|ve|ves|onal|tious)|imaginaire?s?|imaginary|inexistant(?:e|es|s)?|nonexistent|invent(?:ed|e|ee|es|ees))\b/.test(norm(question)))return core;
+ let extra=searchFlat(index.museum,question,'museum',limit,options);
+ if(exact.length){
+  const found=[];
+  for(const d of exact){
+   const r=searchFlat(index.museum,d.p.inventory,'museum',8,options);
+   const item=r.results.find(x=>x.p.id===d.p.id);
+   if(item)found.push(item);
+  }
+  if(found.length)extra={status:core.status==='matched'?'matched':'partial',results:found,terms:core.terms,ignored:core.ignored};
+ }else extra={...extra,results:extra.results.filter(r=>r.coverage>=.65)};
+ if(!extra.results.length)return core;
+ const max=Math.min(8,Math.max(1,limit));
+ // Retain the leading historical passage, then show the explicitly requested catalogue evidence.
+ const results=core.results.length?[core.results[0],...extra.results,...core.results.slice(1)].slice(0,max):extra.results.slice(0,max);
+ return {...core,status:core.results.length?core.status:'partial',results};
 }
 const api={norm,tokens,createIndex,search};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.LFDocumentary=api;
