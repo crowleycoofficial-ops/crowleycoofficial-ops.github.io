@@ -20,12 +20,17 @@ jobs:
       - name: Rebuild corpus using committed generator and source archive
         run: /usr/bin/python3 benchmarks/oculus/build_corpus.py diagnostica-corpus
       - name: Test retrieval invariants
-        run: node --test benchmarks/oculus/retrievalis.test.cjs
+        run: node --test benchmarks/oculus/retrievalis.test.cjs benchmarks/oculus/corpus.test.cjs
       - name: Measure frozen baseline and candidate on identical corpus
         run: |
           OCULUS_ENGINE=benchmarks/oculus/baseline-engine.cjs OCULUS_COGNITION=benchmarks/oculus/baseline-cognition.cjs node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-baseline.json
           node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json diagnostica-report.json
           node benchmarks/oculus/compare.cjs diagnostica-baseline.json diagnostica-report.json
+      - name: Isolate corpus expansion and sentence-selection effects
+        run: |
+          OCULUS_ENGINE=benchmarks/oculus/retrievalis-engine.cjs OCULUS_GUIDE=benchmarks/oculus/retrievalis-guide.cjs node benchmarks/oculus/run.cjs diagnostica-corpus/legacy-corpus.json retrievalis-legacy.json
+          OCULUS_ENGINE=benchmarks/oculus/retrievalis-engine.cjs OCULUS_GUIDE=benchmarks/oculus/retrievalis-guide.cjs node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json retrievalis-expanded.json
+          node benchmarks/oculus/compare-corpus.cjs retrievalis-legacy.json retrievalis-expanded.json diagnostica-report.json
       - name: Summarize
         run: |
           node -e 'const r=require("./diagnostica-report.json"); console.log("## DIAGNOSTICA (candidate qrels; known-label metrics)\n\n"+["Corpus SHA-256: "+r.corpusSha256,"Source commit: "+r.sourceCommit,"","| Metric | Value |","|---|---:|",...Object.entries(r.overall).map(([k,v])=>"| "+k+" | "+(v===null?"N/A":typeof v==="number"?v.toFixed(4):v)+" |")].join("\n"))' >> "$GITHUB_STEP_SUMMARY"
@@ -38,6 +43,10 @@ jobs:
             diagnostica-report.json
             diagnostica-baseline.json
             retrievalis-ab.json
+            retrievalis-legacy.json
+            retrievalis-expanded.json
+            corpus-unificatus-ab.json
+            diagnostica-corpus/legacy-corpus.json
             diagnostica-corpus/assistant-corpus.json
             benchmarks/oculus/questions.v1.json
           retention-days: 30
