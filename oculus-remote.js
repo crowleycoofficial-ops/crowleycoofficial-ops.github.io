@@ -56,7 +56,7 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   if(signal.aborted)return failure('cancelled',stage);
   advance('challenge');
   let token;try{token=await challenge(signal);}catch(e){
-   const reason=signal.aborted?'cancelled':['turnstile-load','turnstile-load-timeout','turnstile-error','turnstile-timeout','turnstile-expired','turnstile-unsupported','turnstile-render'].includes(e?.challengeReason)?e.challengeReason:'challenge';
+   const reason=signal.aborted?'cancelled':['turnstile-load','turnstile-load-timeout','turnstile-api-missing','turnstile-error','turnstile-timeout','turnstile-expired','turnstile-unsupported','turnstile-render'].includes(e?.challengeReason)?e.challengeReason:'challenge';
    const code=typeof e?.challengeCode==='string'&&/^\d{6}$/.test(e.challengeCode)?e.challengeCode:null;
    return {...failure(reason,stage),...(code?{code}:{})};
   }
@@ -80,7 +80,15 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   return data;
  }catch(e){return failure(signal?.aborted?'cancelled':e?.name==='TimeoutError'?'timeout':'network',stage,http);}
 }
-const api={eligible,healthOK,draftOK,generalOK,requestDraft,WORKER,SITE_KEY};
+// Only failures known to precede inference permit one further explicit click.
+function retryableChallenge(d){
+ if(d?.mode!=='local')return false;
+ if(d.stage==='challenge')return ['challenge','turnstile-load','turnstile-load-timeout','turnstile-api-missing','turnstile-timeout','turnstile-expired','turnstile-render'].includes(d.reason)||d.reason==='turnstile-error'&&['300030','600010','106010'].includes(d.code);
+ if(!['general','draft'].includes(d.stage))return false;
+ if(d.http===503&&d.reason==='unavailable'&&d.diagnostic==='server-challenge')return true;
+ return d.http===403&&d.reason==='challenge'&&['turnstile-invalid-input-response','turnstile-timeout-or-duplicate','turnstile-internal-error'].includes(d.diagnostic);
+}
+const api={eligible,healthOK,draftOK,generalOK,requestDraft,retryableChallenge,WORKER,SITE_KEY};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
 let loadPromise;
 function challengeError(reason,code){
@@ -88,12 +96,20 @@ function challengeError(reason,code){
  if(typeof code==='string'&&/^\d{6}$/.test(code))e.challengeCode=code;
  return e;
 }
+// Connection hints are added only after the visitor explicitly requests inference.
+function prepareTurnstileConnection(){
+ if(root.turnstile?.render||document.head.querySelector('[data-oculus-turnstile-hint]'))return;
+ for(const rel of ['dns-prefetch','preconnect']){
+  const link=document.createElement('link');link.rel=rel;link.href='https://challenges.cloudflare.com';link.dataset.oculusTurnstileHint='';
+  if(rel==='preconnect')link.crossOrigin='anonymous';document.head.append(link);
+ }
+}
 function loadTurnstile(){
  // Cloudflare ready() throws error 3857 when api.js is loaded async/defer.
  // Use the documented explicit onload callback instead; load only on consent.
  if(root.turnstile?.render)return Promise.resolve(root.turnstile);
  if(!loadPromise)loadPromise=new Promise((resolve,reject)=>{
-  let script,settled=false;
+  let script,settled=false,scriptLoaded=false;
   const callback='oculusTurnstileOnload';
   const finish=(ok,value)=>{
    if(settled)return;settled=true;clearTimeout(timer);
@@ -101,12 +117,13 @@ function loadTurnstile(){
    if(!ok)script?.remove();
    ok?resolve(value):reject(value);
   };
-  const timer=setTimeout(()=>finish(false,challengeError('turnstile-load-timeout')),15000);
-  const onload=()=>{if(typeof root.turnstile?.render==='function')finish(true,root.turnstile);else finish(false,challengeError('turnstile-load'));};
+  const timer=setTimeout(()=>finish(false,challengeError(scriptLoaded&&typeof root.turnstile?.render!=='function'?'turnstile-api-missing':'turnstile-load-timeout')),25000);
+  const onload=()=>{if(typeof root.turnstile?.render==='function')finish(true,root.turnstile);else finish(false,challengeError('turnstile-api-missing'));};
   root[callback]=onload;
   script=document.createElement('script');
   script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload='+callback;
   script.async=true;
+  script.onload=()=>{scriptLoaded=true;};
   script.onerror=()=>finish(false,challengeError('turnstile-load'));
   document.head.append(script);
  }).catch(e=>{loadPromise=null;throw e;});
@@ -115,10 +132,10 @@ function loadTurnstile(){
 function mount(el,lang){
  const box=el.querySelector('[data-oculus-remote]');if(!box)return null;
  const fr=lang==='fr',tr=(a,b)=>fr?a:b,btn=box.querySelector('[data-remote-run]'),generalBtn=box.querySelector('[data-remote-general]'),preview=box.querySelector('[data-remote-question]'),status=box.querySelector('[data-remote-status]'),result=box.querySelector('[data-remote-result]'),host=box.querySelector('[data-remote-challenge]');
- let question=null,controller=null,widget=null,epoch=0;const attempted=new Set();
+ let question=null,controller=null,widget=null,epoch=0;const attempted=new Set(),retried=new Set();
  const updateButtons=()=>{btn.disabled=!!controller||attempted.has('documentary');if(generalBtn)generalBtn.disabled=!!controller||attempted.has('general');};
  const remove=()=>{if(widget!==null){try{root.turnstile?.remove(widget);}catch{}widget=null;}host.replaceChildren();};
- function reset(){epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();attempted.clear();updateButtons();}
+ function reset(){epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();attempted.clear();retried.clear();updateButtons();}
  function offer(raw){if(raw===question&&!box.hidden)return;reset();if(!eligible(raw))return;question=raw;preview.textContent=raw;box.hidden=false;}
  async function token(signal){
   const turnstile=await loadTurnstile();if(signal.aborted)throw Error('cancelled');
@@ -154,6 +171,7 @@ function mount(el,lang){
  async function run(mode){
   if(!question||controller||attempted.has(mode))return;
   attempted.add(mode);
+  prepareTurnstileConnection();
   const id=++epoch,q=question;controller=new AbortController();const signal=controller.signal;updateButtons();result.replaceChildren();status.textContent=tr('Vérification de la passerelle…','Checking gateway…');
   const stages={
    health:tr('1/3 · Vérification de la passerelle…','1/3 · Checking gateway…'),
@@ -164,7 +182,10 @@ function mount(el,lang){
   };
   const data=await requestDraft(q,lang,{signal,mode,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
   if(id!==epoch||signal.aborted)return;
-  remove();controller=null;updateButtons();
+  remove();controller=null;
+  const canRetry=retryableChallenge(data)&&!retried.has(mode);
+  if(canRetry){retried.add(mode);attempted.delete(mode);}
+  updateButtons();
   if(data.mode==='draft'||data.mode==='general'){render(data);status.textContent=tr('Réponse disponible.','Answer available.');}
   else {
    const messages={
@@ -178,6 +199,7 @@ function mount(el,lang){
     'prompt-budget':tr('Question et sources dépassent le budget autorisé.','Question and sources exceed the allowed budget.'),
     'upstream-unavailable':tr('Fournisseur neuronal indisponible.','Neural provider unavailable.'),
     'challenge':tr('Vérification de sécurité non validée.','Security check not validated.'),
+    'turnstile-api-missing':tr('Script Cloudflare chargé mais API indisponible.','Cloudflare script loaded but API unavailable.'),
     'turnstile-load':tr('Impossible de charger le script Cloudflare.','Cloudflare script could not load.'),
     'turnstile-load-timeout':tr('Le script Cloudflare ne devient pas prêt.','Cloudflare script did not become ready.'),
     'turnstile-error':tr('Cloudflare a signalé une erreur de validation.','Cloudflare reported a verification error.'),
@@ -218,9 +240,9 @@ function mount(el,lang){
     'provider-model':tr('Le fournisseur a renvoyé un autre modèle.','Provider returned a different model.'),
     'provider-references':tr('Références neuronales invalides.','Invalid neural references.')
    };
-   status.textContent=(detail[data.diagnostic]||(data.diagnostic?.startsWith('provider-http-')?tr('Le fournisseur a refusé la requête.','Provider rejected request.'):null)||(data.diagnostic?.startsWith('turnstile-http-')?tr('Siteverify a refusé la requête HTTP.','Siteverify rejected the HTTP request.'):null)||messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+(data.diagnostic?' / '+data.diagnostic:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+   status.textContent=(detail[data.diagnostic]||(data.diagnostic?.startsWith('provider-http-')?tr('Le fournisseur a refusé la requête.','Provider rejected request.'):null)||(data.diagnostic?.startsWith('turnstile-http-')?tr('Siteverify a refusé la requête HTTP.','Siteverify rejected the HTTP request.'):null)||messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+(data.diagnostic?' / '+data.diagnostic:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.')+(canRetry?' '+tr('Un nouveau clic permet un seul réessai avec un nouveau jeton.','One more click permits a single retry with a new token.'):'');
   }
-  // One explicit attempt per mode and displayed question; no automatic retry.
+  // At most one extra explicit attempt after a known pre-inference challenge failure. No automatic retry.
  }
  btn.addEventListener('click',()=>run('documentary'));
  generalBtn?.addEventListener('click',()=>run('general'));
