@@ -10,7 +10,7 @@ const entities=[
  ['Observatorium',/\bobservatorium\b/],['Sutra du Diamant',/\b(sutra du diamant|diamond sutra)\b/],['Metylovice',/\bmetylovice\b/],['Graulhet',/\bgraulhet\b/],['forge',/\b(forge|forgeron|forging|blacksmithing)\b/],['sellerie',/\b(sellerie|saddlery)\b/],['joaillerie',/\b(joaillerie|jewellery|jewelry|goldsmithing)\b/]
 ];
 function create(){return {schema:'oculus.session.v1',subject:null,lastQuestion:null,turns:[],lastCapability:null,lastEvidence:[],subjects:[]};}
-function detectAll(q){const t=normalize(q);return entities.filter(e=>e[1].test(t)).map(e=>e[0]);}
+function detectAll(q){const t=normalize(q);return entities.map(([label,re])=>({label,index:t.search(re)})).filter(e=>e.index>=0).sort((a,b)=>a.index-b.index).map(e=>e.label);}
 function detect(q){return detectAll(q)[0]||null;}
 function reference(q){
  const t=normalize(q);
@@ -21,7 +21,7 @@ function reference(q){
 function isPersonal(q){return /\b(son|ses|sa|lui|il|his|he|him)\b/.test(normalize(q))&&/\b(formation|parcours|metiers|competences|diplome|education|career|background|skills|degree)\b/.test(normalize(q));}
 function resolve(s,q,lang){
  const t=normalize(q),ref=reference(q);
- if(ref>=0&&s.subjects?.length===2)return s.subjects[ref];
+ if(ref>=0&&s.subjects?.length===2)return s.lastCapability==='semantic'?(lang==='fr'?'Définis ':'Define ')+s.subjects[ref]:s.subjects[ref];
  if(detect(q)||!s.subject)return q;
  const continuation=/^(?:(?:et|and) )?(?:pourquoi|why|comment cela|how so|quelles limites|what limitations|ses limites|its limitations|en quoi|what about that|et ensuite|and then|plus de details|more details)$/.test(t);
  const bareTemperature=/^(?:(?:et|and)\s+)?(?:(?:à|a|at)\s+)?[+\-−.,\d][+\-−.,\deE\s]*\s*(?:kelvins?|K)\s*[?.!]*$/i.test(q.trim());
@@ -40,7 +40,7 @@ function remember(s,q,res){
  const explicit=res.subjects?.length?res.subjects:detectAll(q);
  const subj=explicit.length>1?null:explicit[0]||(res.links||[]).some(x=>x.path==='about/'||x.path==='craft/profile/')&&'François Mathieu'||null;
  const social=['greeting','thanks','farewell','repeat'].includes(res.state);
- if(!social)s.subjects=explicit.length?explicit.slice(0,2):subj?[subj]:[];
+ if(!social)s.subjects=explicit.length===2&&['comparison','semantic'].includes(res.state)?[...explicit]:subj?[subj]:[];
  if(subj)s.subject=subj;
  else if(!social)s.subject=null;
  s.lastQuestion=q;

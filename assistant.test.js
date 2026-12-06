@@ -492,9 +492,13 @@ test('PRAGMATICA bilingual intent and referents',async()=>{
  assert.equal(O.analyze(s,'Quel est son parcours professionnel ?','fr').intent,'clarification');
  const p=O.analyze(s,'What is his professional background?','en');
  assert.equal((await O.dispatch({q:p.q,lang:'en',plan:p})).state,'clarification');
- ok('Compare Landauer et Sheffield');
+ ok('Compare Landauer et Sheffield',{state:'comparison'});
  assert.equal(O.prepare(s,'Le premier ?','fr'),'Landauer');
  assert.equal(O.prepare(s,'The other?','en'),'Sheffield');
+ ok('Compare Sheffield and Landauer',{state:'comparison'});
+ assert.equal(O.prepare(s,'The first?','en'),'Sheffield');
+ ok('mean and median',{state:'semantic',capability:'semantic',subjects:['Mean','Median']});
+ assert.equal(O.prepare(s,'The other?','en'),'Define Median');
  ok('Zorblax',{state:'unknown'});
  assert.equal(O.analyze(s,'The other?','en').intent,'clarification');
  O.reset(s);assert.deepEqual(s.subjects,[]);
