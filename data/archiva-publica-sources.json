@@ -441,7 +441,7 @@
       "institution": "CNES / GEIPAN",
       "country": "FR",
       "kind": "bibliographic-reference",
-      "url": "https://www.geipan.fr/fr/histoire-du-geipan",
+      "url": "https://www.cnes-geipan.fr/fr/histoire-du-geipan",
       "label": {
         "fr": "Du GEPAN au GEIPAN — histoire institutionnelle, source associée",
         "en": "From GEPAN to GEIPAN — institutional history, related source"
@@ -487,6 +487,76 @@
       "label": {
         "fr": "Russell Moul — Strange Metal Shard Probably Isn't Evidence Of Alien Technology, A US National Laboratory Concludes (18 septembre 2024) — article de vulgarisation",
         "en": "Russell Moul — Strange Metal Shard Probably Isn't Evidence Of Alien Technology, A US National Laboratory Concludes (September 18, 2024) — science communication article"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "cnes-geipan-public-catalogue",
+      "institution": "CNES / GEIPAN",
+      "country": "FR",
+      "kind": "catalogue",
+      "url": "https://www.cnes-geipan.fr/fr/recherche/cas",
+      "label": {
+        "fr": "Recherche de cas — portail documentaire public, sans import de données",
+        "en": "Case search — public archive portal, no data ingestion"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "condon-1969-catalogue",
+      "institution": "Texas A&M University Libraries",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://catalog.library.tamu.edu/Record/in00000098380",
+      "label": {
+        "fr": "Edward Uhler Condon — Final report of the scientific study of unidentified flying objects (Dutton, 1969), édition apparentée au volume du notebook",
+        "en": "Edward Uhler Condon — Final report of the scientific study of unidentified flying objects (Dutton, 1969), edition related to the notebook volume"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "mcdonald-critique-1969",
+      "institution": "RR0",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://rr0.org/time/1/9/6/9/02/12/McDonald_CondonReportAScientistCritique/index.html",
+      "label": {
+        "fr": "James E. McDonald — UFOs and the Condon Report: A Scientist's Critique (12 février 1969), transcription tierce",
+        "en": "James E. McDonald — UFOs and the Condon Report: A Scientist's Critique (February 12, 1969), third-party transcription"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-condon-committee",
+      "institution": "Wikipedia",
+      "country": "US",
+      "kind": "bibliographic-reference",
+      "url": "https://en.wikipedia.org/wiki/Condon_Committee",
+      "label": {
+        "fr": "Condon Committee — notice encyclopédique",
+        "en": "Condon Committee — encyclopaedia entry"
+      },
+      "status": "reference-only",
+      "rights": "not-assessed",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "id": "wiki-gepan",
+      "institution": "Wikipédia",
+      "country": "FR",
+      "kind": "bibliographic-reference",
+      "url": "https://fr.wikipedia.org/wiki/Groupe_d%27%C3%A9tudes_des_ph%C3%A9nom%C3%A8nes_a%C3%A9rospatiaux_non_identifi%C3%A9s",
+      "label": {
+        "fr": "Groupe d'études des phénomènes aérospatiaux non identifiés (GEPAN) — notice encyclopédique",
+        "en": "GEPAN — French encyclopaedia entry"
       },
       "status": "reference-only",
       "rights": "not-assessed",
