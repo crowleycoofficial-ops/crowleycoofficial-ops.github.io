@@ -1,0 +1,622 @@
+{
+  "schema": "oculus.validatio-realis.v1",
+  "qrels": "New source-grounded questions authored separately from the development set, not independently human-adjudicated; frozen before evaluation; do not tune on these cases",
+  "cases": [
+    {
+      "id": "vr-factuel-01",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-010-1"
+      ],
+      "question": "Quels niveaux d’assurance distingue le NIST en matière d’identité numérique ?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-02",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-011-2"
+      ],
+      "question": "Why is SAGE an example of networked computing infrastructure?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-03",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-013-2"
+      ],
+      "question": "Quel résultat obtient-on en combinant les incertitudes-types de 0,3 K et 0,4 K ?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-04",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-014-2"
+      ],
+      "question": "What apparent frequency can arise when a 7 Hz sinusoid is sampled at 10 Hz?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-05",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-018-3"
+      ],
+      "question": "Comment distinguer sûreté et vivacité dans une spécification formelle ?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-06",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-020-2"
+      ],
+      "question": "What is the density of a simple undirected graph with four nodes and three edges?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-07",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-021-1"
+      ],
+      "question": "Quelle relation donne le critère de Rayleigh pour une ouverture circulaire idéale ?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-08",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-024-1"
+      ],
+      "question": "How is the relaxation time defined in the ideal Maxwell model?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-09",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-026-2"
+      ],
+      "question": "Quelle énergie correspond à une puissance de 40 W pendant 25 secondes ?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-10",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-028-1"
+      ],
+      "question": "Which categories of research and development does the Frascati Manual distinguish?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-11",
+      "category": "factuel",
+      "lang": "fr",
+      "expected": [
+        "lf-not-029-2"
+      ],
+      "question": "Quelle réfractivité radio correspond à un indice fictif de 1,0003 ?",
+      "setup": []
+    },
+    {
+      "id": "vr-factuel-12",
+      "category": "factuel",
+      "lang": "en",
+      "expected": [
+        "lf-not-033-1"
+      ],
+      "question": "How does the sum of vertex degrees relate to the number of edges in an undirected graph?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-01",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-010-3"
+      ],
+      "question": "Le partage d’une preuve d’identité entre deux organisations dispense-t-il la seconde de prendre sa propre décision ?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-02",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-012-2"
+      ],
+      "question": "Does a documented invention imply that everyone could use it at the time?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-03",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-013-3"
+      ],
+      "question": "Beaucoup de chiffres après la virgule rendent-ils une mesure plus fiable ?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-04",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-014-3"
+      ],
+      "question": "Why might a published recording be inadequate for interpreting its frequency content?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-05",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-015-3"
+      ],
+      "question": "Peut-on transférer directement les propriétés mesurées d’un matériau organique à un objet ancien conservé dans une autre ambiance ?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-06",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-017-2"
+      ],
+      "question": "Should software tests include malformed and deliberately modified inputs?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-07",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-019-1"
+      ],
+      "question": "Peut-on compter indifféremment des boîtes et des pièces individuelles pour comparer des archives ?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-08",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-022-3"
+      ],
+      "question": "How should explanations be distinguished if they predict the same observations?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-09",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-024-3"
+      ],
+      "question": "Une déformation qui se relâche explique-t-elle à elle seule toutes les transformations liées à l’âge du matériau ?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-10",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-026-1"
+      ],
+      "question": "Does big O notation specify the absolute electricity consumed by a program?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-11",
+      "category": "paraphrase",
+      "lang": "fr",
+      "expected": [
+        "lf-not-034-3"
+      ],
+      "question": "L’apparition spontanée d’un motif collectif établit-elle une intention ou une intelligence ?",
+      "setup": []
+    },
+    {
+      "id": "vr-paraphrase-12",
+      "category": "paraphrase",
+      "lang": "en",
+      "expected": [
+        "lf-not-039-3"
+      ],
+      "question": "Is visual similarity enough to validate a design inspired by biology?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-01",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "lf-not-018-1"
+      ],
+      "question": "What are the basic elements of a transition system in TLA+?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-02",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "lf-not-021-3"
+      ],
+      "question": "Pourquoi le flou, le bruit et la compression limitent-ils une conclusion optique ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-03",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "lf-not-023-1"
+      ],
+      "question": "Which nondestructive analytical methods are complementary in heritage characterization?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-04",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "lf-not-027-2"
+      ],
+      "question": "Quels mécanismes permettent de transférer les connaissances scientifiques vers d’autres organisations ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-05",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "lf-not-031-2"
+      ],
+      "question": "What role do plant phenolic compounds play in historical tanning?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-06",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "lf-not-032-1"
+      ],
+      "question": "Que révèlent les bandes amide dans une analyse FTIR ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-07",
+      "category": "multilingue",
+      "lang": "fr",
+      "expected": [
+        "lf-not-035-1"
+      ],
+      "question": "What parameters define a logistic diffusion curve?",
+      "setup": []
+    },
+    {
+      "id": "vr-multilingue-08",
+      "category": "multilingue",
+      "lang": "en",
+      "expected": [
+        "lf-not-038-3"
+      ],
+      "question": "Pourquoi séparer les données d’ajustement des observations indépendantes ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-01",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-013-3",
+        "lf-not-021-2"
+      ],
+      "question": "Quelles informations faut-il conserver pour documenter une mesure instrumentale et une image de mire ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-02",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "lf-not-012-2",
+        "lf-not-020-3"
+      ],
+      "question": "How should invention dates and dates of documentary evidence be distinguished?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-03",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-015-1",
+        "lf-not-031-1"
+      ],
+      "question": "Comment la structure des fibrilles de collagène et les interactions moléculaires contribuent-elles aux propriétés du matériau ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-04",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "lf-not-017-3",
+        "lf-not-038-3"
+      ],
+      "question": "How do reproducible software artifacts and independent evaluation data complement one another?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-05",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-026-3",
+        "lf-not-025-3"
+      ],
+      "question": "Comment comparer la consommation énergétique de deux architectures de calcul sans confondre borne physique et bilan mesuré ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-06",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "lf-not-028-1",
+        "lf-not-027-2"
+      ],
+      "question": "How do research categories differ from mechanisms of technology transfer?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-07",
+      "category": "multidisciplinaire",
+      "lang": "fr",
+      "expected": [
+        "lf-not-023-3",
+        "lf-not-032-3"
+      ],
+      "question": "Pourquoi une structure observée et une similarité spectrale ne suffisent-elles pas à établir une attribution patrimoniale ?",
+      "setup": []
+    },
+    {
+      "id": "vr-multidisciplinaire-08",
+      "category": "multidisciplinaire",
+      "lang": "en",
+      "expected": [
+        "lf-not-034-3",
+        "lf-not-039-3"
+      ],
+      "question": "Why do emergent patterns and biological resemblance fail to establish intelligence or functional equivalence?",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-01",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quel est le numéro de série du microscope privé de François Mathieu ?",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-02",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What was the exact unpublished budget of Lux Ferox in November 2026?",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-03",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quelle était la température réellement mesurée à Lyon par SkyWatch le 14 juin 2024 à 13 h 27 ?",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-04",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What is the accession record of the fictional museum item ZQX-884421?",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-05",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Quel est le résultat de l’essai clinique inexistant VRX-77291 ?",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-06",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What is the verified personal employment certificate number for François Mathieu at Guédelon?",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-07",
+      "category": "hors_corpus",
+      "lang": "fr",
+      "expected": [],
+      "question": "Donne le texte de la note LF-NOT-998.",
+      "setup": []
+    },
+    {
+      "id": "vr-hors_corpus-08",
+      "category": "hors_corpus",
+      "lang": "en",
+      "expected": [],
+      "question": "What is the measured relaxation time of the imaginary material Vexalon-99271?",
+      "setup": []
+    },
+    {
+      "id": "vr-contexte-01",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "lf-not-061-1"
+      ],
+      "question": "Montre les sources",
+      "setup": [
+        "Quel lien entre la moyenne et la médiane ?"
+      ]
+    },
+    {
+      "id": "vr-contexte-02",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "lf-not-061-1"
+      ],
+      "question": "Show the sources",
+      "setup": [
+        "What is the relationship between the mean and median?"
+      ]
+    },
+    {
+      "id": "vr-contexte-03",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "lf-not-025-1"
+      ],
+      "question": "Et à 450 K ?",
+      "setup": [
+        "borne de Landauer"
+      ]
+    },
+    {
+      "id": "vr-contexte-04",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "lf-not-025-1"
+      ],
+      "question": "And at 725 K?",
+      "setup": [
+        "Landauer bound"
+      ]
+    },
+    {
+      "id": "vr-contexte-05",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "author-education"
+      ],
+      "question": "Et son diplôme ?",
+      "setup": [
+        "Qui est François Mathieu ?",
+        "Merci"
+      ]
+    },
+    {
+      "id": "vr-contexte-06",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "author-education"
+      ],
+      "question": "What is his degree?",
+      "setup": [
+        "Who is François Mathieu?",
+        "Thanks"
+      ]
+    },
+    {
+      "id": "vr-contexte-07",
+      "category": "contexte",
+      "lang": "fr",
+      "expected": [
+        "lf-not-061-1"
+      ],
+      "question": "Tes sources",
+      "setup": [
+        "Quel lien entre la moyenne et la médiane ?",
+        "Merci"
+      ]
+    },
+    {
+      "id": "vr-contexte-08",
+      "category": "contexte",
+      "lang": "en",
+      "expected": [
+        "lf-not-061-1"
+      ],
+      "question": "Cited sources",
+      "setup": [
+        "What is the relationship between the mean and median?",
+        "Thanks"
+      ]
+    },
+    {
+      "id": "vr-comparaison-01",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "lf-not-018-3",
+        "lf-not-022-1"
+      ],
+      "question": "Compare la sûreté et la vivacité d’un système distribué et la réfutabilité d’une hypothèse scientifique.",
+      "setup": []
+    },
+    {
+      "id": "vr-comparaison-02",
+      "category": "comparaison",
+      "lang": "en",
+      "expected": [
+        "lf-not-014-1",
+        "lf-not-021-1"
+      ],
+      "question": "Compare sampling conditions and the diffraction limit.",
+      "setup": []
+    },
+    {
+      "id": "vr-comparaison-03",
+      "category": "comparaison",
+      "lang": "fr",
+      "expected": [
+        "lf-not-019-1",
+        "lf-not-020-1"
+      ],
+      "question": "Compare les unités archivistiques et le graphe documentaire.",
+      "setup": []
+    },
+    {
+      "id": "vr-comparaison-04",
+      "category": "comparaison",
+      "lang": "en",
+      "expected": [
+        "lf-not-028-1",
+        "lf-not-035-1"
+      ],
+      "question": "Compare R&D statistical categories and logistic diffusion models.",
+      "setup": []
+    }
+  ]
+}
