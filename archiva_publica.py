@@ -15,6 +15,10 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "wiki-aaro-institution":("https://en.wikipedia.org/wiki/All-domain_Anomaly_Resolution_Office","US","bibliographic-reference"),
+    "odni-annual-announcement-2023":("https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena","US","bibliographic-reference"),
+    "odni-annual-announcement-2024":("https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2024/4020-uap-2024","US","bibliographic-reference"),
+    "house-uap-opening-2024":("https://oversight.house.gov/release/mace-grothman-open-joint-hearing-on-unidentified-anomalous-phenomena/","US","bibliographic-reference"),
     "uk-gnosis-spa0063":("https://committees.parliament.uk/writtenevidence/140526/html/","GB","bibliographic-reference"),
     "uap-coalition-nl-news":("https://uapcoalitienederland.nl/en/news/","NL","bibliographic-reference"),
     "cook-zero-point-2001":("https://openlibrary.org/books/OL3532625M/The_hunt_for_zero_point","US","bibliographic-reference"),
