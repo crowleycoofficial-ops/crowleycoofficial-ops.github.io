@@ -2,7 +2,7 @@
 import json,re
 from html import escape as h
 
-def write_corpus(out,craft,history,research,data):
+def write_corpus(out,craft,history,research,data,profile=None):
     passages=[]
     def add(id,kind,title,body,route,anchor='',sources=None,status=None,context=None):
         assert re.fullmatch(r'[a-z0-9-]+',id)
@@ -11,6 +11,16 @@ def write_corpus(out,craft,history,research,data):
         sources=sources or []
         assert all(x['url'].startswith('https://') for x in sources)
         passages.append(dict(id=id,kind=kind,title=title,text=body,route=route,anchor=anchor,sources=sources,status=status,context=context))
+    if profile:
+        status={'fr':'Parcours déclaré par l’auteur, non vérifié indépendamment','en':'Author-reported background, not independently verified'}
+        context={'fr':'François Mathieu · auteur, créateur de Lux Ferox · parcours professionnel','en':'François Mathieu · author, creator of Lux Ferox · professional background'}
+        add('author-profile','profile',{'fr':'Qui est François Mathieu ?','en':'Who is François Mathieu?'},profile['summary'],'craft/profile',status=status,context=context)
+        add('author-education','profile',{'fr':'Formation de François Mathieu','en':'Education of François Mathieu'},profile['education'],'craft/profile',status=status,context=context)
+        for e in profile['experience']:
+            body={l:e['organization']+' : '+e['role'][l]+' ('+e['start']+' – '+(e['end'] or ('présent' if l=='fr' else 'present'))+'). '+' '.join(x[l] for x in e['details']) for l in ('fr','en')}
+            add('author-career-'+e['id'],'profile',e['role'],body,'craft/profile','career-'+e['id'],status=status,context=context)
+        for skill in profile['expertise']:
+            add('author-skill-'+skill['id'],'profile',skill['title'],skill['description'],'craft/profile',status=status,context=context)
     for t in craft['trades']:
         slug=t['slug']; dossier=history['trades'][slug]
         for i,p in enumerate(dossier['sections'],1):
@@ -40,7 +50,7 @@ def render(l,local,d):
     title='Assistant documentaire' if fr else 'Documentary assistant'
     examples=['Que documente le dossier Carter 333 ?','Comment la taillanderie de Sheffield était-elle organisée ?','Quelle est la portée de la borne de Landauer dans AGI Lux Ferox ?','Que sait-on du Sutra du Diamant ?'] if fr else ['What does Carter file 333 document?','How was the Sheffield tool industry organised?','What is the scope of the Landauer bound in AGI Lux Ferox?','What is known about the Diamond Sutra?']
     chips=''.join(f'<button type="button" class="button ghost" data-example="{h(x)}">{h(x)}</button>' for x in examples)
-    labels=[('','Tous les domaines' if fr else 'All domains'),('history','Histoire des métiers' if fr else 'Craft history'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)'),('note','Notes éditoriales' if fr else 'Editorial notes')]
+    labels=[('','Tous les domaines' if fr else 'All domains'),('profile','Parcours de l’auteur' if fr else 'Author background'),('history','Histoire des métiers' if fr else 'Craft history'),('publication','Publications' if fr else 'Publications'),('project','Projets' if fr else 'Projects'),('method','Méthode' if fr else 'Method'),('book','Livres (notices)' if fr else 'Books (records)'),('note','Notes éditoriales' if fr else 'Editorial notes')]
     opts=''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in labels)
     note='Mode documentaire extractif : recherche classée et extraits textuels exacts, sans modèle génératif. Corpus public uniquement. Les sources citées sont celles du dossier ; elles ne sont pas consultées en direct.' if fr else 'Extractive documentary mode: ranked retrieval and exact text excerpts, without a generative model. Public corpus only. Cited sources come from the dossier; they are not retrieved live.'
     return f'''<section class="section assistant-shell" data-assistant data-corpus="{h(local(d,'assistant-corpus.json'))}" data-manifest="{h(local(d,'data-manifest.json'))}" data-root="{h(local(d,l))}">
