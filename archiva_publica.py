@@ -15,6 +15,9 @@ COMMUNICATION_ONLY={"us-pursue-announcement":"https://www.war.gov/serve-from-net
 
 # Exact public civilian reference links; no broader host or intake permission.
 CIVIL_REFERENCE_ONLY={
+    "nasa-independent-study-2023":("https://science.nasa.gov/uap/","US","bibliographic-reference"),
+    "skylab-1973-debrief-candidate":("https://ntrs.nasa.gov/citations/20160012436","US","bibliographic-reference"),
+    "iflscience-moul-2024":("https://www.iflscience.com/strange-metal-shard-probably-isnt-evidence-of-alien-technology-a-us-national-laboratory-concludes-75994","GB","bibliographic-reference"),
     "nasa-apollo11-debrief-history":("https://nasa.gov/wp-content/uploads/static/history/alsj/a11/a11tecdbrf.html","US","bibliographic-reference"),
     "usra-apollo17-science-debrief":("https://repository.hou.usra.edu/handle/20.500.11753/1779","US","bibliographic-reference"),
     "nasa-study-announcement-2023":("https://www.nasa.gov/news-release/update-nasa-shares-uap-independent-study-report-names-director/","US","bibliographic-reference"),
