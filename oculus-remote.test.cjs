@@ -123,7 +123,7 @@ test('both neural modes have a distinct user-visible control',()=>{for(const l o
 
 test('general route exposes a fixed server diagnostic and never labels itself draft',async()=>{
  const h={...health,version:'0.7.0',modes:['documentary','general']};
- for(const [code,expected] of [['server-quota','server-quota'],['provider-http-429','provider-http-429'],['private error',undefined]]){
+ for(const [code,expected] of [['server-quota','server-quota'],['provider-http-429','provider-http-429'],['private error',undefined],['turnstile-invalid-input-secret','turnstile-invalid-input-secret'],['turnstile-hostname-mismatch','turnstile-hostname-mismatch'],['turnstile-http-500','turnstile-http-500']]){
   const a=await R.requestDraft(q,'fr',{mode:'general',signal:new AbortController().signal,challenge:async()=> 'fixture',fetcher:async url=>url.endsWith('/health')?Response.json(h):Response.json({mode:'local',reason:'unavailable',diagnostic:code},{status:503})});
   assert.equal(a.stage,'general');assert.equal(a.http,503);assert.equal(a.diagnostic,expected);
  }

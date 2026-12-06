@@ -36,7 +36,7 @@ async function boundedJSON(res,max){
  return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf));
 }
 const knownReasons=new Set(['insufficient-evidence','abstention','quota','disabled','provider-disabled','prompt-budget','upstream-unavailable','challenge','invalid-request','consent-or-model','content-type','unknown-evidence','invalid-evidence','invalid-source','context-too-large','not-found','method','origin','unavailable']);
-const diagnosticCodes=new Set(['server-request','server-preparation','server-identity','identity-missing','server-challenge','server-quota','quota-http','quota-format','provider-cooldown','provider-network','provider-format','provider-model','provider-references']);
+const diagnosticCodes=new Set(['server-request','server-preparation','server-identity','identity-missing','server-challenge','server-quota','quota-http','quota-format','provider-cooldown','provider-network','provider-format','provider-model','provider-references','turnstile-missing-input-secret','turnstile-invalid-input-secret','turnstile-missing-input-response','turnstile-invalid-input-response','turnstile-bad-request','turnstile-timeout-or-duplicate','turnstile-internal-error','turnstile-rejected','turnstile-hostname-mismatch','turnstile-action-mismatch']);
 function failure(reason,stage,http){
  return {mode:'local',reason,stage,...(Number.isInteger(http)&&http>=100&&http<=599?{http}:{})};
 }
@@ -71,7 +71,7 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   try{data=await boundedJSON(response,65536);}
   catch{return failure(response.ok?'draft-format':'draft-http',stage,http);}
   if(data?.mode==='local'&&knownReasons.has(data.reason)){
-   const code=typeof data.diagnostic==='string'&&(diagnosticCodes.has(data.diagnostic)||/^provider-http-[1-5][0-9]{2}$/.test(data.diagnostic))?data.diagnostic:null;
+   const code=typeof data.diagnostic==='string'&&(diagnosticCodes.has(data.diagnostic)||/^(provider|turnstile)-http-[1-5][0-9]{2}$/.test(data.diagnostic))?data.diagnostic:null;
    return {...failure(data.reason,stage,http),...(code?{diagnostic:code}:{})};
   }
   if(!response.ok)return failure('draft-http',stage,http);
@@ -198,6 +198,16 @@ function mount(el,lang){
     'server-preparation':tr('Erreur de préparation du modèle.','Model preparation error.'),
     'server-identity':tr('Erreur de calcul de l’identifiant de quota.','Quota identity error.'),
     'identity-missing':tr('Identifiant réseau Cloudflare absent.','Cloudflare client IP missing.'),
+    'turnstile-invalid-input-secret':tr('Clé secrète Turnstile invalide ou expirée.','Invalid or expired Turnstile secret.'),
+    'turnstile-missing-input-secret':tr('Clé secrète Turnstile absente.','Turnstile secret missing.'),
+    'turnstile-invalid-input-response':tr('Jeton Turnstile refusé.','Turnstile token rejected.'),
+    'turnstile-missing-input-response':tr('Jeton Turnstile absent.','Turnstile token missing.'),
+    'turnstile-timeout-or-duplicate':tr('Jeton Turnstile expiré ou déjà utilisé.','Turnstile token expired or already used.'),
+    'turnstile-bad-request':tr('Requête Siteverify incorrecte.','Malformed Siteverify request.'),
+    'turnstile-internal-error':tr('Erreur interne Siteverify.','Siteverify internal error.'),
+    'turnstile-hostname-mismatch':tr('Domaine du jeton Turnstile incorrect.','Turnstile token hostname mismatch.'),
+    'turnstile-action-mismatch':tr('Action du jeton Turnstile incorrecte.','Turnstile token action mismatch.'),
+    'turnstile-rejected':tr('Jeton refusé sans motif reconnu.','Token refused without a known reason.'),
     'server-challenge':tr('Échec de la vérification Turnstile côté serveur.','Server-side Turnstile verification failed.'),
     'server-quota':tr('Stockage des quotas indisponible.','Quota storage unavailable.'),
     'quota-http':tr('Le service de quotas a refusé la réservation.','Quota service rejected reservation.'),
@@ -208,7 +218,7 @@ function mount(el,lang){
     'provider-model':tr('Le fournisseur a renvoyé un autre modèle.','Provider returned a different model.'),
     'provider-references':tr('Références neuronales invalides.','Invalid neural references.')
    };
-   status.textContent=(detail[data.diagnostic]||(data.diagnostic?.startsWith('provider-http-')?tr('Le fournisseur a refusé la requête.','Provider rejected request.'):null)||messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+(data.diagnostic?' / '+data.diagnostic:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+   status.textContent=(detail[data.diagnostic]||(data.diagnostic?.startsWith('provider-http-')?tr('Le fournisseur a refusé la requête.','Provider rejected request.'):null)||(data.diagnostic?.startsWith('turnstile-http-')?tr('Siteverify a refusé la requête HTTP.','Siteverify rejected the HTTP request.'):null)||messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+(data.diagnostic?' / '+data.diagnostic:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
   }
   // One explicit attempt per mode and displayed question; no automatic retry.
  }
