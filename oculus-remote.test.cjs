@@ -133,11 +133,18 @@ test('only known pre-inference challenge failures permit one explicit retry',()=
  for(const data of [
  {mode:'local',stage:'challenge',reason:'turnstile-error',code:'600010'},
  {mode:'local',stage:'challenge',reason:'turnstile-expired'},
+ {mode:'local',stage:'challenge',reason:'turnstile-api-missing'},
  {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-timeout-or-duplicate'},
  {mode:'local',stage:'draft',reason:'unavailable',http:503,diagnostic:'server-challenge'}
  ])assert.equal(R.retryableChallenge(data),true);
  for(const data of [
  {mode:'local',stage:'challenge',reason:'turnstile-error',code:'110200'},
+ {mode:'local',stage:'challenge',reason:'turnstile-error',code:'600999'},
+ {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-missing-input-secret'},
+ {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-action-mismatch'},
+ {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-hostname-mismatch'},
+ {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-http-400'},
+ {mode:'local',stage:'general',reason:'challenge',http:403},
  {mode:'local',stage:'general',reason:'challenge',http:403,diagnostic:'turnstile-invalid-input-secret'},
  {mode:'local',stage:'general',reason:'unavailable',http:503,diagnostic:'server-quota'},
  {mode:'local',stage:'general',reason:'upstream-unavailable',http:200,diagnostic:'provider-network'},
@@ -146,3 +153,5 @@ test('only known pre-inference challenge failures permit one explicit retry',()=
  {mode:'general',answer:'ok'}
  ])assert.equal(R.retryableChallenge(data),false);
 });
+
+test('loader API-missing reason is distinct from network failure',async()=>{for(const reason of ['turnstile-api-missing','turnstile-load','turnstile-load-timeout']){let posts=0;const d=await R.requestDraft(q,'fr',{signal:new AbortController().signal,challenge:async()=>{throw Object.assign(Error('fixture'),{challengeReason:reason});},fetcher:async url=>{if(!url.endsWith('/health'))posts++;return Response.json(health);}});assert.equal(d.reason,reason);assert.equal(posts,0);}});
