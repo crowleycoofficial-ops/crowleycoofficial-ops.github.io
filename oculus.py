@@ -52,7 +52,7 @@ def render(l,motto=None,preview=True):
       '<div class="oculus-cognitive-controls"><button type="button" class="button ghost" data-oculus-clear="" hidden>',
       'Effacer le contexte' if l=="fr" else 'Clear context',
       '</button><button type="button" class="button ghost" data-oculus-synthesis="" hidden>',
-      'Synthèse IA locale (téléchargement de plusieurs centaines de Mo)' if l=="fr" else 'Local AI synthesis (several hundred MB download)',
+      'Sélection IA locale (téléchargement de plusieurs centaines de Mo)' if l=="fr" else 'Local AI sentence selection (several hundred MB download)',
       '</button></div><div data-oculus-synthesis-result="" aria-live="polite"></div>',
       '<button class="oculus-toggle" type="button" data-oculus-read-answer="" hidden>',
       'Écouter la réponse' if l=="fr" else 'Listen to answer',
