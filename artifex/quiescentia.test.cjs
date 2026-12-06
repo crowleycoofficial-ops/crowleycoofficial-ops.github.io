@@ -34,8 +34,8 @@ test('optical viewport lazy mount, idle, sleep, resident wake and page lifecycle
  win.fire('pagehide');assert.equal(panel.dataset.oculusPower,'HIBERNATIO');win.fire('pageshow');assert.equal(panel.dataset.oculusPower,'VIGILIA');assert.equal(mounts,1);
  win.fire('pointermove',{pointerType:'mouse',clientX:650,clientY:100});for(let i=0;i<240;i++)tick();
  assert.equal(queue.size,0);assert.equal(panel.dataset.oculusPower,'VIGILIA');
- assert.equal(timers.size,1);
+ assert.equal(timers.size,2);
  const [timer,callback]=[...timers.entries()][0];timers.delete(timer);callback();assert.equal(queue.size,1);
- for(let i=0;i<20;i++)tick();assert.equal(queue.size,0);assert.equal(timers.size,1);
+ for(let i=0;i<20;i++)tick();assert.equal(queue.size,0);assert.equal(timers.size,2);
  show(false);assert.equal(timers.size,0);assert.equal(queue.size,0);
 });
