@@ -36,7 +36,7 @@ class ArchiveTests(unittest.TestCase):
     def index(self):
         return json.loads((self.out/lib.ASSET/'index.json').read_text())
     def approve(self, path, **extra):
-        meta = dict(author='Fixture author', provenance='Synthetic test fixture', license='Test permission', publication_status='approved', approved_sha256=lib.sha(path))
+        meta = dict(author='François Mathieu', provenance='Synthetic test fixture', license='Test permission', publication_status='approved', approved_sha256=lib.sha(path), rights_class='author-owned', rights_basis='Synthetic test authorization', rights_review='cleared-for-public-copy-and-index', sensitive_data_review='cleared')
         meta.update(extra)
         path.with_suffix('.pdf.json').write_text(json.dumps(meta))
     def test_empty(self):
@@ -104,5 +104,52 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(self.index()['originals'],0)
         self.assertFalse((self.out/lib.ASSET/lib.sha(p)).exists())
         self.assertTrue(p.exists())
+
+    def test_third_party_never_copied_or_extracted(self):
+        from unittest.mock import patch
+        p=self.source/'third-party.pdf';pdf_fixture(p)
+        self.approve(p,rights_class='third-party')
+        with patch.object(lib,'cached_extract',side_effect=AssertionError('unauthorized extraction')):
+            lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+        self.assertEqual(self.index()['admission_counts'],{'reference-only':1})
+        self.assertFalse((self.out/lib.ASSET/lib.sha(p)).exists())
+    def test_shared_and_unknown(self):
+        from unittest.mock import patch
+        for category in ('private-shared','unknown',''):
+            p=self.source/(category or 'unclassified');p=p.with_suffix('.pdf');pdf_fixture(p)
+            self.approve(p,rights_class=category)
+        with patch.object(lib,'cached_extract',side_effect=AssertionError('unauthorized extraction')):
+            lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+    def test_legacy_approval_not_sufficient(self):
+        p=self.source/'legacy.pdf';pdf_fixture(p)
+        p.with_suffix('.pdf.json').write_text(json.dumps(dict(author='Other',provenance='Public',license='Unknown',publication_status='approved',approved_sha256=lib.sha(p))))
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+    def test_official_requires_public_provenance(self):
+        from unittest.mock import patch
+        p=self.source/'official.pdf';pdf_fixture(p)
+        self.approve(p,rights_class='official-public-record',author='Synthetic Agency',official_release='public-declassified-release',provenance='https://drive.google.com/file/d/test')
+        with patch.object(lib,'cached_extract',side_effect=AssertionError('unauthorized extraction')):
+            lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+    @unittest.skipUnless(shutil.which('pdfinfo') and shutil.which('pdftotext'),'Poppler required')
+    def test_cleared_official_fixture(self):
+        p=self.source/'official.pdf';pdf_fixture(p)
+        self.approve(p,rights_class='official-public-record',author='Synthetic Agency',official_release='public-foia-release',provenance='https://example.gov/records/synthetic.pdf')
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],1)
+        self.assertEqual(self.index()['admission_counts'],{'full-text':1})
+    def test_missing_privacy_review(self):
+        p=self.source/'pending-review.pdf';pdf_fixture(p)
+        self.approve(p,sensitive_data_review='')
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+    def test_other_author_not_owner(self):
+        p=self.source/'other.pdf';pdf_fixture(p)
+        self.approve(p,author='Other author')
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
 
 if __name__=='__main__': unittest.main()

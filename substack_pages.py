@@ -4,6 +4,7 @@ import json
 import pathlib
 import re
 import sys
+import unicodedata
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
@@ -68,6 +69,17 @@ def record(url, title, description, date, language="und", *, already_plain=False
                 url=url, title=title, description=description, date=date,
                 language=language, status="author-editorial-unreviewed")
 
+def own_feed_author(item):
+    # A publication host is not evidence that its author wrote every item.
+    # Accept only explicitly attributed single-author entries. Names are
+    # publisher declarations, not authenticated authorship.
+    names = []
+    for child in item:
+        if child.tag in ("author", "{http://purl.org/dc/elements/1.1/}creator"):
+            value = unicodedata.normalize("NFC", " ".join((child.text or "").split())).casefold()
+            names.append(value)
+    return bool(names) and all(x == "françois mathieu" for x in names)
+
 def parse_feed(raw):
     if re.search(br"<!\s*(DOCTYPE|ENTITY)", raw, re.I):
         raise ValueError("DTD prohibited")
@@ -80,6 +92,8 @@ def parse_feed(raw):
         raise ValueError("No RSS entries")
     records = []
     for item in items:
+        if not own_feed_author(item):
+            continue
         link = item.findtext("link", "")
         try:
             canonical(link)
@@ -90,9 +104,9 @@ def parse_feed(raw):
         if published:
             dt = parsedate_to_datetime(published)
             date = dt.date().isoformat()
-        # RSS descriptions only: never copy content:encoded or fetch article bodies.
+        # Title/date/link only: descriptions may reproduce guest or quoted text.
         records.append(record(link, item.findtext("title", ""),
-                              item.findtext("description", ""), date,
+                              "", date,
                               item.get("{http://www.w3.org/XML/1998/namespace}lang", "und")))
     if not records:
         raise ValueError("No eligible article URLs")
@@ -128,27 +142,21 @@ def fetch(url):
         return raw
 
 def load(root):
-    records = []
-    for path in (root/"data"/"substack-archive.json", root/".substack-cache"/"substack.json"):
-        if path.exists():
-            records = merge(records, parse_archive(path.read_bytes()))
+    seed = root/"data"/"substack-archive.json"
+    # The committed, author-provided archive is the only persistent input.
+    # A cache or previous public response does not constitute author approval.
+    records = merge(parse_archive(seed.read_bytes())) if seed.exists() else []
+    # Fresh feed metadata is optional. Only the local, committed author
+    # archive is eligible for full text. No automatic third-party additions.
     return records
 
 def refresh(root):
     old = load(root)
+    # Do not import a previous public response as a rights grant.
     try:
-        old = merge(parse_archive(fetch(PREVIOUS)), old)
-    except urllib.error.HTTPError as error:
-        if error.code != 404:
-            if not old:
-                raise
-            print("Previous publication unavailable; using cached archive", file=sys.stderr)
-    except (OSError, ValueError, TypeError, KeyError) as error:
-        if not old:
-            raise
-        print("Previous publication unavailable; using cached archive", file=sys.stderr)
-    try:
-        records = merge(old, parse_feed(fetch(FEED)))
+        candidates = parse_feed(fetch(FEED))
+        print("Attributed feed candidates (not automatically admitted):", len(candidates))
+        records = old
     except (OSError, ValueError, ET.ParseError, TypeError) as error:
         if not old:
             raise
