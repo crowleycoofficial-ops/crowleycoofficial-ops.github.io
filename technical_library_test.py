@@ -137,10 +137,22 @@ class ArchiveTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which('pdfinfo') and shutil.which('pdftotext'),'Poppler required')
     def test_cleared_official_fixture(self):
         p=self.source/'official.pdf';pdf_fixture(p)
-        self.approve(p,rights_class='official-public-record',author='Synthetic Agency',official_release='public-foia-release',provenance='https://example.gov/records/synthetic.pdf')
+        from archiva_provenance_test import fixture, sources, envelope
+        x=fixture(lib.sha(p),p.stat().st_size)
+        (self.root/'data').mkdir()
+        (self.root/'data'/'archiva-publica-sources.json').write_text(json.dumps(sources()))
+        (self.root/'data'/'archiva-publica-provenance.json').write_text(json.dumps(envelope(x)))
+        self.approve(p,rights_class='official-public-record',author='Synthetic Agency',official_release=x['release'],provenance=x['document_url'],edition=x['edition'],archive_record_id=x['id'])
         lib.build(self.root,self.out)
         self.assertEqual(self.index()['originals'],1)
         self.assertEqual(self.index()['admission_counts'],{'full-text':1})
+    def test_official_sidecar_cannot_bypass_registry(self):
+        from unittest.mock import patch
+        p=self.source/'official.pdf';pdf_fixture(p)
+        self.approve(p,rights_class='official-public-record',author='Synthetic Agency',official_release='public-foia-release',provenance='https://www.archives.gov/test/fixture.pdf')
+        with patch.object(lib,'cached_extract',side_effect=AssertionError('unauthorized extraction')):
+            lib.build(self.root,self.out)
+        self.assertEqual(self.index()['admission_counts'],{'provenance-review-required':1})
     def test_missing_privacy_review(self):
         p=self.source/'pending-review.pdf';pdf_fixture(p)
         self.approve(p,sensitive_data_review='')
