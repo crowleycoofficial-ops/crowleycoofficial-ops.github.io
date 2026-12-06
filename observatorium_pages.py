@@ -1,5 +1,5 @@
 """Copy the reviewed static Observatory portal into the real Pages build."""
-import os,re
+import os,re,json,hashlib
 import navigatio
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -33,6 +33,16 @@ def publish(root,out,base):
                 if path.endswith("/"):rel+="/"
                 return attr+'="'+rel+(sep+frag if sep else "")+'"'
             content=re.sub(r'(href|src)="/(?!/)([^"]+)"',relative,content)
+            # Apply the same cache and metadata contract as the main page builder.
+            style_hash=hashlib.sha256((out/'style.css').read_bytes()).hexdigest()[:16]
+            app_hash=hashlib.sha256((out/'app.js').read_bytes()).hexdigest()[:16]
+            content=re.sub(r'(href="[^"]*style[.]css)(")',r'\\1?v='+style_hash+r'\\2',content,count=1)
+            content=re.sub(r'(src="[^"]*app[.]js)(")',r'\\1?v='+app_hash+r'\\2',content,count=1)
+            title_match=re.search(r'<title>(.*?)</title>',content,re.S)
+            page_title=re.sub('<[^>]+>','',title_match.group(1)).strip() if title_match else 'Observatorium · Lux Ferox'
+            page_url=base+name.removesuffix('index.html')
+            meta='<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C"><meta property="og:title" content="'+page_title.replace('"','&quot;')+'"><meta property="og:url" content="'+page_url+'"><meta property="og:type" content="article"><meta property="og:site_name" content="Lux Ferox"><meta name="twitter:card" content="summary"><link rel="icon" href="'+relative_link(out,dst,'favicon.svg')[:-1]+'" type="image/svg+xml"><script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@type':'CollectionPage','name':page_title,'url':page_url,'inLanguage':lang},ensure_ascii=False).replace('<','\\\\u003c')+'</script>'
+            content=content.replace('</head>',meta+'</head>',1)
             # Keep editorial navigation and public legal links consistent.
             extra=' <a href="'+relative_link(out,dst,lang+'/legal/')+'">'+('Mentions légales' if lang=='fr' else 'Legal notice')+'</a> · <a href="'+relative_link(out,dst,lang+'/privacy/')+'">'+('Confidentialité' if lang=='fr' else 'Privacy')+'</a>'
             content=content.replace('</footer>',extra+'</footer>')
