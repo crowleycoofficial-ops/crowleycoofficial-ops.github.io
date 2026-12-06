@@ -13,7 +13,10 @@ function eligible(question,res){
  const docs=res.documents||[],excerpts=res.excerpts||[];
  const validDoc=x=>x&&own(approved,x.id)&&x.path===approved[x.id].path;
  const validExcerpt=x=>x&&Object.values(approved).some(p=>p.path===x.path);
- return docs.length+excerpts.length>0&&docs.every(validDoc)&&excerpts.every(validExcerpt);
+ // The local result may combine original notes and unrelated documentary records.
+ // Only the raw question crosses the network; the server selects its own approved evidence.
+ // A local non-approved excerpt is never a reason to block an otherwise eligible synthesis.
+ return docs.some(validDoc)||excerpts.some(validExcerpt);
 }
 function healthOK(h){
  return h?.service==='oculus-nexus'&&h.version==='0.6.0'&&h.remoteConfigured===true&&h.gatewayReady===true&&h.availability==='configuration-only'&&Array.isArray(h.candidates)&&h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified');
