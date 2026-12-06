@@ -68,6 +68,8 @@ def make_public_index(out,r,idx,data):
     return public
 def manifest(out,version):
     names=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','llms.txt','technical-library/index.json','notes.json','lab-results.json','lab-cases.py','craft-portfolio.json','craft-profile.json','craft-living-heritage.json','craft-heritage-audit.json','substack.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json']
+    if (out/'dense-index/manifest.json').exists():
+        names.extend(['dense-index/manifest.json','dense-index/vectors.i8'])
     files=[]
     for name in names:
         b=(out/name).read_bytes()
