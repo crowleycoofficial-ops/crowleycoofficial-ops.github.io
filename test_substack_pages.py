@@ -11,6 +11,83 @@ class SubstackTests(unittest.TestCase):
         for markup in ('<script>alert(1)</script>', '<img src="https://example.com/image.png">', '<a href="javascript:alert(1)">x</a>', '<p onclick="x()">text</p>'):
             with self.assertRaises(ValueError):
                 full.sanitize(markup)
+    def test_bibliotheca_identifiers(self):
+        import substack_bibliotheca as b
+        self.assertEqual(b.identifier("https://doi.org/10.1234/ABC"),"doi:10.1234/abc")
+        self.assertEqual(b.identifier("https://zenodo.org/records/1234/files/x.pdf"),"zenodo:1234")
+        self.assertEqual(b.identifier("https://arxiv.org/pdf/2401.12345v2.pdf"),"arxiv:2401.12345v2")
+        self.assertEqual(b.identifier("https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234"),"ssrn:1234")
+        self.assertIsNone(b.identifier("https://doi.org.example.com/10.1234/ABC"))
+    def test_approved_pdf_reference(self):
+        import hashlib, json, pathlib, tempfile
+        import substack_bibliotheca as b
+        with tempfile.TemporaryDirectory() as temp:
+            out=pathlib.Path(temp); root=out/"technical-library"; root.mkdir()
+            raw=b"%PDF-fixture"; digest=hashlib.sha256(raw).hexdigest()
+            p=root/digest; p.mkdir(); (p/"original.pdf").write_bytes(raw)
+            row={"publication_status":"approved","approved_sha256":digest,"provenance":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234","title":"Test","license":"All rights reserved"}
+            (root/"index.json").write_text(json.dumps({"entries":[{"sha256":digest,"records":[row]}]}))
+            self.assertEqual(b.approved_pdf_links(out)["ssrn:1234"][0]["sha256"],digest)
+            row["publication_status"]="pending"
+            (root/"index.json").write_text(json.dumps({"entries":[{"sha256":digest,"records":[row]}]}))
+            self.assertEqual(b.approved_pdf_links(out),{})
+    def test_propagatio_feeds_and_topics(self):
+        import json, pathlib, tempfile, xml.etree.ElementTree as ET
+        import substack_propagatio as p
+        rows=[dict(id="substack-"+str(i),url=s.SOURCE+"/p/fixture-"+str(i),route="notes/substack/substack-"+str(i),title="Example & science",description="Original metadata only",date="2026-01-0"+str(i+1),topics=["science","ai"] if i==0 else ["science"],coverage="full-text",language="und",text="DO NOT COPY BODY") for i in range(3)]
+        with tempfile.TemporaryDirectory() as temp:
+            out=pathlib.Path(temp)
+            groups=p.publish(out,"https://example.test/",rows)
+            self.assertEqual(list(groups),["science"])
+            feed=json.loads((out/"substack-feed.json").read_text())
+            self.assertEqual([x["id"] for x in feed["items"]],[x["url"] for x in reversed(rows)])
+            self.assertNotIn("DO NOT COPY BODY",str(feed))
+            self.assertNotIn("date_published",feed["items"][0])
+            self.assertEqual(feed["items"][0]["_lux_ferox"]["date_precision"],"day")
+            rss=ET.parse(out/"substack-rss.xml")
+            self.assertEqual(len(rss.findall("./channel/item")),3)
+            self.assertEqual(rss.findtext("./channel/item/title"),"Example & science")
+    def test_convergence_preserves_editions(self):
+        import substack_convergentia as c
+        source="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1234"
+        title="An exact long bibliographic title with enough words"
+        research={"publications":[dict(id="p",title=title,doi="10.2139/ssrn.1234",source=source,version="v1")]}
+        pdf={"entries":[dict(sha256="a"*64,records=[dict(title=title,provenance=source,work_id="p",version="v2")])]}
+        graph=c.build([],research,[],{"nodes":[],"edges":[]},pdf,[])
+        self.assertEqual(graph["counts"]["records"],2)
+        self.assertEqual(graph["identifier_groups"][0]["identifier"],"ssrn:1234")
+        self.assertEqual({x["version"] for x in graph["records"]},{"v1","v2"})
+        self.assertEqual({e["type"] for e in graph["relations"]},{"same-identifier","declared-edition-of"})
+    def test_convergence_title_is_not_identity(self):
+        import substack_convergentia as c
+        title="An exact long bibliographic title with enough words"
+        row=dict(id="substack-fixture",title=title,route="notes/substack/substack-fixture",url="https://francoismathieu.substack.com/p/fixture",coverage="full-text",topics=["science"])
+        research={"publications":[dict(id="p",title=title,doi=None,source="https://example.org/index",version="v1")]}
+        graph=c.build([row],research,[],{"nodes":[],"edges":[]},{"entries":[]},[])
+        self.assertEqual(graph["identifier_groups"],[])
+        self.assertEqual(graph["counts"]["title_candidates"],1)
+    def test_bibliotheca_graph(self):
+        import substack_bibliotheca as b
+        row=dict(id="substack-test",title="Test",url="https://francoismathieu.substack.com/p/test",route="notes/substack/substack-test",references=[dict(url="https://doi.org/10.1234/ABC",kind="doi")],text="10.1234/abc",related_books=["daemon"],matched_publications=[])
+        nodes,edges=b.inventory([row])
+        self.assertEqual(len(nodes),3)
+        self.assertEqual({e["relation"] for e in edges},{"links-to","mentions-identifier","thematic-association"})
+        ids={n["id"] for n in nodes}
+        self.assertTrue(all(e["from"] in ids and e["to"] in ids for e in edges))
+    def test_media_archive_policy(self):
+        import substack_media as m
+        self.assertTrue(m.allowed("https://substack-post-media.s3.amazonaws.com/public/images/test.png"))
+        self.assertFalse(m.allowed("https://substack-post-media.s3.amazonaws.com/private/test.png"))
+        self.assertFalse(m.allowed("https://example.com/public/images/test.png"))
+        with self.assertRaises(Exception):
+            m.inspect(b"<html>not an image</html>")
+    def test_documentary_index(self):
+        import substack_index as idx
+        text,images,links=idx.extract('<p>Artificial intelligence</p><p>Second paragraph</p><a href="https://doi.org/10.1/example">Reference</a>')
+        self.assertIn('Second paragraph',text)
+        self.assertEqual(idx.reference(links[0])['kind'],'doi')
+        self.assertEqual(' '.join(idx.chunks(text,12)), ' '.join(text.split()))
+        self.assertIn('ai',idx.topics('Artificial intelligence','',text))
     def test_historical_seed(self):
         import pathlib
         path = pathlib.Path(__file__).parent / "data" / "substack-archive.json"
@@ -42,6 +119,24 @@ class SubstackTests(unittest.TestCase):
         for url in ("http://francoismathieu.substack.com/p/a", "https://francoismathieu.substack.com.evil.test/p/a", "https://francoismathieu.substack.com/subscribe"):
             with self.assertRaises(ValueError):
                 s.canonical(url)
+    def test_perfectio_graph_integrity(self):
+        import substack_perfectio as p
+        nodes=[{"id":"a"},{"id":"b"}]
+        p.validate_graph(nodes,[{"from":"a","to":"b"}],"from","to")
+        with self.assertRaises(ValueError):
+            p.validate_graph(nodes,[{"from":"a","to":"missing"}],"from","to")
+        with self.assertRaises(ValueError):
+            p.validate_graph(nodes+nodes,[],"from","to")
+    def test_plain_archive_roundtrip(self):
+        import json
+        a=s.record(s.SOURCE+"/p/formula","x < y &amp; z","Literal <tag> &copy;", "2026-01-01",already_plain=True)
+        self.assertEqual(s.parse_archive(json.dumps(s.payload([a]))),[a])
+    def test_media_rewrite_local_and_fallback(self):
+        import substack_media as m
+        source="https://substack-post-media.s3.amazonaws.com/public/images/a.png"
+        other="https://substack-post-media.s3.amazonaws.com/public/images/b.png"
+        html=f'<img src="{source}"><img src="{other}">'
+        self.assertEqual(m.rewrite(html,{source:"substack-media/a.png"},None,lambda d,p:"../../"+p),f'<img src="../../substack-media/a.png"><img src="{other}">')
     def test_archive_roundtrip(self):
         import json
         a = s.record(s.SOURCE+"/p/one", "Title", "Excerpt", "2026-12-06")
