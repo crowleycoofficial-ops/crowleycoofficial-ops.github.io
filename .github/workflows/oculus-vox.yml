@@ -14,25 +14,51 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Check whether audition inputs actually changed
+        id: voice-delta
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          EVENT: ${{ github.event_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          changed=true
+          if [[ "$EVENT" == pull_request && -n "$BASE_SHA" ]] && git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
+            if git diff --quiet "$BASE_SHA" HEAD -- artifex/vox_audition.py artifex/vox_siren.py .github/workflows/oculus-vox.yml; then
+              if git show "$BASE_SHA:oculus-guide.js" > "$RUNNER_TEMP/base-guide.js"; then
+                if node -e 'const a=require(process.argv[1]).voiceBank(),b=require("./oculus-guide.js").voiceBank();process.exit(JSON.stringify(a)===JSON.stringify(b)?0:1)' "$RUNNER_TEMP/base-guide.js"; then changed=false; fi
+              fi
+            fi
+          fi
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          if [[ "$changed" == false ]]; then echo 'VOX: identical spoken lines and generation scripts; audition unnecessary.' >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        if: steps.voice-delta.outputs.changed == 'true'
         with:
           python-version: '3.12'
       - name: Install CPU runtime and audio tools
+        if: steps.voice-delta.outputs.changed == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends espeak-ng libsndfile1 ffmpeg
           python -m pip install 'kokoro-onnx==0.5.0' 'misaki-fork[en]' soundfile scipy
       - name: Retrieve model release
+        if: steps.voice-delta.outputs.changed == 'true'
         run: |
           mkdir -p models
           curl --fail --location --retry 2 --max-time 180 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx -o models/kokoro-v1.0.onnx
           curl --fail --location --retry 2 --max-time 180 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin -o models/voices-v1.0.bin
       - name: Generate auditions
+        if: steps.voice-delta.outputs.changed == 'true'
         env:
           OMP_NUM_THREADS: '2'
         run: python artifex/vox_siren.py models vox-siren
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: steps.voice-delta.outputs.changed == 'true'
         with:
           name: oculus-vox-siren
           path: vox-siren/
