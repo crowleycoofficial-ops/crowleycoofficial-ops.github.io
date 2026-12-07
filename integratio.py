@@ -34,7 +34,7 @@ def audit(out):
     out=Path(out)
     css=(out/"style.css").read_text(encoding="utf-8")
     assets=set(re.findall(r'url\(["\x27]?(assets/[^"\x27)]+)',css))
-    assert len(assets)==21,("CSS asset inventory",len(assets))
+    assert len(assets)==22,("CSS asset inventory",len(assets))
     expected={"materia":10,"ornamentum":6,"anatomia":9,"finishes":3}
     size=0
     for family,count in expected.items():
