@@ -1511,3 +1511,65 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
  html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-controls input{flex-basis:100%;}
  html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-controls button{flex:1;}
 }
+
+
+/* PERFECTIO FR — final layout and legibility; no new content or engine. */
+@media screen{
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage{align-items:start;}
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage > .public-intro{min-width:0;}
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths > h2,
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-resources + .section > h2{max-width:none;overflow-wrap:normal;}
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path-copy{
+  padding:.7rem .75rem 1rem;min-width:0;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path-copy h2 a{
+  overflow-wrap:anywhere;line-height:1.35;color:#E5DDD0;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path-copy p{
+  font:400 .95rem/1.55 system-ui,sans-serif;color:#CFC2A3;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-book-art{
+  max-width:12rem;background:#141210;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-book-copy :is(p,small,time){
+  color:#CFC2A3;overflow-wrap:anywhere;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-book-copy h3 a{
+  display:block;min-height:44px;line-height:1.4;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-now a,
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-section-heading>a,
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-resources a{
+  text-decoration:underline;text-underline-offset:.18em;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-now a{display:inline-block;padding:.25rem 0;}
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-resources + .section > ul > li > a{
+  min-height:44px;overflow-wrap:anywhere;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) :is(a,button,summary,input,select,textarea):focus-visible,
+ html[lang="fr"] header.home-fr-insignia :is(a,button,summary,input):focus-visible{
+  outline:2px solid #F1C98B;outline-offset:3px;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) .public-path:focus-within,
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) .home-fr-book-art:focus-visible{outline:2px solid #F1C98B;outline-offset:2px;}
+ html[lang="fr"] header.home-fr-insignia .quaestio input::placeholder{color:#BFB3A1;opacity:1;}
+ html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-scope,html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-fallback{
+  color:#CFC2A3;
+ }
+}
+@media screen and (min-width:1180px) and (max-width:1399px){
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media screen and (min-width:700px) and (max-width:1179px){
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-book-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media screen and (max-width:480px){
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-publications .home-fr-book-art{max-width:108px;}
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage .public-intro .actions>a{min-height:44px;white-space:normal;}
+}
+@media screen and (prefers-reduced-motion:reduce){
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) .public-path,html[lang="fr"] #content:has(> .public-hero.home-fr-stage) .home-fr-book-art,html[lang="fr"] #content:has(> .public-hero.home-fr-stage) .home-fr-book-copy h3 a,
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav a,html[lang="fr"] header.home-fr-insignia .lf-nav-group>summary{
+  transition:none!important;animation:none!important;
+ }
+}
