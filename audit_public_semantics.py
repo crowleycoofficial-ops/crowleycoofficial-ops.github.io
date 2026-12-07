@@ -3,6 +3,7 @@ import hashlib,json,re,sys
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urljoin
+from audit_generated_inventory import generated_base
 
 BASE="https://crowleycoofficial-ops.github.io/"
 BAD="0009-0004-1848-870X"
@@ -43,6 +44,7 @@ def selftest():
 def audit(root):
     selftest()
     root=Path(root)
+    base=generated_base(root)
     failures=[]
     checked=0
     author_ids=set()
@@ -66,7 +68,7 @@ def audit(root):
         if not docs:failures.append([rel,"missing_context"]);continue
         nodes=[n for d in docs for n in d.get("@graph",[]) if isinstance(n,dict)]
         persons=[n for n in nodes if n.get("@type")=="Person" and n.get("name")=="François Mathieu"]
-        if len(persons)!=1 or persons[0].get("@id")!=BASE+"#author" or not persons[0].get("url"):
+        if len(persons)!=1 or persons[0].get("@id")!=base+"#author" or not persons[0].get("url"):
             failures.append([rel,"canonical_author_missing_or_duplicate"])
         if persons and persons[0].get("sameAs"):
             failures.append([rel,"unexpected_identity_equivalence"])
@@ -84,9 +86,9 @@ def audit(root):
             for n in works:
                 if not n.get("name") or not n.get("url") or not n.get("version"):failures.append([rel,"research_fields"])
                 if "identifier" in n and n.get("@type")!="ScholarlyArticle":failures.append([rel,"candidate_identifier_promoted"])
-        if "/ai/assistant/" in rel and not any(n.get("@type")=="SoftwareApplication" and n.get("@id")==BASE+"#oculus" for n in nodes):failures.append([rel,"oculus_missing"])
+        if "/ai/assistant/" in rel and not any(n.get("@type")=="SoftwareApplication" and n.get("@id")==base+"#oculus" for n in nodes):failures.append([rel,"oculus_missing"])
         checked+=1
-    if author_ids!={BASE+"#author"}:failures.append(["site","author_ids",sorted(author_ids)])
+    if author_ids!={base+"#author"}:failures.append(["site","author_ids",sorted(author_ids)])
     # Existing archive admission is authoritative for PDFs; this checks audit-package leakage.
     private_paths=[f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file() and private_audit_path(f.relative_to(root).as_posix())]
     if private_paths:failures.append(["site","private_audit_paths",private_paths])

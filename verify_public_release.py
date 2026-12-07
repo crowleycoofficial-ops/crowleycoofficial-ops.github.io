@@ -1,7 +1,8 @@
 """Compare deployed public bytes to the exact build; never infer cache consistency."""
 import hashlib,json,sys,time,urllib.request
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
+from audit_public_inspectio import noindex_token
 
 root=Path(sys.argv[1])
 base=sys.argv[2].rstrip('/')+'/'
@@ -11,6 +12,18 @@ revision=release['commit']
 def fetch(path):
     req=urllib.request.Request(urljoin(base,path)+'?release='+revision,headers={'Cache-Control':'no-cache','User-Agent':'Lux-Ferox-release-verification'})
     with urllib.request.urlopen(req,timeout=25) as r:
+        if r.status != 200:
+            raise ValueError(f'{path}: HTTP {r.status}')
+        if path in ('robots.txt','sitemap.xml') or not path or path.endswith('/'):
+            requested=urlsplit(urljoin(base,path))
+            final=urlsplit(r.geturl())
+            if (final.scheme,final.netloc,final.path)!=(requested.scheme,requested.netloc,requested.path):
+                raise ValueError(f'{path}: unexpected final URL {r.geturl()}')
+            if noindex_token(r.headers.get_all('X-Robots-Tag',[])):
+                raise ValueError(f'{path}: X-Robots-Tag noindex')
+            if path=='sitemap.xml' and r.headers.get_content_type() not in ('application/xml','text/xml'):
+                raise ValueError(f'{path}: unexpected MIME type {r.headers.get_content_type()}')
+            print('INDEXATIO_HTTP',path or '/',r.status,r.headers.get_content_type(),r.geturl())
         return r.read()
 for attempt in range(6):
     try:
