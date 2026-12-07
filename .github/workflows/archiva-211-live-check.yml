@@ -1,0 +1,26 @@
+name: ARCHIVA 211 post-deployment verification
+on:
+  push:
+    branches: [verify/archiva-211-public]
+    paths: [.github/workflows/archiva-211-live-check.yml]
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 verify_archiva_211_live.py
+      - name: Capture browser rendering
+        run: |
+          google-chrome --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --window-size=1440,3200 --virtual-time-budget=10000 --screenshot=archiva-live-proof/catalogue.png 'https://crowleycoofficial-ops.github.io/fr/archives/publica/'
+          test -s archiva-live-proof/catalogue.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: archiva-211-live-proof
+          path: archiva-live-proof/
+          retention-days: 30
