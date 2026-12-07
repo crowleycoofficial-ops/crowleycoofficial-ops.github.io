@@ -15,14 +15,14 @@ PATHS=(
     ('technology','Explorer les systèmes','Explore the systems','SkyWatch, MINERS, intelligence artificielle et outils documentaires, avec leurs résultats et leurs limites.','SkyWatch, MINERS, artificial intelligence and documentary tools, with their results and limits.'),
 )
 
-def gateway(base,url,motto,style_version):
+def gateway(base,url,motto,style_version,graph):
     columns=[]
     for l in ('fr','en'):
         heading=tr(l,'Français','English')
         links=''.join(f'<a href="{h(url(l,r))}">{h(a if l=="fr" else b)}</a>' for r,a,b,_,_ in PATHS)
         columns.append(f'<section lang="{l}"><h2>{heading}</h2><p>{h(description(l))}</p><a class="button" href="{l}/">{tr(l,"Entrer sur le site","Enter the site")} ↗</a><div class="gateway-paths">{links}</div></section>')
     desc=description('fr')
-    ld=json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'Lux Ferox','url':base,'inLanguage':['fr','en'],'author':{'@type':'Person','name':'François Mathieu'}},ensure_ascii=False).replace('<','\\u003c')
+    ld=json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<','\\u003c')
     return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox — François Mathieu | Artisanat, livres, recherche</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C"><meta property="og:title" content="Lux Ferox — François Mathieu"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(base)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Lux Ferox"><meta name="twitter:card" content="summary"><link rel="canonical" href="{h(base)}"><link rel="alternate" hreflang="fr" href="{h(url("fr"))}"><link rel="alternate" hreflang="en" href="{h(url("en"))}"><link rel="alternate" hreflang="x-default" href="{h(base)}"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="style.css?v={h(style_version)}"><script type="application/ld+json">{ld}</script></head><body><main class="gateway public-gateway"><span class="kicker">FRANÇOIS MATHIEU · PORTAIL INDÉPENDANT</span><h1>LUX FEROX<span class="dot">.</span></h1><p lang="la" class="public-motto">{h(motto["la"])}</p><div class="gateway-choices">{"".join(columns)}</div></main></body></html>'''
 
 def anchor(l,d,local,route,fr,en,cls=''):

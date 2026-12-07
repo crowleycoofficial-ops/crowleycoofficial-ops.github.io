@@ -153,5 +153,22 @@
         "en": "Scientific monitoring, reference collection and research-to-simulation-to-application workflows."
       }
     }
-  ]
+  ],
+  "identity": {
+    "brand": "Lux Ferox",
+    "research_labels": [
+      "Lux Ferox Independent Research",
+      "Lux Ferox Research Collective"
+    ],
+    "craft_identity": "WhipsFromChaos",
+    "oculus": {
+      "name": "OCULUS",
+      "route": "ai/assistant",
+      "description": {
+        "fr": "Assistant documentaire extractif du portail, relié aux sources du corpus public.",
+        "en": "Extractive documentary assistant for the portal, linked to public corpus sources."
+      }
+    },
+    "policy": "Distinct public labels; not assertions of legal organisation or equivalent personal identities."
+  }
 }

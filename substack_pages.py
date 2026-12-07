@@ -197,7 +197,11 @@ def render_article(l, article, d, local, full=None):
     fr = l == "fr"
     body = ('<div class="substack-article">'+full+'</div>') if full is not None else f'<p>{h(article["description"])}</p>'
     scope = ("Article intégral issu de l’export public de l’auteur." if fr else "Full article from the author’s public export.") if full is not None else ("Notice éditoriale ; extrait dans sa langue originale." if fr else "Editorial record; excerpt in its original language.")
-    return (f'<article class="section"><p class="kicker">SUBSTACK · {h(article["date"])}</p>'
+    correction=""
+    if article["id"]=="substack-e6a5a63c376ff510e4d4":
+        note=("Rectification d’identité : l’ORCID indiqué dans ce texte historique ne correspond pas au nom public de François Mathieu dans le registre ORCID. Il ne doit pas servir à lui attribuer une identité. Texte original conservé." if fr else "Identity correction: the ORCID in this historical text does not match François Mathieu’s public name in the ORCID registry. It must not be used to attribute an identity to him. Original text preserved.")
+        correction=f'<p class="scope-note" data-identity-correction="orcid-conflict">{h(note)}</p>'
+    return (f'<article class="section"><p class="kicker">SUBSTACK · {h(article["date"])}</p>{correction}'
             f'<p class="scope-note">{h(scope)} {"Non évalué indépendamment." if fr else "Not independently reviewed."}</p>'
             f'{body}<p><a class="button" href="{h(article["url"])}">{"Lire la publication originale" if fr else "Read the original publication"} ↗</a></p>'
             f'<p><a href="{h(local(d,l+"/notes/substack"))}">{"Toutes les publications Substack" if fr else "All Substack publications"}</a></p></article>')
