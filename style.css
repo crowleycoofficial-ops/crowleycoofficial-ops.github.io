@@ -1415,3 +1415,76 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
   object-fit:cover;object-position:center;filter:none;transform:none;
  }
 }
+
+/* NAVIGATIO FR — visual refinement of the existing five-entry navigation.
+   The native disclosure, keyboard handlers and eleven destinations are unchanged. */
+@media screen{
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav{
+  grid-column:1/-1;min-width:0;padding:.3rem 0;
+  border-block:1px solid #554638;gap:0;
+  background:linear-gradient(180deg,#211B16,#141210);
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav>a,
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group>summary{
+  display:flex;align-items:center;justify-content:center;min-height:48px;
+  padding:.55rem .8rem;font:600 clamp(.96rem,1.3vw,1.2rem)/1.35 var(--heading);
+  color:#E5DDD0;letter-spacing:.035em;text-align:center;
+  text-decoration:none;border:1px solid transparent;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav>a:hover,
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group>summary:hover,
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group[open]>summary,
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav>a[aria-current],
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group[data-current]>summary{
+  color:#F1D49D;background:#2C231A;border-color:#70543B;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group>summary::after{color:#D9B45A;font-size:.85em;}
+ html[lang="fr"] header.home-fr-insignia .lf-nav-sub{
+  background:#181510;border:1px solid #70543B;padding:.35rem .55rem;
+  z-index:30;box-shadow:0 .7rem 1.4rem #0009;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-sub a{
+  padding:.55rem .6rem;color:#E5DDD0;
+  font:500 1rem/1.45 var(--heading);border-bottom:1px solid #514237;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-sub a:last-child{border-bottom-color:transparent;}
+ html[lang="fr"] header.home-fr-insignia .lf-nav-sub a:hover,html[lang="fr"] header.home-fr-insignia .lf-nav-sub a[aria-current]{
+  color:#F1D49D;background:#2C231A;text-decoration:underline;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-toggle,html[lang="fr"] header.home-fr-insignia .lang{
+  min-height:44px;background:#211B16;color:#E5DDD0;
+  border:1px solid #70543B;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-toggle{
+  font:600 1.05rem/1.3 var(--heading);
+  letter-spacing:.045em;padding:.6rem 1.1rem;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-toggle::before{content:"☰";margin-right:.5em;color:#D9B45A;}
+ html[lang="fr"] header.home-fr-insignia .lf-nav-toggle[aria-expanded="true"]::before{content:"×";}
+ html[lang="fr"] header.home-fr-insignia .lang{display:flex;align-items:center;justify-content:center;padding:.5rem .85rem;}
+}
+@media screen and (min-width:761px){
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav{
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+  align-items:stretch;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav>a,html[lang="fr"] header.home-fr-insignia .lf-nav-group{
+  min-width:0;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group>summary{height:100%;}
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav>a:not(:first-child),
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group{border-inline-start:1px solid #514237;}
+ html[lang="fr"] header.home-fr-insignia .lf-nav-group:last-child .lf-nav-sub{left:auto;right:0;}
+}
+@media screen and (max-width:760px){
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav{grid-template-columns:minmax(0,1fr);}
+ html[lang="fr"] header.home-fr-insignia .lf-primary-nav>a,html[lang="fr"] header.home-fr-insignia .lf-nav-group>summary{
+  justify-content:flex-start;text-align:left;padding:.65rem .85rem;
+  border-bottom:1px solid #514237;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-sub{
+  margin:.25rem .55rem .65rem;min-width:0;max-width:100%;
+  box-shadow:none;
+ }
+ html[lang="fr"] header.home-fr-insignia .lf-nav-toggle{justify-self:stretch;width:100%;text-align:left;}
+}
