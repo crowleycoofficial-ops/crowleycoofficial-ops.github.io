@@ -38,8 +38,8 @@ const indirect={
    try{
     await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8774/')?route.continue():route.abort());
     await page.goto('http://127.0.0.1:8774/'+lang+'/');
-    // PERFECTIO: exercise the generated French homepage, not a mockup.
-    if(lang==='fr'){
+    // PERFECTIO: exercise both generated homepages, not a mockup.
+    {
      const originalViewport=page.viewportSize();
      const dims=[320,390,768,1024,1440,1920];
      await page.emulateMedia({reducedMotion:'reduce'});
@@ -71,28 +71,28 @@ const indirect={
       assert.ok(asset.w>0&&asset.h>0);
      }
      const anecdote=page.locator('.home-fr-anecdote'),summary=anecdote.locator('summary');
-     assert.match(await summary.textContent(),/Une aquila égarée/);
+     assert.match(await summary.textContent(),lang==='fr'?/Une aquila égarée/:/A lost aquila/);
      assert.equal(await anecdote.evaluate(e=>e.open),false);
      await summary.focus();await summary.press('Enter');
      assert.equal(await anecdote.evaluate(e=>e.open),true);
-     assert.match(await anecdote.textContent(),/emblème des légions romaines en forme d’aigle/);
+     assert.match(await anecdote.textContent(),lang==='fr'?/emblème des légions romaines en forme d’aigle/:/eagle-shaped standard of a Roman legion/);
      await summary.press('Enter');assert.equal(await anecdote.evaluate(e=>e.open),false);
      await page.setViewportSize(originalViewport||{width:1280,height:720});
      await page.evaluate(()=>window.scrollTo(0,0));
-     console.log('PERFECTIO_BROWSER_PASS',dims.join(','),'six cards, four covers, emblem, eleven navigation links, aquila keyboard disclosure, decoded images');
+     console.log('PERFECTIO_BROWSER_PASS',lang,dims.join(','),'six cards, four covers, emblem, eleven navigation links, aquila keyboard disclosure, decoded images');
     }
     const search=page.locator('[data-quaestio]');
-    if(lang==='fr'){
+    {
      assert.equal(await search.count(),1);
      const query=search.locator('#quaestio-query'),submit=search.locator('button[type="submit"]');
      await query.waitFor({state:'visible'});
-     assert.equal(await page.evaluate(()=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('/quaestio-fr.json')).length),0);
-     for(const [q,target] of [['DÆMON','/fr/books/daemon/'],['9798190125627','/fr/books/blood-to-spectacle/'],['forge','/fr/craft/'],['MINERS','/fr/miners/']]){
+     assert.equal(await page.evaluate(l=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('/quaestio-'+l+'.json')).length,lang),0);
+     for(const [q,route] of (lang==='fr'?[['DÆMON','books/daemon/'],['9798190125627','books/blood-to-spectacle/'],['forge','craft/'],['MINERS','miners/']]:[['DÆMON','books/daemon/'],['9798148526896','books/daemon/'],['whip','craft/'],['MINERS','miners/']])){
       await query.fill(q);await submit.click();
       await page.waitForFunction(()=>document.querySelector('[data-quaestio]').dataset.quaestioState==='ready');
       const links=await search.locator('[data-quaestio-results] a').evaluateAll(ns=>ns.map(n=>n.href));
-      assert.ok(links.some(x=>x.includes(target)),q+' '+links.join(' '));
-      assert.ok(links.every(x=>x.startsWith('http://127.0.0.1:8774/fr/')));
+      assert.ok(links.some(x=>x.includes('/'+lang+'/'+route)),q+' '+links.join(' '));
+      assert.ok(links.every(x=>x.startsWith('http://127.0.0.1:8774/'+lang+'/')));
      }
      await query.fill('zzzzquaestioinexistant');await submit.click();
      await page.waitForFunction(()=>document.querySelector('[data-quaestio]').dataset.quaestioState==='ready');
@@ -101,9 +101,9 @@ const indirect={
      assert.equal(await query.inputValue(),'');
      assert.equal(await search.locator('[data-quaestio-results]').isHidden(),true);
      console.log('QUAESTIO_BROWSER_PASS search, ISBN, local links, empty results, lazy index, reset');
-    }else assert.equal(await search.count(),0);
+    }
     const form=page.locator('[data-oculus-form]');
-    if(lang==='fr'){
+    {
      const fold=page.locator('.home-fr-dialogue-fold');
      const summary=fold.locator('summary');
      assert.equal(await fold.count(),1);
@@ -122,8 +122,6 @@ const indirect={
      assert.equal(await form.locator('input').inputValue(),'OCULUS disclosure persistence');
      assert.equal(await page.locator('[data-oculus-model]').count(),1);
      assert.equal(await fold.locator('[data-oculus-model],[data-oculus-activate],[data-oculus-toggle],[data-oculus-speak]').count(),0);
-    }else{
-     assert.equal(await page.locator('.home-fr-dialogue-fold').count(),0);
     }
     await form.waitFor({state:'visible',timeout:30000});
     for(const [q,level,re] of [...cases,...indirect[lang]]){
