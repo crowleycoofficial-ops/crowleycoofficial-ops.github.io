@@ -7,11 +7,24 @@ const historical='substack-e6a5a63c376ff510e4d4';
 function match(question){
  const q=normalize(question);
  if(/\bconservatio\b|\b(?:manuscrits?|documents?|pdf|files?|manuscripts?)\b.*\b(?:prives?|private|non publics?|unpublished|confidentiels?|confidential|non publies?)\b|\b(?:prives?|private|non publics?|confidentiels?|confidential)\b.*\b(?:drive|manuscrits?|documents?|files?|manuscripts?)\b/.test(q))return 'private';
- if(/\b0009 0004 1848 870x\b|\borcid\b.*\b(?:francois mathieu|lux ferox|auteur|createur|author|creator|chercheur|researcher)\b|\b(?:francois mathieu|lux ferox|auteur|createur|author|creator|chercheur|researcher)\b.*\borcid\b/.test(q))return 'identity';
+ const aboutAuthor=/\b(?:francois mathieu|lux ferox|ton createur|votre createur|ton auteur|l auteur|cet auteur|the author|this author|your creator|your author)\b/.test(q);
+ if(/\b0009 0004 1848 870x\b/.test(q)||(/\borcid\b/.test(q)&&aboutAuthor))return 'identity';
  if(/\bsynapse icu\b|\bmana project lab\b|\bhermann hesse\b/.test(q))return 'homonym';
- if(/\b(?:deepmind(?: core)?|qwen)\b/.test(q)&&/\b(?:valid[a-z]*|review[a-z]*|relectur[a-z]*|evalu[a-z]*|pairs?|peer|certifi[a-z]*|approuv[a-z]*|approv[a-z]*|endors[a-z]*|reconnu[a-z]*|recogniz[a-z]*|recognis[a-z]*|garanti[a-z]*|guarantee[a-z]*)\b/.test(q))return 'review';
- if(/\b(?:qhf|quantum holographic)\b/.test(q)&&/\b(?:computational|computationnel[a-z]*|numerical|numerique[a-z]*|instabilit[a-z]*)\b/.test(q))return 'qhf';
- if(/\bdaemon\b/.test(q)&&(/^(?:daemon|le daemon|the daemon)$/.test(q)||/\b(?:isbn|asin|editions?|kindle|broche|paperback|doi|identifiants?|identifiers?|numero international|international book number)\b/.test(q)))return 'book';
+ const ai=/\b(?:deepmind(?: core)?|qwen)\b/.test(q);
+ const evaluation=/\b(?:valid[a-z]*|review[a-z]*|relectur[a-z]*|evalu[a-z]*|pairs?|peer|certifi[a-z]*|approuv[a-z]*|approv[a-z]*|endors[a-z]*|reconnu[a-z]*|recogniz[a-z]*|recognis[a-z]*|garanti[a-z]*|guarantee[a-z]*)\b/.test(q);
+ const method=/^(?:comment|how|explique[a-z]*|explain|quelles? methodes|what (?:numerical )?methods)\b/.test(q);
+ const actualClaim=/\b(?:did|has|was|were|a t il|a t elle|ont ils|a approuve|a valide|a certifie|est ce que|validated|approved|endorsed|validated by|valide par)\b/.test(q);
+ if(ai&&evaluation&&(!method||actualClaim)&&(/^(?:validation|qwen validation|deepmind validation)\b/.test(q)||actualClaim||/\b(?:institutionnel[a-z]*|institutional|peer review|pairs|lux ferox|conclusions?|manuscrit|manuscript|the work|ces travaux|cette etude)\b/.test(q)))return 'review';
+ const bibliography=/\b(?:doi|zenodo|notice|record|source|provenance|pdf|bibliograph[a-z]*|identifier|identifiant|version|reference|citation)\b/.test(q);
+ const locate=/\b(?:ou sont|ou trouver|ou se trouve|ou puis je trouver|where (?:can i find|is|are)|find the|lien vers|link to)\b/.test(q);
+ if(/\b(?:qhf|quantum holographic)\b/.test(q)&&/\b(?:computational|computationnel[a-z]*|numerical|numerique[a-z]*|instabilit[a-z]*)\b/.test(q)&&(/^(?:qhf computational|quantum holographic framework computational)$/.test(q)||bibliography||locate))return 'qhf';
+ if(/\bdaemon\b/.test(q)){
+   const direct=/^(?:daemon|le daemon|the daemon)$/.test(q);
+   const isbn=/\b(?:isbn|numero international|international book number|identifiants? bibliographiques?|bibliographic identifiers?)\b/.test(q);
+   const asin=/\basin\b/.test(q);
+   const doi=/\bdoi\b/.test(q);
+   if(direct||isbn||asin||doi)return 'book';
+ }
  if(/\b(?:aaro 2024|the aaro 2024 report|rapport aaro 2024)\b/.test(q)&&/\b(?:doi|zenodo|version|pdf|notice|record)\b/.test(q))return 'external';
  if(/\b(?:odni|director of national intelligence)\b/.test(q)&&/\b(?:fy2023|fy 2023|2023)\b/.test(q))return 'odni';
  return null;
@@ -35,6 +48,13 @@ function answer(question,lang,data){
  if(key==='book'){
    const book=data.catalogue?.books?.find(b=>b.slug==='daemon');
    if(!book)return result('no_match',tr('Notice indisponible.','Record unavailable.'));
+   const normalized=normalize(question);
+   if(/\bdoi\b/.test(normalized)&&!/\bisbn\b|\basin\b/.test(normalized))return result('no_match',tr('Aucun DOI de DÆMON n’est confirmé dans le catalogue public.','No DÆMON DOI is confirmed in the public catalogue.'),[link('DÆMON','books/daemon/')]);
+   if(/\basin\b/.test(normalized)&&!/\bisbn\b/.test(normalized)){
+     const entries=Object.entries(book.editions||{}).flatMap(([l,e])=>[e,...(e.additional_formats||[])].filter(x=>/^[A-Z0-9]{10}$/.test(x.asin||'')).map(x=>l.toUpperCase()+' '+x.format+' : '+x.asin));
+     if(!entries.length)return result('no_match',tr('Aucun ASIN disponible.','No ASIN available.'));
+     return result('exact_match',tr('ASIN déclarés par l’auteur ; confirmation commerciale indépendante non établie : ','Author-reported ASINs; independent commercial confirmation not established: ')+entries.join(' · '),[link('DÆMON','books/daemon/')]);
+   }
    const rows=Object.entries(book.editions||{}).filter(([l,e])=>['fr','en'].includes(l)&&/^\d{13}$/.test(e.isbn||''));
    if(rows.length!==2)return result('no_match',tr('Éditions incomplètes.','Incomplete editions.'));
    const values=rows.map(([l,e])=>l.toUpperCase()+' : '+e.isbn+' ('+(e.isbn_status==='isbn_verified_commercial'&&e.isbn_evidence?.evidence_url?tr('notice tierce corroborée','third-party record corroborated'):tr('déclaré par l’auteur ; clé valide ; confirmation commerciale non établie','author-reported; valid checksum; commercial confirmation not established'))+')');

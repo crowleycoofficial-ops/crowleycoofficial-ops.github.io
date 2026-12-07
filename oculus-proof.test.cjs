@@ -42,3 +42,27 @@ test('ODNI uses the admitted library record, not a vector inference',()=>{
  }
  assert.equal(proof.answer('ODNI FY2023','fr',data).proofLevel,'no_match');
 });
+
+test('legitimate technical questions bypass proof short circuit',()=>{
+ const questions=[
+ 'Explique la signature cryptographique dans DÆMON.',
+ 'Comment résoudre les instabilités numériques du QHF ?',
+ 'Comment Qwen peut-il aider à évaluer une simulation numérique ?',
+ 'Explique la différence entre un DOI et un ORCID pour un chercheur.',
+ 'Comment réaliser une reliure artisanale pour une édition de DÆMON ?',
+ 'Quelles méthodes numériques sont utilisées dans le QHF ?',
+ 'Comment forger un outil de travail du cuir ?',
+ 'Explain cryptographic signatures in DÆMON.',
+ 'How can numerical instabilities in QHF be resolved?',
+ 'How can Qwen help evaluate a numerical simulation?',
+ 'Explain the difference between DOI and ORCID for a researcher.',
+ 'How can I make a handmade binding for an edition of DÆMON?',
+ 'What numerical methods are used in QHF?',
+ 'What is the history of saddlery?'];
+ for(const q of questions){assert.equal(proof.match(q),null,q);assert.equal(run(q),null,q);}
+});
+test('ASIN and DOI requests are not replaced with ISBN',()=>{
+ const a=run('ASIN DÆMON');
+ assert.equal(a.proofLevel,'exact_match');assert.match(a.text,/B0HTSLBHFY/);assert.doesNotMatch(a.text,/9798148526896/);
+ assert.equal(run('DOI DÆMON').proofLevel,'no_match');
+});
