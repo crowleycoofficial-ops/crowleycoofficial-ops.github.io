@@ -38,6 +38,49 @@ const indirect={
    try{
     await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8774/')?route.continue():route.abort());
     await page.goto('http://127.0.0.1:8774/'+lang+'/');
+    // PERFECTIO: exercise the generated French homepage, not a mockup.
+    if(lang==='fr'){
+     const originalViewport=page.viewportSize();
+     const dims=[320,390,768,1024,1440,1920];
+     await page.emulateMedia({reducedMotion:'reduce'});
+     for(const width of dims){
+      await page.setViewportSize({width,height:900});
+      await page.evaluate(()=>window.scrollTo(0,0));
+      const layout=await page.evaluate(()=>{
+       const el=document.documentElement;
+       const cards=[...document.querySelectorAll('.home-fr-card-illustration')];
+       const covers=[...document.querySelectorAll('.home-fr-book-cover')];
+       return {width:el.clientWidth,scroll:el.scrollWidth,cards:cards.length,covers:covers.length,
+        emblem:document.querySelectorAll('.home-fr-emblem').length,
+        fold:document.querySelector('.home-fr-dialogue-fold').open,
+        ratios:cards.map(img=>{const r=img.parentElement.getBoundingClientRect();return r.width/r.height;}),
+        nav:[...document.querySelectorAll('#lf-primary-navigation a')].length};
+      });
+      assert.equal(layout.cards,6);
+      assert.equal(layout.covers,4);
+      assert.equal(layout.emblem,1);
+      assert.equal(layout.fold,false);
+      assert.equal(layout.nav,11);
+      assert.ok(layout.scroll<=layout.width+1,'PERFECTIO horizontal overflow at '+width+': '+JSON.stringify(layout));
+      assert.ok(layout.ratios.every(x=>Number.isFinite(x)&&Math.abs(x-1.5)<.05),'PERFECTIO image ratio '+width+' '+layout.ratios);
+     }
+     await page.setViewportSize({width:1440,height:900});
+     for(const img of await page.locator('.home-fr-emblem,.home-fr-card-illustration,.home-fr-book-cover').all()){
+      await img.scrollIntoViewIfNeeded();
+      const asset=await img.evaluate(async e=>{await e.decode();return {w:e.naturalWidth,h:e.naturalHeight};});
+      assert.ok(asset.w>0&&asset.h>0);
+     }
+     const anecdote=page.locator('.home-fr-anecdote'),summary=anecdote.locator('summary');
+     assert.match(await summary.textContent(),/Une aquila égarée/);
+     assert.equal(await anecdote.evaluate(e=>e.open),false);
+     await summary.focus();await summary.press('Enter');
+     assert.equal(await anecdote.evaluate(e=>e.open),true);
+     assert.match(await anecdote.textContent(),/emblème des légions romaines en forme d’aigle/);
+     await summary.press('Enter');assert.equal(await anecdote.evaluate(e=>e.open),false);
+     await page.setViewportSize(originalViewport||{width:1280,height:720});
+     await page.evaluate(()=>window.scrollTo(0,0));
+     console.log('PERFECTIO_BROWSER_PASS',dims.join(','),'six cards, four covers, emblem, eleven navigation links, aquila keyboard disclosure, decoded images');
+    }
     const search=page.locator('[data-quaestio]');
     if(lang==='fr'){
      assert.equal(await search.count(),1);
