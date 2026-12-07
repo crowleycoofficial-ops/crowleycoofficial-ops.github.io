@@ -66,7 +66,7 @@ def cards(l,rows,d,local,limit=None):
     return '<ul>'+''.join(f'<li><a href="{h(local(d,l+"/"+x["route"]))}">{h(x["title"])}</a> <span class="muted">{h(x["date"])}</span><p>{h(x["description"])}</p></li>' for x in rows)+'</ul>'
 def latest(l,rows,d,local):
     if not rows:return ""
-    return f'<section class="section"><h2>{"Dernières publications" if l=="fr" else "Latest publications"}</h2>'+cards(l,rows,d,local,3)+f'<p><a class="button ghost" href="{h(local(d,l+"/"+ROOT))}">{"Toutes les publications" if l=="fr" else "All publications"}</a></p></section>'
+    return f'<section class="section"><h2>{"Derniers articles" if l=="fr" else "Latest publications"}</h2>'+cards(l,rows,d,local,3)+f'<p><a class="button ghost" href="{h(local(d,l+"/"+ROOT))}">{"Toutes les publications" if l=="fr" else "All publications"}</a></p></section>'
 def reciprocal(l,rows,d,local,slug):
     matched=[x for x in rows if slug in x["related_books"]]
     if not matched:return ""
