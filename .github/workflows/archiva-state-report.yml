@@ -1,0 +1,26 @@
+name: ARCHIVA live state report
+on:
+  push:
+    branches: [fix/archiva-state-report]
+  workflow_run:
+    workflows: ["Publish author catalogue"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  report:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/report_archiva_state.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: archiva-state-report
+          path: report.json
+          retention-days: 90

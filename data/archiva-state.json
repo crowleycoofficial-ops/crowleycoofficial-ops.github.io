@@ -1,0 +1,73 @@
+{
+  "schema": "lf.archiva.state.v1",
+  "records": [
+    {
+      "id": "nasa-uap-study-2023",
+      "acquired": true,
+      "cleared": false,
+      "status": "external-only",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+      "sha256": "52487de0c36317b728c6d4aece9fb82040e4fae2b19bda8d9b9d69c06d5a123c"
+    },
+    {
+      "id": "odni-fy2023",
+      "acquired": true,
+      "cleared": true,
+      "status": "cleared"
+    },
+    {
+      "id": "odni-fy2024",
+      "acquired": true,
+      "cleared": true,
+      "status": "cleared"
+    },
+    {
+      "id": "skylab-1973",
+      "acquired": true,
+      "cleared": false,
+      "status": "withheld"
+    },
+    {
+      "id": "euspa-2023",
+      "acquired": true,
+      "cleared": false,
+      "status": "external-only",
+      "url": "https://www.euspa.europa.eu/sites/default/files/documents/EUSPA%20Final%20Annual%20Accounts%202023.pdf",
+      "sha256": "7e0f5f9882fb97f1e81ca5bd0a04c2e3337914663c87a2f058c90b10a68d86e3"
+    },
+    {
+      "id": "aaro-historical-2024",
+      "acquired": false,
+      "cleared": false,
+      "status": "blocked-external",
+      "diagnostic": "HTTP 403 on original PDF requests; HeadlessChrome 158 received 403 on robots.txt; direct browser PDF navigation not attempted; WAF versus access control unknown.",
+      "retry_on": "2026-12-14"
+    },
+    {
+      "id": "aaro-western-us",
+      "acquired": false,
+      "cleared": false,
+      "status": "blocked-external",
+      "diagnostic": "HTTP 403 on original PDF requests; HeadlessChrome 158 received 403 on robots.txt; direct browser PDF navigation not attempted; WAF versus access control unknown.",
+      "retry_on": "2026-12-14"
+    },
+    {
+      "id": "aaro-ornl-metallic-supplement",
+      "acquired": false,
+      "cleared": false,
+      "status": "blocked-external",
+      "diagnostic": "HTTP 403 on original PDF requests; HeadlessChrome 158 received 403 on robots.txt; direct browser PDF navigation not attempted; WAF versus access control unknown.",
+      "retry_on": "2026-12-14"
+    },
+    {
+      "id": "ornl-metallic-synopsis",
+      "acquired": false,
+      "cleared": false,
+      "status": "blocked-external",
+      "diagnostic": "HTTP 403 on original PDF requests; HeadlessChrome 158 received 403 on robots.txt; direct browser PDF navigation not attempted; WAF versus access control unknown.",
+      "retry_on": "2026-12-14"
+    }
+  ],
+  "updated_at": "2026-12-07",
+  "baseline_published_hosted": 3
+}

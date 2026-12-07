@@ -1,0 +1,16 @@
+{
+  "id": "skylab-1973",
+  "decision": "withheld",
+  "sha256": "e6252090000b637f3f1144cd4be1b9d1a28bd7e8d00b7d4cf4421cd1d59a76e3",
+  "bytes": 7824454,
+  "pages": 315,
+  "source_url": "https://ntrs.nasa.gov/citations/20160012436",
+  "basis": "Redacted official edition still contains individually attributed medical information and discussion of private medical communications. Positive findings in extracted text suffice to withhold under the specified checklist; no claim of exhaustive visual review.",
+  "evidence_pages": [
+    62,
+    79,
+    95
+  ],
+  "decided_at": "2026-12-07",
+  "exit_condition": "New official edition with blocking categories removed or documented authorization consistent with privacy review."
+}

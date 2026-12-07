@@ -1,0 +1,11 @@
+{
+  "id": "euspa-2023",
+  "decision": "external-only",
+  "sha256": "7e0f5f9882fb97f1e81ca5bd0a04c2e3337914663c87a2f058c90b10a68d86e3",
+  "bytes": 3832127,
+  "pages": 61,
+  "source_url": "https://www.euspa.europa.eu/sites/default/files/documents/EUSPA%20Final%20Annual%20Accounts%202023.pdf",
+  "basis": "General reuse authorization does not cover logos and trademarks. Cover carries agency branding; permission for whole-edition republication not established. Official external link retained. Existing repository copy predates this decision.",
+  "decided_at": "2026-12-07",
+  "exit_condition": "Explicit permission covering reproduction of the complete unmodified edition."
+}

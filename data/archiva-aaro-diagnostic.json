@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-07",
+  "run_id": 47729932038,
+  "artifact_id": 16021087476,
+  "robots_http": 403,
+  "user_agent": "HeadlessChrome/158.0.0.0",
+  "direct_browser_pdf_test": false,
+  "classification": "blocked-external-cause-unconfirmed",
+  "reason": "robots inaccessible; stopped without bypass",
+  "documents": [
+    {
+      "id": "aaro-historical-2024",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Volume_1_2024.pdf",
+      "previous_http": 403
+    },
+    {
+      "id": "aaro-western-us",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Western_United_States_Uap_508-02262024.pdf",
+      "previous_http": 403
+    },
+    {
+      "id": "aaro-ornl-metallic-supplement",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AAROs_Supplement_to_ORNLs_Analysis_of_a_Metallic_Specimen.pdf",
+      "previous_http": 403
+    },
+    {
+      "id": "ornl-metallic-synopsis",
+      "url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/ORNL-Synopsis_Analysis_of_a_Metallic_Specimen.pdf",
+      "previous_http": 403
+    }
+  ],
+  "access_request": {
+    "sent": true,
+    "date": "2026-12-07",
+    "recipient": "whs.mc-alex.esd.mbx.osd-js-foia-requester-service-center@mail.mil",
+    "subject": "Public access assistance — four previously published AARO reports",
+    "reference": "ARCHIVA-AARO-20261207",
+    "response": "pending",
+    "fees_authorized": false
+  }
+}
