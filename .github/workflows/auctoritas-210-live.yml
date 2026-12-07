@@ -1,0 +1,78 @@
+name: AUCTORITAS 210 live proof and vector continuity
+on:
+  push:
+    branches: [audit/auctoritas-208-visual]
+    paths: [.github/workflows/auctoritas-210-live.yml]
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 68bf29e88000958792349958271517665d867e9b
+          persist-credentials: false
+      - run: python3 audit_public_inspectio.py inspectio-report.json
+      - name: Verify live revision, vector identity, ODNI original and historic corrections
+        run: |
+          python3 - <<'PY'
+          import json,hashlib,urllib.request
+          from pathlib import Path
+          base='https://crowleycoofficial-ops.github.io/'
+          commit='68bf29e88000958792349958271517665d867e9b'
+          def fetch(path):
+              req=urllib.request.Request(base+path,headers={'Cache-Control':'no-cache','User-Agent':'Lux-Ferox-PUBLICATIO'})
+              with urllib.request.urlopen(req,timeout=30) as r:
+                  return r.read()
+          def digest(raw):return hashlib.sha256(raw).hexdigest()
+          release=json.loads(fetch('site-release.json'))
+          assert release['commit']==commit,release['commit']
+          report=json.loads(Path('inspectio-report.json').read_text())
+          assert report['resources']['site-release.json']['reported_commit']==commit
+          assert report['release_stable_during_capture'] and report['retrieved_html']==report['expected_html']
+          assert not report['findings'],report['findings']
+          assert not report['outside_sitemap_non_2xx']
+          corpus=fetch('assistant-corpus.json')
+          vectors=fetch('dense-index/vectors.i8')
+          meta=json.loads(fetch('dense-index/manifest.json'))
+          from oculus_dense_promote import APPROVED_CORPUS_SHA,APPROVED_VECTOR_SHA
+          assert digest(corpus)==APPROVED_CORPUS_SHA==meta['corpusSha256']
+          assert digest(vectors)==APPROVED_VECTOR_SHA==meta['sha256']
+          assert len(meta['rows'])==2440 and len(vectors)==2440*384
+          expected=[]
+          for p in json.loads(corpus)['passages']:
+              for lang in ('fr','en'):
+                  if lang=='en' and p['title']['en']==p['title']['fr'] and p['text']['en']==p['text']['fr']:continue
+                  expected.append({'id':p['id'],'lang':lang})
+          assert meta['rows']==expected
+          assert all(any(vectors[i:i+384]) for i in range(0,len(vectors),384))
+          for path,raw in [('assistant-corpus.json',corpus),('dense-index/vectors.i8',vectors)]:
+              assert release['files'][path]==digest(raw)
+          lib=json.loads(fetch('technical-library/index.json'))
+          admission=json.loads(Path('data/admissions/odni-fy2023.json').read_text())
+          matches=[e for e in lib['entries'] if e['sha256']==admission['sha256'] and any(r['archive_record_id']=='odni-fy2023' and r['publication_status']=='approved' for r in e['records'])]
+          assert len(matches)==1
+          e=matches[0]
+          original=fetch('technical-library/'+e['sha256']+'/original.pdf')
+          assert digest(original)==e['sha256'] and len(original)==admission['bytes']==e['bytes'] and e['page_count']==admission['pages']
+          corrections=[]
+          for lang in ('fr','en'):
+              route=lang+'/notes/substack/substack-e6a5a63c376ff510e4d4/'
+              raw=fetch(route)
+              html=raw.decode()
+              assert 'data-identity-correction="orcid-conflict"' in html
+              assert '0009-0004-1848-870X' in html
+              assert release['files'][route+'index.html']==digest(raw)
+              corrections.append(route)
+          assert json.loads(fetch('site-release.json'))==release,'release changed'
+          print('PUBLICATIO_LIVE_PASS',json.dumps({'commit':commit,'sitemap':report['retrieved_html'],'additional_head_targets':len(report['outside_sitemap_probes']),'vectors':len(meta['rows']),'vector_sha256':digest(vectors),'corpus_sha256':digest(corpus),'odni_sha256':digest(original),'odni_bytes':len(original),'odni_pages':e['page_count'],'historic_corrections':corrections}))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: inspectio-210-live
+          path: inspectio-report.json
+          retention-days: 7
+          if-no-files-found: warn
