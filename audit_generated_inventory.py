@@ -1,5 +1,6 @@
 """Audit generated site inventory; distinguish sitemap routes from actual HTML files."""
 import json
+import re
 import sys
 import urllib.parse
 from pathlib import Path
@@ -22,6 +23,8 @@ def classify(root):
         noindex=noindex_token([m["content"] for m in p.robots])
         if url in listed:
             reason="sitemap_member"
+        elif re.fullmatch(r"google[0-9a-f]+[.]html",path) and f.read_text(encoding="utf-8").strip()=="google-site-verification: "+path:
+            reason="search_console_verification_file"
         elif noindex:
             reason="explicit_noindex"
         elif canon and urllib.parse.urlsplit(canon).netloc!=urllib.parse.urlsplit(BASE).netloc:

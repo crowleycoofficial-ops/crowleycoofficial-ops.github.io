@@ -154,6 +154,19 @@
         "exact_title_author_date_candidates": 1,
         "version_confirmed": false,
         "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "Formal Analysis of Artificial Intelligence Architectures from Bayesian Inference to Fractal Topology",
+        "record_id": 18088727,
+        "record_doi": "10.5281/zenodo.18088727",
+        "concept_doi": "10.5281/zenodo.18088726",
+        "url": "https://zenodo.org/records/18088727",
+        "evidence_url": "https://zenodo.org/api/records/18088727",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
       }
     },
     {
@@ -253,6 +266,19 @@
         "exact_title_author_date_candidates": 1,
         "version_confirmed": false,
         "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "Theory of Limit States (TLS): Principles of Semantic Physics and Egregore Engineering",
+        "record_id": 18142013,
+        "record_doi": "10.5281/zenodo.18142013",
+        "concept_doi": "10.5281/zenodo.18142012",
+        "url": "https://zenodo.org/records/18142013",
+        "evidence_url": "https://zenodo.org/api/records/18142013",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
       }
     },
     {
@@ -302,6 +328,19 @@
         "exact_title_author_date_candidates": 1,
         "version_confirmed": false,
         "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "The AARO 2024 Report: When Mathematics Reveals Institutional Paradoxicality",
+        "record_id": 18148006,
+        "record_doi": "10.5281/zenodo.18148006",
+        "concept_doi": "10.5281/zenodo.18148005",
+        "url": "https://zenodo.org/records/18148006",
+        "evidence_url": "https://zenodo.org/api/records/18148006",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
       }
     },
     {
@@ -797,6 +836,19 @@
         "exact_title_author_date_candidates": 1,
         "version_confirmed": false,
         "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "Lux Ferox Sentinel Module: Operational Closure (OCC) Framework for Sovereign AGI & Red Noise Egregore Detection",
+        "record_id": 18054315,
+        "record_doi": "10.5281/zenodo.18054315",
+        "concept_doi": "10.5281/zenodo.18054314",
+        "url": "https://zenodo.org/records/18054315",
+        "evidence_url": "https://zenodo.org/api/records/18054315",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
       }
     },
     {
@@ -1104,7 +1156,11 @@
       "with_candidates": 8,
       "without_candidates": 8,
       "exact_version_matches": 0,
-      "run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426"
+      "run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+      "verified_record_links": 4,
+      "direct_record_count": 20,
+      "direct_http_success": 20,
+      "file_inventory_run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724751864"
     }
   },
   "editorial_review_policy": {
