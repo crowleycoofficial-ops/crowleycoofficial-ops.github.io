@@ -163,7 +163,9 @@ function highlightExcerpt(node,excerpt,span){
   function stopDense(){denseEpoch++;if(denseWorker){denseWorker.terminate();denseWorker=null;}if(denseOut)denseOut.replaceChildren();if(denseButton){denseButton.hidden=true;denseButton.disabled=false;}}
   clear?.addEventListener('click',()=>{remote?.reset();epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopDense();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
   const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
-  let manifest,semanticPromise;
+  let manifest,semanticPromise,proofPromise;
+  const proof=root.OculusProof;
+  const loadProof=()=>proofPromise??(proofPromise=proof.load(manifest,new URL(el.dataset.manifest,location.href)).catch(()=>null));
   async function loadCorpus(){
    if(!root.LFDocumentary||!manifest)throw Error('Corpus engine unavailable');
    const c=await fetch(el.dataset.corpus,{credentials:'same-origin',cache:'no-cache'});
@@ -208,7 +210,7 @@ function highlightExcerpt(node,excerpt,span){
      if(d.type!=='results'||!Array.isArray(d.ranked)||d.ranked.length>20||
         new Set(d.ranked.map(r=>r?.id)).size!==d.ranked.length||
         d.ranked.some(r=>!r||!byId.has(r.id)||!Number.isFinite(r.score)||Math.abs(r.score)>1.00001)){fail();return;}
-     const ids=root.IntelligentiaDense.fuse(lexical,d.ranked.map(r=>r.id),5);
+     const ids=root.IntelligentiaDense.fuse(lexical,d.ranked.map(r=>r.id),5).filter(id=>!proof?.blocked(byId.get(id)));
      denseOut.replaceChildren();
      const label=document.createElement('p');label.textContent=tr('Pistes documentaires expérimentales, pas des réponses ni des preuves. La réponse précédente reste inchangée.','Experimental documentary leads, not answers or proof. The previous answer is unchanged.');denseOut.append(label);
      const list=document.createElement('ul');
@@ -234,17 +236,20 @@ function highlightExcerpt(node,excerpt,span){
    const plan=context?cognition.analyze(context,raw,lang):null,q=plan?.q??raw;
    remote?.offer(raw);const request=++epoch;read.hidden=true;stopDense();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
    const data=await consoleData;if(request!==epoch)return;
-   const response=cognition?await cognition.dispatch({
+   const protectedQuery=proof?.match(raw)||proof?.match(q);
+   if(protectedQuery)remote?.reset();
+   const protectedAnswer=protectedQuery?proof.answer(proof.match(raw)?raw:q,lang,await loadProof()):null;
+   const response=protectedAnswer||(cognition?await cognition.dispatch({
     q,lang,plan,loadSemantic:root.OculusConsole?.loadSemantic?()=>semanticPromise??(semanticPromise=root.OculusConsole.loadSemantic().catch(()=>null)):null,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
     answer:x=>answer(records,x,lang,session),
     loadIndex:()=>corpusPromise??(corpusPromise=loadCorpus().catch(()=>null)),
     retrieve:(index,x)=>retrieve(index,x,lang,root.LFDocumentary),
     isCurrent:()=>request===epoch
-   }):{text:tr('Orchestrateur indisponible. Les liens directs restent accessibles.','Dispatcher unavailable. Direct links remain available.'),state:'unavailable',links:[],clip:null,capability:'unavailable',evidence:[]};
+   }):{text:tr('Orchestrateur indisponible. Les liens directs restent accessibles.','Dispatcher unavailable. Direct links remain available.'),state:'unavailable',links:[],clip:null,capability:'unavailable',evidence:[]});
    if(request!==epoch||!response)return;
-   last=response;latestQuestion=q;if(context)cognition.remember(context,q,last);out.replaceChildren();
-   if(denseButton){const d=denseRecords();denseButton.hidden=!(d.manifest&&d.vectors&&d.corpus)||['greeting','thanks','farewell','repeat'].includes(last.state);}
-   el.dataset.oculusState=last.state;el.dataset.oculusCapability=last.capability;
+   last=proof?proof.finalize(response,lang):response;latestQuestion=q;if(context)cognition.remember(context,q,last);out.replaceChildren();
+   if(denseButton){const d=denseRecords();denseButton.hidden=!!protectedQuery||!(d.manifest&&d.vectors&&d.corpus)||['greeting','thanks','farewell','repeat'].includes(last.state);}
+   el.dataset.oculusState=last.state;el.dataset.oculusCapability=last.capability;el.dataset.oculusProof=last.proofLevel||'';
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
    for(const c of last.excerpts||[]){

@@ -74,4 +74,4 @@ def render(l,local,d):
     <p class="muted">{"Questions traitées uniquement dans votre navigateur, sans historique persistant." if fr else "Questions processed only in your browser, without persistent history."}</p>
     <div data-assistant-results aria-live="polite"></div><button type="button" class="button ghost" data-assistant-export hidden>{"Exporter les réponses et citations" if fr else "Export answers and citations"}</button>
     <noscript><p>{"JavaScript est requis pour interroger le corpus. Le catalogue reste accessible." if fr else "JavaScript is required to query the corpus. The catalogue remains accessible."} <a href="{h(local(d,l+'/ai/explorer'))}">{"Explorateur" if fr else "Explorer"}</a></p></noscript>
-    </section><script defer src="{h(local(d,'assistant-engine.js'))}"></script><script defer src="{h(local(d,'assistant-ui.js'))}"></script>'''
+    </section><script defer src="{h(local(d,'oculus-proof.js'))}"></script><script defer src="{h(local(d,'assistant-engine.js'))}"></script><script defer src="{h(local(d,'assistant-ui.js'))}"></script>'''
