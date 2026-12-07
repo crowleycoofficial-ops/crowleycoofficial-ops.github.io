@@ -5,21 +5,31 @@
       "title": "AARO Historical Record Report Volume 1 (2024)",
       "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Volume_1_2024.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": true
+      "allow_failure": true,
+      "failure_class": "blocked-external",
+      "observed_http": 403,
+      "observed_on": "2026-12-07",
+      "retry_on": "2026-12-14",
+      "note": "HTTP 403 observed in run 47724633796; no bypass; retry after seven days."
     },
     {
       "id": "aaro-western-us",
       "title": "AARO Case Resolution: Western United States",
       "url": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Western_United_States_Uap_508-02262024.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": true
+      "allow_failure": true,
+      "failure_class": "blocked-external",
+      "observed_http": 403,
+      "observed_on": "2026-12-07",
+      "retry_on": "2026-12-14",
+      "note": "HTTP 403 observed in run 47724633796; no bypass; retry after seven days."
     },
     {
       "id": "odni-fy2023",
       "title": "FY2023 Consolidated Annual Report on UAP",
       "url": "https://www.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": true
+      "allow_failure": false
     },
     {
       "id": "nasa-uap-study-2023",
@@ -33,21 +43,31 @@
       "title": "AARO Supplement to ORNL Analysis of a Metallic Specimen",
       "url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/AAROs_Supplement_to_ORNLs_Analysis_of_a_Metallic_Specimen.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": true
+      "allow_failure": true,
+      "failure_class": "blocked-external",
+      "observed_http": 403,
+      "observed_on": "2026-12-07",
+      "retry_on": "2026-12-14",
+      "note": "HTTP 403 observed in run 47724633796; no bypass; retry after seven days."
     },
     {
       "id": "ornl-metallic-synopsis",
       "title": "ORNL Synopsis: Analysis of a Metallic Specimen",
       "url": "https://www.aaro.mil/Portals/136/PDFs/Information%20Papers/ORNL-Synopsis_Analysis_of_a_Metallic_Specimen.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": true
+      "allow_failure": true,
+      "failure_class": "blocked-external",
+      "observed_http": 403,
+      "observed_on": "2026-12-07",
+      "retry_on": "2026-12-14",
+      "note": "HTTP 403 observed in run 47724633796; no bypass; retry after seven days."
     },
     {
       "id": "skylab-1973-debrief-candidate",
       "title": "Skylab 1/2 Technical Crew Debriefing",
       "url": "https://ntrs.nasa.gov/api/citations/20160012436/downloads/20160012436_Redacted.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": true
+      "allow_failure": false
     }
   ]
 }

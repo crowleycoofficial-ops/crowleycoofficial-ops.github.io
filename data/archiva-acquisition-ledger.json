@@ -11,9 +11,10 @@
       "status": "acquired-unreviewed",
       "rights_status": "unreviewed",
       "rights_note": "Page credits include a third-party photograph; whole-edition redistribution permission not established.",
-      "acquired_on": "2026-12-07",
-      "run_id": 47724070268,
-      "artifact_id": 16018542480
+      "run_id": 47724633796,
+      "artifact_id": 16017854721,
+      "acquired_at": "2026-12-07",
+      "publication_status": "external-link-only"
     }
   ]
 }

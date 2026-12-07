@@ -8,10 +8,10 @@ import re
 import subprocess
 import tempfile
 from datetime import datetime, timezone
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 
 MAX_BYTES = 50 * 1024**2
-HOSTS = {"www.aaro.mil", "www.dni.gov", "www.nasa.gov", "ntrs.nasa.gov", "www.archives.gov"}
+HOSTS = {"www.aaro.mil", "www.dni.gov", "archive.dni.gov", "www.nasa.gov", "ntrs.nasa.gov", "www.archives.gov"}
 ID = re.compile(r"[a-z0-9][a-z0-9-]{0,59}")
 
 def validate(entry):
@@ -46,6 +46,13 @@ def verify(path):
         digest = hashlib.file_digest(f, "sha256").hexdigest()
     return {"sha256":digest,"bytes":path.stat().st_size,"pages":int(pages[1])}
 
+def failure_class(message):
+    if re.match(r"HTTP (401|403|451)\b",message): return "blocked-external"
+    if re.match(r"HTTP 3\d\d\b",message): return "redirect-unverified"
+    if re.match(r"HTTP (000|408|429|5\d\d)\b",message): return "transient"
+    if message == "Not a PDF": return "wrong-content-type"
+    return "invalid-payload"
+
 def acquire(entry, out):
     result = {"id":entry.get("id"),"title":entry.get("title"),"url":entry.get("url")}
     try:
@@ -59,15 +66,30 @@ def acquire(entry, out):
             raise ValueError("Existing bytes disagree with manifest")
         if target.exists() or sidecar.exists():
             raise ValueError("Incomplete existing pair")
+        if (entry.get("allow_failure") is True and entry.get("failure_class")=="blocked-external"
+                and entry.get("observed_http")==403 and entry.get("retry_on","")>datetime.now(timezone.utc).date().isoformat()):
+            return {**result,"status":"failed","error":"HTTP 403 previously observed; retry deferred",
+                    "failure_class":"blocked-external","retry_on":entry["retry_on"],"observed_on":entry["observed_on"]}
         with tempfile.TemporaryDirectory(dir=out) as tmp:
             pdf = pathlib.Path(tmp)/"candidate.pdf"
-            # No redirects to unreviewed hosts; record redirect as an exception.
-            response = subprocess.run(["curl","--fail","--silent","--show-error","--proto","=https",
-                "--connect-timeout","15","--max-time","120","--retry","1",
-                "--max-filesize",str(MAX_BYTES),"--output",str(pdf),"--write-out","%{http_code}","--",entry["url"]],
-                capture_output=True,text=True,timeout=160)
-            if response.stdout.strip() != "200" or response.returncode:
-                raise ValueError(f"HTTP {response.stdout.strip() or 'unknown'}; curl exit {response.returncode}")
+            current=entry["url"]
+            for _ in range(4):
+                response = subprocess.run(["curl","--fail","--silent","--show-error","--proto","=https",
+                    "--connect-timeout","15","--max-time","120","--max-filesize",str(MAX_BYTES),
+                    "--output",str(pdf),"--write-out","%{http_code}\\n%{redirect_url}","--",current],
+                    capture_output=True,text=True,timeout=160)
+                lines=response.stdout.splitlines()
+                status=lines[0] if lines else "000"
+                if status=="200" and response.returncode==0:break
+                if status in {"301","302","303","307","308"} and len(lines)>1:
+                    nxt=urljoin(current,lines[1])
+                    try: validate({**entry,"url":nxt})
+                    except ValueError: raise ValueError(f"HTTP {status}; redirect destination not approved")
+                    current=nxt
+                    continue
+                raise ValueError(f"HTTP {status}; curl exit {response.returncode}")
+            else: raise ValueError("HTTP 302; redirect limit exceeded")
+            result["final_url"]=current
             result.update(verify(pdf),status="acquired",publication_status="review-required",
                 rights_basis="not-assessed", rights_status="unreviewed",
                 acquired_at=datetime.now(timezone.utc).isoformat())
@@ -76,7 +98,8 @@ def acquire(entry, out):
             (pathlib.Path(tmp)/"metadata.json").replace(sidecar)
         return result
     except Exception as exc:
-        return {**result,"status":"failed","error":str(exc)[:500]}
+        message=str(exc)[:500]
+        return {**result,"status":"failed","error":message,"failure_class":failure_class(message),"observed_on":datetime.now(timezone.utc).date().isoformat()}
 
 def run(queue, out):
     entries = json.loads(queue.read_text(encoding="utf-8"))["documents"]
@@ -88,17 +111,18 @@ def run(queue, out):
     out.mkdir(parents=True,exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(lambda e:acquire(e,out), entries))
+    for e,r in zip(entries,results):
+        r["allow_failure"]=e.get("allow_failure") is True and e.get("failure_class")=="blocked-external" and r.get("failure_class")=="blocked-external"
     counts = {s:sum(r["status"]==s for r in results) for s in ("acquired","already-acquired","failed")}
     report = {"counts":counts,"documents":results,"published":0}
     (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(counts))
     # An already verified file is a success on retry. Only required pending
     # entries can fail a no-progress run; an entirely failed batch is always red.
-    required_pending = any(r["status"]=="failed" and not e.get("allow_failure",False)
-                           for e,r in zip(entries,results))
+    required_pending = any(r["status"]=="failed" and not r["allow_failure"] for r in results)
     report["required_pending"] = required_pending
     (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
-    return int(bool(entries) and not counts["acquired"] and (required_pending or not counts["already-acquired"]))
+    return int(bool(entries) and (required_pending or not (counts["acquired"]+counts["already-acquired"])))
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()

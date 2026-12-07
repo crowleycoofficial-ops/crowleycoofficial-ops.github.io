@@ -15,6 +15,7 @@ class AdmissionTests(unittest.TestCase):
     def test_official(self):
         m=dict(self.meta,rights_class="official-public-record",author="Agency",provenance="https://example.gov/foia/record.pdf",official_release="public-foia-release")
         self.assertEqual(admission(m,self.digest),"full-text")
+        self.assertEqual(admission(m,"b"*64),"review-required")
         self.assertEqual(admission(dict(m,official_release=""),self.digest),"review-required")
     def test_spoofed_host(self):
         for u in ("https://example.gov.evil.test/a","https://example.gov@evil.test/a","https://drive.google.com/file/a","https://example.gov./a","https://example.gov:123/a","https://example.gov/","http://example.gov/a","https://example.gov/a#b"):
