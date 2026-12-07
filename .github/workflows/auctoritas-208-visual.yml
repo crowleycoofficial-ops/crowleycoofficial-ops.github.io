@@ -1,0 +1,74 @@
+name: AUCTORITAS 208 visual review
+on:
+  push:
+    branches: [audit/auctoritas-208-visual]
+    paths: [.github/workflows/auctoritas-208-visual.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  visual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: d545114cc99e94294bd8ed9b65ec4bad90c2513e
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: oculus-master-review
+          run-id: 47724928227
+          github-token: ${{ github.token }}
+          path: master-review
+      - name: Build exact reviewed revision
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-fra python3-pil
+          /usr/bin/python3 build.py --oculus-preview master-review/oculus-preview.jpg
+          python3 audit_generated_inventory.py site inventory.json
+      - name: Browser visual layout and ISBN checks
+        run: |
+          npm install --prefix .review-deps --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.56.1
+          mkdir -p review-shots
+          python3 -m http.server 8771 --bind 127.0.0.1 --directory site >/tmp/review-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8771/ >/dev/null && break; sleep 1; done
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" node - <<'JS'
+          const {chromium}=require('./.review-deps/node_modules/playwright-core');
+          const data=require('./catalogue.json');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+            const rows=[];
+            try {
+              for(const book of data.books) for(const lang of ['fr','en']) for(const width of [390,1280]){
+                const p=await browser.newPage({viewport:{width,height:844},deviceScaleFactor:1});
+                try{
+                  const response=await p.goto('http://127.0.0.1:8771/'+lang+'/books/'+book.slug+'/',{waitUntil:'domcontentloaded'});
+                  if(!response||response.status()!==200)throw Error('page unavailable');
+                  await p.evaluate(()=>document.fonts.ready);
+                  const section=p.locator('section').filter({has:p.locator('.edition-card')}).first();
+                  await section.scrollIntoViewIfNeeded();
+                  const result=await p.evaluate(()=>{
+                    const cards=[...document.querySelectorAll('.edition-card')];
+                    return {width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,cards:cards.length,isbns:cards.map(c=>c.innerText).join(' '),overflow:cards.some(c=>c.scrollWidth>c.clientWidth+3),visible:cards.every(c=>c.getBoundingClientRect().width>0&&c.getBoundingClientRect().height>0)};
+                  });
+                  for(const e of Object.values(book.editions))if(!result.isbns.includes(e.isbn))throw Error('missing ISBN '+e.isbn);
+                  if(result.scrollWidth>result.width+3||result.overflow||!result.visible)throw Error('layout overflow '+JSON.stringify(result));
+                  await section.screenshot({path:'review-shots/'+book.slug+'-'+lang+'-'+width+'.png',animations:'disabled'});
+                  rows.push({slug:book.slug,lang,width,cards:result.cards,pass:true});
+                } finally{await p.close();}
+              }
+              require('fs').writeFileSync('review-shots/report.json',JSON.stringify(rows,null,2));
+              console.log('BOOK_VISUAL_LAYOUT_PASS',JSON.stringify(rows));
+            }finally{await browser.close();}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: book-visual-review
+          path: review-shots/
+          if-no-files-found: warn
+          retention-days: 7
