@@ -128,3 +128,5 @@ test('general route exposes a fixed server diagnostic and never labels itself dr
   assert.equal(a.stage,'general');assert.equal(a.http,503);assert.equal(a.diagnostic,expected);
  }
 });
+
+test('canonical source URLs are pinned to the current approved site during migration',()=>{const newOrigin='https://luxferox.eu';const moved={...draft,sources:[{...source,url:newOrigin+'/fr/'+path}]};assert.equal(R.draftOK(moved,'fr',newOrigin),true);assert.equal(R.draftOK(draft,'fr',newOrigin),false);assert.equal(R.draftOK(moved,'fr','https://luxferox.eu.evil.example'),false);assert.equal(R.draftOK({...moved,sources:[{...moved.sources[0],url:newOrigin+'.evil.example/fr/'+path}]},'fr',newOrigin),false);});

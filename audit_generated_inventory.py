@@ -50,6 +50,15 @@ def classify(root,base=None):
         records.append(dict(path=path,url=url,canonical=canon,noindex=noindex,hreflang=p.alternates,jsonld_parse=p.schemas,classification=reason))
     pages={r["url"]:r for r in records}
     findings=[]
+    # During the domain migration, an obsolete self-canonical must not be
+    # mistaken for an intentionally syndicated external canonical.
+    if urllib.parse.urlsplit(base).hostname=="luxferox.eu":
+        for p in records:
+            if p["canonical"] and urllib.parse.urlsplit(p["canonical"]).hostname=="crowleycoofficial-ops.github.io":
+                findings.append(dict(kind="legacy_domain_canonical",url=p["url"],canonical=p["canonical"]))
+            for alt in p["hreflang"]:
+                if urllib.parse.urlsplit(alt["href"]).hostname=="crowleycoofficial-ops.github.io":
+                    findings.append(dict(kind="legacy_domain_hreflang",url=p["url"],target=alt["href"]))
     robots=urllib.robotparser.RobotFileParser()
     robots.parse((root/"robots.txt").read_text(encoding="utf-8").splitlines())
     if robots.site_maps()!=[base+"sitemap.xml"]:
