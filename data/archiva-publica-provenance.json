@@ -69,6 +69,29 @@
       "sha256": "b669b056cce3cd7687ea93b1daa6b3fe01555460c92cecd26ff21fc69a0c74ad",
       "bytes": 7163334,
       "review_date": "2026-12-07"
+    },
+    {
+      "id": "odni-fy2024",
+      "source_id": "odni-annual-announcement-2024",
+      "accession": "FY2024 Consolidated Annual Report on UAP",
+      "edition": "2024-11-14 ODNI public edition",
+      "title": "Fiscal Year 2024 Consolidated Annual Report on Unidentified Anomalous Phenomena",
+      "document_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+      "release": "official-publication",
+      "release_evidence": "https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2024/4020-uap-2024",
+      "release_date": "2024-11-14",
+      "decision": "approved",
+      "rights": {
+        "basis": "public-domain-confirmed",
+        "evidence_url": "https://archive.dni.gov/index.php/privacy-policy",
+        "note": "Joint ODNI/DoD official federal report expressly published in unclassified form on 2024-11-14. Review of 18 pages including glossary and institutional figures found no credited third-party content or private identifiers; original seal retained in context only, no endorsement. Public-domain federal work (17 USC 105); ODNI reuse policy."
+      },
+      "privacy": "cleared",
+      "annexes": "cleared",
+      "scope": "historical-administrative",
+      "sha256": "f00f1be79d928812a0af9b3bad497e5e4675f4bca44750c22c016de951078aae",
+      "bytes": 897041,
+      "review_date": "2026-12-07"
     }
   ]
 }
