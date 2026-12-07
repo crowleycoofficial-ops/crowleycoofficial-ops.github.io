@@ -76,7 +76,7 @@ const base='http://127.0.0.1:8768/';
  for(const lang of ['fr','en']){
   await visit(lang+'/');
   const paths=await page.locator('[data-public-path]').evaluateAll(ns=>ns.map(n=>n.getAttribute('data-public-path')));
-  assert.deepEqual(paths,lang==='fr'?['craft','books','research','technology','archives','about']:['craft','books','research','technology']);
+  assert.deepEqual(paths,['craft','books','research','technology','archives','about']);
   assert.equal(await page.locator('.public-author').textContent(),'François Mathieu');
   assert.ok(await page.locator('.public-intro').evaluate(e=>e.getBoundingClientRect().top<window.innerHeight));
   const nav=page.locator('#lf-primary-navigation'),menu=page.locator('.lf-nav-toggle');
@@ -100,14 +100,12 @@ const base='http://127.0.0.1:8768/';
   checks.push(lang+':mobile-navigation');
   const panel=page.locator('[data-oculus]');
   const fold=page.locator('.home-fr-dialogue-fold');
-  if(lang==='fr'){
+  {
    assert.equal(await fold.count(),1);
    assert.equal(await fold.evaluate(e=>e.open),false);
    assert.equal(await panel.locator('[data-oculus-form]').isVisible(),false);
    await fold.locator('summary').click();
    assert.equal(await fold.evaluate(e=>e.open),true);
-  }else{
-   assert.equal(await fold.count(),0);
   }
   await panel.locator('[data-oculus-form] button').waitFor();
   await page.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
@@ -217,7 +215,7 @@ const base='http://127.0.0.1:8768/';
    for(const a of await direct.all())assert.ok(await a.isVisible());
    assert.equal(await p.locator('[data-oculus-form]').isHidden(),true);
    assert.equal(await p.locator('[data-oculus-clear]').isHidden(),true);
-   if(lang==='fr'){
+   {
     const fold=p.locator('.home-fr-dialogue-fold');
     assert.equal(await fold.count(),1);
     assert.equal(await fold.locator('summary').isVisible(),true);

@@ -17,6 +17,11 @@ const base='http://127.0.0.1:8768/';
  await ctx.route(base+'master/oculus-master.js',r=>r.abort());
  async function ask(lang,q){
   await p.goto(base+lang+'/');
+  const fold=p.locator('.home-fr-dialogue-fold');
+  assert.equal(await fold.count(),1);
+  assert.equal(await fold.evaluate(e=>e.open),false);
+  await fold.locator('summary').click();
+  assert.equal(await fold.evaluate(e=>e.open),true);
   await p.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
   assert.equal(await p.locator('[data-oculus-synthesis]').count(),0);
   assert.equal(await p.locator('[data-oculus-dense]').isHidden(),true);

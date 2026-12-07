@@ -123,10 +123,10 @@ def page(l,s,title,desc,body,schema,share_image=None):
  header_class=''
  search_markup=''
  search_script=''
- if l=='fr' and not s:
-  brand=public_facade.insignia_fr(link,author)
+ if not s:
+  brand=public_facade.insignia(l,link,author)
   header_class=' class="home-fr-insignia"'
-  search_markup=quaestio.render(link)
+  search_markup=quaestio.render(l,link)
   search_script=f'<script defer src="{link("quaestio.js")}?v={versioned("quaestio.js").split("=")[1]}"></script>'
  engine_script=f'<script defer src="{link("assistant-engine.js")}?v={versioned("assistant-engine.js").split("=")[1]}"></script>' if not s else ''
  oculus_scripts=(f'<script defer src="{link("oculus-proof.js")}?v={versioned("oculus-proof.js").split("=")[1]}"></script><script defer src="{link("oculus-cognition.js")}?v={versioned("oculus-cognition.js").split("=")[1]}"></script><script defer src="{link("oculus-console.js")}?v={versioned("oculus-console.js").split("=")[1]}"></script><script defer src="{link("oculus-remote.js")}?v={versioned("oculus-remote.js").split("=")[1]}"></script><script defer src="{link("oculus-guide.js")}?v={versioned("oculus-guide.js").split("=")[1]}"></script>' if not s else '')
@@ -314,7 +314,7 @@ whip_editorial.audit(out,urls,base)
 commercia.audit(out,urls,base)
 navigatio.audit(out,urls,base)
 public_facade.audit(out)
-quaestio.publish(out,urls,base,public_index,assistant_corpus,library_index,archiva_catalogue_data)
+for l in langs:quaestio.publish(l,out,urls,base,public_index,assistant_corpus,library_index,archiva_catalogue_data)
 substack_propagatio.audit(out,base,substack_rows,substack_topics)
 substack_perfectio.audit(root,out,substack_bodies)
 if os.environ.get('OCULUS_DENSE_INDEX'):
@@ -396,7 +396,7 @@ if inventory['findings']:
  raise RuntimeError('INDEXATIO: generated sitemap contract failed')
 # Release proof binds the exact generated artifact to the CI revision.
 release_paths=['index.html','fr/index.html','en/index.html','fr/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','en/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','style.css','app.js','oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json','oculus-console.js','oculus-remote.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-publica-exchange.json','archiva-publica-final.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
-release_paths.extend(['quaestio.js','quaestio-fr.json','robots.txt'])
+release_paths.extend(['quaestio.js','quaestio-fr.json','quaestio-en.json','robots.txt'])
 release_paths.extend(f'{l}/{route}/index.html' for l in langs for route in ('craft','books','library','research','technology','archives','about','books/daemon'))
 # PERFECTIO: bind the actual home illustrations and catalogue covers to the
 # deployed release, not merely their HTML and CSS references.
@@ -407,11 +407,12 @@ for name in home_art:
  assert (out/path).read_bytes()==(root/path).read_bytes(),path
  release_paths.append(path)
 for book in data['books']:
- path=book.get('_published_covers',{}).get('fr')
- if path:
-  assert hashlib.sha256((out/path).read_bytes()).hexdigest()==book['covers']['fr']['sha256'],path
-  release_paths.append(path)
+ for l in langs:
+  path=book.get('_published_covers',{}).get(l)
+  if path:
+   assert hashlib.sha256((out/path).read_bytes()).hexdigest()==book['covers'][l]['sha256'],path
+   release_paths.append(path)
 release_paths=list(dict.fromkeys(release_paths))
-print('PERFECTIO_ASSETS_PASS',len(home_art),'home assets; French catalogue covers bound to release.')
+print('PERFECTIO_ASSETS_PASS',len(home_art),'home assets; bilingual catalogue covers bound to release.')
 if (out/'dense-index/manifest.json').exists():release_paths.extend(['dense-index/manifest.json','dense-index/vectors.i8'])
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')
