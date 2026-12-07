@@ -21,7 +21,7 @@ def identity_nodes(base,config):
 def gateway_graph(base,author,config):
     return [deepcopy(author),website(base,author,config),*identity_nodes(base,config)]
 
-def research_node(base,p,author):
+def research_node(base,p,author,lang):
     ccw=p["id"]=="civilizational-cognitive-war"
     node={"@type":"ScholarlyArticle" if ccw else "CreativeWork",
           "@id":base+"fr/research/publications/#"+p["id"],
@@ -33,9 +33,9 @@ def research_node(base,p,author):
     if ccw:
         node["inLanguage"]="en"
         node["identifier"]={"@type":"PropertyValue","propertyID":"DOI","value":p["doi"]}
-        node["description"]=p["description"]["en"]
+        node["description"]=p["description"][lang]
     else:
-        node["description"]="Author-reported bibliographic reference; manuscript version and independent evaluation not established."
+        node["description"]=("Référence bibliographique déclarée par l’auteur ; version du manuscrit et évaluation indépendante non établies." if lang=="fr" else "Author-reported bibliographic reference; manuscript version and independent evaluation not established.")
     # Container DOI, candidate DOI and unverified concept DOI are not manuscript identifiers.
     return node
 
@@ -50,12 +50,12 @@ def page_graph(base,lang,route,title,desc,schema,author,config,research):
             n.setdefault("@id",page_url+"#page")
             n.setdefault("name",title)
     if route=="research/publications":
-        nodes=[research_node(base,p,author) for p in research["publications"]+research.get("index_only_references",[])]
+        nodes=[research_node(base,p,author,lang) for p in research["publications"]+research.get("index_only_references",[])]
         graph.extend(nodes)
         graph.append({"@type":"CollectionPage","@id":page_url+"#page","name":title,"description":desc,
                       "inLanguage":lang,"url":page_url,"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i,"item":{"@id":n["@id"]}} for i,n in enumerate(nodes,1)]}})
     elif route=="research/civilizational-cognitive-war":
-        graph.append(research_node(base,next(p for p in research["publications"] if p["id"]=="civilizational-cognitive-war"),author))
+        graph.append(research_node(base,next(p for p in research["publications"] if p["id"]=="civilizational-cognitive-war"),author,lang))
     elif route=="ai/assistant":
         p=config["identity"]["oculus"]
         graph.append({"@type":"SoftwareApplication","@id":base+"#oculus","name":p["name"],

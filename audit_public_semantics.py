@@ -35,7 +35,9 @@ def audit(root):
     author_ids=set()
     # Full generated-tree scan for the known incorrect ORCID in structured data.
     for f in root.rglob("*.html"):
-        p=Parser();p.feed(f.read_text(encoding="utf-8"))
+        markup=f.read_text(encoding="utf-8")
+        if BAD.lower() in markup.lower():failures.append([str(f),"known_conflicting_orcid_in_markup"])
+        p=Parser();p.feed(markup)
         for d in p.docs:
             for n in walk(d):
                 if n.get("@type")=="Person" and n.get("name")=="François Mathieu":
