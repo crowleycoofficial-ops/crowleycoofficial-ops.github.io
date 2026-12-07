@@ -46,6 +46,29 @@
       "sha256": "315f4d3c5e62af2cecf0a1279597a41639de56e0799c3dc9972eaeadbe522494",
       "bytes": 87845,
       "review_date": "2026-12-06"
+    },
+    {
+      "id": "odni-fy2023",
+      "source_id": "odni-annual-announcement-2023",
+      "accession": "FY2023 Consolidated Annual Report on UAP",
+      "edition": "2023-10-18 ODNI public scanned edition",
+      "title": "Fiscal Year 2023 Consolidated Annual Report on Unidentified Anomalous Phenomena",
+      "document_url": "https://archive.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf",
+      "release": "official-publication",
+      "release_evidence": "https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena",
+      "release_date": "2023-10-18",
+      "decision": "approved",
+      "rights": {
+        "basis": "public-domain-confirmed",
+        "evidence_url": "https://archive.dni.gov/index.php/privacy-policy",
+        "note": "ODNI and DoD joint official work, announced October 18, 2023; cover cleared for open publication October 17, 2023. ODNI policy allows copying ODNI-created public-domain material. Reviewed all 16 pages including AARO annex, no third-party credit or personal data apparent. Original official seals retained only in document; no endorsement implied. US federal work under 17 USC 105."
+      },
+      "privacy": "cleared",
+      "annexes": "cleared",
+      "scope": "historical-administrative",
+      "sha256": "b669b056cce3cd7687ea93b1daa6b3fe01555460c92cecd26ff21fc69a0c74ad",
+      "bytes": 7163334,
+      "review_date": "2026-12-07"
     }
   ]
 }
