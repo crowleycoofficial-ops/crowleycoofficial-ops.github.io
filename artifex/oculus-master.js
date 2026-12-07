@@ -6,7 +6,7 @@ import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
 // Isolate only triangles incident to a nonzero morph delta. Keep every
 // original triangle, material, UV and normal; compact just the moving patch.
-function isolateMorphs(mesh){
+function isolateMorphs(mesh,geometries){
  const src=mesh.geometry,attrs=src.attributes,targets=src.morphAttributes.position;
  const n=attrs.position.count,idx=src.index.array,active=new Uint8Array(n);
  for(const target of targets)for(let i=0;i<n;i++)if(target.getX(i)!==0||target.getY(i)!==0||target.getZ(i)!==0)active[i]=1;
@@ -18,7 +18,7 @@ function isolateMorphs(mesh){
   }else fixed.push(a,b,c);
  }
  if(!moving.length||fixed.length+moving.length!==idx.length)throw Error('Partition mismatch');
- const g=new THREE.BufferGeometry();
+ const g=new THREE.BufferGeometry();geometries.add(g);
  function compact(a){
   const array=new a.array.constructor(ids.length*a.itemSize);
   for(let i=0;i<ids.length;i++)for(let k=0;k<a.itemSize;k++)array[i*a.itemSize+k]=a.array[ids[i]*a.itemSize+k];
@@ -30,7 +30,7 @@ function isolateMorphs(mesh){
  }
  g.setIndex(new THREE.BufferAttribute(new Uint32Array(moving),1));
  g.morphAttributes.position=targets.map(compact);g.morphTargetsRelative=src.morphTargetsRelative;
- const body=new THREE.BufferGeometry();
+ const body=new THREE.BufferGeometry();geometries.add(body);
  for(const [key,a] of Object.entries(attrs))body.setAttribute(key,a);
  body.setIndex(new THREE.BufferAttribute(new Uint32Array(fixed),1));
  body.computeBoundingSphere();g.computeBoundingSphere();
@@ -128,18 +128,23 @@ function lightMask(mat){
 
 // Deliver the exact original bytes through a lossless compressed transport.
 // Use the original GLB only when decompression is unavailable or fails.
-async function loadMaster(loader){
+async function loadMaster(loader,signal){
  const url=new URL('oculus-master.glb',import.meta.url);
  if(typeof DecompressionStream==='function'){
   try{
-   const response=await fetch(new URL('oculus-master.glb.gz',import.meta.url),{credentials:'same-origin'});
+   const response=await fetch(new URL('oculus-master.glb.gz',import.meta.url),{credentials:'same-origin',signal});
    if(!response.ok||!response.body)throw Error('Compressed transport unavailable');
    const raw=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
    if(raw.byteLength!==84985048)throw Error('Transport length mismatch');
+   signal?.throwIfAborted();
    return {asset:await loader.parseAsync(raw,new URL('./',url).href),transport:'gzip'};
-  }catch(e){console.warn('OCULUS compressed transport fallback',e);}
+  }catch(e){if(signal?.aborted)throw e;console.warn('OCULUS compressed transport fallback',e);}
  }
- return {asset:await loader.loadAsync(url.href),transport:'raw'};
+ const response=await fetch(url,{credentials:'same-origin',signal});
+ if(!response.ok)throw Error('Master transport unavailable');
+ const raw=await response.arrayBuffer();
+ signal?.throwIfAborted();
+ return {asset:await loader.parseAsync(raw,new URL('./',url).href),transport:'raw'};
 }
 // Camera and chassis are fixed. Cache their HDR colour and depth once at
 // each end of the emission range. Animated geometry remains true 3D;
@@ -251,22 +256,76 @@ function buildLid(source,side){
  return {mesh,count};
 }
 
-export async function mount(panel){
+// Each mount owns its GLTF resources. Shared materials, textures and bitmaps
+// are released once, including resources from a load that completes after abort.
+function disposeGraph(roots,geometries=new Set()){
+ const materials=new Set(),textures=new Set(),images=new Set();
+ for(const root of roots)root.traverse(o=>{
+  if(o.geometry)geometries.add(o.geometry);
+  if(o.material)for(const mat of Array.isArray(o.material)?o.material:[o.material])materials.add(mat);
+ });
+ for(const mat of materials){
+  for(const value of Object.values(mat))if(value?.isTexture)textures.add(value);
+  mat.dispose();
+ }
+ for(const tex of textures){
+  for(const image of Array.isArray(tex.image)?tex.image:[tex.image])if(typeof image?.close==='function')images.add(image);
+  tex.dispose();
+ }
+ for(const geo of geometries)geo.dispose();
+ for(const image of images)image.close();
+ geometries.clear();
+}
+
+export async function mount(panel,{signal}={}){
+ signal?.throwIfAborted();
  const canvas=panel.querySelector('[data-oculus-model]');
- const nativeWidth=canvas.width,nativeHeight=canvas.height;
+ if(!canvas)throw Error('Missing model canvas');
+ function measuredSize(){
+  const rect=canvas.getBoundingClientRect();
+  return rect.width>0&&rect.height>0?[Math.max(1,Math.round(rect.width)),Math.max(1,Math.round(rect.height))]:null;
+ }
+ let [nativeWidth,nativeHeight]=measuredSize()||[canvas.width,canvas.height];
  const autoAdapt=!panel.hasAttribute('data-anima-test');
  const renderer=new THREE.WebGLRenderer({canvas,antialias:false,powerPreference:'low-power',preserveDrawingBuffer:panel.hasAttribute('data-anima-test')});
- renderer.setPixelRatio(1);
- renderer.setSize(canvas.width,canvas.height,false);
- renderer.outputColorSpace=THREE.SRGBColorSpace;
- renderer.toneMapping=THREE.ACESFilmicToneMapping;
- const scene=new THREE.Scene();scene.background=new THREE.Color(0x030405);
- const pmrem=new THREE.PMREMGenerator(renderer),room=new RoomEnvironment();
- const env=pmrem.fromScene(room,.06);room.dispose();pmrem.dispose();
- scene.environment=env.texture;scene.environmentIntensity=.65;
- let ready=false;
+ const scene=new THREE.Scene(),geometries=new Set();
+ let ready=false,disposed=false,env=null,cache=null,observer=null,resizeHandler=null,assetRoots=[];
+ function contextLost(e){e.preventDefault();dispose();}
+ function dispose(){
+  if(disposed)return;
+  disposed=true;ready=false;
+  signal?.removeEventListener('abort',dispose);
+  canvas.removeEventListener('webglcontextlost',contextLost);
+  observer?.disconnect();observer=null;
+  if(resizeHandler)window.removeEventListener('resize',resizeHandler);resizeHandler=null;
+  panel.classList.remove('oculus-model-ready');
+  try{
+   cache?.dispose();cache=null;
+   disposeGraph([scene,...assetRoots],geometries);assetRoots=[];
+   scene.environment=null;scene.clear();
+   env?.dispose();env=null;
+  }finally{
+   renderer.dispose();
+   if(!renderer.getContext().isContextLost())renderer.forceContextLoss();
+  }
+ }
  try{
-  const {asset,transport}=await loadMaster(new GLTFLoader());
+  canvas.addEventListener('webglcontextlost',contextLost);
+  signal?.addEventListener('abort',dispose,{once:true});
+  renderer.setPixelRatio(1);
+  renderer.setSize(nativeWidth,nativeHeight,false);
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;
+  scene.background=new THREE.Color(0x030405);
+  const pmrem=new THREE.PMREMGenerator(renderer);
+  try{
+   const room=new RoomEnvironment();
+   try{env=pmrem.fromScene(room,.06);}finally{room.dispose();}
+  }finally{pmrem.dispose();}
+  scene.environment=env.texture;scene.environmentIntensity=.65;
+  const {asset,transport}=await loadMaster(new GLTFLoader(),signal);
+  if(disposed){disposeGraph(asset.scenes||[asset.scene]);throw Error('Master mount cancelled');}
+  assetRoots=asset.scenes||[asset.scene];
   scene.add(asset.scene);
   const parts=[];asset.scene.traverse(o=>{if(o.isMesh&&o.morphTargetDictionary?.Pupille!==undefined)parts.push(o)});
   if(parts.length!==1)throw Error('Master morph mesh missing');
@@ -276,7 +335,7 @@ export async function mount(panel){
   const apex=texturedApex(source);
   source.parent.add(apex.mesh);
   const lids=[buildLid(source,1),buildLid(source,-1)];
-  const rig=isolateMorphs(source),mesh=rig.eye;
+  const rig=isolateMorphs(source,geometries),mesh=rig.eye;
   const bounds=new THREE.Box3().setFromObject(asset.scene),center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());
   const aspect=canvas.width/canvas.height,half=Math.max(size.y/2,size.x/(2*aspect))*1.12;
   const camera=new THREE.OrthographicCamera(-half*aspect,half*aspect,half,-half,.01,20);
@@ -284,24 +343,44 @@ export async function mount(panel){
   camera.lookAt(center);
   function light(color,power,x,y,z){const l=new THREE.DirectionalLight(color,power);l.position.set(x,y,z);scene.add(l);}
   light(0xffe6d2,2.1,-3,5,4);light(0x9bd5ff,1.3,3,2,-2);
-  let cache=null;
   try{cache=cacheChassis(renderer,scene,camera,canvas,[rig.staticMesh,apex.mesh],mesh,mesh.material);}catch(e){console.warn('OCULUS cache unavailable; using complete MASTER',e);}
   // ADAPTATIO: retain source geometry and CSS size. Rebuild the fixed
   // colour/depth cache at the same resolution as the animated geometry.
   const scales=[1,.8,.6];
   let quality=0,lastDrawTime=0,lastChange=-Infinity,slow=0,fast=0,transitions=0;
+  function configureSize(index){
+   renderer.setSize(Math.max(1,Math.round(nativeWidth*scales[index])),Math.max(1,Math.round(nativeHeight*scales[index])),false);
+   const aspect=canvas.width/canvas.height,half=Math.max(size.y/2,size.x/(2*aspect))*1.12;
+   camera.left=-half*aspect;camera.right=half*aspect;camera.top=half;camera.bottom=-half;
+   camera.updateProjectionMatrix();
+  }
+  function rebuild(index){
+   configureSize(index);
+   const visibility=lids.map(l=>l.mesh.visible);
+   lids.forEach(l=>{l.mesh.visible=false;});
+   try{return cacheChassis(renderer,scene,camera,canvas,[rig.staticMesh,apex.mesh],mesh,mesh.material);}
+   finally{lids.forEach((l,i)=>{l.mesh.visible=visibility[i];});}
+  }
+  function resizeIfNeeded(){
+   const dimensions=measuredSize();
+   if(!dimensions||(dimensions[0]===nativeWidth&&dimensions[1]===nativeHeight))return false;
+   [nativeWidth,nativeHeight]=dimensions;
+   if(cache){
+    cache.dispose();cache=null;
+    try{cache=rebuild(quality);}catch(e){console.warn('OCULUS resize cache unavailable; using complete MASTER',e);}
+   }else configureSize(quality);
+   slow=fast=0;lastDrawTime=0;
+   return true;
+  }
+  let lastValues=[0,0,31,0,0,0];
+  function onResize(){
+   if(ready&&!document.hidden&&!renderer.getContext().isContextLost()&&resizeIfNeeded())draw(...lastValues);
+  }
   function setRenderScale(scale){
    const next=scales.indexOf(scale);
    if(next<0||!cache||!ready||renderer.getContext().isContextLost())return false;
    if(next===quality)return true;
    const previous=quality;
-   function rebuild(index){
-    renderer.setSize(Math.round(nativeWidth*scales[index]),Math.round(nativeHeight*scales[index]),false);
-    const visibility=lids.map(l=>l.mesh.visible);
-    lids.forEach(l=>{l.mesh.visible=false;});
-    try{return cacheChassis(renderer,scene,camera,canvas,[rig.staticMesh,apex.mesh],mesh,mesh.material);}
-    finally{lids.forEach((l,i)=>{l.mesh.visible=visibility[i];});}
-   }
    cache.dispose();cache=null;
    try{cache=rebuild(next);if(!cache)throw Error('Adaptive cache unavailable');quality=next;transitions++;}
    catch(e){
@@ -314,6 +393,7 @@ export async function mount(panel){
   }
   function adapt(now){
    const dt=now-lastDrawTime;lastDrawTime=now;
+   // Draw-call cadence (CPU-side proxy), not GPU execution time.
    // Ignore isolated input events, suspended tabs and idle gaps.
    if(!autoAdapt||!cache||dt<=0||dt>100||now-lastChange<8000){slow=fast=0;return;}
    slow=dt>22?slow+1:0;fast=dt<18?fast+1:0;
@@ -322,6 +402,7 @@ export async function mount(panel){
   }
   function draw(x,y,r,m,b=0,v=0){
    if(!ready||renderer.getContext().isContextLost())return false;
+   lastValues=[x,y,r,m,b,v];resizeIfNeeded();
    if(b<=.002)adapt(performance.now());
    for(const lid of lids){lid.mesh.visible=b>.002;lid.mesh.morphTargetInfluences[0]=clamp(b,0,1);}
    mesh.morphTargetInfluences[dict.Pupille]=clamp((r-31)/12,-1,1);
@@ -332,7 +413,9 @@ export async function mount(panel){
   }
   ready=true;draw(0,0,31,0);
   panel.classList.add('oculus-model-ready');
-  canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;panel.classList.remove('oculus-model-ready')});
-  return {draw,setRenderScale,isReady:()=>ready,reference:()=>{renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,lidTriangles:lids.map(l=>l.count),lidClosure:lids.map(l=>l.mesh.morphTargetInfluences[0]),transport,renderScale:scales[quality],renderWidth:canvas.width,renderHeight:canvas.height,adaptiveTransitions:transitions,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
- }catch(e){renderer.dispose();env.dispose();throw e}
+  if(typeof ResizeObserver==='function'){observer=new ResizeObserver(onResize);observer.observe(canvas);}
+  // SVG foreignObject scaling can change the screen rect without a local layout resize.
+  resizeHandler=onResize;window.addEventListener('resize',resizeHandler,{passive:true});
+  return {draw,setRenderScale,dispose,isReady:()=>ready,reference:()=>{if(!ready)return false;resizeIfNeeded();renderer.setRenderTarget(null);renderer.render(scene,camera);},inspect:()=>({...rig.counts,lidTriangles:lids.map(l=>l.count),lidClosure:lids.map(l=>l.mesh.morphTargetInfluences[0]),transport,renderScale:scales[quality],renderWidth:canvas.width,renderHeight:canvas.height,adaptiveTransitions:transitions,renderMode:cache?'cached-3d':'full-3d',...(cache?.inspect()||{}),luminousPixels,apexSourceFaces:apex.copiedFaces,apexTriangles:apex.triangles,apexSharesMaterial:apex.mesh.material===mesh.material,emissiveIntensity:mesh.material.emissiveIntensity})};
+ }catch(e){dispose();throw e}
 }
