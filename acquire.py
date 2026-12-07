@@ -27,6 +27,25 @@ def validate(entry):
     if not isinstance(entry.get("title"), str) or not entry["title"].strip():
         raise ValueError("Title required")
 
+def validate_redirect(entry, current, destination):
+    try:
+        validate({**entry,"url":destination})
+        return
+    except ValueError:
+        pass
+    # Public NTRS download delegates its exact file to the STI public bucket.
+    # This is not a fallback for a 403; only follow the NASA-issued redirect.
+    u=urlsplit(destination)
+    if (entry["id"]=="skylab-1973-debrief-candidate"
+            and current==entry["url"]
+            and current=="https://ntrs.nasa.gov/api/citations/20160012436/downloads/20160012436_Redacted.pdf"
+            and u.scheme=="https" and u.hostname=="sti-public.s3.us-gov-west-1.amazonaws.com"
+            and u.port in (None,443) and u.username is None and u.password is None
+            and not u.fragment and u.path.rsplit("/",1)[-1]=="20160012436_Redacted.pdf"
+            and "\\" not in destination and not any(c.isspace() or ord(c)<32 for c in destination)):
+        return
+    raise ValueError("Unapproved redirect")
+
 def verify(path):
     if path.is_symlink() or not 0 < path.stat().st_size <= MAX_BYTES:
         raise ValueError("Invalid size or symlink")
@@ -83,13 +102,13 @@ def acquire(entry, out):
                 if status=="200" and response.returncode==0:break
                 if status in {"301","302","303","307","308"} and len(lines)>1:
                     nxt=urljoin(current,lines[1])
-                    try: validate({**entry,"url":nxt})
+                    try: validate_redirect(entry,current,nxt)
                     except ValueError: raise ValueError(f"HTTP {status}; redirect destination not approved (host: {urlsplit(nxt).hostname or 'unknown'})")
                     current=nxt
                     continue
                 raise ValueError(f"HTTP {status}; curl exit {response.returncode}")
             else: raise ValueError("HTTP 302; redirect limit exceeded")
-            result["final_url"]=current
+            result["final_url"]=urlsplit(current)._replace(query="",fragment="").geturl()
             result.update(verify(pdf),status="acquired",publication_status="review-required",
                 rights_basis="not-assessed", rights_status="unreviewed",
                 acquired_at=datetime.now(timezone.utc).isoformat())
@@ -98,7 +117,7 @@ def acquire(entry, out):
             (pathlib.Path(tmp)/"metadata.json").replace(sidecar)
         return result
     except Exception as exc:
-        message=str(exc)[:500]
+        message=("Download timed out" if isinstance(exc,subprocess.TimeoutExpired) else str(exc)[:500])
         return {**result,"status":"failed","error":message,"failure_class":failure_class(message),"observed_on":datetime.now(timezone.utc).date().isoformat()}
 
 def run(queue, out):

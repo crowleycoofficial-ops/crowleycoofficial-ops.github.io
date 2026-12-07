@@ -69,3 +69,11 @@ class AcquisitionTest(unittest.TestCase):
         self.assertEqual(acquire.failure_class("HTTP 302; redirect destination not approved"),"redirect-unverified")
         self.assertEqual(acquire.failure_class("Not a PDF"),"wrong-content-type")
         self.assertEqual(acquire.failure_class("HTTP 503; curl exit 22"),"transient")
+
+    def test_ntrs_public_redirect_exact_file(self):
+        origin="https://ntrs.nasa.gov/api/citations/20160012436/downloads/20160012436_Redacted.pdf"
+        e={"id":"skylab-1973-debrief-candidate","title":"Skylab","url":origin}
+        allowed="https://sti-public.s3.us-gov-west-1.amazonaws.com/path/20160012436_Redacted.pdf?signature=example"
+        acquire.validate_redirect(e,origin,allowed)
+        for url in (allowed.replace("20160012436_Redacted","other"),allowed.replace("sti-public.","other."),allowed.replace("https:","http:")):
+            with self.assertRaises(ValueError): acquire.validate_redirect(e,origin,url)

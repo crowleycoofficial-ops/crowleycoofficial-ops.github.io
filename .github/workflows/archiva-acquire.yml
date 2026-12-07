@@ -5,7 +5,7 @@ on:
       resume_run:
         description: Previous acquisition run ID (optional)
         type: string
-        default: '47725311613'
+        default: '47725433483'
   push:
     branches: [main, fix/archiva-acquire-queue]
     paths: [acquire.py, acquire_test.py, data/acquisition-queue.json, .github/workflows/archiva-acquire.yml]
@@ -42,7 +42,7 @@ jobs:
         with:
           name: archiva-candidate-originals
           path: acquired-candidates
-          run-id: ${{ inputs.resume_run || '47725311613' }}
+          run-id: ${{ inputs.resume_run || '47725433483' }}
           github-token: ${{ github.token }}
       - name: Acquire candidates and evaluate progress
         run: python3 acquire.py data/acquisition-queue.json

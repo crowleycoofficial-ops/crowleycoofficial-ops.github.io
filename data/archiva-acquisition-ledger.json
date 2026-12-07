@@ -11,10 +11,25 @@
       "status": "acquired-unreviewed",
       "rights_status": "unreviewed",
       "rights_note": "Page credits include a third-party photograph; whole-edition redistribution permission not established.",
-      "run_id": 47724633796,
-      "artifact_id": 16017854721,
+      "run_id": 47725433483,
+      "artifact_id": 16019311708,
       "acquired_at": "2026-12-07",
       "publication_status": "external-link-only"
+    },
+    {
+      "id": "odni-fy2023",
+      "title": "FY2023 Consolidated Annual Report on UAP",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf",
+      "sha256": "b669b056cce3cd7687ea93b1daa6b3fe01555460c92cecd26ff21fc69a0c74ad",
+      "bytes": 7163334,
+      "pages": 16,
+      "status": "acquired-unreviewed",
+      "rights_status": "unreviewed",
+      "rights_note": "Official public report; whole-edition redistribution review pending.",
+      "acquired_at": "2026-12-07T00:54:23.003295+00:00",
+      "run_id": 47725433483,
+      "artifact_id": 16019311708,
+      "publication_status": "review-required"
     }
   ]
 }
