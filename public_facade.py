@@ -60,28 +60,24 @@ def insignia_fr(link,author):
         '</details></div>'
     )
 
+HOME_FR_CARD_ART={
+    'craft':('card-ateliers.webp','74a96802df3524c7a1d162b9fd6bf5d2ea076b2094da54d961416e2c3caec6aa'),
+    'books':('card-livres.webp','7e9a1264882bf6e2071f762a81c3a23c25debf2c8cdbd5bf08d1129c3005da48'),
+    'research':('card-recherche.webp','6adf3c7988d3f3f542ace865ae183b6fa979ba767a5e6df554a6a002bec9b20c'),
+    'technology':('card-technologies.webp','8e7503d5eedcb7fdade6f92617ed5eaa082dd51d7b63c0186dd79fb4a4a368af'),
+    'archives':('card-archives.webp','a5da91b7a5218eb82627805bcf53631bd6533d8baa046c57c40e039e8eb1670d'),
+    'about':('card-a-propos.webp','9820ffed7286929ee9e800c0d3f9aa807c4cde4aeac38802c91d42f95b279589'),
+}
+
 def home_fr(d,local,author,motto,craft,books,oculus,illustration):
-    photo=next((p for t in craft['trades'] for p in t.get('portfolio',[]) if p.get('_seo')),None)
-    cover=next((b for b in books if b.get('_published_covers',{}).get('fr')),None)
     def link(route,label,cls=''):
         return anchor('fr',d,local,route,label,label,cls)
     def image(path,width,height,alt='',cls=''):
         return f'<img class="{h(cls)}" src="{h(local(d,path))}" alt="{h(alt)}" width="{width}" height="{height}" loading="lazy" decoding="async">'
     cards=[]
     for route,label,desc in HOME_FR_PATHS:
-        art=''
-        if route=='craft' and photo:
-            p=photo['_seo']
-            art=image(p['path'],p['width'],p['height'],photo['title']['fr'])
-        elif route=='books' and cover:
-            p=cover['covers']['fr']
-            art=image(cover['_published_covers']['fr'],p['width'],p['height'],cover['title']['fr'],'public-book-cover')
-        else:
-            path=illustration(route)
-            if path:
-                art=image(path,360,320)
-            elif route=='craft':
-                art=image('forge.svg',640,680)
+        name,_=HOME_FR_CARD_ART[route]
+        art=image('assets/home-fr/'+name,960,640,'','home-fr-card-illustration')
         cards.append(f'<article class="card public-path" data-public-path="{route}"><div class="public-path-art">{art}</div><div class="public-path-copy"><h2>{link(route,label)}</h2><p>{h(desc)}</p></div></article>')
     quick=''.join('<li>'+link(r,a)+'</li>' for r,a,_,_,_ in PATHS)
     quick_nav='<nav class="limen-quick" aria-label="Accès directs"><ul>'+quick+'</ul></nav>'
@@ -99,6 +95,13 @@ def home_fr(d,local,author,motto,craft,books,oculus,illustration):
             import hashlib
             if hashlib.sha256(raw).hexdigest()!='c5413f552be65ec389c1ca50e1a15f508ecbdd1eab601fe0488562ce78e271b0':
                 raise ValueError('INSIGNIA original integrity check failed')
+        (target_dir/name).write_bytes(raw)
+    # ICONOGRAPHIA: publish the six author-supplied, web-optimized illustrations.
+    import hashlib
+    for name,digest in HOME_FR_CARD_ART.values():
+        raw=(source_dir/name).read_bytes()
+        if not (12<=len(raw)<=200_000 and raw[:4]==b'RIFF' and raw[8:12]==b'WEBP' and hashlib.sha256(raw).hexdigest()==digest):
+            raise ValueError('ICONOGRAPHIA integrity check failed: '+name)
         (target_dir/name).write_bytes(raw)
     # Keep the optical viewport and its controls outside the disclosure.
     # Preserve the complete dialogue subtree and every data-oculus hook.
@@ -128,7 +131,7 @@ def home_fr(d,local,author,motto,craft,books,oculus,illustration):
     paths=(
         '<section class="section public-paths" aria-labelledby="public-path-title"><h2 id="public-path-title">Que souhaitez-vous découvrir ?</h2>'
         f'<div class="public-path-grid">{"".join(cards)}</div>'
-        '<p class="muted">Galerie et couvertures : documents du portail. Autres vignettes : illustrations artistiques, non scientifiques.</p></section>'
+        '<p class="muted">Vignettes : illustrations artistiques fournies par l’auteur, non documentaires.</p></section>'
     )
     by_slug={b['slug']:b for b in books}
     publications=[]
@@ -235,9 +238,15 @@ def audit(out):
             assert all(f'data-public-path="{r}"' in page for r,_,_ in HOME_FR_PATHS)
             assert 'id="home-fr-publications-title"' in page and 'id="home-fr-now-title"' in page
             assert page.count('class="home-fr-book"')==4
+            assert page.count('class="home-fr-card-illustration"')==6
+            for name,digest in HOME_FR_CARD_ART.values():
+                import hashlib
+                assert hashlib.sha256((out/'assets/home-fr'/name).read_bytes()).hexdigest()==digest
+                assert page.count('assets/home-fr/'+name)==1
         else:
             assert 'home-fr-stage' not in page and 'home-fr-publications' not in page
             assert 'home-fr-insignia' not in page and 'lux-ferox-insignia.webp' not in page
+            assert 'home-fr-card-illustration' not in page
         assert page.index('public-intro')<page.index('id="oculus-guide"')<page.index('data-public-path=')
         assert 'public-resources' in page and 'data-oculus-activate' in page
         for r,_,_,_,_ in PATHS:assert (out/l/r/'index.html').is_file()
