@@ -64,5 +64,6 @@ if __name__=="__main__":
     report=classify(sys.argv[1])
     Path(sys.argv[2]).write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({k:v for k,v in report.items() if k!="excluded"},ensure_ascii=False,indent=2))
+    print("UNLISTED_REVIEW",json.dumps([p["path"] for p in report["excluded"] if p["classification"]=="unlisted_review_required"],ensure_ascii=False))
     if report["findings"]:
         sys.exit(1)

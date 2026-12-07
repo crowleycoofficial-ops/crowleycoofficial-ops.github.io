@@ -182,6 +182,20 @@ def main():
                 linked_outside.add(dest)
     report["internal_link_occurrences_in_sample"]=known_links
     report["internal_link_targets_not_fetched"]=sorted(linked_outside)
+    # Check status of non-sitemap links without downloading potentially large PDFs/models.
+    def probe(u):
+        try:
+            req=urllib.request.Request(u,method="HEAD",headers={"User-Agent":"Lux-Ferox-public-audit/1.0"})
+            with urllib.request.build_opener(LocalRedirect()).open(req,timeout=20) as r:
+                return {"url":u,"status":r.status,"final_url":r.geturl(),"method":"HEAD"}
+        except urllib.error.HTTPError as e:
+            return {"url":u,"status":e.code,"method":"HEAD","state":"http_error"}
+        except Exception as e:
+            return {"url":u,"method":"HEAD","state":"transport_error","detail":str(e)}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        report["outside_sitemap_probes"]=list(pool.map(probe,sorted(linked_outside)))
+    report["outside_sitemap_http_status_counts"]={str(k):sum(x.get("status")==k for x in report["outside_sitemap_probes"]) for k in set(x.get("status") for x in report["outside_sitemap_probes"])}
+    report["outside_sitemap_non_2xx"]=[x for x in report["outside_sitemap_probes"] if not 200<=x.get("status",0)<300]
     report["retrieved_html"] = sum(p.get("html_state") == "parsed" for p in report["pages"])
     report["expected_html"] = len(targets)
     end=fetch("site-release.json")
@@ -191,8 +205,8 @@ def main():
     report["findings_are_review_items"] = True
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "inspectio-report.json")
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-    print(json.dumps({k:report[k] for k in ("captured_at","resources","retrieved_html","expected_html","sitemap_target_count","release_stable_during_capture","internal_link_occurrences_in_sample","findings")}, ensure_ascii=False, indent=2))
-    print("INTERNAL_LINK_TARGETS_NOT_FETCHED",len(linked_outside))
+    print(json.dumps({k:report[k] for k in ("captured_at","resources","retrieved_html","expected_html","sitemap_target_count","release_stable_during_capture","internal_link_occurrences_in_sample","outside_sitemap_http_status_counts","outside_sitemap_non_2xx","findings")}, ensure_ascii=False, indent=2))
+    print("OUTSIDE_SITEMAP_HEAD_PROBES",len(linked_outside))
     if not report["release_stable_during_capture"] or report["retrieved_html"] != len(targets) or any(r["state"] != "retrieved" or r.get("parse_error") for r in report["resources"].values()):
         return 2
     return 0

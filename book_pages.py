@@ -133,7 +133,7 @@ def render_book(l,b,d,local,url,identity):
         if isbn and e.get('isbn_status'):
             evidence=e.get('isbn_evidence',{})
             confirmed=e['isbn_status']=='isbn_verified_commercial'
-            label=(('ISBN corroboré par un catalogue tiers.' if fr else 'ISBN corroborated by a third-party catalogue.') if confirmed else ('ISBN déclaré : clé valide, attribution commerciale non confirmée indépendamment.' if fr else 'Declared ISBN: valid checksum, commercial attribution not independently confirmed.'))
+            label=(('ISBN corroboré par un catalogue tiers.' if fr else 'ISBN corroborated by a third-party catalogue.') if confirmed else ('ISBN déclaré par l’auteur.' if fr else 'Author-supplied ISBN.'))
             details+=f'<p class="muted">{h(label)}</p>'
             if confirmed and evidence.get('evidence_url'):
                 details+=f'<p><a href="{h(evidence["evidence_url"])}">{"Notice bibliographique" if fr else "Bibliographic record"} ↗</a></p>'
