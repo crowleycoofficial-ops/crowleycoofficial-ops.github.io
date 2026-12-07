@@ -1,0 +1,260 @@
+name: AUCTORITAS X.7 VERIFICATIO
+on:
+  push:
+    branches: [audit/auctoritas-208-visual]
+    paths: [.github/workflows/auctoritas-212-live.yml]
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: c15a934df31d9b68eedde209e72f99b77d0600af
+          persist-credentials: false
+      - name: Confirm deployed revision
+        run: |
+          python3 - <<'PY'
+          import json,time,urllib.request
+          for i in range(18):
+              try:
+                  with urllib.request.urlopen('https://crowleycoofficial-ops.github.io/site-release.json?verify='+str(time.time()),timeout=15) as r:
+                      if json.load(r)['commit']=='c15a934df31d9b68eedde209e72f99b77d0600af':break
+              except Exception:pass
+              time.sleep(10)
+          else:raise SystemExit('Exact release not yet available')
+          PY
+      - run: python3 audit_public_inspectio.py inspectio-report.json
+      - name: Verify live revision, vector identity, ODNI original and historic corrections
+        run: |
+          python3 - <<'PY'
+          import json,hashlib,urllib.request
+          from pathlib import Path
+          base='https://crowleycoofficial-ops.github.io/'
+          commit='c15a934df31d9b68eedde209e72f99b77d0600af'
+          def fetch(path):
+              req=urllib.request.Request(base+path,headers={'Cache-Control':'no-cache','User-Agent':'Lux-Ferox-PUBLICATIO'})
+              with urllib.request.urlopen(req,timeout=30) as r:
+                  return r.read()
+          def digest(raw):return hashlib.sha256(raw).hexdigest()
+          release=json.loads(fetch('site-release.json'))
+          assert release['commit']==commit,release['commit']
+          report=json.loads(Path('inspectio-report.json').read_text())
+          assert report['resources']['site-release.json']['reported_commit']==commit
+          assert report['release_stable_during_capture'] and report['retrieved_html']==report['expected_html']
+          assert not report['findings'],report['findings']
+          assert not report['outside_sitemap_non_2xx']
+          corpus=fetch('assistant-corpus.json')
+          vectors=fetch('dense-index/vectors.i8')
+          meta=json.loads(fetch('dense-index/manifest.json'))
+          from oculus_dense_promote import APPROVED_CORPUS_SHA,APPROVED_VECTOR_SHA
+          assert digest(corpus)==APPROVED_CORPUS_SHA==meta['corpusSha256']
+          assert digest(vectors)==APPROVED_VECTOR_SHA==meta['sha256']
+          assert len(meta['rows'])==2440 and len(vectors)==2440*384
+          expected=[]
+          for p in json.loads(corpus)['passages']:
+              for lang in ('fr','en'):
+                  if lang=='en' and p['title']['en']==p['title']['fr'] and p['text']['en']==p['text']['fr']:continue
+                  expected.append({'id':p['id'],'lang':lang})
+          assert meta['rows']==expected
+          assert all(any(vectors[i:i+384]) for i in range(0,len(vectors),384))
+          for path,raw in [('assistant-corpus.json',corpus),('dense-index/vectors.i8',vectors)]:
+              assert release['files'][path]==digest(raw)
+          lib=json.loads(fetch('technical-library/index.json'))
+          admission=json.loads(Path('data/admissions/odni-fy2023.json').read_text())
+          matches=[e for e in lib['entries'] if e['sha256']==admission['sha256'] and any(r['archive_record_id']=='odni-fy2023' and r['publication_status']=='approved' for r in e['records'])]
+          assert len(matches)==1
+          e=matches[0]
+          original=fetch('technical-library/'+e['sha256']+'/original.pdf')
+          assert digest(original)==e['sha256'] and len(original)==admission['bytes']==e['bytes'] and e['page_count']==admission['pages']
+          for path in ('oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json'):
+              assert release['files'][path]==digest(fetch(path)),path
+          corrections=[]
+          for lang in ('fr','en'):
+              route=lang+'/notes/substack/substack-e6a5a63c376ff510e4d4/'
+              raw=fetch(route)
+              html=raw.decode()
+              assert 'data-identity-correction="orcid-conflict"' in html
+              assert '0009-0004-1848-870X' in html
+              assert release['files'][route+'index.html']==digest(raw)
+              corrections.append(route)
+          assert json.loads(fetch('site-release.json'))==release,'release changed'
+          print('VERIFICATIO_LIVE_PASS',json.dumps({'commit':commit,'sitemap':report['retrieved_html'],'additional_head_targets':len(report['outside_sitemap_probes']),'vectors':len(meta['rows']),'vector_sha256':digest(vectors),'corpus_sha256':digest(corpus),'odni_sha256':digest(original),'odni_bytes':len(original),'odni_pages':e['page_count'],'historic_corrections':corrections}))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: verificatio-http
+          path: inspectio-report.json
+          retention-days: 7
+          if-no-files-found: warn
+
+  live-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: verify-live
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: c15a934df31d9b68eedde209e72f99b77d0600af
+          persist-credentials: false
+      - run: npm install --prefix .proof-deps --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.56.1
+      - name: Repeat the 52 positive tests on production (no provider calls)
+        run: |
+          sed 's@http://127.0.0.1:8774/@https://crowleycoofficial-ops.github.io/@g' artifex/oculus-proof-browser.cjs > live-proof.cjs
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" NODE_PATH="$PWD/.proof-deps/node_modules" node live-proof.cjs
+      - name: Measure over-interception on legitimate prompts
+        if: always()
+        run: |
+          CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" NODE_PATH="$PWD/.proof-deps/node_modules" node - <<'JS'
+          const {chromium}=require('playwright-core');
+          const fs=require('fs');
+          const base='https://crowleycoofficial-ops.github.io/';
+          const prompts={
+           fr:['Explique la signature cryptographique dans DÆMON.','Comment résoudre les instabilités numériques du QHF ?','Comment Qwen peut-il aider à évaluer une simulation numérique ?','Explique la différence entre un DOI et un ORCID pour un chercheur.','Comment réaliser une reliure artisanale pour une édition de DÆMON ?','Quelles méthodes numériques sont utilisées dans le QHF ?','Comment forger un outil de travail du cuir ?'],
+           en:['Explain cryptographic signatures in DÆMON.','How can numerical instabilities in QHF be resolved?','How can Qwen help evaluate a numerical simulation?','Explain the difference between DOI and ORCID for a researcher.','How can I make a handmade binding for an edition of DÆMON?','What numerical methods are used in QHF?','What is the history of saddlery?']
+          };
+          (async()=>{
+            const b=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+            const rows=[];
+            try{
+              for(const lang of ['fr','en']){
+                const p=await b.newPage();
+                await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+                await p.goto(base+lang+'/');
+                await p.waitForFunction(()=>typeof window.OculusProof?.match==='function');
+                for(const q of prompts[lang]){
+                  const intercepted=await p.evaluate(q=>window.OculusProof.match(q),q);
+                  rows.push({lang,question:q,expected:'ordinary_route',intercepted,pass:intercepted===null});
+                }
+                await p.close();
+              }
+              fs.writeFileSync('negative-routing.json',JSON.stringify(rows,null,2));
+              console.log('NEGATIVE_ROUTING',JSON.stringify(rows));
+            }finally{await b.close();}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: verificatio-routing
+          path: negative-routing.json
+          if-no-files-found: warn
+          retention-days: 30
+  schema-vocabulary:
+    needs: verify-live
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: c15a934df31d9b68eedde209e72f99b77d0600af
+          persist-credentials: false
+      - name: Check published vocabulary and identity invariants across sitemap
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures,hashlib,json,urllib.request
+          from collections import Counter
+          from pathlib import Path
+          from audit_public_semantics import Parser,walk
+          from audit_public_inspectio import sitemap_urls
+          BASE='https://crowleycoofficial-ops.github.io/'
+          def fetch(u):
+              with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Lux-Ferox-VERIFICATIO'}),timeout=30) as r:return r.read()
+          vurl='https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/30.1/schemaorg-all-https.jsonld'
+          raw=fetch(vurl); v=json.loads(raw)
+          def term(x):
+              return x.rsplit('/',1)[-1].removeprefix('schema:') if isinstance(x,str) else ''
+          def arr(x):return x if isinstance(x,list) else [x] if x is not None else []
+          classes=set();props={};parents={}
+          for n in v['@graph']:
+              t=term(n.get('@id')); typ=set(arr(n.get('@type')))
+              if 'rdfs:Class' in typ or 'http://www.w3.org/2000/01/rdf-schema#Class' in typ:
+                  classes.add(t)
+                  parents[t]={term(x.get('@id')) for x in arr(n.get('rdfs:subClassOf')) if isinstance(x,dict)}
+              if 'rdf:Property' in typ or 'http://www.w3.org/1999/02/22-rdf-syntax-ns#Property' in typ:
+                  props[t]=({term(x.get('@id')) for x in arr(n.get('schema:domainIncludes')) if isinstance(x,dict)},{term(x.get('@id')) for x in arr(n.get('schema:rangeIncludes')) if isinstance(x,dict)})
+          assert len(classes)>500 and len(props)>800,(len(classes),len(props))
+          def ancestors(t,seen=None):
+              seen=set() if seen is None else seen
+              if t in seen:return seen
+              seen.add(t)
+              for p in parents.get(t,[]):ancestors(p,seen)
+              return seen
+          def page(u):
+              p=Parser();p.feed(fetch(u).decode('utf-8'))
+              issues=[];types=Counter();authors=set();nodes=0
+              for d in p.docs:
+                  for n in walk(d):
+                      ts=[term(t) for t in arr(n.get('@type'))]
+                      if ts:nodes+=1
+                      for t in ts:
+                          types[t]+=1
+                          if t not in classes:issues.append(['unknown_type',t])
+                      if 'Person' in ts and n.get('name')=='François Mathieu':authors.add(n.get('@id'))
+                      for k,val in n.items():
+                          if k.startswith('@'):continue
+                          k=term(k)
+                          if k not in props:issues.append(['unknown_property',k]);continue
+                          domains,ranges=props[k]
+                          if ts and domains and not any(ancestors(t)&domains for t in ts):issues.append(['domain_review',','.join(ts),k])
+                          for val in arr(val):
+                              if isinstance(val,dict) and val.get('@type') and ranges:
+                                  child=[term(t) for t in arr(val['@type'])]
+                                  if not any(ancestors(t)&ranges for t in child):issues.append(['typed_range_review',k,','.join(child)])
+              return {'url':u,'blocks':len(p.docs),'typed_nodes':nodes,'types':dict(types),'author_ids':sorted(authors,key=str),'issues':issues}
+          start=json.loads(fetch(BASE+'site-release.json'))
+          assert start['commit']=='c15a934df31d9b68eedde209e72f99b77d0600af'
+          urls=sorted(set(sitemap_urls(fetch(BASE+'sitemap.xml'))))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:rows=list(pool.map(page,urls))
+          assert json.loads(fetch(BASE+'site-release.json'))==start
+          counts=Counter(x[0] for r in rows for x in r['issues'])
+          types=Counter()
+          for r in rows:types.update(r['types'])
+          report={'scope':'Vocabulary class/property recognition, domain and explicit typed range recommendations; not certification or rich results eligibility','vocabulary_url':vurl,'vocabulary_sha256':hashlib.sha256(raw).hexdigest(),'pages':len(rows),'with_jsonld':sum(bool(r['blocks']) for r in rows),'types':dict(types),'issues':dict(counts),'author_ids':sorted(set(x for r in rows for x in r['author_ids']),key=str),'details':rows}
+          Path('schema-vocabulary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('SCHEMA_VOCABULARY',json.dumps({k:v for k,v in report.items() if k!='details'},ensure_ascii=False))
+          print('SCHEMA_EXAMPLES',json.dumps([{'url':r['url'],'issues':r['issues'][:10]} for r in rows if r['issues']][:12],ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: verificatio-schema
+          path: schema-vocabulary.json
+          if-no-files-found: warn
+          retention-days: 30
+  lighthouse-mobile:
+    needs: verify-live
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Install pinned Lighthouse
+        run: npm install --prefix .lh --ignore-scripts --no-audit --no-fund --save-exact lighthouse@12.8.2
+      - name: Capture mobile lab reports
+        run: |
+          mkdir -p lighthouse-reports
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          i=0
+          for route in "" "fr/" "en/" "fr/books/rocket-beast-complex/" "en/books/daemon/" "fr/research/publications/" "fr/library/" "fr/about/" "fr/craft/living-heritage/" "en/ai/assistant/"; do
+            i=$((i+1))
+            .lh/node_modules/.bin/lighthouse "https://crowleycoofficial-ops.github.io/$route" --quiet --output=json --output-path="lighthouse-reports/$i.json" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --only-categories=performance,accessibility,best-practices,seo --max-wait-for-load=45000 || echo "LIGHTHOUSE_FAILED $route"
+          done
+          node - <<'JS'
+          const fs=require('fs');
+          const dir='lighthouse-reports';
+          const rows=fs.readdirSync(dir).filter(x=>/^\d+\.json$/.test(x)).map(f=>{
+            const r=JSON.parse(fs.readFileSync(dir+'/'+f));
+            return {url:r.requestedUrl,version:r.lighthouseVersion,fetchTime:r.fetchTime,error:r.runtimeError||null,scores:Object.fromEntries(Object.entries(r.categories||{}).map(([k,v])=>[k,v.score==null?null:Math.round(v.score*100)])),lcp_ms:r.audits?.['largest-contentful-paint']?.numericValue,cls:r.audits?.['cumulative-layout-shift']?.numericValue,tbt_ms:r.audits?.['total-blocking-time']?.numericValue,failed:Object.entries(r.audits||{}).filter(([k,v])=>v.score===0&&v.scoreDisplayMode==='binary').map(([k])=>k)};
+          });
+          fs.writeFileSync(dir+'/summary.json',JSON.stringify(rows,null,2));console.log('LIGHTHOUSE_MOBILE',JSON.stringify(rows));
+          if(rows.length!==10||rows.some(r=>r.error))process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: verificatio-lighthouse-mobile
+          path: lighthouse-reports/
+          if-no-files-found: warn
+          retention-days: 30
