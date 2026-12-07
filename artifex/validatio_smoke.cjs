@@ -75,7 +75,8 @@ const base='http://127.0.0.1:8768/';
  await ctx.route(base+'vox/manifest.json',r=>r.fulfill({status:200,contentType:'application/json',body:'{"voice":"ABYSS SIREN","records":[]}'}));
  for(const lang of ['fr','en']){
   await visit(lang+'/');
-  assert.equal(await page.locator('[data-public-path]').count(),4);
+  const paths=await page.locator('[data-public-path]').evaluateAll(ns=>ns.map(n=>n.getAttribute('data-public-path')));
+  assert.deepEqual(paths,lang==='fr'?['craft','books','research','technology','archives','about']:['craft','books','research','technology']);
   assert.equal(await page.locator('.public-author').textContent(),'François Mathieu');
   assert.ok(await page.locator('.public-intro').evaluate(e=>e.getBoundingClientRect().top<window.innerHeight));
   const nav=page.locator('#lf-primary-navigation'),menu=page.locator('.lf-nav-toggle');
@@ -98,6 +99,16 @@ const base='http://127.0.0.1:8768/';
   assert.equal(await menu.evaluate(e=>e===document.activeElement),true);
   checks.push(lang+':mobile-navigation');
   const panel=page.locator('[data-oculus]');
+  const fold=page.locator('.home-fr-dialogue-fold');
+  if(lang==='fr'){
+   assert.equal(await fold.count(),1);
+   assert.equal(await fold.evaluate(e=>e.open),false);
+   assert.equal(await panel.locator('[data-oculus-form]').isVisible(),false);
+   await fold.locator('summary').click();
+   assert.equal(await fold.evaluate(e=>e.open),true);
+  }else{
+   assert.equal(await fold.count(),0);
+  }
   await panel.locator('[data-oculus-form] button').waitFor();
   await page.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
   assert.equal(await panel.getAttribute('data-optical-terminal'),'true');
@@ -206,6 +217,14 @@ const base='http://127.0.0.1:8768/';
    for(const a of await direct.all())assert.ok(await a.isVisible());
    assert.equal(await p.locator('[data-oculus-form]').isHidden(),true);
    assert.equal(await p.locator('[data-oculus-clear]').isHidden(),true);
+   if(lang==='fr'){
+    const fold=p.locator('.home-fr-dialogue-fold');
+    assert.equal(await fold.count(),1);
+    assert.equal(await fold.locator('summary').isVisible(),true);
+    await fold.locator('summary').click();
+    assert.equal(await p.locator('[data-oculus-form]').isHidden(),true);
+    assert.equal(await p.locator('[data-oculus-clear]').isHidden(),true);
+   }
    assert.equal(await p.locator('[data-limen-static]').isVisible(),true);
    const nav=p.locator('#lf-primary-navigation');
    assert.ok(await nav.isVisible());
@@ -222,6 +241,10 @@ const base='http://127.0.0.1:8768/';
  await desktop.goto(base+'fr/');
  await desktop.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
  await desktop.locator('[data-oculus]').screenshot({path:'validatio-output/oculus-desktop.png',animations:'disabled'});
+ const desktopFold=desktop.locator('.home-fr-dialogue-fold');
+ assert.equal(await desktopFold.evaluate(e=>e.open),false);
+ await desktopFold.locator('summary').click();
+ assert.equal(await desktopFold.evaluate(e=>e.open),true);
  await desktop.locator('#oculus-question').fill('les labs fonctionne ?');
  await desktop.locator('[data-oculus-form] button').click();
  await desktop.locator('[data-oculus-answer] a').waitFor();
