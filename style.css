@@ -1083,30 +1083,36 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
   gap:clamp(1rem,3vw,2.4rem);padding:clamp(.65rem,2vw,1.6rem) 0;
   border-bottom:1px solid var(--line);
  }
- /* STEP2-HERO: two independent, static crops of the supplied reference.
-    No text, eye or UI baked into the images. Dark fallback is intrinsic. */
+ /* SCENOGRAPHIA — original WebP scenes, with their own dark negative space. */
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage{
   background-color:var(--bg);
+  background-image:linear-gradient(0deg,#0F0E0C,rgba(15,14,12,.78) 28%,rgba(15,14,12,.55)),
+   url("assets/home-fr/hero-texture.webp");
+  background-size:auto,512px 512px;
+  background-repeat:no-repeat,repeat;
  }
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage::before,
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage::after{
   content:"";position:absolute;z-index:-1;pointer-events:none;
-  background-repeat:no-repeat;
+  height:min(100%,560px);
+  mask-image:linear-gradient(180deg,#000 0%,#000 65%,transparent 100%);
  }
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage::before{
-  inset:0 auto auto 0;width:min(34%,365px);height:min(100%,460px);
+  inset:0 auto auto 0;width:58%;
   background:
-   linear-gradient(90deg,rgba(15,14,12,.48),rgba(15,14,12,.82) 24%,rgba(15,14,12,.88) 62%,#0F0E0C 100%),
-   linear-gradient(0deg,#0F0E0C,transparent 42%),
-   url("assets/home-fr/hero-forge.webp") left top/cover no-repeat;
+   linear-gradient(90deg,rgba(15,14,12,.12),rgba(15,14,12,.38) 23%,rgba(15,14,12,.62) 48%,rgba(15,14,12,.75) 68%,#0F0E0C 100%),
+   url("assets/home-fr/hero-forge.webp") left center/cover no-repeat;
  }
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage::after{
-  inset:0 auto auto 29%;width:min(46%,590px);height:min(100%,450px);
-  mask-image:linear-gradient(90deg,transparent,#000 17%,#000 85%,transparent);
+  inset:0 auto auto 12%;width:51%;
   background:
-   linear-gradient(90deg,#0F0E0C,rgba(15,14,12,.82) 22%,rgba(15,14,12,.72) 40%,rgba(15,14,12,.84) 53%,rgba(15,14,12,.90) 70%,#0F0E0C 100%),
-   linear-gradient(0deg,#0F0E0C,transparent 42%),
-   url("assets/home-fr/hero-cabinet.webp") center top/cover no-repeat;
+   linear-gradient(90deg,rgba(15,14,12,.98),rgba(15,14,12,.82) 23%,rgba(15,14,12,.60) 48%,rgba(15,14,12,.46) 73%,rgba(15,14,12,.85) 100%),
+   url("assets/home-fr/hero-cabinet.webp") right center/cover no-repeat;
+  mask-image:linear-gradient(90deg,transparent,#000 42%,#000 88%,transparent),linear-gradient(180deg,#000 0%,#000 65%,transparent 100%);
+  mask-composite:intersect;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage > .public-intro{
+  background:radial-gradient(ellipse at 38% 36%,rgba(15,14,12,.64),rgba(15,14,12,.30) 62%,transparent 90%);
  }
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage > .public-intro :is(h1,.home-fr-subtitle,.public-lead,.public-author,.public-role,.public-motto,.kicker){
   text-shadow:0 1px 3px #0F0E0C,0 0 12px #0F0E0C;
@@ -1215,18 +1221,20 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 }
 @media screen and (max-width:850px){
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage{grid-template-columns:minmax(0,1fr);gap:.65rem;}
- html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage::before{width:38%;height:min(100%,320px);
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage::before{
+  width:64%;height:min(100%,360px);
   background:
-   linear-gradient(90deg,rgba(15,14,12,.66),rgba(15,14,12,.86) 26%,#0F0E0C 100%),
-   linear-gradient(0deg,#0F0E0C,transparent 45%),
-   url("assets/home-fr/hero-forge.webp") left top/cover no-repeat;
+   linear-gradient(90deg,rgba(15,14,12,.48),rgba(15,14,12,.72) 40%,#0F0E0C 100%),
+   url("assets/home-fr/hero-forge.webp") left center/cover no-repeat;
  }
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage::after{
-  inset:0 0 auto auto;width:75%;height:min(100%,320px);
+  inset:0 0 auto auto;width:65%;height:min(100%,360px);
   background:
-   linear-gradient(90deg,#0F0E0C,rgba(15,14,12,.86) 28%,rgba(15,14,12,.77) 75%,rgba(15,14,12,.65)),
-   linear-gradient(0deg,#0F0E0C,transparent 45%),
-   url("assets/home-fr/hero-cabinet.webp") center top/cover no-repeat;
+   linear-gradient(90deg,#0F0E0C,rgba(15,14,12,.77) 38%,rgba(15,14,12,.58)),
+   url("assets/home-fr/hero-cabinet.webp") right center/cover no-repeat;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .home-fr-stage > .public-intro{
+  background:linear-gradient(180deg,rgba(15,14,12,.38),rgba(15,14,12,.80) 70%,transparent);
  }
 }
 @media screen and (max-width:480px){

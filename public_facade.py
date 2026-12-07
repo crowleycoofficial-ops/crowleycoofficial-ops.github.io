@@ -64,13 +64,13 @@ def home_fr(d,local,author,motto,craft,books,oculus,illustration):
         cards.append(f'<article class="card public-path" data-public-path="{route}"><div class="public-path-art">{art}</div><div class="public-path-copy"><h2>{link(route,label)}</h2><p>{h(desc)}</p></div></article>')
     quick=''.join('<li>'+link(r,a)+'</li>' for r,a,_,_,_ in PATHS)
     quick_nav='<nav class="limen-quick" aria-label="Accès directs"><ul>'+quick+'</ul></nav>'
-    # Decorative crops from the author's supplied home mockup. Publish only
-    # these two local files here; no change to the shared asset pipeline.
+    # Original SCENOGRAPHIA WebP files supplied by the author. Publish only
+    # these three local files here; no change to the shared asset pipeline.
     from pathlib import Path
     source_dir=Path(__file__).resolve().parent/'assets'/'home-fr'
     target_dir=d.parent/'assets'/'home-fr'
     target_dir.mkdir(parents=True,exist_ok=True)
-    for name in ('hero-forge.webp','hero-cabinet.webp'):
+    for name in ('hero-forge.webp','hero-cabinet.webp','hero-texture.webp'):
         raw=(source_dir/name).read_bytes()
         if not (12<=len(raw)<=400_000 and raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'):
             raise ValueError('Invalid home hero WebP: '+name)
