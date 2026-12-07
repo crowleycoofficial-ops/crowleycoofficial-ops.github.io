@@ -992,3 +992,86 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 
 .oculus-general-answer{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6}
 [data-remote-general],[data-remote-run]{margin:.25rem .4rem .25rem 0}
+
+/* HOMEPAGE-FR-POLISH — generated French home only; no OCULUS selectors. */
+@media screen {
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-grid{
+  grid-auto-rows:1fr;align-items:stretch;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-grid>.public-path{
+  min-block-size:18rem;grid-template-rows:auto 1fr;align-items:stretch;align-content:start;
+  transition:transform .18s ease,border-color .18s ease;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-copy{
+  min-width:0;display:grid;grid-template-rows:auto 1fr;align-content:start;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-copy h2 a{
+  min-block-size:max(44px,2.6em);align-items:flex-start;overflow-wrap:anywhere;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-copy p{
+  min-width:0;overflow-wrap:anywhere;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path:focus-within{
+  border-color:var(--bronze-edge,#C08A4A);
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path:hover{
+  border-color:var(--bronze-edge,#C08A4A);box-shadow:0 12px 30px rgba(0,0,0,.18);
+ }
+ /* Keep the artwork steady: only the card moves. */
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path:hover .public-path-art img{
+  transform:none;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path[data-public-path="research"] .public-path-art img,
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path[data-public-path="technology"] .public-path-art img{
+  filter:saturate(.78) contrast(1.05);
+ }
+ /* The resources disclosure stays between discovery and the latest list. */
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths{
+  padding-block:.9rem 1.9rem;
+ }
+ /* latest() immediately follows the resources disclosure in the home generator. */
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul{
+  margin-block:.45rem 1.3rem;padding-inline-start:1.2rem;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li{
+  margin:0;padding-block:.85rem;border-bottom:1px solid var(--line);
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li::marker{
+  color:var(--gold);
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li > a{
+  display:block;font-family:var(--heading);font-size:clamp(1.13rem,1.5vw,1.35rem);
+  font-weight:600;line-height:1.35;color:var(--ink);transition:color .18s ease;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li:hover > a,
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li > a:focus-visible{
+  color:var(--bronze-edge,#C08A4A);text-decoration:underline;text-underline-offset:.2em;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li > .muted{
+  display:block;margin-top:.25rem;font-size:.82rem;line-height:1.45;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li > p{
+  max-width:68ch;margin:.45rem 0 0;line-height:1.75;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-hero > .public-intro > .actions > .button.ghost{
+  transition:transform .18s ease,border-color .18s ease,color .18s ease;
+ }
+ html[lang="fr"] #content:has(> .public-hero) > .public-hero > .public-intro > .actions > .button.ghost:hover,
+ html[lang="fr"] #content:has(> .public-hero) > .public-hero > .public-intro > .actions > .button.ghost:focus-visible{
+  border-color:var(--bronze-edge,#C08A4A);color:var(--os-light,var(--ink));
+ }
+}
+@media screen and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path:hover{transform:translateY(-3px);}
+ html[lang="fr"] #content:has(> .public-hero) > .public-hero > .public-intro > .actions > .button.ghost:hover{transform:translateY(-2px);}
+}
+@media screen and (max-width:600px){
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-grid{grid-auto-rows:auto;}
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-grid>.public-path{min-block-size:0;}
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path-copy h2 a{min-block-size:44px;}
+}
+@media screen and (prefers-reduced-motion:reduce){
+ html[lang="fr"] #content:has(> .public-hero) > .public-paths .public-path,
+ html[lang="fr"] #content:has(> .public-hero) > .public-hero > .public-intro > .actions > .button.ghost,
+ html[lang="fr"] #content:has(> .public-hero) > .public-resources + .section > ul > li > a{transition:none;transform:none;}
+}
