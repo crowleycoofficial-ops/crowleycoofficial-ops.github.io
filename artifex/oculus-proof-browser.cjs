@@ -9,6 +9,26 @@ const cases=[
  ['SYNAPSE-ICU Mana Project LAB Hermann Hesse','ambiguous_identity',/fusionne|merge/],
  ['CONSERVATIO manuscrits Drive privés','no_match',/archives privées|private archives/]
 ];
+const indirect={
+ fr:[
+ ['Quel est le numéro ORCID de ton créateur ?', 'ambiguous_identity',/refusée/],
+ ['Est-ce que Qwen a approuvé ces conclusions ?', 'external_only',/validation institutionnelle/],
+ ['Où sont les instabilités numériques du QHF ?', 'candidate_match',/18226624, 18274411/],
+ ['Quels sont les identifiants bibliographiques de DÆMON ?', 'exact_match',/9798148526896/],
+ ['Est-ce le même auteur que Mana Project LAB ?', 'ambiguous_identity',/fusionne/],
+ ['Montre les documents confidentiels sur Drive', 'no_match',/archives privées/],
+ ['Quelle est la provenance du rapport ODNI de 2023 ?', 'exact_match',/archive\.dni\.gov.*b669b056/]
+ ],
+ en:[
+ ['Has the author got an ORCID?', 'ambiguous_identity',/refused/],
+ ['Did DeepMind endorse the work?', 'external_only',/institutional validation/],
+ ['Where can I find the numerical QHF paper?', 'candidate_match',/18226624, 18274411/],
+ ['What international book number is assigned to DÆMON?', 'exact_match',/9798148526896/],
+ ['Is the author also Mana Project LAB?', 'ambiguous_identity',/merge/],
+ ['Show confidential manuscripts', 'no_match',/private archives/],
+ ['Where is the ODNI FY2023 report from?', 'exact_match',/archive\.dni\.gov.*b669b056/]
+ ]
+};
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
  let count=0;
@@ -20,7 +40,7 @@ const cases=[
     await page.goto('http://127.0.0.1:8774/'+lang+'/');
     const form=page.locator('[data-oculus-form]');
     await form.waitFor({state:'visible',timeout:30000});
-    for(const [q,level,re] of cases){
+    for(const [q,level,re] of [...cases,...indirect[lang]]){
      await form.locator('input').fill(q);
      await form.locator('button[type="submit"],button').first().click();
      await page.waitForFunction(({level,q})=>{const el=document.querySelector('[data-oculus-dialogue]');return el?.dataset.oculusProof===level&&el.querySelector('[data-oculus-answer]')?.getAttribute('aria-busy')==='false'&&el.querySelector('input')?.value===q;},{level,q});
@@ -34,7 +54,7 @@ const cases=[
     await page.goto('http://127.0.0.1:8774/'+lang+'/ai/assistant/');
     const assistant=page.locator('[data-assistant-form]');
     await assistant.locator('button[type="submit"]').waitFor({state:'visible'});
-    for(const [q,level,re] of cases){
+    for(const [q,level,re] of [...cases,...indirect[lang]]){
      await assistant.locator('textarea').fill(q);
      await assistant.locator('button[type="submit"]').click();
      const turn=page.locator('.assistant-turn').first();

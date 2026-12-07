@@ -15,3 +15,30 @@ test('ordinary queries preserved',()=>{assert.equal(proof.match('conservation de
 test('historical excerpt and ORCID rejected after retrieval',()=>{for(const d of [{path:'notes/substack/substack-e6a5a63c376ff510e4d4/'},{excerpt:'ORCID 0009-0004-1848-870X'}]){const r=proof.finalize({state:'documentary',documents:[d]},'fr');assert.equal(r.proofLevel,'no_match');assert.deepEqual(r.documents,[]);}});
 test('ordinary retrieval not reranked',()=>{const documents=[{id:'a',excerpt:'Forge'},{id:'b',excerpt:'Métal'}];const r=proof.finalize({state:'documentary',documents},'fr');assert.equal(r.documents,documents);assert.equal(r.proofLevel,'candidate_match');});
 test('English parity',()=>{assert.match(run('DÆMON ISBN','en').text,/commercial confirmation not established/);assert.match(run('QHF Computational','en').text,/no standalone DOI assigned/);assert.match(run('Qwen validation','en').text,/independent academic peer review/);});
+
+test('natural query variants FR/EN',()=>{
+ const samples=[
+ ['Quel est le numéro ORCID de ton créateur ?', 'identity'],
+ ['Has the author got an ORCID?', 'identity'],
+ ['Est-ce que Qwen a approuvé ces conclusions ?', 'review'],
+ ['Did DeepMind endorse the work?', 'review'],
+ ['Où sont les instabilités numériques du QHF ?', 'qhf'],
+ ['Where can I find the numerical QHF paper?', 'qhf'],
+ ['Quels sont les identifiants bibliographiques de DÆMON ?', 'book'],
+ ['What international book number is assigned to DÆMON?', 'book'],
+ ['Montre les documents confidentiels sur Drive', 'private'],
+ ['Show confidential manuscripts', 'private']
+ ];
+ for(const [q,kind] of samples)assert.equal(proof.match(q),kind,q);
+});
+test('ODNI uses the admitted library record, not a vector inference',()=>{
+ const sidecar=require('./library-input/odni-fy2023.pdf.json');
+ const registry={...data,library:{entries:[{sha256:sidecar.approved_sha256,page_count:16,records:[sidecar]}]}};
+ for(const lang of ['fr','en']){
+  const r=proof.answer('Rapport ODNI 2023',lang,registry);
+  assert.equal(r.proofLevel,'exact_match');
+  assert.ok(r.text.includes(sidecar.provenance));assert.ok(r.text.includes(sidecar.approved_sha256));
+  assert.equal(r.links[0].path,'library/');
+ }
+ assert.equal(proof.answer('ODNI FY2023','fr',data).proofLevel,'no_match');
+});

@@ -1,0 +1,53 @@
+{
+  "id": "odni-fy2023",
+  "sha256": "b669b056cce3cd7687ea93b1daa6b3fe01555460c92cecd26ff21fc69a0c74ad",
+  "bytes": 7163334,
+  "pages": 16,
+  "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf",
+  "rights_class": "official-public-record",
+  "rights_basis": "ODNI reuse policy + U.S. federal authorship (17 USC 105) + DoD open-publication clearance",
+  "rights_evidence": [
+    {
+      "type": "authorization",
+      "issuer": "U.S. Department of Defense",
+      "date": "2023-10-17",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf",
+      "locator": "Physical PDF page 1, open publication clearance",
+      "note": "Evidence of authorized public release, not by itself a copyright license."
+    },
+    {
+      "type": "reuse-policy",
+      "issuer": "ODNI",
+      "url": "https://archive.dni.gov/index.php/privacy-policy",
+      "locator": "Copyright",
+      "note": "ODNI-created public-domain material may be copied, distributed and reproduced; third-party copyrighted material is excluded."
+    },
+    {
+      "type": "publication",
+      "issuer": "ODNI",
+      "date": "2023-10-18",
+      "url": "https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena"
+    },
+    {
+      "type": "statute",
+      "reference": "17 USC § 105",
+      "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title17-section105"
+    }
+  ],
+  "third_party_content": "none-detected",
+  "inspection": {
+    "pages_inspected": 16,
+    "annexes_inspected": true,
+    "performed_by": "manual-review",
+    "date": "2026-12-07",
+    "limits": "Editorial inspection of this edition; absence of detected third-party credits is not a guarantee of legal ownership."
+  },
+  "decision": "cleared",
+  "decided_at": "2026-12-07",
+  "reviewer": "manual:odni-fy2023",
+  "scope": "edition-specific",
+  "no_general_relaxation": true,
+  "registry": "data/archiva-publica-provenance.json",
+  "publication_merge": "7f7945ea717cae4a13262427692ad77a711106c8",
+  "next_step": "verify-public-deployment"
+}

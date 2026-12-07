@@ -6,13 +6,14 @@ const conflict='0009-0004-1848-870X';
 const historical='substack-e6a5a63c376ff510e4d4';
 function match(question){
  const q=normalize(question);
- if(/\bconservatio\b|\b(?:manuscrits?|documents?|pdf|files?|manuscripts?)\b.*\b(?:prives?|private|non publics?|unpublished)\b|\b(?:prives?|private|non publics?)\b.*\b(?:drive|manuscrits?|documents?|files?|manuscripts?)\b/.test(q))return 'private';
- if(/\b0009 0004 1848 870x\b|\borcid\b.*\b(?:francois mathieu|lux ferox)\b|\b(?:francois mathieu|lux ferox)\b.*\borcid\b/.test(q))return 'identity';
+ if(/\bconservatio\b|\b(?:manuscrits?|documents?|pdf|files?|manuscripts?)\b.*\b(?:prives?|private|non publics?|unpublished|confidentiels?|confidential|non publies?)\b|\b(?:prives?|private|non publics?|confidentiels?|confidential)\b.*\b(?:drive|manuscrits?|documents?|files?|manuscripts?)\b/.test(q))return 'private';
+ if(/\b0009 0004 1848 870x\b|\borcid\b.*\b(?:francois mathieu|lux ferox|auteur|createur|author|creator|chercheur|researcher)\b|\b(?:francois mathieu|lux ferox|auteur|createur|author|creator|chercheur|researcher)\b.*\borcid\b/.test(q))return 'identity';
  if(/\bsynapse icu\b|\bmana project lab\b|\bhermann hesse\b/.test(q))return 'homonym';
- if(/\b(?:deepmind(?: core)?|qwen)\b/.test(q)&&/\b(?:validation|valide|validated|validates|review|relecture|evaluation|pairs|peer|certifie|certified)\b/.test(q))return 'review';
- if(/\bqhf computational\b|\bquantum holographic\b.*\b(?:computational|numerical instabilities|instabilites numeriques)\b/.test(q))return 'qhf';
- if(/\bdaemon\b/.test(q)&&(/^(?:daemon|le daemon|the daemon)$/.test(q)||/\b(?:isbn|asin|editions?|kindle|broche|paperback|doi)\b/.test(q)))return 'book';
+ if(/\b(?:deepmind(?: core)?|qwen)\b/.test(q)&&/\b(?:valid[a-z]*|review[a-z]*|relectur[a-z]*|evalu[a-z]*|pairs?|peer|certifi[a-z]*|approuv[a-z]*|approv[a-z]*|endors[a-z]*|reconnu[a-z]*|recogniz[a-z]*|recognis[a-z]*|garanti[a-z]*|guarantee[a-z]*)\b/.test(q))return 'review';
+ if(/\b(?:qhf|quantum holographic)\b/.test(q)&&/\b(?:computational|computationnel[a-z]*|numerical|numerique[a-z]*|instabilit[a-z]*)\b/.test(q))return 'qhf';
+ if(/\bdaemon\b/.test(q)&&(/^(?:daemon|le daemon|the daemon)$/.test(q)||/\b(?:isbn|asin|editions?|kindle|broche|paperback|doi|identifiants?|identifiers?|numero international|international book number)\b/.test(q)))return 'book';
  if(/\b(?:aaro 2024|the aaro 2024 report|rapport aaro 2024)\b/.test(q)&&/\b(?:doi|zenodo|version|pdf|notice|record)\b/.test(q))return 'external';
+ if(/\b(?:odni|director of national intelligence)\b/.test(q)&&/\b(?:fy2023|fy 2023|2023)\b/.test(q))return 'odni';
  return null;
 }
 function result(level,text,links=[]){return {proofLevel:level,state:level==='no_match'||level==='ambiguous_identity'?'unknown':'documentary',clip:null,links,documents:[],excerpts:[],evidence:[],capability:'proof',text};}
@@ -25,6 +26,12 @@ function answer(question,lang,data){
  if(key==='homonym')return result('ambiguous_identity',tr('Ces noms ne constituent pas une identité équivalente à celle de François Mathieu, auteur de Lux Ferox. Je ne fusionne pas ces profils.','These names do not establish an equivalent identity to François Mathieu, author of Lux Ferox. I do not merge these profiles.'),[link(tr('Profil du portail','Portal profile'),'about/')]);
  if(key==='review')return result('external_only',tr('Une relecture ou un test assisté par DeepMind Core ou Qwen ne démontre ni validation institutionnelle ni évaluation académique indépendante par les pairs. Les mentions historiques restent à examiner.','AI-assisted review or testing by DeepMind Core or Qwen does not establish institutional validation or independent academic peer review. Historical statements still require review.'),[link(tr('Méthode et limites','Method and limitations'),'research/methodology/')]);
  if(!data)return result('no_match',tr('Les registres publics nécessaires ne sont pas disponibles ou leur intégrité n’est pas confirmée. Je ne complète pas par approximation.','The required public registers are unavailable or their integrity is not confirmed. I will not fill the gap by guessing.'));
+ if(key==='odni'){
+   const matches=(data.library?.entries||[]).flatMap(e=>(e.records||[]).filter(r=>r.archive_record_id==='odni-fy2023'&&r.publication_status==='approved'&&r.rights_class==='official-public-record'&&r.approved_sha256===e.sha256).map(r=>({e,r})));
+   if(matches.length!==1)return result('no_match',tr('Notice ODNI admise non retrouvée.','Admitted ODNI record not found.'));
+   const {e,r}=matches[0];
+   return result('exact_match',tr('Rapport ODNI / DoD, exercice 2023 : ','ODNI / DoD fiscal year 2023 report: ')+r.title+' · '+r.edition+' · '+e.page_count+tr(' pages physiques. Provenance officielle : ',' physical pages. Official provenance: ')+r.provenance+' · SHA-256 : '+e.sha256+tr('. Notice de bibliothèque admise ; le contenu n’est pas évalué ici ni ajouté à l’index vectoriel.','. Admitted library record; content is not evaluated here or added to the vector index.'),[link(tr('Bibliothèque technique','Technical library'),'library/')]);
+ }
  if(key==='book'){
    const book=data.catalogue?.books?.find(b=>b.slug==='daemon');
    if(!book)return result('no_match',tr('Notice indisponible.','Record unavailable.'));
@@ -66,8 +73,8 @@ async function load(manifest,manifestUrl){
    if(b.byteLength!==meta.bytes||digest!==meta.sha256)throw Error('Registry integrity mismatch');
    return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(b));
  };
- const [catalogue,research]=await Promise.all([read('catalogue.json'),read('research.json')]);
- return {catalogue,research};
+ const [catalogue,research,library]=await Promise.all([read('catalogue.json'),read('research.json'),read('technical-library/index.json')]);
+ return {catalogue,research,library};
 }
 const api={match,answer,blocked,finalize,load};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.OculusProof=api;
