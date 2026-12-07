@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema",
+    "documents"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "lf.archiva.candidate-ledger.v1"
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "url",
+          "sha256",
+          "bytes",
+          "pages",
+          "status",
+          "rights_status",
+          "rights_note",
+          "acquired_at",
+          "run_id",
+          "artifact_id",
+          "publication_status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,59}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "pages": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "status": {
+            "const": "acquired-unreviewed"
+          },
+          "rights_status": {
+            "const": "unreviewed"
+          },
+          "rights_note": {
+            "type": "string"
+          },
+          "acquired_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}(T.*)?$"
+          },
+          "run_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "artifact_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "publication_status": {
+            "enum": [
+              "review-required",
+              "external-link-only"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

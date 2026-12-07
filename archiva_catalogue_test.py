@@ -40,8 +40,30 @@ class CatalogueTests(unittest.TestCase):
     def test_duplicate_local_fails(self):
         self.write("approved",True);p=self.p.with_name("copy.pdf")
         shutil.copyfile(self.p,p);shutil.copyfile(self.p.with_suffix(".pdf.json"),p.with_suffix(".pdf.json"))
-        with self.assertRaises(ValueError):c.build(self.root,self.out,sources())
+        build(self.root,self.out)
+        r=c.build(self.root,self.out,sources())["records"][0]
+        self.assertEqual(r["status"],"approved-mismatch");self.assertIsNone(r["original"])
     def test_no_unadmitted_local(self):
         self.write("reference-only",True)
-        with self.assertRaises(ValueError):c.build(self.root,self.out,sources())
+        r=c.build(self.root,self.out,sources())["records"][0]
+        self.assertEqual(r["status"],"reference-only");self.assertIsNone(r["original"])
+    def test_nine_valid_one_quarantined(self):
+        records=[]
+        for i in range(10):
+            p=self.root/"library-input"/f"case-{i}.pdf"
+            pdf_fixture(p)
+            p.write_bytes(p.read_bytes()+f"\n% synthetic fixture {i}\n".encode())
+            x=fixture(sha(p),p.stat().st_size)
+            x.update(id=f"case-{i}",accession=f"TEST-{i:03d}",document_url=f"https://www.archives.gov/test/case-{i}.pdf")
+            p.with_suffix(".pdf.json").write_text(json.dumps(metadata(x)))
+            records.append(x)
+            if i==9:p.write_bytes(p.read_bytes()+b"changed")
+        self.p.unlink()
+        (self.root/"data"/"archiva-publica-provenance.json").write_text(json.dumps(dict(schema=envelope(records[0])["schema"],records=records)))
+        build(self.root,self.out)
+        result=c.build(self.root,self.out,sources())
+        self.assertEqual(result["counts"]["preserved-exact"],9)
+        self.assertEqual(result["counts"]["approved-mismatch"],1)
+        self.assertIsNone(next(x for x in result["records"] if x["id"]=="case-9")["original"])
+        self.assertTrue((self.root/"library-input"/"case-9.pdf").is_file())
 if __name__=="__main__":unittest.main()

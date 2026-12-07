@@ -12,6 +12,7 @@ SCHEMA="lf.archiva-publica.catalogue.v1"
 LABELS={
     "reference-only":("Notice uniquement","Reference only"),
     "approved-missing":("Original absent","Original missing"),
+    "approved-mismatch":("Original en quarantaine","Original quarantined"),
     "preserved-exact":("Original conservé","Original preserved"),
 }
 RELEASES={"official-publication":("Publication officielle","Official publication"),
@@ -20,8 +21,7 @@ RELEASES={"official-publication":("Publication officielle","Official publication
 
 def build(root,out,sources):
     records=load(root);report,states=inspect(root)
-    if report["counts"]["approved-mismatch"] or report["unadmitted_local_files"]:
-        raise ValueError("Unresolved official archive file reconciliation")
+    # Unadmitted originals never enter the generated library. Keep valid notices.
     src={x["id"]:x for x in sources["sources"]}
     index=json.loads((out/ASSET/"index.json").read_text(encoding="utf-8"))
     official={}
@@ -87,5 +87,6 @@ def render(lang,data,d,local):
             downloads+='<article class="card"><span class="kicker">'+tr("PDF officiel · 1 page","Official PDF · 1 page")+'</span><h2>'+h(x["title"])+'</h2><p>'+tr("Document externe, non conservé localement.","External document, not locally preserved.")+'</p><p><a class="button" rel="noopener noreferrer" href="'+h(x["source_url"])+'">'+tr("Ouvrir / télécharger le PDF","Open / download PDF")+'</a></p></article>'
     anthropen_url="https://revues.ulaval.ca/ojs/index.php/anthropen/fr_CA/article/download/52101/856/92616"
     downloads+='<article class="card"><span class="kicker">'+tr("PDF académique externe","External academic PDF")+'</span><h2>Rites de passage — Luce Des Aulniers</h2><p>Anthropen · 2023-10-10 · DOI 10.47854/anthropen.v1i1.52101 · CC BY-NC-ND 4.0</p><p>'+tr("Original chez l’éditeur ; pas de copie locale ni d’indexation.","Publisher original; no local copy or indexing.")+'</p><p><a class="button" rel="noopener noreferrer" href="'+h(anthropen_url)+'">'+tr("Ouvrir / télécharger le PDF","Open / download PDF")+'</a></p></article>'
+    downloads+='<article class="card"><span class="kicker">'+tr("Lien officiel externe · 36 pages","Official external link · 36 pages")+'</span><h2>NASA — UAP Independent Study Team Final Report (2023)</h2><p>'+tr("Original acquis et vérifié par SHA-256 ; redistribution intégrale non validée. Télécharger depuis la NASA.","Original acquired and SHA-256 verified; full redistribution not cleared. Download from NASA.")+'</p><p><a class="button" rel="noopener noreferrer" href="https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf">'+tr("Ouvrir / télécharger le PDF","Open / download PDF")+'</a></p></article>'
     downloads+='</div></section>'
     return downloads+'<section class="section" data-archive-catalogue><p>'+tr("Les références sont distinctes des originaux conservés. Une notice n’autorise pas la reproduction. Aucun article tiers ni document privé n’est importé.","References are distinct from preserved originals. A record does not authorize reproduction. No third-party articles or private documents are imported.")+'</p><div class="discovery-controls"><label>'+tr("Recherche","Search")+'<input type="search" data-archive-query></label>'+controls+'<button type="button" class="button ghost" data-archive-reset>'+tr("Réinitialiser","Reset")+'</button></div><p data-archive-count aria-live="polite">'+str(len(rows))+' '+tr("résultats","results")+'</p><div class="grid">'+''.join(cards)+'</div><p><a href="'+h(local(d,"archiva-publica-catalogue.json"))+'">JSON</a></p><script defer src="'+h(local(d,"archiva-catalogue.js"))+'"></script></section>'
