@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: c15a934df31d9b68eedde209e72f99b77d0600af
+          ref: 83f4c87469287357a4274d9bdf90db89311d53ff
           persist-credentials: false
       - name: Confirm deployed revision
         run: |
@@ -21,7 +21,7 @@ jobs:
           for i in range(18):
               try:
                   with urllib.request.urlopen('https://crowleycoofficial-ops.github.io/site-release.json?verify='+str(time.time()),timeout=15) as r:
-                      if json.load(r)['commit']=='c15a934df31d9b68eedde209e72f99b77d0600af':break
+                      if json.load(r)['commit']=='83f4c87469287357a4274d9bdf90db89311d53ff':break
               except Exception:pass
               time.sleep(10)
           else:raise SystemExit('Exact release not yet available')
@@ -33,7 +33,7 @@ jobs:
           import json,hashlib,urllib.request
           from pathlib import Path
           base='https://crowleycoofficial-ops.github.io/'
-          commit='c15a934df31d9b68eedde209e72f99b77d0600af'
+          commit='83f4c87469287357a4274d9bdf90db89311d53ff'
           def fetch(path):
               req=urllib.request.Request(base+path,headers={'Cache-Control':'no-cache','User-Agent':'Lux-Ferox-PUBLICATIO'})
               with urllib.request.urlopen(req,timeout=30) as r:
@@ -71,6 +71,13 @@ jobs:
           assert digest(original)==e['sha256'] and len(original)==admission['bytes']==e['bytes'] and e['page_count']==admission['pages']
           for path in ('oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json'):
               assert release['files'][path]==digest(fetch(path)),path
+          second=json.loads(Path('data/admissions/odni-fy2024.json').read_text())
+          matches2=[e for e in lib['entries'] if e['sha256']==second['sha256'] and any(r['archive_record_id']=='odni-fy2024' and r['publication_status']=='approved' for r in e['records'])]
+          assert len(matches2)==1
+          e2=matches2[0]
+          raw2=fetch('technical-library/'+e2['sha256']+'/original.pdf')
+          assert digest(raw2)==e2['sha256'] and len(raw2)==second['bytes']==e2['bytes'] and e2['page_count']==second['pages']
+          print('VERIFICATIO_ODNI_2024_PASS',json.dumps({'sha256':digest(raw2),'bytes':len(raw2),'pages':e2['page_count']}))
           corrections=[]
           for lang in ('fr','en'):
               route=lang+'/notes/substack/substack-e6a5a63c376ff510e4d4/'
@@ -98,7 +105,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: c15a934df31d9b68eedde209e72f99b77d0600af
+          ref: 83f4c87469287357a4274d9bdf90db89311d53ff
           persist-credentials: false
       - run: npm install --prefix .proof-deps --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.56.1
       - name: Repeat the 52 positive tests on production (no provider calls)
@@ -150,7 +157,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: c15a934df31d9b68eedde209e72f99b77d0600af
+          ref: 83f4c87469287357a4274d9bdf90db89311d53ff
           persist-credentials: false
       - name: Check published vocabulary and identity invariants across sitemap
         run: |
@@ -206,7 +213,7 @@ jobs:
                                   if not any(ancestors(t)&ranges for t in child):issues.append(['typed_range_review',k,','.join(child)])
               return {'url':u,'blocks':len(p.docs),'typed_nodes':nodes,'types':dict(types),'author_ids':sorted(authors,key=str),'issues':issues}
           start=json.loads(fetch(BASE+'site-release.json'))
-          assert start['commit']=='c15a934df31d9b68eedde209e72f99b77d0600af'
+          assert start['commit']=='83f4c87469287357a4274d9bdf90db89311d53ff'
           urls=sorted(set(sitemap_urls(fetch(BASE+'sitemap.xml'))))
           with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:rows=list(pool.map(page,urls))
           assert json.loads(fetch(BASE+'site-release.json'))==start
