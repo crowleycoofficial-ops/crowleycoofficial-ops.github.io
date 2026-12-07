@@ -1,0 +1,49 @@
+name: METRICA final Organization review
+on:
+  push:
+    branches: [audit/auctoritas-208-visual]
+    paths: [.github/workflows/auctoritas-organization.yml]
+permissions:
+  contents: read
+jobs:
+  organization:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 4f1a3979db632633f3e1af09ba6a5ce95b2f29f5
+          persist-credentials: false
+      - run: |
+          python3 - <<'PY'
+          import json,urllib.request,concurrent.futures,datetime
+          from collections import Counter,defaultdict
+          from pathlib import Path
+          from audit_public_semantics import Parser,walk
+          from audit_public_inspectio import sitemap_urls
+          base='https://crowleycoofficial-ops.github.io/'
+          def fetch(u):
+              with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Lux-Ferox-METRICA','Cache-Control':'no-cache'}),timeout=30) as r:return r.read()
+          release=json.loads(fetch(base+'site-release.json'))
+          assert release['commit']=='4f1a3979db632633f3e1af09ba6a5ce95b2f29f5',release['commit']
+          urls=sorted(set(sitemap_urls(fetch(base+'sitemap.xml'))))
+          def page(u):
+              p=Parser();p.feed(fetch(u).decode('utf-8'))
+              return [(u,n) for d in p.docs for n in walk(d) if 'Organization' in ([n.get('@type')] if isinstance(n.get('@type'),str) else n.get('@type',[]))]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              rows=[{'page':u,'node':n} for result in pool.map(page,urls) for u,n in result]
+          assert json.loads(fetch(base+'site-release.json'))==release
+          groups=defaultdict(list)
+          for r in rows:
+              n=r['node'];groups[(str(n.get('name')),str(n.get('@id')),str(n.get('url')))].append(r['page'])
+          summary=[{'name':k[0],'id':k[1],'url':k[2],'occurrences':len(v),'example':v[0]} for k,v in sorted(groups.items())]
+          report={'captured_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'commit':release['commit'],'pages':len(urls),'occurrences':len(rows),'groups':summary,'rows':rows}
+          Path('organization-review.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('ORGANIZATION_REVIEW',json.dumps({k:v for k,v in report.items() if k!='rows'},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: metrica-organization
+          path: organization-review.json
+          retention-days: 30
