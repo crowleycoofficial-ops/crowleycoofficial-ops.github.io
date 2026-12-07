@@ -237,6 +237,7 @@ function highlightExcerpt(node,excerpt,span){
    remote?.offer(raw);const request=++epoch;read.hidden=true;stopDense();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
    const data=await consoleData;if(request!==epoch)return;
    const protectedQuery=proof?.match(raw)||proof?.match(q);
+   if(protectedQuery)remote?.reset();
    const protectedAnswer=protectedQuery?proof.answer(proof.match(raw)?raw:q,lang,await loadProof()):null;
    const response=protectedAnswer||(cognition?await cognition.dispatch({
     q,lang,plan,loadSemantic:root.OculusConsole?.loadSemantic?()=>semanticPromise??(semanticPromise=root.OculusConsole.loadSemantic().catch(()=>null)):null,console:x=>root.OculusConsole?.respond(x,lang,data.release,data.cards),
