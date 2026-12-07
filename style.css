@@ -1328,3 +1328,75 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 @media print{
  html[lang="fr"] #content:has(> .public-hero.home-fr-stage) .home-fr-dialogue-fold{display:none!important;}
 }
+
+/* INSIGNIA — only the FR homepage header carries the author's full emblem. */
+@media screen{
+ html[lang="fr"] header.home-fr-insignia{
+  padding-block:clamp(.65rem,1.3vw,1.1rem) .35rem;
+  gap:.35rem 1rem;border-bottom-color:#70543B;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-identity{
+  min-width:0;grid-column:1;grid-row:1;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-brand{
+  display:grid;grid-template-columns:clamp(72px,10vw,138px) minmax(0,1fr);
+  width:fit-content;max-width:100%;gap:clamp(.65rem,1.3vw,1.2rem);
+  align-items:center;white-space:normal;letter-spacing:normal;color:var(--ink);
+  text-decoration:none;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-emblem{
+  display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;
+  background:#000;border:1px solid #393B40;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-wordmark{
+  min-width:0;display:grid;gap:.22rem;overflow-wrap:anywhere;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-wordmark strong{
+  font:600 clamp(1.2rem,3vw,2.9rem)/1.08 var(--heading);
+  color:#E5DDD0;letter-spacing:.065em;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-wordmark>span{
+  font:500 clamp(.64rem,1vw,.94rem)/1.45 var(--heading);
+  color:#CFC2A3;letter-spacing:.13em;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-wordmark small{
+  font:400 clamp(.85rem,1.4vw,1.08rem)/1.4 var(--heading);
+  color:#CFC2A3;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-anecdote{
+  max-width:76ch;margin-top:.35rem;
+  border-top:1px solid #514237;color:var(--ink);
+  font:400 .9rem/1.6 var(--heading);
+  overflow-wrap:anywhere;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-anecdote summary{
+  cursor:pointer;min-height:44px;padding:.65rem .15rem;
+  color:#D9B45A;font-weight:600;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-anecdote summary:focus-visible{
+  outline:2px solid #f1c98b;outline-offset:3px;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-anecdote p{
+  margin:.25rem 0 .65rem;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-anecdote-sources{
+  font:400 .8rem/1.55 system-ui,sans-serif;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-anecdote-sources a{
+  text-decoration:underline;text-underline-offset:.14em;
+ }
+ html[lang="fr"] .home-fr-insignia .lf-primary-nav{
+  border-top-color:#514237;
+ }
+}
+@media screen and (max-width:420px){
+ html[lang="fr"] .home-fr-insignia .home-fr-brand{
+  grid-template-columns:64px minmax(0,1fr);gap:.5rem;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-wordmark strong{
+  letter-spacing:.025em;font-size:1.15rem;
+ }
+ html[lang="fr"] .home-fr-insignia .home-fr-wordmark>span{
+  letter-spacing:.035em;
+ }
+}
