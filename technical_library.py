@@ -113,23 +113,32 @@ def build(root, out):
         shutil.rmtree(target)
     target.mkdir(parents=True)
     registry = load_provenance(root)
+    from archiva_acquisition import inspect
+    _, archive_states = inspect(root)
     groups = defaultdict(list)
     withheld = 0
     decisions = Counter()
     for path in sorted(source.rglob('*')):
         if path.suffix.lower() != '.pdf' or not path.is_file():
             continue
-        if path.is_symlink() or not path.resolve().is_relative_to(source.resolve()):
-            raise ValueError('Unsafe source path: ' + str(path))
-        with path.open('rb') as stream:
-            if b'%PDF-' not in stream.read(1024):
-                raise ValueError('Not a PDF: ' + str(path))
-        digest = sha(path)
-        meta = metadata(path, source)
+        try:
+            if path.is_symlink() or not path.resolve().is_relative_to(source.resolve()):
+                raise ValueError('Unsafe source path')
+            with path.open('rb') as stream:
+                if b'%PDF-' not in stream.read(1024):
+                    raise ValueError('Not a PDF')
+            digest = sha(path)
+            meta = metadata(path, source)
+        except (ValueError,OSError):
+            decisions['quarantined'] += 1
+            withheld += 1
+            continue
         # Admission precedes extraction, cache reuse, original copy and index.
         decision = admission(meta, digest)
         if decision == 'full-text' and meta['rights_class'] == 'official-public-record' and not official_admission(meta, digest, path.stat().st_size, registry):
             decision = 'provenance-review-required'
+        if meta['rights_class'] == 'official-public-record' and archive_states.get(meta['archive_record_id']) == 'approved-mismatch':
+            decision = 'quarantined'
         decisions[decision] += 1
         if decision != 'full-text':
             withheld += 1
