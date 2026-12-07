@@ -48,7 +48,8 @@
           "fr": "Profil de l’auteur",
           "en": "Author profile"
         },
-        "sameAs": true
+        "sameAs": false,
+        "identity_verification": "author_declared_not_independently_verified"
       },
       {
         "id": "instagram",
@@ -129,7 +130,8 @@
           "fr": "Page auteur et publications Amazon",
           "en": "Amazon author page and publications"
         },
-        "sameAs": true
+        "sameAs": false,
+        "identity_verification": "author_declared_not_independently_verified"
       }
     ]
   },

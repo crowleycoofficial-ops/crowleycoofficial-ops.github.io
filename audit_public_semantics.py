@@ -1,0 +1,81 @@
+"""Site-specific semantic contract, not universal Schema.org certification."""
+import json,re,sys
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urljoin
+
+BASE="https://crowleycoofficial-ops.github.io/"
+BAD="0009-0004-1848-870X"
+
+class Parser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.collect=None
+        self.docs=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=="script" and dict(attrs).get("type")=="application/ld+json":self.collect=[]
+    def handle_data(self,data):
+        if self.collect is not None:self.collect.append(data)
+    def handle_endtag(self,tag):
+        if tag=="script" and self.collect is not None:
+            self.docs.append(json.loads("".join(self.collect)))
+            self.collect=None
+
+def walk(x):
+    if isinstance(x,dict):
+        yield x
+        for v in x.values():yield from walk(v)
+    elif isinstance(x,list):
+        for v in x:yield from walk(v)
+
+def audit(root):
+    root=Path(root)
+    failures=[]
+    checked=0
+    author_ids=set()
+    # Full generated-tree scan for the known incorrect ORCID in structured data.
+    for f in root.rglob("*.html"):
+        p=Parser();p.feed(f.read_text(encoding="utf-8"))
+        for d in p.docs:
+            for n in walk(d):
+                if n.get("@type")=="Person" and n.get("name")=="François Mathieu":
+                    if n.get("@id"):author_ids.add(n["@id"])
+                if BAD.lower() in json.dumps(n.get("sameAs",[])).lower():
+                    failures.append([str(f),"known_conflicting_orcid"])
+    selected=["index.html"]+[f"{l}/{r}index.html" for l in ("fr","en") for r in ("","research/publications/","research/civilizational-cognitive-war/","ai/assistant/","books/daemon/","books/rocket-beast-complex/","books/agency-wars/","books/blood-to-spectacle/")]
+    for rel in selected:
+        f=root/rel;p=Parser();p.feed(f.read_text(encoding="utf-8"))
+        docs=[d for d in p.docs if d.get("@context")=="https://schema.org"]
+        if not docs:failures.append([rel,"missing_context"]);continue
+        nodes=[n for d in docs for n in d.get("@graph",[]) if isinstance(n,dict)]
+        persons=[n for n in nodes if n.get("@type")=="Person" and n.get("name")=="François Mathieu"]
+        if len(persons)!=1 or persons[0].get("@id")!=BASE+"#author" or not persons[0].get("url"):
+            failures.append([rel,"canonical_author_missing_or_duplicate"])
+        if persons and persons[0].get("sameAs"):
+            failures.append([rel,"unexpected_identity_equivalence"])
+        if "/books/" in rel:
+            editions=[n for d in docs for n in walk(d) if n.get("exampleOfWork")]
+            if not editions:failures.append([rel,"missing_editions"])
+            for n in editions:
+                if n.get("sameAs"):failures.append([rel,"unverified_edition_sameAs"])
+                for key in ("@id","name","inLanguage","author","url"):
+                    if not n.get(key):failures.append([rel,"edition_missing_"+key])
+        if "research/publications/" in rel:
+            works=[n for n in nodes if n.get("@type") in ("CreativeWork","ScholarlyArticle")]
+            if len(works)!=17:failures.append([rel,"research_count",len(works)])
+            if len({n.get("@id") for n in works})!=len(works):failures.append([rel,"research_id_collision"])
+            for n in works:
+                if not n.get("name") or not n.get("url") or not n.get("version"):failures.append([rel,"research_fields"])
+                if "identifier" in n and n.get("@type")!="ScholarlyArticle":failures.append([rel,"candidate_identifier_promoted"])
+        if "/ai/assistant/" in rel and not any(n.get("@type")=="SoftwareApplication" and n.get("@id")==BASE+"#oculus" for n in nodes):failures.append([rel,"oculus_missing"])
+        checked+=1
+    if author_ids!={BASE+"#author"}:failures.append(["site","author_ids",sorted(author_ids)])
+    # Existing archive admission is authoritative for PDFs; this checks audit-package leakage.
+    private_paths=[f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file() and any(x in f.relative_to(root).as_posix().lower() for x in ("conservatio","auctoritas-i-ix-dossier","candidate-files.json","conservation-register"))]
+    if private_paths:failures.append(["site","private_audit_paths",private_paths])
+    return {"scope":"site-specific generated structured-data checks; not full Schema.org validation","selected_pages":checked,"author_ids":sorted(author_ids),"private_audit_paths":private_paths,"failures":failures}
+
+if __name__=="__main__":
+    report=audit(sys.argv[1])
+    print("PUBLIC_SEMANTICS",json.dumps(report,ensure_ascii=False))
+    if report["failures"]:sys.exit(1)

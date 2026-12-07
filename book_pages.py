@@ -124,7 +124,8 @@ def render_book(l,b,d,local,url,identity):
         if e.get('amazon'):
             action=({'paperback':'Commander le broché sur Amazon','kindle':'Lire sur Kindle via Amazon'} if fr else {'paperback':'Order paperback on Amazon','kindle':'Read on Kindle via Amazon'}).get(fmt,'Voir sur Amazon' if fr else 'View on Amazon')
             links.append(f'<a class="button" href="{h(e["amazon"])}">{h(action)} ({el.upper()}) ↗</a>')
-            record['sameAs']=[e['amazon']]
+            if e.get('isbn_evidence',{}).get('commercial_listing_verified') is True:
+                record['sameAs']=[e['amazon']]
         for i,g in enumerate(e.get('goodreads',[]),1):
             links.append(f'<a class="button ghost" href="{h(g)}">Goodreads{(" "+str(i)) if len(e["goodreads"])>1 else ""} ↗</a>')
         if not links:

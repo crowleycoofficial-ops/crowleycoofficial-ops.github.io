@@ -440,7 +440,41 @@
         "exact_title_author_date_candidates": 0,
         "version_confirmed": false,
         "reason": "no_match_for_query_not_proof_of_absence"
-      }
+      },
+      "contained_in_record": [
+        {
+          "record_id": 18226624,
+          "record_url": "https://zenodo.org/records/18226624",
+          "evidence_url": "https://zenodo.org/api/records/18226624",
+          "file_name": "Quantum_Holographic_Framework_for_Unidentified_Anomalous_Phenomena___Computational_Challenges__Numerical_Instabilities___and_Ontological_Implications.pdf",
+          "bytes_declared": 509444,
+          "declared_digest": {
+            "algorithm": "MD5",
+            "value": "c6cc67c054caf07e65a5dbe7f40aacaf"
+          },
+          "file_version": null,
+          "match_status": "candidate_unmatched",
+          "integrity": "not_retrieved",
+          "checked_at": "2026-12-07",
+          "evidence_run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724751864"
+        },
+        {
+          "record_id": 18274411,
+          "record_url": "https://zenodo.org/records/18274411",
+          "evidence_url": "https://zenodo.org/api/records/18274411",
+          "file_name": "Quantum_Holographic_Framework_for_Unidentified_Anomalous_Phenomena___Computational_Challenges__Numerical_Instabilities___and_Ontological_Implications.pdf",
+          "bytes_declared": 509444,
+          "declared_digest": {
+            "algorithm": "MD5",
+            "value": "c6cc67c054caf07e65a5dbe7f40aacaf"
+          },
+          "file_version": null,
+          "match_status": "candidate_unmatched",
+          "integrity": "not_retrieved",
+          "checked_at": "2026-12-07",
+          "evidence_run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724751864"
+        }
+      ]
     },
     {
       "id": "ontology",

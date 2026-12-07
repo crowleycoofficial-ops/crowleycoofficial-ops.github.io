@@ -51,7 +51,7 @@ def metrics(l,r,idx):
 def make_public_index(out,r,idx,data):
     entries=[]
     for p in r['publications']:
-        entries.append(dict(id='publication-'+p['id'],kind='publication',title={'fr':p['title'],'en':p['title']},description=p['description'],route='research/publications',anchor=p['id'],source=p['source']))
+        entries.append(dict(id='publication-'+p['id'],kind='publication',title={'fr':p['title'],'en':p['title']},description=p['description'],route='research/publications',anchor=p['id'],source=p['source'],provenance={k:p[k] for k in ('register','register_basis','evaluation','existence','identification','integrity','archival_status','external_notice','contained_in_record') if k in p}))
     for p in r['projects']:
         entries.append(dict(id='project-'+p['id'],kind='project',title={'fr':p['name'],'en':p['name']},description=p['description'],route='technology/'+p['id'],anchor=''))
     for p in data['books']:
@@ -76,6 +76,14 @@ def manifest(out,version):
         files.append(dict(path=name,bytes=len(b),sha256=hashlib.sha256(b).hexdigest()))
     payload=dict(version=version,algorithm='SHA-256',scope='Public data files; this manifest is excluded. Integrity only, no signature.',files=files)
     (out/'data-manifest.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
+def contained_record_links(l,p):
+    rows=p.get("contained_in_record",[])
+    if not rows:return ""
+    fr=l=="fr"
+    links=" · ".join(f'<a href="{h(row["record_url"])}">Zenodo {row["record_id"]} ↗</a>' for row in rows)
+    label="Fichier apparenté dans des dépôts collectifs ; version à confirmer." if fr else "Related file in collective deposits; version pending confirmation."
+    return f'<p class="muted">{h(label)} {links}</p>'
+
 def external_notice_link(l,p):
     notice=p.get("external_notice")
     if not notice:return ""
@@ -96,9 +104,9 @@ def render(l,s,r,public,local,d):
             citation='François Mathieu. '+p['title']+'. '+p['version']+' ('+p['date']+'). '+p['source']
             doi_note=('DOI : '+p['doi']) if p.get('doi') else ('DOI non confirmé' if fr else 'DOI not confirmed')
             detail=f'<p><a href="{h(local(d,l+"/"+p["detail_route"]))}">{"Dossier dédié" if fr else "Dedicated record"} ↗</a></p>' if p.get('detail_route') else ''
-            parts.append(f'<article class="discovery-record" id="{h(p["id"])}" data-kind="{h(p["layer"])}"><span class="kicker">{h(p["layer"])} · {h(p["version"])} · {h(p["date"])}</span><h2>{h(p["title"])}</h2><p>{h(p["description"][l])}</p><p class="research-status">{h(p["status"][l])} · {"Déclaré par l’auteur" if fr else "Author-reported"}</p><p class="muted">{h(doi_note)}</p>{external_notice_link(l,p)}<p class="scope-note">{"Évaluation indépendante par les pairs non établie. La notice ne vaut pas validation empirique." if fr else "Independent peer review not established. This record is not empirical validation."}</p><p class="muted">{("Provenance du registre : index bibliographique uniquement" if fr else "Registry provenance: bibliographic index only") if p.get("evidence_scope")=="bibliographic-index-only" else ("Document et métadonnées fournis par l’auteur" if fr else "Author-supplied document and metadata")}</p>{detail}<a href="{h(p["source"])}">{"Index source" if fr else "Source index"} ↗</a><details><summary>{"Citation indicative" if fr else "Indicative citation"}</summary><p>{h(citation)}</p></details></article>')
+            parts.append(f'<article class="discovery-record" id="{h(p["id"])}" data-kind="{h(p["layer"])}"><span class="kicker">{h(p["layer"])} · {h(p["version"])} · {h(p["date"])}</span><h2>{h(p["title"])}</h2><p>{h(p["description"][l])}</p><p class="research-status">{h(p["status"][l])} · {"Déclaré par l’auteur" if fr else "Author-reported"}</p><p class="muted">{h(doi_note)}</p>{external_notice_link(l,p)}{contained_record_links(l,p)}<p class="scope-note">{"Évaluation indépendante par les pairs non établie. La notice ne vaut pas validation empirique." if fr else "Independent peer review not established. This record is not empirical validation."}</p><p class="muted">{("Provenance du registre : index bibliographique uniquement" if fr else "Registry provenance: bibliographic index only") if p.get("evidence_scope")=="bibliographic-index-only" else ("Document et métadonnées fournis par l’auteur" if fr else "Author-supplied document and metadata")}</p>{detail}<a href="{h(p["source"])}">{"Index source" if fr else "Source index"} ↗</a><details><summary>{"Citation indicative" if fr else "Indicative citation"}</summary><p>{h(citation)}</p></details></article>')
         extra=r.get('index_only_references',[])
-        references=''.join(f'<li><span>{h(p["title"])}</span> · {h(p["version"])} · {h(p["date"])} · <a href="{h(p["source"])}">{"Index source" if fr else "Source index"}</a>{external_notice_link(l,p)}</li>' for p in extra)
+        references=''.join(f'<li id="{h(p["id"])}"><span>{h(p["title"])}</span> · {h(p["version"])} · {h(p["date"])} · <a href="{h(p["source"])}">{"Index source" if fr else "Source index"}</a>{external_notice_link(l,p)}</li>' for p in extra)
         supplementary=(f'<section class="section"><h2>{"Références complémentaires de l’index" if fr else "Additional index references"}</h2><p class="muted">{h(r["index_concordance"]["note"][l])}</p><ul>{references}</ul></section>' if extra else '')
         review_policy=r.get('editorial_review_policy',{}).get(l,'')
         filters=sorted({p['layer'] for p in r['publications']})
