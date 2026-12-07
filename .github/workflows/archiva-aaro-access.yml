@@ -1,0 +1,23 @@
+name: ARCHIVA AARO public access diagnostic
+on:
+  push:
+    branches: [verify/archiva-aaro-access]
+    paths: [.github/workflows/archiva-aaro-access.yml]
+permissions:
+  contents: read
+jobs:
+  public-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install playwright
+      - run: python3 verify_aaro_access.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aaro-access-report
+          path: aaro-access-report.json
+          retention-days: 90
