@@ -1183,16 +1183,18 @@
       ],
       "covers": {
         "pack": "book-covers-blood-to-spectacle.zip",
+        "fr": {
+          "file": "blood-to-spectacle-fr.webp",
+          "sha256": "a122dbbb6b82da795b6830e7e7b4d7277bf95e9ff6f248bc6385e8d0997aaecd",
+          "width": 992,
+          "height": 1586
+        },
         "en": {
           "file": "blood-to-spectacle-en.webp",
           "sha256": "74ba5fe1c930d6c9642afd9a3a40f97027897127859adc18a2c5d722876def5e",
           "width": 1280,
           "height": 2048
         }
-      },
-      "cover_note": {
-        "fr": "Couverture définitive de l’édition française à venir.",
-        "en": "Final French-edition cover forthcoming."
       },
       "seo_description": {
         "fr": "Du sang au spectacle de François Mathieu, artisan whipmaker : histoire du fouet, traditions artisanales, culture matérielle et arts du spectacle.",
