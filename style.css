@@ -1400,3 +1400,18 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
   letter-spacing:.035em;
  }
 }
+
+/* ICONOGRAPHIA — six dedicated 3:2 illustrations, French homepage only. */
+@media screen{
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path-art{
+  aspect-ratio:3/2;overflow:hidden;
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path-art::after{
+  height:20%;background:linear-gradient(transparent,rgba(15,14,12,.18));
+ }
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path[data-public-path] .public-path-art img.home-fr-card-illustration,
+ html[lang="fr"] #content:has(> .public-hero.home-fr-stage) > .public-paths .public-path[data-public-path]:hover .public-path-art img.home-fr-card-illustration{
+  display:block;width:100%;height:100%;max-width:100%;
+  object-fit:cover;object-position:center;filter:none;transform:none;
+ }
+}
