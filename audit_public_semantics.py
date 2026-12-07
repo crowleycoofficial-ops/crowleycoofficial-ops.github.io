@@ -28,7 +28,20 @@ def walk(x):
     elif isinstance(x,list):
         for v in x:yield from walk(v)
 
+def private_audit_path(path):
+    parts=path.lower().split("/")
+    return any(re.search(r"(?:^|[-_.])conservatio(?:$|[-_.])",p) or p.startswith("auctoritas-i-ix-dossier") or p=="candidate-files.json" or p in ("conservation-register.json","conservation-register.csv") for p in parts)
+
+def selftest():
+    assert private_audit_path("AUCTORITAS-VI-B-CONSERVATIO-PRIVE.zip")
+    assert private_audit_path("conservatio/originals/document.pdf")
+    assert private_audit_path("conservation-register.json")
+    assert not private_audit_path("fr/notes/conservation-integrite-numerique/index.html")
+    assert not private_audit_path("en/craft/living-heritage/conservation-patrimoine-scientifique/index.html")
+    assert not private_audit_path("fr/notes/conservation-cuirs/index.html")
+
 def audit(root):
+    selftest()
     root=Path(root)
     failures=[]
     checked=0
@@ -73,7 +86,7 @@ def audit(root):
         checked+=1
     if author_ids!={BASE+"#author"}:failures.append(["site","author_ids",sorted(author_ids)])
     # Existing archive admission is authoritative for PDFs; this checks audit-package leakage.
-    private_paths=[f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file() and any(x in f.relative_to(root).as_posix().lower() for x in ("conservatio","auctoritas-i-ix-dossier","candidate-files.json","conservation-register"))]
+    private_paths=[f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file() and private_audit_path(f.relative_to(root).as_posix())]
     if private_paths:failures.append(["site","private_audit_paths",private_paths])
     return {"scope":"site-specific generated structured-data checks; not full Schema.org validation","selected_pages":checked,"author_ids":sorted(author_ids),"private_audit_paths":private_paths,"failures":failures}
 
