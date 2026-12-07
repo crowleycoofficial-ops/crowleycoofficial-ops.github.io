@@ -1,5 +1,5 @@
 """Site-specific semantic contract, not universal Schema.org certification."""
-import json,re,sys
+import hashlib,json,re,sys
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urljoin
@@ -49,7 +49,9 @@ def audit(root):
     # Full generated-tree scan for the known incorrect ORCID in structured data.
     for f in root.rglob("*.html"):
         markup=f.read_text(encoding="utf-8")
-        if BAD.lower() in markup.lower():failures.append([str(f),"known_conflicting_orcid_in_markup"])
+        historical=f.relative_to(root).as_posix() in {l+"/notes/substack/substack-e6a5a63c376ff510e4d4/index.html" for l in ("fr","en")}
+        if BAD.lower() in markup.lower() and not (historical and 'data-identity-correction="orcid-conflict"' in markup):
+            failures.append([str(f),"known_conflicting_orcid_in_markup"])
         p=Parser();p.feed(markup)
         for d in p.docs:
             for n in walk(d):
@@ -88,6 +90,14 @@ def audit(root):
     # Existing archive admission is authoritative for PDFs; this checks audit-package leakage.
     private_paths=[f.relative_to(root).as_posix() for f in root.rglob("*") if f.is_file() and private_audit_path(f.relative_to(root).as_posix())]
     if private_paths:failures.append(["site","private_audit_paths",private_paths])
+    # Exact digests of the two unapproved recovered candidate PDFs. The SSRN file
+    # is governed separately by technical-library admission; do not ban it by guess.
+    forbidden={"73954d7075d0878699cdb34d6c0c37a50f9d13b6808f0e8ca6630c82bc18bce9","4f2a43c0aa2255717dc1c4f8d5f7b0d44c0af2aba0787ccf3b19209eb82cef26"}
+    # Scan all published files of the exact candidate sizes, regardless of extension.
+    for path in root.rglob("*"):
+        if path.is_file() and path.stat().st_size in (337801,299193):
+            if hashlib.sha256(path.read_bytes()).hexdigest() in forbidden:
+                failures.append([str(path),"unapproved_candidate_bytes"])
     return {"scope":"site-specific generated structured-data checks; not full Schema.org validation","selected_pages":checked,"author_ids":sorted(author_ids),"private_audit_paths":private_paths,"failures":failures}
 
 if __name__=="__main__":
