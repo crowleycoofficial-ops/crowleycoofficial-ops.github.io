@@ -58,7 +58,7 @@ def direct(n):
     out={"record_requested":n,"request_url":u,**a}
     if r is not None:
         m=r.get("metadata",{})
-        out["metadata"]={"record":r.get("id"),"doi":r.get("doi"),"concept_doi":r.get("conceptdoi"),"title":m.get("title"),"version":m.get("version"),"date":m.get("publication_date"),"authors":[x.get("name") for x in m.get("creators",[])],"file_count":len(r.get("files",[]))}
+        out["metadata"]={"record":r.get("id"),"doi":r.get("doi"),"concept_doi":r.get("conceptdoi"),"title":m.get("title"),"version":m.get("version"),"date":m.get("publication_date"),"authors":[x.get("name") for x in m.get("creators",[])],"file_count":len(r.get("files",[])), "file_inventory":[{"name":f.get("key"),"size":f.get("size"),"checksum":f.get("checksum")} for f in r.get("files",[]) if isinstance(f,dict)]}
     return out
 
 def orcid():
@@ -89,7 +89,9 @@ if __name__=="__main__":
     assert len(refs)==16 and len({p["id"] for p in refs})==16
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         searches=list(pool.map(search,refs))
-        direct_results=list(pool.map(direct,[18274411,18226624,18971259,19003298,19075420,19021444,20115398,20358997]))
+        direct_ids={18274411,18226624,18971259,19003298,19075420,19021444,20115398,20358997}
+        direct_ids.update(c["record"] for row in searches for c in row.get("candidates",[]) if c["author_match"] and c.get("record"))
+        direct_results=list(pool.map(direct,sorted(direct_ids)))
     report={"schema":"lf.concordia.public.v1","captured_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"searches":searches,"direct":direct_results,"orcid":orcid(),"promotion":"none","scope":"public metadata only; no file integrity, no independent peer review"}
     Path("concordia-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(report,ensure_ascii=False,indent=2))

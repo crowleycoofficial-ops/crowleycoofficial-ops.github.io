@@ -45,7 +45,17 @@
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "qhf",
@@ -85,7 +95,17 @@
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "formal-ai",
@@ -118,13 +138,23 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
     },
     {
       "id": "metric-g",
@@ -157,13 +187,23 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
     },
     {
       "id": "tls",
@@ -197,13 +237,23 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
     },
     {
       "id": "aaro",
@@ -236,13 +286,23 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
     },
     {
       "id": "janus",
@@ -281,7 +341,17 @@
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "qhf-computational",
@@ -321,7 +391,17 @@
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "ontology",
@@ -354,13 +434,23 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
       "version_doi": null,
       "doi_candidate_from_sync": null,
-      "erratum_status": "not_assessed"
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 5,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
     },
     {
       "id": "civilizational-cognitive-war",
@@ -447,7 +537,7 @@
       "remote_bytes_verified_at": null,
       "concept_doi": null,
       "version_doi": null,
-      "zenodo_doi_status": "declared_unverified",
+      "zenodo_doi_status": "container_record_verified_manuscript_match_unconfirmed",
       "erratum_status": "not_assessed"
     }
   ],
@@ -686,7 +776,7 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
@@ -697,6 +787,16 @@
       "description": {
         "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
         "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
       }
     },
     {
@@ -734,6 +834,16 @@
       "description": {
         "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
         "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
       }
     },
     {
@@ -760,7 +870,7 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
@@ -771,6 +881,16 @@
       "description": {
         "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
         "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
       }
     },
     {
@@ -798,7 +918,7 @@
       "register_basis": "provisional_index_title_and_label_not_full_text",
       "evaluation": "not_established",
       "existence": "declared",
-      "identification": "unresolved",
+      "identification": "candidate_match",
       "archival_status": "referenced",
       "integrity": "not_retrieved",
       "concept_doi": null,
@@ -809,6 +929,16 @@
       "description": {
         "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
         "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 2,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
       }
     },
     {
@@ -847,6 +977,16 @@
       "description": {
         "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
         "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
       }
     },
     {
@@ -885,6 +1025,16 @@
       "description": {
         "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
         "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
       }
     },
     {
@@ -916,12 +1066,23 @@
       "integrity": "not_retrieved",
       "concept_doi": null,
       "version_doi": null,
-      "doi_candidate_from_sync": "10.5281/zenodo.19021444",
+      "doi_candidate_from_sync": null,
       "erratum_status": "not_assessed",
       "publication_scope": "bibliographic_reference_only",
       "description": {
         "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
         "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence",
+        "sync_pointer_check": "record_retrieved_container_title_and_date_differ_file_mapping_unconfirmed"
       }
     }
   ],
@@ -935,6 +1096,15 @@
     "note": {
       "fr": "Les références de l’index sont déclaratives. Les sept notices complémentaires ne sont pas intégrées au corpus de réponses OCULUS. Les classifications restent provisoires tant que le texte intégral n’a pas été contrôlé.",
       "en": "Index references are author-reported. Seven additional references are not included in the OCULUS answer corpus. Classifications remain provisional until the full text is reviewed."
+    },
+    "resolution": {
+      "captured_at": "2026-12-07T00:45:54.688423+00:00",
+      "searches": 16,
+      "successful_http": 16,
+      "with_candidates": 8,
+      "without_candidates": 8,
+      "exact_version_matches": 0,
+      "run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426"
     }
   },
   "editorial_review_policy": {
