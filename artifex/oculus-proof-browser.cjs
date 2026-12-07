@@ -38,6 +38,27 @@ const indirect={
    try{
     await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8774/')?route.continue():route.abort());
     await page.goto('http://127.0.0.1:8774/'+lang+'/');
+    const search=page.locator('[data-quaestio]');
+    if(lang==='fr'){
+     assert.equal(await search.count(),1);
+     const query=search.locator('#quaestio-query'),submit=search.locator('button[type="submit"]');
+     await query.waitFor({state:'visible'});
+     assert.equal(await page.evaluate(()=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('/quaestio-fr.json')).length),0);
+     for(const [q,target] of [['DÆMON','/fr/books/daemon/'],['9798190125627','/fr/books/blood-to-spectacle/'],['forge','/fr/craft/'],['MINERS','/fr/miners/']]){
+      await query.fill(q);await submit.click();
+      await page.waitForFunction(()=>document.querySelector('[data-quaestio]').dataset.quaestioState==='ready');
+      const links=await search.locator('[data-quaestio-results] a').evaluateAll(ns=>ns.map(n=>n.href));
+      assert.ok(links.some(x=>x.includes(target)),q+' '+links.join(' '));
+      assert.ok(links.every(x=>x.startsWith('http://127.0.0.1:8774/fr/')));
+     }
+     await query.fill('zzzzquaestioinexistant');await submit.click();
+     await page.waitForFunction(()=>document.querySelector('[data-quaestio]').dataset.quaestioState==='ready');
+     assert.equal(await search.locator('[data-quaestio-results] a').count(),0);
+     await search.locator('[data-quaestio-clear]').click();
+     assert.equal(await query.inputValue(),'');
+     assert.equal(await search.locator('[data-quaestio-results]').isHidden(),true);
+     console.log('QUAESTIO_BROWSER_PASS search, ISBN, local links, empty results, lazy index, reset');
+    }else assert.equal(await search.count(),0);
     const form=page.locator('[data-oculus-form]');
     if(lang==='fr'){
      const fold=page.locator('.home-fr-dialogue-fold');

@@ -1488,3 +1488,26 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
  }
  html[lang="fr"] header.home-fr-insignia .lf-nav-toggle{justify-self:stretch;width:100%;text-align:left;}
 }
+
+
+/* QUAESTIO — search only in the French homepage header. */
+@media screen{
+ html[lang="fr"] header.home-fr-insignia .quaestio{grid-column:1/-1;min-width:0;padding:.65rem .8rem;border:1px solid #554638;background:#181510;}
+ html[lang="fr"] header.home-fr-insignia .quaestio [hidden]{display:none!important;}
+ html[lang="fr"] header.home-fr-insignia .quaestio label{display:block;color:#E5DDD0;font:600 1rem/1.35 var(--heading);margin-bottom:.4rem;}
+ html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:stretch;}
+ html[lang="fr"] header.home-fr-insignia .quaestio input{flex:1 1 12rem;min-width:0;width:100%;margin:0;min-height:44px;background:#0F0E0C;color:#E5DDD0;border:1px solid #70543B;}
+ html[lang="fr"] header.home-fr-insignia .quaestio button{min-height:44px;margin:0;}
+ html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-scope,html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-fallback,html[lang="fr"] header.home-fr-insignia .quaestio [data-quaestio-status]{margin:.35rem 0;font:400 .85rem/1.5 system-ui,sans-serif;overflow-wrap:anywhere;}
+ html[lang="fr"] header.home-fr-insignia .quaestio [data-quaestio-status]:empty{display:none;}
+ html[lang="fr"] header.home-fr-insignia .quaestio ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.5rem;list-style:none;padding:0;margin:.6rem 0;}
+ html[lang="fr"] header.home-fr-insignia .quaestio li{min-width:0;padding:.6rem .75rem;border:1px solid #514237;background:#0F0E0C;overflow-wrap:anywhere;}
+ html[lang="fr"] header.home-fr-insignia .quaestio li a{display:block;color:#E5DDD0;font:600 1.05rem/1.4 var(--heading);min-height:44px;padding:.3rem 0;text-decoration:underline;}
+ html[lang="fr"] header.home-fr-insignia .quaestio li p{margin:.25rem 0;font-size:.9rem;}
+ html[lang="fr"] header.home-fr-insignia .quaestio li small{display:block;color:#CFC2A3;font-size:.78rem;}
+ html[lang="fr"] header.home-fr-insignia .quaestio :is(input,button,a):focus-visible{outline:2px solid #f1c98b;outline-offset:3px;}
+}
+@media screen and (max-width:480px){
+ html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-controls input{flex-basis:100%;}
+ html[lang="fr"] header.home-fr-insignia .quaestio .quaestio-controls button{flex:1;}
+}

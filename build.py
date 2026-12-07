@@ -4,6 +4,7 @@ import craft_seo
 import commercia
 import navigatio
 import public_facade
+import quaestio
 import public_semantics
 import whip_editorial
 import craft_profile
@@ -100,7 +101,7 @@ for verification in root.glob('google*.html'):
  if re.fullmatch(r'google[0-9a-f]+[.]html',verification.name):
   assert verification.read_text().strip()=='google-site-verification: '+verification.name
   (out/verification.name).write_bytes(verification.read_bytes())
-for asset in ['style.css','forge.svg','oculus-proof.js','oculus-remote.js','oculus-guide.js','oculus-console.js','oculus-cognition.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js','favicon.svg','substack-search.js','archiva-catalogue.js']:(out/asset).write_bytes((root/asset).read_bytes())
+for asset in ['style.css','forge.svg','oculus-proof.js','oculus-remote.js','oculus-guide.js','oculus-console.js','oculus-cognition.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js','favicon.svg','substack-search.js','archiva-catalogue.js','quaestio.js']:(out/asset).write_bytes((root/asset).read_bytes())
 (out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
 urls.extend(observatorium_pages.publish(root,out,base))
 materia.publish(out)
@@ -120,9 +121,13 @@ def page(l,s,title,desc,body,schema,share_image=None):
  nav=navigatio.render(l,s,link)
  brand=f'<a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a>'
  header_class=''
+ search_markup=''
+ search_script=''
  if l=='fr' and not s:
   brand=public_facade.insignia_fr(link,author)
   header_class=' class="home-fr-insignia"'
+  search_markup=quaestio.render(link)
+  search_script=f'<script defer src="{link("quaestio.js")}?v={versioned("quaestio.js").split("=")[1]}"></script>'
  engine_script=f'<script defer src="{link("assistant-engine.js")}?v={versioned("assistant-engine.js").split("=")[1]}"></script>' if not s else ''
  oculus_scripts=(f'<script defer src="{link("oculus-proof.js")}?v={versioned("oculus-proof.js").split("=")[1]}"></script><script defer src="{link("oculus-cognition.js")}?v={versioned("oculus-cognition.js").split("=")[1]}"></script><script defer src="{link("oculus-console.js")}?v={versioned("oculus-console.js").split("=")[1]}"></script><script defer src="{link("oculus-remote.js")}?v={versioned("oculus-remote.js").split("=")[1]}"></script><script defer src="{link("oculus-guide.js")}?v={versioned("oculus-guide.js").split("=")[1]}"></script>' if not s else '')
  ld=json.dumps({'@context':'https://schema.org','@graph':public_semantics.page_graph(base,l,s,title,desc,schema,person,config,research)},ensure_ascii=False).replace('<','\\u003c')
@@ -131,7 +136,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">{"Contact atelier" if l=="fr" else "Workshop contact"}</a><a href="{link(l+"/legal")}">{"Mentions légales" if l=="fr" else "Legal notice"}</a><a href="{link(l+"/privacy")}">{"Confidentialité" if l=="fr" else "Privacy"}</a><a href="{link(l+"/about")}">{"À propos" if l=="fr" else "About"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>VERSION · v{h(idx["version"])}</small></footer>'
- (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="alternate" hreflang="x-default" href="{h(base if not s else url('fr',s))}"><link rel="icon" href="{link('favicon.svg')}" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}{oculus_scripts}</head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header{header_class}>{brand}{nav}<a class="lang" href="{link(other+'/'+s)}" lang="{other}" hreflang="{other}" aria-label="{'English' if other=='en' else 'Français'}">{other.upper()}</a></header><main id="content" tabindex="-1">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="alternate" hreflang="x-default" href="{h(base if not s else url('fr',s))}"><link rel="icon" href="{link('favicon.svg')}" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}{oculus_scripts}{search_script}</head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header{header_class}>{brand}{nav}<a class="lang" href="{link(other+'/'+s)}" lang="{other}" hreflang="{other}" aria-label="{'English' if other=='en' else 'Français'}">{other.upper()}</a>{search_markup}</header><main id="content" tabindex="-1">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
 def external_links(l,groups):
  fr=l=='fr'
  items=[x for x in author['links'] if x['group'] in groups]
@@ -309,6 +314,7 @@ whip_editorial.audit(out,urls,base)
 commercia.audit(out,urls,base)
 navigatio.audit(out,urls,base)
 public_facade.audit(out)
+quaestio.publish(out,urls,base,public_index,assistant_corpus,library_index,archiva_catalogue_data)
 substack_propagatio.audit(out,base,substack_rows,substack_topics)
 substack_perfectio.audit(root,out,substack_bodies)
 if os.environ.get('OCULUS_DENSE_INDEX'):
@@ -384,5 +390,6 @@ oculus.selftest()
 integratio.audit(out)
 # Release proof binds the exact generated artifact to the CI revision.
 release_paths=['index.html','fr/index.html','en/index.html','fr/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','en/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','style.css','app.js','oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json','oculus-console.js','oculus-remote.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-publica-exchange.json','archiva-publica-final.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
+release_paths.extend(['quaestio.js','quaestio-fr.json'])
 if (out/'dense-index/manifest.json').exists():release_paths.extend(['dense-index/manifest.json','dense-index/vectors.i8'])
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')
