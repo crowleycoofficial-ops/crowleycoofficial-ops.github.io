@@ -388,8 +388,15 @@ print(f'PASS: {len(urls)+1} HTML pages, relative links, JSON-LD parsing, ISBN ch
 
 oculus.selftest()
 integratio.audit(out)
+# Audit the actual final tree on every build, including scheduled production builds.
+from audit_generated_inventory import classify as classify_inventory
+inventory=classify_inventory(out,base)
+print('INDEXATIO_INVENTORY',json.dumps({k:v for k,v in inventory.items() if k!='excluded'},ensure_ascii=False))
+if inventory['findings']:
+ raise RuntimeError('INDEXATIO: generated sitemap contract failed')
 # Release proof binds the exact generated artifact to the CI revision.
 release_paths=['index.html','fr/index.html','en/index.html','fr/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','en/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','style.css','app.js','oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json','oculus-console.js','oculus-remote.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-publica-exchange.json','archiva-publica-final.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
-release_paths.extend(['quaestio.js','quaestio-fr.json'])
+release_paths.extend(['quaestio.js','quaestio-fr.json','robots.txt'])
+release_paths.extend(f'{l}/{route}/index.html' for l in langs for route in ('craft','books','library','research','technology','archives','about','books/daemon'))
 if (out/'dense-index/manifest.json').exists():release_paths.extend(['dense-index/manifest.json','dense-index/vectors.i8'])
 (out/'site-release.json').write_text(json.dumps({'schema':'lf.site.release.v1','commit':os.environ.get('GITHUB_SHA','local-build'),'files':{p:hashlib.sha256((out/p).read_bytes()).hexdigest() for p in release_paths}},indent=2)+'\n',encoding='utf-8')
