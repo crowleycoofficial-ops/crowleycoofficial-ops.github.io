@@ -1,0 +1,15 @@
+{
+  "id": "nasa-uap-study-2023",
+  "sha256": "52487de0c36317b728c6d4aece9fb82040e4fae2b19bda8d9b9d69c06d5a123c",
+  "bytes": 9637265,
+  "pages": 36,
+  "source_url": "https://www.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report-0.pdf",
+  "decision": "external-only",
+  "decided_at": "2026-12-07",
+  "basis": "Third-party photo credited to Stephane Vetter (TWAN); whole-edition redistribution permission not demonstrated. Search of official NASA publication pages found no verified text-only original edition. Do not construct or count a modified PDF as an original.",
+  "evidence": [
+    "https://science.nasa.gov/uap/",
+    "https://sti.nasa.gov/disclaimers/"
+  ],
+  "reopen_condition": "New official alternative edition or explicit permission for third-party content."
+}

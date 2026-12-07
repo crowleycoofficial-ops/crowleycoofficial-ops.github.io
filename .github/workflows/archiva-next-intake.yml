@@ -1,0 +1,42 @@
+name: ARCHIVA exact FY2024 original intake
+on:
+  push:
+    branches: [archive/archiva-corpus-next]
+    paths: [.github/workflows/archiva-next-intake.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: archiva-next-candidates
+          run-id: '47729487200'
+          github-token: ${{ github.token }}
+          path: candidate-review
+      - name: Confirm exact original and existing admission policy
+        run: |
+          echo 'f00f1be79d928812a0af9b3bad497e5e4675f4bca44750c22c016de951078aae  candidate-review/odni-fy2024.pdf' | sha256sum -c -
+          test "$(stat -c %s candidate-review/odni-fy2024.pdf)" = 897041
+          cp candidate-review/odni-fy2024.pdf library-input/
+          python3 - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          from archiva_provenance import load, official_admission
+          p=Path('library-input/odni-fy2024.pdf')
+          meta=json.loads(p.with_suffix('.pdf.json').read_text())
+          registry=load(Path('.'))
+          assert official_admission(meta,hashlib.sha256(p.read_bytes()).hexdigest(),p.stat().st_size,registry)
+          assert not official_admission(meta,'0'*64,p.stat().st_size,registry)
+          PY
+      - name: Commit only approved original
+        run: |
+          git config user.name archiva-bot
+          git config user.email archiva-bot@users.noreply.github.com
+          git add library-input/odni-fy2024.pdf
+          git diff --cached --quiet || git commit -m 'ARCHIVA: preserve reviewed FY2024 PDF in library'
+          git push origin HEAD:archive/archiva-corpus-next

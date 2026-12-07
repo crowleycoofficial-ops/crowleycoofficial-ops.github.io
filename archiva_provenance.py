@@ -7,7 +7,7 @@ import json,re
 from datetime import date
 from urllib.parse import urlsplit
 from archive_policy import official_url,admission
-from archiva_publica import validate as validate_sources, COMMUNICATION_ONLY, ODNI_2023_PDF, ODNI_2023_SHA
+from archiva_publica import validate as validate_sources, COMMUNICATION_ONLY, ODNI_2023_PDF, ODNI_2023_SHA, ODNI_2024_PDF, ODNI_2024_SHA
 
 SCHEMA="lf.archiva-publica.provenance.v1"
 MAX_BYTES=25*1024*1024
@@ -40,6 +40,9 @@ def validate(data,sources):
         if x["source_id"]=="odni-annual-announcement-2023":
             require(x["id"]=="odni-fy2023" and x["document_url"]==ODNI_2023_PDF
                     and x["sha256"]==ODNI_2023_SHA and x["bytes"]==7163334,"ODNI edition mismatch")
+        if x["source_id"]=="odni-annual-announcement-2024":
+            require(x["id"]=="odni-fy2024" and x["document_url"]==ODNI_2024_PDF
+                    and x["sha256"]==ODNI_2024_SHA and x["bytes"]==897041,"ODNI FY2024 edition mismatch")
         host=urlsplit(src[x["source_id"]]["url"]).hostname
         require(link(x["document_url"],host) and link(x["release_evidence"],host),"Require exact registered official host")
         require(x["release"] in RELEASES and x["decision"] in DECISIONS,"Invalid release or decision")

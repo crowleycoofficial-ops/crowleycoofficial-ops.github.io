@@ -1,0 +1,43 @@
+{
+  "id": "odni-fy2024",
+  "sha256": "f00f1be79d928812a0af9b3bad497e5e4675f4bca44750c22c016de951078aae",
+  "bytes": 897041,
+  "pages": 18,
+  "source_url": "https://archive.dni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf",
+  "rights_class": "official-public-record",
+  "rights_basis": "Federal work + ODNI reuse policy",
+  "rights_evidence": [
+    {
+      "type": "publication",
+      "issuer": "ODNI",
+      "date": "2024-11-14",
+      "url": "https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2024/4020-uap-2024"
+    },
+    {
+      "type": "reuse-policy",
+      "issuer": "ODNI",
+      "url": "https://archive.dni.gov/index.php/privacy-policy"
+    },
+    {
+      "type": "statute",
+      "reference": "17 USC § 105",
+      "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title17-section105"
+    }
+  ],
+  "third_party_content": "none-detected",
+  "inspection": {
+    "pages_inspected": 18,
+    "annexes_inspected": true,
+    "performed_by": "manual-review",
+    "date": "2026-12-07",
+    "limits": "Reviewed rendered pages and machine-readable text. No credited third-party assets observed; no standalone reuse of official marks."
+  },
+  "decision": "cleared",
+  "decided_at": "2026-12-07",
+  "scope": "edition-specific",
+  "no_general_relaxation": true,
+  "acquisition": {
+    "run_id": 47729487200,
+    "artifact_id": 16021022004
+  }
+}
