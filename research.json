@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "publication_scope": {
     "fr": "Sélection non exhaustive de notices. Les notices provenant de l’index AGI sont des références déclarées par l’auteur ; les métadonnées SSRN de Civilizational Cognitive War ont été communiquées par l’auteur et rapprochées du PDF fourni. Les identifiants absents restent vides. Les résumés éditoriaux ne constituent pas une validation indépendante.",
     "en": "Non-exhaustive selection of records. AGI index records are author-reported references; SSRN metadata for Civilizational Cognitive War was supplied by the author and compared with the supplied PDF. Missing identifiers remain empty. Editorial summaries do not constitute independent validation."
@@ -26,7 +26,36 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Unified Field Theory of Sovereign Systems: Mathematical Framework for Adaptive Technological Resilience (TCUS)",
+      "index_date": "2025-11-28",
+      "index_date_annotation": "2025-11-28 *(upload 2026-06-01)*",
+      "index_version": "v1",
+      "index_path": "docs/L1_thermo/2025-11-28_tcus.pdf",
+      "index_epistemic_label": "STRUCTUREL",
+      "register": [
+        "formal_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "qhf",
@@ -46,7 +75,37 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Quantum Holographic Framework for UAP: From Schwinger Pair Production to Testable Gravitational Signatures",
+      "index_date": "2025-12-09",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L0_physics/2025-12-09_quantum-holographic.pdf",
+      "index_epistemic_label": "STRUCTUREL / SPÉCULATIF",
+      "register": [
+        "formal_theoretical",
+        "speculative_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "formal-ai",
@@ -66,7 +125,49 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Formal Analysis of Artificial Intelligence Architectures from Bayesian Inference to Fractal Topology",
+      "index_date": "2025-12-29",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L1_thermo/2025-12-29_formal-ai.pdf",
+      "index_epistemic_label": "STRUCTUREL",
+      "register": [
+        "formal_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "Formal Analysis of Artificial Intelligence Architectures from Bayesian Inference to Fractal Topology",
+        "record_id": 18088727,
+        "record_doi": "10.5281/zenodo.18088727",
+        "concept_doi": "10.5281/zenodo.18088726",
+        "url": "https://zenodo.org/records/18088727",
+        "evidence_url": "https://zenodo.org/api/records/18088727",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
+      }
     },
     {
       "id": "metric-g",
@@ -86,7 +187,36 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Quantitative Analysis of Federal Budget Efficiency Anomalies: The Metric G Approach",
+      "index_date": "2026-01-02",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L4_live/2026-01-02_metric-g.pdf",
+      "index_epistemic_label": "MESURÉ (stats) / ESTIMÉ (corrélation)",
+      "register": [
+        "technical_empirical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
     },
     {
       "id": "tls",
@@ -106,7 +236,50 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Theory of Limit States (TLS): Principles of Semantic Physics and Egregore Engineering",
+      "index_date": "2026-01-03",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L1_thermo/2026-01-03_tls.pdf",
+      "index_epistemic_label": "STRUCTUREL / SPÉCULATIF",
+      "register": [
+        "formal_theoretical",
+        "speculative_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "Theory of Limit States (TLS): Principles of Semantic Physics and Egregore Engineering",
+        "record_id": 18142013,
+        "record_doi": "10.5281/zenodo.18142013",
+        "concept_doi": "10.5281/zenodo.18142012",
+        "url": "https://zenodo.org/records/18142013",
+        "evidence_url": "https://zenodo.org/api/records/18142013",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
+      }
     },
     {
       "id": "aaro",
@@ -126,7 +299,49 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "The AARO 2024 Report: When Mathematics Reveals Institutional Paradoxicality",
+      "index_date": "2026-01-04",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L4_live/2026-01-04_aaro.pdf",
+      "index_epistemic_label": "MESURÉ (AP framework)",
+      "register": [
+        "technical_empirical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "The AARO 2024 Report: When Mathematics Reveals Institutional Paradoxicality",
+        "record_id": 18148006,
+        "record_doi": "10.5281/zenodo.18148006",
+        "concept_doi": "10.5281/zenodo.18148005",
+        "url": "https://zenodo.org/records/18148006",
+        "evidence_url": "https://zenodo.org/api/records/18148006",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
+      }
     },
     {
       "id": "janus",
@@ -146,7 +361,36 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Janusian Quantum Topology: A Paraconsistent Framework for Irreducible Anomalies",
+      "index_date": "2026-01-05",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L0_physics/2026-01-05_janus.pdf",
+      "index_epistemic_label": "STRUCTUREL",
+      "register": [
+        "formal_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "qhf-computational",
@@ -166,7 +410,37 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Quantum Holographic Framework for UAP: Computational Challenges and Numerical Instabilities",
+      "index_date": "2026-01-07",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L0_physics/2026-01-07_qhf-computational.pdf",
+      "index_epistemic_label": "MESURÉ (instabilités QuTiP)",
+      "register": [
+        "technical_empirical",
+        "formal_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
     },
     {
       "id": "ontology",
@@ -186,7 +460,36 @@
       "doi": null,
       "verification": "repository-index-only",
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "bibliographic-index-only"
+      "evidence_scope": "bibliographic-index-only",
+      "index_title": "Lux Ferox Research Collective — A Holographic-Thermodynamic Ontology of Information",
+      "index_date": "2026-05-23",
+      "index_date_annotation": null,
+      "index_version": "v28",
+      "index_path": "docs/2026-05-23_ontology-v28.pdf",
+      "index_epistemic_label": "META-STRUCTUREL",
+      "register": [
+        "formal_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 5,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
     },
     {
       "id": "civilizational-cognitive-war",
@@ -257,7 +560,24 @@
         }
       ],
       "review_status": "independent-peer-review-not-established",
-      "evidence_scope": "author-supplied-document-and-metadata"
+      "evidence_scope": "author-supplied-document-and-metadata",
+      "register": [
+        "formal_theoretical",
+        "technical_empirical"
+      ],
+      "register_basis": "author_supplied_manuscript_and_editorial_record",
+      "evaluation": "not_established",
+      "existence": "primary_source_verified",
+      "identification": "exact_match",
+      "archival_status": "local_reference_verified",
+      "integrity": "integrity_verified_local_reference",
+      "reference_digest_recorded_at": null,
+      "local_file_verified_at": "2026-12-07",
+      "remote_bytes_verified_at": null,
+      "concept_doi": null,
+      "version_doi": null,
+      "zenodo_doi_status": "container_record_verified_manuscript_match_unconfirmed",
+      "erratum_status": "not_assessed"
     }
   ],
   "projects": [
@@ -468,5 +788,384 @@
         "en": "Code, assumptions, datasets, execution conditions and uncertainty measures are distinct components of evaluation. A bibliographic record cannot substitute for examining them."
       }
     }
-  ]
+  ],
+  "index_only_references": [
+    {
+      "id": "sentinel",
+      "title": "Lux Ferox Sentinel Module: Operational Closure (OCC) Framework for Sovereign AGI & Red Noise Egregore Detection",
+      "date": "2025-12-25",
+      "version": "v1",
+      "layer": "L2/L3",
+      "status": {
+        "fr": "MESURÉ (OCC) / ESTIMÉ (Egregore)",
+        "en": "Author-reported index classification"
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "index_title": "Lux Ferox Sentinel Module: Operational Closure (OCC) Framework for Sovereign AGI & Red Noise Egregore Detection",
+      "index_date": "2025-12-25",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L2_hardware/2025-12-25_sentinel.pdf",
+      "index_epistemic_label": "MESURÉ (OCC) / ESTIMÉ (Egregore)",
+      "register": [
+        "technical_empirical",
+        "speculative_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "publication_scope": "bibliographic_reference_only",
+      "description": {
+        "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
+        "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 1,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      },
+      "external_notice": {
+        "title": "Lux Ferox Sentinel Module: Operational Closure (OCC) Framework for Sovereign AGI & Red Noise Egregore Detection",
+        "record_id": 18054315,
+        "record_doi": "10.5281/zenodo.18054315",
+        "concept_doi": "10.5281/zenodo.18054314",
+        "url": "https://zenodo.org/records/18054315",
+        "evidence_url": "https://zenodo.org/api/records/18054315",
+        "checked_at": "2026-12-07T00:48:01.747597+00:00",
+        "status": "title_author_date_corroborated_version_unconfirmed",
+        "version": null,
+        "integrity": "not_retrieved",
+        "evaluation": "not_established"
+      }
+    },
+    {
+      "id": "satoichi",
+      "title": "The Satoichi Paradox: Declassifying the Bitcoin Anomaly via the AP Framework",
+      "date": "2026-01-05",
+      "version": "v1",
+      "layer": "L3",
+      "status": {
+        "fr": "STRUCTUREL / SPÉCULATIF",
+        "en": "Author-reported index classification"
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "index_title": "The Satoichi Paradox: Declassifying the Bitcoin Anomaly via the AP Framework",
+      "index_date": "2026-01-05",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L3_cognitive/2026-01-05_satoichi.pdf",
+      "index_epistemic_label": "STRUCTUREL / SPÉCULATIF",
+      "register": [
+        "speculative_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "publication_scope": "bibliographic_reference_only",
+      "description": {
+        "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
+        "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
+    },
+    {
+      "id": "orbital-systems",
+      "title": "Operational Feasibility of Orbital Directed Energy Systems and Asymmetric Supply Chain Resilience",
+      "date": "2026-01-09",
+      "version": "v1",
+      "layer": "L4",
+      "status": {
+        "fr": "ESTIMÉ / STRUCTUREL",
+        "en": "Author-reported index classification"
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "index_title": "Operational Feasibility of Orbital Directed Energy Systems and Asymmetric Supply Chain Resilience",
+      "index_date": "2026-01-09",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L4_live/2026-01-09_dew.pdf",
+      "index_epistemic_label": "ESTIMÉ / STRUCTUREL",
+      "register": [
+        "formal_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "publication_scope": "bibliographic_reference_only",
+      "description": {
+        "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
+        "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 1,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
+    },
+    {
+      "id": "legacy-manifesto",
+      "title": "THE LEGACY MANIFESTO: Thermodynamic Proof of the \"KingSlayer\" Event & NWOS Architecture",
+      "date": "2026-01-12",
+      "version": "v2",
+      "layer": "L3–L4",
+      "status": {
+        "fr": "STRUCTUREL / SPÉCULATIF",
+        "en": "Author-reported index classification"
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "index_title": "THE LEGACY MANIFESTO: Thermodynamic Proof of the \"KingSlayer\" Event & NWOS Architecture",
+      "index_date": "2026-01-12",
+      "index_date_annotation": null,
+      "index_version": "v2",
+      "index_path": "docs/L3_cognitive/2026-01-12_manifesto.pdf",
+      "index_epistemic_label": "STRUCTUREL / SPÉCULATIF",
+      "register": [
+        "speculative_theoretical",
+        "poetic_manifesto"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "candidate_match",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "publication_scope": "bibliographic_reference_only",
+      "description": {
+        "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
+        "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "candidate_match",
+        "http": 200,
+        "author_matching_candidates": 2,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "version_or_title_mapping_unconfirmed"
+      }
+    },
+    {
+      "id": "legacy-program",
+      "title": "The LEGACY Program: A Falsifiable Framework for Mapping Anomalous Reality (JQTM) & Looking Glass Algorithm",
+      "date": "2026-05-14",
+      "version": "v65",
+      "layer": "L0–L4",
+      "status": {
+        "fr": "STRUCTUREL (noyau) / SPÉCULATIF (eschatologie)",
+        "en": "Author-reported index classification"
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "index_title": "The LEGACY Program: A Falsifiable Framework for Mapping Anomalous Reality (JQTM) & Looking Glass Algorithm",
+      "index_date": "2026-05-14",
+      "index_date_annotation": null,
+      "index_version": "v65",
+      "index_path": "docs/L3_cognitive/2026-05-14_legacy-v65.pdf",
+      "index_epistemic_label": "STRUCTUREL (noyau) / SPÉCULATIF (eschatologie)",
+      "register": [
+        "formal_theoretical",
+        "speculative_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "publication_scope": "bibliographic_reference_only",
+      "description": {
+        "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
+        "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
+    },
+    {
+      "id": "green-fireballs",
+      "title": "From Green Fireballs to Topological Plasma Control: Deconstruction of Amy Eskridge Legacy",
+      "date": "2026-05-25",
+      "version": "v2",
+      "layer": "L2",
+      "status": {
+        "fr": "ESTIMÉ (BCI-MHD) / STRUCTUREL (physique plasma)",
+        "en": "Author-reported index classification"
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "index_title": "From Green Fireballs to Topological Plasma Control: Deconstruction of Amy Eskridge Legacy",
+      "index_date": "2026-05-25",
+      "index_date_annotation": null,
+      "index_version": "v2",
+      "index_path": "docs/L2_hardware/2026-05-25_green-fireballs.pdf",
+      "index_epistemic_label": "ESTIMÉ (BCI-MHD) / STRUCTUREL (physique plasma)",
+      "register": [
+        "formal_theoretical",
+        "speculative_theoretical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "publication_scope": "bibliographic_reference_only",
+      "description": {
+        "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
+        "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence"
+      }
+    },
+    {
+      "id": "pursue",
+      "title": "PURSUE Initiative UAP Document Release — CognitiveWar v2.8 Analysis",
+      "date": "2026-05-30",
+      "version": "v1",
+      "layer": "L4",
+      "status": {
+        "fr": "MESURÉ (RI, θ)",
+        "en": "Author-reported index classification"
+      },
+      "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+      "doi": null,
+      "index_title": "PURSUE Initiative UAP Document Release — CognitiveWar v2.8 Analysis",
+      "index_date": "2026-05-30",
+      "index_date_annotation": null,
+      "index_version": "v1",
+      "index_path": "docs/L4_live/2026-05-30_pursue.pdf",
+      "index_epistemic_label": "MESURÉ (RI, θ)",
+      "register": [
+        "technical_empirical"
+      ],
+      "register_basis": "provisional_index_title_and_label_not_full_text",
+      "evaluation": "not_established",
+      "existence": "declared",
+      "identification": "unresolved",
+      "archival_status": "referenced",
+      "integrity": "not_retrieved",
+      "concept_doi": null,
+      "version_doi": null,
+      "doi_candidate_from_sync": null,
+      "erratum_status": "not_assessed",
+      "publication_scope": "bibliographic_reference_only",
+      "description": {
+        "fr": "Référence déclarée dans l’index de l’auteur ; texte intégral et version externe non contrôlés.",
+        "en": "Reference declared in the author's index; full text and external version not verified."
+      },
+      "resolution": {
+        "checked_at": "2026-12-07T00:45:54.688423+00:00",
+        "source": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+        "state": "no_match",
+        "http": 200,
+        "author_matching_candidates": 0,
+        "exact_title_author_date_candidates": 0,
+        "version_confirmed": false,
+        "reason": "no_match_for_query_not_proof_of_absence",
+        "sync_pointer_check": "record_retrieved_container_title_and_date_differ_file_mapping_unconfirmed"
+      }
+    }
+  ],
+  "index_concordance": {
+    "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
+    "source_revision": "c4db85ceb2485e2582b7a6cddd70ea6854ce591b",
+    "entries": 16,
+    "selected_entries": 9,
+    "index_only_entries": 7,
+    "ssrn_separate": 1,
+    "note": {
+      "fr": "Les références de l’index sont déclaratives. Les sept notices complémentaires ne sont pas intégrées au corpus de réponses OCULUS. Les classifications restent provisoires tant que le texte intégral n’a pas été contrôlé.",
+      "en": "Index references are author-reported. Seven additional references are not included in the OCULUS answer corpus. Classifications remain provisional until the full text is reviewed."
+    },
+    "resolution": {
+      "captured_at": "2026-12-07T00:45:54.688423+00:00",
+      "searches": 16,
+      "successful_http": 16,
+      "with_candidates": 8,
+      "without_candidates": 8,
+      "exact_version_matches": 0,
+      "run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724512426",
+      "verified_record_links": 4,
+      "direct_record_count": 20,
+      "direct_http_success": 20,
+      "file_inventory_run": "https://github.com/crowleycoofficial-ops/crowleycoofficial-ops.github.io/actions/runs/47724751864"
+    }
+  },
+  "editorial_review_policy": {
+    "fr": "Les mentions historiques de validation par des modèles d’IA désignent au plus des relectures ou tests assistés par IA ; elles ne constituent pas une validation institutionnelle ou une évaluation indépendante par les pairs. Les versions historiques restent conservées.",
+    "en": "Historical claims of validation by AI models refer at most to AI-assisted reviews or tests; they are not institutional validation or independent peer review. Historical versions are preserved.",
+    "historical_review_status": "reported_passages_pending_original_review"
+  }
 }

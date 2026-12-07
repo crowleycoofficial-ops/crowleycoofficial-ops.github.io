@@ -1,0 +1,37 @@
+name: AUCTORITAS INSPECTIO
+on:
+  push:
+    branches: [feat/auctoritas-x-data]
+    paths:
+      - audit_public_inspectio.py
+      - audit_concordia.py
+      - research.json
+      - .github/workflows/auctoritas-inspectio.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect-public:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Test parser
+        run: python3 audit_public_inspectio.py --self-test
+      - name: Inspect public resources without deploying
+        run: python3 audit_public_inspectio.py inspectio-report.json
+      - name: Resolve public research metadata (no automatic promotion)
+        if: always()
+        run: python3 audit_concordia.py
+      - name: Retain audit evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: inspectio-report
+          path: |
+            inspectio-report.json
+            concordia-report.json
+          if-no-files-found: warn
+          retention-days: 30
