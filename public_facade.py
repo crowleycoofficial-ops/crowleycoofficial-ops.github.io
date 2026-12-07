@@ -39,6 +39,27 @@ HOME_FR_PATHS=(
 )
 HOME_FR_BOOKS=('daemon','agency-wars','blood-to-spectacle','rocket-beast-complex')
 
+def insignia_fr(link,author):
+    """French homepage identity only. Original author-supplied emblem."""
+    return (
+        '<div class="home-fr-identity">'
+        f'<a class="brand home-fr-brand" href="{h(link("fr"))}" aria-label="Lux Ferox, accueil">'
+        f'<img class="home-fr-emblem" src="{h(link("assets/home-fr/lux-ferox-insignia.webp"))}" width="1254" height="1254" decoding="async" alt="Emblème Lux Ferox : dragon ailé, métal argenté et lumière bleue">'
+        '<span class="home-fr-wordmark"><strong>LUX FEROX</strong>'
+        '<span>INDEPENDENT RESEARCH</span>'
+        f'<small>{h(author["name"])}</small></span></a>'
+        '<details class="home-fr-anecdote"><summary>Anecdote de Lugdunum · Une aigle égarée</summary>'
+        '<p>Selon une hypothèse historique, des vétérans de la <i lang="la">Legio V Alaudae</i> auraient participé à la fondation de Lugdunum en 43 av. J.-C. '
+        'Quelques décennies plus tard, une Ve légion, généralement identifiée aux Alaudae, perdit son aigle en Gaule belgique face aux Sicambres, vers 17–16 av. J.-C.</p>'
+        '<p>Quant à notre emblème, nous comptons bien le garder.</p>'
+        '<p class="home-fr-anecdote-sources">Sources : '
+        '<a href="https://www.persee.fr/doc/crai_0065-0536_1964_num_108_2_11743">Rambaud (1964)</a> · '
+        '<a href="https://www.persee.fr/doc/galia_0016-4119_1986_num_44_1_2859">Goudineau (1986)</a> · '
+        '<a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/2D%2A.html">Velleius Paterculus, II, 97</a> · '
+        '<a href="https://www.livius.org/articles/legion/legio-v-alaudae/">Livius, Legio V Alaudae</a>.</p>'
+        '</details></div>'
+    )
+
 def home_fr(d,local,author,motto,craft,books,oculus,illustration):
     photo=next((p for t in craft['trades'] for p in t.get('portfolio',[]) if p.get('_seo')),None)
     cover=next((b for b in books if b.get('_published_covers',{}).get('fr')),None)
@@ -65,15 +86,19 @@ def home_fr(d,local,author,motto,craft,books,oculus,illustration):
     quick=''.join('<li>'+link(r,a)+'</li>' for r,a,_,_,_ in PATHS)
     quick_nav='<nav class="limen-quick" aria-label="Accès directs"><ul>'+quick+'</ul></nav>'
     # Original SCENOGRAPHIA WebP files supplied by the author. Publish only
-    # these three local files here; no change to the shared asset pipeline.
+    # these local files here, including INSIGNIA; no change to the shared asset pipeline.
     from pathlib import Path
     source_dir=Path(__file__).resolve().parent/'assets'/'home-fr'
     target_dir=d.parent/'assets'/'home-fr'
     target_dir.mkdir(parents=True,exist_ok=True)
-    for name in ('hero-forge.webp','hero-cabinet.webp','hero-texture.webp'):
+    for name in ('hero-forge.webp','hero-cabinet.webp','hero-texture.webp','lux-ferox-insignia.webp'):
         raw=(source_dir/name).read_bytes()
         if not (12<=len(raw)<=400_000 and raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'):
             raise ValueError('Invalid home hero WebP: '+name)
+        if name=='lux-ferox-insignia.webp':
+            import hashlib
+            if hashlib.sha256(raw).hexdigest()!='c5413f552be65ec389c1ca50e1a15f508ecbdd1eab601fe0488562ce78e271b0':
+                raise ValueError('INSIGNIA original integrity check failed')
         (target_dir/name).write_bytes(raw)
     # Keep the optical viewport and its controls outside the disclosure.
     # Preserve the complete dialogue subtree and every data-oculus hook.
@@ -203,11 +228,16 @@ def audit(out):
         page=(out/l/'index.html').read_text(encoding='utf-8')
         assert page.count('data-public-path=')==(6 if l=='fr' else 4)
         if l=='fr':
+            assert page.count('class="home-fr-insignia"')==1
+            assert page.count('class="home-fr-emblem"')==1
+            assert page.count('class="home-fr-anecdote"')==1
+            assert (out/'assets/home-fr/lux-ferox-insignia.webp').is_file()
             assert all(f'data-public-path="{r}"' in page for r,_,_ in HOME_FR_PATHS)
             assert 'id="home-fr-publications-title"' in page and 'id="home-fr-now-title"' in page
             assert page.count('class="home-fr-book"')==4
         else:
             assert 'home-fr-stage' not in page and 'home-fr-publications' not in page
+            assert 'home-fr-insignia' not in page and 'lux-ferox-insignia.webp' not in page
         assert page.index('public-intro')<page.index('id="oculus-guide"')<page.index('data-public-path=')
         assert 'public-resources' in page and 'data-oculus-activate' in page
         for r,_,_,_,_ in PATHS:assert (out/l/r/'index.html').is_file()
