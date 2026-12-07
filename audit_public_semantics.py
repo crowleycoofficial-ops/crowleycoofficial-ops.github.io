@@ -61,7 +61,7 @@ def audit(root):
                     if n.get("@id"):author_ids.add(n["@id"])
                 if BAD.lower() in json.dumps(n.get("sameAs",[])).lower():
                     failures.append([str(f),"known_conflicting_orcid"])
-    selected=["index.html"]+[f"{l}/{r}index.html" for l in ("fr","en") for r in ("","research/publications/","research/civilizational-cognitive-war/","ai/assistant/","books/daemon/","books/rocket-beast-complex/","books/agency-wars/","books/blood-to-spectacle/")]
+    selected=["index.html"]+[f"{l}/{r}index.html" for l in ("fr","en") for r in ("","about/","library/","research/publications/","research/civilizational-cognitive-war/","ai/assistant/","books/daemon/","books/rocket-beast-complex/","books/agency-wars/","books/blood-to-spectacle/")]
     for rel in selected:
         f=root/rel;p=Parser();p.feed(f.read_text(encoding="utf-8"))
         docs=[d for d in p.docs if d.get("@context")=="https://schema.org"]
@@ -72,6 +72,23 @@ def audit(root):
             failures.append([rel,"canonical_author_missing_or_duplicate"])
         if persons and persons[0].get("sameAs"):
             failures.append([rel,"unexpected_identity_equivalence"])
+        orgs=[n for n in nodes if n.get("@type")=="Organization" and n.get("@id")==base+"#organization"]
+        sites=[n for n in nodes if n.get("@type")=="WebSite"]
+        if len(orgs)!=1 or orgs[0].get("name")!="Lux Ferox" or orgs[0].get("url")!=base or orgs[0].get("founder")!={"@id":base+"#author"} or orgs[0].get("sameAs")!=["https://www.facebook.com/LuxFerox/"]:
+            failures.append([rel,"organization_identity_contract"])
+        if len(sites)!=1 or sites[0].get("@id")!=base+"#website" or sites[0].get("publisher")!={"@id":base+"#organization"}:
+            failures.append([rel,"website_publisher_contract"])
+        if rel.endswith("/library/index.html"):
+            entries=json.loads((root/"technical-library/index.json").read_text(encoding="utf-8"))["entries"]
+            expected={base+"technical-library/"+e["sha256"]+"/original.pdf#document" for e in entries}
+            actual=[n for n in nodes if n.get("@type")=="DigitalDocument"]
+            if {n.get("@id") for n in actual}!=expected or len(actual)!=len(expected):
+                failures.append([rel,"library_document_identity_contract"])
+            if any(not (root/"technical-library"/e["sha256"]/"original.pdf").is_file() for e in entries):
+                failures.append([rel,"library_document_file_missing"])
+            collections=[n for n in nodes if n.get("@type")=="CollectionPage"]
+            if len(collections)!=1 or {x.get("item",{}).get("@id") for x in collections[0].get("mainEntity",{}).get("itemListElement",[])}!=expected:
+                failures.append([rel,"library_collection_contract"])
         if "/books/" in rel:
             editions=[n for d in docs for n in walk(d) if n.get("exampleOfWork")]
             if not editions:failures.append([rel,"missing_editions"])

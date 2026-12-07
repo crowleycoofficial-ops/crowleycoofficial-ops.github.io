@@ -64,12 +64,15 @@
       {
         "id": "facebook",
         "group": "craft",
-        "label": "Facebook",
+        "label": "Facebook — Lux Ferox",
         "url": "https://www.facebook.com/LuxFerox/",
         "description": {
-          "fr": "Profil communiqué par l’auteur",
-          "en": "Profile supplied by the author"
-        }
+          "fr": "Page officielle de Lux Ferox, confirmée par le fondateur.",
+          "en": "Official Lux Ferox page, confirmed by its founder."
+        },
+        "identity_subject": "organization",
+        "sameAs": true,
+        "identity_verification": "founder_confirmed"
       },
       {
         "id": "fetlife",
