@@ -27,9 +27,10 @@
     {
       "id": "odni-fy2023",
       "title": "FY2023 Consolidated Annual Report on UAP",
-      "url": "https://www.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf",
+      "url": "https://archive.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": false
+      "allow_failure": false,
+      "source_page": "https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena"
     },
     {
       "id": "nasa-uap-study-2023",
@@ -67,7 +68,8 @@
       "title": "Skylab 1/2 Technical Crew Debriefing",
       "url": "https://ntrs.nasa.gov/api/citations/20160012436/downloads/20160012436_Redacted.pdf",
       "rights_policy": "document-specific-review",
-      "allow_failure": false
+      "allow_failure": false,
+      "source_page": "https://ntrs.nasa.gov/citations/20160012436"
     }
   ]
 }

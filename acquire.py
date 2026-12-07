@@ -84,7 +84,7 @@ def acquire(entry, out):
                 if status in {"301","302","303","307","308"} and len(lines)>1:
                     nxt=urljoin(current,lines[1])
                     try: validate({**entry,"url":nxt})
-                    except ValueError: raise ValueError(f"HTTP {status}; redirect destination not approved")
+                    except ValueError: raise ValueError(f"HTTP {status}; redirect destination not approved (host: {urlsplit(nxt).hostname or 'unknown'})")
                     current=nxt
                     continue
                 raise ValueError(f"HTTP {status}; curl exit {response.returncode}")
