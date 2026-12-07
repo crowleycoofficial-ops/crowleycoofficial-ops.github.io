@@ -1,0 +1,52 @@
+name: AUCTORITAS 208 live verification
+on:
+  push:
+    branches: [audit/auctoritas-208-visual]
+    paths: [.github/workflows/auctoritas-208-live.yml]
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: b891a355c7c28708bc34ea1d705cf42529124edb
+          persist-credentials: false
+      - run: python3 audit_public_inspectio.py inspectio-report.json
+      - name: Confirm live release, bibliography and language group
+        run: |
+          python3 - <<'PY'
+          import json,urllib.request
+          r=json.load(open('inspectio-report.json'))
+          assert r['resources']['site-release.json']['reported_commit']=='b891a355c7c28708bc34ea1d705cf42529124edb', 'revision changed'
+          assert r['release_stable_during_capture']
+          assert r['retrieved_html']==r['expected_html']
+          assert not r['findings'],r['findings']
+          assert not r['outside_sitemap_non_2xx']
+          base=r['base']
+          g={p['requested']:p for p in r['pages']}
+          expected={'fr':base+'fr/','en':base+'en/','x-default':base}
+          for u in (base,base+'fr/',base+'en/'):
+              assert {x['lang']:x['href'] for x in g[u]['hreflang']}==expected
+          c=json.load(urllib.request.urlopen(base+'catalogue.json',timeout=15))
+          assert len([e for b in c['books'] for e in b['editions'].values() if e.get('isbn')])==8
+          count=0
+          for b in c['books']:
+              for lang in ('fr','en'):
+                  u=base+lang+'/books/'+b['slug']+'/'
+                  with urllib.request.urlopen(u,timeout=15) as response:
+                      markup=response.read().decode('utf-8')
+                  for e in b['editions'].values():
+                      assert e['isbn'] in markup,(u,e['isbn'])
+                  count+=1
+          print('PUBLIC_208_PASS',r['retrieved_html'],len(r['outside_sitemap_probes']),count)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: inspectio-live-208
+          path: inspectio-report.json
+          retention-days: 7
+          if-no-files-found: warn
