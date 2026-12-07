@@ -57,6 +57,21 @@ jobs:
           path: generated-inventory.json
           if-no-files-found: warn
           retention-days: 30
+      - name: Validate future luxferox.eu artifact without publishing
+        run: |
+          /usr/bin/python3 build.py --base https://luxferox.eu/ --oculus-preview master-review/oculus-preview.jpg
+          python3 audit_generated_inventory.py site migration-inventory.json
+          python3 audit_public_semantics.py site
+          node --test oculus-remote.test.cjs
+          python3 -c "import json; d=json.load(open('migration-inventory.json')); assert d['base']=='https://luxferox.eu/' and not d['findings']; print('DOMINIUM_DRY_RUN_PASS',d['sitemap_unique'])"
+      - name: Retain migration inventory evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: migration-inventory
+          path: migration-inventory.json
+          if-no-files-found: warn
+          retention-days: 30
       - name: Prepare optional COGNITIO runtime
         run: bash artifex/prepare_cognitio.sh
   prepare-vox:
