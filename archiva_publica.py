@@ -24,7 +24,6 @@ CIVIL_REFERENCE_ONLY={
     "afcn-annual-portal":("https://afcn.fgov.be/fr/lafcn/rapport-annuel","BE","catalogue"),
     "afcn-annual-index":("https://afcn.fgov.be/fr/publications/rapports-annuels","BE","catalogue"),
     "wiki-aaro-institution":("https://en.wikipedia.org/wiki/All-domain_Anomaly_Resolution_Office","US","bibliographic-reference"),
-    "odni-annual-announcement-2023":("https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena","US","bibliographic-reference"),
     "odni-annual-announcement-2024":("https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2024/4020-uap-2024","US","bibliographic-reference"),
     "house-uap-opening-2024":("https://oversight.house.gov/release/mace-grothman-open-joint-hearing-on-unidentified-anomalous-phenomena/","US","bibliographic-reference"),
     "uk-gnosis-spa0063":("https://committees.parliament.uk/writtenevidence/140526/html/","GB","bibliographic-reference"),
@@ -65,6 +64,10 @@ CIVIL_REFERENCE_ONLY={
     "anthropen-rites-de-passage":("https://revues.ulaval.ca/ojs/index.php/anthropen/fr_CA/article/view/52101","CA","bibliographic-reference"),
 }
 COMMUNICATION_ONLY.update({k:v[0] for k,v in CIVIL_REFERENCE_ONLY.items()})
+# Exact editorial intake exception, not a general permission for this host.
+ODNI_2023_SOURCE="https://archive.dni.gov/index.php/newsroom/reports-publications/reports-publications-2023/3733-2023-consolidated-annual-report-on-unidentified-anomalous-phenomena"
+ODNI_2023_PDF="https://archive.dni.gov/files/ODNI/documents/assessments/FY2023-Consolidated-Annual-Report-UAP-Oct2023.pdf"
+ODNI_2023_SHA="b669b056cce3cd7687ea93b1daa6b3fe01555460c92cecd26ff21fc69a0c74ad"
 
 def validate(data):
     if set(data)!={"schema","scope","sources"} or data["schema"]!="lf.archiva-publica.sources.v1" or not isinstance(data["sources"],list) or len(data["sources"])>100:
@@ -76,7 +79,10 @@ def validate(data):
         u=urlsplit(x["url"])
         if not re.fullmatch(r"[a-z0-9-]{1,60}",x["id"]) or x["id"] in seen or x["url"] in urls:
             raise ValueError("Duplicate or invalid source")
-        if x["id"] in COMMUNICATION_ONLY:
+        if x["id"]=="odni-annual-announcement-2023":
+            if (x["url"],x["country"],x["kind"])!=(ODNI_2023_SOURCE,"US","bibliographic-reference"):
+                raise ValueError("Unexpected ODNI edition source")
+        elif x["id"] in COMMUNICATION_ONLY:
             expected=CIVIL_REFERENCE_ONLY.get(x["id"],(COMMUNICATION_ONLY[x["id"]],"US","access-guidance"))
             if (x["url"],x["country"],x["kind"])!=expected:
                 raise ValueError("Institutional communication pointer only")

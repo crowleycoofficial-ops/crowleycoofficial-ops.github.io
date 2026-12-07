@@ -1,0 +1,40 @@
+name: ARCHIVA exact ODNI edition intake
+on:
+  push:
+    branches: [fix/archiva-admit-odni]
+    paths: [.github/workflows/archiva-odni-intake.yml]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  admit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: archiva-candidate-originals
+          run-id: '47725624705'
+          github-token: ${{ github.token }}
+          path: candidate-review
+      - name: Confirm exact reviewed original and policy
+        run: |
+          echo 'b669b056cce3cd7687ea93b1daa6b3fe01555460c92cecd26ff21fc69a0c74ad  candidate-review/odni-fy2023.pdf' | sha256sum -c -
+          test "$(stat -c %s candidate-review/odni-fy2023.pdf)" = 7163334
+          cp candidate-review/odni-fy2023.pdf library-input/
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from archiva_provenance import load, official_admission
+          p=Path('library-input/odni-fy2023.pdf')
+          meta=json.loads(p.with_suffix('.pdf.json').read_text())
+          assert official_admission(meta,'b669b056cce3cd7687ea93b1daa6b3fe01555460c92cecd26ff21fc69a0c74ad',p.stat().st_size,load(Path('.')))
+          PY
+      - name: Commit only the approved ODNI file
+        run: |
+          git config user.name archiva-bot
+          git config user.email archiva-bot@users.noreply.github.com
+          git add library-input/odni-fy2023.pdf
+          git diff --cached --quiet || git commit -m 'ARCHIVA: commit exact approved ODNI FY2023 original'
+          git push origin HEAD:fix/archiva-admit-odni
