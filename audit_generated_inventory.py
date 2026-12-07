@@ -52,12 +52,14 @@ def classify(root,base=None):
     findings=[]
     # During the domain migration, an obsolete self-canonical must not be
     # mistaken for an intentionally syndicated external canonical.
-    if urllib.parse.urlsplit(base).hostname=="luxferox.eu":
+    target_host=urllib.parse.urlsplit(base).hostname
+    if target_host in ("luxferox.eu","www.luxferox.eu"):
+        obsolete_hosts={"crowleycoofficial-ops.github.io","luxferox.eu","www.luxferox.eu"}-{target_host}
         for p in records:
-            if p["canonical"] and urllib.parse.urlsplit(p["canonical"]).hostname=="crowleycoofficial-ops.github.io":
+            if p["canonical"] and urllib.parse.urlsplit(p["canonical"]).hostname in obsolete_hosts:
                 findings.append(dict(kind="legacy_domain_canonical",url=p["url"],canonical=p["canonical"]))
             for alt in p["hreflang"]:
-                if urllib.parse.urlsplit(alt["href"]).hostname=="crowleycoofficial-ops.github.io":
+                if urllib.parse.urlsplit(alt["href"]).hostname in obsolete_hosts:
                     findings.append(dict(kind="legacy_domain_hreflang",url=p["url"],target=alt["href"]))
     robots=urllib.robotparser.RobotFileParser()
     robots.parse((root/"robots.txt").read_text(encoding="utf-8").splitlines())
