@@ -130,6 +130,13 @@ def render_book(l,b,d,local,url,identity):
         if not links:
             links.append('<p class="muted">'+('Liens par langue à confirmer.' if fr else 'Language-specific links pending confirmation.')+'</p>')
         details=(f'<p>ISBN-13 : {h(isbn)}</p>' if isbn else '')+(f'<p>ASIN : {h(asin)}</p>' if asin else '')
+        if isbn and e.get('isbn_status'):
+            evidence=e.get('isbn_evidence',{})
+            confirmed=e['isbn_status']=='isbn_verified_commercial'
+            label=(('ISBN corroboré par un catalogue tiers.' if fr else 'ISBN corroborated by a third-party catalogue.') if confirmed else ('ISBN déclaré : clé valide, attribution commerciale non confirmée indépendamment.' if fr else 'Declared ISBN: valid checksum, commercial attribution not independently confirmed.'))
+            details+=f'<p class="muted">{h(label)}</p>'
+            if confirmed and evidence.get('evidence_url'):
+                details+=f'<p><a href="{h(evidence["evidence_url"])}">{"Notice bibliographique" if fr else "Bibliographic record"} ↗</a></p>'
         if e.get('publication_date'):
             details+=f'<p>{h(display_date(l,e["publication_date"]))}</p>'
         if e.get('pages'):

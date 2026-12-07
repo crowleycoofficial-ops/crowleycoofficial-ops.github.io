@@ -59,8 +59,11 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.canonicals, self.alternates, self.robots, self.schemas = [], [], [], []
         self.lang, self._ld = None, None
+        self.links = []
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "a" and a.get("href"):
+            self.links.append(a["href"])
         if tag == "html":
             self.lang = a.get("lang")
         if tag == "link":
@@ -95,7 +98,7 @@ def inspect_html(row):
     p.feed(body.decode("utf-8", errors="replace"))
     return row | {"html_state": "parsed", "lang": p.lang, "canonical": p.canonicals,
                   "hreflang": p.alternates, "meta_robots": p.robots,
-                  "jsonld_parse": p.schemas}
+                  "jsonld_parse": p.schemas, "links": p.links}
 
 def sitemap_urls(body):
     root = ET.fromstring(body)
@@ -109,7 +112,7 @@ def noindex_token(values):
 
 def main():
     report = {"schema": "lf.public.inspectio.v1", "captured_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-              "base": BASE, "scope": "public HTTP; 11 pillar routes; no search-engine index or CWV measurement",
+              "base": BASE, "scope": "public HTTP; all unique same-origin sitemap URLs plus pillars; no search-engine index or CWV measurement",
               "resources": {}, "pages": [], "findings": []}
     robots = None
     urls = None
@@ -135,8 +138,12 @@ def main():
             except (ValueError, ET.ParseError, AttributeError) as e:
                 row["parse_error"] = str(e)
         report["resources"][resource] = row
+    targets = sorted(set((urls or []) + [urllib.parse.urljoin(BASE,p) for p in PILLARS]))
+    report["sitemap_target_count"] = len(set(urls or []))
+    if len(targets) > 2000:
+        raise ValueError("sitemap scope exceeds 2000 URLs; split audit explicitly")
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        report["pages"] = list(pool.map(lambda p: inspect_html(fetch(p)), PILLARS))
+        report["pages"] = list(pool.map(lambda p: inspect_html(fetch(p)), targets))
     pages = {p["requested"]: p for p in report["pages"]}
     for p in report["pages"]:
         u = p["requested"]
@@ -158,15 +165,35 @@ def main():
             if target and target.get("html_state") == "parsed":
                 if not any(a["href"] == u for a in target["hreflang"]):
                     report["findings"].append({"url": u, "target": alt["href"], "kind": "hreflang_reciprocity_review"})
+    linked_outside = set()
+    known_links = 0
+    for p in report["pages"]:
+        if p.get("html_state") != "parsed":
+            continue
+        for href in p.pop("links", []):
+            dest=urllib.parse.urldefrag(urllib.parse.urljoin(p["final_url"],href))[0]
+            if not local_url(dest):
+                continue
+            if dest in pages:
+                known_links+=1
+                if pages[dest].get("html_state")!="parsed":
+                    report["findings"].append({"url":p["requested"],"target":dest,"kind":"internal_target_unverified"})
+            else:
+                linked_outside.add(dest)
+    report["internal_link_occurrences_in_sample"]=known_links
+    report["internal_link_targets_not_fetched"]=sorted(linked_outside)
     report["retrieved_html"] = sum(p.get("html_state") == "parsed" for p in report["pages"])
-    report["expected_html"] = len(PILLARS)
+    report["expected_html"] = len(targets)
+    end=fetch("site-release.json")
+    report["release_stable_during_capture"]=end.get("sha256") is not None and end.get("sha256")==report["resources"]["site-release.json"].get("sha256")
     report["indexation_verified"] = False
     report["schema_vocabulary_validated"] = False
     report["findings_are_review_items"] = True
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "inspectio-report.json")
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False, indent=2))
-    if report["retrieved_html"] != len(PILLARS) or any(r["state"] != "retrieved" or r.get("parse_error") for r in report["resources"].values()):
+    print(json.dumps({k:report[k] for k in ("captured_at","resources","retrieved_html","expected_html","sitemap_target_count","release_stable_during_capture","internal_link_occurrences_in_sample","findings")}, ensure_ascii=False, indent=2))
+    print("INTERNAL_LINK_TARGETS_NOT_FETCHED",len(linked_outside))
+    if not report["release_stable_during_capture"] or report["retrieved_html"] != len(targets) or any(r["state"] != "retrieved" or r.get("parse_error") for r in report["resources"].values()):
         return 2
     return 0
 

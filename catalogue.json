@@ -206,7 +206,15 @@
               "page_flip": true,
               "word_wise": false
             }
-          ]
+          ],
+          "isbn_status": "isbn_checksum_only",
+          "isbn_evidence": {
+            "source": "existing_author_catalogue",
+            "evidence_url": null,
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.fr/dp/B0HTTVY52L",
+            "commercial_listing_verified": false
+          }
         },
         "en": {
           "isbn": "9798148526896",
@@ -238,7 +246,15 @@
               "word_wise": false,
               "x_ray": false
             }
-          ]
+          ],
+          "isbn_status": "isbn_checksum_only",
+          "isbn_evidence": {
+            "source": "existing_author_catalogue",
+            "evidence_url": null,
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.com/dp/B0HTTZWVPB",
+            "commercial_listing_verified": false
+          }
         }
       },
       "internal": [
@@ -472,15 +488,31 @@
             "https://www.goodreads.com/book/show/255186977-la-fus-e-la-b-te-et-le-complexe"
           ],
           "asin": "B0H89YD9M9",
-          "amazon": "https://www.amazon.fr/dp/B0H89YD9M9"
+          "amazon": "https://www.amazon.fr/dp/B0H89YD9M9",
+          "isbn_status": "isbn_verified_commercial",
+          "isbn_evidence": {
+            "source": "third_party_bibliographic_catalogue",
+            "evidence_url": "https://www.chasse-aux-livres.fr/prix/B0H89YD9M9/la-fusee-la-bete-et-le-complexe-francois-mathieu-9798186042006",
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.fr/dp/B0H89YD9M9",
+            "commercial_listing_verified": false
+          }
         },
         "en": {
-          "isbn": null,
+          "isbn": "9798192082188",
           "goodreads": [
             "https://www.goodreads.com/book/show/256887995-the-rocket-the-beast-and-the-complex"
           ],
           "asin": "B0HF7BHX4S",
-          "amazon": "https://www.amazon.com/dp/B0HF7BHX4S"
+          "amazon": "https://www.amazon.com/dp/B0HF7BHX4S",
+          "isbn_status": "isbn_checksum_only",
+          "isbn_evidence": {
+            "source": "author_metadata_reported_in_external_audit",
+            "evidence_url": null,
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.com/dp/B0HF7BHX4S",
+            "commercial_listing_verified": false
+          }
         }
       },
       "themes": {
@@ -710,15 +742,31 @@
             "https://www.goodreads.com/book/show/257259439-ovni"
           ],
           "asin": "B0HG22DF45",
-          "amazon": "https://www.amazon.fr/dp/B0HG22DF45"
+          "amazon": "https://www.amazon.fr/dp/B0HG22DF45",
+          "isbn_status": "isbn_checksum_only",
+          "isbn_evidence": {
+            "source": "existing_author_catalogue",
+            "evidence_url": null,
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.fr/dp/B0HG22DF45",
+            "commercial_listing_verified": false
+          }
         },
         "en": {
-          "isbn": null,
+          "isbn": "9798194835669",
           "goodreads": [
             "https://www.goodreads.com/book/show/257318066-uaps-the-agency-wars"
           ],
           "asin": "B0HGGMSH85",
-          "amazon": "https://www.amazon.com/dp/B0HGGMSH85"
+          "amazon": "https://www.amazon.com/dp/B0HGGMSH85",
+          "isbn_status": "isbn_checksum_only",
+          "isbn_evidence": {
+            "source": "author_metadata_reported_in_external_audit",
+            "evidence_url": null,
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.com/dp/B0HGGMSH85",
+            "commercial_listing_verified": false
+          }
         }
       },
       "themes": {
@@ -932,15 +980,31 @@
             "https://www.goodreads.com/book/show/256293348-du-sang-au-spectacle"
           ],
           "asin": "B0HCHSKQPP",
-          "amazon": "https://www.amazon.fr/dp/B0HCHSKQPP"
+          "amazon": "https://www.amazon.fr/dp/B0HCHSKQPP",
+          "isbn_status": "isbn_checksum_only",
+          "isbn_evidence": {
+            "source": "existing_author_catalogue",
+            "evidence_url": null,
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.fr/dp/B0HCHSKQPP",
+            "commercial_listing_verified": false
+          }
         },
         "en": {
-          "isbn": null,
+          "isbn": "9798190375145",
           "goodreads": [
             "https://www.goodreads.com/book/show/256363027-from-blood-to-spectacle"
           ],
           "asin": "B0HCM7SYTS",
-          "amazon": "https://www.amazon.com/dp/B0HCM7SYTS"
+          "amazon": "https://www.amazon.com/dp/B0HCM7SYTS",
+          "isbn_status": "isbn_checksum_only",
+          "isbn_evidence": {
+            "source": "author_metadata_reported_in_external_audit",
+            "evidence_url": null,
+            "checked_at": "2026-12-07",
+            "commercial_listing_url": "https://www.amazon.com/dp/B0HCM7SYTS",
+            "commercial_listing_verified": false
+          }
         }
       },
       "themes": {

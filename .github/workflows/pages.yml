@@ -37,6 +37,16 @@ jobs:
           python3 -m unittest -v archive_policy_test.py technical_library_test.py archiva_publica_test.py archiva_provenance_test.py archiva_acquisition_test.py archiva_catalogue_test.py archiva_exchange_test.py archiva_final_test.py test_substack_pages.py
           /usr/bin/python3 build.py --oculus-preview master-review/oculus-preview.jpg
           node --test assistant.test.js archiva-catalogue.test.cjs oculus-remote.test.cjs
+      - name: Audit generated sitemap inventory and hreflang
+        run: python3 audit_generated_inventory.py site generated-inventory.json
+      - name: Retain generated inventory evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: generated-inventory
+          path: generated-inventory.json
+          if-no-files-found: warn
+          retention-days: 30
       - name: Prepare optional COGNITIO runtime
         run: bash artifex/prepare_cognitio.sh
   prepare-vox:
