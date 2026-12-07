@@ -87,7 +87,7 @@ const indirect={
      const query=search.locator('#quaestio-query'),submit=search.locator('button[type="submit"]');
      await query.waitFor({state:'visible'});
      assert.equal(await page.evaluate(l=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('/quaestio-'+l+'.json')).length,lang),0);
-     for(const [q,route] of (lang==='fr'?[['DÆMON','books/daemon/'],['9798190125627','books/blood-to-spectacle/'],['forge','craft/'],['MINERS','miners/']]:[['DÆMON','books/daemon/'],['9798148526896','books/daemon/'],['whip','craft/'],['MINERS','miners/']])){
+     for(const [q,route] of (lang==='fr'?[['DÆMON','books/daemon/'],['9798190125627','books/blood-to-spectacle/'],['forge','craft/'],['MINERS','miners/']]:[['DÆMON','books/daemon/'],['9798148526896','books/daemon/'],['9798190375145','books/blood-to-spectacle/'],['MINERS','miners/']])){
       await query.fill(q);await submit.click();
       await page.waitForFunction(()=>document.querySelector('[data-quaestio]').dataset.quaestioState==='ready');
       const links=await search.locator('[data-quaestio-results] a').evaluateAll(ns=>ns.map(n=>n.href));
