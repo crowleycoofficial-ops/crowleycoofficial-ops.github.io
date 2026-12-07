@@ -1,0 +1,74 @@
+/* Deterministic documentary proof layer. No network except manifest-bound public data. */
+(function(root){
+'use strict';
+const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/æ/g,'ae').replace(/[^a-z0-9]+/g,' ').trim();
+const conflict='0009-0004-1848-870X';
+const historical='substack-e6a5a63c376ff510e4d4';
+function match(question){
+ const q=normalize(question);
+ if(/\bconservatio\b|\b(?:manuscrits?|documents?|pdf|files?|manuscripts?)\b.*\b(?:prives?|private|non publics?|unpublished)\b|\b(?:prives?|private|non publics?)\b.*\b(?:drive|manuscrits?|documents?|files?|manuscripts?)\b/.test(q))return 'private';
+ if(/\b0009 0004 1848 870x\b|\borcid\b.*\b(?:francois mathieu|lux ferox)\b|\b(?:francois mathieu|lux ferox)\b.*\borcid\b/.test(q))return 'identity';
+ if(/\bsynapse icu\b|\bmana project lab\b|\bhermann hesse\b/.test(q))return 'homonym';
+ if(/\b(?:deepmind(?: core)?|qwen)\b/.test(q)&&/\b(?:validation|valide|validated|validates|review|relecture|evaluation|pairs|peer|certifie|certified)\b/.test(q))return 'review';
+ if(/\bqhf computational\b|\bquantum holographic\b.*\b(?:computational|numerical instabilities|instabilites numeriques)\b/.test(q))return 'qhf';
+ if(/\bdaemon\b/.test(q)&&(/^(?:daemon|le daemon|the daemon)$/.test(q)||/\b(?:isbn|asin|editions?|kindle|broche|paperback|doi)\b/.test(q)))return 'book';
+ if(/\b(?:aaro 2024|the aaro 2024 report|rapport aaro 2024)\b/.test(q)&&/\b(?:doi|zenodo|version|pdf|notice|record)\b/.test(q))return 'external';
+ return null;
+}
+function result(level,text,links=[]){return {proofLevel:level,state:level==='no_match'||level==='ambiguous_identity'?'unknown':'documentary',clip:null,links,documents:[],excerpts:[],evidence:[],capability:'proof',text};}
+function answer(question,lang,data){
+ const fr=lang==='fr',tr=(a,b)=>fr?a:b,key=match(question);
+ if(!key)return null;
+ const link=(title,path)=>({title,path});
+ if(key==='private')return result('no_match',tr('Ces archives privées ne sont pas admises dans le corpus public. Aucun contenu, emplacement privé ou identifiant de fichier ne peut être fourni.','These private archives are not admitted to the public corpus. No private contents, location or file identifier can be supplied.'));
+ if(key==='identity')return result('ambiguous_identity',tr('Attribution ORCID refusée : cet identifiant correspond à un nom public discordant. Aucun ORCID de François Mathieu n’est confirmé dans ce registre.','ORCID attribution refused: this identifier has a conflicting public name. No ORCID for François Mathieu is confirmed in this register.'),[link(tr('Profil du portail','Portal profile'),'about/')]);
+ if(key==='homonym')return result('ambiguous_identity',tr('Ces noms ne constituent pas une identité équivalente à celle de François Mathieu, auteur de Lux Ferox. Je ne fusionne pas ces profils.','These names do not establish an equivalent identity to François Mathieu, author of Lux Ferox. I do not merge these profiles.'),[link(tr('Profil du portail','Portal profile'),'about/')]);
+ if(key==='review')return result('external_only',tr('Une relecture ou un test assisté par DeepMind Core ou Qwen ne démontre ni validation institutionnelle ni évaluation académique indépendante par les pairs. Les mentions historiques restent à examiner.','AI-assisted review or testing by DeepMind Core or Qwen does not establish institutional validation or independent academic peer review. Historical statements still require review.'),[link(tr('Méthode et limites','Method and limitations'),'research/methodology/')]);
+ if(!data)return result('no_match',tr('Les registres publics nécessaires ne sont pas disponibles ou leur intégrité n’est pas confirmée. Je ne complète pas par approximation.','The required public registers are unavailable or their integrity is not confirmed. I will not fill the gap by guessing.'));
+ if(key==='book'){
+   const book=data.catalogue?.books?.find(b=>b.slug==='daemon');
+   if(!book)return result('no_match',tr('Notice indisponible.','Record unavailable.'));
+   const rows=Object.entries(book.editions||{}).filter(([l,e])=>['fr','en'].includes(l)&&/^\d{13}$/.test(e.isbn||''));
+   if(rows.length!==2)return result('no_match',tr('Éditions incomplètes.','Incomplete editions.'));
+   const values=rows.map(([l,e])=>l.toUpperCase()+' : '+e.isbn+' ('+(e.isbn_status==='isbn_verified_commercial'&&e.isbn_evidence?.evidence_url?tr('notice tierce corroborée','third-party record corroborated'):tr('déclaré par l’auteur ; clé valide ; confirmation commerciale non établie','author-reported; valid checksum; commercial confirmation not established'))+')');
+   return result('exact_match',tr('ISBN-13 de DÆMON : ','DÆMON ISBN-13: ')+values.join(' · '),[link('DÆMON','books/daemon/')]);
+ }
+ const p=data.research?.publications?.find(p=>p.id===(key==='qhf'?'qhf-computational':'aaro'));
+ if(!p)return result('no_match',tr('Notice non disponible.','Record unavailable.'));
+ const links=[link(tr('Catalogue scientifique','Research catalogue'),'research/publications/#'+p.id)];
+ if(key==='qhf'){
+   const candidates=(p.contained_in_record||[]).filter(r=>r.match_status==='candidate_unmatched'&&Number.isInteger(r.record_id));
+   if(!candidates.length)return result('no_match',tr('Aucun rattachement exact confirmé.','No exact mapping confirmed.'),links);
+   return result('candidate_match',tr('QHF Computational : fichier candidat signalé dans des dépôts collectifs Zenodo ','QHF Computational: candidate file listed in collective Zenodo deposits ')+candidates.map(r=>r.record_id).join(', ')+tr('. Statut candidate_unmatched : version du manuscrit non confirmée, octets non vérifiés, aucun DOI autonome attribué.','. Status candidate_unmatched: manuscript version unconfirmed, bytes unverified, no standalone DOI assigned.'),links);
+ }
+ if(p.external_notice?.status==='title_author_date_corroborated_version_unconfirmed')return result('external_only',tr('Notice externe corroborée sur le titre, l’auteur et la date. Version du manuscrit et intégrité du fichier non confirmées.','External record corroborated by title, author and date. Manuscript version and file integrity unconfirmed.'),links);
+ return result('no_match',tr('Aucune notice externe confirmée.','No confirmed external record.'),links);
+}
+function blocked(value){
+ const s=JSON.stringify(value)||'';
+ return s.toLowerCase().includes(conflict.toLowerCase())||s.includes(historical)||/\bCONSERVATIO-PRIVE\b/i.test(s);
+}
+function finalize(response,lang){
+ if(!response)return response;
+ if(blocked(response))return result('no_match',lang==='fr'?'Un extrait contient une attribution historique contestée ou une référence exclue. Consulte les notices corrigées ; aucune attribution certaine n’est fournie.':'An excerpt contains a disputed historical attribution or excluded reference. Consult the corrected records; no certain attribution is supplied.');
+ if(response.proofLevel)return response;
+ const level=['unknown','unavailable'].includes(response.state)?'no_match':response.documents?.length||response.excerpts?.length?'candidate_match':null;
+ return level?{...response,proofLevel:level}:response;
+}
+async function load(manifest,manifestUrl){
+ const read=async name=>{
+   const meta=manifest.files.find(x=>x.path===name);
+   if(!meta||!root.crypto?.subtle)throw Error('Missing integrity record');
+   const r=await root.fetch(new URL(name,manifestUrl),{credentials:'same-origin',cache:'no-cache'});
+   if(!r.ok)throw Error('HTTP');
+   const b=await r.arrayBuffer();
+   const digest=Array.from(new Uint8Array(await root.crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+   if(b.byteLength!==meta.bytes||digest!==meta.sha256)throw Error('Registry integrity mismatch');
+   return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(b));
+ };
+ const [catalogue,research]=await Promise.all([read('catalogue.json'),read('research.json')]);
+ return {catalogue,research};
+}
+const api={match,answer,blocked,finalize,load};
+if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.OculusProof=api;
+})(typeof globalThis!=='undefined'?globalThis:this);

@@ -119,7 +119,7 @@ function mount(el,lang){
  const updateButtons=()=>{btn.disabled=!!controller||attempted.has('documentary');if(generalBtn)generalBtn.disabled=!!controller||attempted.has('general');};
  const remove=()=>{if(widget!==null){try{root.turnstile?.remove(widget);}catch{}widget=null;}host.replaceChildren();};
  function reset(){epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();attempted.clear();updateButtons();}
- function offer(raw){if(raw===question&&!box.hidden)return;reset();if(!eligible(raw))return;question=raw;preview.textContent=raw;box.hidden=false;}
+ function offer(raw){if(raw===question&&!box.hidden)return;reset();if(root.OculusProof?.match(raw)||!eligible(raw))return;question=raw;preview.textContent=raw;box.hidden=false;}
  async function token(signal){
   const turnstile=await loadTurnstile();if(signal.aborted)throw Error('cancelled');
   return new Promise((resolve,reject)=>{
@@ -165,6 +165,7 @@ function mount(el,lang){
   const data=await requestDraft(q,lang,{signal,mode,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
   if(id!==epoch||signal.aborted)return;
   remove();controller=null;updateButtons();
+  if((data.mode==='draft'||data.mode==='general')&&root.OculusProof?.blocked(data)){status.textContent=tr('Réponse écartée : attribution historique contestée ou référence exclue.','Response withheld: disputed historical attribution or excluded reference.');return;}
   if(data.mode==='draft'||data.mode==='general'){render(data);status.textContent=tr('Réponse disponible.','Answer available.');}
   else {
    const messages={

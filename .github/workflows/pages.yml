@@ -36,7 +36,7 @@ jobs:
         run: |
           python3 -m unittest -v archive_policy_test.py technical_library_test.py archiva_publica_test.py archiva_provenance_test.py archiva_acquisition_test.py archiva_catalogue_test.py archiva_exchange_test.py archiva_final_test.py test_substack_pages.py
           /usr/bin/python3 build.py --oculus-preview master-review/oculus-preview.jpg
-          node --test assistant.test.js archiva-catalogue.test.cjs oculus-remote.test.cjs
+          node --test assistant.test.js archiva-catalogue.test.cjs oculus-remote.test.cjs oculus-proof.test.cjs
       - name: Audit generated sitemap inventory and hreflang
         run: |
           python3 audit_generated_inventory.py site generated-inventory.json
@@ -223,7 +223,7 @@ jobs:
       - name: Publish optional E5 only if exact evaluated corpus still matches
         run: /usr/bin/python3 oculus_dense_promote.py site approved-e5/dense-index
       - name: Test documentary retrieval
-        run: node --test assistant.test.js archiva-catalogue.test.cjs oculus-remote.test.cjs
+        run: node --test assistant.test.js archiva-catalogue.test.cjs oculus-remote.test.cjs oculus-proof.test.cjs
       - name: Verify generated semantic contract and private audit boundary
         run: python3 audit_public_semantics.py site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
