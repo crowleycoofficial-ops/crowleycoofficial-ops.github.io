@@ -75,6 +75,15 @@ def home_fr(d,local,author,motto,craft,books,oculus,illustration):
         if not (12<=len(raw)<=400_000 and raw[:4]==b'RIFF' and raw[8:12]==b'WEBP'):
             raise ValueError('Invalid home hero WebP: '+name)
         (target_dir/name).write_bytes(raw)
+    # Keep the optical viewport and its controls outside the disclosure.
+    # Preserve the complete dialogue subtree and every data-oculus hook.
+    dialogue_start='<section class="oculus-dialogue" data-oculus-dialogue=""'
+    dialogue_end='</section></figure>'
+    if oculus.count(dialogue_start)!=1 or not oculus.endswith(dialogue_end):
+        raise ValueError('OCULUS dialogue markup contract changed')
+    oculus=oculus.replace(dialogue_start,
+        '<details class="home-fr-dialogue-fold"><summary>Dialoguer avec OCULUS</summary>'+dialogue_start,1)
+    oculus=oculus[:-len(dialogue_end)]+'</section></details></figure>'
     hero=(
         '<div class="public-hero home-fr-stage">'
         '<section class="public-intro"><span class="kicker">ARTISANAT · LIVRES · RECHERCHE</span>'

@@ -39,6 +39,28 @@ const indirect={
     await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8774/')?route.continue():route.abort());
     await page.goto('http://127.0.0.1:8774/'+lang+'/');
     const form=page.locator('[data-oculus-form]');
+    if(lang==='fr'){
+     const fold=page.locator('.home-fr-dialogue-fold');
+     const summary=fold.locator('summary');
+     assert.equal(await fold.count(),1);
+     assert.equal(await fold.evaluate(el=>el.open),false);
+     assert.equal(await form.isVisible(),false);
+     await summary.focus();
+     await summary.press('Enter');
+     assert.equal(await fold.evaluate(el=>el.open),true);
+     await form.waitFor({state:'visible',timeout:30000});
+     await form.locator('input').fill('OCULUS disclosure persistence');
+     await summary.click();
+     assert.equal(await fold.evaluate(el=>el.open),false);
+     assert.equal(await form.isVisible(),false);
+     await summary.click();
+     assert.equal(await fold.evaluate(el=>el.open),true);
+     assert.equal(await form.locator('input').inputValue(),'OCULUS disclosure persistence');
+     assert.equal(await page.locator('[data-oculus-model]').count(),1);
+     assert.equal(await fold.locator('[data-oculus-model],[data-oculus-activate],[data-oculus-toggle],[data-oculus-speak]').count(),0);
+    }else{
+     assert.equal(await page.locator('.home-fr-dialogue-fold').count(),0);
+    }
     await form.waitFor({state:'visible',timeout:30000});
     for(const [q,level,re] of [...cases,...indirect[lang]]){
      await form.locator('input').fill(q);
