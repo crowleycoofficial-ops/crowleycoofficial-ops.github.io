@@ -1,20 +1,37 @@
 name: ARCHIVA - acquire original PDF candidates
 on:
   workflow_dispatch:
+    inputs:
+      resume_run:
+        description: Previous acquisition run ID (optional)
+        type: string
+        default: '47724070268'
   push:
-    branches: [fix/archiva-acquire-queue]
+    branches: [main, fix/archiva-acquire-queue]
     paths: [acquire.py, acquire_test.py, data/acquisition-queue.json, .github/workflows/archiva-acquire.yml]
 permissions:
   contents: read
+  actions: read
+concurrency:
+  group: archiva-acquire
+  cancel-in-progress: false
 jobs:
   acquire:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - run: python3 -m unittest acquire_test.py
-      - name: Acquire candidates
+      - name: Restore exact candidates from previous run
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: archiva-candidate-originals
+          path: acquired-candidates
+          run-id: ${{ inputs.resume_run || '47724070268' }}
+          github-token: ${{ github.token }}
+      - name: Acquire candidates and evaluate progress
         run: python3 acquire.py data/acquisition-queue.json
       - name: Preserve batch report
         if: always()
@@ -22,7 +39,7 @@ jobs:
         with:
           name: archiva-acquisition-report
           path: acquired-candidates/report.json
-          retention-days: 7
+          retention-days: 90
       - name: Preserve exact candidate bytes for review
         if: always()
         uses: actions/upload-artifact@v4
@@ -31,5 +48,5 @@ jobs:
           path: |
             acquired-candidates/*.pdf
             acquired-candidates/*.pdf.json
-          retention-days: 3
+          retention-days: 90
           if-no-files-found: warn

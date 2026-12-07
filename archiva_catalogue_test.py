@@ -40,8 +40,11 @@ class CatalogueTests(unittest.TestCase):
     def test_duplicate_local_fails(self):
         self.write("approved",True);p=self.p.with_name("copy.pdf")
         shutil.copyfile(self.p,p);shutil.copyfile(self.p.with_suffix(".pdf.json"),p.with_suffix(".pdf.json"))
-        with self.assertRaises(ValueError):c.build(self.root,self.out,sources())
+        build(self.root,self.out)
+        r=c.build(self.root,self.out,sources())["records"][0]
+        self.assertEqual(r["status"],"approved-mismatch");self.assertIsNone(r["original"])
     def test_no_unadmitted_local(self):
         self.write("reference-only",True)
-        with self.assertRaises(ValueError):c.build(self.root,self.out,sources())
+        r=c.build(self.root,self.out,sources())["records"][0]
+        self.assertEqual(r["status"],"reference-only");self.assertIsNone(r["original"])
 if __name__=="__main__":unittest.main()

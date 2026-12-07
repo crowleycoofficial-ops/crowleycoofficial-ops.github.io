@@ -32,3 +32,19 @@ class AcquisitionTest(unittest.TestCase):
             queue.write_text(json.dumps({"documents":[{"id":"a"}]}))
             with patch.object(acquire,"acquire",return_value={"id":"a","status":"failed"}):
                 self.assertEqual(acquire.run(queue,root/"out"),1)
+
+    def test_retry_optional_failures_is_green(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=pathlib.Path(d)
+            queue=root/"queue.json"
+            queue.write_text(json.dumps({"documents":[{"id":"a"},{"id":"b","allow_failure":True}]}))
+            with patch.object(acquire,"acquire",side_effect=[{"status":"already-acquired"},{"status":"failed"}]):
+                self.assertEqual(acquire.run(queue,root/"out"),0)
+
+    def test_retry_required_failure_is_red(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=pathlib.Path(d)
+            queue=root/"queue.json"
+            queue.write_text(json.dumps({"documents":[{"id":"a"},{"id":"b"}]}))
+            with patch.object(acquire,"acquire",side_effect=[{"status":"already-acquired"},{"status":"failed"}]):
+                self.assertEqual(acquire.run(queue,root/"out"),1)

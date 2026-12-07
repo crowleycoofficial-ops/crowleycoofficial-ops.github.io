@@ -7,6 +7,7 @@ import pathlib
 import re
 import subprocess
 import tempfile
+from datetime import datetime, timezone
 from urllib.parse import urlsplit
 
 MAX_BYTES = 50 * 1024**2
@@ -61,12 +62,15 @@ def acquire(entry, out):
         with tempfile.TemporaryDirectory(dir=out) as tmp:
             pdf = pathlib.Path(tmp)/"candidate.pdf"
             # No redirects to unreviewed hosts; record redirect as an exception.
-            subprocess.run(["curl","--fail","--silent","--show-error","--proto","=https",
+            response = subprocess.run(["curl","--fail","--silent","--show-error","--proto","=https",
                 "--connect-timeout","15","--max-time","120","--retry","1",
-                "--max-filesize",str(MAX_BYTES),"--output",str(pdf),"--",entry["url"]],
-                check=True,timeout=160)
+                "--max-filesize",str(MAX_BYTES),"--output",str(pdf),"--write-out","%{http_code}","--",entry["url"]],
+                capture_output=True,text=True,timeout=160)
+            if response.stdout.strip() != "200" or response.returncode:
+                raise ValueError(f"HTTP {response.stdout.strip() or 'unknown'}; curl exit {response.returncode}")
             result.update(verify(pdf),status="acquired",publication_status="review-required",
-                rights_basis="not-assessed")
+                rights_basis="not-assessed", rights_status="unreviewed",
+                acquired_at=datetime.now(timezone.utc).isoformat())
             (pathlib.Path(tmp)/"metadata.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
             pdf.replace(target)
             (pathlib.Path(tmp)/"metadata.json").replace(sidecar)
@@ -88,8 +92,13 @@ def run(queue, out):
     report = {"counts":counts,"documents":results,"published":0}
     (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(counts))
-    # Mixed batches succeed operationally; a total failure is a failed run.
-    return int(bool(entries) and counts["failed"]==len(entries))
+    # An already verified file is a success on retry. Only required pending
+    # entries can fail a no-progress run; an entirely failed batch is always red.
+    required_pending = any(r["status"]=="failed" and not e.get("allow_failure",False)
+                           for e,r in zip(entries,results))
+    report["required_pending"] = required_pending
+    (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+    return int(bool(entries) and not counts["acquired"] and (required_pending or not counts["already-acquired"]))
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()

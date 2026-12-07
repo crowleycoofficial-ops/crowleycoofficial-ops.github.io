@@ -69,8 +69,9 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(self.index(),index)
     def test_bad_input(self):
         (self.source/'bad.pdf').write_text('not a PDF')
-        with self.assertRaises(ValueError):
-            lib.build(self.root,self.out)
+        lib.build(self.root,self.out)
+        self.assertEqual(self.index()['originals'],0)
+        self.assertEqual(self.index()['admission_counts'],{'quarantined':1})
     def test_unreadable_original_retained(self):
         p=self.source/'broken.pdf';p.write_bytes(b'%PDF-1.4\nbroken')
         self.approve(p)

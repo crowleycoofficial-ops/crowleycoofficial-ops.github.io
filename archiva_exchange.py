@@ -13,7 +13,7 @@ def project(catalogue):
         if set(x)!=set(FIELDS)|{"original"}:raise ValueError("Unexpected catalogue fields")
         if not re.fullmatch(r"[a-z0-9-]{1,60}",x["id"]) or x["id"] in seen:raise ValueError("Invalid archive ID")
         if urlsplit(x["source_url"]).hostname not in HOSTS.get(x["country"],set()) or not link(x["source_url"],urlsplit(x["source_url"]).hostname):raise ValueError("Invalid institutional URL")
-        if x["status"] not in {"reference-only","approved-missing","preserved-exact"}:raise ValueError("Unexpected preservation state")
+        if x["status"] not in {"reference-only","approved-missing","approved-mismatch","preserved-exact"}:raise ValueError("Unexpected preservation state")
         seen.add(x["id"])
         row={k:x[k] for k in FIELDS}
         row["coverage"]="metadata-only";row["evidence_scope"]="bibliographic-only"
