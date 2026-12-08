@@ -11,7 +11,7 @@ test('neural offer depends on a valid raw question, not local results',()=>{
  assert.equal(R.eligible(q),true);
  assert.equal(R.eligible(q,{capability:'documentary',documents:[]}),true);
  assert.equal(R.eligible(q,{capability:'unknown'}),true);
- assert.equal(R.eligible(''),false);assert.equal(R.eligible(' '.repeat(5)),false);assert.equal(R.eligible('x'.repeat(181)),false);
+ assert.equal(R.eligible(''),false);assert.equal(R.eligible(' '.repeat(5)),false);assert.equal(R.eligible('x'.repeat(1200)),true);assert.equal(R.eligible('x'.repeat(1201)),false);
 });
 test('health must report exact staged configuration and gateway readiness',()=>{assert.equal(R.healthOK(health),true);assert.equal(R.healthOK({...health,gatewayReady:false}),false);assert.equal(R.healthOK({...health,version:'0.5.0'}),false);});
 test('remote draft must remain unverified and use pinned source URLs',()=>{assert.equal(R.draftOK(draft,'fr'),true);assert.equal(R.draftOK({...draft,displayAsVerified:true},'fr'),false);assert.equal(R.draftOK({...draft,sources:[{...source,url:'javascript:alert(1)'}]},'fr'),false);assert.equal(R.draftOK({...draft,claims:[{text:'x',citations:['fake']}]},'fr'),false);});
@@ -184,3 +184,6 @@ test('V: built bilingual controls disclose memory and do not opt in by default',
   const privacy=fs.readFileSync('site/'+l+'/privacy/index.html','utf8');assert.match(privacy,/Groq/);assert.match(privacy,/600/);
  }
 });
+
+test('VI: deadline propagates cancellation without AbortSignal.any or timeout',async()=>{const c=new AbortController(),d=R.deadline(c.signal,1000);c.abort();assert.equal(d.signal.aborted,true);d.dispose();const t=R.deadline(null,1);await new Promise(r=>t.signal.addEventListener('abort',r,{once:true}));assert.equal(t.signal.reason.name,'TimeoutError');t.dispose();});
+test('VI: generated bilingual input permits 1200 characters and has optional diagnostics and voice',()=>{for(const l of ['fr','en']){const html=fs.readFileSync('site/'+l+'/index.html','utf8');assert.match(html,/id="oculus-question"[^>]*maxlength="1200"/);assert.match(html,/data-remote-debug/);assert.match(html,/data-remote-read/);}});
