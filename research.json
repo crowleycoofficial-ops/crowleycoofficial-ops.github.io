@@ -677,8 +677,8 @@
         "en": "Public MINERS references"
       },
       "description": {
-        "fr": "Comparer les observations aux plateformes connues dans les airs, en surface et sous l’eau.",
-        "en": "Compare observations with documented airborne, surface and underwater platforms."
+        "fr": "Méthode et sources pour comparer les observations aux plateformes connues dans les airs, en surface et sous l’eau.",
+        "en": "Methods and sources for comparing observations with documented airborne, surface and underwater platforms."
       },
       "details": [
         {
@@ -687,8 +687,8 @@
             "en": "What do MINERS do?"
           },
           "body": {
-            "fr": "Les MINERS rassemblent des publications sur les drones aériens (UAV), les véhicules de surface (USV, ASV) et les engins sous-marins (UUV, AUV, ROV et gliders). Le registre permet de retrouver les sources. Le rapport de collecte permet de vérifier quelles familles ont été couvertes.",
-            "en": "MINERS collect publications on aerial drones (UAV), surface vessels (USV, ASV) and underwater vehicles (UUV, AUV, ROV and gliders). Use the registry to find sources and the collection report to check which families were covered."
+            "fr": "Les MINERS rassemblent des publications sur les drones aériens (UAV), les véhicules de surface sans équipage (USV) et autonomes (ASV), ainsi que sur les véhicules sous-marins sans équipage (UUV), autonomes (AUV), téléopérés (ROV) et les planeurs sous-marins. Le registre permet de retrouver les sources. Le rapport de collecte permet de vérifier quelles familles ont été couvertes.",
+            "en": "MINERS collect publications on unmanned aerial vehicles (UAV), uncrewed surface vessels (USV), autonomous surface vehicles (ASV), uncrewed underwater vehicles (UUV), autonomous underwater vehicles (AUV), remotely operated vehicles (ROV) and underwater gliders. Use the registry to find sources and the collection report to check which families were covered."
           }
         },
         {
