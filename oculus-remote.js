@@ -17,7 +17,10 @@ function eligible(question){
  return typeof question==='string'&&question.trim().length>0&&question.length<=180;
 }
 function healthOK(h,mode='documentary'){
- return h?.service==='oculus-nexus'&&(h.version==='0.6.0'&&mode==='documentary'||h.version==='0.7.0'&&Array.isArray(h.modes)&&h.modes.includes(mode))&&h.remoteConfigured===true&&h.gatewayReady===true&&h.availability==='configuration-only'&&Array.isArray(h.candidates)&&h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified');
+ if(h?.service!=='oculus-nexus'||h.remoteConfigured!==true||h.gatewayReady!==true||h.availability!=='configuration-only'||!Array.isArray(h.candidates)||!h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified'))return false;
+ const modes=Array.isArray(h.modes)&&h.modes.every(m=>typeof m==='string')?h.modes:null;
+ if(h.contract!==undefined)return h.contract===1&&!!modes&&modes.includes(mode);
+ return h.version==='0.6.0'&&mode==='documentary'||h.version==='0.7.0'&&!!modes&&modes.includes(mode);
 }
 function draftOK(d,lang,site=SITE){
  if(!SITE_ORIGINS.includes(site))return false;
@@ -41,7 +44,7 @@ async function boundedJSON(res,max){
  return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf));
 }
 const knownReasons=new Set(['insufficient-evidence','abstention','quota','disabled','provider-disabled','prompt-budget','upstream-unavailable','challenge','invalid-request','consent-or-model','content-type','unknown-evidence','invalid-evidence','invalid-source','context-too-large','not-found','method','origin','unavailable']);
-const diagnosticCodes=new Set(['server-request','server-preparation','server-identity','identity-missing','server-challenge','server-quota','quota-http','quota-format','provider-cooldown','provider-network','provider-format','provider-model','provider-references','turnstile-missing-input-secret','turnstile-invalid-input-secret','turnstile-missing-input-response','turnstile-invalid-input-response','turnstile-bad-request','turnstile-timeout-or-duplicate','turnstile-internal-error','turnstile-rejected','turnstile-hostname-mismatch','turnstile-action-mismatch']);
+const diagnosticCodes=new Set(['server-request','server-preparation','server-identity','identity-missing','server-challenge','server-quota','quota-http','quota-format','quota-settlement','provider-cooldown','provider-network','provider-format','provider-model','provider-references','turnstile-missing-input-secret','turnstile-invalid-input-secret','turnstile-missing-input-response','turnstile-invalid-input-response','turnstile-bad-request','turnstile-timeout-or-duplicate','turnstile-internal-error','turnstile-rejected','turnstile-hostname-mismatch','turnstile-action-mismatch']);
 function failure(reason,stage,http){
  return {mode:'local',reason,stage,...(Number.isInteger(http)&&http>=100&&http<=599?{http}:{})};
 }
