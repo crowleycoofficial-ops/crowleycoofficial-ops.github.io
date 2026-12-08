@@ -71,6 +71,7 @@ heritage=craft_heritage.prepare(out,craft)
 history=craft_pages.load_history(root,craft)
 research=research_pages.load(root)
 substack_rows=substack_index.build(substack,substack_bodies,research,data['books'])
+substack_by_url={x['url']:x for x in substack_rows}
 data['substack_rows']=substack_rows
 substack_index.publish(out,substack_rows)
 substack_topics=substack_propagatio.publish(out,base,substack_rows)
@@ -270,7 +271,7 @@ for l in langs:
   schema['mainEntity']['keywords']=[substack_index.TOPICS[k][0 if fr else 1] for k in row['topics']]
   schema['mainEntity']['mentions']=[{'@type':'CreativeWork','url':ref['url']} for ref in row['references'] if ref['kind'] in ('doi','zenodo','ssrn','arxiv')]
   schema['relatedLink']=[url(l,'notes/substack/bibliotheca'),*[url(l,'books/'+slug) for slug in row['related_books']]]
-  page(l,s,title,desc,editorial_language.intro(l,article,row)+substack_pages.render_article(l,article,d,local,substack_media.rewrite(substack_bodies.get(article['id']),substack_media_map,d,local),row=row)+substack_index.related(l,row,d,local,research,data['books'])+substack_propagatio.article_topics(l,row,substack_topics,d,local),[schema])
+  page(l,s,title,desc,editorial_language.intro(l,article,row,substack_by_url)+substack_pages.render_article(l,article,d,local,substack_media.rewrite(substack_bodies.get(article['id']),substack_media_map,d,local),row=row)+substack_index.related(l,row,d,local,research,data['books'])+substack_propagatio.article_topics(l,row,substack_topics,d,local),[schema])
   # Both interfaces show the same original article; prefer the original publisher as canonical.
   target=d/'index.html'; markup=target.read_text(encoding='utf-8')
   markup=markup.replace(f'<link rel="canonical" href="{h(url(l,s))}">',f'<link rel="canonical" href="{h(article["url"])}">')
