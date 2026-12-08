@@ -14,10 +14,14 @@ const own=(o,k)=>typeof k==='string'&&Object.hasOwn(o,k);
 // Explicit neural mode depends on the displayed raw question, never on local ranking.
  // The Worker alone selects approved evidence and may abstain without contacting Groq.
 function eligible(question){
- return typeof question==='string'&&question.trim().length>0&&question.length<=180;
+ return typeof question==='string'&&question.trim().length>0&&question.length<=1200;
 }
 function healthOK(h,mode='documentary'){
- return h?.service==='oculus-nexus'&&(h.version==='0.6.0'&&mode==='documentary'||h.version==='0.7.0'&&Array.isArray(h.modes)&&h.modes.includes(mode))&&h.remoteConfigured===true&&h.gatewayReady===true&&h.availability==='configuration-only'&&Array.isArray(h.candidates)&&h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified');
+ if(mode==='auto')return h?.contract===1&&Array.isArray(h.features)&&h.features.includes('ask-v1')&&h.features.includes('history-v1')&&healthOK(h,'documentary')&&healthOK(h,'general');
+ if(h?.service!=='oculus-nexus'||h.remoteConfigured!==true||h.gatewayReady!==true||h.availability!=='configuration-only'||!Array.isArray(h.candidates)||!h.candidates.some(c=>c.id===CANDIDATE&&c.model==='openai/gpt-oss-120b'&&c.state==='configured-unverified'))return false;
+ const modes=Array.isArray(h.modes)&&h.modes.every(m=>typeof m==='string')?h.modes:null;
+ if(h.contract!==undefined)return h.contract===1&&!!modes&&modes.includes(mode);
+ return h.version==='0.6.0'&&mode==='documentary'||h.version==='0.7.0'&&!!modes&&modes.includes(mode);
 }
 function draftOK(d,lang,site=SITE){
  if(!SITE_ORIGINS.includes(site))return false;
@@ -41,22 +45,79 @@ async function boundedJSON(res,max){
  return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(buf));
 }
 const knownReasons=new Set(['insufficient-evidence','abstention','quota','disabled','provider-disabled','prompt-budget','upstream-unavailable','challenge','invalid-request','consent-or-model','content-type','unknown-evidence','invalid-evidence','invalid-source','context-too-large','not-found','method','origin','unavailable']);
-const diagnosticCodes=new Set(['server-request','server-preparation','server-identity','identity-missing','server-challenge','server-quota','quota-http','quota-format','provider-cooldown','provider-network','provider-format','provider-model','provider-references','turnstile-missing-input-secret','turnstile-invalid-input-secret','turnstile-missing-input-response','turnstile-invalid-input-response','turnstile-bad-request','turnstile-timeout-or-duplicate','turnstile-internal-error','turnstile-rejected','turnstile-hostname-mismatch','turnstile-action-mismatch']);
+const diagnosticCodes=new Set(['server-request','server-preparation','server-identity','identity-missing','server-challenge','server-quota','quota-http','quota-format','quota-settlement','provider-cooldown','provider-network','provider-format','provider-model','provider-references','turnstile-missing-input-secret','turnstile-invalid-input-secret','turnstile-missing-input-response','turnstile-invalid-input-response','turnstile-bad-request','turnstile-timeout-or-duplicate','turnstile-internal-error','turnstile-rejected','turnstile-hostname-mismatch','turnstile-action-mismatch']);
 function failure(reason,stage,http){
  return {mode:'local',reason,stage,...(Number.isInteger(http)&&http>=100&&http<=599?{http}:{})};
 }
-async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progress=()=>{},mode='documentary'}={}){
- if(!['documentary','general'].includes(mode)||!eligible(question)||!['fr','en'].includes(lang)||typeof challenge!=='function')return failure('invalid-request','input');
+// Session memory stays in RAM, and is transmitted only after explicit opt-in.
+function rememberHistory(history,question,answer){
+ const q=String(question??'').trim().slice(0,140),a=String(answer??'').trim().slice(0,160);
+ return q&&a?[...history,{question:q,answer:a}].slice(-2):history;
+}
+function validHistory(history){
+ return Array.isArray(history)&&history.length<=2&&history.every(t=>t&&typeof t==='object'&&Object.keys(t).length===2&&typeof t.question==='string'&&t.question.trim()&&typeof t.answer==='string'&&t.answer.trim())&&history.reduce((n,t)=>n+t.question.length+t.answer.length,0)<=600;
+}
+function literalMatch(d,i){
+ const a=Array.isArray(d?.audit?.claims)?d.audit.claims.find(x=>x?.index===i):null;
+ return a?.allReferencesPresent===true&&a.verbatim===true;
+}
+// A disposable signal composition for browsers without AbortSignal.any/timeout.
+function deadline(signal,ms){
+ const ctrl=new AbortController();
+ const cancel=()=>ctrl.abort(signal?.reason);
+ if(signal?.aborted)cancel();else signal?.addEventListener('abort',cancel,{once:true});
+ const timer=setTimeout(()=>ctrl.abort(new DOMException('Deadline exceeded','TimeoutError')),ms);
+ return {signal:ctrl.signal,dispose(){clearTimeout(timer);signal?.removeEventListener('abort',cancel);}};
+}
+async function withDeadline(signal,ms,work){
+ const d=deadline(signal,ms);
+ try{return await work(d.signal);}finally{d.dispose();}
+}
+// Deliberately limited Markdown: text and DOM nodes only, no raw HTML, URLs or images.
+function renderMarkdown(target,text){
+ const doc=target.ownerDocument;
+ const addInline=(el,line)=>{
+  const pattern=/(`[^`\n]+`|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g;
+  let start=0;
+  for(const m of line.matchAll(pattern)){
+   el.append(doc.createTextNode(line.slice(start,m.index)));
+   const v=m[0],tag=v.startsWith('`')?'code':v.startsWith('**')?'strong':'em',n=doc.createElement(tag),cut=tag==='strong'?2:1;
+   n.textContent=v.slice(cut,-cut);el.append(n);start=m.index+v.length;
+  }
+  el.append(doc.createTextNode(line.slice(start)));
+ };
+ let list=null,code=null,paragraph=null;
+ for(const line of String(text).replace(/\r\n?/g,'\n').split('\n')){
+  if(/^\s*```/.test(line)){
+   if(code){code=null;}else{const pre=doc.createElement('pre');code=doc.createElement('code');pre.append(code);target.append(pre);}
+   list=paragraph=null;continue;
+  }
+  if(code){code.append(doc.createTextNode(line+'\n'));continue;}
+  if(!line.trim()){list=paragraph=null;continue;}
+  const heading=line.match(/^#{1,6}\s+(.+)$/);
+  const bullet=line.match(/^\s*(?:([-*+])|(\d{1,4})\.)\s+(.+)$/);
+  if(heading){const h=doc.createElement('h4');addInline(h,heading[1]);target.append(h);list=paragraph=null;continue;}
+  if(bullet){const tag=bullet[2]?'ol':'ul';if(!list||list.localName!==tag){list=doc.createElement(tag);target.append(list);}const li=doc.createElement('li');addInline(li,bullet[3]);list.append(li);paragraph=null;continue;}
+  list=null;
+  if(!paragraph){paragraph=doc.createElement('p');target.append(paragraph);}else paragraph.append(doc.createTextNode('\n'));
+  addInline(paragraph,line);
+ }
+}
+async function requestDraft(question,lang,{signal=new AbortController().signal,fetcher=fetch,challenge,progress=()=>{},mode='documentary',history=[]}={}){
+ if(!['documentary','general','auto'].includes(mode)||!validHistory(history)||mode!=='auto'&&history.length||!eligible(question)||!['fr','en'].includes(lang)||typeof challenge!=='function')return failure('invalid-request','input');
  const opts={credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'};
  let stage='health',http;
  const advance=value=>{stage=value;http=undefined;progress(value);};
  try{
   advance('health');
-  const h=await fetcher(WORKER+'/health',{...opts,signal:AbortSignal.any([signal,AbortSignal.timeout(5000)])});
-  http=h.status;
-  if(!h.ok)return failure('health-http',stage,http);
-  let health;try{health=await boundedJSON(h,8192);}catch{return failure('health-format',stage,http);}
-  if(mode==='general'&&healthOK(health,'documentary')&&!healthOK(health,'general'))return failure('mode-unavailable',stage,http);
+  const h=await withDeadline(signal,5000,async sig=>{
+   const res=await fetcher(WORKER+'/health',{...opts,signal:sig});
+   http=res.status;if(!res.ok)return {error:'health-http'};
+   try{return {data:await boundedJSON(res,8192)};}catch(e){if(sig.aborted)throw sig.reason;return {error:'health-format'};}
+  });
+  if(h.error)return failure(h.error,stage,http);
+  const health=h.data;
+  if(['general','auto'].includes(mode)&&healthOK(health,'documentary')&&!healthOK(health,mode))return failure('mode-unavailable',stage,http);
   if(!healthOK(health,mode))return failure('inactive',stage,http);
   if(signal.aborted)return failure('cancelled',stage);
   advance('challenge');
@@ -67,25 +128,26 @@ async function requestDraft(question,lang,{signal,fetcher=fetch,challenge,progre
   }
   if(signal.aborted)return failure('cancelled',stage);
   if(typeof token!=='string'||!token.length||token.length>2048)return failure('challenge',stage);
-  advance(mode==='general'?'general':'draft');
-  const response=await fetcher(WORKER+(mode==='general'?'/v1/general':'/v1/draft'),{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token}),signal:AbortSignal.any([signal,AbortSignal.timeout(20000)])});
-  http=response.status;
-  // A non-2xx Worker JSON response (notably challenge HTTP 403) still has
-  // a useful fixed reason. Never display arbitrary response bodies.
-  let data;
-  try{data=await boundedJSON(response,65536);}
-  catch{return failure(response.ok?'draft-format':'draft-http',stage,http);}
+  advance(mode==='auto'?'ask':mode==='general'?'general':'draft');
+  const received=await withDeadline(signal,20000,async sig=>{
+   const response=await fetcher(WORKER+(mode==='auto'?'/v1/ask':mode==='general'?'/v1/general':'/v1/draft'),{...opts,method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,lang,consent:true,candidate:CANDIDATE,turnstile:token,...(mode==='auto'&&history.length?{history}:{})}),signal:sig});
+   http=response.status;
+   try{return {ok:response.ok,data:await boundedJSON(response,65536)};}
+   catch(e){if(sig.aborted)throw sig.reason;return {error:response.ok?'draft-format':'draft-http'};}
+  });
+  if(received.error)return failure(received.error,stage,http);
+  const data=received.data;
   if(data?.mode==='local'&&knownReasons.has(data.reason)){
    const code=typeof data.diagnostic==='string'&&(diagnosticCodes.has(data.diagnostic)||/^(provider|turnstile)-http-[1-5][0-9]{2}$/.test(data.diagnostic))?data.diagnostic:null;
    return {...failure(data.reason,stage,http),...(code?{diagnostic:code}:{})};
   }
-  if(!response.ok)return failure('draft-http',stage,http);
-  if(!(mode==='general'?generalOK(data):draftOK(data,lang)))return failure(['draft','general'].includes(data?.mode)?'draft-rejected':'unavailable',stage,http);
+  if(!received.ok)return failure('draft-http',stage,http);
+  if(!(mode==='auto'?(generalOK(data)||draftOK(data,lang)):mode==='general'?generalOK(data):draftOK(data,lang)))return failure(['draft','general'].includes(data?.mode)?'draft-rejected':'unavailable',stage,http);
   advance('received');
   return data;
  }catch(e){return failure(signal?.aborted?'cancelled':e?.name==='TimeoutError'?'timeout':'network',stage,http);}
 }
-const api={eligible,healthOK,draftOK,generalOK,requestDraft,WORKER,SITE_KEY};
+const api={eligible,healthOK,draftOK,generalOK,rememberHistory,validHistory,literalMatch,renderMarkdown,deadline,requestDraft,WORKER,SITE_KEY};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return;}
 let loadPromise;
 function challengeError(reason,code){
@@ -120,10 +182,28 @@ function loadTurnstile(){
 function mount(el,lang){
  const box=el.querySelector('[data-oculus-remote]');if(!box)return null;
  const fr=lang==='fr',tr=(a,b)=>fr?a:b,btn=box.querySelector('[data-remote-run]'),generalBtn=box.querySelector('[data-remote-general]'),preview=box.querySelector('[data-remote-question]'),status=box.querySelector('[data-remote-status]'),result=box.querySelector('[data-remote-result]'),host=box.querySelector('[data-remote-challenge]');
+ const readBtn=box.querySelector('[data-remote-read]'),voiceStatus=box.querySelector('[data-remote-voice-status]');
+ let spoken='',utterance=null;
+ const stopVoice=()=>{if(utterance){utterance=null;root.speechSynthesis?.cancel();}if(readBtn)readBtn.textContent=tr('Écouter la réponse neuronale','Listen to neural answer');};
+ readBtn?.addEventListener('click',()=>{
+  if(utterance){stopVoice();return;}
+  if(!spoken||!root.speechSynthesis||!root.SpeechSynthesisUtterance)return;
+  const voice=root.speechSynthesis.getVoices().find(v=>v.localService===true&&v.lang.toLowerCase().startsWith(lang));
+  if(!voice){if(voiceStatus)voiceStatus.textContent=tr('Aucune voix locale compatible. Aucun texte envoyé à un service vocal.','No compatible local voice. No text sent to a voice service.');return;}
+  const u=new root.SpeechSynthesisUtterance(spoken);u.voice=voice;u.lang=voice.lang;utterance=u;
+  u.onend=u.onerror=()=>{if(utterance===u){utterance=null;readBtn.textContent=tr('Écouter la réponse neuronale','Listen to neural answer');}};
+  readBtn.textContent=tr('Arrêter la lecture','Stop reading');root.speechSynthesis.speak(u);
+ });
+ const autoBtn=box.querySelector('[data-remote-auto]'),memory=box.querySelector('[data-remote-memory]'),memoryPreview=box.querySelector('[data-remote-history-preview]');
+ let history=[];
+ const updateMemory=()=>{if(memoryPreview){memoryPreview.hidden=!memory?.checked||!history.length;memoryPreview.textContent=history.map(t=>t.question+'\n'+t.answer).join('\n\n');}};
+ function clearMemory(){history=[];if(memory)memory.checked=false;updateMemory();}
+ memory?.addEventListener('change',()=>{if(!memory.checked)history=[];updateMemory();});
+ el.querySelector('[data-oculus-clear]')?.addEventListener('click',clearMemory);
  let question=null,controller=null,widget=null,epoch=0;const attempted=new Set();
- const updateButtons=()=>{btn.disabled=!!controller||attempted.has('documentary');if(generalBtn)generalBtn.disabled=!!controller||attempted.has('general');};
+ const updateButtons=()=>{btn.disabled=!!controller||attempted.has('documentary');if(generalBtn)generalBtn.disabled=!!controller||attempted.has('general');if(autoBtn)autoBtn.disabled=!!controller||attempted.has('auto');if(memory)memory.disabled=!!controller;};
  const remove=()=>{if(widget!==null){try{root.turnstile?.remove(widget);}catch{}widget=null;}host.replaceChildren();};
- function reset(){epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();attempted.clear();updateButtons();}
+ function reset(){const debug=box.querySelector('[data-remote-debug]');if(debug){debug.hidden=true;debug.open=false;debug.querySelector('code').textContent='';}stopVoice();spoken='';if(readBtn)readBtn.hidden=true;if(voiceStatus)voiceStatus.textContent='';epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();attempted.clear();updateButtons();}
  function offer(raw){if(raw===question&&!box.hidden)return;reset();if(root.OculusProof?.match(raw)||!eligible(raw))return;question=raw;preview.textContent=raw;box.hidden=false;}
  async function token(signal){
   const turnstile=await loadTurnstile();if(signal.aborted)throw Error('cancelled');
@@ -134,7 +214,7 @@ function mount(el,lang){
    const timer=setTimeout(()=>fail('turnstile-timeout'),90000);
    signal.addEventListener('abort',cancel,{once:true});
    try{
-    widget=turnstile.render(host,{sitekey:SITE_KEY,action:'oculus',theme:'auto',appearance:'always',execution:'render',size:'flexible',language:fr?'fr':'en',retry:'never','refresh-expired':'never','refresh-timeout':'never',
+    widget=turnstile.render(host,{sitekey:SITE_KEY,action:'oculus',theme:'auto',appearance:'interaction-only',execution:'render',size:'flexible',language:fr?'fr':'en',retry:'never','refresh-expired':'never','refresh-timeout':'never',
      callback:t=>finish(true,t),
      'error-callback':code=>{fail('turnstile-error',String(code));return true;},
      'expired-callback':()=>fail('turnstile-expired'),
@@ -146,36 +226,38 @@ function mount(el,lang){
   });
  }
  function render(d){
+  spoken=(d.mode==='general'?d.answer:d.claims.map(c=>c.text).join('\n')).slice(0,14000);if(readBtn)readBtn.hidden=!(root.speechSynthesis&&root.SpeechSynthesisUtterance);
   if(d.mode==='general'){
    const label=document.createElement('p');label.textContent=tr('GPT-OSS-120B · connaissances générales','GPT-OSS-120B · general knowledge');result.append(label);
-   const body=document.createElement('div');body.className='oculus-general-answer';body.textContent=d.answer;result.append(body);
+   const body=document.createElement('div');body.className='oculus-general-answer';renderMarkdown(body,d.answer);result.append(body);
    if(d.truncated){const end=document.createElement('p');end.textContent=tr('Réponse limitée par le budget de génération.','Response limited by generation budget.');result.append(end);}return;
   }
   const label=document.createElement('p');label.textContent=tr('Synthèse expérimentale GPT-OSS-120B · références contrôlées, exactitude scientifique non vérifiée.','Experimental GPT-OSS-120B synthesis · references checked, scientific accuracy unverified.');result.append(label);
-  const list=document.createElement('ol');for(const c of d.claims){const li=document.createElement('li');li.textContent=c.text+' ['+c.citations.join(', ')+']';list.append(li);}result.append(list);
+  const list=document.createElement('ol');for(const [i,c] of d.claims.entries()){const li=document.createElement('li');li.textContent=c.text+' ['+c.citations.join(', ')+']';const note=document.createElement('small');note.textContent=' · '+(literalMatch(d,i)?tr('Correspondance littérale signalée par le serveur','Literal match reported by server'):tr('Correspondance littérale non établie','Literal match not established'));li.append(note);list.append(li);}result.append(list);
   const heading=document.createElement('h4');heading.textContent=tr('Sources et limites','Sources and limitations');result.append(heading);
   for(const s of d.sources){const p=document.createElement('p'),a=document.createElement('a');a.href=s.url;a.textContent=s.id+' · '+s.title+' · v'+s.version;p.append(a,document.createTextNode(' — '+s.limits));result.append(p);}
  }
  async function run(mode){
   if(!question||controller||attempted.has(mode))return;
-  attempted.add(mode);
+  attempted.add(mode);const debug=box.querySelector('[data-remote-debug]');if(debug){debug.hidden=true;debug.open=false;debug.querySelector('code').textContent='';}stopVoice();spoken='';if(readBtn)readBtn.hidden=true;if(voiceStatus)voiceStatus.textContent='';
   const id=++epoch,q=question;controller=new AbortController();const signal=controller.signal;updateButtons();result.replaceChildren();status.textContent=tr('Vérification de la passerelle…','Checking gateway…');
   const stages={
    health:tr('1/3 · Vérification de la passerelle…','1/3 · Checking gateway…'),
    challenge:tr('2/3 · Validation Turnstile…','2/3 · Turnstile verification…'),
    draft:tr('3/3 · Synthèse documentaire en cours…','3/3 · Documentary synthesis…'),
    general:tr('3/3 · Interrogation générale de GPT-OSS-120B…','3/3 · GPT-OSS-120B general inference…'),
-   received:mode==='general'?tr('Réponse reçue.','Response received.'):tr('Réponse reçue et références contrôlées.','Response received and references checked.')
+   ask:tr('3/3 · Sélection des connaissances et réponse…','3/3 · Selecting knowledge and answering…'),
+   received:mode!=='documentary'?tr('Réponse reçue.','Response received.'):tr('Réponse reçue et références contrôlées.','Response received and references checked.')
   };
-  const data=await requestDraft(q,lang,{signal,mode,challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
+  const data=await requestDraft(q,lang,{signal,mode,history:mode==='auto'&&memory?.checked?history:[],challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
   if(id!==epoch||signal.aborted)return;
   remove();controller=null;updateButtons();
   if((data.mode==='draft'||data.mode==='general')&&root.OculusProof?.blocked(data)){status.textContent=tr('Réponse écartée : attribution historique contestée ou référence exclue.','Response withheld: disputed historical attribution or excluded reference.');return;}
-  if(data.mode==='draft'||data.mode==='general'){render(data);status.textContent=tr('Réponse disponible.','Answer available.');}
+  if(data.mode==='draft'||data.mode==='general'){if(mode==='auto'&&memory?.checked){history=rememberHistory(history,q,data.mode==='general'?data.answer:data.claims.map(c=>c.text).join(' '));updateMemory();}render(data);status.textContent=tr('Réponse disponible.','Answer available.');}
   else {
    const messages={
-    'insufficient-evidence':tr('Aucune source pertinente. Utilise le mode général.','No relevant source. Use general mode.'),
-    'mode-unavailable':tr('Le mode général n’est pas encore déployé sur la passerelle.','General mode is not yet deployed on the gateway.'),
+    'insufficient-evidence':tr('Aucune source pertinente pour une synthèse documentaire. Le mode général ne vérifie pas les sources.','No relevant source for a documentary synthesis. General mode does not verify sources.'),
+    'mode-unavailable':tr('Ce mode n’est pas encore déployé sur la passerelle.','This mode is not yet deployed on the gateway.'),
     'abstention':tr('Le modèle ne peut pas étayer une synthèse avec les sources disponibles.','The model cannot substantiate a synthesis with the available sources.'),
     'quota':tr('Quota gratuit atteint. Aucun nouvel appel automatique.','Free quota reached. No automatic retry.'),
     'inactive':tr('Passerelle inactive ou politique de gratuité expirée.','Gateway inactive or free-tier policy expired.'),
@@ -224,12 +306,15 @@ function mount(el,lang){
     'provider-model':tr('Le fournisseur a renvoyé un autre modèle.','Provider returned a different model.'),
     'provider-references':tr('Références neuronales invalides.','Invalid neural references.')
    };
-   status.textContent=(detail[data.diagnostic]||(data.diagnostic?.startsWith('provider-http-')?tr('Le fournisseur a refusé la requête.','Provider rejected request.'):null)||(data.diagnostic?.startsWith('turnstile-http-')?tr('Siteverify a refusé la requête HTTP.','Siteverify rejected the HTTP request.'):null)||messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'))+' ['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+(data.diagnostic?' / '+data.diagnostic:'')+'] '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+   const diagnosticText=(detail[data.diagnostic]||(data.diagnostic?.startsWith('provider-http-')?tr('Le fournisseur a refusé la requête.','Provider rejected request.'):null)||(data.diagnostic?.startsWith('turnstile-http-')?tr('Siteverify a refusé la requête HTTP.','Siteverify rejected the HTTP request.'):null)||messages[data.reason]||tr('Mode neuronal indisponible.','Neural mode unavailable.'));
+   status.textContent=diagnosticText+' '+tr('La recherche documentaire locale reste accessible.','Local documentary search remains available.');
+   const debug=box.querySelector('[data-remote-debug]');if(debug){debug.hidden=false;debug.querySelector('code').textContent='['+(data.stage||'unknown')+' / '+data.reason+(data.http?' / HTTP '+data.http:'')+(data.code?' / '+data.code:'')+(data.diagnostic?' / '+data.diagnostic:'')+']';}
   }
   // One explicit attempt per mode and displayed question; no automatic retry.
  }
  btn.addEventListener('click',()=>run('documentary'));
  generalBtn?.addEventListener('click',()=>run('general'));
+ autoBtn?.addEventListener('click',()=>run('auto'));
  return {reset,offer};
 }
 root.OculusRemote={...api,mount};

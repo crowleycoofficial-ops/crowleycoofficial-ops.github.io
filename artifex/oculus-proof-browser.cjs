@@ -105,7 +105,7 @@ const indirect={
     const form=page.locator('[data-oculus-form]');
     {
      const fold=page.locator('.home-fr-dialogue-fold');
-     const summary=fold.locator('summary');
+     const summary=fold.locator(':scope > summary');
      assert.equal(await fold.count(),1);
      assert.equal(await fold.evaluate(el=>el.open),false);
      assert.equal(await form.isVisible(),false);

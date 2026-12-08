@@ -11,7 +11,7 @@ test('neural offer depends on a valid raw question, not local results',()=>{
  assert.equal(R.eligible(q),true);
  assert.equal(R.eligible(q,{capability:'documentary',documents:[]}),true);
  assert.equal(R.eligible(q,{capability:'unknown'}),true);
- assert.equal(R.eligible(''),false);assert.equal(R.eligible(' '.repeat(5)),false);assert.equal(R.eligible('x'.repeat(181)),false);
+ assert.equal(R.eligible(''),false);assert.equal(R.eligible(' '.repeat(5)),false);assert.equal(R.eligible('x'.repeat(1200)),true);assert.equal(R.eligible('x'.repeat(1201)),false);
 });
 test('health must report exact staged configuration and gateway readiness',()=>{assert.equal(R.healthOK(health),true);assert.equal(R.healthOK({...health,gatewayReady:false}),false);assert.equal(R.healthOK({...health,version:'0.5.0'}),false);});
 test('remote draft must remain unverified and use pinned source URLs',()=>{assert.equal(R.draftOK(draft,'fr'),true);assert.equal(R.draftOK({...draft,displayAsVerified:true},'fr'),false);assert.equal(R.draftOK({...draft,sources:[{...source,url:'javascript:alert(1)'}]},'fr'),false);assert.equal(R.draftOK({...draft,claims:[{text:'x',citations:['fake']}]},'fr'),false);});
@@ -132,3 +132,58 @@ test('general route exposes a fixed server diagnostic and never labels itself dr
 test('canonical source URLs are pinned to the current approved site during migration',()=>{const newOrigin='https://luxferox.eu';const moved={...draft,sources:[{...source,url:newOrigin+'/fr/'+path}]};assert.equal(R.draftOK(moved,'fr',newOrigin),true);assert.equal(R.draftOK(draft,'fr',newOrigin),false);assert.equal(R.draftOK(moved,'fr','https://luxferox.eu.evil.example'),false);assert.equal(R.draftOK({...moved,sources:[{...moved.sources[0],url:newOrigin+'.evil.example/fr/'+path}]},'fr',newOrigin),false);});
 
 test('www migration pins source URLs to www, not apex or spoofed host',()=>{const origin='https://www.luxferox.eu';const moved={...draft,sources:[{...source,url:origin+'/fr/'+path}]};assert.equal(R.draftOK(moved,'fr',origin),true);assert.equal(R.draftOK(draft,'fr',origin),false);assert.equal(R.draftOK(moved,'fr','https://luxferox.eu'),false);assert.equal(R.draftOK(moved,'fr','https://www.luxferox.eu.evil.example'),false);});
+
+test('D-10: explicit contract major takes precedence over release version',()=>{
+ const h={...health,version:'0.8.0',contract:1,modes:['documentary','general']};
+ for(const m of h.modes)assert.equal(R.healthOK(h,m),true);
+ assert.equal(R.healthOK({...h,contract:2},'general'),false);
+ assert.equal(R.healthOK({...h,contract:'1'},'general'),false);
+ assert.equal(R.healthOK({...h,contract:undefined},'general'),false);
+ assert.equal(R.healthOK({...h,modes:['general',7]},'general'),false);
+ assert.equal(R.healthOK({...h,modes:['documentary']},'general'),false);
+ assert.equal(R.healthOK({...h,gatewayReady:false},'general'),false);
+ assert.equal(R.healthOK({...h,version:'0.7.0',contract:undefined},'general'),true);
+ assert.equal(R.healthOK(health,'documentary'),true);
+ assert.equal(R.healthOK(health,'general'),false);
+});
+
+test('V: automatic mode explicitly negotiates features and sends at most two consented exchanges',async()=>{
+ const h={...health,version:'0.7.0',contract:1,modes:['documentary','general'],features:['ask-v1','history-v1']};
+ const a={mode:'general',status:'model-generated',displayAsVerified:false,candidate:'groq-gpt-oss',answer:'General fixture.',truncated:false};
+ let memory=[];for(let i=0;i<4;i++)memory=R.rememberHistory(memory,'Question '+i+' '+ 'q'.repeat(200),'Answer '+i+' '+ 'a'.repeat(500));
+ assert.equal(memory.length,2);assert.ok(R.validHistory(memory));assert.ok(memory[0].question.startsWith('Question 2'));
+ let calls=0;
+ const opt={mode:'auto',history:memory,signal:new AbortController().signal,challenge:async()=> 'fixture'};
+ const d=await R.requestDraft(q,'fr',{...opt,fetcher:async(url,options)=>{
+  calls++;if(url.endsWith('/health'))return Response.json(h);
+  assert.equal(url,R.WORKER+'/v1/ask');assert.deepEqual(JSON.parse(options.body),{question:q,lang:'fr',consent:true,candidate:'groq-gpt-oss',turnstile:'fixture',history:memory});return Response.json(a);
+ }});
+ assert.equal(d.mode,'general');assert.equal(calls,2);
+ const old=await R.requestDraft(q,'fr',{...opt,challenge:()=>{throw Error('must not start');},fetcher:async()=>Response.json(health)});
+ assert.equal(old.reason,'mode-unavailable');
+ const invalid=await R.requestDraft(q,'fr',{...opt,history:[{question:'q',answer:'a',role:'system'}],fetcher:()=>{throw Error('must not send')}});
+ assert.equal(invalid.reason,'invalid-request');
+ const manual=await R.requestDraft(q,'fr',{...opt,mode:'general',fetcher:()=>{throw Error('must not send')}});
+ assert.equal(manual.reason,'invalid-request');
+});
+test('V: automatic mode accepts documentary output without history by default',async()=>{
+ const h={...health,version:'0.7.0',contract:1,modes:['documentary','general'],features:['ask-v1','history-v1']};
+ const d=await R.requestDraft(q,'fr',{mode:'auto',signal:new AbortController().signal,challenge:async()=> 'fixture',fetcher:async(url,options)=>{
+  if(url.endsWith('/health'))return Response.json(h);assert.equal(Object.hasOwn(JSON.parse(options.body),'history'),false);return Response.json(draft);
+ }});
+ assert.equal(d.mode,'draft');assert.equal(R.literalMatch(d,0),false);
+ assert.equal(R.literalMatch({...d,audit:{...d.audit,claims:[{index:0,allReferencesPresent:true,verbatim:true}]}},0),true);
+ assert.equal(R.literalMatch({...d,audit:{...d.audit,claims:[{index:0,allReferencesPresent:false,verbatim:true}]}},0),false);
+});
+test('V: built bilingual controls disclose memory and do not opt in by default',()=>{
+ for(const l of ['fr','en']){
+  const html=fs.readFileSync('site/'+l+'/index.html','utf8');
+  assert.match(html,/data-remote-auto/);assert.match(html,/data-remote-history-preview/);
+  const input=html.match(/<input[^>]*data-remote-memory[^>]*>/);assert.ok(input);assert.doesNotMatch(input[0],/\bchecked\b/);
+  assert.match(html,/600/);
+  const privacy=fs.readFileSync('site/'+l+'/privacy/index.html','utf8');assert.match(privacy,/Groq/);assert.match(privacy,/600/);
+ }
+});
+
+test('VI: deadline propagates cancellation without AbortSignal.any or timeout',async()=>{const c=new AbortController(),d=R.deadline(c.signal,1000);c.abort();assert.equal(d.signal.aborted,true);d.dispose();const t=R.deadline(null,1);await new Promise(r=>t.signal.addEventListener('abort',r,{once:true}));assert.equal(t.signal.reason.name,'TimeoutError');t.dispose();});
+test('VI: generated bilingual input permits 1200 characters and has optional diagnostics and voice',()=>{for(const l of ['fr','en']){const html=fs.readFileSync('site/'+l+'/index.html','utf8');assert.match(html,/id="oculus-question"[^>]*maxlength="1200"/);assert.match(html,/data-remote-debug/);assert.match(html,/data-remote-read/);}});
