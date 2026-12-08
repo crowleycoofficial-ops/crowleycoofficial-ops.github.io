@@ -74,26 +74,62 @@ async function withDeadline(signal,ms,work){
  try{return await work(d.signal);}finally{d.dispose();}
 }
 // Deliberately limited Markdown: text and DOM nodes only, no raw HTML, URLs or images.
+// Recognize tables only with a valid header and delimiter row, bounded dimensions.
 function renderMarkdown(target,text){
  const doc=target.ownerDocument;
- const addInline=(el,line)=>{
-  const pattern=/(`[^`\n]+`|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g;
+ const addInline=(el,line,breaks=false)=>{
+  const pattern=breaks?/(?:\\?<br\s*\/?>|`[^`\n]+`|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/gi:/(`[^`\n]+`|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g;
   let start=0;
   for(const m of line.matchAll(pattern)){
    el.append(doc.createTextNode(line.slice(start,m.index)));
-   const v=m[0],tag=v.startsWith('`')?'code':v.startsWith('**')?'strong':'em',n=doc.createElement(tag),cut=tag==='strong'?2:1;
+   const v=m[0];
+   if(breaks&&/^\\?<br\s*\/?>$/i.test(v)){el.append(doc.createElement('br'));start=m.index+v.length;continue;}
+   const tag=v.startsWith('`')?'code':v.startsWith('**')?'strong':'em',n=doc.createElement(tag),cut=tag==='strong'?2:1;
    n.textContent=v.slice(cut,-cut);el.append(n);start=m.index+v.length;
   }
   el.append(doc.createTextNode(line.slice(start)));
  };
+ const cells=line=>{
+  const s=line.trim().replace(/^\\\|/,'|');
+  if(!s.startsWith('|'))return null;
+  let part='',lastDelimiter=false;const out=[];
+  for(let i=1;i<s.length;i++){
+   const ch=s[i];
+   if(ch==='\\'&&s[i+1]==='|'){part+='|';i++;lastDelimiter=false;}
+   else if(ch==='|'){out.push(part.trim());part='';lastDelimiter=true;}
+   else{part+=ch;lastDelimiter=false;}
+  }
+  if(!lastDelimiter)out.push(part.trim());
+  return out.length>=2&&out.length<=8?out:null;
+ };
+ const lines=String(text).replace(/\r\n?/g,'\n').split('\n');
  let list=null,code=null,paragraph=null;
- for(const line of String(text).replace(/\r\n?/g,'\n').split('\n')){
+ for(let i=0;i<lines.length;i++){
+  const line=lines[i];
   if(/^\s*```/.test(line)){
    if(code){code=null;}else{const pre=doc.createElement('pre');code=doc.createElement('code');pre.append(code);target.append(pre);}
    list=paragraph=null;continue;
   }
   if(code){code.append(doc.createTextNode(line+'\n'));continue;}
   if(!line.trim()){list=paragraph=null;continue;}
+  const head=cells(line),sep=head&&i+1<lines.length?cells(lines[i+1]):null;
+  if(head&&sep&&sep.length===head.length&&sep.every(s=>/^:?-{3,}:?$/.test(s))){
+   const wrap=doc.createElement('div'),table=doc.createElement('table'),thead=doc.createElement('thead'),tbody=doc.createElement('tbody');
+   wrap.className='oculus-table-scroll';table.className='oculus-answer-table';
+   const row=(parent,values,header)=>{
+    const tr=doc.createElement('tr');
+    values.forEach((v,j)=>{const cell=doc.createElement(header?'th':'td');if(header)cell.scope='col';
+     const a=sep[j];if(a.startsWith(':')&&a.endsWith(':'))cell.className='oculus-table-center';else if(a.endsWith(':'))cell.className='oculus-table-right';
+     addInline(cell,v,true);tr.append(cell);
+    });parent.append(tr);
+   };
+   row(thead,head,true);i++;
+   for(let count=0;count<40&&i+1<lines.length;count++){
+    const next=cells(lines[i+1]);if(!next||next.length!==head.length)break;
+    i++;row(tbody,next,false);
+   }
+   table.append(thead,tbody);wrap.append(table);target.append(wrap);list=paragraph=null;continue;
+  }
   const heading=line.match(/^#{1,6}\s+(.+)$/);
   const bullet=line.match(/^\s*(?:([-*+])|(\d{1,4})\.)\s+(.+)$/);
   if(heading){const h=doc.createElement('h4');addInline(h,heading[1]);target.append(h);list=paragraph=null;continue;}
