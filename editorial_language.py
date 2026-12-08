@@ -84,6 +84,25 @@ TITLE_LANG = {
     "https://francoismathieu.substack.com/p/banni-de-grok-pour-avoir-fait-des": "fr",
     "https://francoismathieu.substack.com/p/coming-soon": "en",
 }
+# Title-correspondence candidates, not verified equivalent translations.
+RELATED_ORIGINAL = {
+    "https://francoismathieu.substack.com/p/francois-mathieu-cognitive-warfare-uap-whip-three-books": "https://francoismathieu.substack.com/p/francois-mathieu-guerre-cognitive-uap-fouet-trois-livres",
+    "https://francoismathieu.substack.com/p/francois-mathieu-guerre-cognitive-uap-fouet-trois-livres": "https://francoismathieu.substack.com/p/francois-mathieu-cognitive-warfare-uap-whip-three-books",
+    "https://francoismathieu.substack.com/p/palantir-maven-aip-uap-anomalies": "https://francoismathieu.substack.com/p/palantir-ou-ce-que-les-anomalies",
+    "https://francoismathieu.substack.com/p/palantir-ou-ce-que-les-anomalies": "https://francoismathieu.substack.com/p/palantir-maven-aip-uap-anomalies",
+    "https://francoismathieu.substack.com/p/the-ahnenerbe-kammler-and-vril-anatomy": "https://francoismathieu.substack.com/p/lahnenerbe-kammler-et-le-vril-anatomie",
+    "https://francoismathieu.substack.com/p/lahnenerbe-kammler-et-le-vril-anatomie": "https://francoismathieu.substack.com/p/the-ahnenerbe-kammler-and-vril-anatomy",
+    "https://francoismathieu.substack.com/p/living-vessels-robotic-swarms-and": "https://francoismathieu.substack.com/p/vaisseaux-vivants-essaims-robotiques",
+    "https://francoismathieu.substack.com/p/vaisseaux-vivants-essaims-robotiques": "https://francoismathieu.substack.com/p/living-vessels-robotic-swarms-and",
+    "https://francoismathieu.substack.com/p/the-laguiole-and-the-naked-knife": "https://francoismathieu.substack.com/p/le-laguiole-et-le-couteau-nu",
+    "https://francoismathieu.substack.com/p/le-laguiole-et-le-couteau-nu": "https://francoismathieu.substack.com/p/the-laguiole-and-the-naked-knife",
+    "https://francoismathieu.substack.com/p/when-the-cult-of-the-great-old-ones": "https://francoismathieu.substack.com/p/quand-le-culte-des-grands-anciens",
+    "https://francoismathieu.substack.com/p/quand-le-culte-des-grands-anciens": "https://francoismathieu.substack.com/p/when-the-cult-of-the-great-old-ones",
+    "https://francoismathieu.substack.com/p/la-privatisation-de-la-surveillance": "https://francoismathieu.substack.com/p/the-privatization-of-surveillance",
+    "https://francoismathieu.substack.com/p/the-privatization-of-surveillance": "https://francoismathieu.substack.com/p/la-privatisation-de-la-surveillance",
+    "https://francoismathieu.substack.com/p/the-aaro-2024-report-when-mathematics": "https://francoismathieu.substack.com/p/le-rapport-aaro-2024-quand-les-mathematiques",
+    "https://francoismathieu.substack.com/p/le-rapport-aaro-2024-quand-les-mathematiques": "https://francoismathieu.substack.com/p/the-aaro-2024-report-when-mathematics",
+}
 WORDS = {
     "fr": set("le la les des du une un dans pour avec sur par que qui est sont cette ces ses aux au ce nous vous mais comme entre leur leurs aussi ne pas elle elles il ils donc lorsque peut être dont sous ainsi".split()),
     "en": set("the a an and of to in for with from that which is are this these those its by as on not be was were they their we you but can would should into about between when where more also".split()),
@@ -130,12 +149,17 @@ def label(l, record):
         code = "und"
     return f'<span class="muted" data-editorial-language="{code}" data-language-basis="{basis}">{h(text)}</span>'
 
-def intro(l, record, row):
+def intro(l, record, row, by_url):
     interface = "PORTAIL" if l == "fr" else "PORTAL"
+    counterpart = by_url.get(RELATED_ORIGINAL.get(record.get("url")))
+    related = ""
+    if counterpart:
+        name = "Article associé par le titre (équivalence non vérifiée)" if l == "fr" else "Related article by title (equivalence unverified)"
+        related = f'<p data-related-original><span>{h(name)} : </span><a href="../{h(counterpart["id"])}/">{title_markup(counterpart)}</a></p>'
     return (f'<section class="intro"><span class="kicker">LUX FEROX / {interface}</span>'
             f'<p class="scope-note" data-original-language>{label(l,row)} · '
             + ("Version originale conservée ; traduction non annoncée." if l == "fr" else "Original text preserved; no translation is claimed.")
-            + f'</p><h1>{title_markup(record)}</h1><p>Substack · François Mathieu</p></section>')
+            + f'</p><h1>{title_markup(record)}</h1><p>Substack · François Mathieu</p>{related}</section>')
 
 class Links(HTMLParser):
     def __init__(self):
@@ -150,8 +174,12 @@ class Links(HTMLParser):
                 self.switch.append(a["href"])
 
 def audit(out, base, rows, books, author):
+    assert body_language({"text":"le la les une dans pour avec cette que qui "*10}) == ("fr","automatic-estimate")
+    assert body_language({"text":"the and of to from with that which these they "*10}) == ("en","automatic-estimate")
+    assert body_language({"text":"the le and la"}) == ("und","unknown")
     # Test the rendered pages, not merely the common generator.
     counts = {"article_pages": 0, "title_languages_reviewed": sum(title_language(x)!="und" for x in rows), "detected_body_languages": 0, "body_language_unknown": 0, "paired_routes_checked": 0}
+    by_url = {row["url"]:row for row in rows}
     for row in rows:
         lang, basis = body_language(row)
         counts["detected_body_languages" if lang != "und" else "body_language_unknown"] += 1
@@ -160,6 +188,9 @@ def audit(out, base, rows, books, author):
             assert 'data-original-language' in page and label(l,row) in page, (l,row["id"])
             if row["coverage"] == "full-text" and lang != "und":
                 assert f'class="substack-article" lang="{lang}"' in page, (l,row["id"])
+            counterpart = by_url.get(RELATED_ORIGINAL.get(row["url"]))
+            if counterpart:
+                assert f'href="../{counterpart["id"]}/"' in page and "data-related-original" in page
             counts["article_pages"] += 1
     for l in ("fr","en"):
         other = "en" if l == "fr" else "fr"
