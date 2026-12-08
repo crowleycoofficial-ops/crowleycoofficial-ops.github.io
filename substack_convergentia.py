@@ -96,6 +96,7 @@ def publish(out,rows,research,books,bibliotheca,passages):
     return data
 
 def render(l,data,d,local):
+    import editorial_language
     fr=l=="fr"; tr=lambda a,b:a if fr else b
     c=data["counts"]; rec={r["id"]:r for r in data["records"]}
     parts=[f'<p class="scope-note">{tr("Les identifiants communs rapprochent des notices sans fusionner les éditions. Les titres identiques sont des candidats à contrôler.","Shared identifiers connect records without merging editions. Identical titles are review candidates.")}</p>',
@@ -107,6 +108,8 @@ def render(l,data,d,local):
         if x["route"]:href=local(d,l+"/"+x["route"])+("#"+x["anchor"] if x["anchor"] else "")
         elif x.get("asset"):href=local(d,x["asset"])
         else:href=x["source"]
+        if x["platform"] == "substack":
+            return f'<a href="{h(href)}">{editorial_language.title_markup(x)}</a> · {editorial_language.label(l,x)}' if href else h(title)
         return f'<a href="{h(href)}">{h(title)}</a> · {h(x["platform"])}' if href else h(title)
     parts.append(f'<section class="section"><h2>{tr("Identifiants partagés","Shared identifiers")}</h2>')
     for group in data["identifier_groups"]:
