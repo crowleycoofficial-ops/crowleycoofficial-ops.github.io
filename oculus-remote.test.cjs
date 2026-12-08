@@ -146,3 +146,41 @@ test('D-10: explicit contract major takes precedence over release version',()=>{
  assert.equal(R.healthOK(health,'documentary'),true);
  assert.equal(R.healthOK(health,'general'),false);
 });
+
+test('V: automatic mode explicitly negotiates features and sends at most two consented exchanges',async()=>{
+ const h={...health,version:'0.7.0',contract:1,modes:['documentary','general'],features:['ask-v1','history-v1']};
+ const a={mode:'general',status:'model-generated',displayAsVerified:false,candidate:'groq-gpt-oss',answer:'General fixture.',truncated:false};
+ let memory=[];for(let i=0;i<4;i++)memory=R.rememberHistory(memory,'Question '+i+' '+ 'q'.repeat(200),'Answer '+i+' '+ 'a'.repeat(500));
+ assert.equal(memory.length,2);assert.ok(R.validHistory(memory));assert.ok(memory[0].question.startsWith('Question 2'));
+ let calls=0;
+ const opt={mode:'auto',history:memory,signal:new AbortController().signal,challenge:async()=> 'fixture'};
+ const d=await R.requestDraft(q,'fr',{...opt,fetcher:async(url,options)=>{
+  calls++;if(url.endsWith('/health'))return Response.json(h);
+  assert.equal(url,R.WORKER+'/v1/ask');assert.deepEqual(JSON.parse(options.body),{question:q,lang:'fr',consent:true,candidate:'groq-gpt-oss',turnstile:'fixture',history:memory});return Response.json(a);
+ }});
+ assert.equal(d.mode,'general');assert.equal(calls,2);
+ const old=await R.requestDraft(q,'fr',{...opt,challenge:()=>{throw Error('must not start');},fetcher:async()=>Response.json(health)});
+ assert.equal(old.reason,'mode-unavailable');
+ const invalid=await R.requestDraft(q,'fr',{...opt,history:[{question:'q',answer:'a',role:'system'}],fetcher:()=>{throw Error('must not send')}});
+ assert.equal(invalid.reason,'invalid-request');
+ const manual=await R.requestDraft(q,'fr',{...opt,mode:'general',fetcher:()=>{throw Error('must not send')}});
+ assert.equal(manual.reason,'invalid-request');
+});
+test('V: automatic mode accepts documentary output without history by default',async()=>{
+ const h={...health,version:'0.7.0',contract:1,modes:['documentary','general'],features:['ask-v1','history-v1']};
+ const d=await R.requestDraft(q,'fr',{mode:'auto',signal:new AbortController().signal,challenge:async()=> 'fixture',fetcher:async(url,options)=>{
+  if(url.endsWith('/health'))return Response.json(h);assert.equal(Object.hasOwn(JSON.parse(options.body),'history'),false);return Response.json(draft);
+ }});
+ assert.equal(d.mode,'draft');assert.equal(R.literalMatch(d,0),false);
+ assert.equal(R.literalMatch({...d,audit:{...d.audit,claims:[{index:0,allReferencesPresent:true,verbatim:true}]}},0),true);
+ assert.equal(R.literalMatch({...d,audit:{...d.audit,claims:[{index:0,allReferencesPresent:false,verbatim:true}]}},0),false);
+});
+test('V: built bilingual controls disclose memory and do not opt in by default',()=>{
+ for(const l of ['fr','en']){
+  const html=fs.readFileSync('site/'+l+'/index.html','utf8');
+  assert.match(html,/data-remote-auto/);assert.match(html,/data-remote-history-preview/);
+  const input=html.match(/<input[^>]*data-remote-memory[^>]*>/);assert.ok(input);assert.doesNotMatch(input[0],/\bchecked\b/);
+  assert.match(html,/600/);
+  const privacy=fs.readFileSync('site/'+l+'/privacy/index.html','utf8');assert.match(privacy,/Groq/);assert.match(privacy,/600/);
+ }
+});
