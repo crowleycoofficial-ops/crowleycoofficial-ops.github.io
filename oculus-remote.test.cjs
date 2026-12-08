@@ -132,3 +132,17 @@ test('general route exposes a fixed server diagnostic and never labels itself dr
 test('canonical source URLs are pinned to the current approved site during migration',()=>{const newOrigin='https://luxferox.eu';const moved={...draft,sources:[{...source,url:newOrigin+'/fr/'+path}]};assert.equal(R.draftOK(moved,'fr',newOrigin),true);assert.equal(R.draftOK(draft,'fr',newOrigin),false);assert.equal(R.draftOK(moved,'fr','https://luxferox.eu.evil.example'),false);assert.equal(R.draftOK({...moved,sources:[{...moved.sources[0],url:newOrigin+'.evil.example/fr/'+path}]},'fr',newOrigin),false);});
 
 test('www migration pins source URLs to www, not apex or spoofed host',()=>{const origin='https://www.luxferox.eu';const moved={...draft,sources:[{...source,url:origin+'/fr/'+path}]};assert.equal(R.draftOK(moved,'fr',origin),true);assert.equal(R.draftOK(draft,'fr',origin),false);assert.equal(R.draftOK(moved,'fr','https://luxferox.eu'),false);assert.equal(R.draftOK(moved,'fr','https://www.luxferox.eu.evil.example'),false);});
+
+test('D-10: explicit contract major takes precedence over release version',()=>{
+ const h={...health,version:'0.8.0',contract:1,modes:['documentary','general']};
+ for(const m of h.modes)assert.equal(R.healthOK(h,m),true);
+ assert.equal(R.healthOK({...h,contract:2},'general'),false);
+ assert.equal(R.healthOK({...h,contract:'1'},'general'),false);
+ assert.equal(R.healthOK({...h,contract:undefined},'general'),false);
+ assert.equal(R.healthOK({...h,modes:['general',7]},'general'),false);
+ assert.equal(R.healthOK({...h,modes:['documentary']},'general'),false);
+ assert.equal(R.healthOK({...h,gatewayReady:false},'general'),false);
+ assert.equal(R.healthOK({...h,version:'0.7.0',contract:undefined},'general'),true);
+ assert.equal(R.healthOK(health,'documentary'),true);
+ assert.equal(R.healthOK(health,'general'),false);
+});
