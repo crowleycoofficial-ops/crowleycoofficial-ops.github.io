@@ -32,8 +32,8 @@ def anchor(l,d,local,route,fr,en,cls=''):
 HOME_FR_PATHS=(
     ('craft','Ateliers','Forge, sellerie, tressage, joaillerie, sculpture…'),
     ('books','Livres','Ouvrages, éditions et versions bilingues'),
-    ('research','Recherche','UAP, agences, cognition, technologies émergentes'),
-    ('technology','Technologies','Cryptographie, IA, systèmes, MINERS…'),
+    ('research','Recherche','Phénomènes aérospatiaux non identifiés (UAP), agences, cognition et technologies émergentes'),
+    ('technology','Technologies','Cryptographie, intelligence artificielle et veille documentaire (MINERS)'),
     ('archives','Archives','Documents, corpus, rapports et sources'),
     ('about','À propos','Parcours, méthodes et contacts'),
 )
@@ -42,8 +42,8 @@ HOME_FR_BOOKS=('daemon','agency-wars','blood-to-spectacle','rocket-beast-complex
 HOME_EN_PATHS=(
     ('craft','Workshops','Forging, saddlery, braiding, jewellery, sculpture…'),
     ('books','Books','Books, editions and bilingual versions'),
-    ('research','Research','UAP, agencies, cognition, emerging technologies'),
-    ('technology','Technology','Cryptography, AI, systems, MINERS…'),
+    ('research','Research','Unidentified anomalous phenomena (UAP), agencies, cognition and emerging technologies'),
+    ('technology','Technology','Cryptography, artificial intelligence and documentary monitoring (MINERS)'),
     ('archives','Archives','Documents, corpora, reports and sources'),
     ('about','About','Background, methods and contact'),
 )
