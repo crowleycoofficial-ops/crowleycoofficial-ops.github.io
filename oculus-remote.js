@@ -188,7 +188,7 @@ function mount(el,lang){
    draft:tr('3/3 · Synthèse documentaire en cours…','3/3 · Documentary synthesis…'),
    general:tr('3/3 · Interrogation générale de GPT-OSS-120B…','3/3 · GPT-OSS-120B general inference…'),
    ask:tr('3/3 · Sélection des connaissances et réponse…','3/3 · Selecting knowledge and answering…'),
-   received:mode==='general'?tr('Réponse reçue.','Response received.'):tr('Réponse reçue et références contrôlées.','Response received and references checked.')
+   received:mode!=='documentary'?tr('Réponse reçue.','Response received.'):tr('Réponse reçue et références contrôlées.','Response received and references checked.')
   };
   const data=await requestDraft(q,lang,{signal,mode,history:mode==='auto'&&memory?.checked?history:[],challenge:token,progress:s=>{if(id===epoch)status.textContent=stages[s]||'';}});
   if(id!==epoch||signal.aborted)return;
@@ -197,7 +197,7 @@ function mount(el,lang){
   if(data.mode==='draft'||data.mode==='general'){if(mode==='auto'&&memory?.checked){history=rememberHistory(history,q,data.mode==='general'?data.answer:data.claims.map(c=>c.text).join(' '));updateMemory();}render(data);status.textContent=tr('Réponse disponible.','Answer available.');}
   else {
    const messages={
-    'insufficient-evidence':tr('Aucune source pertinente. Utilise le mode général.','No relevant source. Use general mode.'),
+    'insufficient-evidence':tr('Aucune source pertinente pour une synthèse documentaire. Le mode général ne vérifie pas les sources.','No relevant source for a documentary synthesis. General mode does not verify sources.'),
     'mode-unavailable':tr('Ce mode n’est pas encore déployé sur la passerelle.','This mode is not yet deployed on the gateway.'),
     'abstention':tr('Le modèle ne peut pas étayer une synthèse avec les sources disponibles.','The model cannot substantiate a synthesis with the available sources.'),
     'quota':tr('Quota gratuit atteint. Aucun nouvel appel automatique.','Free quota reached. No automatic retry.'),
