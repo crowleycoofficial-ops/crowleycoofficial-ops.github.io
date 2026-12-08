@@ -24,7 +24,7 @@ def routes(data):
 def render_index(l,data,d,local):
     fr=l=='fr'
     cards=''.join(f'<article class="card"><span class="kicker">{h(x["id"])}</span><h2><a href="{h(local(d,l+"/"+INDEX+"/"+x["slug"]))}">{h(x["title"][l])}</a></h2><p>{h(x["summary"][l])}</p></article>' for x in data['dossiers'])
-    return f'<section class="section"><p class="scope-note">{h(data["scope"][l])}</p><p><strong>{len(data["dossiers"])} {"dossiers bilingues" if fr else "bilingual dossiers"}</strong></p><div class="grid">{cards}</div><p><a href="{h(local(d,"craft-heritage-audit.json"))}">{"Rapport d’audit structurel (JSON)" if fr else "Structural audit report (JSON)"} ↗</a></p><p><a href="{h(local(d,l+"/craft/profile"))}">{"Parcours professionnel" if fr else "Professional background"} ↗</a></p></section>'
+    return f'<section class="section"><p><strong>{len(data["dossiers"])} {"dossiers bilingues" if fr else "bilingual dossiers"}</strong></p><div class="grid">{cards}</div><p><a href="{h(local(d,"craft-heritage-audit.json"))}">{"Rapport d’audit structurel (JSON)" if fr else "Structural audit report (JSON)"} ↗</a></p><p><a href="{h(local(d,l+"/craft/profile"))}">{"Parcours professionnel" if fr else "Professional background"} ↗</a></p></section>'
 
 def render(l,x,d,local):
     fr=l=='fr'
