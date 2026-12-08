@@ -1,5 +1,6 @@
 """Documentary indexing of public author-approved articles; no evidence promotion."""
 import hashlib
+import editorial_language
 import json
 import re
 import unicodedata
@@ -89,7 +90,7 @@ def render_index(l,rows,d,local):
     cards=[]
     for x in rows:
         labels=" · ".join(TOPICS[k][0 if fr else 1] for k in x["topics"])
-        cards.append(f'<article class="card" data-editorial-id="{x["id"]}" data-topics="{h(" ".join(x["topics"]))}"><span class="kicker">{h(x["date"])} · {h(labels)}</span><h2><a href="{h(local(d,l+"/"+x["route"]))}">{h(x["title"])}</a></h2><p>{h(x["description"])}</p><p class="muted">{("Texte intégral" if fr else "Full text") if x["coverage"]=="full-text" else ("Notice" if fr else "Record")}</p></article>')
+        cards.append(f'<article class="card" data-editorial-id="{x["id"]}" data-topics="{h(" ".join(x["topics"]))}"><span class="kicker">{h(x["date"])} · {h(labels)}</span><h2><a href="{h(local(d,l+"/"+x["route"]))}">{editorial_language.title_markup(x)}</a></h2><p>{editorial_language.label(l,x)}</p><p>{h(x["description"])}</p><p class="muted">{("Texte intégral" if fr else "Full text") if x["coverage"]=="full-text" else ("Notice" if fr else "Record")}</p></article>')
     return f'<section class="section" data-editorial-search data-index="{h(local(d,"substack-corpus.json"))}"><label for="editorial-q">{"Recherche plein texte" if fr else "Full-text search"}</label><input id="editorial-q" type="search" data-editorial-query><label for="editorial-topic">{"Thème" if fr else "Topic"}</label><select id="editorial-topic" data-editorial-topic>{options}</select><p role="status" data-editorial-status>{len(rows)} {"articles" if fr else "articles"}</p><div class="grid">{"".join(cards)}</div></section><script defer src="{h(local(d,"substack-search.js"))}"></script>'
 def related(l,x,d,local,research,books):
     fr=l=="fr"; parts=[]
