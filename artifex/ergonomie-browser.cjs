@@ -16,7 +16,8 @@ module.exports=async function ergonomie(browser,base){
      const data=await page.evaluate(()=>{
       const doc=document.documentElement;
       const main=document.querySelector('main');
-      return {viewport:doc.clientWidth,scrollWidth:doc.scrollWidth,mainWidth:main?.clientWidth,mainScroll:main?.scrollWidth};
+      const offenders=[...main.querySelectorAll('*')].map(e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right),width:Math.round(e.getBoundingClientRect().width)})).filter(e=>e.right>doc.clientWidth+1&&e.width>0).slice(0,12);
+      return {viewport:doc.clientWidth,scrollWidth:doc.scrollWidth,mainWidth:main?.clientWidth,mainScroll:main?.scrollWidth,offenders};
      });
      assert.ok(data.scrollWidth<=data.viewport+1,lang+'/'+route+' reflow '+width+' '+JSON.stringify(data));
      evidence.push({lang,route,width,...data});
