@@ -1,5 +1,6 @@
 """Public Substack bibliographic ingestion. Never fetch authenticated content."""
 import hashlib
+import editorial_language
 import json
 import pathlib
 import re
@@ -190,12 +191,14 @@ def render_index(l, records, d, local):
         return text + f'<p>{"Aucune notice synchronisée pour le moment." if fr else "No synchronized records yet."}</p>'
     text += '<section class="section"><div class="grid">'
     for x in records:
-        text += f'<article class="card"><span class="kicker">SUBSTACK · {h(x["date"])}</span><h2><a href="{h(local(d,l+"/"+route(x)))}">{h(x["title"])}</a></h2><p>{h(x["description"])}</p></article>'
+        text += f'<article class="card"><span class="kicker">SUBSTACK · {h(x["date"])}</span><h2><a href="{h(local(d,l+"/"+route(x)))}">{editorial_language.title_markup(x)}</a></h2><p>{editorial_language.label(l,x)}</p><p>{h(x["description"])}</p></article>'
     return text+'</div></section>'
 
-def render_article(l, article, d, local, full=None):
+def render_article(l, article, d, local, full=None, row=None):
     fr = l == "fr"
-    body = ('<div class="substack-article">'+full+'</div>') if full is not None else f'<p>{h(article["description"])}</p>'
+    language, _ = editorial_language.body_language(row or article)
+    attr = f' lang="{language}"' if language != "und" else ''
+    body = (f'<div class="substack-article"{attr}>'+full+'</div>') if full is not None else f'<p>{h(article["description"])}</p>'
     scope = ("Article intégral issu de l’export public de l’auteur." if fr else "Full article from the author’s public export.") if full is not None else ("Notice éditoriale ; extrait dans sa langue originale." if fr else "Editorial record; excerpt in its original language.")
     correction=""
     if article["id"]=="substack-e6a5a63c376ff510e4d4":

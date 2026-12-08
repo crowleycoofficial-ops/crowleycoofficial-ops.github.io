@@ -164,6 +164,7 @@ def publish(root,out,rows):
     print("BIBLIOTHECA:",len(nodes),"nodes;",len(edges),"typed edges")
     return result
 def render(l,data,d,local):
+    import editorial_language
     fr=l=="fr"; nodes={n["id"]:n for n in data["nodes"]}; inbound={}
     for e in data["edges"]:inbound.setdefault(e["to"],set()).add(e["from"])
     refs=[n for n in nodes.values() if n.get("urls")]
@@ -173,7 +174,7 @@ def render(l,data,d,local):
     parts.append('<section class="section"><label for="filter">'+("Filtrer les références" if fr else "Filter references")+'</label><input id="filter" type="search" data-filter><div class="grid">')
     for n in refs:
         v=n["verification"]; state=v["state"]; title=v.get("title") or n["id"] if not n["id"].startswith("url:") else v.get("title") or n["urls"][0]
-        back=" · ".join(f'<a href="{h(local(d,l+"/"+nodes[a]["route"]))}">{h(nodes[a]["title"])}</a>' for a in sorted(inbound.get(n["id"],[])) if nodes[a]["kind"]=="article")
+        back=" · ".join(f'<a href="{h(local(d,l+"/"+nodes[a]["route"]))}">{editorial_language.title_markup(nodes[a])}</a> · {editorial_language.label(l,nodes[a])}' for a in sorted(inbound.get(n["id"],[])) if nodes[a]["kind"]=="article")
         copies="".join(f'<p><a href="{h(local(d,a["path"]))}">{"PDF archivé" if fr else "Archived PDF"} · {h(a["title"])}</a></p>' for a in n.get("archived_documents",[]))
         parts.append(f'<article class="card"><span class="kicker">{h(n["kind"])} · {h(labels.get(state,(state,state))[0 if fr else 1])}</span><h2><a href="{h(n["urls"][0])}">{h(title)}</a></h2>{copies}<p>{back}</p></article>')
     return "".join(parts)+"</div></section>"
