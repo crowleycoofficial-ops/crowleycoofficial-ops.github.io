@@ -104,7 +104,7 @@ const base='http://127.0.0.1:8768/';
    assert.equal(await fold.count(),1);
    assert.equal(await fold.evaluate(e=>e.open),false);
    assert.equal(await panel.locator('[data-oculus-form]').isVisible(),false);
-   await fold.locator('summary').click();
+   await fold.locator(':scope > summary').click();
    assert.equal(await fold.evaluate(e=>e.open),true);
   }
   await panel.locator('[data-oculus-form] button').waitFor();
@@ -218,8 +218,8 @@ const base='http://127.0.0.1:8768/';
    {
     const fold=p.locator('.home-fr-dialogue-fold');
     assert.equal(await fold.count(),1);
-    assert.equal(await fold.locator('summary').isVisible(),true);
-    await fold.locator('summary').click();
+    assert.equal(await fold.locator(':scope > summary').isVisible(),true);
+    await fold.locator(':scope > summary').click();
     assert.equal(await p.locator('[data-oculus-form]').isHidden(),true);
     assert.equal(await p.locator('[data-oculus-clear]').isHidden(),true);
    }
@@ -237,12 +237,12 @@ const base='http://127.0.0.1:8768/';
  const desktop=await ctx.newPage();desktop.on('pageerror',e=>errors.push(String(e)));
  await desktop.setViewportSize({width:1440,height:1000});
  await desktop.goto(base+'fr/');
- await desktop.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
  await desktop.locator('[data-oculus]').screenshot({path:'validatio-output/oculus-desktop.png',animations:'disabled'});
  const desktopFold=desktop.locator('.home-fr-dialogue-fold');
  assert.equal(await desktopFold.evaluate(e=>e.open),false);
- await desktopFold.locator('summary').click();
+ await desktopFold.locator(':scope > summary').click();
  assert.equal(await desktopFold.evaluate(e=>e.open),true);
+ await desktop.waitForFunction(()=>!document.querySelector('[data-oculus-form] button').disabled);
  await desktop.locator('#oculus-question').fill('les labs fonctionne ?');
  await desktop.locator('[data-oculus-form] button').click();
  await desktop.locator('[data-oculus-answer] a').waitFor();
