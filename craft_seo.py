@@ -2,7 +2,7 @@
 import museum_ui
 import hashlib,io,re,unicodedata
 from html import escape as h
-from commercia import contact_actions
+from commercia import contact_actions, availability, enquiry_routes
 from PIL import Image,ImageOps
 import portfolio_packs
 
@@ -118,4 +118,4 @@ def contact(l,author,d,local):
     service_section = f'<h2>{"Domaines documentés" if fr else "Documented craft fields"}</h2><ul>{links}</ul><h2>{"Modalités de contact" if fr else "Contact arrangements"}</h2><p>{h(area)}</p>'
     # Public email explicitly supplied by the owner; external profiles are secondary.
     profile_url=next(x['url'] for x in author['links'] if x['id']=='facebook')
-    return f'<section class="section">{contact_actions(l,d,local)}<p>{h(p)}</p>{service_section}<p>{"Pour une demande documentaire, indiquez la page ou la réalisation concernée." if fr else "For documentary enquiries, identify the relevant page or work."}</p><a class="button" href="{h(profile_url)}">{"Profil public — contact" if fr else "Public profile — contact"} ↗</a><p class="muted">{"Pas d’accueil du public au domicile." if fr else "No public access at the home address."}</p></section>'
+    return f'<section class="section">{availability(l)}{contact_actions(l,d,local)}<p>{h(p)}</p><p><a href="{h(profile_url)}">Facebook · Lux Ferox ↗</a></p><p class="muted">{"Pas d’accueil du public au domicile." if fr else "No public access at the home address."}</p></section>'+enquiry_routes(l,d,local)+f'<section class="section">{service_section}</section>'
