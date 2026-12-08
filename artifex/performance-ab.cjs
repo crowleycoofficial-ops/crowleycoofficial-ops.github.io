@@ -48,6 +48,8 @@ async function sample(page,base,lang){
  const servers={baseline:await server('baseline'),candidate:await server('candidate')};
  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
  const results=[];
+ const gallery=[];
+ const fontImports=[...fs.readFileSync(path.join(root,'style.css'),'utf8').matchAll(/@import\s+url\(['"]?([^'"\)]+)['"]?\)/g)].map(m=>m[1]);
  try{
   for(const profile of profiles)for(const lang of ['fr','en'])for(let run=1;run<=3;run++)for(const variant of (run%2?['baseline','candidate']:['candidate','baseline'])){
    const ctx=await browser.newContext({viewport:profile.viewport,deviceScaleFactor:1,reducedMotion:'reduce'});
@@ -66,7 +68,10 @@ async function sample(page,base,lang){
     for(const cache of ['cold','warm']){
      const data=await sample(page,servers[variant].url,lang);
      data.deferred_paths=data.deferred_paths.filter(x=>deferred.includes(x));
-     if(variant==='candidate')assert.equal(data.deferred_paths.length,0,'Optional data fetched before opening');
+     if(variant==='candidate'){
+      assert.equal(data.deferred_paths.length,0,'Optional data fetched before opening');
+      assert.ok(!data.resources.some(r=>/\/master\/.*\.(glb|gltf)$/.test(r.path)),'3D loaded before activation');
+     }
      results.push({profile:profile.name,lang,run,variant,cache,...data});
     }
     if(variant==='candidate'){
@@ -80,13 +85,23 @@ async function sample(page,base,lang){
     }
    }finally{await ctx.close();}
   }
+  for(const lang of ['fr','en']){
+   const ctx=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
+   try{
+    const page=await ctx.newPage(),cdp=await ctx.newCDPSession(page);await cdp.send('Network.enable');await cdp.send('Network.setBlockedURLs',{urls:['https://*']});
+    await page.goto(servers.candidate.url+lang+'/craft/gallery/whipmaking/',{waitUntil:'load'});
+    const images=await page.locator('[data-portfolio-record] img').evaluateAll(ns=>ns.map(n=>({loading:n.getAttribute('loading'),width:Number(n.getAttribute('width')),height:Number(n.getAttribute('height'))})));
+    assert.ok(images.length>0&&images[0].loading==='eager'&&images.slice(1).every(i=>i.loading==='lazy')&&images.every(i=>i.width>0&&i.height>0),'Gallery loading/dimension contract');
+    gallery.push({lang,images:images.length,eager:images.filter(i=>i.loading==='eager').length,lazy:images.filter(i=>i.loading==='lazy').length,dimensions:images.filter(i=>i.width>0&&i.height>0).length});
+   }finally{await ctx.close();}
+  }
   const metrics=['ttfb_ms','fcp_ms','lcp_ms','cls','domcontentloaded_ms','load_ms','settled_ms','same_origin_transfer_bytes','same_origin_decoded_bytes'];
   const groups=[];
   for(const p of profiles)for(const lang of ['fr','en'])for(const cache of ['cold','warm'])for(const variant of ['baseline','candidate']){
    const rows=results.filter(r=>r.profile===p.name&&r.lang===lang&&r.cache===cache&&r.variant===variant);
    groups.push({profile:p.name,lang,cache,variant,samples:rows.length,medians:Object.fromEntries(metrics.map(k=>[k,median(rows.map(r=>r[k]))])),initial_optional_requests:rows.map(r=>r.deferred_paths.length)});
   }
-  fs.writeFileSync(output,JSON.stringify({scope:'localhost uncompressed HTTP, identical generated pages, baseline guide replacement only; third-party HTTPS blocked; synthetic emulation, not real user metrics. INP not measured.',browser:browser.version(),profiles,groups,results},null,2));
+  fs.writeFileSync(output,JSON.stringify({scope:'localhost uncompressed HTTP, identical generated pages, baseline guide replacement only; third-party HTTPS blocked; synthetic emulation, not real user metrics. INP not measured.',browser:browser.version(),profiles,fontImports,gallery,groups,results},null,2));
   console.log('PERFORMANCE_AB_PASS',JSON.stringify(groups));
  }finally{await browser.close();for(const x of Object.values(servers))x.s.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
