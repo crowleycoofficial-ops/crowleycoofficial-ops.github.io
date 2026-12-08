@@ -57,13 +57,28 @@ def render(l,s,d,local):
         raise ValueError(s)
     return title,desc,body
 
-def audit(out,urls,base):
+def audit(out,urls,base,books=None):
     for l in ('fr','en'):
         for route in ROUTES:
             target=out/l/route/'index.html'
             assert target.is_file() and base+l+'/'+route+'/' in urls
         contact=(out/l/'craft/contact/index.html').read_text(encoding='utf-8')
         assert 'mailto:'+EMAIL in contact
+        assert contact.index('data-craft-availability') < contact.index('mailto:'+EMAIL), (l,'availability before contact')
+        assert all(f'data-enquiry-kind="{kind}"' in contact for kind in ('documentary','press','rights'))
+        assert 'id="press"' in contact
+        for route in ('about','research'):
+            page=(out/l/route/'index.html').read_text(encoding='utf-8')
+            assert 'craft/contact/#press' in page or 'craft/contact#press' in page,(l,route,'press access')
+        for book in books or []:
+            page=(out/l/'books'/book['slug']/'index.html').read_text(encoding='utf-8')
+            urls_expected=[e['amazon'] for entry in book['editions'].values() for e in [entry,*entry.get('additional_formats',[])] if e.get('amazon')]
+            urls_expected.extend(a['url'] for a in book.get('unassigned_amazon',[]))
+            assert 'id="editions"' in page
+            assert ('data-book-purchase' in page)==bool(urls_expected)
+            if urls_expected:
+                assert 'href="#editions"' in page
+                assert all(h(u) in page for u in urls_expected), (l,book['slug'],'existing edition links preserved')
         short=(out/l/'craft/whipmaking/atelier/index.html').read_text(encoding='utf-8')
         long=(out/l/'craft/whipmaking/index.html').read_text(encoding='utf-8')
         assert len(short)<len(long)/2 and 'mailto:'+EMAIL in short
