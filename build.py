@@ -13,6 +13,7 @@ import craft_heritage
 import book_pages
 import note_pages
 import substack_pages
+import editorial_language
 import substack_full
 import substack_index
 import substack_media
@@ -141,7 +142,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
 def external_links(l,groups):
  fr=l=='fr'
  items=[x for x in author['links'] if x['group'] in groups]
- return '<div class="grid">'+''.join(f'<article class="card"><h2><a href="{h(x["url"])}">{h(x["label"])}</a></h2><p>{h(x["description"][l])}</p></article>' for x in items)+'</div>'
+ return '<div class="grid">'+''.join(f'<article class="card"><h2><a href="{h(x["url"])}">{h("Substack — profile" if l=="en" and x["id"]=="substack-profile" else x["label"])}</a></h2><p>{h(x["description"][l])}</p></article>' for x in items)+'</div>'
 def external_section(l,groups,title):
  return f'<section class="section"><h2>{h(title)}</h2>{external_links(l,groups)}</section>'
 def intro(l,title,desc):return f'<section class="intro"><span class="kicker">LUX FEROX / {"PORTAIL" if l=="fr" else "PORTAL"}</span><h1>{h(title)}</h1><p>{h(desc)}</p></section>'
@@ -269,7 +270,7 @@ for l in langs:
   schema['mainEntity']['keywords']=[substack_index.TOPICS[k][0 if fr else 1] for k in row['topics']]
   schema['mainEntity']['mentions']=[{'@type':'CreativeWork','url':ref['url']} for ref in row['references'] if ref['kind'] in ('doi','zenodo','ssrn','arxiv')]
   schema['relatedLink']=[url(l,'notes/substack/bibliotheca'),*[url(l,'books/'+slug) for slug in row['related_books']]]
-  page(l,s,title,desc,intro(l,title,'Substack · François Mathieu')+substack_pages.render_article(l,article,d,local,substack_media.rewrite(substack_bodies.get(article['id']),substack_media_map,d,local))+substack_index.related(l,row,d,local,research,data['books'])+substack_propagatio.article_topics(l,row,substack_topics,d,local),[schema])
+  page(l,s,title,desc,editorial_language.intro(l,article,row)+substack_pages.render_article(l,article,d,local,substack_media.rewrite(substack_bodies.get(article['id']),substack_media_map,d,local),row=row)+substack_index.related(l,row,d,local,research,data['books'])+substack_propagatio.article_topics(l,row,substack_topics,d,local),[schema])
   # Both interfaces show the same original article; prefer the original publisher as canonical.
   target=d/'index.html'; markup=target.read_text(encoding='utf-8')
   markup=markup.replace(f'<link rel="canonical" href="{h(url(l,s))}">',f'<link rel="canonical" href="{h(article["url"])}">')
@@ -318,6 +319,7 @@ public_facade.audit(out)
 for l in langs:quaestio.publish(l,out,urls,base,public_index,assistant_corpus,library_index,archiva_catalogue_data)
 substack_propagatio.audit(out,base,substack_rows,substack_topics)
 substack_perfectio.audit(root,out,substack_bodies)
+editorial_language.audit(out,base,substack_rows,data['books'],author)
 if os.environ.get('OCULUS_DENSE_INDEX'):
  import oculus_dense_release
  oculus_dense_release.install(out,os.environ['OCULUS_DENSE_INDEX'])
