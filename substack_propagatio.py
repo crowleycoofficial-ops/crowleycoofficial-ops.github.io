@@ -7,6 +7,7 @@ import xml.etree.ElementTree as ET
 from html import escape as h
 from datetime import date
 import substack_index
+import editorial_language
 import substack_pages
 
 ROOT="notes/substack"
@@ -63,7 +64,7 @@ def feed_links(l,d,local):
 def cards(l,rows,d,local,limit=None):
     rows=recent(rows)
     if limit is not None:rows=rows[:limit]
-    return '<ul>'+''.join(f'<li><a href="{h(local(d,l+"/"+x["route"]))}">{h(x["title"])}</a> <span class="muted">{h(x["date"])}</span><p>{h(x["description"])}</p></li>' for x in rows)+'</ul>'
+    return '<ul>'+''.join(f'<li><a href="{h(local(d,l+"/"+x["route"]))}">{editorial_language.title_markup(x)}</a> <span class="muted">{h(x["date"])}</span> · {editorial_language.label(l,x)}<p>{h(x["description"])}</p></li>' for x in rows)+'</ul>'
 def latest(l,rows,d,local):
     if not rows:return ""
     return f'<section class="section"><h2>{"Derniers articles" if l=="fr" else "Latest publications"}</h2>'+cards(l,rows,d,local,3)+f'<p><a class="button ghost" href="{h(local(d,l+"/"+ROOT))}">{"Toutes les publications" if l=="fr" else "All publications"}</a></p></section>'
