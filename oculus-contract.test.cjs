@@ -61,3 +61,22 @@ test('actual local failures never pass validators: invalid request, quota, provi
   const res=await f.post(route,q),d=await res.json();assert.equal(res.status,status,scenario);assert.equal(d.mode,'local');assert.equal(d.reason,reason);assert.equal(R.generalOK(d),false);assert.equal(R.draftOK(d,'fr'),false);assert.equal(f.calls(),count);
  }
 });
+
+test('V: automatic negotiation, bounded memory and strict source abstention across both repositories',async()=>{
+ const f=await fixture(),h=await f.dispatch('/health').then(r=>r.json());
+ const capable=R.healthOK(h,'auto');
+ if(process.env.OCULUS_REQUIRE_ASK==='1')assert.equal(capable,true,'staged backend must advertise ask-v1/history-v1');
+ const ask=(q,history=[])=>R.requestDraft(q,'en',{mode:'auto',history,signal:new AbortController().signal,challenge:async()=> 'fixture',fetcher:(u,o)=>f.dispatch(new URL(u).pathname,o)});
+ if(!capable){
+  assert.equal((await ask('What is a banana?')).reason,'mode-unavailable');assert.equal(f.calls(),0);return;
+ }
+ f.answer('A banana is a fruit.');
+ const a=await ask('What is a banana?',[{question:'What is a fruit?',answer:'A botanical structure.'}]);
+ assert.equal(R.generalOK(a),true,JSON.stringify(a));assert.equal(f.calls(),1);
+ f.doc('LF-NOT-013-2','en');
+ const d=await ask('LF-NOT-013-2');
+ assert.equal(R.draftOK(d,'en','https://crowleycoofficial-ops.github.io'),true,JSON.stringify(d));assert.equal(f.calls(),2);
+ const absent=await ask('LF-NOT-999-999');assert.equal(absent.reason,'insufficient-evidence');assert.equal(f.calls(),2);
+ const follow=await ask('Why?',[{question:'LF-NOT-013-2',answer:'Earlier context, not evidence.'}]);
+ assert.equal(R.draftOK(follow,'en','https://crowleycoofficial-ops.github.io'),true,JSON.stringify(follow));assert.equal(f.calls(),3);
+});
