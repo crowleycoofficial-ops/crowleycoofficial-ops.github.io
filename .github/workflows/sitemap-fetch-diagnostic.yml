@@ -1,0 +1,50 @@
+name: Sitemap public fetch diagnostic
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/sitemap-fetch-diagnostic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Fetch and parse public sitemap without cache-busting query
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, tempfile, pathlib, xml.etree.ElementTree as ET, socket, hashlib
+          ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+          canonical = 'https://www.luxferox.eu/'
+          for host in ['www.luxferox.eu','luxferox.eu']:
+              try:
+                  print('DNS',host, sorted({x[4][0] for x in socket.getaddrinfo(host,443,type=socket.SOCK_STREAM)}))
+              except OSError as e:
+                  print('DNS_ERROR',host,str(e))
+          cases = [
+              ('www',canonical+'sitemap.xml','SitemapDiagnostic/1.0',[]),
+              ('crawler-ua',canonical+'sitemap.xml','Googlebot',[]),
+              ('apex','https://luxferox.eu/sitemap.xml','SitemapDiagnostic/1.0',[]),
+              ('http','http://www.luxferox.eu/sitemap.xml','SitemapDiagnostic/1.0',[]),
+              ('robots',canonical+'robots.txt','SitemapDiagnostic/1.0',[]),
+              ('ipv4',canonical+'sitemap.xml','SitemapDiagnostic/1.0',['-4']),
+              ('ipv6',canonical+'sitemap.xml','SitemapDiagnostic/1.0',['-6']),
+          ]
+          for name,url,agent,flags in cases:
+              with tempfile.TemporaryDirectory() as d:
+                  body=pathlib.Path(d)/'body'; headers=pathlib.Path(d)/'headers'
+                  p=subprocess.run(['curl','-sS','--compressed','--connect-timeout','8','--max-time','15','--max-redirs','5','--max-filesize','52428800','-L','-A',agent,'-D',str(headers),'-o',str(body),'-w','%{http_code} %{content_type} %{url_effective}',*flags,url],capture_output=True,text=True)
+                  result={'case':name,'curl_exit':p.returncode,'response':p.stdout,'error':p.stderr[:250]}
+                  if headers.exists():
+                      result['headers']=[line for line in headers.read_text(errors='replace').splitlines() if line.lower().startswith(('http/','location:','content-type:','content-encoding:','x-robots-tag:','cache-control:','cf-mitigated:','server:'))]
+                  if body.exists():
+                      data=body.read_bytes(); result['bytes']=len(data); result['sha256']=hashlib.sha256(data).hexdigest()
+                      if name=='robots': result['robots']=data.decode('utf-8',errors='replace')[:1000]
+                      else:
+                          try:
+                              root=ET.fromstring(data); locs=[e.text for e in root.findall(ns+'url/'+ns+'loc')]
+                              result.update(root=root.tag,urls=len(locs),unique=len(set(locs)),foreign=sum(not (u or '').startswith(canonical) for u in locs),images=len(root.findall('.//{http://www.google.com/schemas/sitemap-image/1.1}image')))
+                          except ET.ParseError as e: result['xml_error']=str(e)
+                  print('SITEMAP_FETCH '+json.dumps(result,ensure_ascii=True))
+          PY
