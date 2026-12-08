@@ -168,7 +168,7 @@ def home(l,d,local,author,motto,craft,books,oculus,illustration):
     activity=(
         f'<aside class="home-fr-now" aria-labelledby="home-fr-now-title"><h2 id="home-fr-now-title">{t(10)}</h2><ul>'
         f'<li>{link("miners","MINERS v22.0 — MAGNUM OPUS")}</li>'
-        f'<li>{link("books/daemon","DÆMON v1.5 — Finalisation")}</li>'
+        f'<li>{link("books/daemon",tr(l,"DÆMON v1.5 — Finalisation","DÆMON v1.5 — Finalization"))}</li>'
         f'<li>{link("archives",tr(l,"ARCHIVA — Acquisition des corpus","ARCHIVA — Corpus acquisition"))}</li>'
         f'<li>{h(tr(l,"Site — Optimisation & contenu (FR/EN)","Website — Optimisation & content (FR/EN)"))}</li></ul></aside>'
     )
