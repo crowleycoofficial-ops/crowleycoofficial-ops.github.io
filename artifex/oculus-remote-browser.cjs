@@ -79,6 +79,17 @@ const path=require('node:path');
   assert.equal(await page.locator('#markdown-fixture li').count(),2);
   assert.equal(await page.locator('#markdown-fixture img,#markdown-fixture a,#markdown-fixture script').count(),0);
   assert.match(await page.locator('#markdown-fixture').textContent(),/javascript:alert/);
+  await page.evaluate(text=>{const box=document.createElement('div');box.id='markdown-table-fixture';box.className='oculus-general-answer';document.body.append(box);window.OculusRemote.renderMarkdown(box,text);},"| Aspect | IA extractive | IA générative |\n\\| --- | :---: | ---: |\n\\| **Objet** | Extraire<br>Classer | Générer \\| reformuler |\n| Limite | <b>Texte</b> | Sans HTML |\n\nAprès le tableau.\n\n```\n| A | B |\n| --- | --- |\n```");
+  assert.equal(await page.locator('#markdown-table-fixture table').count(),1);
+  assert.equal(await page.locator('#markdown-table-fixture th[scope="col"]').count(),3);
+  assert.equal(await page.locator('#markdown-table-fixture tbody tr').count(),2);
+  assert.equal(await page.locator('#markdown-table-fixture td strong').textContent(),'Objet');
+  assert.equal(await page.locator('#markdown-table-fixture td br').count(),1);
+  assert.equal(await page.locator('#markdown-table-fixture tbody tr').first().locator('td').last().textContent(),'Générer | reformuler');
+  assert.equal(await page.locator('#markdown-table-fixture td b').count(),0);
+  assert.equal(await page.locator('#markdown-table-fixture tbody tr').last().locator('td').nth(1).textContent(),'<b>Texte</b>');
+  assert.equal(await page.locator('#markdown-table-fixture p').textContent(),'Après le tableau.');
+  assert.match(await page.locator('#markdown-table-fixture pre').textContent(),/\| A \| B \|/);
   console.log('OCULUS_REMOTE_BROWSER_PASS '+JSON.stringify({rendered:2,general:true,rejected:4,posts,asyncScriptLoads:scripts,ready3857Regression:true,liveProviderCalls:0}));
  }finally{await browser.close();}
 })().catch(e=>{console.error(e.message);process.exitCode=1;});

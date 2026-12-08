@@ -1583,3 +1583,11 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 [data-remote-debug]{margin:.6rem 0;overflow-wrap:anywhere}
 [data-remote-debug] code{font-size:.75rem}
 [data-remote-read]{margin-top:.6rem}
+
+/* Bounded Markdown tables for OCULUS general answers. */
+.oculus-general-answer .oculus-table-scroll{max-width:100%;overflow-x:auto;margin:.65rem 0}
+.oculus-general-answer .oculus-answer-table{border-collapse:collapse;width:100%;min-width:16rem;font-size:.92em;line-height:1.45}
+.oculus-general-answer .oculus-answer-table th,.oculus-general-answer .oculus-answer-table td{border:1px solid #536674;padding:.45rem .6rem;vertical-align:top;text-align:left;overflow-wrap:anywhere;min-width:5rem}
+.oculus-general-answer .oculus-answer-table th{background:#15232c;color:#bcefff}
+.oculus-general-answer .oculus-answer-table .oculus-table-center{text-align:center}
+.oculus-general-answer .oculus-answer-table .oculus-table-right{text-align:right}
