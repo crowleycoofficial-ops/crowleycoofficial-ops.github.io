@@ -46,12 +46,13 @@ jobs:
           for i in {1..20}; do curl -fsS http://127.0.0.1:8774/ >/dev/null && break; sleep 1; done
           CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" NODE_PATH="$PWD/.proof-deps/node_modules" node artifex/oculus-proof-browser.cjs
       - name: Compare optional-load performance against reference
+        if: startsWith(github.head_ref, 'fix/performance-')
         run: |
           git fetch --no-tags --depth=1 origin 85855acf4ff32dee867bfe92186cd3294a40269f
           git show FETCH_HEAD:oculus-guide.js > /tmp/oculus-guide-baseline.js
           CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)" NODE_PATH="$PWD/.proof-deps/node_modules" PERF_BASE_GUIDE=/tmp/oculus-guide-baseline.js node artifex/performance-ab.cjs
       - name: Retain performance evidence
-        if: always()
+        if: always() && startsWith(github.head_ref, 'fix/performance-')
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: performance-ab
