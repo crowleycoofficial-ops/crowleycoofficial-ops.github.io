@@ -16,9 +16,11 @@ jobs:
         include:
           - backend_ref: main
             require_v1: '0'
+            require_ask: '0'
           # Bootstrap: exact candidate with explicit v1, remove after backend integration.
-          - backend_ref: a217d177e3f58c6bc2f7987a58d926d3d9f3353d
+          - backend_ref: 6819afb1c96851a03591a4ef5b1d9501881105cd
             require_v1: '1'
+            require_ask: '1'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -37,6 +39,7 @@ jobs:
         working-directory: frontend
         env:
           OCULUS_REQUIRE_V1: ${{ matrix.require_v1 }}
+          OCULUS_REQUIRE_ASK: ${{ matrix.require_ask }}
         run: |
           set -euo pipefail
           git rev-parse HEAD
