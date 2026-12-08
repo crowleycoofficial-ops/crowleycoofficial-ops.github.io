@@ -208,7 +208,7 @@ for l in langs:
  desc='François Mathieu : forge, sellerie, polissage joaillier, patrimoine vivant, numismatique et recherche indépendante.' if fr else 'François Mathieu: blacksmithing, saddlery, jewellery polishing, living heritage, numismatics and independent research.'
  page(l,s,title,desc,intro(l,title,desc)+craft_profile.render(l,profile,d,local),[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l,s),'inLanguage':l}])
  s='craft/contact'; d=out/l/s
- title='Contact | Lux Ferox' if fr else 'Contact | Lux Ferox'
+ title='Contact'
  desc='Questions documentaires, presse, interventions culturelles et droits de réutilisation. Informations sur la disponibilité de l’atelier.' if fr else 'Documentary enquiries, press, cultural events and reuse rights. Workshop availability information.'
  page(l,s,title,desc,intro(l,title,desc)+craft_seo.contact(l,author,d,local),[person,{'@type':'ContactPage','url':url(l,s),'inLanguage':l,'about':{'@id':identity}}])
  for s in commercia.ROUTES:
@@ -314,7 +314,7 @@ note_pages.audit(out,notes,data['books'],lab_report,public_index,assistant_corpu
 craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
 whip_editorial.audit(out,urls,base)
-commercia.audit(out,urls,base)
+commercia.audit(out,urls,base,data['books'])
 navigatio.audit(out,urls,base)
 public_facade.audit(out)
 for l in langs:quaestio.publish(l,out,urls,base,public_index,assistant_corpus,library_index,archiva_catalogue_data)
