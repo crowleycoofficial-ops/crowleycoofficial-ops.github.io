@@ -1,5 +1,5 @@
 {
-  "days": 3,
+  "days": 4,
   "documents": [
     {
       "catalogues": [
@@ -8,7 +8,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1002/adma.74491",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -22,7 +22,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1002/adma.74754",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -36,7 +36,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1002/anie.1526477",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -50,7 +50,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1002/cbic.70505",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -64,7 +64,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1007/978-1-0716-5695-2_1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -78,7 +78,7 @@
       "first_archive": "seed",
       "id": "doi:10.1007/s10661-026-15981-z",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -92,7 +92,7 @@
       "first_archive": "seed",
       "id": "doi:10.1007/s40199-026-00688-w",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -106,7 +106,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1016/j.gaceta.2019.02.005",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -134,7 +134,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1016/j.jcis.2026.142019",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -148,7 +148,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1016/j.neunet.2026.109804",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -177,7 +177,7 @@
       "first_archive": "seed",
       "id": "doi:10.1016/j.talanta.2026.130826",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -191,11 +191,25 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1016/j.ultras.2026.108375",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
         "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.1016/j.watres.2025.124152",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
       ]
     },
     {
@@ -205,7 +219,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1016/s0140-6736(20)32761-6",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -219,7 +233,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1021/acs.chemrev.6c00310",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -230,10 +244,24 @@
       "catalogues": [
         "europe-pmc"
       ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.1021/acs.est.6c04388",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "europe-pmc"
+      ],
       "first_archive": "2026-12-05",
       "id": "doi:10.1021/acs.est.6c09873",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -247,7 +275,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1038/s41598-026-46922-y",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -261,7 +289,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1038/s43588-026-01051-4",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -275,7 +303,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1038/scientificamerican072077-jtynvligrskgzxwopmm6s",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -289,7 +317,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1039/d6dd00111d",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -303,7 +331,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1039/d6gc04056j",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -317,7 +345,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1039/d6tb01602b",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -345,7 +373,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1093/aje/kwz271",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -359,7 +387,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1097/js9.0000000000000197",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -373,7 +401,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1111/eje.70247",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -387,7 +415,7 @@
       "first_archive": "seed",
       "id": "doi:10.1111/jmi.70215",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -415,7 +443,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1126/sciadv.aee1951",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -429,7 +457,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1126/science.aek1460",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -454,10 +482,24 @@
       "catalogues": [
         "europe-pmc"
       ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.1177/17585732261509615",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "europe-pmc"
+      ],
       "first_archive": "2026-12-05",
       "id": "doi:10.12688/openreseurope.25208.1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -471,7 +513,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1353/mni.2081.0012",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -485,7 +527,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1371/journal.pone.0353734",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -499,7 +541,7 @@
       "first_archive": "seed",
       "id": "doi:10.1504/ijams.2028.10078038",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -513,7 +555,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijcc.2028.10081202",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -527,7 +569,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijetp.2028.10081681",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -541,7 +583,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijetp.2028.10082157",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -555,7 +597,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijetp.2028.10082282",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -569,7 +611,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijetp.2028.10082343",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -583,7 +625,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10075219",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -597,7 +639,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10076530",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -611,7 +653,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10076630",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -625,7 +667,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10076632",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -639,7 +681,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10076794",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -653,7 +695,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10076831",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -667,7 +709,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10077165",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -681,7 +723,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10079025",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -695,7 +737,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijims.2028.10081208",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -709,7 +751,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1504/ijmed.2028.10081929",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -723,7 +765,7 @@
       "first_archive": "seed",
       "id": "doi:10.1515/9780691272757-008",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -737,7 +779,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1556/650.2025.33351",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -751,7 +793,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.1556/650.2025.33370",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -866,7 +908,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.18535/ijetst/v3i08.10",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -880,7 +922,7 @@
       "first_archive": "seed",
       "id": "doi:10.20944/preprints202605.0539.v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -894,7 +936,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.20944/preprints202609.2129.v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -908,7 +950,7 @@
       "first_archive": "seed",
       "id": "doi:10.20944/preprints202610.2081.v2",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -922,7 +964,7 @@
       "first_archive": "seed",
       "id": "doi:10.20944/preprints202611.1475.v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -936,7 +978,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.21203/rs.3.rs-11394144/v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -950,7 +992,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.21203/rs.3.rs-11425242/v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -964,7 +1006,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.21203/rs.3.rs-11489955/v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -978,7 +1020,7 @@
       "first_archive": "seed",
       "id": "doi:10.21203/rs.3.rs-11497448/v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -992,7 +1034,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.21203/rs.3.rs-11649924/v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1020,7 +1062,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.21203/rs.3.rs-11761243/v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1034,7 +1076,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.21203/rs.3.rs-9836125/v1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1048,7 +1090,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.22203/ecm.v033a10",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1062,7 +1104,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.22203/ecm.v033a11",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1076,7 +1118,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.25303/193da15023",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1090,7 +1132,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.31372/20190403.1056",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1104,7 +1146,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1217",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1118,7 +1160,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1219",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1132,7 +1174,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1226",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1146,7 +1188,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1229",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1160,7 +1202,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1232",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1175,7 +1217,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1233",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1189,7 +1231,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1238",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1203,7 +1245,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jaehr.9.4.1243",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1218,7 +1260,7 @@
       "first_archive": "seed",
       "id": "doi:10.32598/jccnc.7.1.33.14",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1233,7 +1275,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jccnc.7.1.350.1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1247,7 +1289,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.32598/jccnc.7.1.358.1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1261,7 +1303,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.33140/atcp.02.02.1",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1275,7 +1317,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.3384/ecp1392a41",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1289,7 +1331,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.3390/ma19091808",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1303,7 +1345,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.3390/ma19102055",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1317,7 +1359,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.3390/s26206460",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1345,7 +1387,7 @@
       "first_archive": "seed",
       "id": "doi:10.3917/e.gmp.pr1.0021",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1359,7 +1401,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.4337/9781800885240.energy.charter",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1373,7 +1415,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.4337/9781800885240.energy.solidarity",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1387,7 +1429,7 @@
       "first_archive": "2026-12-05",
       "id": "doi:10.47363/jeast/2021/vid/1006",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -1401,11 +1443,39 @@
       "first_archive": "seed",
       "id": "doi:10.52056/9788833138282/16",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
         "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.21396152",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.22869711",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
       ]
     },
     {
@@ -2856,6 +2926,34 @@
       "catalogues": [
         "zenodo"
       ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24940500",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24940505",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
       "first_archive": "2026-12-07",
       "id": "doi:10.5281/zenodo.24940580",
       "independent_evidence_count": null,
@@ -3152,12 +3250,575 @@
     },
     {
       "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24973329",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24973420",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24973488",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24973519",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24973853",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24973996",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24974350",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24975801",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24976063",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24977016",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24977510",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24977739",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical",
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24977991",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24977997",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978009",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978418",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy",
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978464",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978535",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978606",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978626",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978650",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978709",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978717",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978736",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978761",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978780",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978816",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978846",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "energy",
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978855",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978884",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24978970",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979040",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979145",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979183",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979202",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "civil-robotics"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979215",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979301",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979305",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979378",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.5281/zenodo.24979400",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "materials"
+      ]
+    },
+    {
+      "catalogues": [
         "crossref"
       ],
       "first_archive": "seed",
       "id": "doi:10.5705/ss.202024.0294",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3171,7 +3832,7 @@
       "first_archive": "seed",
       "id": "doi:10.5705/ss.202025.0127",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3185,7 +3846,7 @@
       "first_archive": "seed",
       "id": "doi:10.5705/ss.202025.0196",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3199,7 +3860,7 @@
       "first_archive": "seed",
       "id": "doi:10.5705/ss.202025.0223",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3213,11 +3874,39 @@
       "first_archive": "seed",
       "id": "doi:10.5705/ss.202026.0022",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-07",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
         "metrology"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.58803/jvpp.v4i4.67",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
+      ]
+    },
+    {
+      "catalogues": [
+        "zenodo"
+      ],
+      "first_archive": "2026-12-08",
+      "id": "doi:10.58803/jvpp.v4i4.75",
+      "independent_evidence_count": null,
+      "last_archive": "2026-12-08",
+      "notice_flags": [],
+      "review_state": "requires_review",
+      "topics": [
+        "biomedical"
       ]
     },
     {
@@ -3241,7 +3930,7 @@
       "first_archive": "seed",
       "id": "doi:10.7754/clin.lab.2025.251126",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3255,7 +3944,7 @@
       "first_archive": "2026-12-05",
       "id": "source:europe-pmc:PMC:PMC12556070",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3269,7 +3958,7 @@
       "first_archive": "seed",
       "id": "source:europe-pmc:PMC:PMC13442309",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3283,7 +3972,7 @@
       "first_archive": "2026-12-05",
       "id": "source:europe-pmc:PMC:PMC13824128",
       "independent_evidence_count": null,
-      "last_archive": "2026-12-06",
+      "last_archive": "2026-12-08",
       "notice_flags": [],
       "review_state": "requires_review",
       "topics": [
@@ -3292,9 +3981,9 @@
     }
   ],
   "identity_conflicts": [],
-  "last_day": "2026-12-07",
+  "last_day": "2026-12-08",
   "publication_state": "not_reviewed",
   "schema": "observatorium.memoria.v1",
-  "sha256": "a4e866dce4aa90282a8270fc02cc19bd26a1a12dd955abd2809aa59daa96f3a5",
-  "tip_sha256": "4784c97a784d8c01e1a23e450733abaf9fd36ed4b6c715504f08aee759f69273"
+  "sha256": "4d7469ade359696414ec27b3d802312f0dcc6bd6f70f3f2a30815f6e5d017851",
+  "tip_sha256": "dc618b1f566555ff029addf28c5b36050ae4489dd385771e833e8cd1ef98614e"
 }
