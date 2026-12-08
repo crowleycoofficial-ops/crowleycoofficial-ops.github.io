@@ -1573,3 +1573,13 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
   transition:none!important;animation:none!important;
  }
 }
+
+/* OCULUS VI: restrained readable neural output; no additional remote resources. */
+.oculus-general-answer{white-space:normal;overflow-wrap:anywhere;line-height:1.6}
+.oculus-general-answer p{white-space:pre-wrap}
+.oculus-general-answer pre,[data-remote-history-preview]{white-space:pre-wrap;overflow-wrap:anywhere;max-height:18rem;overflow:auto;padding:.6rem;border:1px solid #536674;background:#090e13;color:#d4e5ee}
+.oculus-general-answer h4{margin:.85rem 0 .4rem;color:#bcefff}
+.oculus-general-answer li{margin:.2rem 0}
+[data-remote-debug]{margin:.6rem 0;overflow-wrap:anywhere}
+[data-remote-debug] code{font-size:.75rem}
+[data-remote-read]{margin-top:.6rem}
