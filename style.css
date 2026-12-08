@@ -1613,3 +1613,12 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 @media screen and (forced-colors:active){
  :is(a,button,summary,input,select,textarea):focus-visible{outline:2px solid Highlight!important}
 }
+
+/* Narrow viewport regression: let long headings and link labels reflow. */
+@media screen and (max-width:480px){
+ main .intro h1,main .section>h2,main .research-hub h2,
+ main .research-hub .research-status,main .public-glossary dt{max-width:100%;overflow-wrap:anywhere;white-space:normal}
+ main .research-hub .card,main .book-grid .card,main .research-metrics>div{min-width:0;max-width:100%}
+ main .section .actions>a,main .section .actions>button{max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere}
+ main .research-metrics{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+}
