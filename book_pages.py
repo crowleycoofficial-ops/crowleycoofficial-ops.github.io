@@ -1,5 +1,6 @@
 """Bilingual editorial catalogue; identifiers are never inferred from unknown editions."""
 import museum_ui
+import conversio
 import re
 import hashlib
 from zipfile import ZipFile
@@ -78,7 +79,7 @@ def render_catalogue(l,books,d,local):
         themes=' · '.join(b.get('themes',{}).get(l,[]))
         label=(('Publication · ' if fr else 'Published · ')+display_date(l,b['release']['date'])) if b.get('release') else 'FR / EN'
         cover=cover_markup(l,b,l,d,local)
-        cards.append(f'<article class="card book-card">{cover}<span class="kicker">{h(label)}</span><h2><a href="{target}">{h(name)}</a></h2><p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p><a class="button ghost" href="{target}">{"Découvrir le livre" if fr else "Explore the book"} ↗</a></article>')
+        cards.append(f'<article class="card book-card">{cover}<span class="kicker">{h(label)}</span><h2><a href="{target}">{h(name)}</a></h2><p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p><a class="button ghost" href="{target}">{"Découvrir le livre" if fr else "Explore the book"} ↗</a>{conversio.purchase(l,b,"catalogue")}</article>')
     return f'<section class="section" data-book-catalogue><h2>{"Catalogue éditorial" if fr else "Editorial catalogue"}</h2><p>{len(books)} {"ouvrages · éditions françaises et anglaises" if fr else "works · French and English editions"}</p><div data-book-controls hidden><label for="book-query">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="book-query" type="search" placeholder="{"Titre ou thème" if fr else "Title or subject"}" aria-controls="book-results" data-book-query><button type="button" class="button ghost" data-book-reset>{"Effacer le filtre" if fr else "Clear filter"}</button><p role="status" aria-atomic="true" data-book-count>{len(books)} {"ouvrages affichés" if fr else "books displayed"}</p></div><div class="grid book-grid" id="book-results">{"".join(cards)}</div></section>'
 
 def render_book(l,b,d,local,url,identity):
@@ -89,7 +90,7 @@ def render_book(l,b,d,local,url,identity):
     if any(e.get('amazon') for _,e in edition_rows(b)) or b.get('unassigned_amazon'):
         label="Choisir une édition et voir les liens Amazon" if fr else "Choose an edition and view Amazon links"
         scope="Achat auprès du vendeur externe ; prix et disponibilité sur sa fiche." if fr else "Purchase from the external seller; price and availability on its listing."
-        body=f'<section class="section" data-book-purchase><a class="button" href="#editions">{h(label)} ↗</a><p class="muted">{h(scope)}</p></section>'
+        body=f'<section class="section" data-book-purchase><a class="button" href="#editions">{h(label)} ↗</a>{conversio.purchase(l,b,"book")}<p class="muted">{h(scope)}</p></section>'
     body+=f'<section class="section"><h2>{"Présentation" if fr else "Overview"}</h2><p>{h(b.get("overview",b["description"])[l])}</p>'
     if b.get('themes'):
         body+=f'<h3>{"Thèmes" if fr else "Subjects"}</h3><ul>'+''.join(f'<li>{h(t)}</li>' for t in b['themes'][l])+'</ul>'

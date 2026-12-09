@@ -1,6 +1,7 @@
 """Public orientation layer; reuses existing corpora, images and routes."""
 from html import escape as h
 from html.parser import HTMLParser
+import conversio
 import json
 
 def tr(l,fr,en):return fr if l=='fr' else en
@@ -164,7 +165,7 @@ def home(l,d,local,author,motto,craft,books,oculus,illustration):
         subtitle=b.get('subtitle',{}).get(l) or (b['title'].get('en','') if l=='fr' else '')
         date=b.get('release',{}).get('date') or b.get('editions',{}).get(l,{}).get('publication_date')
         meta=f'<time datetime="{h(date)}">{h(date)}</time>' if date else ''
-        publications.append(f'<article class="home-fr-book"><a class="home-fr-book-art" href="{h(local(d,l+"/books/"+slug))}" aria-label="{h(b["title"][l])}">{art}</a><div class="home-fr-book-copy"><h3>{link("books/"+slug,b["title"][l])}</h3><p>{h(subtitle)}</p>{note}{meta}</div></article>')
+        publications.append(f'<article class="home-fr-book"><a class="home-fr-book-art" href="{h(local(d,l+"/books/"+slug))}" aria-label="{h(b["title"][l])}">{art}</a><div class="home-fr-book-copy"><h3>{link("books/"+slug,b["title"][l])}</h3><p>{h(subtitle)}</p>{note}{meta}{conversio.purchase(l,b,"home")}</div></article>')
     activity=(
         f'<aside class="home-fr-now" aria-labelledby="home-fr-now-title"><h2 id="home-fr-now-title">{t(10)}</h2><ul>'
         f'<li>{link("miners","MINERS v22.0 — MAGNUM OPUS")}</li>'
