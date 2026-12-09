@@ -9,9 +9,13 @@ GitHub Pages doit utiliser **GitHub Actions**. Le workflow `pages.yml` reconstru
 - `portal.json`, `catalogue.json`, `research.json`, `notes.json` : registres éditoriaux.
 - `craft*.json`, `craft_pages.py` : dossiers techniques, patrimoine, galerie de 174 dérivés documentés.
 - `technical_library.py` : approbation explicite liée à SHA-256 avant publication des PDF et index. Voir [LIBRARY.md](LIBRARY.md). Le dépôt Git reste public : une suspension dans Pages ne retire pas les octets de Git ou de son historique.
-- `oculus.py`, `app.js`, `artifex/` : aperçu statique par défaut, MASTER 3D optionnel, voix optionnelle, dialogue documentaire local ; pas de modèle génératif distant revendiqué.
+- `oculus.py`, `app.js`, `artifex/` : aperçu statique par défaut, MASTER 3D optionnel, voix optionnelle, dialogue documentaire local ; mode génératif distant facultatif (Cloudflare et Groq), explicitement déclenché par le visiteur. La mémoire distante facultative conserve localement au plus deux échanges en RAM ; voir la notice de confidentialité.
 - `observatorium_pages.py` : pages et flux de l'Observatory.
 - `docs/REMEDIATIO-*.md` : décisions, limites et bilan des campagnes.
+
+Le domaine canonique est **https://www.luxferox.eu/**. L’ancien domaine GitHub Pages est un alias ou un miroir à vérifier, pas une deuxième source canonique. Les contrôles après publication comparent les octets du manifeste de version, des pages d’accueil, des scripts et des ressources vocales sélectionnées. Un miroir indisponible est signalé, non certifié.
+
+L’index vectoriel E5 est facultatif. Seul un artefact évalué et explicitement approuvé, lié au corpus exact par SHA-256, peut être promu en production. En cas de divergence, il reste désactivé ; le workflow REALIS génère et évalue un candidat dans un site de test isolé, sans modifier l’autorisation de production.
 
 ## Vérification locale
 
