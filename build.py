@@ -337,10 +337,13 @@ print(f'PASS: {len(assistant_corpus["passages"])} documentary passages with bili
 ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns); tree=ET.Element('{'+ns+'}urlset')
 image_ns='http://www.google.com/schemas/sitemap-image/1.1'; ET.register_namespace('image',image_ns)
 gallery_images={url(l,'craft/gallery/'+t['slug']):[base+a['_seo']['path'] for a in t['portfolio']] for l in langs for t in craft_pages.portfolio_packs.gallery_categories(craft) if t.get('portfolio')}
+record_images={url(l,r['route']):[base+a['path'] for a in r['photos']] for l in langs for r in heritage['records']}
+assert not set(gallery_images)&set(record_images)
+image_pages={**gallery_images,**record_images}
 for u in [base]+urls:
  if '/notes/substack/substack-' in u:continue  # syndicated copies canonicalize to the original
  entry=ET.SubElement(tree,'{'+ns+'}url'); ET.SubElement(entry,'{'+ns+'}loc').text=u
- for img in gallery_images.get(u,[]):
+ for img in image_pages.get(u,[]):
   ET.SubElement(ET.SubElement(entry,'{'+image_ns+'}image'),'{'+image_ns+'}loc').text=img
 # Contact and craft project pages must remain crawlable in both languages.
 for l in langs:
@@ -353,10 +356,12 @@ for l in langs:
    assert f'<link rel="alternate" hreflang="{other_lang}" href="{url(other_lang,route)}">' in html,(l,route,other_lang)
   assert 'name="robots" content="noindex"' not in html,(l,route,'noindex')
 print('PASS: bilingual craft enquiry and project indexing checks.')
-assert all(u in urls for u in gallery_images)
-print(f'PASS: {sum(map(len,gallery_images.values()))} image sitemap associations.')
+assert all(u in urls for u in image_pages)
+print(f'PASS: {sum(map(len,image_pages.values()))} image sitemap associations.')
 ET.ElementTree(tree).write(out/'sitemap.xml',encoding='utf-8',xml_declaration=True); (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');(out/'.nojekyll').touch()
 substack_propagatio.audit_sitemap(out/'sitemap.xml',base,substack_topics)
+import patrimonium
+patrimonium.audit(out,base,heritage,gallery_images,record_images)
 shutil.copytree(root/'artifex'/'cognitio',out/'cognitio',dirs_exist_ok=True)
 import subprocess,sys
 memoria_dir=out/'memoria'; memoria_dir.mkdir(exist_ok=True)
@@ -402,7 +407,7 @@ if inventory['findings']:
  raise RuntimeError('INDEXATIO: generated sitemap contract failed')
 # Release proof binds the exact generated artifact to the CI revision.
 release_paths=['index.html','fr/index.html','en/index.html','fr/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','en/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','style.css','app.js','oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json','oculus-console.js','oculus-remote.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-publica-exchange.json','archiva-publica-final.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
-release_paths.extend(['quaestio.js','quaestio-fr.json','quaestio-en.json','robots.txt'])
+release_paths.extend(['quaestio.js','quaestio-fr.json','quaestio-en.json','robots.txt','craft-portfolio.json','patrimonium-report.json'])
 release_paths.extend(f'{l}/{route}/index.html' for l in langs for route in ('craft','books','library','research','technology','archives','about','books/daemon'))
 # PERFECTIO: bind the actual home illustrations and catalogue covers to the
 # deployed release, not merely their HTML and CSS references.

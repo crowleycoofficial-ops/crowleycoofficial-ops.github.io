@@ -1,0 +1,34 @@
+name: PATRIMONIUM public certification
+on:
+  workflow_run:
+    workflows: ["Publish author catalogue"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: patrimonium-public
+  cancel-in-progress: false
+jobs:
+  certify:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
+      - name: Verify published image bytes and landing pages
+        env:
+          EXPECTED_REVISION: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: python3 verify_public_images.py "$EXPECTED_REVISION"
+      - name: Retain evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: patrimonium-public
+          path: patrimonium-public.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -6,12 +6,14 @@ from html import escape as h
 import portfolio_packs
 import craft_seo
 
-CATEGORIES=('leatherwork','sculpture','painting')
+CATEGORIES=('leatherwork','sculpture','painting','metalwork','whipmaking','jewellery','engraving')
 INDEX='craft/works'
 
 def prepare(out,craft):
     records=[]
     for t in portfolio_packs.gallery_categories(craft):
+        if t.get('portfolio') and t['slug'] not in CATEGORIES:
+            raise ValueError("Unclassified portfolio category: "+t['slug'])
         if t['slug'] not in CATEGORIES: continue
         groups={}
         for a in t.get('portfolio',[]):
@@ -29,6 +31,9 @@ def prepare(out,craft):
                 rec['photos'].append({'file':p['file'],'path':m['path'],'width':m['width'],'height':m['height'],'source_sha256':m['source_sha256'],'credit':p['credit'],'rights':p['rights'],'gallery_anchor':m['anchor']})
                 p['_heritage_route']=route
             records.append(rec)
+    expected={a['file'] for t in portfolio_packs.gallery_categories(craft) for a in t.get('portfolio',[])}
+    actual=[a['file'] for r in records for a in r['photos']]
+    assert set(actual)==expected and len(actual)==len(expected), "Portfolio record coverage"
     assert len({r['id'] for r in records})==len(records)
     assert len({r['route'] for r in records})==len(records)
     result={'schema_version':'1.0','scope':{'fr':'Notices issues des légendes existantes, regroupées par libellé identique. Un regroupement ne prouve pas une identité d’objet.','en':'Notices derived from existing captions, grouped by identical wording. A group does not establish object identity.'},'records':records}
@@ -40,7 +45,7 @@ def routes(data):
     return [INDEX]+[r['route'] for r in data['records']]
 
 def title(l,r):
-    return r['title'][l]+(' — fiche documentaire' if l=='fr' else ' — documentary record')
+    return r['title'][l]+(' — fiche photographique' if l=='fr' else ' — photographic record')
 
 def render_index(l,data,craft,d,local):
     fr=l=='fr'; body=f'<p class="scope-note">{h(data["scope"][l])}</p>'
@@ -75,7 +80,8 @@ def render(l,r,d,local):
 
 def schema(l,r,base,person):
     here=base+l+'/'+r['route']+'/'
-    return [person,{'@type':'CollectionPage','@id':here+'#record','url':here,'name':title(l,r),'description':r['description'][l],'identifier':r['id'],'inLanguage':l,'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'ImageObject','contentUrl':base+a['path'],'caption':r['description'][l],'creditText':a['credit'],'width':a['width'],'height':a['height']}} for i,a in enumerate(r['photos'],1)]}}]
+    images=[craft_seo.image_node(base,l,r['title'][l],r['description'][l],a,person) for a in r['photos']]
+    return [person,{'@type':'CollectionPage','@id':here+'#record','url':here,'name':title(l,r),'description':r['description'][l],'identifier':r['id'],'inLanguage':l,'primaryImageOfPage':{'@id':images[0]['@id']},'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'item':im} for i,im in enumerate(images,1)]}}]
 
 def audit(out,data,urls,base):
     for r in data['records']:
