@@ -66,10 +66,22 @@ def image_markup(l,a,d,local,eager=False):
     m=a['_seo']
     return f'<img src="{h(local(d,m["path"]))}" alt="{h(a["title"][l])}" width="{m["width"]}" height="{m["height"]}" loading="{"eager" if eager else "lazy"}" decoding="async">'
 
+def image_node(base,l,title,caption,a,person):
+    # Credit is the evidence; do not infer photographer or a reuse licence.
+    path=a["path"]
+    node={"@type":"ImageObject","@id":base+path+"#image","contentUrl":base+path,
+          "name":title,"caption":caption,"creditText":a["credit"],
+          "copyrightNotice":a["rights"][l],"width":a["width"],"height":a["height"],
+          "encodingFormat":"image/webp","acquireLicensePage":base+l+"/craft/contact/#rights"}
+    if a["credit"].strip().casefold()==person["name"].casefold():
+        node["creator"]={"@id":person["@id"]}
+    return node
+
 def gallery_schema(l,t,base,person):
-    fr=l=='fr'; route=base+l+'/craft/gallery/'+t['slug']+'/'
-    images=[{'@type':'ImageObject','@id':route+'#'+a['_seo']['anchor'],'contentUrl':base+a['_seo']['path'],'name':a['title'][l],'caption':a['description'][l],'creditText':a['credit'],'width':a['_seo']['width'],'height':a['_seo']['height'],'creator':{'@id':person['@id']}} for a in t['portfolio']]
-    return [person,{'@type':'CollectionPage','@id':route+'#gallery','url':route,'name':t['title'][l],'inLanguage':l,'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'item':im} for i,im in enumerate(images,1)]}}]
+    route=base+l+'/craft/gallery/'+t['slug']+'/'
+    images=[image_node(base,l,a['title'][l],a['description'][l],
+                      {**a['_seo'],"credit":a["credit"],"rights":a["rights"]},person) for a in t['portfolio']]
+    return [person,{'@type':'CollectionPage','@id':route+'#gallery','url':route,'name':t['title'][l],'inLanguage':l,'primaryImageOfPage':{'@id':images[0]['@id']},'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'item':im} for i,im in enumerate(images,1)]}}]
 
 def portfolio(l,t,d,local):
     fr=l=='fr'; items=t.get('portfolio',[])
