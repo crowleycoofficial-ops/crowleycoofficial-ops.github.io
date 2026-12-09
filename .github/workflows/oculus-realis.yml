@@ -13,43 +13,40 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
       - name: Install existing build dependencies
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil
-      - name: Rebuild corpus and reviewed graph
-        run: |
-          /usr/bin/python3 benchmarks/oculus/build_corpus.py diagnostica-corpus
-          python3 artifex/memoria/build_index.py diagnostica-corpus/memoria
-          python3 artifex/semantica/build_graph.py diagnostica-corpus/memoria diagnostica-corpus/semantica
-          python3 artifex/expansio/build_snapshot.py diagnostica-corpus/memoria diagnostica-corpus/semantica diagnostica-corpus/expansio
-      - name: Download exact measured INTELLIGENTIA artifact
+      - name: Install full site dependencies
+        run: sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-fra
+      - name: Build exact public corpus and reviewed graph
+        run: /usr/bin/python3 build.py
+      - name: Download previously approved E5 (optional)
+        continue-on-error: true
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           name: intelligentia-dense
           run-id: 47653101627
           github-token: ${{ github.token }}
           path: approved-e5
-      - name: Check approved vector bytes
-        run: |
-          echo '96a0f26d0dab1dca8439cf872f393f9668f30240628b2ab6e62e2035443a74ec  approved-e5/dense-index/vectors.i8' | sha256sum -c -
+      - name: Verify release fallback without changing approval
+        run: /usr/bin/python3 oculus_dense_promote.py site approved-e5/dense-index
       - name: Measure frozen new questions with actual dispatcher
-        run: OCULUS_QUESTIONS=benchmarks/oculus/questions.realis.v1.json OCULUS_SNAPSHOT=diagnostica-corpus/expansio node benchmarks/oculus/run.cjs diagnostica-corpus/assistant-corpus.json realis-dispatch.json
+        run: OCULUS_QUESTIONS=benchmarks/oculus/questions.realis.v1.json OCULUS_SNAPSHOT=site/expansio node benchmarks/oculus/run.cjs site/assistant-corpus.json realis-dispatch.json
       - name: Install pinned ONNX runtime
         run: npm install --prefix .cognitio-deps --ignore-scripts --no-audit --no-fund --save-exact @huggingface/transformers@3.8.1
-      - name: Measure held-out dense and fused ranking, without retuning
+      - name: Generate candidate on exact public corpus, then evaluate development and held-out labels
         run: |
-          OCULUS_QUESTIONS=benchmarks/oculus/questions.realis.v1.json node benchmarks/oculus/eval-dense.cjs diagnostica-corpus/assistant-corpus.json approved-e5/dense-index realis-dense.json
-          node benchmarks/oculus/realis-report.cjs approved-e5/intelligentia-dense-report.json realis-dense.json realis-dispatch.json
-      - name: Install full site dependencies
-        run: sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-fra
-      - name: Build site and install exact measured E5 artifact
+          node benchmarks/oculus/build-dense.cjs site/assistant-corpus.json realis-candidate
+          node benchmarks/oculus/eval-dense.cjs site/assistant-corpus.json realis-candidate realis-development.json
+          OCULUS_QUESTIONS=benchmarks/oculus/questions.realis.v1.json node benchmarks/oculus/eval-dense.cjs site/assistant-corpus.json realis-candidate realis-dense.json
+          node benchmarks/oculus/realis-report.cjs realis-development.json realis-dense.json realis-dispatch.json
+      - name: Install candidate into temporary test site only
         run: |
-          /usr/bin/python3 build.py
-          /usr/bin/python3 oculus_dense_promote.py site approved-e5/dense-index --required
+          OCULUS_DENSE_INDEX="$PWD/realis-candidate" /usr/bin/python3 build.py
           bash artifex/prepare_cognitio.sh
           npm install --prefix .validatio-test --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.56.1
       - name: Real E5 browser inference and integrity failure path
@@ -69,6 +66,7 @@ jobs:
             realis-*.json
             validatio-realis-report.json
             benchmarks/oculus/questions.realis.v1.json
+            realis-candidate/
             approved-e5/intelligentia-dense-report.json
           if-no-files-found: warn
           retention-days: 90

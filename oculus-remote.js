@@ -194,14 +194,15 @@ function mount(el,lang){
   u.onend=u.onerror=()=>{if(utterance===u){utterance=null;readBtn.textContent=tr('Écouter la réponse neuronale','Listen to neural answer');}};
   readBtn.textContent=tr('Arrêter la lecture','Stop reading');root.speechSynthesis.speak(u);
  });
- const autoBtn=box.querySelector('[data-remote-auto]'),memory=box.querySelector('[data-remote-memory]'),memoryPreview=box.querySelector('[data-remote-history-preview]');
+ const autoBtn=box.querySelector('[data-remote-auto]'),memory=box.querySelector('[data-remote-memory]'),memoryPreview=box.querySelector('[data-remote-history-preview]'),memoryClear=box.querySelector('[data-remote-memory-clear]');
  let history=[];
- const updateMemory=()=>{if(memoryPreview){memoryPreview.hidden=!memory?.checked||!history.length;memoryPreview.textContent=history.map(t=>t.question+'\n'+t.answer).join('\n\n');}};
+ const updateMemory=()=>{if(memoryPreview){memoryPreview.hidden=!memory?.checked||!history.length;memoryPreview.textContent=history.map(t=>t.question+'\n'+t.answer).join('\n\n');}if(memoryClear)memoryClear.hidden=!memory?.checked&&!history.length;};
  function clearMemory(){history=[];if(memory)memory.checked=false;updateMemory();}
  memory?.addEventListener('change',()=>{if(!memory.checked)history=[];updateMemory();});
+ memoryClear?.addEventListener('click',()=>{clearMemory();memory?.focus();});
  el.querySelector('[data-oculus-clear]')?.addEventListener('click',clearMemory);
  let question=null,controller=null,widget=null,epoch=0;const attempted=new Set();
- const updateButtons=()=>{btn.disabled=!!controller||attempted.has('documentary');if(generalBtn)generalBtn.disabled=!!controller||attempted.has('general');if(autoBtn)autoBtn.disabled=!!controller||attempted.has('auto');if(memory)memory.disabled=!!controller;};
+ const updateButtons=()=>{btn.disabled=!!controller||attempted.has('documentary');if(generalBtn)generalBtn.disabled=!!controller||attempted.has('general');if(autoBtn)autoBtn.disabled=!!controller||attempted.has('auto');if(memory)memory.disabled=!!controller;if(memoryClear)memoryClear.disabled=!!controller;};
  const remove=()=>{if(widget!==null){try{root.turnstile?.remove(widget);}catch{}widget=null;}host.replaceChildren();};
  function reset(){const debug=box.querySelector('[data-remote-debug]');if(debug){debug.hidden=true;debug.open=false;debug.querySelector('code').textContent='';}stopVoice();spoken='';if(readBtn)readBtn.hidden=true;if(voiceStatus)voiceStatus.textContent='';epoch++;controller?.abort();controller=null;remove();question=null;box.hidden=true;preview.textContent='';status.textContent='';result.replaceChildren();attempted.clear();updateButtons();}
  function offer(raw){if(raw===question&&!box.hidden)return;reset();if(root.OculusProof?.match(raw)||!eligible(raw))return;question=raw;preview.textContent=raw;box.hidden=false;}

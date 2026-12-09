@@ -109,10 +109,14 @@ const indirect={
      assert.equal(await fold.count(),1);
      assert.equal(await fold.evaluate(el=>el.open),false);
      assert.equal(await form.isVisible(),false);
+     const optionalPaths=['/catalogue.json','/data-manifest.json','/consummatio/release.json','/consummatio/manifest.json','/expansio/memory/cards.json','/expansio/memory/manifest.json'];
+     assert.deepEqual(await page.evaluate(paths=>performance.getEntriesByType('resource').map(e=>new URL(e.name).pathname).filter(p=>paths.includes(p)),optionalPaths),[]);
      await summary.focus();
      await summary.press('Enter');
      assert.equal(await fold.evaluate(el=>el.open),true);
      await form.waitFor({state:'visible',timeout:30000});
+     const verifiedPaths=await page.evaluate(paths=>performance.getEntriesByType('resource').map(e=>new URL(e.name).pathname).filter(p=>paths.includes(p)),optionalPaths);
+     assert.deepEqual([...new Set(verifiedPaths)].sort(),['/catalogue.json','/data-manifest.json']);
      await form.locator('input').fill('OCULUS disclosure persistence');
      await summary.click();
      assert.equal(await fold.evaluate(el=>el.open),false);
@@ -149,6 +153,7 @@ const indirect={
    }finally{await page.close();}
   }
   await require('./ergonomie-browser.cjs')(browser,'http://127.0.0.1:8774/');
+  await require('./consent-browser.cjs')(browser,'http://127.0.0.1:8774/');
   console.log('OCULUS_PROOF_BROWSER_PASS',count);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

@@ -187,3 +187,15 @@ test('V: built bilingual controls disclose memory and do not opt in by default',
 
 test('VI: deadline propagates cancellation without AbortSignal.any or timeout',async()=>{const c=new AbortController(),d=R.deadline(c.signal,1000);c.abort();assert.equal(d.signal.aborted,true);d.dispose();const t=R.deadline(null,1);await new Promise(r=>t.signal.addEventListener('abort',r,{once:true}));assert.equal(t.signal.reason.name,'TimeoutError');t.dispose();});
 test('VI: generated bilingual input permits 1200 characters and has optional diagnostics and voice',()=>{for(const l of ['fr','en']){const html=fs.readFileSync('site/'+l+'/index.html','utf8');assert.match(html,/id="oculus-question"[^>]*maxlength="1200"/);assert.match(html,/data-remote-debug/);assert.match(html,/data-remote-read/);}});
+
+test('VI: contextual disclosures precede sending and memory reset in both languages',()=>{
+ for(const lang of ['fr','en']){
+  const html=fs.readFileSync('site/'+lang+'/index.html','utf8');
+  assert.match(html,/data-local-disclosure/);
+  const remote=html.indexOf('id="oculus-remote-disclosure"'),memory=html.indexOf('id="oculus-memory-disclosure"'),send=html.indexOf('data-remote-auto=');
+  assert.ok(remote>=0&&memory>remote&&send>memory);
+  assert.match(html,/data-remote-auto="" aria-describedby="oculus-remote-disclosure oculus-memory-disclosure"/);
+  assert.match(html,/data-remote-memory-clear="" hidden/);
+  assert.match(html,/data-remote-memory="" aria-describedby="oculus-memory-disclosure"/);
+ }
+});

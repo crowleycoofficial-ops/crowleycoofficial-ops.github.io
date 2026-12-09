@@ -162,7 +162,8 @@ function highlightExcerpt(node,excerpt,span){
   let denseWorker=null,denseEpoch=0;
   function stopDense(){denseEpoch++;if(denseWorker){denseWorker.terminate();denseWorker=null;}if(denseOut)denseOut.replaceChildren();if(denseButton){denseButton.hidden=true;denseButton.disabled=false;}}
   clear?.addEventListener('click',()=>{remote?.reset();epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopDense();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
-  const consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]});
+  let consoleData;
+  const loadConsole=()=>consoleData??(consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]}));
   let manifest,semanticPromise,proofPromise;
   const proof=root.OculusProof;
   const loadProof=()=>proofPromise??(proofPromise=proof.load(manifest,new URL(el.dataset.manifest,location.href)).catch(()=>null));
@@ -235,7 +236,7 @@ function highlightExcerpt(node,excerpt,span){
    event.preventDefault();const raw=input.value.trim();if(!raw)return;
    const plan=context?cognition.analyze(context,raw,lang):null,q=plan?.q??raw;
    remote?.offer(raw);const request=++epoch;read.hidden=true;stopDense();out.setAttribute('aria-busy','true');state.textContent=tr('Recherche en cours…','Searching…');
-   const data=await consoleData;if(request!==epoch)return;
+   const data=await loadConsole();if(request!==epoch)return;
    const protectedQuery=proof?.match(raw)||proof?.match(q);
    if(protectedQuery)remote?.reset();
    const protectedAnswer=protectedQuery?proof.answer(proof.match(raw)?raw:q,lang,await loadProof()):null;
@@ -280,5 +281,17 @@ function highlightExcerpt(node,excerpt,span){
    panel.dispatchEvent(new CustomEvent('oculus-read',{detail:{text:last.text,clip:last.clip}}));
   });
  }
- for(const el of document.querySelectorAll('[data-oculus-dialogue]'))mount(el);
+ for(const el of document.querySelectorAll('[data-oculus-dialogue]')){
+  const fold=el.closest('details.home-fr-dialogue-fold');
+  if(!fold||fold.open){mount(el);continue;}
+  const state=el.querySelector('[data-oculus-guide-state]');
+  if(state)state.textContent=document.documentElement.lang==='fr'?'Ouvrir le dialogue pour charger le catalogue.':'Open the dialogue to load the catalogue.';
+  const activate=()=>{
+   if(!fold.open)return;
+   fold.removeEventListener('toggle',activate);
+   if(state)state.textContent=document.documentElement.lang==='fr'?'Vérification du catalogue…':'Verifying catalogue…';
+   mount(el);
+  };
+  fold.addEventListener('toggle',activate);
+ }
 })(typeof globalThis!=='undefined'?globalThis:this);
