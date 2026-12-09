@@ -14,6 +14,14 @@ def fetch(path):
     with urllib.request.urlopen(req,timeout=25) as r:
         if r.status != 200:
             raise ValueError(f'{path}: HTTP {r.status}')
+        if path=='bf42d2d22fa64dda945a76ea2e94da1b.txt':
+            requested=urlsplit(urljoin(base,path))
+            final=urlsplit(r.geturl())
+            if (final.scheme,final.netloc,final.path)!=(requested.scheme,requested.netloc,requested.path):
+                raise ValueError(f'{path}: unexpected final URL {r.geturl()}')
+            if r.headers.get_content_type()!='text/plain':
+                raise ValueError(f'{path}: unexpected MIME type {r.headers.get_content_type()}')
+            print('INDEXNOW_KEY_HTTP',path,r.status,r.headers.get_content_type())
         if path in ('robots.txt','sitemap.xml') or not path or path.endswith('/'):
             requested=urlsplit(urljoin(base,path))
             final=urlsplit(r.geturl())

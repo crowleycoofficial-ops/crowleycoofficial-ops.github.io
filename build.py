@@ -106,6 +106,12 @@ for verification in root.glob('google*.html'):
  if re.fullmatch(r'google[0-9a-f]+[.]html',verification.name):
   assert verification.read_text().strip()=='google-site-verification: '+verification.name
   (out/verification.name).write_bytes(verification.read_bytes())
+# IndexNow public host-ownership key: preserve exact bytes in every build.
+indexnow_key_file='bf42d2d22fa64dda945a76ea2e94da1b.txt'
+indexnow_key_bytes=(root/indexnow_key_file).read_bytes()
+assert indexnow_key_bytes==indexnow_key_file.removesuffix('.txt').encode('ascii')
+(out/indexnow_key_file).write_bytes(indexnow_key_bytes)
+print('INDEXNOW_KEY_PASS',indexnow_key_file)
 for asset in ['style.css','forge.svg','oculus-proof.js','oculus-remote.js','oculus-guide.js','oculus-console.js','oculus-cognition.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js','favicon.svg','substack-search.js','archiva-catalogue.js','quaestio.js']:(out/asset).write_bytes((root/asset).read_bytes())
 (out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
 urls.extend(observatorium_pages.publish(root,out,base))
@@ -410,6 +416,7 @@ if inventory['findings']:
 # Release proof binds the exact generated artifact to the CI revision.
 release_paths=['index.html','fr/index.html','en/index.html','fr/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','en/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','style.css','app.js','oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json','oculus-console.js','oculus-remote.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-publica-exchange.json','archiva-publica-final.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
 release_paths.extend(['quaestio.js','quaestio-fr.json','quaestio-en.json','robots.txt','craft-portfolio.json','patrimonium-report.json','conversio-report.json'])
+release_paths.append(indexnow_key_file)
 release_paths.extend(f'{l}/{route}/index.html' for l in langs for route in ('craft','books','library','research','technology','archives','about','books/daemon'))
 # PERFECTIO: bind the actual home illustrations and catalogue covers to the
 # deployed release, not merely their HTML and CSS references.
