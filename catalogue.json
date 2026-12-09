@@ -7,9 +7,8 @@
       "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox",
       "https://zenodo.org/communities/lux-ferox-francois-mathieu/about",
       "https://substack.com/@francoismathieu",
-      "https://www.instagram.com/whipsfromchaos/",
+      "https://www.instagram.com/luxferoxfounder/",
       "https://www.facebook.com/LuxFerox/",
-      "https://fetlife.com/WhipsFromChaos",
       "https://herodotelesage.wixsite.com/craftsman-of-ancient",
       "https://github.com/crowleycoofficial-ops",
       "https://www.amazon.com/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9"
@@ -54,12 +53,15 @@
       {
         "id": "instagram",
         "group": "craft",
-        "label": "Instagram — WhipsFromChaos",
-        "url": "https://www.instagram.com/whipsfromchaos/",
+        "label": "Instagram — François Mathieu | Whipmaker",
+        "url": "https://www.instagram.com/luxferoxfounder/",
         "description": {
-          "fr": "Profil de l’atelier",
-          "en": "Workshop profile"
-        }
+          "fr": "Compte Instagram officiel de François Mathieu, confirmé par le fondateur.",
+          "en": "Official Instagram account of François Mathieu, confirmed by the founder."
+        },
+        "identity_subject": "person",
+        "sameAs": false,
+        "identity_verification": "founder_confirmed"
       },
       {
         "id": "facebook",
@@ -73,16 +75,6 @@
         "identity_subject": "organization",
         "sameAs": true,
         "identity_verification": "founder_confirmed"
-      },
-      {
-        "id": "fetlife",
-        "group": "specialized-context",
-        "label": "FetLife — WhipsFromChaos",
-        "url": "https://fetlife.com/WhipsFromChaos",
-        "description": {
-          "fr": "Profil communautaire · plateforme réservée aux adultes",
-          "en": "Community profile · adults-only platform"
-        }
       },
       {
         "id": "legacy-site",
@@ -135,6 +127,18 @@
         },
         "sameAs": false,
         "identity_verification": "author_declared_not_independently_verified"
+      },
+      {
+        "id": "fetlife",
+        "group": "specialized-context",
+        "label": "FetLife — Lux Ferox",
+        "url": "https://fetlife.com/LuxFerox",
+        "description": {
+          "fr": "Profil communautaire spécialisé, réservé aux adultes.",
+          "en": "Specialized community profile, adults only."
+        },
+        "identity_verification": "founder_confirmed",
+        "sameAs": false
       }
     ]
   },
@@ -1032,8 +1036,8 @@
         {
           "route": "craft/whipmaking",
           "title": {
-            "fr": "WhipsFromChaos : métier de whipmaker et patrimoine",
-            "en": "WhipsFromChaos: whipmaking and heritage"
+            "fr": "Lux Ferox : métier de whipmaker et patrimoine",
+            "en": "Lux Ferox: whipmaking and heritage"
           }
         },
         {

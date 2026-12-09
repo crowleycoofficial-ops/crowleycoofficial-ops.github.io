@@ -160,7 +160,7 @@
       "Lux Ferox Independent Research",
       "Lux Ferox Research Collective"
     ],
-    "craft_identity": "WhipsFromChaos",
+    "craft_identity": "Atelier Lux Ferox",
     "oculus": {
       "name": "OCULUS",
       "route": "ai/assistant",
@@ -175,8 +175,8 @@
       "en": "Lux Ferox is the independent portal of François Mathieu, craft practitioner and author, covering arts and crafts, publishing, independent research and technology projects."
     },
     "craft_description": {
-      "fr": "WhipsFromChaos est l’identité d’atelier utilisée pour présenter le patrimoine et les réalisations artisanales.",
-      "en": "WhipsFromChaos is the workshop identity used to present craft heritage and personal works."
+      "fr": "Le volet artisanal de Lux Ferox présente le patrimoine et les réalisations de François Mathieu.",
+      "en": "The craft section of Lux Ferox presents heritage and works by François Mathieu."
     },
     "research_description": {
       "fr": "Signatures documentaires de recherche indépendante ; elles ne désignent pas des affiliations institutionnelles ni des organismes distincts attestés.",

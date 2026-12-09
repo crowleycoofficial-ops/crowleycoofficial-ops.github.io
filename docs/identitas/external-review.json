@@ -1,0 +1,187 @@
+{
+  "schema": "lf.identitas.external.review.v1",
+  "reviewed_on": "2026-12-09",
+  "scope": "Operational review; not a public sameAs registry. No external mutation.",
+  "canonical": "https://www.luxferox.eu/",
+  "profiles": [
+    {
+      "id": "zenodo",
+      "url": "https://zenodo.org/communities/lux-ferox-francois-mathieu/about",
+      "status": "inaccessible",
+      "note": "Community reference only; direct read unavailable.",
+      "existing_same_as": false
+    },
+    {
+      "id": "substack-publication",
+      "url": "https://francoismathieu.substack.com/",
+      "status": "update_reported_by_founder",
+      "note": "Founder reports Substack biography updated on 2026-12-09; current public profile not independently rechecked.",
+      "existing_same_as": false
+    },
+    {
+      "id": "substack-profile",
+      "url": "https://substack.com/@francoismathieu",
+      "status": "update_reported_by_founder",
+      "note": "Founder reports Substack biography updated on 2026-12-09; current public profile not independently rechecked.",
+      "existing_same_as": false
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/luxferoxfounder/",
+      "status": "founder_confirmed",
+      "note": "Founder confirmed new Instagram handle and display name François Mathieu | Whipmaker on 2026-12-09; not independently verified.",
+      "existing_same_as": false
+    },
+    {
+      "id": "facebook",
+      "url": "https://www.facebook.com/LuxFerox/",
+      "status": "founder_confirmed",
+      "note": "Existing official brand link; direct public read unavailable.",
+      "existing_same_as": true
+    },
+    {
+      "id": "legacy-site",
+      "url": "https://herodotelesage.wixsite.com/craftsman-of-ancient",
+      "status": "not_reviewed",
+      "note": "Historical reference only.",
+      "existing_same_as": false
+    },
+    {
+      "id": "sentinel-center",
+      "url": "https://www.sentinel-center.com/",
+      "status": "not_reviewed",
+      "note": "External media, not identity.",
+      "existing_same_as": false
+    },
+    {
+      "id": "sentinel-news",
+      "url": "https://www.sentinel-news.org/",
+      "status": "not_reviewed",
+      "note": "External media, not identity.",
+      "existing_same_as": false
+    },
+    {
+      "id": "github",
+      "url": "https://github.com/crowleycoofficial-ops",
+      "status": "repository_access_observed",
+      "note": "Repository access confirms project association; no new person equivalence.",
+      "existing_same_as": false
+    },
+    {
+      "id": "amazon-author",
+      "url": "https://www.amazon.com/Fran%C3%A7ois-Mathieu/e/B0H8F1MDV9",
+      "status": "inaccessible",
+      "note": "Author reference retained; direct page read unavailable.",
+      "existing_same_as": false
+    },
+    {
+      "id": "fetlife",
+      "url": "https://fetlife.com/LuxFerox",
+      "status": "founder_confirmed",
+      "note": "Updated URL supplied by founder; separate specialized context, no general identity equivalence.",
+      "existing_same_as": false
+    }
+  ],
+  "goodreads": {
+    "case_url": "https://www.goodreads.com/topic/show/24919811-please-move-my-books-to-a-separate-author-profile-fran-ois-mathieu",
+    "case_opened": "2026-11-23",
+    "last_observed_author_reply": "2026-12-03",
+    "status": "correction_reported_done_by_founder",
+    "note": "Founder reports Goodreads action completed on 2026-12-09. No independently checked new author profile URL or final platform attribution; do not infer them.",
+    "editions": [
+      {
+        "work": "daemon",
+        "lang": "fr",
+        "title": "DÆMON",
+        "isbn": "9798148514213",
+        "asin": "B0HTTVY52L",
+        "amazon": "https://www.amazon.fr/dp/B0HTTVY52L",
+        "goodreads": [],
+        "status": "no_record_in_catalogue"
+      },
+      {
+        "work": "daemon",
+        "lang": "en",
+        "title": "DÆMON",
+        "isbn": "9798148526896",
+        "asin": "B0HTTZWVPB",
+        "amazon": "https://www.amazon.com/dp/B0HTTZWVPB",
+        "goodreads": [],
+        "status": "no_record_in_catalogue"
+      },
+      {
+        "work": "rocket-beast-complex",
+        "lang": "fr",
+        "title": "La Fusée, la Bête et le Complexe",
+        "isbn": "9798186042006",
+        "asin": "B0H89YD9M9",
+        "amazon": "https://www.amazon.fr/dp/B0H89YD9M9",
+        "goodreads": [
+          "https://www.goodreads.com/book/show/255185191-la-fus-e-la-b-te-et-le-complexe",
+          "https://www.goodreads.com/book/show/255186977-la-fus-e-la-b-te-et-le-complexe"
+        ],
+        "status": "catalogue_reference_not_live_verified"
+      },
+      {
+        "work": "rocket-beast-complex",
+        "lang": "en",
+        "title": "The Rocket, the Beast, and the Complex",
+        "isbn": "9798192082188",
+        "asin": "B0HF7BHX4S",
+        "amazon": "https://www.amazon.com/dp/B0HF7BHX4S",
+        "goodreads": [
+          "https://www.goodreads.com/book/show/256887995-the-rocket-the-beast-and-the-complex"
+        ],
+        "status": "catalogue_reference_not_live_verified"
+      },
+      {
+        "work": "agency-wars",
+        "lang": "fr",
+        "title": "OVNI : La guerre des agences",
+        "isbn": "9798193909408",
+        "asin": "B0HG22DF45",
+        "amazon": "https://www.amazon.fr/dp/B0HG22DF45",
+        "goodreads": [
+          "https://www.goodreads.com/book/show/257259439-ovni"
+        ],
+        "status": "catalogue_reference_not_live_verified"
+      },
+      {
+        "work": "agency-wars",
+        "lang": "en",
+        "title": "UAPs: The Agency Wars",
+        "isbn": "9798194835669",
+        "asin": "B0HGGMSH85",
+        "amazon": "https://www.amazon.com/dp/B0HGGMSH85",
+        "goodreads": [
+          "https://www.goodreads.com/book/show/257318066-uaps-the-agency-wars"
+        ],
+        "status": "catalogue_reference_not_live_verified"
+      },
+      {
+        "work": "blood-to-spectacle",
+        "lang": "fr",
+        "title": "Du sang au spectacle : Le fouet, de la domination à l’artisanat",
+        "isbn": "9798190125627",
+        "asin": "B0HCHSKQPP",
+        "amazon": "https://www.amazon.fr/dp/B0HCHSKQPP",
+        "goodreads": [
+          "https://www.goodreads.com/book/show/256293348-du-sang-au-spectacle"
+        ],
+        "status": "catalogue_reference_not_live_verified"
+      },
+      {
+        "work": "blood-to-spectacle",
+        "lang": "en",
+        "title": "From Blood to Spectacle: The Whip, from Domination to Craft",
+        "isbn": "9798190375145",
+        "asin": "B0HCM7SYTS",
+        "amazon": "https://www.amazon.com/dp/B0HCM7SYTS",
+        "goodreads": [
+          "https://www.goodreads.com/book/show/256363027-from-blood-to-spectacle"
+        ],
+        "status": "catalogue_reference_not_live_verified"
+      }
+    ]
+  }
+}

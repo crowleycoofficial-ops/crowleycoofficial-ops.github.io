@@ -7,7 +7,8 @@ Existing source of truth: catalogue.json (author, external references, edition i
 - Person: François Mathieu, canonical internal profile /fr/about/ with bilingual equivalent.
 - Organization: Lux Ferox, public initiative, not proof of incorporation.
 - Website: canonical domain; publisher is the initiative.
-- WhipsFromChaos: workshop label, not a second person.
+- Atelier Lux Ferox: the craft section of the single Lux Ferox brand, not a separate brand or person.
+- Instagram: https://www.instagram.com/luxferoxfounder/ (founder-confirmed, display name François Mathieu | Whipmaker).
 - Lux Ferox Independent Research and Lux Ferox Research Collective: publishing labels, not institutional affiliation claims.
 - The already founder-confirmed official Facebook link remains the sole organization sameAs. No new sameAs, unverified ORCID, employer verification or inferred legal status.
 - Other external references remain links for consultation, not identity equivalence. Goodreads book records do not imply author-profile identity.

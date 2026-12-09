@@ -1,11 +1,10 @@
 {
   "schema_version": "1.0",
   "version": "1.1",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "name": "François Mathieu",
   "identities": [
-    "Lux Ferox",
-    "WhipsFromChaos"
+    "Lux Ferox"
   ],
   "source": {
     "type": "author-supplied-cv",

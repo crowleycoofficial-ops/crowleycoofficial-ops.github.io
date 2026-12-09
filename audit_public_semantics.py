@@ -89,7 +89,7 @@ def audit(root):
                 failures.append([rel,"identitas_profile_page_contract"])
             if 'id="identitas"' not in f.read_text(encoding="utf-8"):
                 failures.append([rel,"identitas_visible_identity_section_missing"])
-            expected={base+"#lux-ferox-brand":"Lux Ferox",base+"#craft-identity":"WhipsFromChaos",base+"#research-label-1":"Lux Ferox Independent Research",base+"#research-label-2":"Lux Ferox Research Collective"}
+            expected={base+"#lux-ferox-brand":"Lux Ferox",base+"#craft-identity":"Atelier Lux Ferox",base+"#research-label-1":"Lux Ferox Independent Research",base+"#research-label-2":"Lux Ferox Research Collective"}
             actual={n.get("@id"):n.get("name") for n in nodes if n.get("@id") in expected}
             if actual!=expected:
                 failures.append([rel,"identitas_label_contract"])

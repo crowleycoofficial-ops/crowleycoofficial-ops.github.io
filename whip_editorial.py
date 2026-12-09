@@ -1,4 +1,4 @@
-"""WhipsFromChaos editorial pages with distinct search intents."""
+"""Lux Ferox editorial pages with distinct search intents."""
 from html import escape as h
 import base64, hashlib, zipfile
 
@@ -205,8 +205,8 @@ PAGES=[
       "en": "Whipmaking education: transmitting craft knowledge"
     },
     "description": {
-      "fr": "WhipsFromChaos : ateliers de sellerie et couture du cuir sur demande, patrimoine du fouet, histoire des métiers et transmission culturelle.",
-      "en": "WhipsFromChaos: on-request saddlery and leather sewing workshops, whip heritage, craft history and cultural interpretation."
+      "fr": "Lux Ferox : ateliers de sellerie et couture du cuir sur demande, patrimoine du fouet, histoire des métiers et transmission culturelle.",
+      "en": "Lux Ferox: on-request saddlery and leather sewing workshops, whip heritage, craft history and cultural interpretation."
     },
     "sections": [
       {
@@ -215,8 +215,8 @@ PAGES=[
           "en": "The craft and its transmission"
         },
         "text": {
-          "fr": "Sous le nom WhipsFromChaos, François Mathieu présente son activité de whipmaker et de formateur au métier. Son parcours de direction de projets artisanaux et de formation d’apprentis nourrit cette démarche.",
-          "en": "Under the WhipsFromChaos name, François Mathieu presents his work as a whipmaker and craft educator. His experience directing craft projects and training apprentices informs this approach."
+          "fr": "Sous le nom Lux Ferox, François Mathieu présente son activité de whipmaker et de formateur au métier. Son parcours de direction de projets artisanaux et de formation d’apprentis nourrit cette démarche.",
+          "en": "Under the Lux Ferox name, François Mathieu presents his work as a whipmaker and craft educator. His experience directing craft projects and training apprentices informs this approach."
         }
       },
       {
@@ -314,8 +314,8 @@ PAGES=[
           "en": "Distinct contexts"
         },
         "text": {
-          "fr": "Le fouet apparaît dans les traditions artisanales, les arts du spectacle et les communautés adultes BDSM. François Mathieu indique avoir des liens professionnels et communautaires avec ce dernier milieu sous l’identité WhipsFromChaos.",
-          "en": "The whip appears in craft traditions, performance arts and adult BDSM communities. François Mathieu reports professional and community connections with the latter milieu under the WhipsFromChaos identity."
+          "fr": "Le fouet apparaît dans les traditions artisanales, les arts du spectacle et les communautés adultes BDSM. François Mathieu indique avoir des liens professionnels et communautaires avec ce dernier milieu.",
+          "en": "The whip appears in craft traditions, performance arts and adult BDSM communities. François Mathieu reports professional and community connections with the latter milieu."
         }
       },
       {
@@ -348,8 +348,8 @@ PAGES=[
 ]
 LABELS={
   "craft/whipmaking": {
-    "fr": "WhipsFromChaos : métier et patrimoine",
-    "en": "WhipsFromChaos: craft and heritage"
+    "fr": "Lux Ferox : métier et patrimoine",
+    "en": "Lux Ferox: craft and heritage"
   },
   "craft/profile": {
     "fr": "Parcours professionnel",
@@ -382,7 +382,7 @@ def routes():
 
 def topic_links(l,d,local):
     cards=''.join(f'<article class="card"><h3><a href="{h(local(d,l+"/"+x["slug"]))}">{h(x["title"][l])}</a></h3><p>{h(x["description"][l])}</p></article>' for x in PAGES)
-    return f'<section class="section"><h2>{"WhipsFromChaos : domaines documentaires" if l=="fr" else "WhipsFromChaos: documentary topics"}</h2><div class="grid">{cards}</div></section>'
+    return f'<section class="section"><h2>{"Lux Ferox : domaines documentaires" if l=="fr" else "Lux Ferox: documentary topics"}</h2><div class="grid">{cards}</div></section>'
 
 def render(l,x,d,local):
     fr=l=='fr'
@@ -410,4 +410,4 @@ def audit(out,urls,base):
             assert (out/l/route/'index.html').is_file()
             for r in x['related']:
                 assert base+l+'/'+r+'/' in urls,(route,r)
-    print('PASS: WhipsFromChaos bilingual editorial routes and cross-links')
+    print('PASS: Lux Ferox bilingual editorial routes and cross-links')

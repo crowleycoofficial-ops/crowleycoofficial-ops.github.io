@@ -1,0 +1,20 @@
+name: IDENTITAS external review
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/identitas/**'
+      - catalogue.json
+      - identitas_external_test.py
+      - .github/workflows/identitas-external.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v identitas_external_test.py
