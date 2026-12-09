@@ -3,6 +3,7 @@ import craft_pages
 import taxonomia
 import craft_seo
 import commercia
+import conversio
 import navigatio
 import public_facade
 import quaestio
@@ -158,7 +159,7 @@ def cards(l,items,dir):
 for l in langs:
  fr=l=='fr'; d=out/l; label='français' if fr else 'English'; subtitle=config['subtitle'][l]
  hero=public_facade.home(l,d,local,author,motto,craft,data['books'],oculus.render(l,preview=bool(a.oculus_preview)),anatomia.illustration)
- hero+=substack_propagatio.latest(l,substack_rows,d,local)
+ hero+=substack_propagatio.latest(l,substack_rows,d,local)+conversio.follow(l,author)
  page(l,'','François Mathieu — Artisanat, livres et recherche' if fr else 'François Mathieu — Craft, books and research',public_facade.description(l),hero,[person,{'@type':'WebSite','name':'Lux Ferox','url':url(l),'inLanguage':l,'publisher':{'@id':identity}},{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
  for x in sections:
   s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
@@ -192,7 +193,7 @@ for l in langs:
  page(l,s,title,desc,intro(l,title,desc)+craft_heritage.render_index(l,heritage,craft,d,local),[person,{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
  for r in heritage['records']:
   s=r['route']; d=out/l/s; title=craft_heritage.title(l,r); desc=r['description'][l]
-  page(l,s,title,desc,intro(l,title,desc)+craft_heritage.render(l,r,d,local),craft_heritage.schema(l,r,base,person),r['photos'][0]['path'])
+  page(l,s,title,desc,intro(l,title,desc)+craft_heritage.render(l,r,d,local)+(conversio.related_book(l,next(b for b in data['books'] if b['slug']=='blood-to-spectacle'),d,local,'related-photo') if r['category']=='whipmaking' else ''),craft_heritage.schema(l,r,base,person),r['photos'][0]['path'])
  for x in whip_editorial.PAGES:
   s=x['slug']; d=out/l/s; title=x['title'][l]; desc=x['description'][l]
   page(l,s,title,desc,intro(l,title,desc)+whip_editorial.render(l,x,d,local),[person,{'@type':'WebPage','name':title,'description':desc,'url':url(l,s),'inLanguage':l,'about':{'@id':identity}}])
@@ -232,7 +233,7 @@ for l in langs:
   title=craft_pages.gallery_title(l,t)
   desc=f"{title} : {len(t['portfolio'])} "+('photographies originales et légendes documentaires.' if fr else 'original photographs and documentary captions.')
   back=f'<p><a class="button ghost" href="{h(local(d,l+"/craft/gallery"))}">{"← Toutes les galeries" if fr else "← All galleries"}</a></p>'
-  page(l,s,title,desc,intro(l,title,desc)+back+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+back,craft_seo.gallery_schema(l,t,base,person),t['portfolio'][0]['_seo']['path'])
+  page(l,s,title,desc,intro(l,title,desc)+back+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+(conversio.related_book(l,next(b for b in data['books'] if b['slug']=='blood-to-spectacle'),d,local,'related-gallery') if t['slug']=='whipmaking' else '')+back,craft_seo.gallery_schema(l,t,base,person),t['portfolio'][0]['_seo']['path'])
  for slug, meta in discovery.ROUTES.items():
   s='craft/'+slug; d=out/l/s; title=meta[0 if fr else 1]; desc=meta[2 if fr else 3]
   page(l,s,title,desc,intro(l,title,desc)+discovery.render(l,slug,craft,idx,local,d),[person])
@@ -246,7 +247,7 @@ for l in langs:
  s='notes/substack'; d=out/l/s
  title='Publications Substack' if fr else 'Substack publications'
  desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
- page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA ↗</a></p>'+substack_propagatio.feed_links(l,d,local)+substack_propagatio.topic_links(l,substack_topics,d,local)+substack_index.render_index(l,substack_rows,d,local),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA ↗</a></p>'+substack_propagatio.feed_links(l,d,local)+substack_propagatio.topic_links(l,substack_topics,d,local)+substack_index.render_index(l,substack_rows,d,local)+conversio.follow(l,author),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
  s='notes/substack/bibliotheca'; d=out/l/s
  title='Bibliothèque des références Substack' if fr else 'Substack reference library'
  desc='Identifiants, provenance et liens documentaires.' if fr else 'Identifiers, provenance and documentary links.'
@@ -286,7 +287,7 @@ for l in langs:
   s='notes/'+n['slug']; d=out/l/s
   b=next(b for b in data['books'] if b['slug']==n['book'])
   body,schema=note_pages.render(l,n,b,notes,d,local,url,base)
-  page(l,s,n['title'][l],n['description'][l],intro(l,n['title'][l],n['description'][l])+body,[schema])
+  page(l,s,n['title'][l],n['description'][l],intro(l,n['title'][l],n['description'][l])+body+conversio.related_book(l,b,d,local,'editorial-note'),[schema])
  for b in data['books']:
   s='books/'+b['slug']; d=out/l/s
   body, schema=book_pages.render_book(l,b,d,local,url,identity)
@@ -316,6 +317,7 @@ craft_heritage.audit(out,heritage,urls,base)
 living_heritage.audit(out,living,urls,base)
 whip_editorial.audit(out,urls,base)
 commercia.audit(out,urls,base,data['books'])
+conversio.audit(out,base,data['books'],notes,heritage)
 navigatio.audit(out,urls,base)
 public_facade.audit(out)
 for l in langs:quaestio.publish(l,out,urls,base,public_index,assistant_corpus,library_index,archiva_catalogue_data)
@@ -407,7 +409,7 @@ if inventory['findings']:
  raise RuntimeError('INDEXATIO: generated sitemap contract failed')
 # Release proof binds the exact generated artifact to the CI revision.
 release_paths=['index.html','fr/index.html','en/index.html','fr/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','en/notes/substack/substack-e6a5a63c376ff510e4d4/index.html','style.css','app.js','oculus-proof.js','assistant-ui.js','catalogue.json','research.json','technical-library/index.json','oculus-console.js','oculus-remote.js','oculus-guide.js','oculus-cognition.js','assistant-engine.js','assistant-corpus.json','cognitio/dialogue-worker.js','cognitio/intelligentia.js','cognitio/dense-engine.js','cognitio/dense-worker.js','data-manifest.json','substack-corpus.json','substack-miners.json','substack-media.json','substack-bibliotheca.json','substack-convergentia.json','substack-rss.xml','substack-feed.json','substack-propagatio.json','substack-perfectio.json','archiva-publica-sources.json','archiva-publica-provenance.json','archiva-publica-acquisition.json','archiva-publica-catalogue.json','archiva-publica-exchange.json','archiva-publica-final.json','archiva-catalogue.js','fr/archives/publica/index.html','en/archives/publica/index.html','sitemap.xml','fr/notes/substack/index.html','en/notes/substack/index.html']
-release_paths.extend(['quaestio.js','quaestio-fr.json','quaestio-en.json','robots.txt','craft-portfolio.json','patrimonium-report.json'])
+release_paths.extend(['quaestio.js','quaestio-fr.json','quaestio-en.json','robots.txt','craft-portfolio.json','patrimonium-report.json','conversio-report.json'])
 release_paths.extend(f'{l}/{route}/index.html' for l in langs for route in ('craft','books','library','research','technology','archives','about','books/daemon'))
 # PERFECTIO: bind the actual home illustrations and catalogue covers to the
 # deployed release, not merely their HTML and CSS references.
