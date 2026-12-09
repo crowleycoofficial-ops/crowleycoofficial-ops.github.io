@@ -11,5 +11,7 @@ The founder reports the Goodreads correction completed on 2026-12-09. No duplica
 ## External profiles
 The founder reports the social accounts and Substack biography updated. Do not request the same updates again. No third-party account changes were performed by this repository patch. Instagram is a founder-confirmed personal profile reference, not a new Organization sameAs. The confirmed brand Facebook link remains unchanged.
 
+FetLife: https://fetlife.com/LuxFerox — founder-supplied reference, retained in the specialized context only, excluded from general identity equivalence.
+
 ## Evidence
 The JSON register records founder confirmation separately from independently verified platform results. Do not infer identity equivalence from similar names or reintroduce the retired contact handle.

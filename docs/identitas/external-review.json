@@ -73,6 +73,13 @@
       "status": "inaccessible",
       "note": "Author reference retained; direct page read unavailable.",
       "existing_same_as": false
+    },
+    {
+      "id": "fetlife",
+      "url": "https://fetlife.com/LuxFerox",
+      "status": "founder_confirmed",
+      "note": "Updated URL supplied by founder; separate specialized context, no general identity equivalence.",
+      "existing_same_as": false
     }
   ],
   "goodreads": {

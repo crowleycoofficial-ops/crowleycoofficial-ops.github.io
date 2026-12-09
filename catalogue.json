@@ -127,6 +127,18 @@
         },
         "sameAs": false,
         "identity_verification": "author_declared_not_independently_verified"
+      },
+      {
+        "id": "fetlife",
+        "group": "specialized-context",
+        "label": "FetLife — Lux Ferox",
+        "url": "https://fetlife.com/LuxFerox",
+        "description": {
+          "fr": "Profil communautaire spécialisé, réservé aux adultes.",
+          "en": "Specialized community profile, adults only."
+        },
+        "identity_verification": "founder_confirmed",
+        "sameAs": false
       }
     ]
   },

@@ -19,6 +19,9 @@ class ExternalIdentityReview(unittest.TestCase):
         self.assertEqual(links["instagram"]["url"],"https://www.instagram.com/luxferoxfounder/")
         self.assertEqual(links["instagram"]["label"],"Instagram — François Mathieu | Whipmaker")
         self.assertEqual(links["instagram"]["identity_verification"],"founder_confirmed")
+        self.assertEqual(links["fetlife"]["url"],"https://fetlife.com/LuxFerox")
+        self.assertEqual(links["fetlife"]["group"],"specialized-context")
+        self.assertFalse(links["fetlife"]["sameAs"])
         self.assertNotIn("whipsfromchaos",json.dumps(catalogue["author"]).lower())
         self.assertEqual(review["goodreads"]["status"],"correction_reported_done_by_founder")
         rows={(x["work"],x["lang"]):x for x in review["goodreads"]["editions"]}
