@@ -78,6 +78,21 @@ def audit(root):
             failures.append([rel,"organization_identity_contract"])
         if len(sites)!=1 or sites[0].get("@id")!=base+"#website" or sites[0].get("publisher")!={"@id":base+"#organization"}:
             failures.append([rel,"website_publisher_contract"])
+        if persons and (persons[0].get("mainEntityOfPage")!={"@id":base+"fr/about/#page"} or not persons[0].get("description")):
+            failures.append([rel,"identitas_author_profile_reference"])
+        if orgs and not orgs[0].get("description"):
+            failures.append([rel,"identitas_organization_description"])
+        if rel.endswith("/about/index.html"):
+            page_url=base+rel.removesuffix("index.html")
+            profiles=[n for n in nodes if n.get("@type")=="ProfilePage"]
+            if len(profiles)!=1 or profiles[0].get("@id")!=page_url+"#page" or profiles[0].get("url")!=page_url or profiles[0].get("mainEntity")!={"@id":base+"#author"}:
+                failures.append([rel,"identitas_profile_page_contract"])
+            if 'id="identitas"' not in f.read_text(encoding="utf-8"):
+                failures.append([rel,"identitas_visible_identity_section_missing"])
+            expected={base+"#lux-ferox-brand":"Lux Ferox",base+"#craft-identity":"WhipsFromChaos",base+"#research-label-1":"Lux Ferox Independent Research",base+"#research-label-2":"Lux Ferox Research Collective"}
+            actual={n.get("@id"):n.get("name") for n in nodes if n.get("@id") in expected}
+            if actual!=expected:
+                failures.append([rel,"identitas_label_contract"])
         if rel.endswith("/library/index.html"):
             entries=json.loads((root/"technical-library/index.json").read_text(encoding="utf-8"))["entries"]
             expected={base+"technical-library/"+e["sha256"]+"/original.pdf#document" for e in entries}

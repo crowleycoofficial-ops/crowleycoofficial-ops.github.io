@@ -190,6 +190,21 @@ def home(l,d,local,author,motto,craft,books,oculus,illustration):
 def author_intro(l,d,local):
     return '<p>'+h(tr(l,"De la fabrication et de la transmission des métiers d’art, mon travail s’étend à l’écriture et à la recherche sur les systèmes techniques. Ce portail réunit ces activités, sans prétendre qu’un prototype est une réalisation industrielle validée.","From craft practice and heritage education, my work extends into writing and research on technical systems. This portal brings these activities together without presenting prototypes as validated industrial systems."))+'</p>'
 
+def identity_intro(l,d,local,config):
+    i=config["identity"]
+    fr=l=="fr"
+    items=[
+        ("Lux Ferox",i["description"][l],""),
+        (i["craft_identity"],i["craft_description"][l],"craft/profile"),
+        (" / ".join(i["research_labels"]),i["research_description"][l],"research"),
+    ]
+    text=tr(l,"Ce portail identifie François Mathieu par ses réalisations, ses ouvrages et ses notices. Un nom identique sur un autre site ne constitue pas une preuve d’affiliation. Les profils externes ci-dessous sont distingués selon leur rôle ; un lien de consultation ne certifie pas une identité commune.","This portal identifies François Mathieu through his works, books and records. An identical name on another website does not establish affiliation. External profiles below are distinguished by role; a reference link does not certify common identity.")
+    entries=[]
+    for name,description,route in items:
+        label=anchor(l,d,local,route,name,name) if route else h(name)
+        entries.append('<dt>'+label+'</dt><dd>'+h(description)+'</dd>')
+    return '<section class="section" id="identitas"><h2>'+h(tr(l,"Identité et signatures publiques","Identity and public labels"))+'</h2><p>'+h(text)+'</p><dl class="public-glossary">'+''.join(entries)+'</dl></section>'
+
 def research_intro(l,d,local):
     return '<section class="section"><h2>'+h(tr(l,"Comment lire les recherches","How to read the research"))+'</h2><p>'+h(tr(l,"Une publication est un document signé ; une note explique une question précise ; une simulation explore un modèle ; un test logiciel vérifie un comportement. Aucun de ces éléments ne vaut à lui seul validation empirique indépendante.","A publication is an authored document; a note explains a specific question; a simulation explores a model; a software test verifies behaviour. None alone constitutes independent empirical validation."))+'</p><div class="actions">'+anchor(l,d,local,"research/publications","Publications","Publications","button")+anchor(l,d,local,"notes","Notes et explications","Notes and explanations","button ghost")+anchor(l,d,local,"research/methodology","Méthode et preuves","Method and evidence","button ghost")+'</div></section>'
 

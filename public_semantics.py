@@ -3,6 +3,7 @@ from copy import deepcopy
 
 def person(base,author):
     node={"@type":"Person","@id":base+"#author","name":author["name"],"url":base+"fr/about/",
+          "description":author["bio"]["fr"],"mainEntityOfPage":{"@id":base+"fr/about/#page"},
           "knowsAbout":["Blacksmithing","Saddlery","Jewellery polishing","Heritage interpretation","Numismatics","Independent AI research"]}
     links=[p["url"] for p in author["links"] if p.get("sameAs") is True and p.get("identity_verification")=="verified" and p.get("identity_subject","person")=="person"]
     if links:node["sameAs"]=links
@@ -13,7 +14,7 @@ def organization(base,author,config):
     links=[p["url"] for p in author["links"] if p.get("identity_subject")=="organization"
            and p.get("sameAs") is True and p.get("identity_verification")=="founder_confirmed"]
     node={"@type":"Organization","@id":base+"#organization","name":config["identity"]["brand"],
-          "url":base,"founder":{"@id":base+"#author"},"brand":{"@id":base+"#lux-ferox-brand"}}
+          "url":base,"description":config["identity"]["description"]["fr"],"founder":{"@id":base+"#author"},"brand":{"@id":base+"#lux-ferox-brand"}}
     if links:node["sameAs"]=list(dict.fromkeys(links))
     return node
 
@@ -23,9 +24,9 @@ def website(base,author,config,org):
 
 def identity_nodes(base,config):
     i=config["identity"]
-    return [{"@type":"Brand","@id":base+"#lux-ferox-brand","name":i["brand"]},
-            {"@type":"Brand","@id":base+"#craft-identity","name":i["craft_identity"]},
-            *[{"@type":"Thing","@id":base+"#research-label-"+str(n),"name":v} for n,v in enumerate(i["research_labels"],1)]]
+    return [{"@type":"Brand","@id":base+"#lux-ferox-brand","name":i["brand"],"url":base,"description":i["description"]["fr"]},
+            {"@type":"Brand","@id":base+"#craft-identity","name":i["craft_identity"],"url":base+"fr/craft/profile/","description":i["craft_description"]["fr"]},
+            *[{"@type":"Thing","@id":base+"#research-label-"+str(n),"name":v,"description":i["research_description"]["fr"],"url":base+"fr/research/"} for n,v in enumerate(i["research_labels"],1)]]
 
 def gateway_graph(base,author,config,org):
     return [deepcopy(author),deepcopy(org),website(base,author,config,org),*identity_nodes(base,config)]
@@ -76,6 +77,10 @@ def page_graph(base,lang,route,title,desc,schema,author,config,research,org,libr
         if n.get("@type")=="ProfilePage":
             n.setdefault("@id",page_url+"#page")
             n.setdefault("name",title)
+    if route=="about":
+        graph.append({"@type":"ProfilePage","@id":page_url+"#page","url":page_url,
+                      "name":title,"description":desc,"inLanguage":lang,
+                      "mainEntity":{"@id":author["@id"]},"isPartOf":{"@id":base+"#website"}})
     if route=="research/publications":
         nodes=[research_node(base,p,author,lang) for p in research["publications"]+research.get("index_only_references",[])]
         graph.extend(nodes)

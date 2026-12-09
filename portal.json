@@ -169,6 +169,18 @@
         "en": "Extractive documentary assistant for the portal, linked to public corpus sources."
       }
     },
-    "policy": "Lux Ferox is an independent initiative founded by the author. Organization describes its public identity, not incorporation, legal status or equivalence with a person. Other public labels remain distinct."
+    "policy": "Lux Ferox is an independent initiative founded by the author. Organization describes its public identity, not incorporation, legal status or equivalence with a person. Other public labels remain distinct.",
+    "description": {
+      "fr": "Lux Ferox est le portail indépendant de François Mathieu, artisan et auteur, consacré aux métiers d’art, à l’édition, à la recherche indépendante et aux projets technologiques.",
+      "en": "Lux Ferox is the independent portal of François Mathieu, craft practitioner and author, covering arts and crafts, publishing, independent research and technology projects."
+    },
+    "craft_description": {
+      "fr": "WhipsFromChaos est l’identité d’atelier utilisée pour présenter le patrimoine et les réalisations artisanales.",
+      "en": "WhipsFromChaos is the workshop identity used to present craft heritage and personal works."
+    },
+    "research_description": {
+      "fr": "Signatures documentaires de recherche indépendante ; elles ne désignent pas des affiliations institutionnelles ni des organismes distincts attestés.",
+      "en": "Independent research publishing labels; they do not assert institutional affiliations or separately established organisations."
+    }
   }
 }
