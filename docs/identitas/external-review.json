@@ -14,22 +14,22 @@
     {
       "id": "substack-publication",
       "url": "https://francoismathieu.substack.com/",
-      "status": "public_content_observed",
-      "note": "About page names François Mathieu; public snapshot is older and not account-control proof.",
+      "status": "update_reported_by_founder",
+      "note": "Founder reports Substack biography updated on 2026-12-09; current public profile not independently rechecked.",
       "existing_same_as": false
     },
     {
       "id": "substack-profile",
       "url": "https://substack.com/@francoismathieu",
-      "status": "inaccessible",
-      "note": "Profile identity not independently confirmed.",
+      "status": "update_reported_by_founder",
+      "note": "Founder reports Substack biography updated on 2026-12-09; current public profile not independently rechecked.",
       "existing_same_as": false
     },
     {
       "id": "instagram",
-      "url": "https://www.instagram.com/whipsfromchaos/",
-      "status": "inaccessible",
-      "note": "Workshop profile reference; account control not independently verified.",
+      "url": "https://www.instagram.com/luxferoxfounder/",
+      "status": "founder_confirmed",
+      "note": "Founder confirmed new Instagram handle and display name François Mathieu | Whipmaker on 2026-12-09; not independently verified.",
       "existing_same_as": false
     },
     {
@@ -38,13 +38,6 @@
       "status": "founder_confirmed",
       "note": "Existing official brand link; direct public read unavailable.",
       "existing_same_as": true
-    },
-    {
-      "id": "fetlife",
-      "url": "https://fetlife.com/WhipsFromChaos",
-      "status": "not_reviewed",
-      "note": "Specialized context; excluded from general identity equivalence.",
-      "existing_same_as": false
     },
     {
       "id": "legacy-site",
@@ -86,8 +79,8 @@
     "case_url": "https://www.goodreads.com/topic/show/24919811-please-move-my-books-to-a-separate-author-profile-fran-ois-mathieu",
     "case_opened": "2026-11-23",
     "last_observed_author_reply": "2026-12-03",
-    "status": "request_found_resolution_unverified",
-    "note": "Existing thread contains seven record links for six language editions. A conflicting ORCID was included; withdraw the identifier in the existing thread. Do not claim or link a new author profile until separation confirmed.",
+    "status": "correction_reported_done_by_founder",
+    "note": "Founder reports Goodreads action completed on 2026-12-09. No independently checked new author profile URL or final platform attribution; do not infer them.",
     "editions": [
       {
         "work": "daemon",

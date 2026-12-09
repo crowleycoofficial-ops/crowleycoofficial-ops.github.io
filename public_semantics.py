@@ -25,7 +25,7 @@ def website(base,author,config,org):
 def identity_nodes(base,config):
     i=config["identity"]
     return [{"@type":"Brand","@id":base+"#lux-ferox-brand","name":i["brand"],"url":base,"description":i["description"]["fr"]},
-            {"@type":"Brand","@id":base+"#craft-identity","name":i["craft_identity"],"url":base+"fr/craft/profile/","description":i["craft_description"]["fr"]},
+            {"@type":"Thing","@id":base+"#craft-identity","name":i["craft_identity"],"url":base+"fr/craft/profile/","description":i["craft_description"]["fr"]},
             *[{"@type":"Thing","@id":base+"#research-label-"+str(n),"name":v,"description":i["research_description"]["fr"],"url":base+"fr/research/"} for n,v in enumerate(i["research_labels"],1)]]
 
 def gateway_graph(base,author,config,org):

@@ -16,6 +16,11 @@ class ExternalIdentityReview(unittest.TestCase):
             self.assertEqual(row["url"],links[key]["url"])
             self.assertEqual(row["existing_same_as"],links[key].get("sameAs") is True)
         self.assertEqual({key for key,v in profiles.items() if v["existing_same_as"]},{"facebook"})
+        self.assertEqual(links["instagram"]["url"],"https://www.instagram.com/luxferoxfounder/")
+        self.assertEqual(links["instagram"]["label"],"Instagram — François Mathieu | Whipmaker")
+        self.assertEqual(links["instagram"]["identity_verification"],"founder_confirmed")
+        self.assertNotIn("whipsfromchaos",json.dumps(catalogue["author"]).lower())
+        self.assertEqual(review["goodreads"]["status"],"correction_reported_done_by_founder")
         rows={(x["work"],x["lang"]):x for x in review["goodreads"]["editions"]}
         expected={(b["slug"],lang):e for b in catalogue["books"] for lang,e in b["editions"].items()}
         self.assertEqual(set(rows),set(expected))
