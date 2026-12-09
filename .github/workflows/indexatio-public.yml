@@ -1,0 +1,34 @@
+name: INDEXATIO II public certification
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - certify_public_index.py
+      - audit_public_inspectio.py
+      - .github/workflows/indexatio-public.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: indexatio-public-certification
+  cancel-in-progress: false
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Test parser and redirect contract
+        run: python3 certify_public_index.py --self-test
+      - name: Inspect live public origins (read only)
+        run: python3 certify_public_index.py indexatio-public.json
+      - name: Retain evidence even when certification fails
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: indexatio-public
+          path: indexatio-public.json
+          if-no-files-found: warn
+          retention-days: 30
