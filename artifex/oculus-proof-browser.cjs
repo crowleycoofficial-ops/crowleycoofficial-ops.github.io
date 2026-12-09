@@ -148,6 +148,7 @@ const indirect={
     }
    }finally{await page.close();}
   }
+  await require('./ergonomie-browser.cjs')(browser,'http://127.0.0.1:8774/');
   console.log('OCULUS_PROOF_BROWSER_PASS',count);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

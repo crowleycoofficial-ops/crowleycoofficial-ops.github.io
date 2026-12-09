@@ -1583,3 +1583,42 @@ header{background:linear-gradient(180deg,rgba(15,14,12,.98),rgba(15,14,12,.92));
 [data-remote-debug]{margin:.6rem 0;overflow-wrap:anywhere}
 [data-remote-debug] code{font-size:.75rem}
 [data-remote-read]{margin-top:.6rem}
+
+/* Ergonomie IV: preserve the palette, make controls and long text usable. */
+@media screen{
+ [data-book-catalogue] [hidden]{display:none!important}
+ [data-book-controls]{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem .75rem;align-items:end;margin:1rem 0}
+ [data-book-controls] label,[data-book-count]{grid-column:1/-1}
+ [data-book-controls] input{min-width:0;width:100%;margin:0;min-height:44px}
+ [data-book-controls] button{min-height:44px;white-space:normal;margin:0}
+ [data-book-count]{min-height:1.6em;margin:.25rem 0;color:#CFC2A3}
+ :is(main,header,footer) :is(a,button,summary,input,select,textarea):focus-visible{
+  outline:2px solid #F1C98B;outline-offset:3px
+ }
+ .skip:focus,.skip:focus-visible{
+  position:fixed;top:.5rem;left:.5rem;z-index:10000;transform:none;
+  width:auto;height:auto;max-width:calc(100% - 1rem);padding:.7rem 1rem;
+  color:#0F0E0C;background:#F1C98B;clip:auto;clip-path:none;overflow:visible
+ }
+ :is(.book-card,.research-hub .card,.public-glossary) :is(p,h2,dd,a){overflow-wrap:anywhere}
+ .public-intro .limen-quick a,.lf-primary-nav a,.lf-primary-nav summary{min-height:44px}
+ .public-glossary dt a{display:inline-block;padding:.3rem 0;text-decoration:underline;text-underline-offset:.18em}
+}
+@media screen and (max-width:480px){
+ [data-book-controls]{grid-template-columns:minmax(0,1fr)}
+ [data-book-controls] button{justify-self:start}
+ .research-hub,.book-grid{grid-template-columns:minmax(0,1fr)}
+ .public-glossary dd{margin-inline:0}
+}
+@media screen and (forced-colors:active){
+ :is(a,button,summary,input,select,textarea):focus-visible{outline:2px solid Highlight!important}
+}
+
+/* Narrow viewport regression: let long headings and link labels reflow. */
+@media screen and (max-width:480px){
+ main .intro h1,main .section>h2,main .research-hub h2,
+ main .research-hub .research-status,main .public-glossary dt{max-width:100%;overflow-wrap:anywhere;white-space:normal}
+ main .research-hub .card,main .book-grid .card,main .research-metrics>div{min-width:0;max-width:100%}
+ main .section .actions>a,main .section .actions>button{max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere}
+ main .research-metrics{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+}
