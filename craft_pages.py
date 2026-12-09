@@ -2,6 +2,7 @@
 import json,re
 import portfolio_packs
 import craft_seo
+import taxonomia
 import documentary_records as canonical
 from html import escape as h
 def load(root):
@@ -30,9 +31,8 @@ def routes(data):
     return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']+['craft/gallery/'+t['slug'] for t in portfolio_packs.gallery_categories(data) if t.get('portfolio')]
 def render_home(l,data,local,d):
     fr=l=='fr'
-    items=[('whipmaking/atelier' if t['slug']=='whipmaking' else t['slug'],t['title'][l],t['description'][l]) for t in data['trades']]
-    items += [('history','Histoire des métiers' if fr else 'Craft history','Sources muséales et archives' if fr else 'Museum and archival sources'),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier' if fr else 'Original workshop photographs')]
-    return '<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">CRAFT / HERITAGE</span><h2><a href="{h(local(d,l+"/craft/"+slug))}">{h(title)}</a></h2><p>{h(desc)}</p></article>' for slug,title,desc in items)+'</div></section>'
+    items=[('history','Histoire des métiers' if fr else 'Craft history','Sources muséales et archives' if fr else 'Museum and archival sources'),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier' if fr else 'Original workshop photographs')]
+    return taxonomia.home(l,data,d,local)+'<section class="section"><h2>'+('Explorer le patrimoine' if fr else 'Explore the heritage')+'</h2><div class="grid">'+''.join(f'<article class="card"><span class="kicker">CRAFT / HERITAGE</span><h3><a href="{h(local(d,l+"/craft/"+slug))}">{h(title)}</a></h3><p>{h(desc)}</p></article>' for slug,title,desc in items)+'</div></section>'
 def museum(l,a,slug):
     fr=l=='fr'
     image=f'<img src="{h(a["image"])}" alt="{h(a["title"])}" loading="lazy" referrerpolicy="no-referrer">' if a.get('image') else ''
