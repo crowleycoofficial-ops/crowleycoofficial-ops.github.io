@@ -62,7 +62,7 @@ def audit(out,base,heritage,galleries,records):
             p.feed((out/l/"craft/gallery"/r["category"]/"index.html").read_text(encoding="utf-8"))
             assert base+l+"/"+r["route"]+"/" in {urljoin(u,x) for x in p.links},r["route"]
     report={"scope":"generated artifact only; no Google indexation or live image crawl claims",
-            "unique_images":len(unique),"caption_groups":len(heritage["records"]),
+            "unique_images":len(unique),"image_sha256":{path:hashlib.sha256((out/path).read_bytes()).hexdigest() for path in sorted(unique)},"caption_groups":len(heritage["records"]),
             "gallery_pages":len(galleries),"record_pages":len(records),
             "image_associations":sum(map(len,expected.values())),
             "categories":sorted({r["category"] for r in heritage["records"]}),

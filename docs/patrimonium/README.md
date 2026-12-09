@@ -10,3 +10,8 @@ References:
 https://developers.google.com/search/docs/appearance/google-images
 https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps
 https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata
+
+## PATRIMONIUM II — public certification
+The report now binds WebP bytes to their SHA-256 digests. A read-only post-publish workflow verifies the exact release, sitemap and report hashes, all sitemap-associated image bytes, HTTP 200, MIME, canonical HTML, img/alt and robots directives. Four workers, globally rate-limited to four requests per second; no redirects or off-origin fetches. It runs after successful push deployments and can be dispatched manually. A newer release during the audit fails certification. This does not certify real Googlebot visits, actual Google Images inclusion or ranking.
+
+Search Console inspection on 2026-12-09: 4 of 14 gallery/index URLs indexed, 10 unknown; image performance rows 0 for 2026-12-01 through 2026-12-08 (recent data provisional). Prioritize the existing gallery URLs before asking Google to discover more records. No submission performed by this repository code.
