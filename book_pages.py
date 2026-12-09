@@ -85,7 +85,12 @@ def render_book(l,b,d,local,url,identity):
     fr=l=='fr'; s='books/'+b['slug']; workid=url('fr',s)+'#work'
     title=b['title'][l]
     if b.get('subtitle'): title+=' — '+b['subtitle'][l]
-    body=f'<section class="section"><h2>{"Présentation" if fr else "Overview"}</h2><p>{h(b.get("overview",b["description"])[l])}</p>'
+    body=''
+    if any(e.get('amazon') for _,e in edition_rows(b)) or b.get('unassigned_amazon'):
+        label="Choisir une édition et voir les liens Amazon" if fr else "Choose an edition and view Amazon links"
+        scope="Achat auprès du vendeur externe ; prix et disponibilité sur sa fiche." if fr else "Purchase from the external seller; price and availability on its listing."
+        body=f'<section class="section" data-book-purchase><a class="button" href="#editions">{h(label)} ↗</a><p class="muted">{h(scope)}</p></section>'
+    body+=f'<section class="section"><h2>{"Présentation" if fr else "Overview"}</h2><p>{h(b.get("overview",b["description"])[l])}</p>'
     if b.get('themes'):
         body+=f'<h3>{"Thèmes" if fr else "Subjects"}</h3><ul>'+''.join(f'<li>{h(t)}</li>' for t in b['themes'][l])+'</ul>'
     if b.get('release'):
@@ -98,7 +103,7 @@ def render_book(l,b,d,local,url,identity):
         for note in b['editorial_notes']:
             body+=f'<h3>{h(note["title"][l])}</h3><p>{h(note["text"][l])}</p>'
         body+='</section>'
-    body+=f'<section class="section"><h2>{"Éditions et liens de lecture" if fr else "Editions and reading links"}</h2><div class="grid">'
+    body+=f'<section class="section" id="editions"><h2>{"Éditions et liens de lecture" if fr else "Editions and reading links"}</h2><div class="grid">'
     eds=[]
     for el,e in edition_rows(b):
         isbn=e.get('isbn'); asin=e.get('asin'); fmt=e.get('format')
