@@ -94,6 +94,6 @@ def audit(out,urls,base,books=None):
         for route in ('','craft/','craft/profile/','craft/gallery/whipmaking/','craft/whipmaking/'):
             parser=Links(); parser.feed((out/l/route/'index.html').read_text(encoding='utf-8'))
             assert target in {urljoin(base+l+'/'+route,a) for a in parser.hrefs},(l,route,'missing local heritage link')
-    print('LOCAL_HERITAGE_PASS: bilingual titles, availability and 10 internal entry links')
         assert 'whipmaking/atelier' in (out/l/'craft/index.html').read_text(encoding='utf-8')
+    print('LOCAL_HERITAGE_PASS: bilingual titles, availability and 10 internal entry links')
     print('PASS: bilingual COMMERCIA overview, email, legal and privacy routes.')
