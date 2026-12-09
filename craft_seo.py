@@ -5,6 +5,7 @@ from html import escape as h
 from commercia import contact_actions, availability, enquiry_routes
 from PIL import Image,ImageOps
 import portfolio_packs
+from taxonomia import PRACTICE, scope_note
 
 PILLARS={
  'metalwork':('Forge et taillanderie : patrimoine et réalisations','Forging and toolmaking: heritage and portfolio','Travail du métal, outils forgés, patrimoine de la coutellerie et réalisations documentées.','Metalwork, forged tools, knifemaking heritage and documented works.'),
@@ -18,7 +19,6 @@ PILLARS={
  'precision-machining':('Mécanique de précision et machines-outils','Precision engineering and machine tools','Dossier documentaire sur l’usinage civil, la métrologie et les machines-outils.','Documentary dossier on civilian machining, metrology and machine tools.'),
  'electrical-electronics':('Électrotechnique, électronique et informatique matérielle','Electrical engineering, electronics and computer hardware','Dossier documentaire sur les composants, circuits et systèmes informatiques.','Documentary dossier on components, circuits and computing systems.')
 }
-PRACTICE={'metalwork','whipmaking','jewellery','leatherwork','engraving','sculpture'}
 PROJECTS={'jewellery','leatherwork','engraving','sculpture','painting'}
 
 def metadata(l,t):
@@ -89,7 +89,7 @@ def portfolio(l,t,d,local):
 def trade_intro(l,t,d,local):
     fr=l=='fr'; slug=t['slug']; items=t.get('portfolio',[])
     status=('Savoir-faire et documentation' if fr else 'Craft practice and documentation') if slug in PRACTICE else ('Corpus technique documentaire' if fr else 'Technical reference corpus')
-    body=f'<section class="section"><span class="kicker">{status}</span>'
+    body=f'<section class="section"><span class="kicker">{status}</span>'+scope_note(l,slug,d,local)
     if items:
         body+=f'<p><strong>{len(items)} {"photographies originales documentées" if fr else "documented original photographs"}</strong></p><a class="button" href="{h(local(d,l+"/craft/gallery/"+slug))}">{"Voir les réalisations" if fr else "View portfolio"} ↗</a> '
     if slug in PROJECTS:
