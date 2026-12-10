@@ -214,14 +214,14 @@ for l in langs:
  s='craft/profile'; d=out/l/s
  title='L’atelier et le parcours' if fr else 'Workshop and background'
  desc='François Mathieu : forge, sellerie, polissage joaillier, patrimoine vivant, numismatique et recherche indépendante.' if fr else 'François Mathieu: blacksmithing, saddlery, jewellery polishing, living heritage, numismatics and independent research.'
- page(l,s,title,desc,intro(l,title,desc)+craft_profile.render(l,profile,d,local),[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l,s),'inLanguage':l}])
+ page(l,s,title,desc,intro(l,title,desc)+craft_profile.render(l,profile,d,local)+'<p>'+commercia.link(l,d,local,'craft/whipmaking/atelier',commercia.tr(l,'Fabrication de fouets à Lyon','Whipmaking in Lyon'))+'</p>',[person,{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l,s),'inLanguage':l}])
  s='craft/contact'; d=out/l/s
  title='Contact'
  desc='Questions documentaires, presse, interventions culturelles et droits de réutilisation. Informations sur la disponibilité de l’atelier.' if fr else 'Documentary enquiries, press, cultural events and reuse rights. Workshop availability information.'
  page(l,s,title,desc,intro(l,title,desc)+craft_seo.contact(l,author,d,local),[person,{'@type':'ContactPage','url':url(l,s),'inLanguage':l,'about':{'@id':identity}}])
  for s in commercia.ROUTES:
   d=out/l/s; title,desc,body=commercia.render(l,s,d,local)
-  page(l,s,title,desc,intro(l,title,desc)+body,[person,{'@type':'WebPage','url':url(l,s),'inLanguage':l}])
+  page(l,s,title,desc,intro(l,title,desc)+body,[person,{'@type':'WebPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'about':{'@id':identity}}],next(t for t in craft['trades'] if t['slug']=='whipmaking')['portfolio'][0]['_seo']['path'] if s=='craft/whipmaking/atelier' else None)
  # Preserve old saddlery URLs and historical citation fragments without a duplicate craft entry.
  legacy=out/l/'craft/saddlery'; legacy.mkdir(parents=True,exist_ok=True)
  legacy_fragments={"history-saddlery-1":"history-leatherwork-11","history-saddlery-2":"history-leatherwork-12","history-saddlery-3":"history-leatherwork-13","history-saddlery-4":"history-leatherwork-14","history-saddlery-5":"history-leatherwork-15","history-saddlery-6":"history-leatherwork-16","history-saddlery-7":"history-leatherwork-17","history-saddlery-8":"history-leatherwork-18","history-saddlery-9":"history-leatherwork-19","history-saddlery-10":"history-leatherwork-20","history-saddlery-11":"history-leatherwork-21","history-saddlery-ref-1":"history-leatherwork-ref-17","history-saddlery-ref-2":"history-leatherwork-ref-18","history-saddlery-ref-3":"history-leatherwork-ref-19","history-saddlery-ref-4":"history-leatherwork-ref-20","history-saddlery-ref-5":"history-leatherwork-ref-21","history-saddlery-ref-6":"history-leatherwork-ref-22","history-saddlery-ref-7":"history-leatherwork-ref-23","history-saddlery-ref-8":"history-leatherwork-ref-24","history-saddlery-ref-9":"history-leatherwork-ref-25","history-saddlery-ref-10":"history-leatherwork-ref-26","history-saddlery-ref-11":"history-leatherwork-ref-27","history-saddlery-ref-12":"history-leatherwork-ref-28","history-saddlery-ref-13":"history-leatherwork-ref-29","history-saddlery-ref-14":"history-leatherwork-ref-30","history-saddlery-ref-15":"history-leatherwork-ref-31","history-saddlery-ref-16":"history-leatherwork-ref-16","history-saddlery-ref-17":"history-leatherwork-ref-32"}
@@ -239,7 +239,7 @@ for l in langs:
   title=craft_pages.gallery_title(l,t)
   desc=f"{title} : {len(t['portfolio'])} "+('photographies originales et légendes documentaires.' if fr else 'original photographs and documentary captions.')
   back=f'<p><a class="button ghost" href="{h(local(d,l+"/craft/gallery"))}">{"← Toutes les galeries" if fr else "← All galleries"}</a></p>'
-  page(l,s,title,desc,intro(l,title,desc)+back+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+(conversio.related_book(l,next(b for b in data['books'] if b['slug']=='blood-to-spectacle'),d,local,'related-gallery') if t['slug']=='whipmaking' else '')+back,craft_seo.gallery_schema(l,t,base,person),t['portfolio'][0]['_seo']['path'])
+  page(l,s,title,desc,intro(l,title,desc)+back+('<p>'+commercia.link(l,d,local,'craft/whipmaking/atelier',commercia.tr(l,'Fabrication de fouets à Lyon','Whipmaking in Lyon'))+'</p>' if t['slug']=='whipmaking' else '')+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+(conversio.related_book(l,next(b for b in data['books'] if b['slug']=='blood-to-spectacle'),d,local,'related-gallery') if t['slug']=='whipmaking' else '')+back,craft_seo.gallery_schema(l,t,base,person),t['portfolio'][0]['_seo']['path'])
  for slug, meta in discovery.ROUTES.items():
   s='craft/'+slug; d=out/l/s; title=meta[0 if fr else 1]; desc=meta[2 if fr else 3]
   page(l,s,title,desc,intro(l,title,desc)+discovery.render(l,slug,craft,idx,local,d),[person])

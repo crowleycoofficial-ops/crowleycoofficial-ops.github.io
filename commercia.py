@@ -35,16 +35,16 @@ def press_link(l,d,local):
     return '<p><a class="button ghost" href="'+h(local(d,l+'/craft/contact')+'#press')+'">'+h(tr(l,'Presse, entretiens et interventions','Press, interviews and talks'))+' ↗</a></p>'
 
 def overview(l,d,local):
-    return '<section class="section"><h2>'+tr(l,'L’atelier : réalisations et transmission','The workshop: works and education')+'</h2><p>'+tr(l,'Découvrez les réalisations originales, les savoir-faire et les expériences de transmission. La galerie est un patrimoine professionnel ; aucune production commerciale de pièces pour clients n’est actuellement annoncée. Les dossiers scientifiques et historiques constituent une collection distincte.','Explore original works, craftsmanship and educational experience. The portfolio documents professional heritage; no current commercial production of pieces for clients is advertised. Scientific and historical dossiers form a distinct collection.')+'</p><div class="actions">'+link(l,d,local,'craft/contact',tr(l,'Contacter l’atelier','Contact the workshop'))+link(l,d,local,'craft/whipmaking/atelier','Lux Ferox')+link(l,d,local,'craft/gallery',tr(l,'Galerie','Portfolio'))+'</div></section>'
+    return '<section class="section"><h2>'+tr(l,'L’atelier : réalisations et transmission','The workshop: works and education')+'</h2><p>'+tr(l,'Découvrez les réalisations originales, les savoir-faire et les expériences de transmission. La galerie est un patrimoine professionnel ; aucune production commerciale de pièces pour clients n’est actuellement annoncée. Les dossiers scientifiques et historiques constituent une collection distincte.','Explore original works, craftsmanship and educational experience. The portfolio documents professional heritage; no current commercial production of pieces for clients is advertised. Scientific and historical dossiers form a distinct collection.')+'</p><div class="actions">'+link(l,d,local,'craft/contact',tr(l,'Contacter l’atelier','Contact the workshop'))+link(l,d,local,'craft/whipmaking/atelier',tr(l,'Fabrication de fouets à Lyon','Whipmaking in Lyon'))+link(l,d,local,'craft/gallery',tr(l,'Galerie','Portfolio'))+'</div></section>'
 
 def dossier_link(l,d,local):
-    return '<section class="section"><p>'+tr(l,'Vous consultez le corpus documentaire complet. Pour découvrir l’atelier et ses réalisations sans parcourir le dossier, utilisez la présentation courte.','You are viewing the full reference corpus. For a concise introduction to the workshop and its work, use the short overview.')+'</p>'+link(l,d,local,'craft/whipmaking/atelier',tr(l,'Présentation de l’atelier','Workshop overview'))+'</section>'
+    return '<section class="section"><p>'+tr(l,'Vous consultez le corpus documentaire complet. Pour découvrir l’atelier et ses réalisations sans parcourir le dossier, utilisez la présentation courte.','You are viewing the full reference corpus. For a concise introduction to the workshop and its work, use the short overview.')+'</p>'+link(l,d,local,'craft/whipmaking/atelier',tr(l,'Fabrication de fouets à Lyon','Whipmaking in Lyon'))+'</section>'
 
 def render(l,s,d,local):
     if s=='craft/whipmaking/atelier':
-        title=tr(l,'Lux Ferox — l’atelier','Lux Ferox — workshop')
-        desc=tr(l,'Fabrication artisanale, patrimoine du fouet et transmission à Lyon.','Craft practice, whip heritage and education in Lyon.')
-        body='<section class="section"><h2>'+tr(l,'Réalisations et savoir-faire','Works and craftsmanship')+'</h2><p>'+tr(l,'François Mathieu présente son travail de fabrication de fouets, de tressage, de sellerie et de couture. La galerie documente un parcours professionnel et des réalisations antérieures. Les échanges sur le patrimoine et la transmission sont bienvenus ; aucune production commerciale pour clients, offre de stage ni disponibilité n’est garantie.','François Mathieu presents his whipmaking, braiding, saddlery and sewing work. The portfolio documents professional experience and past works. Enquiries about heritage and education are welcome; no commercial production for clients, training offer or availability is guaranteed.')+'</p>'+availability(l)+contact_actions(l,d,local)+'<div class="actions">'+link(l,d,local,'craft/gallery/whipmaking',tr(l,'Galerie des réalisations','Portfolio'))+link(l,d,local,'craft/contact',tr(l,'Ateliers et contact','Workshops and contact'))+link(l,d,local,'craft/whipmaking',tr(l,'Corpus historique et scientifique intégral','Full historical and scientific corpus'))+link(l,d,local,'books/blood-to-spectacle',tr(l,'Ouvrage de référence','Reference book'))+'</div></section>'
+        title=tr(l,'Fabrication artisanale de fouets à Lyon','Whipmaking in Lyon — craft heritage')
+        desc=tr(l,'François Mathieu, artisan whipmaker à Lyon : patrimoine de la fabrication de fouets, photographies originales et ouvrage spécialisé.','François Mathieu, whipmaker in Lyon: craft heritage, original photographs and a specialist book.')
+        body='<section class="section"><h2>'+tr(l,'Réalisations et savoir-faire','Works and craftsmanship')+'</h2><p>'+tr(l,'À Lyon, François Mathieu présente sous le nom Lux Ferox son parcours dans la fabrication artisanale de fouets, les arts du cuir et le patrimoine du tressage. Les photographies originales de la galerie documentent des réalisations antérieures. Le dossier historique et l’ouvrage Du sang au spectacle : Le fouet, de la domination à l’artisanat permettent de replacer ce savoir-faire dans son contexte culturel. Cette présentation est patrimoniale et documentaire : elle ne constitue pas un catalogue de vente.','In Lyon, François Mathieu presents his background in whipmaking, leather arts and braiding heritage under the Lux Ferox name. The original portfolio photographs document past works. The historical dossier and the book From Blood to Spectacle: The Whip, from Domination to Craft place this craft in its cultural context. This is a heritage and documentary presentation, not a sales catalogue.')+'</p>'+availability(l)+contact_actions(l,d,local)+'<div class="actions">'+link(l,d,local,'craft/gallery/whipmaking',tr(l,'Galerie des réalisations','Portfolio'))+link(l,d,local,'craft/contact',tr(l,'Ateliers et contact','Workshops and contact'))+link(l,d,local,'craft/whipmaking',tr(l,'Corpus historique et scientifique intégral','Full historical and scientific corpus'))+link(l,d,local,'books/blood-to-spectacle',tr(l,'Ouvrage de référence','Reference book'))+'</div></section>'
     elif s=='legal':
         title=tr(l,'Mentions légales','Legal notice')
         desc=tr(l,'Identification de l’éditeur, hébergement et droits de publication.','Publisher identification, hosting and publication rights.')
@@ -82,5 +82,18 @@ def audit(out,urls,base,books=None):
         short=(out/l/'craft/whipmaking/atelier/index.html').read_text(encoding='utf-8')
         long=(out/l/'craft/whipmaking/index.html').read_text(encoding='utf-8')
         assert len(short)<len(long)/2 and 'mailto:'+EMAIL in short
+        expected=tr(l,'Fabrication artisanale de fouets à Lyon','Whipmaking in Lyon — craft heritage')
+        assert expected in short and 'data-craft-availability' in short,(l,'local heritage title and scope')
+        from html.parser import HTMLParser
+        from urllib.parse import urljoin
+        class Links(HTMLParser):
+            def __init__(self): super().__init__(); self.hrefs=[]
+            def handle_starttag(self,tag,attrs):
+                if tag=='a' and dict(attrs).get('href'): self.hrefs.append(dict(attrs)['href'])
+        target=base+l+'/craft/whipmaking/atelier/'
+        for route in ('','craft/','craft/profile/','craft/gallery/whipmaking/','craft/whipmaking/'):
+            parser=Links(); parser.feed((out/l/route/'index.html').read_text(encoding='utf-8'))
+            assert target in {urljoin(base+l+'/'+route,a) for a in parser.hrefs},(l,route,'missing local heritage link')
         assert 'whipmaking/atelier' in (out/l/'craft/index.html').read_text(encoding='utf-8')
+    print('LOCAL_HERITAGE_PASS: bilingual titles, availability and 10 internal entry links')
     print('PASS: bilingual COMMERCIA overview, email, legal and privacy routes.')

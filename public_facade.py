@@ -93,6 +93,7 @@ def home(l,d,local,author,motto,craft,books,oculus,illustration):
         art=image('assets/home-fr/'+name,960,640,'','home-fr-card-illustration')
         cards.append(f'<article class="card public-path" data-public-path="{route}"><div class="public-path-art">{art}</div><div class="public-path-copy"><h2>{link(route,label)}</h2><p>{h(desc)}</p></div></article>')
     quick=''.join('<li>'+link(r,a if l=='fr' else b)+'</li>' for r,a,b,_,_ in PATHS)
+    quick+='<li>'+link('craft/whipmaking/atelier',tr(l,'Fabrication de fouets à Lyon','Whipmaking in Lyon'))+'</li>'
     quick_nav='<nav class="limen-quick" aria-label="'+h(tr(l,'Accès directs','Direct routes'))+'"><ul>'+quick+'</ul></nav>'
     # Original SCENOGRAPHIA WebP files supplied by the author. Publish only
     # these local files here, including INSIGNIA; no change to the shared asset pipeline.
