@@ -211,7 +211,9 @@ const base='http://127.0.0.1:8768/';
    const p=await staticCtx.newPage();
    await p.goto(base+lang+'/');
    const direct=p.locator('.limen-quick a');
-   assert.equal(await direct.count(),4);
+   assert.equal(await direct.count(),5);
+   assert.deepEqual(await direct.evaluateAll(links=>links.map(a=>new URL(a.href).pathname)),
+    ['craft/','books/','research/','technology/','craft/whipmaking/atelier/'].map(route=>'/'+lang+'/'+route));
    for(const a of await direct.all())assert.ok(await a.isVisible());
    assert.equal(await p.locator('[data-oculus-form]').isHidden(),true);
    assert.equal(await p.locator('[data-oculus-clear]').isHidden(),true);
