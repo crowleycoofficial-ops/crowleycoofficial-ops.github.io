@@ -132,6 +132,7 @@ assert indexnow_key_bytes==indexnow_key_file.removesuffix('.txt').encode('ascii'
 (out/indexnow_key_file).write_bytes(indexnow_key_bytes)
 print('INDEXNOW_KEY_PASS',indexnow_key_file)
 for asset in ['style.css','forge.svg','oculus-proof.js','oculus-remote.js','oculus-guide.js','oculus-console.js','oculus-cognition.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js','favicon.svg','substack-search.js','archiva-catalogue.js','quaestio.js','navigation.js']:(out/asset).write_bytes((root/asset).read_bytes())
+shutil.copytree(root/'assets/fonts',out/'assets/fonts',dirs_exist_ok=True)
 (out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
 materia.publish(out)
 ornamentum.publish(out)
@@ -199,7 +200,7 @@ def page(l,s,title,desc,body,schema,share_image=None):
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  page_footer=footer(l,link)
  trail=render_breadcrumb(l,s,title,link)
- (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="alternate" hreflang="x-default" href="{h(base if not s else url('fr',s))}"><link rel="icon" href="{link('favicon.svg')}" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}{oculus_scripts}{search_script(link)}</head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a>{header(l,s,link)}<main id="content" tabindex="-1">{trail}{body}</main>{page_footer}</body></html>''',encoding='utf-8')
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="alternate" hreflang="x-default" href="{h(base if not s else url('fr',s))}"><link rel="icon" href="{link('favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}{oculus_scripts}{search_script(link)}</head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a>{header(l,s,link)}<main id="content" tabindex="-1">{trail}{body}</main>{page_footer}</body></html>''',encoding='utf-8')
 urls.extend(observatorium_pages.publish(root,out,base,header=header,footer=footer,search_script=search_script,breadcrumb=render_breadcrumb))
 
 def external_links(l,groups):
@@ -486,6 +487,7 @@ for name in home_art:
  assert (out/path).read_bytes()==(root/path).read_bytes(),path
  release_paths.append(path)
 release_paths.extend(home_assets)
+release_paths.extend(p.relative_to(out).as_posix() for p in sorted((out/'assets/fonts').glob('*.woff2')))
 for book in data['books']:
  for l in langs:
   path=book.get('_published_covers',{}).get(l)
