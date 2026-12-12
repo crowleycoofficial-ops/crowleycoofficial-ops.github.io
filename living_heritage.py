@@ -26,7 +26,7 @@ def render_index(l,data,d,local):
     cards=''.join(f'<article class="card"><span class="kicker">{h(x["id"])}</span><h2><a href="{h(local(d,l+"/"+INDEX+"/"+x["slug"]))}">{h(x["title"][l])}</a></h2><p>{h(x["summary"][l])}</p></article>' for x in data['dossiers'])
     return f'<section class="section"><p><strong>{len(data["dossiers"])} {"dossiers bilingues" if fr else "bilingual dossiers"}</strong></p><div class="grid">{cards}</div><p><a href="{h(local(d,"craft-heritage-audit.json"))}">{"Rapport d’audit structurel (JSON)" if fr else "Structural audit report (JSON)"} ↗</a></p><p><a href="{h(local(d,l+"/craft/profile"))}">{"Parcours professionnel" if fr else "Professional background"} ↗</a></p></section>'
 
-def render(l,x,d,local):
+def render(l,x,d,local,related_labels):
     fr=l=='fr'
     body=f'<article class="section"><p class="kicker">{h(x["id"])} · v{h(x["version"])} · {h(x["updated"])}</p><p class="scope-note">{"Synthèse documentaire avec assistance IA ; non évaluée par les pairs." if fr else "AI-assisted documentary synthesis; not peer reviewed."}</p>'
     for i,s in enumerate(x['sections'],1):
@@ -37,8 +37,8 @@ def render(l,x,d,local):
         body+=f'<li id="ref-{i}"><a href="{h(s["url"])}">{h(s["title"])}</a></li>'
     body+=f'</ol><h2>{"Ressources connexes" if fr else "Related resources"}</h2><ul>'
     for r in x['related']:
-        body+=f'<li><a href="{h(local(d,l+"/"+r))}">{h(r)}</a></li>'
-    return body+f'</ul><p><a href="{h(local(d,l+"/"+INDEX))}">{"Tous les dossiers" if fr else "All dossiers"} ↗</a></p></article>'
+        body+=f'<li><a href="{h(local(d,l+"/"+r))}">{h(related_labels[r])}</a></li>'
+    return body+f'</ul><p><a href="{h(local(d,l+"/"+INDEX))}">{"Tous les dossiers" if fr else "All dossiers"}</a></p></article>'
 
 class PageAudit(HTMLParser):
     def __init__(self):

@@ -19,7 +19,6 @@ PILLARS={
  'precision-machining':('Mécanique de précision et machines-outils','Precision engineering and machine tools','Dossier documentaire sur l’usinage civil, la métrologie et les machines-outils.','Documentary dossier on civilian machining, metrology and machine tools.'),
  'electrical-electronics':('Électrotechnique, électronique et informatique matérielle','Electrical engineering, electronics and computer hardware','Dossier documentaire sur les composants, circuits et systèmes informatiques.','Documentary dossier on components, circuits and computing systems.')
 }
-PROJECTS={'jewellery','leatherwork','engraving','sculpture','painting'}
 
 def metadata(l,t):
     v=PILLARS[t['slug']]
@@ -62,9 +61,31 @@ def prepare(root,out,data):
     assert len(seen)==sum(len(t.get('portfolio',[])) for t in portfolio_packs.gallery_categories(data))
     print(f'PASS: {len(seen)} portfolio WebP derivatives; source bytes preserved.')
 
-def image_markup(l,a,d,local,eager=False):
+def prepare_card_images(out,photos):
+    for a in photos:
+        m=a['_seo']
+        variants=[]
+        with Image.open(out/m['path']) as image:
+            for width in (400,800):
+                if image.width<=width:
+                    break
+                thumb=image.copy()
+                thumb.thumbnail((width,width*2),Image.Resampling.LANCZOS)
+                path=m['path'].removesuffix('.webp')+f'-card-{width}.webp'
+                thumb.save(out/path,format='WEBP',quality=74,method=4)
+                variants.append((path,thumb.width))
+        m['card_variants']=variants
+
+def image_markup(l,a,d,local,eager=False,responsive=False):
     m=a['_seo']
-    return f'<img src="{h(local(d,m["path"]))}" alt="{h(a["title"][l])}" width="{m["width"]}" height="{m["height"]}" loading="{"eager" if eager else "lazy"}" decoding="async">'
+    src=h(local(d,m["path"]))
+    srcset=""
+    if responsive and m.get('card_variants'):
+        sources=[*m['card_variants'],(m["path"],m["width"])]
+        candidates=', '.join(f'{local(d,path)} {width}w' for path,width in sources)
+        sizes='(max-width: 540px) 85vw, (max-width: 900px) 42vw, 350px'
+        srcset=f' srcset="{h(candidates)}" sizes="{sizes}"'
+    return f'<img src="{src}"{srcset} alt="{h(a["title"][l])}" width="{m["width"]}" height="{m["height"]}" loading="{"eager" if eager else "lazy"}" decoding="async">'
 
 def image_node(base,l,title,caption,a,person):
     # Credit is the evidence; do not infer photographer or a reuse licence.
@@ -83,31 +104,55 @@ def gallery_schema(l,t,base,person):
                       {**a['_seo'],"credit":a["credit"],"rights":a["rights"]},person) for a in t['portfolio']]
     return [person,{'@type':'CollectionPage','@id':route+'#gallery','url':route,'name':t['title'][l],'inLanguage':l,'primaryImageOfPage':{'@id':images[0]['@id']},'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'item':im} for i,im in enumerate(images,1)]}}]
 
+def credit_markup(l,a):
+    rights=a["rights"][l]
+    generic={
+        "Photographie fournie par l’auteur pour publication sur ce portail.",
+        "Photograph provided by the author for publication on this portal.",
+    }
+    rights_text="" if rights in generic else " · "+h(rights)
+    return f'<p class="muted">{h(a["credit"])}{rights_text}</p>'
+
+def collection_pager(l):
+    fr=l=="fr"
+    return ('<div class="actions" data-portfolio-pager hidden>'
+            f'<button type="button" class="button ghost" data-portfolio-prev>{"Page précédente" if fr else "Previous page"}</button>'
+            f'<button type="button" class="button ghost" data-portfolio-next>{"Page suivante" if fr else "Next page"}</button></div>')
+
+def collection_controls(l,ident,count):
+    fr=l=="fr"
+    if count<=24:
+        return ""
+    label="Filtrer par légende" if fr else "Filter by caption"
+    return (f'<div hidden data-portfolio-controls><label for="{h(ident)}">{label}</label>'
+            f'<input id="{h(ident)}" type="search" data-portfolio-query>'
+            '<p role="status" tabindex="-1" data-portfolio-count></p>'+collection_pager(l)+'</div>')
+
 def portfolio(l,t,d,local):
     fr=l=='fr'; items=t.get('portfolio',[])
-    if not items:return ''
+    if not items:
+        return ''
     figures=[]
     for i,a in enumerate(items):
         m=a['_seo']; title=h(a['title'][l])
-        detail=f'<p><a href="{h(local(d,l+"/"+a["_heritage_route"]))}">{"Fiche documentaire" if fr else "Documentary record"} ↗</a></p>' if a.get('_heritage_route') else ''
+        detail=f'<p><a href="{h(local(d,l+"/"+a["_heritage_route"]))}">{"Fiche de l’œuvre" if fr else "Work record"}</a></p>' if a.get('_heritage_route') else ''
         photo=image_markup(l,a,d,local,i==0)
         art=museum_ui.enabled(t["slug"])
-        if art: photo=museum_ui.mount(l,photo,local(d,m["path"]))
-        figures.append(f'<figure class="museum-card{(" museum-exhibit" if art else "")}" id="{h(m["anchor"])}" data-portfolio-record>{photo}<figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p><p class="muted">{h(a["credit"])} · {h(a["rights"][l])}</p>{detail}</figcaption></figure>')
-    title='Réalisations documentées' if fr else 'Documented works'
-    label='Filtrer les légendes' if fr else 'Filter captions'
-    return f'<section class="section" data-portfolio><h2>{title}</h2><p>{"Les légendes décrivent les éléments documentés ; les matériaux et procédés non confirmés ne sont pas attribués." if fr else "Captions describe documented features; unconfirmed materials and processes are not attributed."}</p><label for="portfolio-query">{label}</label><input id="portfolio-query" type="search" data-portfolio-query><p role="status" data-portfolio-count>{len(items)}</p><div class="museum-grid">{"".join(figures)}</div></section>'
+        if art:
+            photo=museum_ui.mount(l,photo,local(d,m["path"]))
+        classes="museum-card museum-exhibit" if art else "museum-card"
+        figures.append(f'<figure class="{classes}" id="{h(m["anchor"])}" data-portfolio-record>{photo}<figcaption><strong>{title}</strong><p>{h(a["description"][l])}</p>{credit_markup(l,a)}{detail}</figcaption></figure>')
+    title='Réalisations' if fr else 'Selected works'
+    controls=collection_controls(l,t['slug']+'-photographs',len(items))
+    pager=collection_pager(l) if controls else ""
+    return f'<section class="section" data-portfolio="photos"><h2>{title}</h2>{controls}<div class="museum-grid">{"".join(figures)}</div>{pager}</section>'
 
 def trade_intro(l,t,d,local):
     fr=l=='fr'; slug=t['slug']; items=t.get('portfolio',[])
     status=('Savoir-faire et documentation' if fr else 'Craft practice and documentation') if slug in PRACTICE else ('Corpus technique documentaire' if fr else 'Technical reference corpus')
     body=f'<section class="section"><span class="kicker">{status}</span>'+scope_note(l,slug,d,local)
     if items:
-        body+=f'<p><strong>{len(items)} {"photographies originales documentées" if fr else "documented original photographs"}</strong></p><a class="button" href="{h(local(d,l+"/craft/gallery/"+slug))}">{"Voir les réalisations" if fr else "View portfolio"} ↗</a> '
-    if slug in PROJECTS:
-        body+=f'<a class="button ghost" href="{h(local(d,l+"/craft/contact"))}">{"Échanger sur un projet" if fr else "Discuss a project"} ↗</a>'
-    else:
-        body+=f'<a class="button ghost" href="{h(local(d,l+"/craft/profile"))}">{"Parcours et démarche documentaire" if fr else "Background and documentary approach"} ↗</a>'
+        body+=f'<p><strong>{len(items)} {"photographies originales documentées" if fr else "documented original photographs"}</strong></p><a class="button" href="{h(local(d,l+"/craft/gallery/"+slug))}">{"Voir les réalisations" if fr else "View portfolio"}</a> '
     return body+'</section>'
 
 def profile(l,data,d,local):
@@ -118,8 +163,8 @@ def profile(l,data,d,local):
 
 def contact(l,author,d,local):
     fr=l=='fr'
-    p=('Ce portail documente les réalisations et le parcours de François Mathieu dans les métiers d’art, ainsi que la recherche et la transmission du patrimoine. La production commerciale de pièces pour clients est actuellement inactive. Vous pouvez prendre contact au sujet d’une réalisation, d’une référence, d’un échange documentaire ou d’une éventuelle intervention culturelle, sans engagement ni promesse de disponibilité.' if fr else 'This portal documents François Mathieu’s works and professional craft background, research and heritage education. Commercial production of pieces for clients is currently inactive. Enquiries about past works, references, documentary exchange or potential cultural events are welcome, without commitment or a promise of availability.')
-    area = ('Le contact se fait par Instagram ou courriel. Aucune boutique physique ni permanence d’accueil n’est annoncée.' if fr else 'Contact is via Instagram or email. No physical shop or public reception hours are advertised.')
+    p=('Écrivez-moi pour une question sur une réalisation, une référence, une proposition de collaboration ou un projet culturel.' if fr else 'Write to me about a piece, a reference, a research collaboration or a cultural project.')
+    area = ('Vous pouvez me joindre par courriel ou sur Instagram.' if fr else 'You can reach me by email or on Instagram.')
     services = [
         ('leatherwork','Sellerie et couture du cuir','Saddlery and leather sewing'),
         ('jewellery','Joaillerie et orfèvrerie','Jewellery and goldsmithing'),
@@ -130,4 +175,4 @@ def contact(l,author,d,local):
     service_section = f'<h2>{"Domaines documentés" if fr else "Documented craft fields"}</h2><ul>{links}</ul><h2>{"Modalités de contact" if fr else "Contact arrangements"}</h2><p>{h(area)}</p>'
     # Public email explicitly supplied by the owner; external profiles are secondary.
     profile_url=next(x['url'] for x in author['links'] if x['id']=='facebook')
-    return f'<section class="section">{availability(l)}{contact_actions(l,d,local)}<p>{h(p)}</p><p><a href="{h(profile_url)}">Facebook · Lux Ferox ↗</a></p><p class="muted">{"Pas d’accueil du public au domicile." if fr else "No public access at the home address."}</p></section>'+enquiry_routes(l,d,local)+f'<section class="section">{service_section}</section>'
+    return f'<section class="section"><p>{h(p)}</p>{availability(l)}{contact_actions(l,d,local)}<p><a href="{h(profile_url)}">Facebook · Lux Ferox ↗</a></p><p class="muted">{"Pas d’accueil du public au domicile." if fr else "No public access at the home address."}</p></section>'+enquiry_routes(l,d,local)+f'<section class="section">{service_section}</section>'

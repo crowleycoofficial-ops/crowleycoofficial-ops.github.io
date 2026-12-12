@@ -21,21 +21,32 @@ def offers(l,b):
         result.append((fmt,u))
     return result
 
-def purchase(l,b,placement):
+def purchase_link(l, b, placement, fmt, url, label, button_class, *, describe_book=False):
+    name = f' aria-label="{h(label)} · {h(b["title"][l])}"' if describe_book else ''
+    return (
+        f'<a class="{h(button_class)}" href="{h(url)}" data-conversio="amazon_outbound" data-book="{h(b["slug"])}"'
+        f' data-format="{h(fmt)}" data-edition-language="{h(l)}" data-placement="{h(placement)}"{name}>'
+        f'{h(label)} <span aria-hidden="true">↗</span></a>'
+    )
+
+def purchase(l,b,placement,*,limit=None):
     links=[]
-    for fmt,u in offers(l,b):
+    for fmt,u in offers(l,b)[:limit]:
         label={"paperback":tr(l,"Broché sur Amazon","Paperback on Amazon"),"kindle":tr(l,"Kindle sur Amazon","Kindle on Amazon"),"edition":tr(l,"Voir sur Amazon","View on Amazon")}[fmt]
-        links.append(f'<a class="button ghost" href="{h(u)}" data-conversio="amazon_outbound" data-book="{h(b["slug"])}" data-format="{h(fmt)}" data-edition-language="{h(l)}" data-placement="{h(placement)}">{h(label)} ↗</a>')
+        links.append(purchase_link(l, b, placement, fmt, u, label, "button ghost", describe_book=placement in ("home", "catalogue")))
     return '<div class="actions" data-conversio-links>'+"".join(links)+'</div>' if links else ""
 
 def related_book(l,b,d,local,placement):
     route=local(d,l+"/books/"+b["slug"])
     label=tr(l,"Découvrir l’ouvrage associé","Explore the related book")
-    return f'<section class="section" data-conversio-context="{h(placement)}"><h2>{h(label)}</h2><p><strong><a href="{h(route)}">{h(b["title"][l])}</a></strong> · {h(tr(l,"François Mathieu — Lux Ferox","François Mathieu — Lux Ferox"))}</p><p>{h(b["description"][l])}</p>'+purchase(l,b,placement)+f'<p><a href="{h(route)}">{h(tr(l,"Présentation et éditions","Overview and editions"))} ↗</a></p></section>'
+    return f'<section class="section" data-conversio-context="{h(placement)}"><h2>{h(label)}</h2><p><strong><a href="{h(route)}">{h(b["title"][l])}</a></strong> · {h(tr(l,"François Mathieu — Lux Ferox","François Mathieu — Lux Ferox"))}</p><p>{h(b["description"][l])}</p>'+purchase(l,b,placement)+f'<p><a href="{h(route)}">{h(tr(l,"Présentation et éditions","Overview and editions"))}</a></p></section>'
 
-def follow(l,author):
+def follow(l,author,*,compact=False):
     u=next(x["url"] for x in author["links"] if x["id"]=="substack-publication")
-    return '<section class="section" data-conversio-context="follow"><h2>'+h(tr(l,"Suivre les nouvelles publications","Follow new publications"))+'</h2><p>'+h(tr(l,"Retrouvez les articles et analyses de François Mathieu sur Substack. L’abonnement éventuel et ses conditions relèvent de la plateforme externe.","Read François Mathieu’s articles and analysis on Substack. Any subscription and its terms are handled by the external platform."))+'</p><a class="button" href="'+h(u)+'" data-conversio="substack_outbound" data-placement="follow">'+h(tr(l,"Suivre Lux Ferox sur Substack","Follow Lux Ferox on Substack"))+' ↗</a></section>'
+    link = '<a class="button" href="'+h(u)+'" data-conversio="substack_outbound" data-placement="follow">'+h(tr(l,"Suivre Lux Ferox sur Substack","Follow Lux Ferox on Substack"))+' ↗</a>'
+    if compact:
+        return link
+    return '<section class="section" data-conversio-context="follow"><h2>'+h(tr(l,"Suivre les nouvelles publications","Follow new publications"))+'</h2><p>'+h(tr(l,"Retrouvez les articles et analyses de François Mathieu sur Substack. Au moment de vous abonner, les conditions sont affichées sur Substack.","Read François Mathieu’s articles and analysis on Substack. Substack displays its subscription terms when you subscribe."))+'</p>'+link+'</section>'
 
 class Audit(HTMLParser):
     def __init__(self):
@@ -50,20 +61,20 @@ def audit(out,base,books,notes,heritage):
     by_slug={b["slug"]:b for b in books}
     pages=0
     links=0
-    def check(l,route,expected,placement):
+    def check(l,route,expected,placement,*,limit=None):
         nonlocal pages,links
         p=Audit()
         p.feed((out/l/route/"index.html").read_text(encoding="utf-8"))
         actual=[a for a in p.actions if a.get("data-conversio")=="amazon_outbound" and a.get("data-placement")==placement]
-        wanted={(b["slug"],fmt,u) for b in expected for fmt,u in offers(l,b)}
-        found={(a.get("data-book"),a.get("data-format"),a.get("href")) for a in actual}
+        languages = ("fr", "en") if placement == "book" else (l,)
+        wanted={(b["slug"],lang,fmt,u) for b in expected for lang in languages for fmt,u in offers(lang,b)[:limit]}
+        found={(a.get("data-book"),a.get("data-edition-language"),a.get("data-format"),a.get("href")) for a in actual}
         assert found==wanted and len(actual)==len(wanted),(l,route,placement,found,wanted)
-        assert all(a.get("data-edition-language")==l for a in actual),(l,route)
         pages+=1
         links+=len(actual)
     for l in ("fr","en"):
-        check(l,"",books,"home")
-        check(l,"books",books,"catalogue")
+        check(l,"",books,"home",limit=1)
+        check(l,"books",books,"catalogue",limit=1)
         for b in books:
             check(l,"books/"+b["slug"],[b],"book")
         for n in notes["notes"]:

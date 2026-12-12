@@ -44,10 +44,48 @@ def project_status_block(l,p):
     }.get(p['id'],('Statut déclaré par l’auteur','Author-reported status'))
     limit=('Publication ≠ validation empirique' if fr else 'Publication is not empirical validation') if p['id']=='daemon' else ('Validation indépendante non établie' if fr else 'Independent validation not established')
     return '<p class="research-status" data-limen-status>'+h(kind[0 if fr else 1])+'</p><p class="limen-status-detail">'+project_status(l,p)+' · '+h(limit)+'</p>'
-def metrics(l,r,idx):
-    fr=l=='fr'
-    vals=[(len(r['publications']),'Notices sélectionnées' if fr else 'Selected records'),(len(r['projects']),'Projets' if fr else 'Projects'),(sum(p['kind']=='article' for p in idx['records']),'Sections historiques' if fr else 'History sections')]
-    return '<div class="research-metrics">'+''.join(f'<div><strong>{n}</strong><span>{h(t)}</span></div>' for n,t in vals)+'</div>'
+def overview(l, r, author, d, local):
+    fr = l == 'fr'
+    publications = sorted(r['publications'], key=lambda p: p['date'], reverse=True)
+    visible = [p for p in publications if p.get('detail_route') or p.get('external_notice')]
+    cards = []
+    for p in visible:
+        if p.get('detail_route'):
+            label = 'Lire sur SSRN' if fr else 'Read on SSRN'
+            source = f'<p><a href="{h(p["source"])}">{label} ↗</a></p>'
+        else:
+            source = external_notice_link(l, p)
+        record_url = local(d, l+'/'+p.get('detail_route', 'research/publications'))
+        if not p.get('detail_route'):
+            record_url += '#'+p['id']
+        cards.append(
+            f'<article class="card"><time datetime="{h(p["date"])}">{h(p["date"])}</time>'
+            f'<h3 lang="en"><a href="{h(record_url)}">{h(p["title"])}</a></h3>'
+            f'<p class="research-status">{h(p["status"][l])}</p>'
+            f'<p>{h(p["description"][l])}</p>{source}</article>'
+        )
+    all_records = local(d, l+'/research/publications')
+    method = local(d, l+'/research/methodology')
+    contact = local(d, l+'/craft/contact')
+    notes = local(d, l+'/notes')
+    section_title = 'Publications et notices' if fr else 'Publications and records'
+    scope = ('Le catalogue distingue les publications accessibles, les notices de dépôt et les références bibliographiques. Consultez la méthode pour interpréter le statut de chaque travail.' if fr else 'The catalogue distinguishes accessible publications, repository records and bibliographic references. See the methodology for how to interpret each work’s status.')
+    links = ''.join(
+        f'<li><a href="{h(profile["url"])}">{h(profile["label"])}</a></li>'
+        for profile in author['links'] if profile['id'] in {'zenodo', 'substack-publication', 'github'}
+    )
+    return (
+        f'<section class="section"><h2>{section_title}</h2><p>{h(scope)}</p>'
+        f'<div class="grid">{"".join(cards)}</div>'
+        f'<div class="actions"><a class="button" href="{h(all_records)}">{"Catalogue complet" if fr else "Full catalogue"}</a>'
+        f'<a class="button ghost" href="{h(method)}">{"Méthode et statuts" if fr else "Research methodology"}</a>'
+        f'<a href="{h(notes)}">{"Notes et explications" if fr else "Notes and explanations"}</a></div></section>'
+        f'<section class="section"><h2>{"Dépôts et échanges" if fr else "Repositories and enquiries"}</h2><ul>{links}</ul>'
+        f'<p><a href="{h(contact)}#research">{"Proposer une collaboration scientifique" if fr else "Propose a research collaboration"}</a> · '
+        f'<a href="{h(contact)}#rights">{"Citation et réutilisation" if fr else "Citation and reuse"}</a> · '
+        f'<a href="{h(contact)}#press">{"Presse, entretiens et interventions" if fr else "Press, interviews and talks"}</a></p></section>'
+    )
+
 def make_public_index(out,r,idx,data):
     entries=[]
     for p in r['publications']:
@@ -102,15 +140,40 @@ def render(l,s,r,public,local,d):
         parts=[]
         for p in sorted(r['publications'],key=lambda x:x['date'],reverse=True):
             citation='François Mathieu. '+p['title']+'. '+p['version']+' ('+p['date']+'). '+p['source']
-            doi_note=('DOI : '+p['doi']) if p.get('doi') else ('DOI non confirmé' if fr else 'DOI not confirmed')
-            detail=f'<p><a href="{h(local(d,l+"/"+p["detail_route"]))}">{"Dossier dédié" if fr else "Dedicated record"} ↗</a></p>' if p.get('detail_route') else ''
-            parts.append(f'<article class="discovery-record" id="{h(p["id"])}" data-kind="{h(p["layer"])}"><span class="kicker">{h(p["layer"])} · {h(p["version"])} · {h(p["date"])}</span><h2>{h(p["title"])}</h2><p>{h(p["description"][l])}</p><p class="research-status">{h(p["status"][l])} · {"Déclaré par l’auteur" if fr else "Author-reported"}</p><p class="muted">{h(doi_note)}</p>{external_notice_link(l,p)}{contained_record_links(l,p)}<p class="scope-note">{"Évaluation indépendante par les pairs non établie. La notice ne vaut pas validation empirique." if fr else "Independent peer review not established. This record is not empirical validation."}</p><p class="muted">{("Provenance du registre : index bibliographique uniquement" if fr else "Registry provenance: bibliographic index only") if p.get("evidence_scope")=="bibliographic-index-only" else ("Document et métadonnées fournis par l’auteur" if fr else "Author-supplied document and metadata")}</p>{detail}<a href="{h(p["source"])}">{"Index source" if fr else "Source index"} ↗</a><details><summary>{"Citation indicative" if fr else "Indicative citation"}</summary><p>{h(citation)}</p></details></article>')
+            doi_note = ('DOI '+p['doi']) if p.get('doi') else ('DOI non confirmé' if fr else 'DOI not confirmed')
+            detail = f'<p><a href="{h(local(d,l+"/"+p["detail_route"]))}">{"Dossier dédié" if fr else "Dedicated record"}</a></p>' if p.get('detail_route') else ''
+            index_only = p.get("evidence_scope") == "bibliographic-index-only"
+            provenance = (
+                ("Référence relevée dans l’index bibliographique." if fr else "Reference listed in the bibliographic index.")
+                if index_only else
+                ("Notice établie à partir du manuscrit et des métadonnées SSRN." if fr else "Record based on the manuscript and SSRN metadata.")
+            )
+            source_label = ("Index bibliographique" if fr else "Bibliographic index") if index_only else ("Publication SSRN" if fr else "SSRN publication")
+            parts.append(
+                f'<article class="discovery-record" id="{h(p["id"])}" data-kind="{h(p["layer"])}">'
+                f'<time datetime="{h(p["date"])}">{h(p["date"])}</time><h2 lang="en">{h(p["title"])}</h2>'
+                f'<p>{h(p["description"][l])}</p><p class="research-status">{h(p["status"][l])}</p>'
+                f'{external_notice_link(l,p)}{detail}<p><a href="{h(p["source"])}">{source_label} ↗</a></p>'
+                f'<details><summary>{"Citation et provenance" if fr else "Citation and provenance"}</summary>'
+                f'<p>{h(doi_note)} · {h(p["version"])} · {h(p["layer"])}</p><p>{h(provenance)}</p>'
+                f'<p>{h(citation)}</p>{contained_record_links(l,p)}</details></article>'
+            )
         extra=r.get('index_only_references',[])
-        references=''.join(f'<li id="{h(p["id"])}"><span>{h(p["title"])}</span> · {h(p["version"])} · {h(p["date"])} · <a href="{h(p["source"])}">{"Index source" if fr else "Source index"}</a>{external_notice_link(l,p)}</li>' for p in extra)
+        references=''.join(f'<li id="{h(p["id"])}"><span lang="en">{h(p["title"])}</span> · {h(p["version"])} · {h(p["date"])} · <a href="{h(p["source"])}">{"Index source" if fr else "Source index"}</a>{external_notice_link(l,p)}</li>' for p in extra)
         supplementary=(f'<section class="section"><h2>{"Références complémentaires de l’index" if fr else "Additional index references"}</h2><p class="muted">{h(r["index_concordance"]["note"][l])}</p><ul>{references}</ul></section>' if extra else '')
         review_policy=r.get('editorial_review_policy',{}).get(l,'')
         filters=sorted({p['layer'] for p in r['publications']})
-        return f'<p class="scope-note">{h(r["publication_scope"][l])}</p><p><a href="{h(r["community"])}">{"Communauté Zenodo" if fr else "Zenodo community"} ↗</a></p>'+filter_panel(l,parts,[(x,x) for x in filters],"Couche" if fr else "Layer")+supplementary+(f'<p class="scope-note">{h(review_policy)}</p>' if review_policy else '')
+        method = h(local(d, l+'/research/methodology'))
+        summary = "Une notice bibliographique renseigne sur une référence. Les statuts décrivent la nature des travaux et leur niveau d’évaluation. Aucune évaluation indépendante par les pairs n’est établie pour ce catalogue." if fr else "A bibliographic record describes a reference. Status labels describe the nature of the work and its evaluation. Independent peer review has not been established for this catalogue."
+        provenance_label = "Sources du catalogue" if fr else "Catalogue sources"
+        return (
+            f'<p class="scope-note">{h(summary)} <a href="{method}">{"Méthode et statuts" if fr else "Research methodology"}</a>.</p>'
+            f'<details><summary>{provenance_label}</summary><p>{h(r["publication_scope"][l])}</p>'
+            + (f'<p>{h(review_policy)}</p>' if review_policy else '')
+            + '</details>'
+            + f'<p><a href="{h(r["community"])}">{"Communauté Zenodo" if fr else "Zenodo community"} ↗</a></p>'
+            + filter_panel(l, parts, [(x,x) for x in filters], "Couche" if fr else "Layer") + supplementary
+        )
     if s=='research/methodology':
         return '<article class="section">'+''.join(f'<section class="history-part" id="method-{i}"><h2>{h(p["title"][l])}</h2><p>{h(p["body"][l])}</p></section>' for i,p in enumerate(r['method'],1))+f'<p><a href="{h(r["source"])}">{"Index de référence" if fr else "Reference index"} ↗</a></p></article>'
     if s.startswith('technology/'):
@@ -134,15 +197,62 @@ def render(l,s,r,public,local,d):
 def filter_panel(l,parts,filters,label):
     fr=l=='fr'
     opts='<option value="">'+('Tout' if fr else 'All')+'</option>'+''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in filters)
-    return f'<section class="section" data-resource-search><div class="discovery-controls"><label>{"Recherche" if fr else "Search"}<input type="search" data-resource-query></label><label>{h(label)}<select data-resource-kind>{opts}</select></label><button class="button ghost" type="button" data-resource-reset>{"Réinitialiser" if fr else "Reset"}</button></div><p data-resource-count aria-live="polite">{len(parts)} {"résultats" if fr else "results"}</p>{"".join(parts)}</section>'
+    return (
+        '<section class="section" data-resource-search><div class="discovery-controls" data-resource-controls hidden>'
+        f'<label>{"Recherche" if fr else "Search"}<input type="search" data-resource-query></label>'
+        f'<label>{h(label)} <select data-resource-kind>{opts}</select></label>'
+        f'<button class="button ghost" type="button" data-resource-reset>{"Réinitialiser" if fr else "Reset"}</button></div>'
+        f'<p data-resource-count aria-live="polite" tabindex="-1">{len(parts)} {"résultats" if fr else "results"}</p>'
+        f'<div data-resource-results>{"".join(parts)}</div>'
+        '<div class="actions" data-resource-pagination hidden>'
+        f'<button class="button ghost" type="button" data-resource-prev>{"Précédent" if fr else "Previous"}</button>'
+        f'<button class="button ghost" type="button" data-resource-next>{"Suivant" if fr else "Next"}</button>'
+        '</div></section>'
+    )
 
 def render_ccw(l,r,local,d):
-    fr=l=='fr'; p=next(x for x in r['publications'] if x['id']=='civilizational-cognitive-war')
-    rows=''.join(f'<section class="history-part" id="ccw-note-{i}"><h2>{h(n["title"][l])}</h2><p>{h(n["body"][l])}</p><p class="muted">{"Page du manuscrit" if fr else "Manuscript page"} {n["page"]}</p></section>' for i,n in enumerate(p['notes'],1))
-    citation='Mathieu, François. '+p['title']+' (March 30, 2026). DOI: '+p['doi']
+    fr = l == 'fr'
+    p = next(x for x in r['publications'] if x['id'] == 'civilizational-cognitive-war')
+    rows = ''.join(
+        f'<section class="history-part" id="ccw-note-{i}"><h2>{h(n["title"][l])}</h2><p>{h(n["body"][l])}</p>'
+        f'<p class="muted">{"Page du manuscrit" if fr else "Manuscript page"} {n["page"]}</p></section>'
+        for i,n in enumerate(p['notes'],1)
+    )
+    citation = 'Mathieu, François. '+p['title']+f' ({p["date"]}). DOI: '+p['doi']
     hosted = p['file_sha256'] in r.get('published_pdf_hashes', ())
-    scope=('Notice éditoriale établie à partir du PDF communiqué par l’auteur et des métadonnées SSRN fournies. ' if fr else 'Editorial record based on the author-supplied PDF and SSRN metadata. ')
-    scope += (('Le PDF intégral fourni par l’auteur est hébergé dans la bibliothèque technique. ' if hosted else 'Le PDF intégral n’est pas publié dans la bibliothèque technique. ') if fr else ('The complete author-supplied PDF is hosted in the technical library. ' if hosted else 'The complete PDF is not published in the technical library. '))
-    scope += 'La résolution des DOI n’a pas été vérifiée en direct.' if fr else 'DOI resolution has not been verified live.'
-    download = f'<a class="button ghost" href="{h(local(d, "technical-library/"+p["file_sha256"]+"/original.pdf"))}">{"PDF intégral fourni par l’auteur" if fr else "Complete author-supplied PDF"} ↗</a>' if hosted else ''
-    return f'<article class="section"><span class="kicker">LUX FEROX INDEPENDENT RESEARCH / HWE</span><h2>{h(p["title"])}</h2><p>François Mathieu · {h(p["version"])} · {p["pages"]} pages</p><p>{"Rédigé" if fr else "Written"} : {p["date"]} · {"Mise en ligne SSRN (date communiquée)" if fr else "SSRN posting (supplied date)"} : {p["posted"]}</p><p class="research-status">{h(p["status"][l])}</p><p class="muted">{"Revue indépendante par les pairs non établie ; revue multi-IA distincte d’une validation scientifique externe." if fr else "Independent peer review not established; multi-AI review is distinct from external scientific validation."}</p><p>{h(p["description"][l])}</p><p class="scope-note">{h(scope)}</p><p><a class="button" href="{h(p["source"])}">{"Publication SSRN" if fr else "SSRN publication"} ↗</a> <a class="button ghost" href="https://doi.org/{h(p["doi"])}">DOI SSRN ↗</a> {download}</p><p class="muted">Zenodo DOI ({"déclaré dans le manuscrit, correspondance de version non confirmée" if fr else "reported in the manuscript, version mapping unconfirmed"}) : {h(p["zenodo_doi"])}</p>{rows}<h2>{"Citation" if fr else "Citation"}</h2><p>{h(citation)}</p><h2>{"Droits et identification du fichier fourni" if fr else "Rights and identification of supplied file"}</h2><p>{h(p["rights"])} · {p["file_bytes"]} bytes</p><pre><code>SHA-256 {h(p["file_sha256"])}</code></pre><p class="muted">{"Empreinte du fichier fourni, non d’un téléchargement vérifié depuis SSRN." if fr else "Hash of the supplied file, not a verified download from SSRN."}</p></article>'
+    download = ''
+    if hosted:
+        href = local(d, 'technical-library/'+p['file_sha256']+'/original.pdf')
+        download = f'<a class="button ghost" href="{h(href)}">{"Lire le PDF intégral" if fr else "Read the complete PDF"}</a>'
+    scope = (
+        'Cette notice rapproche le manuscrit de François Mathieu et les métadonnées SSRN disponibles. La résolution des DOI n’a pas été vérifiée en direct.'
+        if fr else 'This record relates François Mathieu’s manuscript to the available SSRN metadata. DOI resolution has not been verified live.'
+    )
+    version_scope = (
+        'Le DOI Zenodo figure dans le manuscrit. La correspondance avec cette version reste à vérifier.'
+        if fr else 'The Zenodo DOI appears in the manuscript. Its relationship to this version remains unconfirmed.'
+    )
+    hash_scope = (
+        'L’empreinte identifie le fichier transmis par l’auteur. Elle ne permet pas de confirmer l’identité du fichier disponible sur SSRN.'
+        if fr else 'This hash identifies the file supplied by the author. It does not verify that the SSRN copy is identical.'
+    )
+    review_scope = (
+        'Le manuscrit a fait l’objet d’une relecture avec plusieurs IA. Aucune évaluation indépendante par les pairs n’est établie.'
+        if fr else 'Multiple AI systems assisted with manuscript review. Independent peer review has not been established.'
+    )
+    rights = 'Tous droits réservés' if fr and p['rights'] == 'All rights reserved' else p['rights']
+    return (
+        f'<article class="section"><h2 lang="en">{h(p["title"])}</h2>'
+        f'<p>François Mathieu · {h(p["version"])} · {p["pages"]} pages</p>'
+        f'<p>{"Rédaction" if fr else "Written"} <time datetime="{h(p["date"])}">{h(p["date"])}</time> · '
+        f'{"Mise en ligne SSRN" if fr else "SSRN posting"} <time datetime="{h(p["posted"])}">{h(p["posted"])}</time></p>'
+        f'<p class="research-status">{h(p["status"][l])}</p><p>{h(p["description"][l])}</p>'
+        f'<p class="scope-note">{h(review_scope)}</p><div class="actions">'
+        f'<a class="button" href="{h(p["source"])}">{"Publication SSRN" if fr else "SSRN publication"} ↗</a>'
+        f'<a class="button ghost" href="https://doi.org/{h(p["doi"])}">DOI SSRN ↗</a>{download}</div>'
+        f'{rows}<h2>Citation</h2><p>{h(citation)}</p>'
+        f'<details><summary>{"Droits et provenance du manuscrit" if fr else "Manuscript rights and provenance"}</summary>'
+        f'<p>{h(scope)}</p><p>{h(version_scope)} DOI {h(p["zenodo_doi"])}</p>'
+        f'<p>{h(rights)} · {p["file_bytes"]} {"octets" if fr else "bytes"}</p>'
+        f'<pre><code>SHA-256 {h(p["file_sha256"])}</code></pre><p>{h(hash_scope)}</p></details></article>'
+    )

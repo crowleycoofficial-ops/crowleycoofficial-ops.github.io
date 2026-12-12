@@ -2,14 +2,19 @@
 const filter=document.querySelector('[data-filter]');
 if(filter){const cards=[...document.querySelectorAll('.section .card')];filter.addEventListener('input',()=>{const q=filter.value.toLocaleLowerCase().trim();for(const card of cards){card.hidden=!card.textContent.toLocaleLowerCase().includes(q);}});}
 
-const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().trim();
+const normalize = text => text
+ .normalize('NFD')
+ .replace(/[\u0300-\u036f]/g, '')
+ .toLocaleLowerCase()
+ .replace(/œ/g, 'oe')
+ .replace(/æ/g, 'ae')
+ .trim();
 for(const scope of document.querySelectorAll('[data-book-catalogue]')){
  const controls=scope.querySelector('[data-book-controls]'),input=scope.querySelector('[data-book-query]'),reset=scope.querySelector('[data-book-reset]'),count=scope.querySelector('[data-book-count]');
  if(!controls||!input||!reset||!count)continue;
  const fr=document.documentElement.lang==='fr';
- const searchText=s=>normalize(s).replace(/œ/g,'oe').replace(/æ/g,'ae');
- const rows=[...scope.querySelectorAll('.book-card')].map(e=>[e,searchText(e.textContent)]);
- const update=()=>{const terms=searchText(input.value).split(/\s+/).filter(Boolean);let n=0;
+ const rows=[...scope.querySelectorAll('.book-card')].map(e=>[e,normalize(e.textContent)]);
+ const update=()=>{const terms=normalize(input.value).split(/\s+/).filter(Boolean);let n=0;
   for(const [e,t] of rows){e.hidden=!terms.every(w=>t.includes(w));if(!e.hidden)n++;}
   count.textContent=n===0?(fr?'Aucun ouvrage correspondant.':'No matching books.'):(fr?n+' ouvrage(s) affiché(s)':n+' book(s) displayed');
  };
@@ -26,12 +31,85 @@ for(const scope of document.querySelectorAll('[data-discovery]')){
  update();
 }
 
-for(const scope of document.querySelectorAll('[data-resource-search]')){
- const q=scope.querySelector('[data-resource-query]'),k=scope.querySelector('[data-resource-kind]'),count=scope.querySelector('[data-resource-count]');
- const rows=[...scope.querySelectorAll('.discovery-record')].map(e=>[e,normalize(e.textContent)]);
- const update=()=>{let n=0;const words=normalize(q.value).split(/\s+/).filter(Boolean);for(const [e,t] of rows){e.hidden=!((!k.value||e.dataset.kind===k.value)&&words.every(w=>t.includes(w)));if(!e.hidden)n++;}count.textContent=n+(document.documentElement.lang==='fr'?' résultats':' results');};
- q.addEventListener('input',update);k.addEventListener('change',update);
- scope.querySelector('[data-resource-reset]').addEventListener('click',()=>{q.value='';k.value='';update();q.focus();});update();
+for (const scope of document.querySelectorAll('[data-email-contact]')) {
+ const address = scope.querySelector('[data-email-address]');
+ const button = scope.querySelector('[data-email-copy]');
+ const status = scope.querySelector('[data-email-copy-status]');
+ if (!navigator.clipboard?.writeText || !address || !button || !status) continue;
+ const fr = document.documentElement.lang === 'fr';
+ button.hidden = false;
+ button.addEventListener('click', async () => {
+  status.textContent = '';
+  try {
+   await navigator.clipboard.writeText(address.textContent.trim());
+   status.textContent = fr ? 'Adresse copiée.' : 'Email address copied.';
+  } catch {
+   status.textContent = fr ? 'Sélectionnez l’adresse pour la copier.' : 'Select the email address to copy it.';
+  }
+ });
+}
+
+for (const scope of document.querySelectorAll('[data-resource-search]')) {
+ const query = scope.querySelector('[data-resource-query]');
+ const kind = scope.querySelector('[data-resource-kind]');
+ const count = scope.querySelector('[data-resource-count]');
+ const controls = scope.querySelector('[data-resource-controls]');
+ const pagination = scope.querySelector('[data-resource-pagination]');
+ const previous = scope.querySelector('[data-resource-prev]');
+ const next = scope.querySelector('[data-resource-next]');
+ const reset = scope.querySelector('[data-resource-reset]');
+ const results = scope.querySelector('[data-resource-results]');
+ const rows = [...results.querySelectorAll('.discovery-record')].map(element => ({
+  element, text: normalize(element.textContent)
+ }));
+ const pageSize = 24;
+ const fr = document.documentElement.lang === 'fr';
+ let page = 0;
+ const update = () => {
+  const words = normalize(query.value).split(/\s+/).filter(Boolean);
+  const matches = rows.filter(({element, text}) =>
+   (!kind.value || element.dataset.kind === kind.value) && words.every(word => text.includes(word))
+  );
+  const pages = Math.ceil(matches.length / pageSize);
+  const first = page * pageSize;
+  results.replaceChildren(...matches.slice(first, first + pageSize).map(({element}) => element));
+  pagination.hidden = pages <= 1;
+  previous.disabled = page === 0;
+  next.disabled = page >= pages - 1;
+  count.textContent = pages > 1
+   ? (fr ? `Résultats ${first + 1} à ${Math.min(first + pageSize, matches.length)} sur ${matches.length}` : `Results ${first + 1} to ${Math.min(first + pageSize, matches.length)} of ${matches.length}`)
+   : (fr ? `${matches.length} résultat(s)` : `${matches.length} result(s)`);
+ };
+ const filter = () => { page = 0; update(); };
+ const turn = step => {
+  page += step;
+  update();
+  count.focus();
+ };
+ const revealAnchor = () => {
+  const id = location.hash.slice(1);
+  const index = rows.findIndex(({element}) => element.id === id);
+  if (!id || index < 0) return;
+  query.value = '';
+  kind.value = '';
+  page = Math.floor(index / pageSize);
+  update();
+  rows[index].element.scrollIntoView();
+ };
+ query.addEventListener('input', filter);
+ kind.addEventListener('change', filter);
+ reset.addEventListener('click', () => {
+  query.value = '';
+  kind.value = '';
+  filter();
+  query.focus();
+ });
+ previous.addEventListener('click', () => turn(-1));
+ next.addEventListener('click', () => turn(1));
+ window.addEventListener('hashchange', revealAnchor);
+ controls.hidden = false;
+ update();
+ revealAnchor();
 }
 
 for(const scope of document.querySelectorAll('[data-artisan-directory]')){
@@ -45,10 +123,59 @@ for(const scope of document.querySelectorAll('[data-artisan-directory]')){
 }
 
 for(const scope of document.querySelectorAll('[data-portfolio]')){
- const input=scope.querySelector('[data-portfolio-query]'),count=scope.querySelector('[data-portfolio-count]');
- const records=[...scope.querySelectorAll('[data-portfolio-record]')].map(e=>[e,normalize(e.textContent)]);
- const update=()=>{let n=0;const words=normalize(input.value).split(/\s+/).filter(Boolean);for(const [e,t] of records){e.hidden=!words.every(w=>t.includes(w));if(!e.hidden)n++;}count.textContent=n+(document.documentElement.lang==='fr'?' photographies':' photographs');};
- input.addEventListener('input',update);update();
+ const controls=scope.querySelector('[data-portfolio-controls]');
+ if(!controls)continue;
+ const input=controls.querySelector('[data-portfolio-query]');
+ const count=controls.querySelector('[data-portfolio-count]');
+ const pagers=[...scope.querySelectorAll('[data-portfolio-pager]')].map(element=>({
+  element,previous:element.querySelector('[data-portfolio-prev]'),next:element.querySelector('[data-portfolio-next]')
+ }));
+ const records=[...scope.querySelectorAll('[data-portfolio-record]')].map(element=>[element,normalize(element.textContent)]);
+ const fr=document.documentElement.lang==='fr';
+ const photo=scope.dataset.portfolio==='photos';
+ const singular=photo?(fr?'photographie':'photograph'):(fr?'fiche':'record');
+ const plural=photo?(fr?'photographies':'photographs'):(fr?'fiches':'records');
+ const pageSize=24;
+ let page=0;
+ const update=()=>{
+  const words=normalize(input.value).split(/\s+/).filter(Boolean);
+  const matching=records.filter(([,caption])=>words.every(word=>caption.includes(word)));
+  const last=Math.max(0,Math.ceil(matching.length/pageSize)-1);
+  page=Math.min(page,last);
+  const visible=new Set(matching.slice(page*pageSize,(page+1)*pageSize));
+  for(const record of records)record[0].hidden=!visible.has(record);
+  for(const {element,previous,next} of pagers){
+   previous.disabled=page===0;
+   next.disabled=page===last;
+   element.hidden=last===0;
+  }
+  count.textContent=matching.length+' '+(matching.length===1?singular:plural);
+  if(last>0)count.textContent+=` · Page ${page+1} / ${last+1}`;
+ };
+ const revealAnchor=()=>{
+  // The fragment URL is also the no-script fallback. Keep it even on later pages.
+  const index=records.findIndex(([element])=>element.id&&'#'+element.id===location.hash);
+  if(index<0)return false;
+  input.value='';
+  page=Math.floor(index/pageSize);
+  update();
+  requestAnimationFrame(()=>records[index][0].scrollIntoView());
+  return true;
+ };
+ input.addEventListener('input',()=>{page=0;update();});
+ for(const {element,previous,next} of pagers){
+  const turn=(step,button,opposite)=>{
+   page+=step;
+   update();
+   if(!controls.contains(element))count.focus();
+   else if(button.disabled)opposite.focus();
+  };
+  previous.addEventListener('click',()=>turn(-1,previous,next));
+  next.addEventListener('click',()=>turn(1,next,previous));
+ }
+ window.addEventListener('hashchange',revealAnchor);
+ controls.hidden=false;
+ if(!revealAnchor())update();
 }
 
 
@@ -110,12 +237,15 @@ function oculusBlinkAt(ms){
 }
 for(const panel of document.querySelectorAll('[data-oculus]')){
  const svg=panel.querySelector('svg'),toggle=panel.querySelector('[data-oculus-toggle]');
+ const media=panel.querySelector('[data-oculus-media]');
+ const preview=panel.querySelector('[data-oculus-preview]');
  let canvas=panel.querySelector('[data-oculus-model]');
  const activate=panel.querySelector('[data-oculus-activate]');
  const label=panel.querySelector('[data-oculus-render-status]'),loading=panel.querySelector('[data-oculus-loading-text]');
  if(!svg||!canvas||!toggle||!activate||!svg.createSVGPoint)continue;
  const motion=window.matchMedia('(prefers-reduced-motion: reduce)'),fine=window.matchMedia('(hover: hover) and (pointer: fine)');
  const initialCanvas=canvas.cloneNode(false),activateLabel=activate.textContent;
+ if(preview&&media)media.addEventListener('toggle',()=>{if(media.open&&!preview.hasAttribute('href'))preview.setAttribute('href',preview.dataset.oculusPreview);});
  let meshEngine=null,mountController=null,generation=0,attached=false,observer=null,stopVoice=()=>{};
  const fr=document.documentElement.lang==='fr';
  const inView=()=>{const b=svg.getBoundingClientRect();return b.width>0&&b.height>0&&b.bottom>0&&b.right>0&&b.top<window.innerHeight&&b.left<window.innerWidth;};
@@ -134,7 +264,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  const failed=()=>{
   cleanup();
   panel.classList.remove('oculus-model-ready');
-  state('unavailable',fr?'Modèle 3D indisponible. Réessaie.':'3D model unavailable. Try again.');
+  state('unavailable',fr?'Sculpture 3D indisponible. Vous pouvez réessayer ou garder l’aperçu.':'3D sculpture unavailable. Try again or keep the preview.');
   toggle.hidden=true;activate.hidden=false;activate.disabled=false;activate.textContent=fr?'Réessayer la 3D':'Retry 3D';power();
  };
  let lastDraw=null;
@@ -268,7 +398,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
  // ABYSS SIREN: prerecorded local audio, no browser TTS.
  const speakButton=panel.querySelector('[data-oculus-speak]'),status=panel.querySelector('[data-oculus-voice-status]');
  if(speakButton&&status&&typeof Audio==='function'){
-  const lang=fr?'fr':'en',idleLabel=fr?'Écouter OCULUS':'Listen to OCULUS';
+  const lang=fr?'fr':'en',idleLabel=speakButton.textContent.trim();
   const base=new URL('../vox/',location.href),audio=new Audio();
   audio.preload='none';
   let clips=new Map(),current=null,context=null,analyser=null,signal=null,epoch=0;
@@ -309,7 +439,7 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
   speakButton.addEventListener('click',()=>{if(current)stop();else{const name=lang+'-greeting-01.mp3';play(name,clips.get(name));}});
   panel.addEventListener('oculus-read',e=>{const d=e.detail;if(d&&typeof d.clip==='string'&&typeof d.text==='string')play(d.clip,d.text);});
   stopVoice=stop;
-  (async()=>{
+  async function loadVoice(){
    try{
     const response=await fetch(new URL('manifest.json',base),{credentials:'same-origin'});
     if(!response.ok)throw Error('voice manifest');
@@ -325,8 +455,12 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
     if(clips.size!==Object.values(bank).reduce((n,p)=>n+p.length,0))throw Error('incomplete voice bank');
     panel.dataset.oculusVoiceReady='true';speakButton.hidden=false;
     panel.dispatchEvent(new CustomEvent('oculus-voice-ready'));
-   }catch{clips.clear();show(fr?'Banque vocale SIREN non disponible. Dialogue textuel actif.':'SIREN voice bank unavailable. Text dialogue active.');}
-  })();
+   }catch{clips.clear();show(fr?'La voix enregistrée est indisponible. Vous pouvez utiliser le guide par écrit.':'The recorded voice is unavailable. You can still use the text guide.');}
+  }
+  if(media&&!media.open){
+   const open=()=>{if(!media.open)return;media.removeEventListener('toggle',open);loadVoice();};
+   media.addEventListener('toggle',open);
+  }else loadVoice();
  }
  state('preview',fr?'Aperçu fixe · 3D sur demande':'Static preview · 3D on request');
  activate.hidden=false;
@@ -347,12 +481,27 @@ for(const panel of document.querySelectorAll('[data-oculus]')){
    if(token!==generation){result?.dispose?.();return;}
    meshEngine=result;
    if(!result?.isReady())throw Error('Master not ready');
+   const hadFocus=document.activeElement===activate;
    activate.hidden=true;activate.disabled=false;
-   state('master','OCULUS · MASTER 3D');
+   state('master',fr?'Sculpture 3D active':'3D sculpture active');
+   if(hadFocus)label?.focus();
    sync();draw();
   }).catch(()=>{if(token===generation)failed();});
  }
  attach();sync();
+}
+
+const portalSearch=document.querySelector('.portal-search');
+if(portalSearch){
+ portalSearch.addEventListener('keydown',event=>{
+  if(event.key!=='Escape'||!portalSearch.open)return;
+  event.preventDefault();
+  portalSearch.open=false;
+  portalSearch.querySelector('summary').focus();
+ });
+ document.addEventListener('pointerdown',event=>{
+  if(portalSearch.open&&!portalSearch.contains(event.target))portalSearch.open=false;
+ });
 }
 
 /* NAVIGATIO progressive enhancement: without JS all five entries remain visible. */

@@ -74,10 +74,13 @@ test('known server abstention and quota codes survive bridge, arbitrary text doe
   assert.equal(d.reason,reason.startsWith('<')?'unavailable':reason);
  }
 });
-test('neural control appears before local output and local submission never determines eligibility',()=>{
+test('remote options start closed after the local answer and local submission never determines eligibility',()=>{
  for(const lang of ['fr','en']){
   const html=fs.readFileSync('site/'+lang+'/index.html','utf8');
-  assert.ok(html.indexOf('data-oculus-remote="" hidden')<html.indexOf('data-oculus-answer=""'));
+  const localAnswer=html.indexOf('data-oculus-answer=""');
+  const remoteOptions=html.indexOf('<details class="oculus-options" data-remote-options hidden>');
+  const remoteBox=html.indexOf('data-oculus-remote="" hidden');
+  assert.ok(localAnswer>=0&&remoteOptions>localAnswer&&remoteBox>remoteOptions);
  }
  const source=fs.readFileSync('oculus-guide.js','utf8');
  assert.ok(source.includes("input.addEventListener('input',()=>remote?.offer(input.value.trim()))"));

@@ -4,10 +4,11 @@
 const el=document.querySelector('[data-technical-library]'); if(!el)return;
 const fr=document.documentElement.lang==='fr',tr=(a,b)=>fr?a:b,$=s=>el.querySelector(s);
 const root=new URL(el.dataset.root,location.href);
-const status=$('[data-library-status]'), list=$('[data-library-results]'), query=$('#lf-library-query');
+const more=$('[data-library-more]'),status=$('[data-library-status]'), list=$('[data-library-results]'), query=$('#lf-library-query');
 const panel=$('[data-document-panel]'), title=$('[data-document-title]'), pageStatus=$('[data-document-status]'), pageQuery=$('#lf-page-query'), pageList=$('[data-page-results]');
 const batch=$('#lf-files'),batchList=$('[data-batch-results]'),batchStatus=$('[data-batch-status]'),batchExport=$('[data-batch-export]');
-let records=[],selected=null,selection=0,localBatch=[],batchGeneration=0,ready=false;
+const pageSize=24;
+let records=[],selected=null,selection=0,localBatch=[],batchGeneration=0,ready=false,limit=pageSize;
 const hex=/^[a-f0-9]{64}$/;
 function node(tag,text){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;}
 function link(text,url){const a=node('a',text);a.href=url;return a;}
@@ -20,21 +21,22 @@ async function verified(url,hash){
 }
 function pdf(r,p){return new URL(r.sha256+'/original.pdf'+(p?'#page='+p:''),root).href;}
 function render(){
+ if(!list)return;
  const terms=norm(query.value).trim().split(/\s+/).filter(Boolean);
  const matches=records.filter(r=>r.records.some(m=>terms.every(t=>norm(Object.values(m).join(' ')).includes(t))));
  list.replaceChildren();
- for(const r of matches.slice(0,200)){
+ for(const r of matches.slice(0,limit)){
   const a=node('article');a.className='card';a.append(node('h3',r.records[0].title));
   for(const m of r.records){a.append(node('p',[m.title,m.author,m.edition,m.version,m.date,m.language].filter(Boolean).join(' · ')));
    if(m.provenance)a.append(node('p',tr('Provenance : ','Source: ')+m.provenance));
    if(m.license)a.append(node('p',tr('Licence : ','License: ')+m.license));}
   a.append(node('p',(r.page_count??'?')+tr(' pages PDF · ',' PDF pages · ')+(r.bytes/1048576).toFixed(2)+' MiB'));
-  a.append(node('p','SHA-256: '+r.sha256));a.lastChild.style.overflowWrap='anywhere';
+  const trace=node('details');trace.append(node('summary',tr('Empreinte du PDF','PDF checksum')),node('p','SHA-256: '+r.sha256));trace.style.overflowWrap='anywhere';a.append(trace);
   a.append(link(tr('Ouvrir le PDF original ↗','Open original PDF ↗'),pdf(r)),node('span',' · '));
   const b=node('button',tr('Index des pages','Page index'));b.type='button';b.addEventListener('click',()=>openDoc(r));a.append(b);list.append(a);
  }
  if(!matches.length)list.append(node('p',tr('Aucun PDF correspondant.','No matching PDF.')));
- if(matches.length>200)list.append(node('p',tr('Affichage des 200 premières notices. Affinez la recherche.','First 200 records displayed. Refine the query.')));
+ more.hidden=matches.length<=limit;
 }
 function renderPages(){
  pageList.replaceChildren();if(!selected)return;
@@ -60,8 +62,10 @@ async function openDoc(r){
   selected={record:r,data};pageQuery.disabled=false;renderPages();
  }catch(e){if(id===selection)pageStatus.textContent=tr('Index indisponible ou intégrité échouée.','Index unavailable or integrity check failed.');}
 }
-query.addEventListener('input',render);pageQuery.addEventListener('input',renderPages);
-batch.addEventListener('change',async()=>{
+query?.addEventListener('input',()=>{limit=pageSize;render();});
+pageQuery?.addEventListener('input',renderPages);
+more?.addEventListener('click',()=>{const previous=limit;limit+=pageSize;render();list.children[previous]?.querySelector('a')?.focus();});
+batch?.addEventListener('change',async()=>{
  const id=++batchGeneration;localBatch=[];batchExport.disabled=true;batchList.replaceChildren();
  batchStatus.textContent=tr('Calcul local des empreintes…','Computing local hashes…');
  const seen=new Set(records.map(r=>r.sha256));
@@ -83,7 +87,7 @@ batch.addEventListener('change',async()=>{
  batchStatus.textContent=localBatch.length+tr(' PDF vérifiés localement. Aucun fichier envoyé.',' PDFs checked locally. No files uploaded.');
  batchExport.disabled=!localBatch.length;
 });
-batchExport.addEventListener('click',()=>{
+batchExport?.addEventListener('click',()=>{
  const b=new Blob([JSON.stringify({schema_version:'1.0',records:localBatch},null,2)],{type:'application/json'});
  const url=URL.createObjectURL(b),a=node('a');a.href=url;a.download='lux-ferox-batch-manifest.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
@@ -92,6 +96,6 @@ try{
  const manifest=await r.json(),entry=manifest.files.find(x=>x.path==='technical-library/index.json');
  const payload=await verified(new URL('index.json',root),entry.sha256);
  if(payload.schema_version!=='1.0'||!Array.isArray(payload.entries)||payload.entries.some(r=>!hex.test(r.sha256)||!hex.test(r.pages_sha256)||!Array.isArray(r.records)||!r.records.length))throw Error('Schema');
- records=payload.entries;ready=true;status.textContent=payload.originals+tr(' PDF distincts · ',' distinct PDFs · ')+payload.source_files+tr(' notices · index vérifié',' records · index verified');render();
-}catch(e){status.textContent=tr('Index indisponible ou non vérifié.','Index unavailable or not verified.');query.disabled=true;}
+ records=payload.entries;ready=true;if(status)status.textContent=payload.originals+tr(' PDF distincts · ',' distinct PDFs · ')+payload.source_files+tr(' notices · index vérifié',' records · index verified');render();
+}catch(e){if(status)status.textContent=tr('Index indisponible ou non vérifié.','Index unavailable or not verified.');if(query)query.disabled=true;}
 })();

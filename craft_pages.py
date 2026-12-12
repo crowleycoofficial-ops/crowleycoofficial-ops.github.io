@@ -2,6 +2,7 @@
 import json,re
 import portfolio_packs
 import craft_seo
+import commercia
 import taxonomia
 import documentary_records as canonical
 from html import escape as h
@@ -29,10 +30,45 @@ def load(root):
     return data
 def routes(data):
     return ['craft/'+t['slug'] for t in data['trades']]+['craft/history','craft/gallery']+['craft/gallery/'+t['slug'] for t in portfolio_packs.gallery_categories(data) if t.get('portfolio')]
+WORKSHOP_PREVIEWS={
+    'metalwork':'cutlery-2026-12-001.jpg',
+    'whipmaking':'bullwhip.jpg',
+    'leatherwork':'leatherwork-2026-12-002.jpg',
+    'sculpture':'sculpture-bois-flotte-01.jpg',
+}
+
+def workshop_photos(data):
+    return {t['slug']:a for t in data['trades'] for a in t.get('portfolio',[])
+            if a['file']==WORKSHOP_PREVIEWS.get(t['slug'])}
+
+def prepare_workshop_previews(out,data):
+    craft_seo.prepare_card_images(out,workshop_photos(data).values())
+
+
 def render_home(l,data,local,d):
     fr=l=='fr'
-    items=[('history','Histoire des métiers' if fr else 'Craft history','Sources muséales et archives' if fr else 'Museum and archival sources'),('gallery','Galerie des réalisations' if fr else 'Portfolio','Photographies originales de l’atelier' if fr else 'Original workshop photographs')]
-    return taxonomia.home(l,data,d,local)+'<section class="section"><h2>'+('Explorer le patrimoine' if fr else 'Explore the heritage')+'</h2><div class="grid">'+''.join(f'<article class="card"><span class="kicker">CRAFT / HERITAGE</span><h3><a href="{h(local(d,l+"/craft/"+slug))}">{h(title)}</a></h3><p>{h(desc)}</p></article>' for slug,title,desc in items)+'</div></section>'
+    description=('Je travaille le métal, le cuir et le bois. Je rassemble ici mes réalisations, les gestes de l’atelier et les sources qui éclairent leur histoire.'
+                 if fr else 'I work with metal, leather and wood. Here I share my work, workshop techniques and the sources that shed light on their history.')
+    gallery=f'<a class="button" href="{h(local(d,l+"/craft/gallery"))}">{"Voir les réalisations" if fr else "Browse the portfolio"}</a>'
+    contact=commercia.link(l,d,local,'craft/contact','Me contacter' if fr else 'Contact me')
+    opening=f'<section class="section">{commercia.availability(l)}<p>{description}</p><div class="actions">{gallery}{contact}</div></section>'
+    images={}
+    for slug,a in workshop_photos(data).items():
+        target=h(local(d,l+'/'+a['_heritage_route']))
+        image=craft_seo.image_markup(l,a,d,local,responsive=True)
+        images[slug]=(f'<figure class="craft-photo-card">{image}'
+                      f'<figcaption><a href="{target}">{h(a["title"][l])}</a></figcaption></figure>')
+    links=[
+        ('craft/works','Fiches des œuvres','Work records'),
+        ('craft/history','Histoire des métiers','Craft history'),
+        ('craft/living-heritage','Patrimoine vivant','Living heritage'),
+        ('craft/profile','Mon parcours','My background'),
+    ]
+    list_items=''.join(f'<li><a href="{h(local(d,l+"/"+route))}">{label_fr if fr else label_en}</a></li>'
+                       for route,label_fr,label_en in links)
+    more=f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><ul>{list_items}</ul></section>'
+    return opening+taxonomia.home(l,data,d,local,images)+more
+
 def museum(l,a,slug):
     fr=l=='fr'
     image=f'<img src="{h(a["image"])}" alt="{h(a["title"])}" loading="lazy" referrerpolicy="no-referrer">' if a.get('image') else ''
@@ -59,7 +95,7 @@ def render_workshop(l,t):
         for i in items:
             sources=' · '.join(f'<a href="{h(s["url"])}">{h(s["title"])}</a>' for s in i['sources'])
             sections.append(f'<section class="history-part" id="workshop-{h(i["id"])}"><h3>{h(i["title"][l])}</h3><p>{h(i["body"][l])}</p><p class="muted">{sources}</p></section>')
-        parts.append(f'<article class="section history-dossier"><span class="kicker">CRAFT / MATERIAL CULTURE</span><h2>{"Métiers, matériaux et techniques" if fr else "Trades, materials and techniques"}</h2><div class="history-layout"><aside class="history-toc"><strong>{"Sommaire" if fr else "Contents"}</strong><ol>{toc}</ol></aside><div>{"".join(sections)}</div></div></article>')
+        parts.append(f'<article class="section history-dossier"><span class="kicker">{"Culture matérielle" if fr else "Material culture"}</span><h2>{"Métiers, matériaux et techniques" if fr else "Trades, materials and techniques"}</h2><div class="history-layout"><aside class="history-toc"><strong>{"Sommaire" if fr else "Contents"}</strong><ol>{toc}</ol></aside><div>{"".join(sections)}</div></div></article>')
     if resources:
         cards=''.join(f'<article class="card" id="resource-{h(i["id"])}"><span class="kicker">{h(i["kind"][l])}</span><h3><a href="{h(i["url"])}">{h(i["title"])} ↗</a></h3><p>{h(i["description"][l])}</p></article>' for i in resources)
         parts.append(f'<section class="section"><h2>{"Musées, collections et réseaux professionnels" if fr else "Museums, collections and professional networks"}</h2><div class="grid">{cards}</div></section>')
@@ -80,18 +116,27 @@ def gallery_title(l,t):
     return names.get(t['slug'],t['title'])[l]
 
 def render_gallery_index(l,data,d,local):
-    fr=l=='fr'; cards=[]
+    fr=l=='fr'; main=[]; visual=[]
     for t in portfolio_packs.gallery_categories(data):
         items=t.get('portfolio',[])
-        if not items: continue
-        target=h(local(d,l+'/craft/gallery/'+t['slug']))
+        if not items:
+            continue
+        slug=t['slug']
+        target=h(local(d,l+'/craft/gallery/'+slug))
         name=gallery_title(l,t)
         count=f'{len(items)} '+('photographies' if fr else 'photographs')
         image=craft_seo.image_markup(l,items[0],d,local)
-        cards.append(f'<article class="card"><a href="{target}">{image}<h2>{h(name)}</h2></a><p>{h(count)}</p><a class="button ghost" href="{target}">{"Voir la galerie" if fr else "View gallery"} ↗</a></article>')
-    if not cards:
+        card=f'<article class="card craft-photo-card">{image}<h3><a href="{target}">{h(name)}</a></h3><p>{h(count)}</p></article>'
+        (visual if slug in ('painting','sculpture') else main).append(card)
+    if not main and not visual:
         return '<p>'+('Aucune photographie publiée.' if fr else 'No photographs published.')+'</p>'
-    return f'<p><a class="button ghost" href="{h(local(d,l+"/craft/works"))}">{"Fiches patrimoniales" if fr else "Heritage records"} ↗</a></p><section class="section"><div class="grid">'+''.join(cards)+'</div></section>'
+    works=h(local(d,l+"/craft/works"))
+    intro=f'<p><a class="button ghost" href="{works}">{"Fiches des œuvres" if fr else "Work records"}</a></p>'
+    gallery=''
+    for title,cards in (('Métiers d’art' if fr else 'Crafts',main),('Arts plastiques et études' if fr else 'Visual arts and studies',visual)):
+        if cards:
+            gallery+=f'<section class="section"><h2>{title}</h2><div class="grid">{"".join(cards)}</div></section>'
+    return intro+gallery
 
 def render_portfolio(l,data,root,out,d,local,trade=None):
     return ''.join(craft_seo.portfolio(l,t,d,local) for t in portfolio_packs.gallery_categories(data) if trade is None or t['slug']==trade)
@@ -116,4 +161,4 @@ def render_dossier(l,slug,history):
         refs=' '.join(f'<a href="#{prefix}-ref-{n}" aria-label="{("Source" if fr else "Reference")} {n}">[{n}]</a>' for n in p['refs'])
         parts.append(f'<section id="{prefix}-{i}" class="history-part"><h3>{h(p["title"][l])}</h3><p>{h(p["body"][l])} <span class="history-citations">{refs}</span></p></section>')
     bibliography=''.join(f'<li id="{prefix}-ref-{i}"><a href="{h(s["url"])}">{h(s["title"])}</a></li>' for i,s in enumerate(d['sources'],1))
-    return f'<article class="section history-dossier"><span class="kicker">CRAFT / HISTORICAL DOSSIER</span><h2>{title}</h2><p class="muted">{h(history["status"][l])}</p><div class="history-layout"><aside class="history-toc"><strong>{"Sommaire" if fr else "Contents"}</strong><ol>{contents}</ol></aside><div>{"".join(parts)}<section class="history-sources"><h3>{"Sources et lectures" if fr else "Sources and further reading"}</h3><ol>{bibliography}</ol></section></div></div></article>'
+    return f'<article class="section history-dossier"><span class="kicker">{"Dossier historique" if fr else "Historical dossier"}</span><h2>{title}</h2><p class="muted">{h(history["status"][l])}</p><div class="history-layout"><aside class="history-toc"><strong>{"Sommaire" if fr else "Contents"}</strong><ol>{contents}</ol></aside><div>{"".join(parts)}<section class="history-sources"><h3>{"Sources et lectures" if fr else "Sources and further reading"}</h3><ol>{bibliography}</ol></section></div></div></article>'

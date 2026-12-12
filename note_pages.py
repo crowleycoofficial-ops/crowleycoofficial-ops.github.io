@@ -36,7 +36,7 @@ def render_index(l,data,books,d,local):
         result+='</div></section>'
     return result
 
-def render(l,n,b,data,d,local,url,base):
+def render(l,n,b,data,d,local,url,base,related_labels):
     fr=l=='fr'; route='notes/'+n['slug']; bookroute='books/'+b['slug']
     status='Synthèse éditoriale · non évaluée par les pairs' if fr else 'Editorial synthesis · not peer reviewed'
     body=f'<article class="section"><p class="kicker">{h(n["id"])} · v{h(n["version"])} · <time datetime="{h(n["date"])}">{h(n["date"])}</time></p><p class="research-status">{h(status)}</p><p class="scope-note">{h(data["scope"][l])}</p><p><strong>{"Ouvrage associé" if fr else "Related book"} :</strong> <a href="{h(local(d,l+"/"+bookroute))}">{h(b["title"][l])}</a></p>'
@@ -49,11 +49,11 @@ def render(l,n,b,data,d,local,url,base):
     citation=f'Lux Ferox. {n["title"][l]}. {n["id"]}, v{n["version"]} ({n["date"]}). {url(l,route)}'
     body+=f'</ol><h2>{"Citer cette note" if fr else "Cite this note"}</h2><p>{h(citation)}</p><h2>{"Ressources connexes" if fr else "Related resources"}</h2><ul>'
     for r in n['related']:
-        body+=f'<li><a href="{h(local(d,l+"/"+r))}">{h(r)}</a></li>'
+        body+=f'<li><a href="{h(local(d,l+"/"+r))}">{h(related_labels[r])}</a></li>'
     for other in data['notes']:
         if other['book']==n['book'] and other['id']!=n['id']:
             body+=f'<li><a href="{h(local(d,l+"/notes/"+other["slug"]))}">{h(other["title"][l])}</a></li>'
-    body+=f'</ul><a class="button ghost" href="{h(local(d,l+"/notes"))}">{"Toutes les notes" if fr else "All notes"} ↗</a></article>'
+    body+=f'</ul><a class="button ghost" href="{h(local(d,l+"/notes"))}">{"Toutes les notes" if fr else "All notes"}</a></article>'
     schema={'@type':'Article','@id':url(l,route)+'#article','headline':n['title'][l],'description':n['description'][l],'inLanguage':l,'url':url(l,route),'mainEntityOfPage':url(l,route),'datePublished':n['date'],'version':n['version'],'identifier':n['id'],'publisher':{'@type':'Organization','name':'Lux Ferox','url':base},'author':{'@type':'Organization','name':'Lux Ferox','url':base},'about':{'@id':url('fr',bookroute)+'#work'},'citation':[{'@type':'CreativeWork','name':s['title'],'url':s['url']} for s in n['sources']]}
     return body,schema
 

@@ -30,8 +30,8 @@ def render(l,index,craft,local,d):
             if v.get('isbn'):ids.append(h(k.upper())+' · ISBN '+h(v['isbn']))
         cards.append(f'<article class="discovery-record library-record" data-kind="{h(p["kind"])}"><span class="kicker">{h(kinds[p["kind"]][0 if fr else 1])}</span><h2><a href="{href}">{h(title)}</a></h2><p class="muted">{meta}</p><p>{h(p["description"][l])}</p><p class="muted">{" · ".join(ids)}</p><span class="research-status">{h(access[p["access"]][0 if fr else 1])}</span></article>')
     import research_pages
-    count=len(index['entries'])
-    return f'<section class="library-intro"><div class="research-metrics"><div><strong>{count}</strong><span>{"Notices et dossiers" if fr else "Records and dossiers"}</span></div><div><strong>FR / EN</strong><span>{"Catalogue bilingue" if fr else "Bilingual catalogue"}</span></div></div><p>{"Bibliothèque de références, distincte de l’assistant documentaire. Le statut de chaque entrée distingue les textes consultables sur le portail des simples notices." if fr else "Reference library, separate from the documentary assistant. Each entry distinguishes portal texts from catalogue records."}</p><div class="actions"><a class="button ghost" href="{h(local(d,"library.json"))}">JSON ↗</a><a class="button ghost" href="{h(local(d,l+"/ai/assistant"))}">{"Assistant documentaire" if fr else "Documentary assistant"} ↗</a></div></section>'+research_pages.filter_panel(l,cards,[(k,v[0 if fr else 1]) for k,v in kinds.items()],"Collection" if fr else "Collection")
+    label='Notices bibliographiques' if fr else 'Bibliographic records'
+    return f'<section class="section library-intro"><h2>{label}</h2><p>{"Retrouvez les livres, les publications et les dossiers historiques du portail." if fr else "Browse books, research publications and historical dossiers from the portal."}</p><p><a href="{h(local(d,"library.json"))}">{"Catalogue au format JSON" if fr else "Catalogue in JSON format"}</a></p></section>'+research_pages.filter_panel(l,cards,[(k,v[0 if fr else 1]) for k,v in kinds.items()],"Collection")
 
 def validate(out,index):
     for p in index['entries']:

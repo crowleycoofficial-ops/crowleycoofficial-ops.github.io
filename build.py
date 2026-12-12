@@ -26,6 +26,7 @@ import substack_perfectio
 import lab_cases
 import discovery
 import research_pages
+import humanitas_identity
 import assistant_pages
 import library_pages
 import technical_library
@@ -69,7 +70,9 @@ profile=craft_profile.load(root,out)
 living=living_heritage.load(root,out)
 craft=craft_pages.load(root)
 craft_seo.prepare(root,out,craft)
+craft_pages.prepare_workshop_previews(out,craft)
 heritage=craft_heritage.prepare(out,craft)
+home_images,home_covers,home_assets=public_facade.prepare_home(root,out,craft,data["books"])
 history=craft_pages.load_history(root,craft)
 research=research_pages.load(root)
 substack_rows=substack_index.build(substack,substack_bodies,research,data['books'])
@@ -79,6 +82,22 @@ substack_index.publish(out,substack_rows)
 substack_topics=substack_propagatio.publish(out,base,substack_rows)
 substack_media_map=substack_media.publish(root,out,substack_bodies)
 motto=config['motto']; sections=config['sections']; projects=config['projects']
+related_labels={
+ l:{
+  **{x['slug']:x['title'][l] for x in sections},
+  **{'craft/'+t['slug']:t['title'][l] for t in craft['trades']},
+  **{'technology/'+p['id']:p['name'] for p in research['projects']},
+  **{'notes/'+n['slug']:n['title'][l] for n in notes['notes']},
+  **{living_heritage.INDEX+'/'+x['slug']:x['title'][l] for x in living['dossiers']},
+  **{r:meta[0 if l=='fr' else 1] for r,meta in research_pages.ROUTES.items()},
+  'notes/lab':'Laboratoire numérique' if l=='fr' else 'Digital laboratory',
+  'craft/history':'Histoire des métiers' if l=='fr' else 'Craft history',
+  'craft/gallery':'Galerie des réalisations' if l=='fr' else 'Portfolio',
+  'craft/gallery/whipmaking':'Galerie de fabrication de fouets' if l=='fr' else 'Whipmaking portfolio',
+  'craft/profile':'Parcours professionnel' if l=='fr' else 'Professional background',
+  'craft/works':'Fiches patrimoniales des réalisations' if l=='fr' else 'Portfolio heritage records',
+ } for l in langs
+}
 def h(s):return html.escape(str(s),quote=True)
 def url(l,s=''):return base+l+'/'+(s+'/' if s else '')
 def local(path, target):return pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()+'/' if (out/target).is_dir() else pathlib.Path(__import__('os').path.relpath(out/target,path)).as_posix()
@@ -114,7 +133,6 @@ assert indexnow_key_bytes==indexnow_key_file.removesuffix('.txt').encode('ascii'
 print('INDEXNOW_KEY_PASS',indexnow_key_file)
 for asset in ['style.css','forge.svg','oculus-proof.js','oculus-remote.js','oculus-guide.js','oculus-console.js','oculus-cognition.js','app.js','atlas-land.svg','assistant-engine.js','assistant-ui.js','favicon.svg','substack-search.js','archiva-catalogue.js','quaestio.js']:(out/asset).write_bytes((root/asset).read_bytes())
 (out/'scientia.py').write_bytes((root/'scientia.py').read_bytes())
-urls.extend(observatorium_pages.publish(root,out,base))
 materia.publish(out)
 ornamentum.publish(out)
 anatomia.publish(out)
@@ -124,21 +142,53 @@ museum_ui.selftest()
 scientia.selftest()
 def versioned(target):
  return target+'?v='+hashlib.sha256((out/target).read_bytes()).hexdigest()[:16]
+def footer(l,link):
+ fr=l=='fr'
+ internal=(('library','Bibliothèque','Library'),('archives','Archives','Archives'),
+           ('news','Observatory','Observatory'),('about','À propos','About'),
+           ('craft/contact','Contact','Contact'),('legal','Mentions légales','Legal notice'),
+           ('privacy','Confidentialité','Privacy'),('accessibility','Accessibilité','Accessibility'),
+           ('ai','Données et outils','Data and tools'))
+ pages=''.join(f'<a href="{h(link(l+"/"+route))}">{h(label_fr if fr else label_en)}</a>' for route,label_fr,label_en in internal)
+ profiles={entry['id']:entry['url'] for entry in author['links']}
+ social=(('Substack',author['profiles'][0]),('Facebook',profiles['facebook']),
+         ('Zenodo',profiles['zenodo']),('GitHub','https://github.com/crowleycoofficial-ops'))
+ platforms=''.join(f'<a href="{h(href)}">{label}</a>' for label,href in social)
+ label='Liens de pied de page' if fr else 'Footer links'
+ return f'<footer class="portal-footer"><div><strong>Lux Ferox</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><nav class="links" aria-label="{label}">{pages}{platforms}</nav></footer>'
+
+def render_breadcrumb(l,route,title,link):
+ if not route:return ''
+ fr=l=='fr'
+ parent=route.split('/')[0]
+ label=next((section['title'][l] for section in sections if section['slug']==parent),None)
+ if parent=='news':label='Observatory'
+ parents=[('', 'Accueil' if fr else 'Home')]
+ if '/' in route and label:parents.append((parent,label))
+ if route.startswith('notes/substack/'):
+  parents.append(('notes/substack','Substack'))
+ steps=''.join(f'<li><a href="{h(link(l+("/"+target if target else "")))}">{h(label)}</a></li>' for target,label in parents)
+ return f'<nav class="portal-breadcrumb" aria-label="{"Fil d’Ariane" if fr else "Breadcrumb"}"><ol>{steps}<li aria-current="page">{h(title)}</li></ol></nav>'
+
+def header(l,s,link):
+ other='en' if l=='fr' else 'fr'
+ nav=navigatio.render(l,s,link)
+ brand=public_facade.insignia(l,link,author)
+ search_label='Rechercher' if l=='fr' else 'Search'
+ language_label='EN · English' if other=='en' else 'FR · Français'
+ search_markup=f'<details class="portal-search"><summary>{search_label}</summary>{quaestio.render(l,link)}</details>'
+ return (
+  f'<header class="portal-header">{brand}{nav}{search_markup}'
+  f'<a class="lang" href="{h(link(other+"/"+s))}" lang="{other}" hreflang="{other}" aria-label="{language_label}">{other.upper()}</a></header>'
+ )
+
+def search_script(link):
+ return f'<script defer src="{h(link("quaestio.js"))}?v={versioned("quaestio.js").split("=")[1]}"></script>'
+
 def page(l,s,title,desc,body,schema,share_image=None):
- d=out/l/s; other='en' if l=='fr' else 'fr'; here=url(l,s); urls.append(here)
+ d=out/l/s; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
  body=codex.reading(l,s,body)
- folio=codex.folio(l,s)
- nav=navigatio.render(l,s,link)
- brand=f'<a class="brand" href="{link(l)}"><span class="mark">✶</span>LUX FEROX</a>'
- header_class=''
- search_markup=''
- search_script=''
- if not s:
-  brand=public_facade.insignia(l,link,author)
-  header_class=' class="home-fr-insignia"'
-  search_markup=quaestio.render(l,link)
-  search_script=f'<script defer src="{link("quaestio.js")}?v={versioned("quaestio.js").split("=")[1]}"></script>'
  engine_script=f'<script defer src="{link("assistant-engine.js")}?v={versioned("assistant-engine.js").split("=")[1]}"></script>' if not s else ''
  oculus_scripts=(f'<script defer src="{link("oculus-proof.js")}?v={versioned("oculus-proof.js").split("=")[1]}"></script><script defer src="{link("oculus-cognition.js")}?v={versioned("oculus-cognition.js").split("=")[1]}"></script><script defer src="{link("oculus-console.js")}?v={versioned("oculus-console.js").split("=")[1]}"></script><script defer src="{link("oculus-remote.js")}?v={versioned("oculus-remote.js").split("=")[1]}"></script><script defer src="{link("oculus-guide.js")}?v={versioned("oculus-guide.js").split("=")[1]}"></script>' if not s else '')
  ld=json.dumps({'@context':'https://schema.org','@graph':public_semantics.page_graph(base,l,s,title,desc,schema,person,config,research,org,library_entries if s=='library' else ())},ensure_ascii=False).replace('<','\\u003c')
@@ -146,41 +196,48 @@ def page(l,s,title,desc,body,schema,share_image=None):
  social+=f'<link rel="alternate" type="application/rss+xml" title="Lux Ferox RSS" href="{h(base+"substack-rss.xml")}"><link rel="alternate" type="application/feed+json" title="Lux Ferox JSON Feed" href="{h(base+"substack-feed.json")}">'
  if share_image:
   social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
- footer=f'<footer><div><strong>LUX FEROX</strong><p>{h(author["name"])} · {h(config["subtitle"][l])}</p></div><div class="links"><a href="{h(author["profiles"][0])}">Substack</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="facebook"))}">Facebook</a><a href="{h(next(x["url"] for x in author["links"] if x["id"]=="zenodo"))}">Zenodo</a><a href="{link(l+"/craft/contact")}">{"Contact atelier" if l=="fr" else "Workshop contact"}</a><a href="{link(l+"/legal")}">{"Mentions légales" if l=="fr" else "Legal notice"}</a><a href="{link(l+"/privacy")}">{"Confidentialité" if l=="fr" else "Privacy"}</a><a href="{link(l+"/about")}">{"À propos" if l=="fr" else "About"}</a><a href="https://github.com/crowleycoofficial-ops">GitHub</a></div><small>VERSION · v{h(idx["version"])}</small></footer>'
- (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="alternate" hreflang="x-default" href="{h(base if not s else url('fr',s))}"><link rel="icon" href="{link('favicon.svg')}" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}{oculus_scripts}{search_script}</head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a><header{header_class}>{brand}{nav}<a class="lang" href="{link(other+'/'+s)}" lang="{other}" hreflang="{other}" aria-label="{'English' if other=='en' else 'Français'}">{other.upper()}</a>{search_markup}</header><main id="content" tabindex="-1">{folio}{body}</main>{footer}</body></html>''',encoding='utf-8')
+ page_footer=footer(l,link)
+ trail=render_breadcrumb(l,s,title,link)
+ (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="alternate" hreflang="x-default" href="{h(base if not s else url('fr',s))}"><link rel="icon" href="{link('favicon.svg')}" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}{oculus_scripts}{search_script(link)}</head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a>{header(l,s,link)}<main id="content" tabindex="-1">{trail}{body}</main>{page_footer}</body></html>''',encoding='utf-8')
+urls.extend(observatorium_pages.publish(root,out,base,header=header,footer=footer,search_script=search_script,breadcrumb=render_breadcrumb))
+
 def external_links(l,groups):
  fr=l=='fr'
  items=[x for x in author['links'] if x['group'] in groups]
  return '<div class="grid">'+''.join(f'<article class="card"><h2><a href="{h(x["url"])}">{h("Substack — profile" if l=="en" and x["id"]=="substack-profile" else x["label"])}</a></h2><p>{h(x["description"][l])}</p></article>' for x in items)+'</div>'
 def external_section(l,groups,title):
  return f'<section class="section"><h2>{h(title)}</h2>{external_links(l,groups)}</section>'
-def intro(l,title,desc):return f'<section class="intro"><span class="kicker">LUX FEROX / {"PORTAIL" if l=="fr" else "PORTAL"}</span><h1>{h(title)}</h1><p>{h(desc)}</p></section>'
+def intro(l,title,desc,section=''):
+ art=section if section in ('craft','books','research','technology','archives','about') else ''
+ attrs=f' data-section-art="{art}"' if art else ''
+ return f'<section class="intro"{attrs}><h1>{h(title)}</h1><p>{h(desc)}</p></section>'
+
 def cards(l,items,dir):
  parts=[]
  for x in items:
   art=anatomia.illustration(x["slug"])
   plate=f'<img class="anatomia-vignette" src="{h(local(dir,art))}" alt="" width="360" height="320" loading="lazy" decoding="async">' if art else ''
-  parts.append(f'<article class="card{(" anatomia-card" if art else "")}">{plate}<div class="card-copy"><span class="kicker">{h(x.get("code","FR / EN"))}</span><h2><a href="{h(local(dir,l+"/"+x["slug"]))}">{h(x["title"][l])}</a></h2><p>{h(x["description"][l])}</p></div><span class="arrow" aria-hidden="true">↗</span></article>')
+  parts.append(f'<article class="card{(" anatomia-card" if art else "")}">{plate}<div class="card-copy"><h2><a href="{h(local(dir,l+"/"+x["slug"]))}">{h(x["title"][l])}</a></h2><p>{h(x["description"][l])}</p></div></article>')
  return '<div class="grid">'+''.join(parts)+'</div>'
 for l in langs:
  fr=l=='fr'; d=out/l; label='français' if fr else 'English'; subtitle=config['subtitle'][l]
- hero=public_facade.home(l,d,local,author,motto,craft,data['books'],oculus.render(l,preview=bool(a.oculus_preview)),anatomia.illustration)
- hero+=substack_propagatio.latest(l,substack_rows,d,local)+conversio.follow(l,author)
+ hero=public_facade.home(l,d,local,author,motto,data['books'],oculus.render(l,preview=bool(a.oculus_preview)),home_images,home_covers)
+ hero+=substack_propagatio.latest(l,substack_rows,d,local,conversio.follow(l,author,compact=True))+public_facade.home_contact(l,d,local)
  page(l,'','François Mathieu — Artisanat, livres et recherche' if fr else 'François Mathieu — Craft, books and research',public_facade.description(l),hero,[person,{'@type':'WebSite','name':'Lux Ferox','url':url(l),'inLanguage':l,'publisher':{'@id':identity}},{'@type':'ProfilePage','mainEntity':{'@id':identity},'url':url(l),'inLanguage':l}])
  for x in sections:
-  s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l])
+  s=x['slug']; d=out/l/s; body=intro(l,x['title'][l],x['description'][l],s)
   if s=='books':
    body+=book_pages.render_catalogue(l,data['books'],d,local)
-   body+=f'<p><a class="button ghost" href="{h(local(d,l+"/notes"))}">{"Notes scientifiques et éditoriales" if fr else "Scientific and editorial notes"} ↗</a></p>'
-  elif s=='notes':body+=f'<p><a class="button" href="{h(local(d,l+"/notes/lab"))}">{"Laboratoire numérique" if fr else "Digital lab"} ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack"))}">Substack ↗</a></p>'+note_pages.render_index(l,notes,data['books'],d,local)
-  elif s=='library':body+=technical_library.render(l,local,d)+library_pages.render(l,library_index,craft,local,d)
+   body+=f'<p><a class="button ghost" href="{h(local(d,l+"/notes"))}">{"Notes scientifiques et éditoriales" if fr else "Scientific and editorial notes"}</a></p>'
+  elif s=='notes':body+=f'<p><a class="button" href="{h(local(d,l+"/notes/lab"))}">{"Laboratoire numérique" if fr else "Digital lab"}</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack"))}">Substack ↗</a></p>'+note_pages.render_index(l,notes,data['books'],d,local)
+  elif s=='library':body+=library_pages.render(l,library_index,craft,local,d)+technical_library.render(l,local,d)
   elif s=='ai':
    body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('Assistant documentaire extractif disponible. MCP et modèle génératif non connectés. Aucun envoi de question.' if fr else 'Extractive documentary assistant available. MCP and generative model not connected. Questions are not transmitted.')+'</p></section>'
-  elif s=='research':body+=public_facade.research_intro(l,d,local)+commercia.press_link(l,d,local)+research_pages.metrics(l,research,idx)+research_pages.hub(l,s,research,local,d)+external_section(l,{'research'},'Publications et recherche' if fr else 'Publications and research')+external_section(l,{'media'},'Médias associés' if fr else 'Related media')
-  elif s=='technology':body+=public_facade.technology_intro(l,d,local)+research_pages.hub(l,s,research,local,d)+taxonomia.technology(l,craft,d,local)+public_facade.glossary(l,d,local)
-  elif s=='about':body+=f'<section class="section"><h2>{h(author["name"])}</h2><p>{h(author["bio"][l])}</p>{public_facade.author_intro(l,d,local)}{commercia.press_link(l,d,local)}<p><a href="{h(local(d,l+"/craft/profile"))}">{"Parcours professionnel" if fr else "Professional background"} ↗</a></p></section>'+public_facade.identity_intro(l,d,local,config)+external_section(l,{'research','craft','technology','archive'},'Sites et profils' if fr else 'Websites and profiles')+external_section(l,{'media'},'Médias externes' if fr else 'External media')+f'<section class="section"><h2>{"Ouvrages de l’auteur" if fr else "Author’s books"}</h2>{cards(l,[dict(b,slug="books/"+b["slug"]) for b in data["books"]],d)}</section>'
-  elif s=='archives':body+=f'<section class="section"><a class="button" href="{local(d,"catalogue.json")}">Catalogue JSON ↗</a> <a class="button ghost" href="{h(author["profiles"][0])}">Substack ↗</a></section>'+external_section(l,{'archive'},'Ancien site' if fr else 'Former website')
-  elif s=='craft':body+=commercia.overview(l,d,local)+f'<section class="section"><a class="button" href="{local(d,l+"/craft/gallery")}">{"Réalisations" if fr else "Portfolio"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/works")}">{"Fiches patrimoniales" if fr else "Heritage records"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/living-heritage")}">{"Patrimoine vivant" if fr else "Living heritage"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/profile")}">{"Parcours" if fr else "Background"} ↗</a> <a class="button ghost" href="{local(d,l+"/craft/contact")}">Contact ↗</a></section>'+craft_pages.render_home(l,craft,local,d)+discovery.hub(l,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
+  elif s=='research':body+=research_pages.overview(l,research,author,d,local)
+  elif s=='technology':body+=public_facade.technology_intro(l,d,local)+public_facade.glossary(l,d,local)+research_pages.hub(l,s,research,local,d)+taxonomia.technology(l,craft,d,local)
+  elif s=='about':body=intro(l,'François Mathieu',x['description'][l])+humanitas_identity.render(l,d,local,author,config,data['books'])
+  elif s=='archives':body+=f'<section class="section"><a class="button" href="{local(d,"catalogue.json")}">Catalogue JSON</a> <a class="button ghost" href="{h(author["profiles"][0])}">Substack ↗</a></section>'+external_section(l,{'archive'},'Ancien site' if fr else 'Former website')
+  elif s=='craft':body+=craft_pages.render_home(l,craft,local,d)+discovery.hub(l,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
   if s in ('library','archives'):body+=archiva_publica.render(l,archiva_sources,d,local)+archiva_catalogue.nav(l,d,local)
   if s in ('research','library','ai','archives'):body+=substack_propagatio.research_links(l,substack_rows,d,local)
   page(l,s,x['title'][l],x['description'][l],body,[person])
@@ -192,7 +249,7 @@ for l in langs:
   s='craft/'+t['slug']; d=out/l/s; title,desc=craft_seo.metadata(l,t)
   portfolio=t.get('portfolio',[])
   share=portfolio[0]['_seo']['path'] if portfolio else None
-  page(l,s,title,desc,intro(l,title,desc)+craft_seo.trade_intro(l,t,d,local)+(commercia.dossier_link(l,d,local)+whip_editorial.topic_links(l,d,local) if t['slug']=='whipmaking' else '')+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+craft_pages.render_dossier(l,t['slug'],history)+(f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><p>{"François Mathieu, Du sang au spectacle : Le fouet, de la domination à l’artisanat (2026)." if fr else "François Mathieu, From Blood to Spectacle: The Whip, from Domination to Craft (2026)."}</p><a class="button ghost" href="{local(d,l+"/books/blood-to-spectacle")}">{"Consulter la fiche de l’ouvrage" if fr else "View the book record"} ↗</a></section>' if t['slug']=='whipmaking' else '')+craft_pages.render_trade(l,t,craft)+taxonomia.related(l,t['slug'],craft,d,local,discovery.RELATIONS),[person,{'@type':'CollectionPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'author':{'@id':identity},'about':{'@type':'Thing','@id':url('fr',s)+'#topic','name':t['title'][l]}}],share)
+  page(l,s,title,desc,intro(l,title,desc)+craft_seo.trade_intro(l,t,d,local)+(commercia.dossier_link(l,d,local)+whip_editorial.topic_links(l,d,local) if t['slug']=='whipmaking' else '')+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+craft_pages.render_dossier(l,t['slug'],history)+(f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><p>{"François Mathieu, Du sang au spectacle : Le fouet, de la domination à l’artisanat (2026)." if fr else "François Mathieu, From Blood to Spectacle: The Whip, from Domination to Craft (2026)."}</p><a class="button ghost" href="{local(d,l+"/books/blood-to-spectacle")}">{"Consulter la fiche de l’ouvrage" if fr else "View the book record"}</a></section>' if t['slug']=='whipmaking' else '')+craft_pages.render_trade(l,t,craft)+taxonomia.related(l,t['slug'],craft,d,local,discovery.RELATIONS),[person,{'@type':'CollectionPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'author':{'@id':identity},'about':{'@type':'Thing','@id':url('fr',s)+'#topic','name':t['title'][l]}}],share)
  s=craft_heritage.INDEX; d=out/l/s
  title='Fiches patrimoniales des réalisations' if fr else 'Portfolio heritage records'
  desc='Notices photographiques bilingues, légendes originales et provenance numérique.' if fr else 'Bilingual photographic records, original captions and digital provenance.'
@@ -210,7 +267,7 @@ for l in langs:
  for x in living['dossiers']:
   s=living_heritage.INDEX+'/'+x['slug']; d=out/l/s
   title=x['title'][l]; desc=x['summary'][l]
-  page(l,s,title,desc,intro(l,title,desc)+living_heritage.render(l,x,d,local),[person,{'@type':'Article','headline':title,'description':desc,'url':url(l,s),'inLanguage':l,'identifier':x['id'],'dateModified':x['updated'],'publisher':{'@type':'Organization','name':'Lux Ferox'},'citation':[{'@type':'CreativeWork','name':a['title'],'url':a['url']} for a in x['sources']]}])
+  page(l,s,title,desc,intro(l,title,desc)+living_heritage.render(l,x,d,local,related_labels[l]),[person,{'@type':'Article','headline':title,'description':desc,'url':url(l,s),'inLanguage':l,'identifier':x['id'],'dateModified':x['updated'],'publisher':{'@type':'Organization','name':'Lux Ferox'},'citation':[{'@type':'CreativeWork','name':a['title'],'url':a['url']} for a in x['sources']]}])
  s='craft/profile'; d=out/l/s
  title='L’atelier et le parcours' if fr else 'Workshop and background'
  desc='François Mathieu : forge, sellerie, polissage joaillier, patrimoine vivant, numismatique et recherche indépendante.' if fr else 'François Mathieu: blacksmithing, saddlery, jewellery polishing, living heritage, numismatics and independent research.'
@@ -249,11 +306,13 @@ for l in langs:
    meta=research_pages.ROUTES[s]; title=meta[0 if fr else 1]; desc=meta[2 if fr else 3]
   else:
    p=next(p for p in research['projects'] if s.endswith('/'+p['id'])); title=p['name']; desc=p['description'][l]
-  page(l,s,title,desc,intro(l,title,desc)+research_pages.render(l,s,research,public_index,local,d),[person])
+  body=research_pages.render(l,s,research,public_index,local,d)
+  if s=='ai/data':body+=technical_library.render_batch(l,local,d)
+  page(l,s,title,desc,intro(l,title,desc)+body,[person])
  s='notes/substack'; d=out/l/s
  title='Publications Substack' if fr else 'Substack publications'
  desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
- page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA ↗</a></p>'+substack_propagatio.feed_links(l,d,local)+substack_propagatio.topic_links(l,substack_topics,d,local)+substack_index.render_index(l,substack_rows,d,local)+conversio.follow(l,author),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA</a></p>'+substack_propagatio.feed_links(l,d,local)+substack_propagatio.topic_links(l,substack_topics,d,local)+substack_index.render_index(l,substack_rows,d,local)+conversio.follow(l,author),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
  s='notes/substack/bibliotheca'; d=out/l/s
  title='Bibliothèque des références Substack' if fr else 'Substack reference library'
  desc='Identifiants, provenance et liens documentaires.' if fr else 'Identifiers, provenance and documentary links.'
@@ -292,18 +351,17 @@ for l in langs:
  for n in notes['notes']:
   s='notes/'+n['slug']; d=out/l/s
   b=next(b for b in data['books'] if b['slug']==n['book'])
-  body,schema=note_pages.render(l,n,b,notes,d,local,url,base)
+  body,schema=note_pages.render(l,n,b,notes,d,local,url,base,related_labels[l])
   page(l,s,n['title'][l],n['description'][l],intro(l,n['title'][l],n['description'][l])+body+conversio.related_book(l,b,d,local,'editorial-note'),[schema])
  for b in data['books']:
   s='books/'+b['slug']; d=out/l/s
   body, schema=book_pages.render_book(l,b,d,local,url,identity)
   title=b['title'][l]+(' — '+b['subtitle'][l] if b.get('subtitle') else '')
   breadcrumb={'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Lux Ferox','item':url(l)},{'@type':'ListItem','position':2,'name':'Livres' if fr else 'Books','item':url(l,'books')},{'@type':'ListItem','position':3,'name':title,'item':url(l,s)}]}
-  nav=f'<nav aria-label="{"Fil d’Ariane" if fr else "Breadcrumb"}"><a href="{h(local(d,l))}">Lux Ferox</a> / <a href="{h(local(d,l+"/books"))}">{"Livres" if fr else "Books"}</a> / {h(title)}</nav>'
   authorline=f'<p class="muted">{"Auteur" if fr else "Author"} : <a href="{h(local(d,l+"/about"))}">{h(author["name"])}</a></p>'
-  page(l,s,title,b.get('seo_description',b['description'])[l],nav+intro(l,title,b['description'][l])+authorline+body+substack_propagatio.reciprocal(l,substack_rows,d,local,b['slug']),[person,schema,breadcrumb],b.get('_published_covers',{}).get(l))
+  page(l,s,title,b.get('seo_description',b['description'])[l],intro(l,title,b['description'][l])+authorline+body+substack_propagatio.reciprocal(l,substack_rows,d,local,b['slug']),[person,schema,breadcrumb],b.get('_published_covers',{}).get(l))
 (out/'404.html').write_text(f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0F0E0C"><title>404 — Page introuvable | Lux Ferox</title><link rel="icon" href="{base}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{base}style.css?v={versioned('style.css').split('=')[1]}"></head><body><a class="skip" href="#content">Aller au contenu</a><header><a class="brand" href="{base}fr/"><span class="mark">✶</span>LUX FEROX</a><a class="lang" href="{base}en/">EN</a></header><main id="content" class="gateway"><span class="kicker">ERREUR 404 / PAGE NOT FOUND</span><h1>Cette page n’existe plus.</h1><p>Le portail reste accessible par ses quatre parcours principaux.</p><div class="actions"><a class="button" href="{url('fr')}">Accueil</a><a class="button ghost" href="{url('fr','craft')}">Atelier</a><a class="button ghost" href="{url('fr','books')}">Livres</a><a class="button ghost" href="{url('fr','research')}">Recherche</a></div><p><a href="{url('en')}">English homepage</a></p></main><footer><strong>LUX FEROX</strong><a href="{url('fr','craft/contact')}">Contact</a></footer></body></html>''',encoding='utf-8')
-(out/'index.html').write_text(public_facade.gateway(base,url,motto,versioned('style.css').split('=')[1],public_semantics.gateway_graph(base,person,config,org)),encoding='utf-8')
+(out/'index.html').write_text(public_facade.gateway(base,url,versioned('style.css').split('=')[1],public_semantics.gateway_graph(base,person,config,org)),encoding='utf-8')
 for f in ['catalogue.json','portal.json','craft.json','craft-history.json','research.json','notes.json']:(out/f).write_bytes((root/f).read_bytes())
 (out/'llms.txt').write_text('# Lux Ferox\n\nIndependent bilingual portal by François Mathieu: craft heritage, bibliography, independent research and experimental software. Public data only. Published book records link to external distributors; the site has no checkout. Research records distinguish author-reported findings from independent verification. Software test results are not empirical validation. Use the technical library for approved PDFs and the data manifest for integrity, not authenticity. The full human-readable entry points are below.\n\n## Human-readable sections\n\n- [FR — Atelier et patrimoine]('+url('fr','craft')+')\n- [EN — Craft heritage]('+url('en','craft')+')\n- [FR — Publications]('+url('fr','research/publications')+')\n- [EN — Publications]('+url('en','research/publications')+')\n- [FR — Bibliothèque]('+url('fr','library')+')\n- [EN — Library]('+url('en','library')+')\n- [FR — MINERS evidence]('+url('fr','miners')+')\n- [EN — MINERS evidence]('+url('en','miners')+')\n\n- [FR — Assistant documentaire]('+url('fr','ai/assistant')+')\n- [EN — Documentary assistant]('+url('en','ai/assistant')+')\n- [FR — Explorateur]('+url('fr','ai/explorer')+')\n- [EN — Explorer]('+url('en','ai/explorer')+')\n\n## Machine-readable resources\n\n- [Catalogue]('+base+'catalogue.json)\n- [Portal]('+base+'portal.json)\n- [Editorial notes]('+base+'notes.json)\n- [Digital laboratory results]('+base+'lab-results.json)\n- [Digital laboratory source]('+base+'lab-cases.py)\n- [Craft heritage and directory]('+base+'craft.json)\n- [Craft history dossiers]('+base+'craft-history.json)\n- [Portfolio heritage records]('+base+'craft-portfolio.json)\n- [Public professional profile]('+base+'craft-profile.json)\n- [Living heritage dossiers]('+base+'craft-living-heritage.json)\n- [Living heritage structural audit]('+base+'craft-heritage-audit.json)\n- [Discovery index]('+base+'discovery.json)\n- [Research register]('+base+'research.json)\n- [Library catalogue]('+base+'library.json)\n- [Public cross-domain index]('+base+'public-index.json)\n- [Extractive assistant corpus]('+base+'assistant-corpus.json)\n- [Data integrity manifest]('+base+'data-manifest.json)\n- [FR]('+url('fr')+')\n- [EN]('+url('en')+')\n',encoding='utf-8')
 for l in langs:
@@ -426,6 +484,7 @@ for name in home_art:
  path='assets/home-fr/'+name
  assert (out/path).read_bytes()==(root/path).read_bytes(),path
  release_paths.append(path)
+release_paths.extend(home_assets)
 for book in data['books']:
  for l in langs:
   path=book.get('_published_covers',{}).get(l)

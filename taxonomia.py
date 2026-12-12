@@ -25,37 +25,39 @@ def validate(data):
 def entry_route(slug):
     return "craft/"+slug+("/atelier" if slug == "whipmaking" else "")
 
-def card(l,t,d,local,entry=True):
+def card(l,t,d,local,entry=True,image=""):
     slug=t["slug"]
     route=entry_route(slug) if entry else "craft/"+slug
-    label=tr(l,"Pratique et patrimoine","Practice and heritage") if scope(slug)=="practice" else tr(l,"Dossier documentaire","Documentary dossier")
-    return f'<article class="card" data-taxonomia-topic="{h(slug)}"><span class="kicker">{h(label)}</span><h3><a href="{h(local(d,l+"/"+route))}">{h(t["title"][l])}</a></h3><p>{h(t["description"][l])}</p></article>'
+    description=t["description"][l]
+    if slug=="sculpture":
+        description=tr(l,"Modelage, taille directe et travail des volumes.","Modelling, direct carving and the shaping of volumes.")
+    elif slug=="automata-robotics":
+        description=tr(l,"L’histoire des automates, de la mécanique de précision à la robotique contemporaine.","The history of automata, from precision mechanisms to contemporary robotics.")
+    title=t["title"][l]
+    if slug=="metalwork":
+        title=tr(l,"Forge, taillanderie et coutellerie","Forging, toolmaking and knifemaking")
+    return f'<article class="card" data-taxonomia-topic="{h(slug)}">{image}<h3><a href="{h(local(d,l+"/"+route))}">{h(title)}</a></h3><p>{h(description)}</p></article>'
 
-def group(l,data,d,local,kind):
+def home(l,data,d,local,images):
     validate(data)
-    if kind=="practice":
-        title=tr(l,"Métiers pratiqués et patrimoine professionnel","Practised crafts and professional heritage")
-        note=tr(l,"Domaines du parcours déclaré de François Mathieu et réalisations documentées. Cette sélection ne constitue pas un catalogue de prestations disponibles.","Areas of François Mathieu’s self-reported professional background and documented works. This selection is not a catalogue of available services.")
-    else:
-        title=tr(l,"Disciplines documentées, matériaux et techniques","Documented disciplines, materials and technology")
-        note=tr(l,"Dossiers historiques et techniques étudiés dans le cadre du portail. Ils ne constituent ni une revendication de pratique professionnelle ni une offre de prestations.","Historical and technical reference dossiers studied by the portal. They do not claim professional practice or offer services.")
-    cards="".join(card(l,t,d,local) for t in data["trades"] if scope(t["slug"])==kind)
-    return f'<section class="section" id="taxonomia-{kind}" data-taxonomia-group="{kind}"><h2>{h(title)}</h2><p>{h(note)}</p><div class="grid">{cards}</div></section>'
-
-def home(l,data,d,local):
-    return group(l,data,d,local,"practice")+group(l,data,d,local,"documentary")
+    practice="".join(card(l,t,d,local,image=images.get(t["slug"],"")) for t in data["trades"] if scope(t["slug"])=="practice")
+    documentary="".join(card(l,t,d,local) for t in data["trades"] if scope(t["slug"])=="documentary")
+    title=tr(l,"Les métiers de l’atelier","Workshop crafts")
+    dossiers=tr(l,"Dossiers sur le patrimoine technique","Technical heritage dossiers")
+    return (f'<section class="section" id="taxonomia-practice" data-taxonomia-group="practice"><h2>{title}</h2><div class="grid">{practice}</div></section>'
+            f'<section class="section" id="taxonomia-documentary" data-taxonomia-group="documentary"><h2>{dossiers}</h2><div class="grid">{documentary}</div></section>')
 
 def scope_note(l,slug,d,local):
     kind=scope(slug)
     if kind=="practice":
-        note=tr(l,"Métier du parcours déclaré : cette page associe pratique artisanale et documentation patrimoniale, sans présumer de prestations disponibles.","Self-reported practice: this page combines craft practice and heritage documentation without implying available services.")
+        note=tr(l,"Je présente ici ma pratique du métier et son histoire.","Here I share my craft practice and the history behind it.")
         route="craft/profile"
         label=tr(l,"Parcours professionnel","Professional background")
     else:
-        note=tr(l,"Discipline documentée : ce dossier relève du patrimoine technique et de la recherche documentaire, non d'une activité artisanale professionnelle revendiquée.","Documented discipline: this dossier concerns technical heritage and documentary research, not a claimed professional craft activity.")
+        note=tr(l,"Ce dossier retrace l’histoire et les techniques d’une discipline étudiée dans ma recherche documentaire.","This dossier traces the history and techniques of a discipline I study through documentary research.")
         route="technology"
         label=tr(l,"Projets technologiques du portail","Technology projects on the portal")
-    return f'<p class="scope-note" data-taxonomia-scope="{kind}">{h(note)} <a href="{h(local(d,l+"/"+route))}">{h(label)} ↗</a></p>'
+    return f'<p class="scope-note" data-taxonomia-scope="{kind}">{h(note)} <a href="{h(local(d,l+"/"+route))}">{h(label)}</a></p>'
 
 def related(l,slug,data,d,local,relations):
     """Reuse established thematic relations, with explicit scope for every target."""
