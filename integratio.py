@@ -34,7 +34,8 @@ def audit(out):
     out=Path(out)
     css=(out/"style.css").read_text(encoding="utf-8")
     assets=set(re.findall(r'url\(["\x27]?(assets/[^"\x27)]+)',css))
-    assert len(assets)==22,("CSS asset inventory",len(assets))
+    banners={"assets/home-fr/card-"+name+".webp" for name in ("ateliers","livres","recherche","technologies","archives","a-propos")}
+    assert banners <= assets,("Missing section banners",sorted(banners-assets))
     expected={"materia":10,"ornamentum":6,"anatomia":9,"finishes":3}
     size=0
     for family,count in expected.items():
@@ -68,6 +69,6 @@ def audit(out):
         assert 'class="scientia-table"' in lab,l
         for route in ("books","notes","about"):
             page=(out/l/route/"index.html").read_text(encoding="utf-8")
-            assert 'class="codex-folio"' in page,(l,route)
+            assert 'class="portal-breadcrumb"' in page,(l,route)
     print(f"PASS: INTEGRATIO {sum(expected.values())} SVG resources, {size} bytes, {len(assets)} CSS references, {anchors} folio anchors, {images} direct image links across {pages} pages.")
     print("PASS: four SCIENTIA visualizations per language; static audit only, not a browser visual test.")

@@ -38,25 +38,25 @@ const indirect={
    try{
     await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8774/')?route.continue():route.abort());
     await page.goto('http://127.0.0.1:8774/'+lang+'/');
-    // PERFECTIO: exercise both generated homepages, not a mockup.
+    // Exercise both generated homepages at narrow, medium and wide widths.
     {
      const originalViewport=page.viewportSize();
-     const dims=[320,390,768,1024,1440,1920];
+     const dims=[320,390,768,820,1024,1440,1920];
      await page.emulateMedia({reducedMotion:'reduce'});
      for(const width of dims){
       await page.setViewportSize({width,height:900});
       await page.evaluate(()=>window.scrollTo(0,0));
       const layout=await page.evaluate(()=>{
        const el=document.documentElement;
-       const cards=[...document.querySelectorAll('.home-fr-card-illustration')];
+       const cards=[...document.querySelectorAll('[data-public-path] img')];
        const covers=[...document.querySelectorAll('.home-fr-book-cover')];
        return {width:el.clientWidth,scroll:el.scrollWidth,cards:cards.length,covers:covers.length,
-        emblem:document.querySelectorAll('.home-fr-emblem').length,
-        fold:document.querySelector('.home-fr-dialogue-fold').open,
-        ratios:cards.map(img=>{const r=img.parentElement.getBoundingClientRect();return r.width/r.height;}),
+        emblem:document.querySelectorAll('.portal-brand img').length,
+        fold:document.querySelector('[data-oculus-fold]').open,
+        ratios:cards.map(img=>{const r=img.getBoundingClientRect();return r.width/r.height;}),
         nav:[...document.querySelectorAll('#lf-primary-navigation a')].length};
       });
-      assert.equal(layout.cards,6);
+      assert.equal(layout.cards,4);
       assert.equal(layout.covers,4);
       assert.equal(layout.emblem,1);
       assert.equal(layout.fold,false);
@@ -65,26 +65,31 @@ const indirect={
       assert.ok(layout.ratios.every(x=>Number.isFinite(x)&&Math.abs(x-1.5)<.05),'PERFECTIO image ratio '+width+' '+layout.ratios);
      }
      await page.setViewportSize({width:1440,height:900});
-     for(const img of await page.locator('.home-fr-emblem,.home-fr-card-illustration,.home-fr-book-cover').all()){
+     for(const img of await page.locator('.portal-brand img,[data-public-path] img,.home-fr-book-cover').all()){
       await img.scrollIntoViewIfNeeded();
       const asset=await img.evaluate(async e=>{await e.decode();return {w:e.naturalWidth,h:e.naturalHeight};});
       assert.ok(asset.w>0&&asset.h>0);
      }
-     const anecdote=page.locator('.home-fr-anecdote'),summary=anecdote.locator('summary');
+     assert.doesNotMatch(await page.locator('main').textContent(),/Une aquila égarée|A lost aquila/);
+     await page.goto('http://127.0.0.1:8774/'+lang+'/about/');
+     const anecdote=page.locator('#heraldry details'),summary=anecdote.locator('summary');
      assert.match(await summary.textContent(),lang==='fr'?/Une aquila égarée/:/A lost aquila/);
      assert.equal(await anecdote.evaluate(e=>e.open),false);
      await summary.focus();await summary.press('Enter');
      assert.equal(await anecdote.evaluate(e=>e.open),true);
      assert.match(await anecdote.textContent(),lang==='fr'?/emblème des légions romaines en forme d’aigle/:/eagle-shaped standard of a Roman legion/);
      await summary.press('Enter');assert.equal(await anecdote.evaluate(e=>e.open),false);
+     await page.goto('http://127.0.0.1:8774/'+lang+'/');
      await page.setViewportSize(originalViewport||{width:1280,height:720});
      await page.evaluate(()=>window.scrollTo(0,0));
-     console.log('PERFECTIO_BROWSER_PASS',lang,dims.join(','),'six cards, four covers, emblem, eleven navigation links, aquila keyboard disclosure, decoded images');
+     console.log('PERFECTIO_BROWSER_PASS',lang,dims.join(','),'four pillars, four covers, emblem, eleven navigation links, aquila keyboard disclosure on About, decoded images');
     }
     const search=page.locator('[data-quaestio]');
     {
      assert.equal(await search.count(),1);
      const query=search.locator('#quaestio-query'),submit=search.locator('button[type="submit"]');
+     assert.equal(await query.isVisible(),false);
+     await page.locator('.portal-search > summary').click();
      await query.waitFor({state:'visible'});
      assert.equal(await page.evaluate(l=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('/quaestio-'+l+'.json')).length,lang),0);
      for(const [q,route] of (lang==='fr'?[['DÆMON','books/daemon/'],['9798190125627','books/blood-to-spectacle/'],['forge','craft/'],['MINERS','miners/']]:[['DÆMON','books/daemon/'],['9798148526896','books/daemon/'],['9798190375145','books/blood-to-spectacle/'],['MINERS','miners/']])){
@@ -104,12 +109,12 @@ const indirect={
     }
     const form=page.locator('[data-oculus-form]');
     {
-     const fold=page.locator('.home-fr-dialogue-fold');
+     const fold=page.locator('[data-oculus-fold]');
      const summary=fold.locator(':scope > summary');
      assert.equal(await fold.count(),1);
      assert.equal(await fold.evaluate(el=>el.open),false);
      assert.equal(await form.isVisible(),false);
-     const optionalPaths=['/catalogue.json','/data-manifest.json','/consummatio/release.json','/consummatio/manifest.json','/expansio/memory/cards.json','/expansio/memory/manifest.json'];
+     const optionalPaths=['/catalogue.json','/data-manifest.json','/consummatio/release.json','/consummatio/manifest.json','/expansio/memory/cards.json','/expansio/memory/manifest.json','/master/oculus-preview.jpg','/vox/manifest.json'];
      assert.deepEqual(await page.evaluate(paths=>performance.getEntriesByType('resource').map(e=>new URL(e.name).pathname).filter(p=>paths.includes(p)),optionalPaths),[]);
      await summary.focus();
      await summary.press('Enter');
@@ -125,7 +130,17 @@ const indirect={
      assert.equal(await fold.evaluate(el=>el.open),true);
      assert.equal(await form.locator('input').inputValue(),'OCULUS disclosure persistence');
      assert.equal(await page.locator('[data-oculus-model]').count(),1);
-     assert.equal(await fold.locator('[data-oculus-model],[data-oculus-activate],[data-oculus-toggle],[data-oculus-speak]').count(),0);
+     const media=fold.locator('[data-oculus-media]'),mediaSummary=media.locator(':scope > summary');
+     const activate=media.locator('[data-oculus-activate]');
+     await activate.waitFor({state:'attached'});
+     assert.equal(await activate.isVisible(),false);
+     await mediaSummary.click();
+     assert.equal(await activate.isVisible(),true);
+     await activate.press('Escape');
+     assert.equal(await media.evaluate(el=>el.open),false);
+     assert.equal(await mediaSummary.evaluate(el=>el===document.activeElement),true);
+     assert.equal(await fold.evaluate(el=>el.open),true);
+     await fold.locator('[data-remote-options] > summary').click();
     }
     await form.waitFor({state:'visible',timeout:30000});
     for(const [q,level,re] of [...cases,...indirect[lang]]){

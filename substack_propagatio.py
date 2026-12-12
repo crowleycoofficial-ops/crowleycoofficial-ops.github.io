@@ -65,9 +65,26 @@ def cards(l,rows,d,local,limit=None):
     rows=recent(rows)
     if limit is not None:rows=rows[:limit]
     return '<ul>'+''.join(f'<li><a href="{h(local(d,l+"/"+x["route"]))}">{editorial_language.title_markup(x)}</a> <span class="muted">{h(x["date"])}</span> · {editorial_language.label(l,x)}<p>{h(x["description"])}</p></li>' for x in rows)+'</ul>'
-def latest(l,rows,d,local):
-    if not rows:return ""
-    return f'<section class="section"><h2>{"Derniers articles" if l=="fr" else "Latest publications"}</h2>'+cards(l,rows,d,local,3)+f'<p><a class="button ghost" href="{h(local(d,l+"/"+ROOT))}">{"Toutes les publications" if l=="fr" else "All publications"}</a></p></section>'
+# Editorial fiction stays available in Substack's complete archive and feed.
+HOME_FICTION = {'substack-4d283ef1a22281c1db99'}  # Thanquol et la Malepierre miraculeuse
+
+
+def latest(l,rows,d,local,follow_link):
+    local_rows = [x for x in recent(rows)
+                  if x['id'] not in HOME_FICTION and editorial_language.body_language(x)[0] == l][:3]
+    items = []
+    for x in local_rows:
+        href = h(local(d,l+'/'+x['route']))
+        day = h(x['date'])
+        published = f'<time datetime="{day}">{day}</time>' if day else ''
+        items.append(f'<li><a href="{href}">{editorial_language.title_markup(x)}</a>{published}</li>')
+    heading = "Articles de François Mathieu" if l=="fr" else "Articles by François Mathieu"
+    archive = "Tous les articles" if l=="fr" else "All articles"
+    return (f'<section class="section home-section" aria-labelledby="home-articles-title">'
+            f'<h2 id="home-articles-title">{heading}</h2><ul class="home-article-list">{"".join(items)}</ul>'
+            f'<div class="actions"><a class="button ghost" href="{h(local(d,l+"/"+ROOT))}">{archive}</a>'
+            f'{follow_link}</div></section>')
+
 def reciprocal(l,rows,d,local,slug):
     matched=[x for x in rows if slug in x["related_books"]]
     if not matched:return ""

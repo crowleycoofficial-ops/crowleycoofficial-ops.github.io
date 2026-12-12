@@ -152,6 +152,16 @@ function highlightExcerpt(node,excerpt,span){
   const fr=document.documentElement.lang==='fr',lang=fr?'fr':'en';
   const form=el.querySelector('[data-oculus-form]'),input=form.querySelector('input'),submit=form.querySelector('button'),state=el.querySelector('[data-oculus-guide-state]'),out=el.querySelector('[data-oculus-answer]'),read=el.querySelector('[data-oculus-read-answer]');
   const tr=(a,b)=>fr?a:b;
+  const panel=el.closest('[data-oculus]');
+  const fold=el.closest('[data-oculus-fold]');
+  fold?.addEventListener('keydown',event=>{
+   if(event.key!=='Escape'||event.defaultPrevented)return;
+   const control=event.target.closest('details[open]');
+   if(!control||!fold.contains(control))return;
+   event.preventDefault();
+   control.open=false;
+   control.querySelector(':scope > summary').focus();
+  });
   let records,last=null,epoch=0,corpusPromise=null,latestQuestion='';const session=createSession(),cognition=root.OculusCognition,context=cognition?.create();
   const remote=root.OculusRemote?.mount(el,lang);
   // Neural mode is independent of the local dispatcher and its ranking.
@@ -159,8 +169,9 @@ function highlightExcerpt(node,excerpt,span){
   const staticHelp=el.querySelector('[data-limen-static]');
   const clear=el.querySelector('[data-oculus-clear]');
   const denseButton=el.querySelector('[data-oculus-dense]'),denseOut=el.querySelector('[data-oculus-dense-result]');
+  const denseDisclosure=el.querySelector('#oculus-dense-disclosure');
   let denseWorker=null,denseEpoch=0;
-  function stopDense(){denseEpoch++;if(denseWorker){denseWorker.terminate();denseWorker=null;}if(denseOut)denseOut.replaceChildren();if(denseButton){denseButton.hidden=true;denseButton.disabled=false;}}
+  function stopDense(){denseEpoch++;if(denseWorker){denseWorker.terminate();denseWorker=null;}if(denseOut)denseOut.replaceChildren();if(denseButton){denseButton.hidden=true;denseButton.disabled=false;}if(denseDisclosure)denseDisclosure.hidden=true;}
   clear?.addEventListener('click',()=>{remote?.reset();epoch++;out.setAttribute('aria-busy','false');state.textContent=tr('Contexte effacé · guide disponible','Context cleared · guide available');stopDense();if(context)cognition.reset(context);session.last=null;session.counts=Object.create(null);last=null;latestQuestion='';input.value='';out.replaceChildren();read.hidden=true;delete el.dataset.oculusState;delete el.dataset.oculusCapability;input.focus();});
   let consoleData;
   const loadConsole=()=>consoleData??(consoleData=root.OculusConsole?.load().catch(()=>({release:null,cards:[]}))??Promise.resolve({release:null,cards:[]}));
@@ -229,9 +240,10 @@ function highlightExcerpt(node,excerpt,span){
    const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
    if(hash!==record.sha256)throw Error('Integrity mismatch');
    records=catalogue(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),lang);
-   state.textContent=tr('CANAL OUVERT · catalogue vérifié','CHANNEL OPEN · catalogue verified');
+   state.textContent='';
+   if(remote)el.querySelector('[data-remote-options]').hidden=false;
    form.hidden=false;submit.disabled=false;if(clear)clear.hidden=false;if(staticHelp)staticHelp.hidden=true;remote?.offer(input.value.trim());
-  }catch{state.textContent=tr('Catalogue indisponible ou intégrité non vérifiée. Les liens directs restent accessibles.','Catalogue unavailable or integrity not verified. Direct links remain available.');return;}
+  }catch{state.textContent=tr('La recherche locale est indisponible. Vous pouvez parcourir les liens ci-dessous.','Local search is unavailable. You can browse the links below.');return;}
   form.addEventListener('submit',async event=>{
    event.preventDefault();const raw=input.value.trim();if(!raw)return;
    const plan=context?cognition.analyze(context,raw,lang):null,q=plan?.q??raw;
@@ -249,7 +261,7 @@ function highlightExcerpt(node,excerpt,span){
    }):{text:tr('Orchestrateur indisponible. Les liens directs restent accessibles.','Dispatcher unavailable. Direct links remain available.'),state:'unavailable',links:[],clip:null,capability:'unavailable',evidence:[]});
    if(request!==epoch||!response)return;
    last=proof?proof.finalize(response,lang):response;latestQuestion=q;if(context)cognition.remember(context,q,last);out.replaceChildren();
-   if(denseButton){const d=denseRecords();denseButton.hidden=!!protectedQuery||!(d.manifest&&d.vectors&&d.corpus)||['greeting','thanks','farewell','repeat'].includes(last.state);}
+   if(denseButton){const d=denseRecords();denseButton.hidden=!!protectedQuery||!(d.manifest&&d.vectors&&d.corpus)||['greeting','thanks','farewell','repeat'].includes(last.state);if(denseDisclosure)denseDisclosure.hidden=denseButton.hidden;}
    el.dataset.oculusState=last.state;el.dataset.oculusCapability=last.capability;el.dataset.oculusProof=last.proofLevel||'';
    const p=document.createElement('p');p.textContent=last.text;out.append(p);
    if(last.links.length){const ul=document.createElement('ul');for(const r of last.links){const li=document.createElement('li'),a=document.createElement('a');a.textContent=r.title;a.href=r.path;li.append(a);ul.append(li);}out.append(ul);}
@@ -270,22 +282,20 @@ function highlightExcerpt(node,excerpt,span){
     if(c.sources.length){const details=document.createElement('details'),summary=document.createElement('summary');summary.textContent=tr('Sources associées','Associated sources');details.append(summary);for(const s of c.sources){const link=document.createElement('a');link.href=s.url;link.textContent=s.title;const p=document.createElement('p');p.append(link);details.append(p);}article.append(details);}
     out.append(article);
    }
-   read.hidden=!last.clip||el.closest('[data-oculus]').dataset.oculusVoiceReady!=='true';
+   read.hidden=!last.clip||panel.dataset.oculusVoiceReady!=='true';
    out.setAttribute('aria-busy','false');state.textContent=tr('Réponse disponible · guide local','Answer available · local guide');
    // Do not change the independent neural offer from local search results.
   });
-  el.closest('[data-oculus]').addEventListener('oculus-voice-ready',()=>{if(last?.clip)read.hidden=false;});
+  panel.addEventListener('oculus-voice-ready',()=>{if(last?.clip)read.hidden=false;});
   read.addEventListener('click',()=>{
    if(!last?.clip)return;
-   const panel=el.closest('[data-oculus]');
    panel.dispatchEvent(new CustomEvent('oculus-read',{detail:{text:last.text,clip:last.clip}}));
   });
  }
  for(const el of document.querySelectorAll('[data-oculus-dialogue]')){
-  const fold=el.closest('details.home-fr-dialogue-fold');
+  const fold=el.closest('details[data-oculus-fold]');
   if(!fold||fold.open){mount(el);continue;}
   const state=el.querySelector('[data-oculus-guide-state]');
-  if(state)state.textContent=document.documentElement.lang==='fr'?'Ouvrir le dialogue pour charger le catalogue.':'Open the dialogue to load the catalogue.';
   const activate=()=>{
    if(!fold.open)return;
    fold.removeEventListener('toggle',activate);

@@ -6,17 +6,15 @@ PRIMARY = (
     ('craft', 'Atelier', 'Workshop'),
     ('books', 'Livres', 'Books'),
     ('research', 'Recherche', 'Research'),
+    ('technology','Technologies','Technology'),
 )
 GROUPS = (
-    ('Technologies', 'Technology', (
-        ('technology','Projets et IA','Projects and AI'),
-        ('miners','MINERS · recherche documentaire','MINERS · documentary research'),
-    )),
     ('Ressources', 'Resources', (
         ('library','Bibliothèque','Library'),
         ('notes','Notes scientifiques','Research notes'),
-        ('news','Actualités / Observatory','News / Observatory'),
-        ('ai','Outils et données pour IA','AI tools and data'),
+        ('news','Observatory','Observatory'),
+        ('miners','MINERS · recherche documentaire','MINERS · documentary research'),
+        ('craft/contact','Contact','Contact'),
         ('archives','Archives','Archives'),
         ('about','À propos de l’auteur','About the author'),
     )),
@@ -79,4 +77,4 @@ def audit(out,urls,base):
                 expected=os.path.relpath(out/l/target,page.parent)+'/'
                 assert expected in p.hrefs,(l,route,target,expected)
             count+=1
-    print(f'PASS: NAVIGATIO five entries, 11 destinations, {count} representative bilingual pages.')
+    print(f'PASS: NAVIGATIO four pillars and resources, 11 destinations, {count} representative bilingual pages.')

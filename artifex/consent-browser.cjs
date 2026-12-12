@@ -33,8 +33,12 @@ module.exports=async function consent(browser,base){
    const input=page.locator('#oculus-question'),memory=page.locator('[data-remote-memory]'),preview=page.locator('[data-remote-history-preview]'),clear=page.locator('[data-remote-memory-clear]');
    const qs=lang==='fr'?['Qu’est-ce qu’un triangle ?','Qu’est-ce qu’un carré ?','Qu’est-ce qu’un cercle ?','Qu’est-ce qu’un rectangle ?','Qu’est-ce qu’un losange ?']:['What is a triangle?','What is a square?','What is a circle?','What is a rectangle?','What is a rhombus?'];
    await input.fill(qs[0]);
+   assert.equal(await memory.isVisible(),false);
+   assert.equal(calls.length,0);
+   await page.locator('[data-remote-options] > summary').click();
    assert.equal(await memory.isChecked(),false);
    assert.equal(await page.locator('#oculus-remote-disclosure').isVisible(),true);
+   assert.equal(calls.length,0);
    assert.equal(await page.locator('#oculus-memory-disclosure').isVisible(),true);
    assert.equal(await clear.isVisible(),false);
    // Typing, local search and selecting memory must not contact the gateway.
@@ -46,6 +50,7 @@ module.exports=async function consent(browser,base){
     await page.locator(selector).click();
     await page.waitForFunction(()=>document.querySelector('[data-remote-status]').textContent.match(/Réponse disponible|Answer available/));
     assert.equal(posts.length,before+1);
+    assert.match(await page.locator('[data-remote-result] p').first().textContent(),/générée par IA|AI-generated/);
     const sent=posts.at(-1);assert.equal(sent.body.question,question);assert.equal(sent.body.consent,true);
     return sent;
    }

@@ -33,17 +33,29 @@ module.exports=async function ergonomie(browser,base){
    const query=scope.locator('[data-book-query]'),reset=scope.locator('[data-book-reset]'),count=scope.locator('[data-book-count]');
    const total=await scope.locator('.book-card').count();
    assert.ok(total>0);
-   await query.focus();await page.keyboard.type('daemon');
-   assert.ok(await scope.locator('.book-card:visible').count()>0);
-   await query.fill('zzzznoresultszzzz');
-   assert.equal(await scope.locator('.book-card:visible').count(),0);
-   assert.match(await count.textContent(),lang==='fr'?/Aucun ouvrage/:/No matching books/);
-   await reset.focus();await page.keyboard.press('Enter');
-   assert.equal(await scope.locator('.book-card:visible').count(),total);
-   assert.equal(await query.inputValue(),'');
-   assert.equal(await query.evaluate(e=>document.activeElement===e),true);
-   assert.equal(await count.getAttribute('role'),'status');
-   assert.equal(await query.evaluate(e=>getComputedStyle(e).outlineStyle),'solid');
+   if(total>=8){
+    await query.focus();await page.keyboard.type('daemon');
+    assert.ok(await scope.locator('.book-card:visible').count()>0);
+    await query.fill('zzzznoresultszzzz');
+    assert.equal(await scope.locator('.book-card:visible').count(),0);
+    assert.match(await count.textContent(),lang==='fr'?/Aucun ouvrage/:/No matching books/);
+    await reset.focus();await page.keyboard.press('Enter');
+    assert.equal(await scope.locator('.book-card:visible').count(),total);
+    assert.equal(await query.inputValue(),'');
+    assert.equal(await query.evaluate(e=>document.activeElement===e),true);
+    assert.equal(await count.getAttribute('role'),'status');
+    assert.equal(await query.evaluate(e=>getComputedStyle(e).outlineStyle),'solid');
+   }else{
+    assert.equal(await query.count(),0);
+   }
+   const card=scope.locator('.book-card').first();
+   const titleLink=card.locator('h3 a');
+   assert.equal(await card.locator('.button').count(),1);
+   const detail=new URL(await titleLink.getAttribute('href'),page.url()).href;
+   await titleLink.focus();
+   assert.equal(await titleLink.evaluate(e=>getComputedStyle(e).outlineStyle),'solid');
+   await Promise.all([page.waitForURL(detail),page.keyboard.press('Enter')]);
+   assert.ok(await page.locator('#editions .edition-card').count()>0);
    const toggle=page.locator('.lf-nav-toggle'),nav=page.locator('#lf-primary-navigation');
    await toggle.focus();await page.keyboard.press('Enter');
    assert.equal(await toggle.getAttribute('aria-expanded'),'true');

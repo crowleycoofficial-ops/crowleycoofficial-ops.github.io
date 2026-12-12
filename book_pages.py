@@ -7,6 +7,8 @@ from zipfile import ZipFile
 from datetime import date
 from html import escape as h
 
+CATALOGUE_FILTER_THRESHOLD = 8
+
 def valid_isbn(isbn):
     return len(isbn)==13 and isbn.isdigit() and sum(int(c)*(1 if i%2==0 else 3) for i,c in enumerate(isbn))%10==0
 
@@ -77,10 +79,30 @@ def render_catalogue(l,books,d,local):
         if b.get('subtitle'): name+=' — '+b['subtitle'][l]
         target=h(local(d,l+'/books/'+b['slug']))
         themes=' · '.join(b.get('themes',{}).get(l,[]))
-        label=(('Publication · ' if fr else 'Published · ')+display_date(l,b['release']['date'])) if b.get('release') else 'FR / EN'
+        label = display_date(l, b['release']['date']) if b.get('release') else ''
         cover=cover_markup(l,b,l,d,local)
-        cards.append(f'<article class="card book-card">{cover}<span class="kicker">{h(label)}</span><h2><a href="{target}">{h(name)}</a></h2><p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p><a class="button ghost" href="{target}">{"Découvrir le livre" if fr else "Explore the book"} ↗</a>{conversio.purchase(l,b,"catalogue")}</article>')
-    return f'<section class="section" data-book-catalogue><h2>{"Catalogue éditorial" if fr else "Editorial catalogue"}</h2><p>{len(books)} {"ouvrages · éditions françaises et anglaises" if fr else "works · French and English editions"}</p><div data-book-controls hidden><label for="book-query">{"Filtrer les ouvrages" if fr else "Filter books"}</label><input id="book-query" type="search" placeholder="{"Titre ou thème" if fr else "Title or subject"}" aria-controls="book-results" data-book-query><button type="button" class="button ghost" data-book-reset>{"Effacer le filtre" if fr else "Clear filter"}</button><p role="status" aria-atomic="true" data-book-count>{len(books)} {"ouvrages affichés" if fr else "books displayed"}</p></div><div class="grid book-grid" id="book-results">{"".join(cards)}</div></section>'
+        date_markup = f'<p class="kicker">{h(label)}</p>' if label else ''
+        action = conversio.purchase(l, b, "catalogue", limit=1)
+        if not action:
+            action = f'<a class="button ghost" href="{target}">{"Voir les éditions" if fr else "View editions"}</a>'
+        cards.append(
+            f'<article class="card book-card">{cover}{date_markup}'
+            f'<h3><a href="{target}">{h(name)}</a></h3>'
+            f'<p>{h(b["description"][l])}</p><p class="muted">{h(themes)}</p>{action}</article>'
+        )
+    controls = ''
+    if len(books) >= CATALOGUE_FILTER_THRESHOLD:
+        controls = (
+            f'<div data-book-controls hidden><label for="book-query">{"Filtrer les ouvrages" if fr else "Filter books"}</label>'
+            f'<input id="book-query" type="search" placeholder="{"Titre ou thème" if fr else "Title or subject"}" aria-controls="book-results" data-book-query>'
+            f'<button type="button" class="button ghost" data-book-reset>{"Effacer le filtre" if fr else "Clear filter"}</button>'
+            f'<p role="status" aria-atomic="true" data-book-count>{len(books)} {"ouvrages affichés" if fr else "books displayed"}</p></div>'
+        )
+    return (
+        f'<section class="section" data-book-catalogue><h2>{"Catalogue éditorial" if fr else "Editorial catalogue"}</h2>'
+        f'<p>{"Éditions en français et en anglais" if fr else "French and English editions"}</p>'
+        f'{controls}<div class="grid book-grid" id="book-results">{"".join(cards)}</div></section>'
+    )
 
 def render_book(l,b,d,local,url,identity):
     fr=l=='fr'; s='books/'+b['slug']; workid=url('fr',s)+'#work'
@@ -88,9 +110,8 @@ def render_book(l,b,d,local,url,identity):
     if b.get('subtitle'): title+=' — '+b['subtitle'][l]
     body=''
     if any(e.get('amazon') for _,e in edition_rows(b)) or b.get('unassigned_amazon'):
-        label="Choisir une édition et voir les liens Amazon" if fr else "Choose an edition and view Amazon links"
-        scope="Achat auprès du vendeur externe ; prix et disponibilité sur sa fiche." if fr else "Purchase from the external seller; price and availability on its listing."
-        body=f'<section class="section" data-book-purchase><a class="button" href="#editions">{h(label)} ↗</a>{conversio.purchase(l,b,"book")}<p class="muted">{h(scope)}</p></section>'
+        label = "Voir les éditions" if fr else "View editions"
+        body = f'<section class="section" data-book-purchase><a class="button" href="#editions">{h(label)}</a></section>'
     body+=f'<section class="section"><h2>{"Présentation" if fr else "Overview"}</h2><p>{h(b.get("overview",b["description"])[l])}</p>'
     if b.get('themes'):
         body+=f'<h3>{"Thèmes" if fr else "Subjects"}</h3><ul>'+''.join(f'<li>{h(t)}</li>' for t in b['themes'][l])+'</ul>'
@@ -99,11 +120,6 @@ def render_book(l,b,d,local,url,identity):
     if b.get('audience'):
         body+=f'<h3>{"À qui s’adresse cet ouvrage ?" if fr else "Who is this book for?"}</h3><p>{h(b["audience"][l])}</p>'
     body+='</section>'
-    if b.get('editorial_notes'):
-        body+=f'<section class="section"><h2>{"Repères de lecture et contexte" if fr else "Reading context and background"}</h2><p class="muted">{"Présentation éditoriale originale du portail, non extraite du livre." if fr else "Original editorial background for the website, not a book excerpt."}</p>'
-        for note in b['editorial_notes']:
-            body+=f'<h3>{h(note["title"][l])}</h3><p>{h(note["text"][l])}</p>'
-        body+='</section>'
     body+=f'<section class="section" id="editions"><h2>{"Éditions et liens de lecture" if fr else "Editions and reading links"}</h2><div class="grid">'
     eds=[]
     for el,e in edition_rows(b):
@@ -129,21 +145,22 @@ def render_book(l,b,d,local,url,identity):
         links=[]
         if e.get('amazon'):
             action=({'paperback':'Commander le broché sur Amazon','kindle':'Lire sur Kindle via Amazon'} if fr else {'paperback':'Order paperback on Amazon','kindle':'Read on Kindle via Amazon'}).get(fmt,'Voir sur Amazon' if fr else 'View on Amazon')
-            links.append(f'<a class="button" href="{h(e["amazon"])}">{h(action)} ({el.upper()}) ↗</a>')
+            links.append(conversio.purchase_link(el, b, "book", fmt or "edition", e["amazon"], f"{action} ({el.upper()})", "button"))
             if e.get('isbn_evidence',{}).get('commercial_listing_verified') is True:
                 record['sameAs']=[e['amazon']]
         for i,g in enumerate(e.get('goodreads',[]),1):
             links.append(f'<a class="button ghost" href="{h(g)}">Goodreads{(" "+str(i)) if len(e["goodreads"])>1 else ""} ↗</a>')
         if not links:
             links.append('<p class="muted">'+('Liens par langue à confirmer.' if fr else 'Language-specific links pending confirmation.')+'</p>')
-        details=(f'<p>ISBN-13 : {h(isbn)}</p>' if isbn else '')+(f'<p>ASIN : {h(asin)}</p>' if asin else '')
+        details=(f'<p>ISBN-13&nbsp;: {h(isbn)}</p>' if isbn else '')+(f'<p>ASIN&nbsp;: {h(asin)}</p>' if asin else '')
         if isbn and e.get('isbn_status'):
             evidence=e.get('isbn_evidence',{})
             confirmed=e['isbn_status']=='isbn_verified_commercial'
-            label=(('ISBN corroboré par un catalogue tiers.' if fr else 'ISBN corroborated by a third-party catalogue.') if confirmed else ('ISBN déclaré par l’auteur.' if fr else 'Author-supplied ISBN.'))
-            details+=f'<p class="muted">{h(label)}</p>'
+            label=(('ISBN corroboré par un catalogue tiers.' if fr else 'ISBN corroborated by a third-party catalogue.') if confirmed else ('Source de l’ISBN : données bibliographiques de François Mathieu.' if fr else 'ISBN source: François Mathieu’s bibliographic records.'))
+            provenance=f'<p class="muted">{h(label)}</p>'
             if confirmed and evidence.get('evidence_url'):
-                details+=f'<p><a href="{h(evidence["evidence_url"])}">{"Notice bibliographique" if fr else "Bibliographic record"} ↗</a></p>'
+                provenance+=f'<p><a href="{h(evidence["evidence_url"])}">{"Notice bibliographique" if fr else "Bibliographic record"} ↗</a></p>'
+            details+=f'<details><summary>{"Source de l’identifiant" if fr else "Identifier source"}</summary>{provenance}</details>'
         if e.get('publication_date'):
             details+=f'<p>{h(display_date(l,e["publication_date"]))}</p>'
         if e.get('pages'):
@@ -162,7 +179,7 @@ def render_book(l,b,d,local,url,identity):
             if path:
                 record['image']=url('fr').removesuffix('fr/')+path
         eds.append(record)
-        body+=f'<article class="card edition-card">{cover}<span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3>{h(name)}</h3>{details}<div class="actions">{"".join(links)}</div></article>'
+        body+=f'<article class="card edition-card">{cover}<span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3 lang="{el}">{h(name)}</h3>{details}<div class="actions">{"".join(links)}</div></article>'
     body+='</div>'
     if b.get('unassigned_amazon'):
         body+=f'<h3>{"Brochés : fiches Amazon confirmées par KDP" if fr else "Paperbacks: Amazon listings confirmed by KDP"}</h3><p class="muted">'+('Les deux liens sont confirmés ; leur correspondance avec les langues et les ISBN reste à vérifier. Les fiches Kindle ne sont pas encore référencées ici.' if fr else 'Both links are confirmed; their language and ISBN mapping remains to be verified. Kindle listing identifiers are not yet included.')+'</p><div class="actions">'
@@ -170,17 +187,22 @@ def render_book(l,b,d,local,url,identity):
             assert re.fullmatch(r'[A-Z0-9]{10}',a['asin'])
             body+=f'<a class="button" href="{h(a["url"])}">Amazon · {h(a["asin"])} ↗</a>'
         body+='</div>'
-    if b.get('cover_note'):
-        body+=f'<p class="muted">{h(b["cover_note"][l])}</p>'
-    if b.get('metadata_source'):
-        body+=f'<p class="muted">{h(b["metadata_source"][l])}</p>'
+    sources = [b[key][l] for key in ('cover_note', 'metadata_source') if b.get(key)]
+    if sources:
+        label = "Sources bibliographiques et iconographiques" if fr else "Bibliographic and cover sources"
+        body += f'<details><summary>{h(label)}</summary>' + ''.join(f'<p>{h(source)}</p>' for source in sources) + '</details>'
     body+='</section>'
+    if b.get('editorial_notes'):
+        body+=f'<section class="section"><h2>{"Repères de lecture" if fr else "Reading guide"}</h2><p class="muted">{"Ces notes de lecture accompagnent le livre." if fr else "These reading notes accompany the book."}</p>'
+        for note in b['editorial_notes']:
+            body+=f'<h3>{h(note["title"][l])}</h3><p>{h(note["text"][l])}</p>'
+        body+='</section>'
     if b.get('related') or b.get('internal'):
         body+=f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><ul>'
         for a in b.get('related',[]):
             body+=f'<li><a href="{h(a["url"])}">{h(a["title"][l])} ↗</a></li>'
         for a in b.get('internal',[]):
-            body+=f'<li><a href="{h(local(d,l+"/"+a["route"]))}">{h(a["title"][l])} ↗</a></li>'
+            body+=f'<li><a href="{h(local(d,l+"/"+a["route"]))}">{h(a["title"][l])}</a></li>'
         body+='</ul></section>'
     body+=f'<p><a class="button ghost" href="{h(local(d,l+"/books"))}">{"Retour au catalogue" if fr else "Back to catalogue"}</a></p>'
     schema={'@type':'Book','@id':workid,'name':b['title']['fr'],'alternateName':b['title']['en'],'author':{'@id':identity},'description':b['description'][l],'workExample':eds}

@@ -99,11 +99,11 @@ def reading(l,s,body):
         return body
     for pos,value in reversed(edits):
         body=body[:pos]+value+body[pos:]
-    title="Dans ce folio" if l=="fr" else "In this folio"
+    title="Dans cette page" if l=="fr" else "On this page"
     nav=f'<aside class="codex-margin"><nav class="codex-index" aria-label="{title}"><p class="kicker">{title}</p><ol>{"".join(items)}</ol></nav></aside>'
     # Put the index after the introductory title, before the document sections.
     start=body.find("</section>")
-    if not body.startswith('<section class="intro">') or start<0:
+    if not body.startswith('<section class="intro"') or start<0:
         return body
     start+=len("</section>")
     return body[:start]+f'<div class="codex-spread">{nav}<div class="codex-reading">'+body[start:]+'</div></div>'

@@ -106,7 +106,25 @@ def publish(root,out):
     print("ARCHIVA_PUBLICA:",len(data["sources"]),"reference-only sources")
     return data
 def render(lang,data,d,local):
-    h=lambda s:escape(str(s),quote=True)
-    fr=lang=="fr"
-    items="".join('<li><a rel="noopener noreferrer" href="'+h(x["url"])+'">'+h(x["institution"])+' — '+h(x["label"][lang])+'</a></li>' for x in data["sources"])
-    return '<section class="section"><h2>ARCHIVA PUBLICA</h2><p>'+("Répertoire de sources institutionnelles et bibliographiques. Aucun document n’est automatiquement importé ; les droits doivent être vérifiés individuellement." if fr else "Institutional and bibliographic source directory. No documents are imported automatically; rights require individual review.")+'</p><ul>'+items+'</ul><p><a href="'+h(local(d,"archiva-publica-sources.json"))+'">JSON</a></p></section>'
+    from research_pages import filter_panel
+    fr=lang=='fr'
+    kinds={
+        'catalogue':('Catalogue','Catalogue'),
+        'bibliographic-reference':('Référence bibliographique','Bibliographic reference'),
+        'access-guidance':('Modalités d’accès','Access guidance'),
+        'reuse-guidance':('Conditions de réutilisation','Reuse guidance'),
+    }
+    items=[]
+    for record in data['sources']:
+        kind=record['kind']
+        label=escape(record['label'][lang])
+        institution=escape(record['institution'])
+        href=escape(record['url'],quote=True)
+        items.append(f'<article class="discovery-record" data-kind="{escape(kind,quote=True)}">'
+                     f'<p><a rel="noopener noreferrer" href="{href}">{institution} · {label}</a></p></article>')
+    title='Sources institutionnelles et bibliographiques' if fr else 'Institutional and bibliographic sources'
+    description=('Ce répertoire indique où consulter les collections et les références. Les droits se vérifient document par document.' if fr else 'This directory shows where to find collections and references. Check the rights for each document.')
+    filters=[(kind,labels[0 if fr else 1]) for kind,labels in kinds.items() if any(r['kind']==kind for r in data['sources'])]
+    path=escape(local(d,'archiva-publica-sources.json'),quote=True)
+    return (f'<section class="section" aria-labelledby="archive-sources"><h2 id="archive-sources">{title}</h2><p>{description}</p>'
+            +filter_panel(lang,items,filters,'Type')+f'<p><a href="{path}">{"Répertoire JSON" if fr else "JSON directory"}</a></p></section>')

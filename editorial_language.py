@@ -136,8 +136,9 @@ def label(l, record):
     names = {"fr": ("français", "French"), "en": ("anglais", "English")}
     if body != "und":
         language = names[body][0 if fr else 1]
-        qualifier = ("langue estimée" if fr else "estimated language") if basis == "automatic-estimate" else ("langue déclarée" if fr else "declared language")
-        text = f"Original en {language} · {qualifier}" if fr else f"Original in {language} · {qualifier}"
+        text = f"Original en {language}" if fr else f"Original in {language}"
+        if basis == "automatic-estimate":
+            text += " · langue estimée" if fr else " · estimated language"
         code = body
     elif title != "und":
         language = names[title][0 if fr else 1]
@@ -154,12 +155,11 @@ def intro(l, record, row, by_url):
     counterpart = by_url.get(RELATED_ORIGINAL.get(record.get("url")))
     related = ""
     if counterpart:
-        name = "Article associé par le titre (équivalence non vérifiée)" if l == "fr" else "Related article by title (equivalence unverified)"
-        related = f'<p data-related-original><span>{h(name)} : </span><a href="../{h(counterpart["id"])}/">{title_markup(counterpart)}</a></p>'
+        name = "Article au titre apparenté" if l == "fr" else "Article with a related title"
+        related = f'<p data-related-original><span>{h(name)} · </span><a href="../{h(counterpart["id"])}/">{title_markup(counterpart)}</a></p>'
     return (f'<section class="intro"><span class="kicker">LUX FEROX / {interface}</span>'
-            f'<p class="scope-note" data-original-language>{label(l,row)} · '
-            + ("Version originale conservée ; traduction non annoncée." if l == "fr" else "Original text preserved; no translation is claimed.")
-            + f'</p><h1>{title_markup(record)}</h1><p>Substack · François Mathieu</p>{related}</section>')
+            f'<p class="scope-note" data-original-language>{label(l,row)}</p>'
+            f'<h1>{title_markup(record)}</h1><p>Substack · François Mathieu</p>{related}</section>')
 
 class Links(HTMLParser):
     def __init__(self):

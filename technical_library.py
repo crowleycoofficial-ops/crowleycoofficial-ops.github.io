@@ -179,22 +179,35 @@ def render(l, local, d):
     def h(s): return escape(str(s), quote=True)
     root = h(local(d, ASSET))
     manifest = h(local(d, 'data-manifest.json'))
-    upload = REPO + '/upload/main/library-input'
     return f'''<section class="section" data-technical-library data-root="{root}" data-manifest="{manifest}">
-    <span class="kicker">LF / TECHNICAL ARCHIVE / 0.8</span>
     <h2>{tr("Fonds documentaire technique","Technical document collection")}</h2>
     <p>{tr("PDF autorisés à la publication et notices. Empreintes SHA-256, éditions, provenance et pagination physique. Les dérivés ne modifient jamais les sources.","Publication-cleared PDFs and records. SHA-256, editions, provenance and physical page numbers. Derivatives never modify sources.")}</p>
     <p data-library-status role="status">{tr("Chargement de l’index…","Loading index…")}</p>
     <label for="lf-library-query">{tr("Rechercher dans les notices","Search records")}</label>
     <input id="lf-library-query" type="search" placeholder="{tr("Titre, auteur, édition, provenance…","Title, author, edition, provenance…")}">
     <div data-library-results class="grid"></div>
+    <button type="button" class="button ghost" data-library-more hidden>{tr("Afficher plus de notices","Show more records")}</button>
+    <noscript><p>{tr("Consultez les notices et les références dans le catalogue ci-dessus.","Browse records and references in the catalogue above.")}</p></noscript>
     <section class="section" data-document-panel hidden>
       <h3 data-document-title></h3><p data-document-status role="status"></p>
       <label for="lf-page-query">{tr("Rechercher un terme dans ce document","Find a term in this document")}</label>
       <input id="lf-page-query" type="search">
       <ol data-page-results></ol>
     </section>
-    <details class="section"><summary>{tr("Administration / préparation d’un lot","Administration / prepare a batch")}</summary>
+    <p class="muted">{tr("Recherche lexicale. Modèles sémantiques et interprétation générative non connectés. L’OCR peut introduire des erreurs : consulter la page originale.","Lexical search. Semantic models and generative interpretation are not connected. OCR can introduce errors: consult the original page.")}</p>
+    <script defer src="{h(local(d, ASSET+'/browser.js'))}"></script>
+    </section>'''
+
+
+def render_batch(l, local, d):
+    fr = l == 'fr'
+    def tr(a,b): return a if fr else b
+    def h(s): return escape(str(s), quote=True)
+    root = h(local(d, ASSET))
+    manifest = h(local(d, 'data-manifest.json'))
+    upload = REPO + '/upload/main/library-input'
+    return f'''<section data-technical-library data-root="{root}" data-manifest="{manifest}">
+    <details class="section"><summary>{tr("Contrôler un lot de PDF dans le navigateur","Check a PDF batch in your browser")}</summary>
       <p>{tr("Les fichiers sélectionnés restent dans le navigateur. Ne déposez jamais d’articles tiers, de brouillons ou de fichiers privés dans ce dépôt public. Seuls les ouvrages de l’auteur et les documents officiels publics examinés et autorisés sont admissibles. Vérifiez les droits et les données personnelles avant le dépôt.","Selected files remain in the browser. Never upload third-party articles, drafts or private files to this public repository. Only the author's own works and reviewed, authorized public official records are eligible. Review rights and personal data before upload.")}</p>
       <label for="lf-files">{tr("Sélection multiple de PDF","Select multiple PDFs")}</label>
       <input id="lf-files" type="file" accept=".pdf,application/pdf" multiple>
@@ -203,6 +216,5 @@ def render(l, local, d):
       <a class="button ghost" href="{h(upload)}">{tr("Déposer via GitHub","Upload via GitHub")} ↗</a>
       <a class="button ghost" href="{h(REPO+'/blob/main/LIBRARY.md')}">{tr("Guide et métadonnées","Guide and metadata")} ↗</a>
     </details>
-    <p class="muted">{tr("Recherche lexicale. Modèles sémantiques et interprétation générative non connectés. L’OCR peut introduire des erreurs : consulter la page originale.","Lexical search. Semantic models and generative interpretation are not connected. OCR can introduce errors: consult the original page.")}</p>
     <script defer src="{h(local(d, ASSET+'/browser.js'))}"></script>
     </section>'''
