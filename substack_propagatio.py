@@ -43,11 +43,16 @@ def publish(out,base,rows):
         ET.SubElement(item,"title").text=x["title"]
         ET.SubElement(item,"link").text=link
         ET.SubElement(item,"guid",isPermaLink="true").text=original
-        ET.SubElement(item,"description").text=x["description"] or x["title"]
+        erratum=x.get("erratum")
+        description=erratum["text"]["fr"] if erratum else x["description"] or x["title"]
+        ET.SubElement(item,"description").text=description
         if x["date"]:ET.SubElement(item,"{"+DC+"}date").text=x["date"]
         for k in x["topics"]:ET.SubElement(item,"category").text=substack_index.TOPICS[k][1]
         entry=dict(id=original,url=link,external_url=original,title=x["title"],content_text=x["description"] or x["title"],tags=[substack_index.TOPICS[k][1] for k in x["topics"]],_lux_ferox={"publication_date":x["date"],"date_precision":"day" if x["date"] else "unknown","coverage":x["coverage"],"en_url":article_url(base,"en",x)})
         if x.get("language") not in (None,"","und"):entry["language"]=x["language"]
+        if erratum:
+            entry["_lux_ferox"]["erratum"]=erratum
+            entry["content_text"]=erratum["text"]["en"] if x.get("language")=="en" else description
         feed["items"].append(entry)
     ET.ElementTree(rss).write(out/"substack-rss.xml",encoding="utf-8",xml_declaration=True)
     (out/"substack-feed.json").write_text(json.dumps(feed,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

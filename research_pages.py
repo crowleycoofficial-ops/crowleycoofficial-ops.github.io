@@ -100,7 +100,10 @@ def make_public_index(out,r,idx,data):
         if p['kind']=='article':
             entries.append(dict(id=p['anchor'],kind='history',title=p['title'],description=p['body'],route='craft/'+p['trade'],anchor=p['anchor']))
     for x in data.get('substack',[]):
-        entries.append(dict(id=x['id'],kind='note',title={'fr':x['title'],'en':x['title']},description={'fr':x['description'] or x['title'],'en':x['description'] or x['title']},route='notes/substack/'+x['id'],anchor='',source=x['url']))
+        erratum=x.get('erratum')
+        description=erratum['text'] if erratum else {l:x['description'] or x['title'] for l in ('fr','en')}
+        anchor='erratum-'+erratum['id'] if erratum else ''
+        entries.append(dict(id=x['id'],kind='note',title={'fr':x['title'],'en':x['title']},description=description,route='notes/substack/'+x['id'],anchor=anchor,source=x['url']))
     public=dict(schema_version='1.0',corpus_version=idx['corpus_version'],entries=entries)
     (out/'public-index.json').write_text(json.dumps(public,ensure_ascii=False,indent=2),encoding='utf-8')
     return public
@@ -191,9 +194,32 @@ def render(l,s,r,public,local,d):
     if s=='ai/data':
         files=['catalogue.json','portal.json','craft.json','craft-history.json','discovery.json','research.json','public-index.json','assistant-corpus.json','library.json','data-manifest.json','llms.txt','notes.json','lab-results.json','lab-cases.py','craft-portfolio.json','craft-profile.json','craft-living-heritage.json','craft-heritage-audit.json']
         rows=''.join(f'<li><a href="{h(local(d,x))}">{h(x)}</a></li>' for x in files)
-        msg=('Le portail expose des fichiers statiques en lecture seule. Le manifeste SHA-256 permet de comparer les octets téléchargés à ceux du registre publié ; il ne constitue pas une signature ni une attestation d’identité. Aucun MCP, modèle hébergé ou service d’exécution distant n’est disponible.' if fr else 'The portal exposes read-only static files. The SHA-256 manifest compares downloaded bytes with published records; it is neither a signature nor an identity attestation. No MCP, hosted model or remote execution service is available.')
+        msg=('Le portail expose des fichiers statiques en lecture seule. Le manifeste SHA-256 permet de comparer les octets téléchargés à ceux du registre publié ; il ne constitue pas une signature ni une attestation d’identité. Cette interface de données ne fournit ni MCP ni endpoint d’inférence. Le mode distant facultatif d’OCULUS est présenté sur l’accueil.' if fr else 'The portal exposes read-only static files. The SHA-256 manifest compares downloaded bytes with published records; it is neither a signature nor an identity attestation. This data interface provides no MCP or inference endpoint. The home page describes OCULUS’s optional remote mode.')
         return f'<section class="section"><p class="scope-note">{h(msg)}</p><ul>{rows}</ul><h2>{"Vérification locale" if fr else "Local verification"}</h2><pre><code>sha256sum research.json</code></pre><p>{"Comparer le résultat au champ sha256 dans data-manifest.json." if fr else "Compare the result with the sha256 field in data-manifest.json."}</p></section>'
     raise ValueError(s)
+def oculus_modes(lang,d,local):
+    fr=lang=='fr'
+    modes=(
+        ('Portail statique','Static portal',
+         'Les pages et registres sont publiés en lecture seule.',
+         'Pages and registers are published as read-only files.'),
+        ('Recherche extractive locale','Local extractive search',
+         'L’assistant documentaire classe le corpus public et restitue des extraits dans le navigateur.',
+         'The documentary assistant ranks the public corpus and returns excerpts in the browser.'),
+        ('Similarité sémantique locale','Local semantic similarity',
+         'La similarité est facultative et dépend de la disponibilité du modèle et de l’index compatibles.',
+         'Similarity is optional and depends on a compatible model and index being available.'),
+        ('Inférence distante facultative','Optional remote inference',
+         'La configuration du portail prévoit Groq (GPT-OSS-120B) via la passerelle Cloudflare. Une configuration ne garantit ni l’accès au fournisseur ni le succès d’une requête. Le guide vérifie l’état du service et demande une action explicite avant un envoi.',
+         'The portal is configured to use Groq (GPT-OSS-120B) through the Cloudflare gateway. Configuration alone establishes neither provider access nor request success. The guide checks service status and requires an explicit action before submission.'),
+    )
+    items=''.join(f'<dt>{h(a if fr else b)}</dt><dd>{h(c if fr else e)}</dd>' for a,b,c,e in modes)
+    guide=h(local(d,lang)+'#oculus-guide')
+    privacy=h(local(d,lang+'/privacy'))
+    return (f'<section class="section"><h2>{"Modes d’OCULUS" if fr else "OCULUS modes"}</h2><dl>{items}</dl>'
+            f'<p><a href="{guide}">{"Ouvrir OCULUS" if fr else "Open OCULUS"}</a> · '
+            f'<a href="{privacy}">{"Flux de données et confidentialité" if fr else "Data flows and privacy"}</a></p></section>')
+
 def filter_panel(l,parts,filters,label):
     fr=l=='fr'
     opts='<option value="">'+('Tout' if fr else 'All')+'</option>'+''.join(f'<option value="{h(k)}">{h(v)}</option>' for k,v in filters)

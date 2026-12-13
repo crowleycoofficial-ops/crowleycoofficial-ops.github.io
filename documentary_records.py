@@ -39,7 +39,7 @@ def document_metadata(passages, language_by_route):
         # The source record may be a notice, not the underlying publication.
         if route.startswith('notes/substack/'):
             language = language_by_route.get(route) or 'und'
-            p['language_scope'] = language
+            p['language_scope'] = 'bilingual-fields' if p['anchor'].startswith('erratum-') else language
             p['document_id'] = route
             p['text_scope'] = 'original-text' if p['kind']=='substack' else 'metadata'
         else:

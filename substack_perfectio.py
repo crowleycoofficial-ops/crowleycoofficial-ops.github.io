@@ -35,7 +35,13 @@ def audit(root,out,bodies):
         assert x["status"]=="author-editorial-unreviewed"
         assert x["reference_count"]==len(row["references"])
         parts=by_route[row["route"]]
-        expected=substack_index.chunks(row["text"])
+        erratum=row.get("erratum")
+        expected=[] if erratum else substack_index.chunks(row["text"])
+        if erratum:
+            assert row["assistant_scope"]=="correction-only"
+            correction=next(p for p in passages if p["id"]==ident)
+            assert correction["text"]==erratum["text"] and correction["sources"]==erratum["sources"]
+            assert correction["anchor"]=="erratum-"+erratum["id"]
         assert [p["text"]["fr"] for p in parts]==expected
         assert [p["text"]["en"] for p in parts]==expected
         assert all(p["sources"]==[{"title":"Substack — original","url":row["url"]}] for p in parts)
@@ -48,6 +54,8 @@ def audit(root,out,bodies):
         for l in ("fr","en"):
             html=(out/l/row["route"]/"index.html").read_text(encoding="utf-8")
             assert ('class="substack-article"' in html)==(ident in bodies)
+            if erratum:
+                assert 'id="erratum-'+erratum["id"]+'"' in html
     bib=load(out,"substack-bibliotheca.json")
     validate_graph(bib["nodes"],bib["edges"],"from","to")
     graph=load(out,"substack-convergentia.json")

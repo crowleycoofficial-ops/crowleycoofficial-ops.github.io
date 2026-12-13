@@ -34,6 +34,8 @@ def build(rows,research,books,bibliotheca,pdf_index,passages):
         add(x["id"],"article",x["title"],"substack",x["route"],source=x["url"],identifiers=["url:"+hashlib.sha256(x["url"].encode()).hexdigest()],coverage=x["coverage"])
         records[x["id"]]["oculus_passages"]=count[x["route"]]
         records[x["id"]]["topics"]=x["topics"]
+        if erratum:=x.get("erratum"):
+            records[x["id"]]["erratum"]=erratum
         records[x["id"]]["miners_exchange_id"]=x["id"]
     for p in research["publications"]:
         key="publication:"+p["id"]; ident=doi_id(p.get("doi")); loc=bib.identifier(p["source"])
