@@ -13,7 +13,8 @@ FILES = (
     "substack-bibliotheca.json", "substack-convergentia.json",
     "quaestio-fr.json", "quaestio-en.json",
 )
-OPTIONAL = ("site-release.json", "substack.json", "substack-feed.json", "substack-rss.xml", "public-index.json")
+OPTIONAL = ("site-release.json", "substack.json", "substack-feed.json", "substack-rss.xml", "public-index.json",
+            "episteme/ledger.json", "episteme/manifest.json")
 MANIFEST = "lf.memoria.documentary.v1"
 SHADOW = "ontology-shadow.json"
 
@@ -116,6 +117,19 @@ def assess(files, guards):
         link = convergence.get(article_id, {})
         if link.get("route") != route or link.get("source") != original.get("url"):
             issues.append({"code": "provenance_missing", "id": article_id, "artefact": "substack-convergentia.json"})
+    ledger_name, ledger_manifest = "episteme/ledger.json", "episteme/manifest.json"
+    if ledger_name in files or ledger_manifest in files:
+        ensure(ledger_name in files and ledger_manifest in files, "Paquet EPISTEME incomplet")
+        ledger = json.loads(files[ledger_name])
+        manifest = json.loads(files[ledger_manifest])
+        ensure(manifest["sha256"] == sha(files[ledger_name]) and manifest["bytes"] == len(files[ledger_name]),
+               "Manifeste EPISTEME incohérent")
+        previous = None
+        for seq, event in enumerate(ledger["events"], 1):
+            ensure(event["seq"] == seq and event["previous_event_sha256"] == previous
+                   and event["event_sha256"] == event_hash(event), "Chaîne EPISTEME invalide")
+            previous = event["event_sha256"]
+        ensure(ledger["head_sha256"] == manifest["head_sha256"] == previous, "Tête EPISTEME incohérente")
     if SHADOW in files:
         shadow = json.loads(files[SHADOW])
         ensure(shadow["schema"] == "lf.ontologia.shadow.v1", "Format ONTOLOGIA inconnu")
@@ -287,6 +301,8 @@ class Store:
         target.mkdir(parents=False, exist_ok=False)
         # A restore without this final receipt is visibly incomplete.
         for name, raw in files.items():
-            atomic_write(target / name, raw)
+            file = target / name
+            file.parent.mkdir(parents=True, exist_ok=True)
+            atomic_write(file, raw)
         atomic_write(target / "MEMORIA-RESTORE.json", canonical({"snapshot": snapshot, "scope": "offline", "files": manifest["files"]}))
         return {"snapshot": snapshot, "files": len(files), "destination": str(target)}
