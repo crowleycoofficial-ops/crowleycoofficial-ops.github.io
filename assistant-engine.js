@@ -142,7 +142,10 @@ function searchFlat(index,question,kind='',limit=4,options={}){
   // If only title/other language matched, do not claim a precise supporting sentence.
   const units=x.d.units;
   const start=Math.max(0,best.i-1),end=Math.min(units.length-1,best.i+1);
-  const from=units[start]?.start??0,to=units[end]?.end??x.d.body.length;
+  // A short editorial correction is atomic: its qualification may be in the last sentence.
+  const completeCorrection=x.d.p.kind==='note'&&x.d.p.anchor?.startsWith('erratum-')&&x.d.body.length<=900;
+  const from=completeCorrection?0:(units[start]?.start??0);
+  const to=completeCorrection?x.d.body.length:(units[end]?.end??x.d.body.length);
   const excerpt=x.d.body.slice(from,to);
   const focus=best.score>0?{start:units[best.i].start,end:units[best.i].end}:null;
   results.push({p:x.d.p,excerpt,span:{start:from,end:to,focus},score:x.score,vectorScore:x.vector,rrfScore:x.fused,matched:x.matched,coverage:x.coverage});
