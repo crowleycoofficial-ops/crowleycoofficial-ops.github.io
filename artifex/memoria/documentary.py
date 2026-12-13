@@ -49,12 +49,21 @@ def guards_for(files):
     """Reuse the bilingual SYNCHRONIA notices as the minimum editorial guard."""
     corpus = json.loads(files["assistant-corpus.json"])["passages"]
     by_id = index(corpus, "id")
-    return {
+    guards = {
         article_id: {"route": by_id[article_id]["route"], "anchor": "erratum-" + erratum["id"],
                      "text": erratum["text"], "sources": erratum["sources"]}
         for article_id, erratum in ERRATA.items()
         if article_id in by_id
     }
+    if SHADOW in files:
+        for case in json.loads(files[SHADOW])["cases"]:
+            ident = case["notice_pointer"]["id"]
+            if ident in guards:
+                guards[ident]["historical_quotes"] = sorted({
+                    segment["archival_quote"] for segment in case["segments"]
+                    if segment["claim"] == case["claim"]
+                })
+    return guards
 
 
 def assess(files, guards):
@@ -77,7 +86,7 @@ def assess(files, guards):
         ensure(guard["route"] == route and guard["text"] == erratum["text"]
                and guard["sources"] == erratum["sources"], f"Référence corrective incohérente : {article_id}")
         passage = active.get(article_id, {})
-        if any(passage.get(field) != value for field, value in guard.items()):
+        if any(passage.get(field) != guard[field] for field in ("route", "anchor", "text", "sources")):
             issues.append({"code": "correction_changed", "id": article_id, "artefact": "assistant-corpus.json"})
         if any(row["route"] == route and (row["id"] != article_id or row["anchor"] != guard["anchor"])
                for row in corpus):
@@ -90,6 +99,14 @@ def assess(files, guards):
             if any(row.get("anchor") not in ("", guard["anchor"]) or row["text"] != guard["text"][lang]
                    for row in same_route):
                 issues.append({"code": "unreviewed_index_entry", "id": article_id, "artefact": f"quaestio-{lang}.json"})
+        for quote in guard.get("historical_quotes", ()):
+            normalized = " ".join(quote.casefold().split())
+            ensure(normalized, "Citation obsolète vide")
+            for name, entries in [("assistant-corpus.json", [text for row in corpus for text in row["text"].values()]),
+                                  *[(f"quaestio-{lang}.json", [row["text"] for row in rows])
+                                    for lang, rows in indexes.items()]]:
+                if any(normalized in " ".join(text.casefold().split()) for text in entries):
+                    issues.append({"code": "known_obsolete_quote_present", "id": article_id, "artefact": name})
         original = archived.get(article_id, {})
         provenance = miners.get(article_id, {})
         if not isinstance(original.get("text"), str) or sha(original["text"].encode()) != provenance.get("text_sha256"):
@@ -213,6 +230,13 @@ class Store:
             ensure(self.head() == expected_head, "Tête modifiée depuis la lecture")
             history = self.history()
             if kind == "capture":
+                if history:
+                    previous = self.manifest(history[-1]["snapshot"])["guards"]
+                    for ident, old in previous.items():
+                        guards[ident]["historical_quotes"] = sorted(set(guards[ident].get("historical_quotes", ()))
+                                                                    | set(old.get("historical_quotes", ())))
+                    report = assess(files, guards)
+                    ensure(not report["issues"], "Capture refusée : " + json.dumps(report["issues"], ensure_ascii=False))
                 snapshot = self.put(canonical({"schema": MANIFEST, "release": release,
                                                "files": {name: self.put(raw) for name, raw in files.items()},
                                                "guards": guards, "report": report}))
@@ -220,12 +244,24 @@ class Store:
                 ensure(any(event["snapshot"] == snapshot for event in history), "Capture hors du journal")
                 manifest = self.manifest(snapshot)
                 restored = {name: self.get(digest) for name, digest in manifest["files"].items()}
-                ensure(not assess(restored, manifest["guards"])["issues"], "Retour documentaire incompatible")
+                guards = manifest["guards"]
+                current = self.manifest(history[-1]["snapshot"])["guards"]
+                for ident, guard in current.items():
+                    ensure(ident in guards and set(guard.get("historical_quotes", ())) <=
+                           set(guards[ident].get("historical_quotes", ())),
+                           "Retour documentaire incompatible : perte de protections")
+                ensure(not assess(restored, guards)["issues"], "Retour documentaire incompatible")
             event = {"seq": len(history) + 1, "type": kind, "snapshot": snapshot, "previous": expected_head}
+            if kind == "simulation":
+                ensure(snapshot == history[-1]["snapshot"], "Simulation hors de la capture courante")
+                event["report"] = self.put(canonical(report))
             event["event_sha256"] = event_hash(event)
             head = self.put(canonical(event))
             atomic_write(self.ref, (head + "\n").encode())
             return {"head": head, "snapshot": snapshot, "event": event}
+
+    def record_simulation(self, snapshot, report, expected_head):
+        return self._record("simulation", expected_head, snapshot=snapshot, report=report)
 
     def rollback(self, snapshot, expected_head):
         return self._record("rollback", expected_head, snapshot=snapshot)
@@ -237,6 +273,9 @@ class Store:
             manifest = self.manifest(snapshot)
             for digest in manifest["files"].values():
                 self.get(digest)
+        for event in events:
+            if "report" in event:
+                self.get(event["report"])
         return {"head": trusted_head, "events": len(events), "snapshots": len({x["snapshot"] for x in events})}
 
     def restore(self, snapshot, target):
