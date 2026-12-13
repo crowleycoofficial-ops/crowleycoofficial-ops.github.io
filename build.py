@@ -18,6 +18,7 @@ import substack_pages
 import editorial_language
 import substack_full
 import substack_index
+import substack_errata
 import substack_media
 import substack_bibliotheca
 import substack_convergentia
@@ -63,6 +64,9 @@ notes=note_pages.load(root,data['books'])
 data['notes']=notes['notes']
 substack=substack_pages.load(root)
 substack_bodies=substack_full.load(root,substack)
+for article in substack:
+ if erratum:=substack_errata.ERRATA.get(article['id']):
+  article['erratum']=erratum
 data['substack']=substack
 substack_pages.publish(out,substack)
 identity=base+'#author'; person=public_semantics.person(base,author); org=public_semantics.organization(base,author,config)
@@ -234,7 +238,7 @@ for l in langs:
   elif s=='notes':body+=f'<p><a class="button" href="{h(local(d,l+"/notes/lab"))}">{"Laboratoire numérique" if fr else "Digital lab"}</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack"))}">Substack ↗</a></p>'+note_pages.render_index(l,notes,data['books'],d,local)
   elif s=='library':body+=library_pages.render(l,library_index,craft,local,d)+technical_library.render(l,local,d)
   elif s=='ai':
-   body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div><p class="muted">'+('Assistant documentaire extractif disponible. MCP et modèle génératif non connectés. Aucun envoi de question.' if fr else 'Extractive documentary assistant available. MCP and generative model not connected. Questions are not transmitted.')+'</p></section>'
+   body+=research_pages.hub(l,s,research,local,d)+'<section class="section"><div class="grid">'+''.join(f'<article class="card"><span class="kicker">PUBLIC / READ ONLY</span><h2><a href="{local(d,path)}">{label}</a></h2><p>{desc}</p></article>' for path,label,desc in [('catalogue.json','Catalogue JSON','Bibliographic metadata / Métadonnées bibliographiques'),('llms.txt','llms.txt','Resource index / Index des ressources'),('sitemap.xml','Sitemap XML','Public pages / Pages publiques'),('portal.json','Portal JSON','Identity and navigation / Identité et navigation'),('craft.json','Craft JSON','Museum references and artisan directory / Notices et annuaire'),('craft-history.json','Craft history JSON','Historical dossiers and sources / Dossiers historiques et sources'),('discovery.json','Discovery JSON','Public document index / Index documentaire')])+'</div></section>'+research_pages.oculus_modes(l,d,local)
   elif s=='research':body+=research_pages.overview(l,research,author,d,local)
   elif s=='technology':body+=public_facade.technology_intro(l,d,local)+public_facade.glossary(l,d,local)+research_pages.hub(l,s,research,local,d)+taxonomia.technology(l,craft,d,local)
   elif s=='about':body=intro(l,'François Mathieu',x['description'][l])+humanitas_identity.render(l,d,local,author,config,data['books'])
@@ -337,6 +341,10 @@ for l in langs:
   title=article['title']; desc=substack_pages.description(article)
   schema={'@type':'WebPage','name':title,'url':url(l,s),'inLanguage':l,'mainEntity':{'@type':'BlogPosting','headline':title,'url':article['url'],'author':{'@id':identity}}}
   if article['date']:schema['mainEntity']['datePublished']=article['date']
+  if erratum:=article.get('erratum'):
+   desc=erratum['text'][l]
+   schema['mainEntity']['correction']={'@type':'CorrectionComment','text':desc,'datePublished':erratum['date'],
+    'url':url(l,s)+'#erratum-'+erratum['id'],'citation':[source['url'] for source in erratum['sources']]}
   schema['mainEntity']['keywords']=[substack_index.TOPICS[k][0 if fr else 1] for k in row['topics']]
   schema['mainEntity']['mentions']=[{'@type':'CreativeWork','url':ref['url']} for ref in row['references'] if ref['kind'] in ('doi','zenodo','ssrn','arxiv')]
   schema['relatedLink']=[url(l,'notes/substack/bibliotheca'),*[url(l,'books/'+slug) for slug in row['related_books']]]

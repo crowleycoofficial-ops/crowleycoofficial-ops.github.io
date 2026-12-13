@@ -77,12 +77,18 @@ def build(records,bodies,research,books):
                          status="author-editorial-unreviewed",coverage="full-text" if x["id"] in bodies else "metadata",
                          text=text,images=images,references=[reference(u) for u in links],
                          related_books=related,matched_publications=sorted(set(direct))))
+        if erratum:=x.get("erratum"):
+            rows[-1].update(erratum=erratum,text_scope="historical-original",assistant_scope="correction-only")
     return rows
 def publish(out,rows):
     base=dict(schema="lf.substack.corpus.v1",source="https://francoismathieu.substack.com",scope="Author editorial documents; not independently verified evidence.",topics={k:{"fr":v[0],"en":v[1]} for k,v in TOPICS.items()})
     (out/"substack-corpus.json").write_text(json.dumps(dict(base,articles=rows),ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     # MINERS exchange contains bibliographic metadata, provenance and content hashes, not promoted evidence.
     records=[dict(id=x["id"],source=x["url"],title=x["title"],date=x["date"],topics=x["topics"],coverage=x["coverage"],text_sha256=hashlib.sha256(x["text"].encode()).hexdigest() if x["coverage"]=="full-text" else None,reference_count=len(x["references"]),status=x["status"],evidence_scope="editorial-only") for x in rows]
+    for row, record in zip(rows,records):
+        if erratum:=row.get("erratum"):
+            record["erratum"]=erratum
+            record["text_scope"]=row["text_scope"]
     (out/"substack-miners.json").write_text(json.dumps(dict(schema="lf.miners.editorial.v1",source=base["source"],records=records),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 def render_index(l,rows,d,local):
     fr=l=="fr"
@@ -90,7 +96,8 @@ def render_index(l,rows,d,local):
     cards=[]
     for x in rows:
         labels=" · ".join(TOPICS[k][0 if fr else 1] for k in x["topics"])
-        cards.append(f'<article class="card" data-editorial-id="{x["id"]}" data-topics="{h(" ".join(x["topics"]))}"><span class="kicker">{h(x["date"])} · {h(labels)}</span><h2><a href="{h(local(d,l+"/"+x["route"]))}">{editorial_language.title_markup(x)}</a></h2><p>{editorial_language.label(l,x)}</p><p>{h(x["description"])}</p><p class="muted">{("Texte intégral" if fr else "Full text") if x["coverage"]=="full-text" else ("Notice" if fr else "Record")}</p></article>')
+        desc=x["erratum"]["text"][l] if x.get("erratum") else x["description"]
+        cards.append(f'<article class="card" data-editorial-id="{x["id"]}" data-topics="{h(" ".join(x["topics"]))}"><span class="kicker">{h(x["date"])} · {h(labels)}</span><h2><a href="{h(local(d,l+"/"+x["route"]))}">{editorial_language.title_markup(x)}</a></h2><p>{editorial_language.label(l,x)}</p><p>{h(desc)}</p><p class="muted">{("Texte intégral" if fr else "Full text") if x["coverage"]=="full-text" else ("Notice" if fr else "Record")}</p></article>')
     return f'<section class="section" data-editorial-search data-index="{h(local(d,"substack-corpus.json"))}"><label for="editorial-q">{"Recherche plein texte" if fr else "Full-text search"}</label><input id="editorial-q" type="search" data-editorial-query><label for="editorial-topic">{"Thème" if fr else "Topic"}</label><select id="editorial-topic" data-editorial-topic>{options}</select><p role="status" data-editorial-status>{len(rows)} {"articles" if fr else "articles"}</p><div class="grid">{"".join(cards)}</div></section><script defer src="{h(local(d,"substack-search.js"))}"></script>'
 def related(l,x,d,local,research,books):
     fr=l=="fr"; parts=[]

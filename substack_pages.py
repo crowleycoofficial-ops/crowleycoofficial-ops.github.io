@@ -1,6 +1,7 @@
 """Public Substack bibliographic ingestion. Never fetch authenticated content."""
 import hashlib
 import editorial_language
+import substack_errata
 import json
 import pathlib
 import re
@@ -200,7 +201,7 @@ def render_article(l, article, d, local, full=None, row=None):
     attr = f' lang="{language}"' if language != "und" else ''
     body = (f'<div class="substack-article"{attr}>'+full+'</div>') if full is not None else f'<p>{h(article["description"])}</p>'
     scope = ("Article intégral issu de l’export public de l’auteur." if fr else "Full article from the author’s public export.") if full is not None else ("Notice éditoriale ; extrait dans sa langue originale." if fr else "Editorial record; excerpt in its original language.")
-    correction=""
+    correction=substack_errata.render(l,article.get("erratum"))
     if article["id"]=="substack-e6a5a63c376ff510e4d4":
         note=("Rectification d’identité : l’ORCID indiqué dans ce texte historique ne correspond pas au nom public de François Mathieu dans le registre ORCID. Il ne doit pas servir à lui attribuer une identité. Texte original conservé." if fr else "Identity correction: the ORCID in this historical text does not match François Mathieu’s public name in the ORCID registry. It must not be used to attribute an identity to him. Original text preserved.")
         correction=f'<p class="scope-note" data-identity-correction="orcid-conflict">{h(note)}</p>'

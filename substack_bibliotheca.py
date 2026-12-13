@@ -43,6 +43,8 @@ def inventory(rows):
     for row in rows:
         article=row["id"]
         nodes[article]={"id":article,"kind":"article","title":row["title"],"url":row["url"],"route":row["route"]}
+        if erratum:=row.get("erratum"):
+            nodes[article]["erratum"]=erratum
         for ref in row["references"]:
             u=ref["url"]; ident=node_id(u)
             n=nodes.setdefault(ident,{"id":ident,"kind":ref["kind"],"urls":[]})

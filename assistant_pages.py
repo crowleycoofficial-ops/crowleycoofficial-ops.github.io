@@ -40,9 +40,17 @@ def write_corpus(out,craft,history,research,data,profile=None):
         for i,s in enumerate(n['sections'],1):
             add(n['id'].lower()+'-'+str(i),'note',s['title'],s['text'],'notes/'+n['slug'],'part-'+str(i),[n['sources'][j-1] for j in s['refs']],status={'fr':'Synthèse éditoriale','en':'Editorial synthesis'},context=n['title'])
     for x in data.get('substack',[]):
+        if erratum:=x.get('erratum'):
+            add(x['id'],'note',erratum['title'],erratum['text'],'notes/substack/'+x['id'],
+                anchor='erratum-'+erratum['id'],sources=erratum['sources'],
+                status={'fr':'Correction documentaire datée','en':'Dated editorial correction'},
+                context={'fr':'Texte original archivé dans la notice','en':'Original text archived in the record'})
+            continue
         add(x['id'],'note',{'fr':x['title'],'en':x['title']},{'fr':x['description'] or x['title'],'en':x['description'] or x['title']},'notes/substack/'+x['id'],sources=[{'title':'Substack — original','url':x['url']}],status={'fr':'Notice éditoriale Substack ; non vérifiée indépendamment','en':'Substack editorial record; not independently verified'},context={'fr':'François Mathieu · extrait original','en':'François Mathieu · original-language excerpt'})
     # Full-text passages preserve original language; no translation is asserted.
     for x in data.get('substack_rows',[]):
+        if x.get('erratum'):
+            continue
         for i,chunk in enumerate(substack_index.chunks(x['text']),1):
             add(x['id']+'-body-'+str(i),'substack',{'fr':x['title'],'en':x['title']},{'fr':chunk,'en':chunk},x['route'],sources=[{'title':'Substack — original','url':x['url']}],status={'fr':'Texte éditorial original ; non vérifié indépendamment','en':'Original editorial text; not independently verified'},context={'fr':'François Mathieu · texte dans sa langue originale','en':'François Mathieu · original-language text'})
     for r in canonical.museum_records(craft):
