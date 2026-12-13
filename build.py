@@ -502,6 +502,13 @@ for book in data['books']:
   if path:
    assert hashlib.sha256((out/path).read_bytes()).hexdigest()==book['covers'][l]['sha256'],path
    release_paths.append(path)
+release_paths.extend(['episteme/ledger.json','episteme/manifest.json'])
+release_paths.extend(
+ f'{lang}/notes/substack/{article_id}/index.html'
+ for article_id in substack_errata.ERRATA
+ for lang in langs
+ if (out/f'{lang}/notes/substack/{article_id}/index.html').is_file()
+)
 release_paths=list(dict.fromkeys(release_paths))
 print('PERFECTIO_ASSETS_PASS',len(home_art),'home assets; bilingual catalogue covers bound to release.')
 if (out/'dense-index/manifest.json').exists():release_paths.extend(['dense-index/manifest.json','dense-index/vectors.i8'])

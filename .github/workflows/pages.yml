@@ -35,7 +35,9 @@ jobs:
       - name: Test archive and existing site
         run: |
           python3 -m unittest -v archive_policy_test.py technical_library_test.py archiva_publica_test.py archiva_provenance_test.py archiva_acquisition_test.py archiva_catalogue_test.py archiva_exchange_test.py archiva_final_test.py test_substack_pages.py
+          python3 -m unittest -v artifex.memoria.test_documentary artifex.cybernetica.test_regulation
           /usr/bin/python3 build.py --oculus-preview master-review/oculus-preview.jpg
+          python3 -m artifex.cybernetica.regulation check-build site
           node --test assistant.test.js archiva-catalogue.test.cjs oculus-remote.test.cjs oculus-proof.test.cjs
       - name: Test proof layer on generated bilingual browser interfaces
         run: |
@@ -74,6 +76,7 @@ jobs:
       - name: Validate future www.luxferox.eu artifact without publishing
         run: |
           /usr/bin/python3 build.py --base https://www.luxferox.eu/ --oculus-preview master-review/oculus-preview.jpg
+          python3 -m artifex.cybernetica.regulation check-build site
           python3 audit_generated_inventory.py site migration-inventory.json
           python3 audit_public_semantics.py site
           node --test oculus-remote.test.cjs
@@ -267,6 +270,8 @@ jobs:
         run: node --test assistant.test.js archiva-catalogue.test.cjs oculus-remote.test.cjs oculus-proof.test.cjs
       - name: Verify generated semantic contract and private audit boundary
         run: python3 audit_public_semantics.py site
+      - name: Gate documentary integrity before Pages publication
+        run: python3 -m artifex.cybernetica.regulation check-build site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         id: upload
         with:
