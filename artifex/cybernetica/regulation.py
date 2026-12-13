@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from artifex.episteme.ledger import canonical, sha
-from artifex.memoria.documentary import SHADOW, Store, assess, ensure, read_capture
+from artifex.memoria.documentary import SHADOW, Store, assess, ensure, read_capture, validate_capture
 
 INDEX_FIELDS = {"assistant-corpus.json": "passages", "quaestio-fr.json": "entries", "quaestio-en.json": "entries"}
 REPAIR_CODES = {"correction_changed", "correction_missing", "historical_passage_active", "unreviewed_index_entry"}
@@ -85,8 +85,10 @@ def preview(store, candidate, expected_head):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--store", required=True, type=Path)
+    parser.add_argument("--store", type=Path)
     actions = parser.add_subparsers(dest="action", required=True)
+    gate = actions.add_parser("check-build")
+    gate.add_argument("source", type=Path)
     capture = actions.add_parser("capture")
     capture.add_argument("source", type=Path)
     capture.add_argument("--shadow", type=Path)
@@ -105,6 +107,13 @@ def main():
     rollback.add_argument("snapshot")
     rollback.add_argument("--expect-head", required=True)
     options = parser.parse_args()
+    if options.action == "check-build":
+        _, report, release = validate_capture(read_capture(options.source), require_release=True)
+        print(json.dumps({"check": "documentary_integrity", "release": release["commit"], **report},
+                         ensure_ascii=False))
+        return
+    if options.store is None:
+        parser.error("--store est requis pour cette action")
     store = Store(options.store)
     if options.action == "capture":
         result = store.capture(read_capture(options.source, options.shadow), options.expect_head)

@@ -4,7 +4,7 @@ import tempfile
 import unittest
 
 from artifex.episteme.ledger import canonical, sha
-from artifex.memoria.documentary import Store, read_capture
+from artifex.memoria.documentary import FILES, Store, read_capture, validate_capture
 from substack_errata import ERRATA
 
 
@@ -69,6 +69,16 @@ class DocumentaryTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unreviewed_index_entry"):
             self.store.capture(candidate, self.first["head"])
         self.assertEqual(self.store.head(), self.first["head"])
+
+    def test_publication_requires_sealed_documentary_inputs(self):
+        manifest = {"schema": "lf.site.release.v1", "commit": "fixture",
+                    "files": {name: sha(self.files[name]) for name in FILES}}
+        files = dict(self.files, **{"site-release.json": canonical(manifest)})
+        with self.assertRaisesRegex(ValueError, "non couverts"):
+            validate_capture(files, require_release=True)
+        with self.assertRaisesRegex(ValueError, "Manifeste de diffusion incohérent"):
+            manifest["files"]["assistant-corpus.json"] = "0" * 64
+            validate_capture(dict(files, **{"site-release.json": canonical(manifest)}))
 
     def test_corrupted_blob_rejected_before_restore(self):
         manifest = self.store.manifest(self.first["snapshot"])

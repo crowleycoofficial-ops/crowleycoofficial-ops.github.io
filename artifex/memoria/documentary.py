@@ -156,6 +156,24 @@ def assess(files, guards):
             "relations": len(graph["relations"]), "guards": len(guards)}
 
 
+def validate_capture(files, *, require_release=False):
+    """Shared admissibility check for a build and for persisted checkpoints."""
+    guards = guards_for(files)
+    report = assess(files, guards)
+    ensure(not report["issues"], "Capture refusée : " + json.dumps(report["issues"], ensure_ascii=False))
+    release = json.loads(files.get("site-release.json", b"{}"))
+    if require_release:
+        ensure(release.get("schema") == "lf.site.release.v1", "Manifeste de diffusion introuvable")
+        required = set(FILES) | {"episteme/ledger.json", "episteme/manifest.json"}
+        ensure(required <= files.keys() and required <= release["files"].keys(),
+               "Artefacts documentaires non couverts par le manifeste de diffusion")
+    for name, digest in release.get("files", {}).items():
+        if name in files:
+            ensure(sha(files[name]) == digest, f"Manifeste de diffusion incohérent : {name}")
+    return guards, report, release
+
+
+
 def atomic_write(path, data):
     fd, temporary = tempfile.mkstemp(dir=path.parent, prefix=".memoria-")
     try:
@@ -227,13 +245,7 @@ class Store:
         return manifest
 
     def capture(self, files, expected_head):
-        guards = guards_for(files)
-        report = assess(files, guards)
-        ensure(not report["issues"], "Capture refusée : " + json.dumps(report["issues"], ensure_ascii=False))
-        release = json.loads(files.get("site-release.json", b"{}"))
-        for name, digest in release.get("files", {}).items():
-            if name in files:
-                ensure(sha(files[name]) == digest, f"Manifeste de diffusion incohérent : {name}")
+        guards, report, release = validate_capture(files)
         return self._record("capture", expected_head, files=files, guards=guards, report=report,
                             release=release.get("commit"))
 
