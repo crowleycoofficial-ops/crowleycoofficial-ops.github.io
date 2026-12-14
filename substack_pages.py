@@ -1,4 +1,5 @@
 """Public Substack bibliographic ingestion. Never fetch authenticated content."""
+import argparse
 import hashlib
 import editorial_language
 import substack_errata
@@ -6,6 +7,7 @@ import json
 import pathlib
 import re
 import sys
+import tempfile
 import unicodedata
 import urllib.request
 import urllib.error
@@ -152,24 +154,47 @@ def load(root):
     # archive is eligible for full text. No automatic third-party additions.
     return records
 
-def refresh(root):
-    old = load(root)
-    # Do not import a previous public response as a rights grant.
-    try:
-        candidates = parse_feed(fetch(FEED))
-        print("Attributed feed candidates (not automatically admitted):", len(candidates))
-        records = old
-    except (OSError, ValueError, ET.ParseError, TypeError) as error:
-        if not old:
-            raise
-        print("RSS unavailable; preserving last archive:", error, file=sys.stderr)
-        records = old
-    path = root/".substack-cache"/"substack.json"
+def write_cache(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_suffix(".tmp")
-    temp.write_text(json.dumps(payload(records), ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
-    temp.replace(path)
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as handle:
+        temp = pathlib.Path(handle.name)
+        try:
+            json.dump(value, handle, ensure_ascii=False, indent=2)
+            handle.write("\n")
+            handle.close()
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
+
+
+def refresh(root, feed_file=None):
+    records = load(root)
+    source = "operator_capture" if feed_file is not None else "upstream"
+    status = {"source": source, "feed": FEED, "archive_records": len(records), "candidates": []}
+    try:
+        if feed_file is None:
+            raw = fetch(FEED)
+        else:
+            with feed_file.open("rb") as handle:
+                raw = handle.read(LIMIT + 1)
+            if len(raw) > LIMIT:
+                raise ValueError("Response exceeds size limit")
+        status.update(state="collected", feed_sha256=hashlib.sha256(raw).hexdigest(),
+                      candidates=merge(parse_feed(raw)))
+        print("Attributed feed candidates (not automatically admitted):", len(status["candidates"]))
+    except (OSError, ValueError, ET.ParseError, TypeError) as error:
+        status.update(state="unavailable", error=type(error).__name__)
+        if isinstance(error, urllib.error.HTTPError):
+            status["http_status"] = error.code
+        print("RSS unavailable; preserving last archive:", error, file=sys.stderr)
+    cache = root/".substack-cache"
+    write_cache(cache/"substack-rss-status.json", status)
+    if status["state"] != "collected" and not records:
+        raise ValueError("RSS unavailable and no committed archive")
+    write_cache(cache/"substack.json", payload(records))
     print("Substack archive:", len(records), "public records")
+    return status
+
 
 def publish(out, records):
     (out/"substack.json").write_text(json.dumps(payload(records), ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
@@ -211,6 +236,11 @@ def render_article(l, article, d, local, full=None, row=None):
             f'<p><a href="{h(local(d,l+"/notes/substack"))}">{"Toutes les publications Substack" if fr else "All Substack publications"}</a></p></article>')
 
 if __name__ == "__main__":
-    if sys.argv[1:] != ["--refresh"]:
-        raise SystemExit("Usage: python3 substack_pages.py --refresh")
-    refresh(pathlib.Path(__file__).parent)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--refresh", action="store_true", required=True)
+    parser.add_argument("--feed-file", type=pathlib.Path, help="Local copy of the publisher's public RSS")
+    parser.add_argument("--strict", action="store_true", help="Exit non-zero if no candidates are collected")
+    args = parser.parse_args()
+    status = refresh(pathlib.Path(__file__).parent, args.feed_file)
+    if (args.strict or args.feed_file is not None) and status["state"] != "collected":
+        raise SystemExit(1)
