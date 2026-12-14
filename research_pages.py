@@ -251,8 +251,8 @@ def render_ccw(l,r,local,d):
         href = local(d, 'technical-library/'+p['file_sha256']+'/original.pdf')
         download = f'<a class="button ghost" href="{h(href)}">{"Lire le PDF intégral" if fr else "Read the complete PDF"}</a>'
     scope = (
-        'Cette notice rapproche le manuscrit de François Mathieu et les métadonnées SSRN disponibles. La résolution des DOI n’a pas été vérifiée en direct.'
-        if fr else 'This record relates François Mathieu’s manuscript to the available SSRN metadata. DOI resolution has not been verified live.'
+        'Cette notice rapproche le manuscrit de François Mathieu et les métadonnées SSRN disponibles. Le DOI SSRN est corroboré par Crossref et OpenAlex.'
+        if fr else 'This record relates François Mathieu’s manuscript to the available SSRN metadata. Crossref and OpenAlex corroborate the SSRN DOI.'
     )
     version_scope = (
         'Le DOI Zenodo figure dans le manuscrit. La correspondance avec cette version reste à vérifier.'
@@ -277,6 +277,9 @@ def render_ccw(l,r,local,d):
         f'<a class="button" href="{h(p["source"])}">{"Publication SSRN" if fr else "SSRN publication"} ↗</a>'
         f'<a class="button ghost" href="https://doi.org/{h(p["doi"])}">DOI SSRN ↗</a>{download}</div>'
         f'{rows}<h2>Citation</h2><p>{h(citation)}</p>'
+        f'<p><a href="{h(local(d, l + "/about"))}">{"À propos de l’auteur" if fr else "About the author"}</a> · '
+        f'<a href="https://api.crossref.org/works/{h(p["doi"])}">Crossref</a> · '
+        f'<a href="https://openalex.org/W7171655015">OpenAlex</a></p>'
         f'<details><summary>{"Droits et provenance du manuscrit" if fr else "Manuscript rights and provenance"}</summary>'
         f'<p>{h(scope)}</p><p>{h(version_scope)} DOI {h(p["zenodo_doi"])}</p>'
         f'<p>{h(rights)} · {p["file_bytes"]} {"octets" if fr else "bytes"}</p>'

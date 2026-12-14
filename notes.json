@@ -1495,11 +1495,11 @@
       "book": "agency-wars",
       "title": {
         "fr": "Optique instrumentale et résolution des images",
-        "en": "Instrumental optics and image resolution"
+        "en": "Optical resolution: the Rayleigh criterion and image detail"
       },
       "description": {
-        "fr": "Distinguer résolution, agrandissement et artefacts avec une mire de laboratoire.",
-        "en": "Distinguishing resolution, magnification and artifacts with a laboratory target."
+        "fr": "La résolution optique est la capacité à distinguer des détails proches. Le critère de Rayleigh donne une limite idéale ; une mire sert à examiner les limites d’un instrument réel.",
+        "en": "Optical resolution is the ability to distinguish nearby details. See how the Rayleigh criterion sets an ideal limit and how a test chart reveals practical limits."
       },
       "sections": [
         {
@@ -1508,8 +1508,8 @@
             "en": "Diffraction limit"
           },
           "text": {
-            "fr": "Pour une ouverture circulaire idéale, le critère de Rayleigh donne une séparation angulaire θ ≈ 1,22λ/D en radians, où λ est la longueur d’onde et D le diamètre de l’ouverture. Ce modèle suppose notamment une ouverture suffisamment grande devant la longueur d’onde. Il ne décrit pas toutes les limites d’un système d’imagerie réel.",
-            "en": "For an ideal circular aperture, the Rayleigh criterion gives angular separation θ ≈ 1.22λ/D in radians, where λ is wavelength and D aperture diameter. The model assumes an aperture sufficiently large relative to wavelength. It does not describe every limitation of a real imaging system."
+            "fr": "Pour une ouverture circulaire idéale, le critère de Rayleigh donne une séparation angulaire θ ≈ 1,22λ/D en radians, où λ est la longueur d’onde et D le diamètre de l’ouverture. Ce modèle suppose notamment une ouverture suffisamment grande devant la longueur d’onde. Il ne décrit pas toutes les limites d’un système d’imagerie réel. Par exemple, à 550 nm et pour une ouverture de 50 mm, on obtient environ 13 microradians (2,8 secondes d’arc) de séparation angulaire idéale.",
+            "en": "For an ideal circular aperture, the Rayleigh criterion gives angular separation θ ≈ 1.22λ/D in radians, where λ is wavelength and D aperture diameter. The model assumes an aperture sufficiently large relative to wavelength. It does not describe every limitation of a real imaging system. At 550 nm with a 50 mm aperture, for example, the ideal angular separation is about 13 microradians (2.8 arcseconds)."
           },
           "refs": [
             1
@@ -1551,11 +1551,13 @@
         }
       ],
       "related": [
+        "notes/metrologie-incertitudes",
+        "notes/lab",
         "technology/skywatch",
         "research/methodology"
       ],
       "date": "2026-12-04",
-      "version": "1.0",
+      "version": "1.1",
       "status": "editorial-synthesis"
     },
     {

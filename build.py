@@ -45,6 +45,7 @@ import museum_ui
 import scientia
 import finishes
 import integratio
+import authority_paths
 import observatorium_pages
 import oculus
 import shutil
@@ -94,6 +95,8 @@ related_labels={
   **{'notes/'+n['slug']:n['title'][l] for n in notes['notes']},
   **{living_heritage.INDEX+'/'+x['slug']:x['title'][l] for x in living['dossiers']},
   **{r:meta[0 if l=='fr' else 1] for r,meta in research_pages.ROUTES.items()},
+  **{'books/'+b['slug']:b['title'][l] for b in data['books']},
+  'notes/substack/themes/uap':'Articles classés par thème UAP' if l=='fr' else 'Articles grouped under the UAP topic',
   'notes/lab':'Laboratoire numérique' if l=='fr' else 'Digital laboratory',
   'craft/history':'Histoire des métiers' if l=='fr' else 'Craft history',
   'craft/gallery':'Galerie des réalisations' if l=='fr' else 'Portfolio',
@@ -194,7 +197,7 @@ def search_script(link):
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
- body=codex.reading(l,s,body)
+ body=codex.reading(l,s,body+authority_paths.render(l,s,related_labels[l],link))
  engine_script=f'<script defer src="{link("assistant-engine.js")}?v={versioned("assistant-engine.js").split("=")[1]}"></script>' if not s else ''
  oculus_scripts=(f'<script defer src="{link("oculus-proof.js")}?v={versioned("oculus-proof.js").split("=")[1]}"></script><script defer src="{link("oculus-cognition.js")}?v={versioned("oculus-cognition.js").split("=")[1]}"></script><script defer src="{link("oculus-console.js")}?v={versioned("oculus-console.js").split("=")[1]}"></script><script defer src="{link("oculus-remote.js")}?v={versioned("oculus-remote.js").split("=")[1]}"></script><script defer src="{link("oculus-guide.js")}?v={versioned("oculus-guide.js").split("=")[1]}"></script>' if not s else '')
  ld=json.dumps({'@context':'https://schema.org','@graph':public_semantics.page_graph(base,l,s,title,desc,schema,person,config,research,org,library_entries if s=='library' else ())},ensure_ascii=False).replace('<','\\u003c')
