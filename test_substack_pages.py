@@ -129,6 +129,30 @@ class SubstackTests(unittest.TestCase):
             (root/"data"/"substack-archive.json").write_text(json.dumps(s.payload([own])))
             (root/".substack-cache"/"substack.json").write_text(json.dumps(s.payload([own,guest])))
             self.assertEqual(s.load(root),[own])
+    def test_refresh_records_candidates_without_admitting_them(self):
+        import json, pathlib, tempfile
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = pathlib.Path(temp)
+            (root/"data").mkdir()
+            own = s.record(s.SOURCE+"/p/own", "Approved", "Author text", "2026-01-01")
+            (root/"data"/"substack-archive.json").write_text(json.dumps(s.payload([own])))
+            feed = root/"capture.xml"
+            feed.write_bytes(b"<rss><channel><item><author>Fran&#231;ois Mathieu</author>"
+                             b"<title>Candidate</title><link>https://francoismathieu.substack.com/p/new</link>"
+                             b"</item></channel></rss>")
+            collected = s.refresh(root, feed)
+            self.assertEqual(collected["source"], "operator_capture")
+            self.assertEqual([x["title"] for x in collected["candidates"]], ["Candidate"])
+            self.assertEqual(s.load(root), [own])
+            with patch.object(s, "fetch", side_effect=HTTPError(s.FEED, 403, "Forbidden", {}, None)):
+                blocked = s.refresh(root)
+            self.assertEqual((blocked["state"], blocked["http_status"], blocked["candidates"]),
+                             ("unavailable", 403, []))
+            self.assertEqual(s.parse_archive((root/".substack-cache"/"substack.json").read_bytes()), [own])
+
     def test_reject_dtd(self):
         with self.assertRaises(ValueError):
             s.parse_feed(b'<!DOCTYPE rss><rss/>')
