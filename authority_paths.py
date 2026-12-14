@@ -27,12 +27,52 @@ PATHS = {
     "notes/archives-renseignement": (
         "Situer les archives dans leur chronologie institutionnelle",
         "Place the records in their institutional chronology",
-        ("notes/chronologies-graphes-institutionnels", "archives", "books/rocket-beast-complex"),
+        ("notes/chronologies-graphes-institutionnels", "archives", "archives/publica", "books/rocket-beast-complex"),
     ),
     "notes/chronologies-graphes-institutionnels": (
         "Remonter aux archives et aux institutions",
         "Trace the records and institutions",
         ("notes/archives-renseignement", "archives", "notes/economie-recherche-industrie"),
+    ),
+    "craft/leatherwork": (
+        "Du cuir à la mécanique du contact",
+        "From leather to contact mechanics",
+        ("notes/tribologie-interfaces",),
+    ),
+    "notes/spectroscopie-archeometrie-cuirs": (
+        "De la caractérisation à la conservation",
+        "From characterization to conservation",
+        ("craft/living-heritage/conservation-patrimoine-scientifique",),
+    ),
+    "craft/living-heritage/conservation-patrimoine-scientifique": (
+        "Conserver les objets et documenter les gestes",
+        "Preserving objects and documenting skills",
+        ("craft/living-heritage/connaissances-tacites-memoire",),
+    ),
+    "archives/publica": (
+        "Lire la provenance des notices",
+        "Tracing the provenance of records",
+        ("notes/provenance-relations-documentaires",),
+    ),
+    "notes/provenance-relations-documentaires": (
+        "Identifier la version d’un document",
+        "Identifying a document version",
+        ("notes/archivage-scientifique-versions",),
+    ),
+    "notes/conservation-integrite-numerique": (
+        "Du principe au banc d’essai",
+        "From the principle to the test bench",
+        ("notes/banc-essai-integrite",),
+    ),
+    "notes/simulation-optique-refraction": (
+        "Les limites des modèles idéaux",
+        "Limits of idealized models",
+        ("craft/living-heritage/limites-modeles-realite-materielle",),
+    ),
+    "craft/living-heritage/limites-modeles-realite-materielle": (
+        "Un autre contexte : l’apprentissage en robotique",
+        "A different context: learning in robotics",
+        ("craft/living-heritage/apprentissage-humain-robotique",),
     ),
 }
 

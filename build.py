@@ -97,6 +97,7 @@ related_labels={
   **{r:meta[0 if l=='fr' else 1] for r,meta in research_pages.ROUTES.items()},
   **{'books/'+b['slug']:b['title'][l] for b in data['books']},
   'notes/substack/themes/uap':'Articles classés par thème UAP' if l=='fr' else 'Articles grouped under the UAP topic',
+  'archives/publica':'Catalogue des archives publiques' if l=='fr' else 'Public archives catalogue',
   'notes/lab':'Laboratoire numérique' if l=='fr' else 'Digital laboratory',
   'craft/history':'Histoire des métiers' if l=='fr' else 'Craft history',
   'craft/gallery':'Galerie des réalisations' if l=='fr' else 'Portfolio',

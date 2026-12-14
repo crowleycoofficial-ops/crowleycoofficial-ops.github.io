@@ -1170,8 +1170,8 @@
         }
       ],
       "limits": {
-        "fr": "Modèle de contact simplifié et conservation préventive ; aucune procédure de fabrication ou d’amélioration d’un fouet.",
-        "en": "Simplified contact model and preventive conservation; no whip manufacturing or optimization procedure."
+        "fr": "Cette note présente un modèle de contact simplifié et des repères de conservation préventive. L’exemple est un calcul illustratif, sans mesure sur un objet ni prestation d’essai en laboratoire. La note ne fournit aucune procédure de fabrication ou d’amélioration d’un fouet.",
+        "en": "This note presents a simplified contact model and preventive conservation considerations. The example is an illustrative calculation, with no measurements on an object or laboratory testing service. The note provides no whip manufacturing or optimization procedure."
       },
       "sources": [
         {
@@ -1188,7 +1188,7 @@
         "craft/history"
       ],
       "date": "2026-12-04",
-      "version": "1.0",
+      "version": "1.1",
       "status": "editorial-synthesis"
     },
     {
