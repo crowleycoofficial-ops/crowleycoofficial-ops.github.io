@@ -1544,3 +1544,23 @@ figure.craft-photo-card {margin:0 0 .75rem;}
 }
 .interview-poster:hover .interview-play-icon { background: #ff362c; }
 .interview-poster:focus-visible { outline: 3px solid #f4d396; outline-offset: -5px; }
+
+
+/* Interview attribution: distinguish external editorial links from body copy. */
+#rencontres-rayonnement a[href="https://www.youtube.com/@silverwhips7085"],
+#rencontres-rayonnement a[href="https://silverwhips.jimdofree.com"] {
+  color: #f5d68e;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: .09em;
+  text-underline-offset: .2em;
+}
+#rencontres-rayonnement a[href="https://www.youtube.com/@silverwhips7085"]:hover,
+#rencontres-rayonnement a[href="https://silverwhips.jimdofree.com"]:hover {
+  color: #fff0c8;
+}
+#rencontres-rayonnement a[href="https://www.youtube.com/@silverwhips7085"]:focus-visible,
+#rencontres-rayonnement a[href="https://silverwhips.jimdofree.com"]:focus-visible {
+  outline: 2px solid #f5d68e;
+  outline-offset: 3px;
+}
