@@ -83,10 +83,13 @@ def latest(l,rows,d,local,follow_link):
         day = h(x['date'])
         published = f'<time datetime="{day}">{day}</time>' if day else ''
         items.append(f'<li><a href="{href}">{editorial_language.title_markup(x)}</a>{published}</li>')
-    heading = "Articles de François Mathieu" if l=="fr" else "Articles by François Mathieu"
+    heading = "Derniers articles et abonnement" if l=="fr" else "Latest articles and subscription"
+    intro = ("Sur Substack, je publie mes nouveaux essais sur le patrimoine, le renseignement et les technologies." if l=="fr" else
+             "I publish new essays on heritage, intelligence and technology on Substack.")
+    listing = f'<ul class="home-article-list">{"".join(items)}</ul>' if items else ""
     archive = "Tous les articles" if l=="fr" else "All articles"
     return (f'<section class="section home-section" aria-labelledby="home-articles-title">'
-            f'<h2 id="home-articles-title">{heading}</h2><ul class="home-article-list">{"".join(items)}</ul>'
+            f'<h2 id="home-articles-title">{heading}</h2><p>{intro}</p>{listing}'
             f'<div class="actions"><a class="button ghost" href="{h(local(d,l+"/"+ROOT))}">{archive}</a>'
             f'{follow_link}</div></section>')
 

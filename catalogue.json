@@ -498,6 +498,7 @@
           ],
           "asin": "B0H89YD9M9",
           "amazon": "https://www.amazon.fr/dp/B0H89YD9M9",
+          "format": "paperback",
           "isbn_status": "isbn_verified_commercial",
           "isbn_evidence": {
             "source": "third_party_bibliographic_catalogue",
@@ -514,6 +515,7 @@
           ],
           "asin": "B0HF7BHX4S",
           "amazon": "https://www.amazon.com/dp/B0HF7BHX4S",
+          "format": "paperback",
           "isbn_status": "isbn_checksum_only",
           "isbn_evidence": {
             "source": "author_metadata_reported_in_external_audit",
@@ -752,6 +754,7 @@
           ],
           "asin": "B0HG22DF45",
           "amazon": "https://www.amazon.fr/dp/B0HG22DF45",
+          "format": "paperback",
           "isbn_status": "isbn_checksum_only",
           "isbn_evidence": {
             "source": "existing_author_catalogue",
@@ -768,6 +771,7 @@
           ],
           "asin": "B0HGGMSH85",
           "amazon": "https://www.amazon.com/dp/B0HGGMSH85",
+          "format": "paperback",
           "isbn_status": "isbn_checksum_only",
           "isbn_evidence": {
             "source": "author_metadata_reported_in_external_audit",
@@ -990,6 +994,7 @@
           ],
           "asin": "B0HCHSKQPP",
           "amazon": "https://www.amazon.fr/dp/B0HCHSKQPP",
+          "format": "paperback",
           "isbn_status": "isbn_checksum_only",
           "isbn_evidence": {
             "source": "existing_author_catalogue",
@@ -1006,6 +1011,7 @@
           ],
           "asin": "B0HCM7SYTS",
           "amazon": "https://www.amazon.com/dp/B0HCM7SYTS",
+          "format": "paperback",
           "isbn_status": "isbn_checksum_only",
           "isbn_evidence": {
             "source": "author_metadata_reported_in_external_audit",

@@ -26,7 +26,7 @@ def contact_actions(l,d,local):
     )
 
 def availability(l):
-    message=tr(l,'Les commandes sont fermées. Aucun stage n’est annoncé. Les demandes documentaires et les propositions culturelles restent les bienvenues.','Orders are closed. No workshops are currently advertised. Documentary enquiries and cultural proposals are welcome.')
+    message=tr(l,'Je réponds aux questions sur mes réalisations, aux demandes documentaires et aux propositions culturelles. Je ne prends pas de commandes en ce moment et aucun stage n’est annoncé.','I welcome questions about my work, documentary enquiries and cultural proposals. I’m not taking commissions at the moment, and no workshops are currently scheduled.')
     return '<p class="scope-note" data-craft-availability>'+h(message)+'</p>'
 
 def enquiry_routes(l,d,local):
@@ -47,6 +47,27 @@ def enquiry_routes(l,d,local):
     heading=tr(l,'Choisir le motif de votre demande','Choose your enquiry type')
     return f'<section class="section" aria-labelledby="enquiry-title"><h2 id="enquiry-title">{h(heading)}</h2><div class="grid">{"".join(blocks)}</div></section>'
 
+def press_resources(l,d,local):
+    short=tr(l,
+        'François Mathieu est artisan, auteur et chercheur indépendant à Lyon. Il publie sous le nom Lux Ferox.',
+        'François Mathieu is a craft practitioner, author and independent researcher based in Lyon. He publishes under the Lux Ferox name.')
+    long=tr(l,
+        'Son travail relie la forge, le cuir et le patrimoine des métiers d’art à l’écriture. Ses livres traitent de l’histoire du fouet, des institutions du renseignement, des enquêtes sur les UAP et de la confiance numérique.',
+        'His work connects metalwork, leatherwork and craft heritage with writing. His books cover the history of the whip, intelligence institutions, UAP investigations and digital trust.')
+    paths=[
+        ('craft/profile', 'Parcours et références', 'Background and sources'),
+        ('books', 'Livres et éditions', 'Books and editions'),
+        ('craft/gallery', 'Photographies de l’atelier', 'Workshop photographs'),
+        ('research/publications', 'Publications de recherche', 'Research publications'),
+    ]
+    reuse=tr(l,'Pour obtenir un visuel de presse ou une autorisation de reproduction, indiquez la photographie et l’usage envisagé dans votre demande.',
+                 'For a press image or permission to reproduce a photograph, tell me which image you need and how you plan to use it.')
+    return (f'<section class="section" id="press-resources"><h2>{tr(l,"Ressources pour la presse","Press resources")}</h2>'
+            f'<p>{h(short)}</p><p>{h(long)}</p><div class="actions">'
+            + ''.join(link(l,d,local,route,tr(l,fr,en)) for route,fr,en in paths)
+            + f'</div><p>{h(reuse)}</p></section>')
+
+
 def press_link(l,d,local):
     return '<p><a class="button ghost" href="'+h(local(d,l+'/craft/contact')+'#press')+'">'+h(tr(l,'Presse, entretiens et interventions','Press, interviews and talks'))+'</a></p>'
 
@@ -64,7 +85,8 @@ def render(l,s,d,local):
             link(l,d,local,'craft/whipmaking',tr(l,'Lire le dossier historique','Read the historical dossier')),
             link(l,d,local,'craft/contact',tr(l,'Contact','Contact')),
         ]
-        body=f'<section class="section">{availability(l)}<p>{h(description)}</p><div class="actions">{"".join(actions)}</div>{contact_actions(l,d,local)}</section>'
+        context=tr(l,'À Lyon, je documente les pièces de mon atelier et les traditions dont elles sont issues. Pour partir d’un objet, choisissez une photographie dans la galerie ; pour replacer le fouet dans l’histoire du travail, du spectacle et de l’artisanat, commencez par mon livre.', 'In Lyon, I document the pieces from my workshop and the traditions behind them. To start with an object, choose a photograph in the portfolio. For the history of the whip in work, performance and craft, start with my book.')
+        body=f'<section class="section"><p>{h(description)}</p><p>{h(context)}</p><div class="actions">{"".join(actions)}</div>{availability(l)}{contact_actions(l,d,local)}</section>'
     elif s=='legal':
         title=tr(l,'Mentions légales','Legal notice')
         desc=tr(l,'Identification de l’éditeur, hébergement et droits de publication.','Publisher identification, hosting and publication rights.')

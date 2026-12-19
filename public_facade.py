@@ -10,7 +10,7 @@ import json
 def tr(l,fr,en):return fr if l=='fr' else en
 
 def description(l):
-    return tr(l,"Lux Ferox réunit les créations artisanales, livres, recherches indépendantes et projets technologiques de François Mathieu.","Lux Ferox brings together François Mathieu’s craft works, books, independent research and technology projects.")
+    return tr(l,"François Mathieu, artisan et auteur à Lyon : forge, cuir et patrimoine du fouet, livres sur le renseignement et les UAP, recherche indépendante.","François Mathieu, craft practitioner and author in Lyon: metalwork, leatherwork, whipmaking heritage, books on intelligence and UAP, and independent research.")
 
 PATHS = (
     ('craft', 'Atelier', 'Workshop', 'Forge, fouets, cuir et autres métiers d’art.',
@@ -28,11 +28,14 @@ def gateway(base,url,style_version,graph):
     for l in ('fr', 'en'):
         heading = tr(l, 'Français', 'English')
         label = tr(l, 'Visiter le site en français', 'Visit the site in English')
+        destinations = PATHS + (('craft/contact', 'Contact et presse', 'Contact and press', '', ''),)
+        paths = ''.join(f'<li><a href="{l}/{route}/">{h(tr(l, fr_label, en_label))}</a></li>'
+                        for route, fr_label, en_label, _, _ in destinations)
         columns.append(f'<section lang="{l}"><h2>{heading}</h2><p>{h(description(l))}</p>'
-                       f'<a class="button" href="{l}/" hreflang="{l}">{label}</a></section>')
-    desc=description('fr')
+                       f'<a class="button" href="{l}/" hreflang="{l}">{label}</a><ul>{paths}</ul></section>')
+    desc='Lux Ferox, le site bilingue de François Mathieu : atelier, livres, recherche indépendante et projets technologiques. Atelier, books and research in French and English.'
     ld=json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<','\\u003c')
-    return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox — François Mathieu | Artisanat, livres, recherche</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C"><meta property="og:title" content="Lux Ferox — François Mathieu"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(base)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Lux Ferox"><meta name="twitter:card" content="summary"><link rel="canonical" href="{h(base)}"><link rel="alternate" hreflang="fr" href="{h(url("fr"))}"><link rel="alternate" hreflang="en" href="{h(url("en"))}"><link rel="alternate" hreflang="x-default" href="{h(base)}"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v={h(style_version)}"><script type="application/ld+json">{ld}</script></head><body><main class="gateway public-gateway"><h1>Lux Ferox</h1><div class="gateway-choices">{"".join(columns)}</div></main></body></html>'''
+    return f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lux Ferox — François Mathieu | Artisanat, livres, recherche</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C"><meta property="og:title" content="Lux Ferox — François Mathieu"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(base)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Lux Ferox"><meta name="twitter:card" content="summary"><link rel="canonical" href="{h(base)}"><link rel="alternate" hreflang="fr" href="{h(url("fr"))}"><link rel="alternate" hreflang="en" href="{h(url("en"))}"><link rel="alternate" hreflang="x-default" href="{h(base)}"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v={h(style_version)}"><script type="application/ld+json">{ld}</script></head><body><main class="gateway public-gateway"><h1>Lux Ferox</h1><p>François Mathieu · Artisanat, livres et recherche / Craft, books and research</p><div class="gateway-choices">{"".join(columns)}</div></main></body></html>'''
 
 def anchor(l,d,local,route,fr,en,cls=''):
     return f'<a{(" class="+chr(34)+cls+chr(34)) if cls else ""} href="{h(local(d,l+"/"+route))}">{h(tr(l,fr,en))}</a>'
@@ -130,7 +133,10 @@ def home(l,d,local,author,motto,books,oculus,images,covers):
         return h(tr(l, fr, en))
 
     def link(route,label,cls=''):
-        return anchor(l,d,local,route,label,label,cls)
+        path, sep, fragment = route.partition('#')
+        if not sep:
+            return anchor(l,d,local,path,label,label,cls)
+        return f'<a href="{h(local(d,l+"/"+path)+"#"+fragment)}">{h(label)}</a>'
 
     def picture(name, sizes, eager=False, alt=''):
         _, variants = images[name]
@@ -166,8 +172,9 @@ def home(l,d,local,author,motto,books,oculus,images,covers):
         )
     paths = (
         '<section class="section home-section" aria-labelledby="public-path-title">'
-        f'<h2 id="public-path-title">{t("Explorer Lux Ferox", "Explore Lux Ferox")}</h2>'
-        f'<ul class="home-path-grid">{"".join(cards)}</ul></section>'
+        f'<h2 id="public-path-title">{t("Commencer ici", "Start here")}</h2>'
+        f'<ul class="home-path-grid">{"".join(cards)}</ul>'
+        f'<p>{link("craft/contact#press-resources", tr(l, "Presse et collaborations", "Press and collaborations"))}</p></section>'
     )
 
     order = {slug: pos for pos, slug in enumerate(HOME_BOOK_ORDER)}
@@ -217,7 +224,7 @@ def home(l,d,local,author,motto,books,oculus,images,covers):
     guide = (
         '<section class="section home-section home-guide" id="oculus-guide" aria-labelledby="home-oculus-title">'
         f'<h2 id="home-oculus-title">{t("Une question sur Lux Ferox ?", "A question about Lux Ferox?")}</h2>'
-        f'<p>{t("OCULUS vous aide à trouver les documents du portail.", "OCULUS helps you find documents on the website.")}</p>'
+        f'<p>{t("Vous cherchez un livre, la source d’une affirmation ou un dossier sur un métier ? Posez votre question à OCULUS pour retrouver les pages à lire.", "Looking for a book, the source of a claim or a craft dossier? Ask OCULUS to find the pages worth reading.")}</p>'
         f'<details class="home-fr-dialogue-fold" data-oculus-fold><summary>{t("Ouvrir OCULUS", "Open OCULUS")}</summary>'
         f'<div class="home-oculus-panel">{oculus}</div></details></section>'
     )
