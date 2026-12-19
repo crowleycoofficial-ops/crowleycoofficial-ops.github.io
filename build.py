@@ -195,6 +195,38 @@ def header(l,s,link):
 def search_script(link):
  return f'<script defer src="{h(link("quaestio.js"))}?v={versioned("quaestio.js").split("=")[1]}"></script>'
 
+def prepare_rosat_thumbnail():
+ # Download the public thumbnail at build time, never in the visitor's browser.
+ target=out/'assets'/'interviews'/'sylvia-rosat.jpg'
+ source=root/'assets'/'interviews'/'sylvia-rosat.jpg'
+ try:
+  from PIL import Image
+  from io import BytesIO
+  if source.is_file():
+   raw=source.read_bytes()
+  elif target.is_file():
+   raw=target.read_bytes()
+  elif os.environ.get('GITHUB_ACTIONS')=='true':
+   from urllib.request import urlopen
+   with urlopen('https://i.ytimg.com/vi/EmfWnshRp88/hqdefault.jpg',timeout=6) as response:
+    raw=response.read(1048577)
+  else:
+   return None
+  if len(raw)>1048576:
+   raise ValueError('thumbnail exceeds size limit')
+  with Image.open(BytesIO(raw)) as image:
+   if image.format!='JPEG' or not (320<=image.width<=1920 and 180<=image.height<=1080):
+    raise ValueError('unexpected thumbnail format or dimensions')
+   image.verify()
+  target.parent.mkdir(parents=True,exist_ok=True)
+  target.write_bytes(raw)
+  return target.relative_to(out).as_posix()
+ except Exception as exc:
+  print('INTERVIEW_THUMBNAIL_UNAVAILABLE:',type(exc).__name__)
+  return None
+
+rosat_thumbnail=prepare_rosat_thumbnail()
+
 def interview_rosat(l,s):
  if s not in ('craft','craft/profile','books/blood-to-spectacle'):
   return ''
@@ -205,12 +237,15 @@ def interview_rosat(l,s):
  context=({'craft/profile':'Un échange public autour du parcours artisanal et de la transmission des savoir-faire.','books/blood-to-spectacle':'Cet échange prolonge les thèmes historiques, matériels et culturels abordés dans l’ouvrage.'} if fr else {'craft/profile':'A public conversation about craft experience and the transmission of knowledge.','books/blood-to-spectacle':'This conversation complements the historical, material and cultural themes explored in the book.'}).get(s,'')
  context_html=f'<p>{h(context)}</p>' if context else ''
  subtitles='Sous-titres anglais préparés pour la communauté internationale.' if fr else 'English subtitles prepared for the international community.'
- play='Charger le lecteur YouTube' if fr else 'Load YouTube player'
+ play='Lire l’entretien vidéo' if fr else 'Play the video interview'
+ poster=(f'<img src="{h(local(out/l/s,rosat_thumbnail))}" alt="" width="480" height="360" loading="lazy" decoding="async">' if rosat_thumbnail else '')
+ poster_label='Entretien vidéo · Épisode 02' if fr else 'Video interview · Episode 02'
  notice='La lecture charge un service externe de YouTube.' if fr else 'Playback loads an external YouTube service.'
  watch='Regarder sur YouTube' if fr else 'Watch on YouTube'
  discover='Découvrir le travail de Sylvia Rosat :' if fr else 'Discover Sylvia Rosat’s work:'
- return (f'<section class="section" id="rencontres-rayonnement"><h2>{h(heading)}</h2><article class="card"><h3>{h(title)}</h3><p>{h(description)}</p>{context_html}<p>{h(subtitles)}</p>'
-         f'<div class="interview-player" data-rosat-player><button class="button" type="button" data-rosat-play hidden>{h(play)}</button></div><p class="muted">{h(notice)}</p>'
+ return (f'<section class="section" id="rencontres-rayonnement"><h2>{h(heading)}</h2><article class="card"><h3>{h(title)}</h3>'
+         f'<div class="interview-player" data-rosat-player><a class="interview-poster" href="https://www.youtube.com/watch?v=EmfWnshRp88" target="_blank" rel="noopener" data-rosat-play aria-label="{h(play)}">{poster}<span class="interview-poster-label" aria-hidden="true">{h(poster_label)}<strong>Whips Around the World</strong></span><span class="interview-play-icon" aria-hidden="true"></span></a></div>'
+         f'<p class="muted">{h(notice)}</p><p>{h(description)}</p>{context_html}<p>{h(subtitles)}</p>'
          f'<p><a class="button ghost" href="https://www.youtube.com/watch?v=EmfWnshRp88" target="_blank" rel="noopener">{h(watch)}</a></p>'
          f'<p>{h(discover)} <a href="https://www.youtube.com/@silverwhips7085" target="_blank" rel="noopener">Fouet artistique</a> · <a href="https://silverwhips.jimdofree.com" target="_blank" rel="noopener">Silver Whips</a></p></article></section>')
 
@@ -519,6 +554,7 @@ for name in home_art:
  assert (out/path).read_bytes()==(root/path).read_bytes(),path
  release_paths.append(path)
 release_paths.extend(home_assets)
+if rosat_thumbnail:release_paths.append(rosat_thumbnail)
 release_paths.extend(p.relative_to(out).as_posix() for p in sorted((out/'assets/fonts').glob('*.woff2')))
 for book in data['books']:
  for l in langs:
