@@ -195,9 +195,29 @@ def header(l,s,link):
 def search_script(link):
  return f'<script defer src="{h(link("quaestio.js"))}?v={versioned("quaestio.js").split("=")[1]}"></script>'
 
+def interview_rosat(l,s):
+ if s not in ('craft','craft/profile','books/blood-to-spectacle'):
+  return ''
+ fr=l=='fr'
+ heading='Rencontres & Rayonnement' if fr else 'Encounters & Recognition'
+ title='Entretien vidéo — Whips Around the World (2026)' if fr else 'Video interview — Whips Around the World (2026)'
+ description=('Sylvia Rosat (Silver Whips), artiste suisse de fouet artistique et ancienne détentrice d’un record Guinness établi en 2019, consacre l’épisode 02 de sa série internationale à François Mathieu : histoire du fouet, matériaux, cultures du fouet dans le monde et création d’objets pour le jeu de rôle grandeur nature.' if fr else 'Sylvia Rosat (Silver Whips), Swiss whipcracking artist and former Guinness World Record holder (2019), interviews François Mathieu in episode 02 of her international series: the history of the whip, materials, whip cultures around the world, and making objects for live-action role play.')
+ context=({'craft/profile':'Un échange public autour du parcours artisanal et de la transmission des savoir-faire.','books/blood-to-spectacle':'Cet échange prolonge les thèmes historiques, matériels et culturels abordés dans l’ouvrage.'} if fr else {'craft/profile':'A public conversation about craft experience and the transmission of knowledge.','books/blood-to-spectacle':'This conversation complements the historical, material and cultural themes explored in the book.'}).get(s,'')
+ context_html=f'<p>{h(context)}</p>' if context else ''
+ subtitles='Sous-titres anglais préparés pour la communauté internationale.' if fr else 'English subtitles prepared for the international community.'
+ play='Charger le lecteur YouTube' if fr else 'Load YouTube player'
+ notice='La lecture charge un service externe de YouTube.' if fr else 'Playback loads an external YouTube service.'
+ watch='Regarder sur YouTube' if fr else 'Watch on YouTube'
+ discover='Découvrir le travail de Sylvia Rosat :' if fr else 'Discover Sylvia Rosat’s work:'
+ return (f'<section class="section" id="rencontres-rayonnement"><h2>{h(heading)}</h2><article class="card"><h3>{h(title)}</h3><p>{h(description)}</p>{context_html}<p>{h(subtitles)}</p>'
+         f'<div class="interview-player" data-rosat-player><button class="button" type="button" data-rosat-play hidden>{h(play)}</button></div><p class="muted">{h(notice)}</p>'
+         f'<p><a class="button ghost" href="https://www.youtube.com/watch?v=EmfWnshRp88" target="_blank" rel="noopener">{h(watch)}</a></p>'
+         f'<p>{h(discover)} <a href="https://www.youtube.com/@silverwhips7085" target="_blank" rel="noopener">Fouet artistique</a> · <a href="https://silverwhips.jimdofree.com" target="_blank" rel="noopener">Silver Whips</a></p></article></section>')
+
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
+ body+=interview_rosat(l,s)
  body=codex.reading(l,s,body+authority_paths.render(l,s,related_labels[l],link))
  engine_script=f'<script defer src="{link("assistant-engine.js")}?v={versioned("assistant-engine.js").split("=")[1]}"></script>' if not s else ''
  oculus_scripts=(f'<script defer src="{link("oculus-proof.js")}?v={versioned("oculus-proof.js").split("=")[1]}"></script><script defer src="{link("oculus-cognition.js")}?v={versioned("oculus-cognition.js").split("=")[1]}"></script><script defer src="{link("oculus-console.js")}?v={versioned("oculus-console.js").split("=")[1]}"></script><script defer src="{link("oculus-remote.js")}?v={versioned("oculus-remote.js").split("=")[1]}"></script><script defer src="{link("oculus-guide.js")}?v={versioned("oculus-guide.js").split("=")[1]}"></script>' if not s else '')
