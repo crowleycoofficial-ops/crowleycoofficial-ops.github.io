@@ -503,3 +503,28 @@ if(portalSearch){
   if(portalSearch.open&&!portalSearch.contains(event.target))portalSearch.open=false;
  });
 }
+
+
+/* Sylvia Rosat interview: no third-party requests before explicit activation. */
+for(const trigger of document.querySelectorAll('[data-rosat-play]')){
+ trigger.hidden=false;
+ trigger.addEventListener('click',()=>{
+  const player=trigger.closest('[data-rosat-player]');
+  if(!player)return;
+  const frame=document.createElement('iframe');
+  frame.title='Whips Around the World — Sylvia Rosat / François Mathieu';
+  frame.src='https://www.youtube-nocookie.com/embed/EmfWnshRp88';
+  frame.referrerPolicy='strict-origin-when-cross-origin';
+  frame.allow='encrypted-media; picture-in-picture; fullscreen';
+  frame.allowFullscreen=true;
+  frame.width='640';
+  frame.height='360';
+  frame.style.width='100%';
+  frame.style.height='auto';
+  frame.style.aspectRatio='16 / 9';
+  frame.style.border='0';
+  frame.style.display='block';
+  player.replaceChildren(frame);
+  frame.focus();
+ },{once:true});
+}
