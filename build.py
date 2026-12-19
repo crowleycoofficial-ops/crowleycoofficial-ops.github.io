@@ -250,7 +250,11 @@ for l in langs:
   elif s=='craft':body+=craft_pages.render_home(l,craft,local,d)+discovery.hub(l,local,d)+external_section(l,{'craft'},'Profils de l’atelier' if fr else 'Workshop profiles')
   if s in ('library','archives'):body+=archiva_publica.render(l,archiva_sources,d,local)+archiva_catalogue.nav(l,d,local)
   if s in ('research','library','ai','archives'):body+=substack_propagatio.research_links(l,substack_rows,d,local)
-  page(l,s,x['title'][l],x['description'][l],body,[person])
+  marketing_titles={
+      'books': ('Livres de François Mathieu', 'Books by François Mathieu'),
+      'research': ('Publications et recherche indépendante', 'Publications and independent research'),
+  }
+  page(l,s,marketing_titles[s][0 if fr else 1] if s in marketing_titles else x['title'][l],x['description'][l],body,[person])
  s=archiva_catalogue.ROUTE; d=out/l/s
  title='Archives publiques' if fr else 'Public archives'
  desc='Références administratives officielles et originaux autorisés.' if fr else 'Official administrative references and admitted originals.'
