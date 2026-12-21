@@ -110,8 +110,9 @@ def render_book(l,b,d,local,url,identity):
     if b.get('subtitle'): title+=' — '+b['subtitle'][l]
     body=''
     if any(e.get('amazon') for _,e in edition_rows(b)) or b.get('unassigned_amazon'):
-        label = "Voir les éditions" if fr else "View editions"
-        body = f'<section class="section" data-book-purchase><a class="button" href="#editions">{h(label)}</a></section>'
+        label = "Voir les éditions sur Amazon" if fr else "View editions on Amazon"
+        guide = ('<a class="button ghost" href="#reading-guide">'+("Lire un aperçu" if fr else "Read a preview")+'</a>') if b.get('editorial_notes') else ''
+        body = f'<section class="section" data-book-purchase><div class="actions"><a class="button" href="#editions">{h(label)}</a>{guide}</div></section>'
     body+=f'<section class="section"><h2>{"Présentation" if fr else "Overview"}</h2><p>{h(b.get("overview",b["description"])[l])}</p>'
     if b.get('themes'):
         body+=f'<h3>{"Thèmes" if fr else "Subjects"}</h3><ul>'+''.join(f'<li>{h(t)}</li>' for t in b['themes'][l])+'</ul>'
@@ -120,12 +121,12 @@ def render_book(l,b,d,local,url,identity):
     if b.get('audience'):
         body+=f'<h3>{"À qui s’adresse cet ouvrage ?" if fr else "Who is this book for?"}</h3><p>{h(b["audience"][l])}</p>'
     body+='</section>'
-    body+=f'<section class="section" id="editions"><h2>{"Éditions et liens de lecture" if fr else "Editions and reading links"}</h2><div class="grid">'
+    body+=f'<section class="section" id="editions"><h2>{"Éditions et liens de lecture" if fr else "Editions and reading links"}</h2><p>{"Prix et disponibilité sur Amazon." if fr else "Prices and availability on Amazon."}</p><div class="grid">'
     eds=[]
-    for el,e in edition_rows(b):
+    for el,e in sorted(edition_rows(b), key=lambda row: row[0]!=l):
         isbn=e.get('isbn'); asin=e.get('asin'); fmt=e.get('format')
         fmt_label={'paperback':('Broché' if fr else 'Paperback'),'kindle':'Kindle'}.get(fmt,'')
-        edition_id='edition'+('-'+fmt if fmt else '')
+        edition_id='edition'+('-'+fmt if fmt and (b['slug']=='daemon' or fmt!='paperback') else '')
         name=b['title'][el]+(' — '+b['subtitle'][el] if b.get('subtitle') else '')
         record={'@type':'Book','@id':url(el,s)+'#'+edition_id,'name':name,'inLanguage':el,'author':{'@id':identity},'url':url(el,s),'exampleOfWork':{'@id':workid}}
         if isbn:
@@ -173,13 +174,13 @@ def render_book(l,b,d,local,url,identity):
             details+=f'<p>{size} {"Mo" if fr else "MB"} · {"Lecteur d’écran pris en charge" if fr else "Screen reader supported"}</p>'
         cover=''
         cover_format=b.get('covers',{}).get(el,{}).get('format')
-        if el in b.get('_published_covers',{}) and (fmt==cover_format if cover_format else not fmt):
+        if el in b.get('_published_covers',{}) and (fmt==cover_format if cover_format else fmt!='kindle'):
             cover=cover_markup(l,b,el,d,local)
             path=b.get('_published_covers',{}).get(el)
             if path:
                 record['image']=url('fr').removesuffix('fr/')+path
         eds.append(record)
-        body+=f'<article class="card edition-card">{cover}<span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3 lang="{el}">{h(name)}</h3>{details}<div class="actions">{"".join(links)}</div></article>'
+        body+=f'<article class="card edition-card">{cover}<span class="kicker">{h(el.upper()+(" / "+fmt_label if fmt_label else ""))}</span><h3 lang="{el}">{h(name)}</h3><div class="actions">{"".join(links)}</div>{details}</article>'
     body+='</div>'
     if b.get('unassigned_amazon'):
         body+=f'<h3>{"Brochés : fiches Amazon confirmées par KDP" if fr else "Paperbacks: Amazon listings confirmed by KDP"}</h3><p class="muted">'+('Les deux liens sont confirmés ; leur correspondance avec les langues et les ISBN reste à vérifier. Les fiches Kindle ne sont pas encore référencées ici.' if fr else 'Both links are confirmed; their language and ISBN mapping remains to be verified. Kindle listing identifiers are not yet included.')+'</p><div class="actions">'
@@ -193,7 +194,7 @@ def render_book(l,b,d,local,url,identity):
         body += f'<details><summary>{h(label)}</summary>' + ''.join(f'<p>{h(source)}</p>' for source in sources) + '</details>'
     body+='</section>'
     if b.get('editorial_notes'):
-        body+=f'<section class="section"><h2>{"Repères de lecture" if fr else "Reading guide"}</h2><p class="muted">{"Ces notes de lecture accompagnent le livre." if fr else "These reading notes accompany the book."}</p>'
+        body+=f'<section class="section" id="reading-guide"><h2>{"Aperçu de lecture" if fr else "Reading preview"}</h2><p class="muted">{"Ces notes présentent les idées du livre ; elles ne reproduisent pas un chapitre." if fr else "These notes introduce the book’s ideas; they are not a chapter excerpt."}</p>'
         for note in b['editorial_notes']:
             body+=f'<h3>{h(note["title"][l])}</h3><p>{h(note["text"][l])}</p>'
         body+='</section>'

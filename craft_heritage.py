@@ -121,11 +121,11 @@ def render(l,r,d,local):
         body+=f'<figure class="{classes}">{photo}<figcaption>{craft_seo.credit_markup(l,a)}{photo_link}</figcaption></figure>'
     body+='</div>'
     digest_rows=''.join(f'<li>{h(a["file"])} · SHA-256 <code>{h(a["source_sha256"])}</code></li>' for a in r['photos'])
-    basis=('La notice repose sur les légendes des photographies. Un même libellé peut désigner des pièces différentes. La date de fabrication, les dimensions, le cahier des charges et le commanditaire restent à documenter.'
-           if fr else 'This record draws on the photographic captions. Identical captions may refer to different pieces. Creation date, dimensions, brief and client remain to be documented.')
+    basis=('Les photographies et leurs légendes d’origine documentent la pièce. La galerie permet de la retrouver dans son ensemble.'
+           if fr else 'The photographs and their original captions document the piece. You can find it in context in the gallery.')
     rights=h(r['photos'][0]['rights'][l])
     body+=(f'<details class="craft-trace"><summary>{"Traçabilité de l’œuvre" if fr else "Work provenance"}</summary>'
-           f'<p>{h(r["id"])} · v{h(r["version"])}</p><p>{h(basis)}</p><p>{rights}</p><ul>{digest_rows}</ul></details>')
+           f'<p>{h(r["id"])} · v{h(r["version"])}</p><p>{h(basis)}</p><p>{rights}</p><details><summary>{"Empreintes des fichiers" if fr else "File checksums"}</summary><ul>{digest_rows}</ul></details></details>')
     body+=f'<h2>{"Contexte et ressources" if fr else "Context and resources"}</h2><p><a href="{h(local(d,gallery))}">{"Galerie de la discipline" if fr else "Discipline gallery"}</a></p>'
     if slug!='painting':
         body+=f'<p><a href="{h(local(d,l+"/craft/"+slug))}">{"Histoire, matériaux et techniques du métier" if fr else "Craft history, materials and techniques"}</a></p>'
