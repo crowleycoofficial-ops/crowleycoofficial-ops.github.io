@@ -529,6 +529,12 @@ subprocess.run([sys.executable,str(root/'artifex'/'logica'/'logic.py'),str(out/'
 subprocess.run([sys.executable,str(root/'artifex'/'inferentia'/'infer.py'),str(out/'logica'),str(out/'inferentia')],check=True)
 subprocess.run([sys.executable,str(root/'artifex'/'orchestratio'/'dashboard.py'),str(out),str(out/'orchestratio')],check=True)
 subprocess.run([sys.executable,str(root/'artifex'/'consummatio'/'release.py'),str(out),str(out/'consummatio')],check=True)
+# Pinterest domain ownership verification on every generated HTML page.
+pinterest_verify = '<meta name="p:domain_verify" content="c461864c500d39bdabf20f588abf63af"/>'
+for html_file in out.rglob('*.html'):
+ page = html_file.read_text(encoding='utf-8')
+ if '<head>' in page and 'name="p:domain_verify"' not in page:
+  html_file.write_text(page.replace('<head>', '<head>' + pinterest_verify, 1), encoding='utf-8')
 for f in out.rglob('*.html'):
  for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>',f.read_text(),re.S):json.loads(ld)
  for link in re.findall(r'(?:href|src)="([^"]+)"',f.read_text()):
