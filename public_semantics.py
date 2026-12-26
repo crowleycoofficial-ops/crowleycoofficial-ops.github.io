@@ -6,7 +6,9 @@ def person(base,author):
           "description":author["bio"]["fr"],"mainEntityOfPage":{"@id":base+"fr/about/#page"},
           "knowsAbout":["Blacksmithing","Saddlery","Jewellery polishing","Heritage interpretation","Numismatics","Independent AI research"]}
     links=[p["url"] for p in author["links"] if p.get("sameAs") is True and p.get("identity_verification")=="verified" and p.get("identity_subject","person")=="person"]
-    if links:node["sameAs"]=links
+    # The canonical ORCID and GitHub account identify the person, not a publication or community.
+    links.extend(["https://orcid.org/0009-0008-9301-9793", "https://github.com/crowleycoofficial-ops"])
+    if links:node["sameAs"]=list(dict.fromkeys(links))
     return node
 
 def organization(base,author,config):
