@@ -228,7 +228,7 @@ def render_article(l, article, d, local, full=None, row=None):
     scope = ("Article intégral issu de l’export public de l’auteur." if fr else "Full article from the author’s public export.") if full is not None else ("Notice éditoriale ; extrait dans sa langue originale." if fr else "Editorial record; excerpt in its original language.")
     correction=substack_errata.render(l,article.get("erratum"))
     if article["id"]=="substack-e6a5a63c376ff510e4d4":
-        note=("Rectification d’identité : l’ORCID indiqué dans ce texte historique ne correspond pas au nom public de François Mathieu dans le registre ORCID. Il ne doit pas servir à lui attribuer une identité. Texte original conservé." if fr else "Identity correction: the ORCID in this historical text does not match François Mathieu’s public name in the ORCID registry. It must not be used to attribute an identity to him. Original text preserved.")
+        note=("Rectification d’identité : le texte historique cite par erreur l’ORCID 0009-0004-1848-870X, qui ne doit pas être attribué à François Mathieu. Son ORCID personnel est 0009-0008-9301-9793. Le texte original est conservé." if fr else "Identity correction: the historical text mistakenly cites ORCID 0009-0004-1848-870X, which must not be attributed to François Mathieu. His personal ORCID is 0009-0008-9301-9793. The original text is preserved.")
         correction=f'<p class="scope-note" data-identity-correction="orcid-conflict">{h(note)}</p>'
     return (f'<article class="section"><p class="kicker">SUBSTACK · {h(article["date"])}</p>{correction}'
             f'<p class="scope-note">{h(scope)} {"Non évalué indépendamment." if fr else "Not independently reviewed."}</p>'
