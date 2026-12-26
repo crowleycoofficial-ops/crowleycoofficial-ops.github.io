@@ -70,8 +70,8 @@ def audit(root):
         persons=[n for n in nodes if n.get("@type")=="Person" and n.get("name")=="François Mathieu"]
         if len(persons)!=1 or persons[0].get("@id")!=base+"#author" or not persons[0].get("url"):
             failures.append([rel,"canonical_author_missing_or_duplicate"])
-        if persons and persons[0].get("sameAs"):
-            failures.append([rel,"unexpected_identity_equivalence"])
+        if persons and set(persons[0].get("sameAs", [])) != {"https://orcid.org/0009-0008-9301-9793", "https://github.com/crowleycoofficial-ops"}:
+            failures.append([rel,"personal_identity_equivalence_contract"])
         orgs=[n for n in nodes if n.get("@type")=="Organization" and n.get("@id")==base+"#organization"]
         sites=[n for n in nodes if n.get("@type")=="WebSite"]
         if len(orgs)!=1 or orgs[0].get("name")!="Lux Ferox" or orgs[0].get("url")!=base or orgs[0].get("founder")!={"@id":base+"#author"} or orgs[0].get("sameAs")!=["https://www.facebook.com/LuxFerox/"]:
