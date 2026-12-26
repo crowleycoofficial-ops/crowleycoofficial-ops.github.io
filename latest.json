@@ -1,10 +1,10 @@
 {
   "capacity_days": 366,
-  "day": "2026-12-25",
-  "days": 20,
-  "document_ids": 1024,
+  "day": "2026-12-26",
+  "days": 21,
+  "document_ids": 1067,
   "identity_conflicts": [],
-  "index_sha256": "099483752c025c584237dded52e78df702c20371b2bad116de3cf47a5cad2f95",
+  "index_sha256": "2ee9d18e824c40f26b2857d888b5fde9affe48fa9140544fb780b4f552e523f1",
   "publication_state": "not_reviewed",
   "records": 150,
   "reports": [
@@ -101,301 +101,301 @@
   ],
   "review_queue": [
     {
-      "id": "doi:10.1016/j.cherd.2017.12.029",
+      "id": "doi:10.17613/n6z0n-2zk03",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.1504/ijetp.2028.10083029",
+      "id": "doi:10.5281/zenodo.24875202",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.20944/preprints202612.2483.v1",
+      "id": "doi:10.5281/zenodo.25611644",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.35940/ijitee.b1331.16020127",
+      "id": "doi:10.5281/zenodo.25640373",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25617408",
+      "id": "doi:10.5281/zenodo.25647284",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25620087",
+      "id": "doi:10.5281/zenodo.25647565",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25620304",
+      "id": "doi:10.5281/zenodo.25647637",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25620642",
+      "id": "doi:10.5281/zenodo.25647645",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25621248",
+      "id": "doi:10.5281/zenodo.25650061",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25623479",
+      "id": "doi:10.5281/zenodo.25651258",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25623931",
+      "id": "doi:10.5281/zenodo.25652251",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25624261",
+      "id": "doi:10.5281/zenodo.25652602",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25625434",
+      "id": "doi:10.5281/zenodo.25652742",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25625732",
+      "id": "doi:10.5281/zenodo.25653000",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25626324",
+      "id": "doi:10.5281/zenodo.25653018",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25626650",
+      "id": "doi:10.5281/zenodo.25653072",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627097",
+      "id": "doi:10.5281/zenodo.25653317",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627157",
+      "id": "doi:10.5281/zenodo.25653420",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627165",
+      "id": "doi:10.5281/zenodo.25653523",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627291",
+      "id": "doi:10.5281/zenodo.25653538",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627361",
+      "id": "doi:10.5281/zenodo.25653615",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627373",
+      "id": "doi:10.5281/zenodo.25653658",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627439",
+      "id": "doi:10.5281/zenodo.25653862",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627479",
+      "id": "doi:10.5281/zenodo.25653897",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627502",
+      "id": "doi:10.5281/zenodo.25653898",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627680",
+      "id": "doi:10.5281/zenodo.25653900",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627774",
+      "id": "doi:10.5281/zenodo.25653911",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627786",
+      "id": "doi:10.5281/zenodo.25653934",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627825",
+      "id": "doi:10.5281/zenodo.25653948",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25627916",
+      "id": "doi:10.5281/zenodo.25654033",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628041",
+      "id": "doi:10.5281/zenodo.25654119",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628066",
+      "id": "doi:10.5281/zenodo.25654337",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628161",
+      "id": "doi:10.5281/zenodo.25654346",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628196",
+      "id": "doi:10.5281/zenodo.25654355",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628200",
+      "id": "doi:10.5281/zenodo.25654359",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628202",
+      "id": "doi:10.5281/zenodo.25654561",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628204",
+      "id": "doi:10.5281/zenodo.25654584",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628253",
+      "id": "doi:10.5281/zenodo.25654678",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628294",
+      "id": "doi:10.5281/zenodo.25654763",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628296",
+      "id": "doi:10.5281/zenodo.25654781",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628305",
+      "id": "doi:10.5281/zenodo.25654794",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.5281/zenodo.25628360",
+      "id": "doi:10.5281/zenodo.25654799",
       "reasons": [
         "new_to_registry"
       ],
       "review_state": "requires_review"
     },
     {
-      "id": "doi:10.83842/tt3wmy95",
+      "id": "doi:10.83842/zz274r87",
       "reasons": [
         "new_to_registry"
       ],
