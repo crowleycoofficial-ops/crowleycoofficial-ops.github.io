@@ -1,10 +1,10 @@
 {
-  "archive_days": 21,
+  "archive_days": 22,
   "archive_replay": "passed_at_generation",
   "capacity_days": 366,
-  "document_ids": 1067,
+  "document_ids": 1111,
   "documents_with_notice_flags": 0,
-  "generated_at": "2026-12-26T11:00:06+00:00",
+  "generated_at": "2026-12-27T11:11:13+00:00",
   "history": [
     {
       "cumulative_ids": 145,
@@ -173,122 +173,130 @@
       "records": 150,
       "repeated_notices": 107,
       "status": "ok"
+    },
+    {
+      "cumulative_ids": 1111,
+      "day": "2026-12-27",
+      "new_ids": 44,
+      "records": 150,
+      "repeated_notices": 106,
+      "status": "ok"
     }
   ],
   "identity_conflict_count": 0,
-  "index_sha256": "2ee9d18e824c40f26b2857d888b5fde9affe48fa9140544fb780b4f552e523f1",
-  "last_day": "2026-12-26",
+  "index_sha256": "6fa367b364477d8973182597bf8318876ea4aac443f913f366c136e49b0e0456",
+  "last_day": "2026-12-27",
   "latest_reports": [
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:54+00:00",
+      "retrieved_at": "2026-12-27T11:11:04+00:00",
       "source": "crossref",
       "status": "ok",
       "topic": "biomedical"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T11:00:00+00:00",
+      "retrieved_at": "2026-12-27T11:11:08+00:00",
       "source": "zenodo",
       "status": "ok",
       "topic": "biomedical"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T11:00:03+00:00",
+      "retrieved_at": "2026-12-27T11:11:11+00:00",
       "source": "europe-pmc",
       "status": "ok",
       "topic": "biomedical"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:43+00:00",
+      "retrieved_at": "2026-12-27T11:10:56+00:00",
       "source": "crossref",
       "status": "ok",
       "topic": "civil-robotics"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:47+00:00",
+      "retrieved_at": "2026-12-27T11:10:59+00:00",
       "source": "zenodo",
       "status": "ok",
       "topic": "civil-robotics"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:52+00:00",
+      "retrieved_at": "2026-12-27T11:11:02+00:00",
       "source": "europe-pmc",
       "status": "ok",
       "topic": "civil-robotics"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:23+00:00",
+      "retrieved_at": "2026-12-27T11:10:37+00:00",
       "source": "crossref",
       "status": "ok",
       "topic": "energy"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:28+00:00",
+      "retrieved_at": "2026-12-27T11:10:39+00:00",
       "source": "zenodo",
       "status": "ok",
       "topic": "energy"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:30+00:00",
+      "retrieved_at": "2026-12-27T11:10:43+00:00",
       "source": "europe-pmc",
       "status": "ok",
       "topic": "energy"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:09+00:00",
+      "retrieved_at": "2026-12-27T11:10:29+00:00",
       "source": "crossref",
       "status": "ok",
       "topic": "materials"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:17+00:00",
+      "retrieved_at": "2026-12-27T11:10:33+00:00",
       "source": "zenodo",
       "status": "ok",
       "topic": "materials"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:19+00:00",
+      "retrieved_at": "2026-12-27T11:10:35+00:00",
       "source": "europe-pmc",
       "status": "ok",
       "topic": "materials"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:33+00:00",
+      "retrieved_at": "2026-12-27T11:10:45+00:00",
       "source": "crossref",
       "status": "ok",
       "topic": "metrology"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:38+00:00",
+      "retrieved_at": "2026-12-27T11:10:50+00:00",
       "source": "zenodo",
       "status": "ok",
       "topic": "metrology"
     },
     {
       "records": 10,
-      "retrieved_at": "2026-12-26T10:59:41+00:00",
+      "retrieved_at": "2026-12-27T11:10:54+00:00",
       "source": "europe-pmc",
       "status": "ok",
       "topic": "metrology"
     }
   ],
   "publication_state": "not_reviewed",
-  "references_requiring_review": 1067,
+  "references_requiring_review": 1111,
   "schema": "observatorium.speculum.v1",
   "scope": "civil_scientific_metadata",
   "seed_document_ids": 30,
-  "snapshot_sha256": "33e254376d58549b29c0257a785cc2724a9b4b75618b6b8893d71ae58e4d54e7"
+  "snapshot_sha256": "28e915baa876cb8f1bbeadf372e74ec51efed7506bcd636f0b3784bc702a6326"
 }
