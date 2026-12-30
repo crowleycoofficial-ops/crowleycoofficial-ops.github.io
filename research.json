@@ -1,12 +1,38 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-30",
   "publication_scope": {
     "fr": "Sélection non exhaustive de notices. Les notices provenant de l’index AGI sont des références déclarées par l’auteur ; les métadonnées SSRN de Civilizational Cognitive War ont été communiquées par l’auteur et rapprochées du PDF fourni. Les identifiants absents restent vides. Les résumés éditoriaux ne constituent pas une validation indépendante.",
     "en": "Non-exhaustive selection of records. AGI index records are author-reported references; SSRN metadata for Civilizational Cognitive War was supplied by the author and compared with the supplied PDF. Missing identifiers remain empty. Editorial summaries do not constitute independent validation."
   },
   "source": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md",
   "community": "https://zenodo.org/communities/lux-ferox-francois-mathieu/about",
+  "preprints": [
+    {
+      "id": "refutatio",
+      "date": "2026-12-29",
+      "version": "1.0",
+      "title": "REFUTATIO — Who sets the rules of dominance?",
+      "titles": {
+        "fr": "REFUTATIO — Qui fixe les règles de la domination ?",
+        "en": "REFUTATIO — Who sets the rules of dominance?"
+      },
+      "layer": "BDSM",
+      "status": {
+        "fr": "Prépublication bilingue · v1.0 · Sans évaluation externe par les pairs",
+        "en": "Bilingual preprint · v1.0 · Not externally peer reviewed"
+      },
+      "description": {
+        "fr": "Que se passe-t-il après un refus ? François Mathieu examine les récits recueillis par Nathalie Lugand sur la domination féminine dans le BDSM hétérosexuel. Les 123 fiches critiques et 23 contrôles statistiques distinguent les pressions observées de ce que l’on peut conclure sur leur fréquence, le désir et le consentement. Audit contradictoire assisté par IA.",
+        "en": "What happens after someone says no? François Mathieu examines accounts of female dominance in heterosexual BDSM in Nathalie Lugand’s dissertation. Across 123 critical records and 23 statistical checks, the study distinguishes observed pressure from inferences about prevalence, desire and consent. The review used AI to challenge its own conclusions."
+      },
+      "doi": "10.5281/zenodo.25763306",
+      "source": "https://doi.org/10.5281/zenodo.25763306",
+      "repository": "Zenodo",
+      "verification": "author-supplied-doi",
+      "review_status": "not-peer-reviewed"
+    }
+  ],
   "publications": [
     {
       "id": "tcus",
