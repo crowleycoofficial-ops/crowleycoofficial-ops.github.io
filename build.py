@@ -381,7 +381,7 @@ for l in langs:
  s='notes/substack'; d=out/l/s
  title='Publications Substack' if fr else 'Substack publications'
  desc='Articles et analyses de François Mathieu, notices issues du RSS public.' if fr else 'Articles and analysis by François Mathieu, records from the public RSS feed.'
- page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA</a></p>'+substack_propagatio.feed_links(l,d,local)+substack_propagatio.topic_links(l,substack_topics,d,local)+substack_index.render_index(l,substack_rows,d,local)+conversio.follow(l,author),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
+ page(l,s,title,desc,intro(l,title,desc)+f'<p><a class="button ghost" href="{h(substack_pages.SOURCE)}">Substack ↗</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/bibliotheca"))}">BIBLIOTHECA</a></p>'+f'<p><a class="button ghost" href="{h(local(d,l+"/notes/substack/convergentia"))}">CONVERGENTIA</a></p>'+substack_propagatio.new_links(l,substack_rows)+substack_propagatio.feed_links(l,d,local)+substack_propagatio.topic_links(l,substack_topics,d,local)+substack_index.render_index(l,substack_rows,d,local)+conversio.follow(l,author),[{'@type':'CollectionPage','name':title,'url':url(l,s),'inLanguage':l}])
  s='notes/substack/bibliotheca'; d=out/l/s
  title='Bibliothèque des références Substack' if fr else 'Substack reference library'
  desc='Identifiants, provenance et liens documentaires.' if fr else 'Identifiers, provenance and documentary links.'

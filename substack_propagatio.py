@@ -74,15 +74,31 @@ def cards(l,rows,d,local,limit=None):
 HOME_FICTION = {'substack-4d283ef1a22281c1db99'}  # Thanquol et la Malepierre miraculeuse
 
 
+def external_link(x):
+    return f'<a href="{h(x["url"])}" lang="{h(x["language"])}">{h(x["title"])} ↗</a>'
+
+
+def new_links(l, rows):
+    links = substack_pages.reviewed_links(rows)
+    if not links:
+        return ""
+    heading = "À lire sur Substack" if l == "fr" else "Read on Substack"
+    items = "".join(f'<li>{external_link(x)} <time datetime="{x["date"]}">{x["date"]}</time></li>'
+                    for x in links)
+    return f'<section class="section"><h2>{heading}</h2><ul class="home-article-list">{items}</ul></section>'
+
+
 def latest(l,rows,d,local,follow_link):
-    local_rows = [x for x in recent(rows)
+    combined = rows + substack_pages.reviewed_links(rows)
+    local_rows = [x for x in recent(combined)
                   if x['id'] not in HOME_FICTION and editorial_language.body_language(x)[0] == l][:3]
     items = []
     for x in local_rows:
-        href = h(local(d,l+'/'+x['route']))
+        link = (f'<a href="{h(local(d,l+"/"+x["route"]))}">{editorial_language.title_markup(x)}</a>'
+                if "route" in x else external_link(x))
         day = h(x['date'])
         published = f'<time datetime="{day}">{day}</time>' if day else ''
-        items.append(f'<li><a href="{href}">{editorial_language.title_markup(x)}</a>{published}</li>')
+        items.append(f'<li>{link}{published}</li>')
     heading = "Derniers articles et abonnement" if l=="fr" else "Latest articles and subscription"
     intro = ("Sur Substack, je publie mes nouveaux essais sur le patrimoine, le renseignement et les technologies." if l=="fr" else
              "I publish new essays on heritage, intelligence and technology on Substack.")

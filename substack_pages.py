@@ -145,6 +145,15 @@ def fetch(url):
             raise ValueError("Response exceeds size limit")
         return raw
 
+def reviewed_links(records):
+    """Public links only. Once archived, the local edition takes precedence."""
+    path = pathlib.Path(__file__).parent / "data" / "substack-links.json"
+    links = json.loads(path.read_text(encoding="utf-8"))
+    known = {x["url"] for x in records}
+    return merge([record(x["url"], x["title"], "", x["date"], x["language"], already_plain=True)
+                  for x in links if canonical(x["url"]) not in known])
+
+
 def load(root):
     seed = root/"data"/"substack-archive.json"
     # The committed, author-provided archive is the only persistent input.
@@ -187,6 +196,15 @@ def refresh(root, feed_file=None):
         if isinstance(error, urllib.error.HTTPError):
             status["http_status"] = error.code
         print("RSS unavailable; preserving last archive:", error, file=sys.stderr)
+    if status["state"] == "collected":
+        known = {x["url"] for x in records + reviewed_links(records)}
+        pending = [x for x in status["candidates"] if x["url"] not in known]
+        if pending:
+            print(f"::warning::{len(pending)} new Substack link(s) to review for data/substack-links.json")
+            for item in pending:
+                print(item["url"])
+    else:
+        print("::warning::Substack RSS unavailable. Check the public archive for missing links.")
     cache = root/".substack-cache"
     write_cache(cache/"substack-rss-status.json", status)
     if status["state"] != "collected" and not records:
