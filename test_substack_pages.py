@@ -153,6 +153,19 @@ class SubstackTests(unittest.TestCase):
                              ("unavailable", 403, []))
             self.assertEqual(s.parse_archive((root/".substack-cache"/"substack.json").read_bytes()), [own])
 
+    def test_reviewed_home_links(self):
+        import substack_propagatio as pages
+        links = s.reviewed_links([])
+        self.assertTrue(links)
+        self.assertEqual(s.reviewed_links(links), [])
+        for lang in ("fr", "en"):
+            html = pages.latest(lang, [], None, lambda d, route: route, "")
+            expected = [x for x in links if x["language"] == lang][:3]
+            self.assertEqual(html.count("<time "), len(expected))
+            for x in expected:
+                self.assertIn(x["url"], html)
+            self.assertEqual(pages.new_links(lang, []).count("<time "), len(links))
+
     def test_reject_dtd(self):
         with self.assertRaises(ValueError):
             s.parse_feed(b'<!DOCTYPE rss><rss/>')
