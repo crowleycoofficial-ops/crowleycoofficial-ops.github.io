@@ -1,5 +1,6 @@
 import argparse, json, html, pathlib, re, hashlib, os, xml.etree.ElementTree as ET
 import craft_pages
+import acquisitio
 import taxonomia
 import craft_seo
 import commercia
@@ -252,15 +253,26 @@ def interview_rosat(l,s):
 def page(l,s,title,desc,body,schema,share_image=None):
  d=out/l/s; here=url(l,s); urls.append(here)
  link=lambda target:local(d,target)
+ alt=title
+ key={'':'hero','craft':'workshop','craft/profile':'whip','craft/gallery':'leather','books':'books'}.get(s)
+ if key and not share_image:
+  photo,variants=home_images[key]
+  share_image=variants[-1][0]
+  if photo:
+   alt=photo['title'][l]
+ elif s==acquisitio.ATELIER:
+  alt=craft_pages.workshop_photos(craft)['whipmaking']['title'][l]
  body+=interview_rosat(l,s)
  body=codex.reading(l,s,body+authority_paths.render(l,s,related_labels[l],link))
  engine_script=f'<script defer src="{link("assistant-engine.js")}?v={versioned("assistant-engine.js").split("=")[1]}"></script>' if not s else ''
  oculus_scripts=(f'<script defer src="{link("oculus-proof.js")}?v={versioned("oculus-proof.js").split("=")[1]}"></script><script defer src="{link("oculus-cognition.js")}?v={versioned("oculus-cognition.js").split("=")[1]}"></script><script defer src="{link("oculus-console.js")}?v={versioned("oculus-console.js").split("=")[1]}"></script><script defer src="{link("oculus-remote.js")}?v={versioned("oculus-remote.js").split("=")[1]}"></script><script defer src="{link("oculus-guide.js")}?v={versioned("oculus-guide.js").split("=")[1]}"></script>' if not s else '')
  ld=json.dumps({'@context':'https://schema.org','@graph':public_semantics.page_graph(base,l,s,title,desc,schema,person,config,research,org,library_entries if s=='library' else ())},ensure_ascii=False).replace('<','\\u003c')
  social=f'<meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{h(here)}"><meta property="og:type" content="{"book" if s.startswith("books/") else ("article" if s.startswith("notes/") else "website")}"><meta property="og:site_name" content="Lux Ferox"><meta property="og:locale" content="{"fr_FR" if l=="fr" else "en_US"}"><meta name="twitter:card" content="{"summary_large_image" if share_image else "summary"}">'
+ social+=f'<meta name="twitter:title" content="{h(title)}"><meta name="twitter:description" content="{h(desc)}">'
  social+=f'<link rel="alternate" type="application/rss+xml" title="Lux Ferox RSS" href="{h(base+"substack-rss.xml")}"><link rel="alternate" type="application/feed+json" title="Lux Ferox JSON Feed" href="{h(base+"substack-feed.json")}">'
  if share_image:
-  social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(title)}"><meta name="twitter:image" content="{h(base+share_image)}">'
+  social+=f'<meta name="twitter:image:alt" content="{h(alt)}">'
+  social+=f'<meta property="og:image" content="{h(base+share_image)}"><meta property="og:image:alt" content="{h(alt)}"><meta name="twitter:image" content="{h(base+share_image)}">'
  page_footer=footer(l,link)
  trail=render_breadcrumb(l,s,title,link)
  (d/'index.html').write_text(f'''<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)} | Lux Ferox</title><meta name="description" content="{h(desc)}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0F0E0C">{social}<link rel="canonical" href="{h(here)}"><link rel="alternate" hreflang="fr" href="{url('fr',s)}"><link rel="alternate" hreflang="en" href="{url('en',s)}"><link rel="alternate" hreflang="x-default" href="{h(base if not s else url('fr',s))}"><link rel="icon" href="{link('favicon.svg')}" type="image/svg+xml"><link rel="stylesheet" href="{link('style.css')}?v={versioned('style.css').split('=')[1]}"><script type="application/ld+json">{ld}</script><script defer src="{link('app.js')}?v={versioned('app.js').split('=')[1]}"></script>{engine_script}{oculus_scripts}{search_script(link)}</head><body><a class="skip" href="#content">{'Aller au contenu' if l=='fr' else 'Skip to content'}</a>{header(l,s,link)}<main id="content" tabindex="-1">{trail}{body}</main>{page_footer}</body></html>''',encoding='utf-8')
@@ -347,7 +359,13 @@ for l in langs:
  page(l,s,title,desc,intro(l,title,desc)+craft_seo.contact(l,author,d,local),[person,{'@type':'ContactPage','url':url(l,s),'inLanguage':l,'about':{'@id':identity}}])
  for s in commercia.ROUTES:
   d=out/l/s; title,desc,body=commercia.render(l,s,d,local)
-  page(l,s,title,desc,intro(l,title,desc)+body,[person,{'@type':'WebPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'about':{'@id':identity}}],next(t for t in craft['trades'] if t['slug']=='whipmaking')['portfolio'][0]['_seo']['path'] if s=='craft/whipmaking/atelier' else None)
+  share=None
+  if s==acquisitio.ATELIER:
+   featured=craft_pages.workshop_photos(craft)['whipmaking']
+   share=featured['_seo']['path']
+   image=craft_seo.image_markup(l,featured,d,local,responsive=True)
+   body=acquisitio.workshop(l,d,local,featured,image,home_images['whip'])+body
+  page(l,s,title,desc,intro(l,title,desc)+body,[person,{'@type':'WebPage','url':url(l,s),'name':title,'description':desc,'inLanguage':l,'about':{'@id':identity}}],share)
  # Preserve old saddlery URLs and historical citation fragments without a duplicate craft entry.
  legacy=out/l/'craft/saddlery'; legacy.mkdir(parents=True,exist_ok=True)
  legacy_fragments={"history-saddlery-1":"history-leatherwork-11","history-saddlery-2":"history-leatherwork-12","history-saddlery-3":"history-leatherwork-13","history-saddlery-4":"history-leatherwork-14","history-saddlery-5":"history-leatherwork-15","history-saddlery-6":"history-leatherwork-16","history-saddlery-7":"history-leatherwork-17","history-saddlery-8":"history-leatherwork-18","history-saddlery-9":"history-leatherwork-19","history-saddlery-10":"history-leatherwork-20","history-saddlery-11":"history-leatherwork-21","history-saddlery-ref-1":"history-leatherwork-ref-17","history-saddlery-ref-2":"history-leatherwork-ref-18","history-saddlery-ref-3":"history-leatherwork-ref-19","history-saddlery-ref-4":"history-leatherwork-ref-20","history-saddlery-ref-5":"history-leatherwork-ref-21","history-saddlery-ref-6":"history-leatherwork-ref-22","history-saddlery-ref-7":"history-leatherwork-ref-23","history-saddlery-ref-8":"history-leatherwork-ref-24","history-saddlery-ref-9":"history-leatherwork-ref-25","history-saddlery-ref-10":"history-leatherwork-ref-26","history-saddlery-ref-11":"history-leatherwork-ref-27","history-saddlery-ref-12":"history-leatherwork-ref-28","history-saddlery-ref-13":"history-leatherwork-ref-29","history-saddlery-ref-14":"history-leatherwork-ref-30","history-saddlery-ref-15":"history-leatherwork-ref-31","history-saddlery-ref-16":"history-leatherwork-ref-16","history-saddlery-ref-17":"history-leatherwork-ref-32"}
@@ -363,7 +381,11 @@ for l in langs:
   if not t.get('portfolio'): continue
   s='craft/gallery/'+t['slug']; d=out/l/s
   title=craft_pages.gallery_title(l,t)
+  title+=(' — galerie de François Mathieu' if fr else ' — François Mathieu’s portfolio')
   desc=f"{title} : {len(t['portfolio'])} "+('photographies originales et légendes documentaires.' if fr else 'original photographs and documentary captions.')
+  if t['slug']=='whipmaking':
+   count=len(t['portfolio'])
+   desc=(f'{count} photographies de François Mathieu, artisan whipmaker à Lyon. Bullwhip en paracorde, étui au loup et détails du tressage, avec fiches des pièces.' if fr else f'{count} photographs from François Mathieu’s workshop in Lyon, France. Explore a paracord bullwhip, a wolf motif case and braid details with individual records.')
   back=f'<p><a class="button ghost" href="{h(local(d,l+"/craft/gallery"))}">{"← Toutes les galeries" if fr else "← All galleries"}</a></p>'
   page(l,s,title,desc,intro(l,title,desc)+back+('<p>'+commercia.link(l,d,local,'craft/whipmaking/atelier',commercia.tr(l,'Fabrication de fouets à Lyon','Whipmaking in Lyon'))+'</p>' if t['slug']=='whipmaking' else '')+craft_pages.render_portfolio(l,craft,root,out,d,local,t['slug'])+(conversio.related_book(l,next(b for b in data['books'] if b['slug']=='blood-to-spectacle'),d,local,'related-gallery') if t['slug']=='whipmaking' else '')+back,craft_seo.gallery_schema(l,t,base,person),t['portfolio'][0]['_seo']['path'])
  for slug, meta in discovery.ROUTES.items():
@@ -457,6 +479,7 @@ commercia.audit(out,urls,base,data['books'])
 conversio.audit(out,base,data['books'],notes,heritage)
 navigatio.audit(out,urls,base)
 public_facade.audit(out)
+acquisitio.audit(out,base,data['books'])
 for l in langs:quaestio.publish(l,out,urls,base,public_index,assistant_corpus,library_index,archiva_catalogue_data)
 substack_propagatio.audit(out,base,substack_rows,substack_topics)
 substack_perfectio.audit(root,out,substack_bodies)

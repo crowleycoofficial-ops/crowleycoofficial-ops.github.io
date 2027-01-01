@@ -1,5 +1,6 @@
 """Bilingual editorial catalogue; identifiers are never inferred from unknown editions."""
 import museum_ui
+import acquisitio
 import conversio
 import re
 import hashlib
@@ -85,6 +86,9 @@ def render_catalogue(l,books,d,local):
         action = conversio.purchase(l, b, "catalogue", limit=1)
         if not action:
             action = f'<a class="button ghost" href="{target}">{"Voir les éditions" if fr else "View editions"}</a>'
+        if b.get('editorial_notes'):
+            preview = "Lire l’aperçu" if fr else "Read the preview"
+            action += f'<p><a href="{target}#reading-guide" aria-label="{preview} · {h(name)}">{preview}</a></p>'
         cards.append(
             f'<article class="card book-card">{cover}{date_markup}'
             f'<h3><a href="{target}">{h(name)}</a></h3>'
@@ -198,6 +202,7 @@ def render_book(l,b,d,local,url,identity):
         for note in b['editorial_notes']:
             body+=f'<h3>{h(note["title"][l])}</h3><p>{h(note["text"][l])}</p>'
         body+='</section>'
+    body+=acquisitio.reading(l,b,d,local)
     if b.get('related') or b.get('internal'):
         body+=f'<section class="section"><h2>{"Pour approfondir" if fr else "Further reading"}</h2><ul>'
         for a in b.get('related',[]):
@@ -208,6 +213,8 @@ def render_book(l,b,d,local,url,identity):
     body+=f'<p><a class="button ghost" href="{h(local(d,l+"/books"))}">{"Retour au catalogue" if fr else "Back to catalogue"}</a></p>'
     schema={'@type':'Book','@id':workid,'name':b['title']['fr'],'alternateName':b['title']['en'],'author':{'@id':identity},'description':b['description'][l],'workExample':eds}
     schema['url']=url(l,s)
+    if l in b.get('_published_covers',{}):
+        schema['image']=url(l).removesuffix(l+'/')+b['_published_covers'][l]
     schema['name']=title
     other='en' if fr else 'fr'
     schema['alternateName']=b['title'][other]+(' — '+b['subtitle'][other] if b.get('subtitle') else '')
